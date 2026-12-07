@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology vs. PSIR Optional Alpha &amp; 300+ Topper Strategy Audit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Utilitarian Deep Research · answer-first compact hero with 3-metric open strip · verdict → pool/outlier data → 300+ ledger → topper matrix & plateau-break chart → 5 strategic levers → 2028 playbook → sources · Space Grotesk + Inter + JetBrains Mono · Crisp White (#FFFFFF) with Cobalt (#1D4ED8/#1E3A8A) & Deep Teal (#0F766E/#115E59) · 0px radius · 3-metric strip emphasis · range-comparison SVG & repeat-Mains trajectory SVG */
+
+:root {
+  --paper: #FFFFFF;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --accent-2: #0F766E;
+  --accent-2-text: #115E59;
+  --band: #F1F5F9;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 56px clamp(24px, 9vw, 108px) 84px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--accent); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+.span-12 { grid-column: 1 / -1; }
+.span-10 { grid-column: 1 / span 10; }
+.span-8  { grid-column: 1 / span 8; }
+.col-1-4 { grid-column: 1 / span 4; }
+.col-5-12 { grid-column: 5 / -1; }
+
+.measure { max-width: 66ch; }
+
+/* Hero */
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(36px, 4.4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+
+.deck {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink2);
+  max-width: 68ch;
+  margin: 0 0 32px;
+}
+
+.verdict-lead {
+  font-size: 17px;
+  line-height: 1.62;
+  color: var(--ink);
+  max-width: 68ch;
+  margin: 0 0 36px;
+  padding-left: 18px;
+  border-left: 3px solid var(--accent);
+}
+
+/* Open 3-Metric Emphasis Strip */
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--hair);
+  padding: 24px 0 26px;
+  margin-bottom: 64px;
+}
+
+.metric-val {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(32px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--accent-text);
+  margin: 0 0 8px;
+  white-space: nowrap;
+}
+
+.metric-val.teal { color: var(--accent-2-text); }
+
+.metric-desc {
+  font-size: 14px;
+  line-height: 1.48;
+  color: var(--ink2);
+  margin: 0;
+}
+
+/* Sections */
+.sec {
+  margin-top: 66px;
+  padding-top: 28px;
+  border-top: 1px solid var(--hair);
+}
+
+h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+
+h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 26px 0 10px;
+  color: var(--ink);
+}
+
+p {
+  margin: 0 0 16px;
+  color: var(--ink2);
+}
+
+p strong { color: var(--ink); font-weight: 600; }
+
+/* Figures & SVGs */
+figure {
+  margin: 34px 0 12px;
+  padding: 0;
+}
+
+.fig-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--mute);
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hair);
+}
+
+/* Open Tables (max 3) */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 24px 0 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.48;
+}
+
+thead th {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--ink);
+  padding: 10px 12px 10px 0;
+  border-bottom: 2px solid var(--ink);
+  vertical-align: bottom;
+}
+
+thead th.num, tbody td.num {
+  text-align: right;
+  white-space: nowrap;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13.5px;
+}
+
+tbody td {
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+tbody td.lead {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+tbody tr.hi td.lead,
+tbody tr.hi td.num {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+/* Numbered open list */
+.lever-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  counter-reset: lever;
+}
+
+.lever-list li {
+  position: relative;
+  padding: 18px 0 18px 46px;
+  border-top: 1px solid var(--hair);
+  color: var(--ink2);
+  max-width: 72ch;
+}
+
+.lever-list li:last-child {
+  border-bottom: 1px solid var(--hair);
+}
+
+.lever-list li::before {
+  counter-increment: lever;
+  content: "0" counter(lever);
+  position: absolute;
+  left: 0;
+  top: 19px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent-text);
+}
+
+.lever-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Full-bleed Band (max 1) */
+.band {
+  margin: 68px calc(-1 * clamp(24px, 9vw, 108px)) 0;
+  padding: 46px clamp(24px, 9vw, 108px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+/* Pull Quote */
+blockquote {
+  margin: 32px 0 28px;
+  padding: 0 0 0 24px;
+  border-left: 3px solid var(--accent-2);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(22px, 2.3vw, 28px);
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--ink);
+  max-width: 44ch;
+}
+
+blockquote footer {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--mute);
+  margin-top: 10px;
+}
+
+/* Sources */
+.sources {
+  padding-left: 22px;
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink2);
+}
+
+.sources li { margin-bottom: 8px; }
+
+.mono-inline {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13.5px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+@media (max-width: 820px) {
+  .metric-strip { grid-template-columns: 1fr; gap: 20px; }
+  .col-1-4, .col-5-12, .span-8, .span-10 { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+
+<header class="grid">
+  <div class="span-12">
+    <h1>Psychology holds structural alpha over PSIR — not in raw 300+ volume, but in a 12× smaller pool</h1>
+    <p class="deck">An evidence-based comparison of UPSC Annual Report conversion rates (CSE 2020–2022), candidate-reported Mains marks (CSE 2024–2025), and primary YouTube transcripts and strategy blogs from Psychology's highest scorers.</p>
+    <p class="verdict-lead"><strong>The short verdict:</strong> PSIR generates more 300+ scores in absolute headcount solely because roughly twelve times as many candidates write it every year. Yet in recent cycles (CSE 2024–2025), crossing 300 has tightened sharply in <em>both</em> subjects, while Psychology posted a higher average, a much tighter downside floor, and less coaching-induced uniformity. Your instinct about Psychology's alpha is sound—provided you respect one hard empirical fact: almost every modern 290–300+ Psychology scorer broke past the 250–270 plateau only after structured PYQ drilling and form-focused iteration.</p>
+  </div>
+</header>
+
+<section class="metric-strip" aria-label="Headline comparison metrics">
+  <div>
+    <p class="metric-val">8.4% vs 8.3%</p>
+    <p class="metric-desc">Pooled 3-year UPSC conversion rate (CSE 2020–2022): Psychology recommended 40 of 479 Mains writers vs. PSIR's 481 of 5,812 (<a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">UPSC 72nd–74th Annual Reports via LotusArise</a>).</p>
+  </div>
+  <div>
+    <p class="metric-val">275 vs 268</p>
+    <p class="metric-desc">Average optional score out of 500 in CSE 2025 candidate-reported marks: Psychology ranged 262–290 (n=3) vs. PSIR's 220–292 (n=43) (<a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS 2025 Dataset</a>).</p>
+  </div>
+  <div>
+    <p class="metric-val teal">333 vs 319</p>
+    <p class="metric-desc">Verified 10-year peak marks: Anurag Jain's 333 in Psychology (CSE 2018) vs. Pooja Ranawat's 319 in PSIR (CSE 2017) (<a href="https://www.youtube.com/watch?v=fSnL54m8VrY" target="_blank" rel="noopener noreferrer">UnderStand UPSC</a>; <a href="https://www.writiyias.com/2025/07/psir-highest-scores-upsc-cse.html" target="_blank" rel="noopener noreferrer">Writiy IAS</a>).</p>
+  </div>
+</section>
+
+<!-- SECTION 1: POOL & OUTLIER DYNAMICS -->
+<section class="sec grid">
+  <div class="col-1-4">
+    <h2>Why PSIR has more 300+ names — and why Psychology still carries alpha</h2>
+  </div>
+  <div class="col-5-12 measure">
+    <p>Across CSE 2020, 2021, and 2022 combined (32,048 Mains candidates, all-India conversion baseline 8.1%), <strong>PSIR absorbed 18.1% of the entire UPSC Mains pool</strong> (5,812 writers), expanding 27.6% from 1,863 in 2020 to 2,378 in 2022 while its conversion rate drifted down from 8.3% to 7.9% (<a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise UPSC Annual Report Compilation</a>). Over the exact same three years, <strong>Psychology drew just 479 Mains writers</strong>—about 127 to 197 candidates per year—yet converted at <strong>8.4%</strong> overall and hit <strong>11.8% in CSE 2021</strong> (ranked #4 among all optionals with 100+ takers).</p>
+    <p>Because PSIR's denominator is 12× larger, it naturally generates more headline 300+ names over a decade: Ishita Kishore (313, AIR 1, CSE 2022), Utkarsh Dwivedi (314, AIR 5, CSE 2021), Trupti Dhodmise (313, AIR 16, CSE 2018), and Swati Sharma (304, AIR 17, CSE 2023) (<a href="https://upscprepnotes.in/content/how-to-score-300-plus-in-psir-optional" target="_blank" rel="noopener noreferrer">UPSCPrepNotes PSIR Audit</a>; <a href="https://www.writiyias.com/2025/07/psir-highest-scores-upsc-cse.html" target="_blank" rel="noopener noreferrer">Writiy IAS</a>). Even among top PSIR rankers, however, UPSCPrepNotes found that only 2 of 9 profiled toppers crossed 300.</p>
+    <p>More importantly, <strong>recent cycles compressed the 300+ ceiling across both humanities optionals</strong>. In CSE 2024, across 37 tracked PSIR rankers, <em>zero</em> crossed 300—the highest was Damanpreet Arora at 299, AIR 1 Shakti Dubey scored 279, AIR 2 Harshita Goyal scored 269, and the group averaged 265.2 (<a href="https://www.writiyias.com/2025/07/psir-highest-scores-upsc-cse.html" target="_blank" rel="noopener noreferrer">Writiy IAS CSE 2024 Table</a>). In CSE 2025's 245-candidate marks dataset, PSIR's max across 43 selected rankers was 292 (avg 268, min 220), while Psychology's max was 290 (avg 275, min 262) (<a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS 2025</a>). Because UPSC evaluates relatively inside each optional's stack, standing out among 180 Psychology scripts—where coaching material is fragmented—requires far less marginal warfare than standing out among 2,400 PSIR scripts trained on identical notes.</p>
+  </div>
+
+  <div class="span-12">
+    <figure>
+      <p class="fig-title">Psychology matched PSIR's 2025 ceiling while posting a higher average and narrower downside</p>
+      <svg viewBox="0 0 700 390" width="100%" role="img" aria-label="Horizontal range and average score chart comparing Psychology, PSIR, Anthropology, Sociology, Public Administration, and Mathematics in UPSC CSE 2025">
+        <!-- Gridlines: scale 200 to 330 => x = 195 + (val - 200) * 3.2 -->
+        <line x1="195" y1="36" x2="195" y2="332" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="275" y1="36" x2="275" y2="332" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="355" y1="36" x2="355" y2="332" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="435" y1="36" x2="435" y2="332" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="515" y1="36" x2="515" y2="332" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <line x1="595" y1="36" x2="595" y2="332" stroke="#E2E8F0" stroke-width="1"/>
+
+        <!-- 300 mark callout -->
+        <text x="515" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">300 mark</text>
+
+        <!-- Row 1: Psychology (n=3) Min 262 (393.4), Avg 275 (435), Max 290 (483) -->
+        <text x="182" y="74" text-anchor="end" font-family="Inter, sans-serif" font-size="14.5" font-weight="600" fill="#1E3A8A">Psychology (n=3)</text>
+        <line x1="393" y1="69" x2="483" y2="69" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="393" cy="69" r="5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.5"/>
+        <circle cx="483" cy="69" r="5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.5"/>
+        <circle cx="435" cy="69" r="7" fill="#1D4ED8"/>
+        <text x="496" y="74" font-family="JetBrains Mono, monospace" font-size="13.5" font-weight="500" fill="#1E3A8A">262–290 (avg 275)</text>
+
+        <!-- Row 2: PSIR (n=43) Min 220 (259), Avg 268 (412.6), Max 292 (489.4) -->
+        <text x="182" y="128" text-anchor="end" font-family="Inter, sans-serif" font-size="14.5" font-weight="600" fill="#115E59">PSIR (n=43)</text>
+        <line x1="259" y1="123" x2="489" y2="123" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="259" cy="123" r="5" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+        <circle cx="489" cy="123" r="5" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+        <circle cx="413" cy="123" r="7" fill="#0F766E"/>
+        <text x="502" y="128" font-family="JetBrains Mono, monospace" font-size="13.5" font-weight="500" fill="#115E59">220–292 (avg 268)</text>
+
+        <!-- Row 3: Public Admin (n=11) Min 247 (345.4), Avg 269 (415.8), Max 296 (502.2) -->
+        <text x="182" y="182" text-anchor="end" font-family="Inter, sans-serif" font-size="14" fill="#334155">Public Admin (n=11)</text>
+        <line x1="345" y1="177" x2="502" y2="177" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="345" cy="177" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="502" cy="177" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="416" cy="177" r="6" fill="#334155"/>
+        <text x="514" y="182" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">247–296 (avg 269)</text>
+
+        <!-- Row 4: Anthropology (n=37) Min 211 (230.2), Avg 266 (406.2), Max 303 (524.6) -->
+        <text x="182" y="236" text-anchor="end" font-family="Inter, sans-serif" font-size="14" fill="#334155">Anthropology (n=37)</text>
+        <line x1="230" y1="231" x2="525" y2="231" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="230" cy="231" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="525" cy="231" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="406" cy="231" r="6" fill="#334155"/>
+        <text x="537" y="236" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">211–303 (avg 266)</text>
+
+        <!-- Row 5: Sociology (n=41) Min 212 (233.4), Avg 260 (387), Max 301 (518.2) -->
+        <text x="182" y="290" text-anchor="end" font-family="Inter, sans-serif" font-size="14" fill="#334155">Sociology (n=41)</text>
+        <line x1="233" y1="285" x2="518" y2="285" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="233" cy="285" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="518" cy="285" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+        <circle cx="387" cy="285" r="6" fill="#334155"/>
+        <text x="530" y="290" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">212–301 (avg 260)</text>
+
+        <!-- X-axis ticks -->
+        <line x1="195" y1="332" x2="620" y2="332" stroke="#0F172A" stroke-width="1.2"/>
+        <text x="195" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">200</text>
+        <text x="275" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">225</text>
+        <text x="355" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">250</text>
+        <text x="435" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">275</text>
+        <text x="515" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">300</text>
+        <text x="595" y="354" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">325</text>
+        <text x="408" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#475569">Optional total marks out of 500 (filled dot = sample mean; hollow dots = min / max)</text>
+      </svg>
+      <figcaption>Source: Candidate-reported paper-wise marks from 245 selected rankers in UPSC CSE 2025 (<a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS 2025 Optional Subject Marks</a>). Note that Psychology's n=3 sample is small; Mathematics (n=14) averaged 287 with a 227–321 range.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SECTION 2: VERIFIED 300+ & TOP PSYCHOLOGY SCORERS -->
+<section class="sec grid">
+  <div class="span-10 measure">
+    <h2>Verified 300+ and highest Psychology scorers (2016–2025)</h2>
+    <p>Psychology's highest-scoring cluster peaked during CSE 2016–2018 (when multiple candidates crossed 302–333), then reset to a stricter 290–300 ceiling from CSE 2021 onward—mirroring the exact same moderation seen in PSIR. The ledger below lists verified high scorers across the decade, alongside Manish Kumar's CSE 2017 benchmark for context.</p>
+  </div>
+  <div class="span-12">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th>Cycle &amp; Rank</th>
+            <th class="num">Psych Total</th>
+            <th>Paper Split / Background</th>
+            <th>Primary Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td class="lead">Anurag Jain</td>
+            <td>CSE 2018 · AIR 24</td>
+            <td class="num">333 / 500</td>
+            <td>BITS Pilani graduate; cited by Sai Krishna as benchmark</td>
+            <td><a href="https://www.youtube.com/watch?v=fSnL54m8VrY" target="_blank" rel="noopener noreferrer">UnderStand UPSC Copy Decode</a>; <a href="https://byjus.com/free-ias-prep/how-to-prepare-for-psychology-optional/" target="_blank" rel="noopener noreferrer">BYJU'S</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Venkata K. Varri</td>
+            <td>CSE 2016 · AIR 593</td>
+            <td class="num">318 / 500</td>
+            <td>Beautiful Mind IAS test series mentee</td>
+            <td><a href="https://beautifulmind.in/psychology-test-series" target="_blank" rel="noopener noreferrer">Beautiful Mind IAS</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Joseph K. Mathew</td>
+            <td>CSE 2016 · AIR 574</td>
+            <td class="num">311 / 500</td>
+            <td>Beautiful Mind IAS test series mentee</td>
+            <td><a href="https://beautifulmind.in/psychology-test-series" target="_blank" rel="noopener noreferrer">Beautiful Mind IAS</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Anuj Malik</td>
+            <td>CSE 2016 · AIR 16</td>
+            <td class="num">306 / 500</td>
+            <td>Top-20 ranker with Psychology optional</td>
+            <td><a href="https://beautifulmind.in/psychology-test-series" target="_blank" rel="noopener noreferrer">Beautiful Mind IAS</a></td>
+          </tr>
+          <tr class="hi">
+            <td class="lead">Mittali Sethi</td>
+            <td>CSE 2016 · AIR 56</td>
+            <td class="num">302 / 500</td>
+            <td>P1: 135 · P2: 167 (despite leaving 30–40 marks in P2); Dentist</td>
+            <td><a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">InsightsIAS Strategy Blog</a></td>
+          </tr>
+          <tr class="hi">
+            <td class="lead">Manasvi Sharma</td>
+            <td>CSE 2022 · AIR 101</td>
+            <td class="num">300 / 500</td>
+            <td>P1: 163 · P2: 137 (highest in CSE 2022); 3rd Mains</td>
+            <td><a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">ForumIAS 70-min Transcript</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Akshaya B</td>
+            <td>UPSC CSE · AIR 168</td>
+            <td class="num">295 / 500</td>
+            <td>Beautiful Mind IAS mentee</td>
+            <td><a href="https://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">DKT Reference</a></td>
+          </tr>
+          <tr class="hi">
+            <td class="lead">T. Bhuvaneshram</td>
+            <td>CSE 2023 · AIR 41</td>
+            <td class="num">293 / 500</td>
+            <td>Highest in CSE 2023; 4th Mains with Psychology</td>
+            <td><a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">DKT 19-min Transcript</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Anushtha Kalia</td>
+            <td>CSE 2021</td>
+            <td class="num">291 / 500</td>
+            <td>Chrome IAS mentee</td>
+            <td><a href="https://chromeias.com/psychology-optional-classes-for-upsc/" target="_blank" rel="noopener noreferrer">Chrome IAS</a></td>
+          </tr>
+          <tr class="hi">
+            <td class="lead">Sai Krishna</td>
+            <td>CSE 2025 · AIR 125</td>
+            <td class="num">290 / 500</td>
+            <td>Highest in CSE 2025; BITS Pilani engineer, AP BDO; 2nd Mains (5th attempt)</td>
+            <td><a href="http://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">DKT 9-min Transcript</a></td>
+          </tr>
+          <tr>
+            <td class="lead">Manish Kumar</td>
+            <td>CSE 2017 · AIR 61</td>
+            <td class="num">N/A (863 W)</td>
+            <td>IIT Kanpur ChemE, full-time Deutsche Bank; 1st Mains + 201 Interview</td>
+            <td><a href="https://www.clearias.com/upsc-civil-services-exam-2017-toppers-marks/" target="_blank" rel="noopener noreferrer">ClearIAS Marks</a>; <a href="http://www.youtube.com/watch?v=U619hZfuo0A" target="_blank" rel="noopener noreferrer">StudyIQ</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: HEAD-TO-HEAD STRATEGY MATRIX & PLATEAU CHART -->
+<section class="sec grid">
+  <div class="span-10 measure">
+    <h2>How the 290–302 scorers actually built their scores: time, sources, and methods</h2>
+    <p>Comparing the full transcripts of <strong>Manasvi Sharma (300)</strong>, <strong>T. Bhuvaneshram (293)</strong>, <strong>Sai Krishna (290)</strong>, and <strong>Aakriti Dobhal (AIR 93, CSE 2025)</strong> against <strong>Mittali Sethi's (302)</strong> InsightsIAS blog reveals a striking convergence on core books—and an equally striking divergence on coaching versus self-evaluation.</p>
+  </div>
+  <div class="span-12">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Topper &amp; Score</th>
+            <th>Timeline &amp; Attempts</th>
+            <th>Core Booklist (P1 &amp; P2)</th>
+            <th>Coaching / Test Series</th>
+            <th>Decisive Breakthrough</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="lead">Mittali Sethi<br><span class="mono-inline">302 (135+167)</span></td>
+            <td>Full self-study cycle; read NCERT 3–4× and Baron multiple times (<a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">Blog</a>)</td>
+            <td>NCERT 11–12, Baron (Indian ed.), Morgan &amp; King (select), Baron &amp; Branscombe (Social), A.K. Singh (select), Yale/MIT OCW + Crash Course; P2: only Smarak Swain</td>
+            <td>No classroom coaching; joined Beautiful Mind online test series for deadlines &amp; feedback</td>
+            <td>Flowchart-heavy Paper 2 (scored 167 even after leaving 30–40 marks); researcher-name index at top of every chapter</td>
+          </tr>
+          <tr>
+            <td class="lead">Manasvi Sharma<br><span class="mono-inline">300 (163+137)</span></td>
+            <td>3rd Mains (stuck in 250s twice before); 50d + 25d + 10d = 85-day Mains revision sprint (<a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">Video</a>)</td>
+            <td>NCERT 11–12 (incl. Bio chapter), Baron (base), Ciccarelli/Morgan &amp; King boxes, Social Psych (Indian studies), S.K. Mangal (Research/Stats), e-PG Pathshala/IGNOU gaps, ChatGPT</td>
+            <td>Test series + Chrome IAS mentorship; compared every answer against topper copies</td>
+            <td>2-tier notes (25–30p → ultra-short), 5–7 reusable diagram templates (Predisposing–Precipitating–Reinforcing), neuro/bio hooks, pre-memorized ANOVA numerical example</td>
+          </tr>
+          <tr>
+            <td class="lead">T. Bhuvaneshram<br><span class="mono-inline">293 (CSE 2023)</span></td>
+            <td>4th Mains (stuck at 260–270 earlier); daily 1–2 answers in a dedicated notebook (<a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">Video</a>)</td>
+            <td>NCERT 11–12, Wayne Weiten (primary P1), Baron &amp; Girishwar Misra (Indian examples), Smarak Swain + self-Googled papers/NGOs, APA Glossary, Verywell Mind, Goleman &amp; Cialdini</td>
+            <td>Initial mentor classes ("10% coaching, 90% self"); Beautiful Mind test series</td>
+            <td>Shifted focus from Content to Form (definitions, quotes, flowcharts) + "Two Hats" framework (Academic Examiner + Civil Servant govt schemes)</td>
+          </tr>
+          <tr>
+            <td class="lead">Sai Krishna<br><span class="mono-inline">290 (CSE 2025)</span></td>
+            <td>3–5 months initial build (3m notes + 2m revision) before 2nd attempt (272); jumped to 290 in 5th attempt / 2nd Mains (<a href="http://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Video</a>)</td>
+            <td>NCERT 11–12 + Baron (P1); Smarak Swain (sole base for P2) enriched with GS/current-affairs examples</td>
+            <td>Zero coaching; zero external mock tests in 2025; self-evaluated 7–8 yrs PYQs &amp; 2023–24 UPSC papers via ChatGPT</td>
+            <td>Delayed self-audit (re-read own mock answers 3–4 days later to kill bias) + ChatGPT feedback for extra research studies and structure</td>
+          </tr>
+          <tr>
+            <td class="lead">Aakriti Dobhal<br><span class="mono-inline">AIR 93 (2025)</span></td>
+            <td>1 full year of unit-wise testing + 2–3 month 50-class crash course (<a href="http://www.youtube.com/watch?v=wtZe53CeSVA" target="_blank" rel="noopener noreferrer">Video</a>)</td>
+            <td>Crash-course short notes + 100 theme-wise repeated PYQ bank</td>
+            <td>Chrome IAS (unit-wise teacher-checked test series + crash course + 100 PYQ program)</td>
+            <td>Interlinking across units + teacher-evaluated unit tests that forced targeted re-tests on weak chapters</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="span-12">
+    <figure>
+      <p class="fig-title">Every modern 290–300 Psychology topper broke the 260 plateau on a repeat Mains, not a first-attempt sprint</p>
+      <svg viewBox="0 0 700 360" width="100%" role="img" aria-label="Slope chart showing score progression of Manasvi Sharma, T. Bhuvaneshram, and Sai Krishna from earlier Mains plateaus to their 290 to 300 peak scores">
+        <!-- Vertical axis lines: Left x=190 (Earlier Mains), Right x=510 (Peak Mains) -->
+        <!-- Y scale: 240 -> 300px, 310 -> 55px => y = 300 - (score - 240) * 3.5 -->
+        <line x1="190" y1="45" x2="190" y2="305" stroke="#0F172A" stroke-width="1.5"/>
+        <line x1="510" y1="45" x2="510" y2="305" stroke="#0F172A" stroke-width="1.5"/>
+
+        <!-- Horizontal reference lines: 250 (265), 275 (177.5), 300 (90) -->
+        <line x1="190" y1="265" x2="510" y2="265" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="190" y1="177.5" x2="510" y2="177.5" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="190" y1="90" x2="510" y2="90" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+        <!-- Column Headers -->
+        <text x="190" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">Earlier Mains Plateau</text>
+        <text x="510" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">Breakthrough Mains</text>
+
+        <!-- Reference labels on left -->
+        <text x="178" y="95" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">300</text>
+        <text x="178" y="182" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">275</text>
+        <text x="178" y="270" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" fill="#475569">250</text>
+
+        <!-- Manasvi Sharma: ~255 (y=247.5) -> 300 (y=90) -->
+        <line x1="190" y1="247.5" x2="510" y2="90" stroke="#1D4ED8" stroke-width="3.5"/>
+        <circle cx="190" cy="247.5" r="6" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.5"/>
+        <circle cx="510" cy="90" r="7" fill="#1D4ED8"/>
+        <text x="174" y="244" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1E3A8A">Manasvi (~255)</text>
+        <text x="524" y="95" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1E3A8A">300 · 3rd Mains (AIR 101)</text>
+
+        <!-- T. Bhuvaneshram: ~265 (y=212.5) -> 293 (y=114.5) -->
+        <line x1="190" y1="212.5" x2="510" y2="114.5" stroke="#0F766E" stroke-width="3.5"/>
+        <circle cx="190" cy="212.5" r="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+        <circle cx="510" cy="114.5" r="7" fill="#0F766E"/>
+        <text x="174" y="217" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#115E59">Bhuvaneshram (260–270)</text>
+        <text x="524" y="121" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#115E59">293 · 4th Mains (AIR 41)</text>
+
+        <!-- Sai Krishna: 272 (y=188) -> 290 (y=125) -->
+        <line x1="190" y1="188" x2="510" y2="125" stroke="#475569" stroke-width="3"/>
+        <circle cx="190" cy="188" r="6" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+        <circle cx="510" cy="125" r="7" fill="#475569"/>
+        <text x="174" y="164" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#334155">Sai Krishna (272)</text>
+        <line x1="178" y1="168" x2="186" y2="182" stroke="#475569" stroke-width="1"/>
+        <text x="524" y="145" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#334155">290 · 2nd Mains (AIR 125)</text>
+        <line x1="515" y1="129" x2="522" y2="139" stroke="#475569" stroke-width="1"/>
+
+        <text x="350" y="338" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#475569">All three cited answer-form refinement, PYQ theming, and research/example density—not new textbooks—as the driver of the +18 to +45 mark jump.</text>
+      </svg>
+      <figcaption>Sources: <a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">Manasvi Sharma ForumIAS Transcript</a> (250s plateau confirmed on <a href="https://www.reddit.com/r/UPSC/comments/1fo9ggb/switch_karu_kya_how_to_deal_with_fomo_regarding/" target="_blank" rel="noopener noreferrer">r/UPSC</a> &amp; <a href="https://m.youtube.com/shorts/S9LzCEmprKQ" target="_blank" rel="noopener noreferrer">YouTube</a>), <a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">T. Bhuvaneshram DKT Transcript</a>, and <a href="http://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Sai Krishna DKT Transcript</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SECTION 4: THE 5 NON-NEGOTIABLE LEVERS -->
+<section class="sec grid">
+  <div class="col-1-4">
+    <h2>Five levers shared across every 290–302+ transcript</h2>
+    <p>Strip away personal book preferences—Baron vs. Ciccarelli vs. Weiten—and every high scorer converged on the exact same five scoring mechanics.</p>
+  </div>
+  <div class="col-5-12">
+    <ol class="lever-list">
+      <li><strong>Memorize every line of the 28-chapter syllabus to survive "bouncer" questions.</strong> Both <a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">Manasvi Sharma</a> and <a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">T. Bhuvaneshram</a> rank the syllabus itself ahead of textbooks. When UPSC asks an unconventional question (such as AI in mental health or elderly issues), scanning the syllabus chapters mentally—learning, memory, motivation, personality, emotion—instantly generates technical psychological dimensions instead of generic GS prose.</li>
+      <li><strong>Build two-tier notes plus 5–7 reusable diagram templates.</strong> Manasvi kept 25–30 page detailed chapter notes (definitions, psychologists, experiments, examples) and compressed them into ultra-short revision sheets plus 5–7 cross-unit diagram templates—such as applying the clinical <em>Predisposing → Precipitating → Reinforcing</em> triad to social psychology and mob violence (<a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">ForumIAS Transcript</a>). Mittali Sethi similarly relied on flowcharting to score 167 in Paper 2 even after leaving 30–40 marks unattempted (<a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">InsightsIAS Blog</a>).</li>
+      <li><strong>Upgrade "Form" over "Content" — and add physiological/neuro hooks.</strong> Bhuvaneshram noted that at 260–270 his conceptual content already matched toppers; the jump to 293 came from presentation form (exact definitions, named psychologists, case studies, quotes, flowcharts) and wearing <em>Two Hats</em>: the Academic Examiner (technical rigor) and the Civil Servant (linking Paper 2 to government schemes and NGOs) (<a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">DKT Transcript</a>). Manasvi added one-line biological anchors (e.g., hypothalamus and hemispheric specialization from NCERT's biology chapter) to close the gap against Psychology honours graduates (<a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">ForumIAS Transcript</a>).</li>
+      <li><strong>Pre-build Research Methods &amp; Statistics as guaranteed high-margin marks.</strong> Most aspirants fear Unit 3 (Research Methods &amp; Statistics). Manasvi explicitly treated it as a scoring weapon—memorizing the Type I/Type II error quadrant and walking into Mains with a pre-prepared numerical two-way ANOVA example ready to reproduce on sight (<a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">ForumIAS Transcript</a>).</li>
+      <li><strong>Drill 7–10 years of theme-wise PYQs and benchmark against topper copies (or AI self-audits).</strong> Coaching is optional—Mittali Sethi and Sai Krishna took zero classroom coaching—but ruthless PYQ writing is universal. Sai Krishna wrote 7–8 years of PYQs plus full-day 2023–2024 UPSC papers, audited his own answers 3–4 days later to eliminate recency bias, and used ChatGPT to plug missing research studies and structural gaps (<a href="http://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">DKT Transcript</a>).</li>
+    </ol>
+  </div>
+</section>
+
+<!-- SECTION 5: FULL-BLEED VERDICT BAND FOR CSE 2028 -->
+<section class="band">
+  <div class="grid">
+    <div class="span-10 measure">
+      <h2>What this means for your Psychology optional bet</h2>
+      <blockquote>
+        "Magic is not in notes—magic is always in answer writing. A candidate getting 120 in a paper already knows the concepts; the difference is addressing the exact demand of the question."
+        <footer>— Manasvi Sharma, AIR 101 (CSE 2022, 300/500 in Psychology), <a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">ForumIAS Strategy Session</a></footer>
+      </blockquote>
+      <p>Your read on the optional market is quantitatively defensible: <strong>Psychology does carry genuine alpha for an engineer willing to build structured, research-backed notes</strong>, because you compete against ~150–200 Mains writers rather than ~2,400 hyper-coached PSIR writers, and your Ethics (GS IV) and Essay papers receive a clean conceptual tailwind.</p>
+      <p>The realistic time budget from these transcripts is <strong>4 to 6 months for the first thorough foundation and note-making pass</strong> (matching Sai Krishna's 3–5 month build before his first Mains at 272), followed by <strong>at least 3 months of theme-wise PYQ writing, diagram compression, and timed full-length tests</strong> to reach the 290–300+ band on your first Mains rather than spending two attempts stuck in the 255–270 range. Because your current 160-topic dossier pipeline already bakes in exact definitions, primary empirical studies, biological mechanisms, Indian context, and structured diagrams per topic, the main risk to watch is <em>not</em> content shortage—it is converting those dossiers into crisp 2-page short notes and timed handwritten PYQ answers early enough.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="sec grid">
+  <div class="span-10">
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li>LotusArise IAS — <a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">Optional Subject Success Rate in UPSC: Official Data (UPSC 72nd, 73rd &amp; 74th Annual Reports, CSE 2020–2022)</a></li>
+      <li>UnlockIAS — <a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UPSC 2025 Optional Subject Marks: 27 Subjects Compared (245 candidate-reported marksheets)</a></li>
+      <li>Writiy IAS — <a href="https://www.writiyias.com/2025/07/psir-highest-scores-upsc-cse.html" target="_blank" rel="noopener noreferrer">PSIR Optional Marks Analysis (CSE 2024 &amp; 10-Year Highest Scores)</a></li>
+      <li>UPSCPrepNotes — <a href="https://upscprepnotes.in/content/how-to-score-300-plus-in-psir-optional" target="_blank" rel="noopener noreferrer">Highest Marks in PSIR Optional — UPSC Topper Scores &amp; Strategy</a></li>
+      <li>ForumIAS Official (YouTube) — <a href="http://www.youtube.com/watch?v=JOG6uxP8quw" target="_blank" rel="noopener noreferrer">Manasvi Sharma (AIR 101, CSE 2022, 300 Marks) Psychology Optional Strategy Transcript</a></li>
+      <li>Delhi Knowledge Track (YouTube) — <a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">T. Bhuvaneshram (AIR 41, CSE 2023, 293 Marks) Strategy for Psychology Optional Transcript</a></li>
+      <li>Delhi Knowledge Track (YouTube) — <a href="http://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Sai Krishna (AIR 125, CSE 2025, 290 Marks) Psychology Optional Strategy Transcript</a></li>
+      <li>Chrome IAS Academy (YouTube) — <a href="http://www.youtube.com/watch?v=wtZe53CeSVA" target="_blank" rel="noopener noreferrer">Aakriti Dobhal (AIR 93, CSE 2025) Psychology Optional Strategy Transcript</a></li>
+      <li>InsightsIAS — <a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">Mittali Sethi (AIR 56, CSE 2016, 302 Marks) Psychology Strategy, Booklist, Resources and Notes</a></li>
+      <li>Beautiful Mind IAS — <a href="https://beautifulmind.in/psychology-test-series" target="_blank" rel="noopener noreferrer">Psychology Optional Top Scorers Archive (302, 306, 311, 318 Marks)</a></li>
+      <li>UnderStand UPSC (YouTube) — <a href="https://www.youtube.com/watch?v=fSnL54m8VrY" target="_blank" rel="noopener noreferrer">333 Marks in Psychology Optional | Anurag Jain Topper Copy Decoded</a></li>
+      <li>ClearIAS — <a href="https://www.clearias.com/upsc-civil-services-exam-2017-toppers-marks/" target="_blank" rel="noopener noreferrer">UPSC Civil Services Exam 2017 Toppers Marks (Manish Kumar, AIR 61)</a></li>
+    </ol>
+  </div>
+</section>
+
+</body>
+</html>

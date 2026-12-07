@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UPSC CSE Essay Playbook — 12 Pillars &amp; 121 PYQs | 1000-Mark Tri-Engine</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="UPSC CSE Essay Playbook — 12 Pillars &amp; 121 PYQs">
+<meta property="og:description" content="Part of the UPSC CSE 1000-Mark Tri-Engine: 12-Pillar Hedge Playbook, 121 verbatim PYQs, 45s Anti-Thesis Sprint &amp; 250-mark Exam Sim.">
+<style>
+  :root {
+    --bg: #F8F7F4;
+    --card: #FFFFFF;
+    --ink: #14243A;
+    --muted: #526071;
+    --border: #CBD5E1;
+    --border-strong: #94A3B8;
+    --teal: #0F766E;
+    --teal-bg: #F0FDFA;
+    --amber: #B45309;
+    --amber-bg: #FFFBEB;
+    --red: #B83232;
+    --red-bg: #FEF2F2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.48;
+    padding-bottom: 84px;
+  }
+  /* Top Header */
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(248,247,244,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+  }
+  .topbar-inner {
+    max-width: 1060px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { font-family: Georgia, serif; font-size: 18px; font-weight: 700; color: var(--ink); }
+  .brand-sub { font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+  .desktop-nav { display: none; gap: 6px; }
+  .nav-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--ink);
+    padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
+  }
+  .nav-btn.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+  /* Main Container */
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 14px 14px 24px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Uniform 1px Border Cards ONLY (Strict Zero-Slop) */
+  .kpi-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
+  .kpi {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 11px 12px;
+  }
+  .kpi-v { font-size: 20px; font-weight: 700; color: var(--ink); line-height: 1.15; }
+  .kpi-l { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 13px 14px; margin-bottom: 11px;
+  }
+  .card.clickable { cursor: pointer; transition: border-color 0.15s; }
+  .card.clickable:hover { border-color: var(--ink); }
+
+  .progress-wrap {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 11px 13px; margin-bottom: 13px;
+  }
+  .progress-bar-bg { height: 8px; background: #E2E8F0; border-radius: 99px; overflow: hidden; margin-top: 6px; }
+  .progress-bar-fg { height: 100%; background: var(--teal); width: 0%; transition: width 0.25s; }
+
+  /* Inputs & Chips */
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .input, select {
+    flex: 1; min-width: 160px; padding: 9px 11px; font-size: 14px;
+    border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); color: var(--ink);
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--card); color: var(--ink);
+    padding: 6px 11px; border-radius: 99px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .chip.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+  .pill {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 99px; border: 1px solid var(--border); background: #F1F5F9; color: var(--ink);
+  }
+  .pill.teal { background: var(--teal-bg); color: var(--teal); border-color: #99F6E4; }
+  .pill.amber { background: var(--amber-bg); color: var(--amber); border-color: #FDE68A; }
+  .pill.red { background: var(--red-bg); color: var(--red); border-color: #FECACA; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .p-title { font-family: Georgia, serif; font-size: 16px; font-weight: 700; margin: 4px 0; }
+  .p-meta { font-size: 12.5px; color: var(--muted); }
+  .sec-title { font-family: Georgia, serif; font-size: 18px; font-weight: 700; margin: 4px 0 10px; }
+  .mini-hdr { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 5px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--ink); background: var(--ink); color: #FFF;
+    padding: 9px 14px; border-radius: 8px; font-size: 13.5px; font-weight: 600; cursor: pointer; text-decoration: none;
+  }
+  .btn.outline { background: var(--card); color: var(--ink); border-color: var(--border-strong); }
+  .btn.teal { background: var(--teal); border-color: var(--teal); color: #FFF; }
+
+  /* Modal / Slide-Up Detail Sheet */
+  .sheet-backdrop {
+    display: none; position: fixed; inset: 0; z-index: 60;
+    background: rgba(15,23,42,0.52); align-items: flex-end; justify-content: center;
+  }
+  .sheet-backdrop.open { display: flex; }
+  .sheet {
+    width: 100%; max-width: 820px; max-height: 90vh; overflow-y: auto;
+    background: var(--bg); border: 1px solid var(--border-strong);
+    border-radius: 16px 16px 0 0; padding: 16px 16px 32px;
+  }
+  .sheet-top {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--border); margin-bottom: 12px;
+  }
+  .close-btn {
+    border: 1px solid var(--border-strong); background: var(--card); color: var(--ink);
+    border-radius: 8px; padding: 6px 11px; font-size: 13px; font-weight: 700; cursor: pointer;
+  }
+  .mastery-bar { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
+  .m-btn {
+    flex: 1; min-width: 44px; padding: 7px 4px; font-size: 12px; font-weight: 700;
+    border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; text-align: center;
+  }
+  .m-btn.active { background: var(--teal); color: #FFF; border-color: var(--teal); }
+
+  /* Bottom Mobile Tab Bar */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+    background: rgba(255,255,255,0.97); backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+    display: flex; justify-content: space-around;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+  .b-tab {
+    flex: 1; border: none; background: transparent; color: var(--muted);
+    font-size: 11px; font-weight: 600; padding: 5px 2px; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+  }
+  .b-tab.active { color: var(--ink); font-weight: 700; }
+  .b-ico { font-size: 16px; line-height: 1; }
+
+  /* Timer */
+  .timer-box {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 32px; font-weight: 700; color: var(--ink); text-align: center;
+    padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: #F8FAFC; margin: 10px 0;
+  }
+  .toast {
+    position: fixed; bottom: 86px; left: 50%; transform: translateX(-50%);
+    background: var(--ink); color: #FFF; padding: 9px 16px; border-radius: 99px;
+    font-size: 13px; font-weight: 600; z-index: 90; display: none;
+  }
+  @media (min-width: 760px) {
+    body { padding-bottom: 24px; }
+    .bottom-nav { display: none; }
+    .desktop-nav { display: flex; }
+    .kpi-row { grid-template-columns: repeat(4, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .sheet { border-radius: 14px; margin: auto; max-height: 86vh; }
+    .sheet-backdrop { align-items: center; padding: 18px; }
+  }
+
+html, body { overflow-x: hidden; max-width: 100%; }
+.suite-bar { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(253,252,249,0.92) !important; }
+.suite-btn { display: inline-flex !important; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: transform .1s ease, background .15s ease; }
+.suite-btn:active, .btn:active, .chip:active, .card:active { transform: scale(0.985); }
+.bnav, .bottom-nav { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,0.94) !important; }
+.tbl-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+</style>
+</head>
+<body>
+<div class="suite-bar" style="position:sticky;top:0;z-index:50;border-bottom:1px solid #e2ded5;padding:6px 10px;display:flex;gap:6px;background:rgba(253,252,249,0.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
+  <a class="suite-btn" href="/arena/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;padding:7px 4px;border:1px solid #141414;border-radius:6px;background:#fef9ec;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Arena OS</a>
+  <a class="suite-btn" href="/" style="flex:1;text-align:center;text-decoration:none;font-size:11px;font-weight:600;padding:7px 4px;border:1px solid #e2ded5;border-radius:6px;background:#f6f4ee;color:#141414;">Psych (206)</a>
+  <a class="suite-btn active" href="/playbook/" style="flex:1;text-align:center;text-decoration:none;font-size:11px;font-weight:600;padding:7px 4px;border:1px solid #141414;border-radius:6px;background:#141414;color:#ffffff;">Essay (12)</a>
+  <a class="suite-btn" href="/ethics/" style="flex:1;text-align:center;text-decoration:none;font-size:11px;font-weight:600;padding:7px 4px;border:1px solid #e2ded5;border-radius:6px;background:#f6f4ee;color:#141414;">GS4 (42)</a>
+</div>
+
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div>
+      <div class="brand">UPSC Essay Playbook</div>
+      <div class="brand-sub">12 Pillars · 121 Real PYQs · 21 Toppers · Zero-Leakage Quant</div>
+    </div>
+    <nav class="desktop-nav">
+      <button class="nav-btn active" onclick="switchTab('playbooks', this)">12 Playbooks</button>
+      <button class="nav-btn" onclick="switchTab('pyqs', this)">All 121 PYQs</button>
+      <button class="nav-btn" onclick="switchTab('syntax', this)">Syntax &amp; Split</button>
+      <button class="nav-btn" onclick="switchTab('sim', this)">Exam Hall Sim</button>
+      <button class="nav-btn" onclick="switchTab('toppers', this)">Toppers &amp; Drive</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- TAB 1: 12 PLAYBOOKS -->
+  <section id="tab-playbooks" class="tab-panel active">
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-v">12 Pillars</div><div class="kpi-l">250/250 in 9/9 blind years (3.56 choices/sec)</div></div>
+      <div class="kpi"><div class="kpi-v">93.8%</div><div class="kpi-l">Modern prompts unlocked by Psychology Opt.</div></div>
+      <div class="kpi"><div class="kpi-v" id="kpi-mastered">0 / 12</div><div class="kpi-l">Pillars at Level 4–5 (Battle-Ready)</div></div>
+      <div class="kpi"><div class="kpi-v">121 PYQs</div><div class="kpi-l">Every 2010–2026 prompt mapped inside</div></div>
+    </div>
+
+    <div class="progress-wrap">
+      <div style="display:flex; justify-content:space-between; font-size:12.5px; font-weight:700;">
+        <span>Overall Essay Readiness (0–5 Earned Mastery Scale)</span>
+        <span id="prog-pct">0%</span>
+      </div>
+      <div class="progress-bar-bg"><div class="progress-bar-fg" id="prog-bar"></div></div>
+    </div>
+
+    <div class="controls">
+      <input id="pb-search" class="input" placeholder="Search pillars, Psychology theories, hooks, or cases..." oninput="renderPlaybooks()">
+    </div>
+    <div class="chip-row" id="pb-chips">
+      <button class="chip active" onclick="setPbFilter('ALL', this)">All 12 Pillars</button>
+      <button class="chip" onclick="setPbFilter('CORE', this)">Core 10</button>
+      <button class="chip" onclick="setPbFilter('BUFFER', this)">Safe Buffers (#11–12)</button>
+      <button class="chip" onclick="setPbFilter('LOW', this)">Needs Work (Lvl 0–2)</button>
+    </div>
+    <div id="pb-grid" class="grid-2"></div>
+  </section>
+
+  <!-- TAB 2: ALL 121 PYQS -->
+  <section id="tab-pyqs" class="tab-panel">
+    <div class="sec-title">All 121 Verbatim UPSC CSE Essay Prompts (2010–2026)</div>
+    <div class="controls">
+      <input id="pyq-search" class="input" placeholder="Search any exact word, quote, or theme..." oninput="renderPyqs()">
+      <select id="pyq-year" onchange="renderPyqs()"><option value="ALL">All Years (2010–2026)</option></select>
+      <select id="pyq-syn" onchange="renderPyqs()">
+        <option value="ALL">All Sentence Styles</option>
+        <option value="PARADOX_CHIASMUS">Paradox / Twist</option>
+        <option value="METAPHOR_ALLEGORY">Metaphor / Allegory</option>
+        <option value="BINARY_ANTITHESIS">Binary Contrast</option>
+        <option value="MAXIM_APHORISM">Universal Maxim</option>
+        <option value="DIRECT_POLICY_PROPOSITION">Direct Policy / GS</option>
+      </select>
+    </div>
+    <div id="pyq-count" class="p-meta" style="margin-bottom:8px;"></div>
+    <div id="pyq-list"></div>
+  </section>
+
+  <!-- TAB 3: SYNTAX & DUAL-SPLIT LAB -->
+  <section id="tab-syntax" class="tab-panel">
+    <div class="sec-title">4 Sentence-Style Unpacking Engines (97.9% of Modern Prompts)</div>
+    <p class="p-meta" style="margin-bottom:12px;">UPSC never repeats exact wording (0/72), yet 47 of 48 recent prompts use one of these four patterns. Spot the pattern in 30 seconds and run its 5 steps.</p>
+    <div id="syntax-list"></div>
+
+    <div class="card" style="margin-top:14px;">
+      <div class="mini-hdr">Dual-Architecture Pairing Planner (Anti-Monotony Rule)</div>
+      <p style="font-size:13px; margin:0 0 10px;">Because the same examiner reads both essays back-to-back, pick your Essay 1 setup below to get a clean, non-repetitive Essay 2 pairing:</p>
+      <div class="controls">
+        <select id="dual-hook" onchange="updateDualSplit()">
+          <option value="story">Essay 1 Hook: Fictional / Real Human Story</option>
+          <option value="contrast">Essay 1 Hook: Historical Contrasting Dyad</option>
+          <option value="science">Essay 1 Hook: Counter-Intuitive Science / Fact</option>
+        </select>
+        <select id="dual-body" onchange="updateDualSplit()">
+          <option value="concentric">Essay 1 Flow: Individual → Society → World</option>
+          <option value="thematic">Essay 1 Flow: Thematic / Temporal Spine</option>
+          <option value="qa">Essay 1 Flow: Question-Answer Deconstruction</option>
+        </select>
+      </div>
+      <div id="dual-out" class="card" style="background:var(--teal-bg); border-color:#99F6E4; margin-bottom:0;"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: EXAM HALL SIMULATOR -->
+  <section id="tab-sim" class="tab-panel">
+    <div class="card" style="margin-bottom:14px;border:1px solid #141414;background:#ffffff;border-radius:10px;padding:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+        <div style="font-weight:700;font-size:15px;">45-Second Socratic &amp; Anti-Thesis Sprint (12 Pillars)</div>
+        <span id="eqClock" style="font-family:monospace;font-size:16px;font-weight:700;padding:3px 9px;border:1px solid #e2ded5;border-radius:6px;background:#f6f4ee;">00:45</span>
+      </div>
+      <div id="eqPrompt" style="font-size:13px;line-height:1.45;margin-bottom:8px;padding:9px 11px;border:1px solid #e2ded5;border-radius:8px;background:#fdfcf9;"></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+        <button style="background:#141414;color:#fff;border:1px solid #141414;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;" onclick="eqStartTimer()">Start 45s</button>
+        <button style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;" onclick="eqToggleDevil()">Anti-Thesis / Devil's Advocate</button>
+        <button style="background:#ecfdf5;color:#166534;border:1px solid #a7f3d0;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;" onclick="eqToggleAns()">Show Core Tension &amp; Hooks</button>
+        <button style="background:#fff;color:#141414;border:1px solid #e2ded5;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;" onclick="eqNext()">Next Pillar →</button>
+      </div>
+      <div id="eqDevilBox" style="display:none;font-size:12.5px;padding:9px 11px;border:1px solid #fde68a;border-radius:8px;background:#fffbeb;color:#92400e;margin-bottom:6px;"></div>
+      <div id="eqAnsBox" style="display:none;font-size:12.5px;padding:9px 11px;border:1px solid #a7f3d0;border-radius:8px;background:#ecfdf5;color:#166534;"></div>
+    </div>
+    <div class="sec-title">Real UPSC Essay Hall Simulator (1-of-4 + 90/90 Clock)</div>
+    <div class="controls">
+      <select id="sim-year" onchange="renderSim()"></select>
+    </div>
+    <div id="sim-paper" class="grid-2" style="margin-bottom:14px;"></div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="mini-hdr">5-Minute Prompt Selection Scorecard (Lock if ≥ 80/100)</div>
+        <div id="scorecard-checks" style="font-size:13px;"></div>
+        <div id="scorecard-total" style="margin-top:10px; font-weight:700; font-size:15px; color:var(--teal);"></div>
+      </div>
+      <div class="card">
+        <div class="mini-hdr">90-Minute Single-Essay Clock (20m Plan + 70m Write)</div>
+        <div class="timer-box" id="timer-display">20:00</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
+          <button class="btn" onclick="startTimer()">Start</button>
+          <button class="btn outline" onclick="pauseTimer()">Pause</button>
+          <button class="btn outline" onclick="setTimerMode(20)">20m Blueprint</button>
+          <button class="btn outline" onclick="setTimerMode(70)">70m Writing</button>
+        </div>
+        <p class="p-meta" style="margin-top:10px; text-align:center;">Minute-6 Bailout Rule: If you can't jot 10 points by minute 6, switch prompts immediately.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: TOPPERS & DRIVE -->
+  <section id="tab-toppers" class="tab-panel">
+    <div class="card" style="margin-bottom:14px;border:1px solid #141414;border-radius:10px;padding:14px;background:#ffffff;">
+      <div style="font-weight:700;font-size:15.5px;margin-bottom:6px;">Essay Game Theory &amp; v7 Quant Forensics (2010–2026)</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:10px;">
+        <div style="border:1px solid #e2ded5;border-radius:8px;padding:8px;background:#fdfcf9;"><div style="font-size:19px;font-weight:700;">100%</div><div style="font-size:10.5px;color:#57534e;">12-Pillar Monte Carlo Cover</div></div>
+        <div style="border:1px solid #e2ded5;border-radius:8px;padding:8px;background:#fdfcf9;"><div style="font-size:19px;font-weight:700;">121 PYQs</div><div style="font-size:10.5px;color:#57534e;">2010–2026 Verbatim Corpus</div></div>
+        <div style="border:1px solid #e2ded5;border-radius:8px;padding:8px;background:#fdfcf9;"><div style="font-size:19px;font-weight:700;">70 / 30</div><div style="font-size:10.5px;color:#57534e;">Sec A / Sec B Energy Split</div></div>
+        <div style="border:1px solid #e2ded5;border-radius:8px;padding:8px;background:#fdfcf9;"><div style="font-size:19px;font-weight:700;">20m + 70m</div><div style="font-size:10.5px;color:#57534e;">Brainstorm + Execution</div></div>
+      </div>
+      <p style="font-size:12.5px;line-height:1.5;margin-bottom:6px;"><strong>1. Regime Shift (2018–2026):</strong> Section A is now 100% philosophical/reflective. Preparing 10 Core Pillars + 2 Safe Buffers (#11–#12) guarantees at least 2 high-confidence choices in both sections across 10,000 Monte Carlo draws.</p>
+      <p style="font-size:12.5px;line-height:1.5;margin-bottom:8px;"><strong>2. 1-of-4 Selection Nash Rule:</strong> Never pick a prompt just because it looks "philosophical and deep." Pick the prompt where you already hold <strong>3 concrete Indian anecdotes + 1 sharp Anti-Thesis + 1 Psychology/Ethics bridge</strong>.</p>
+      <button style="background:#141414;color:#fff;border:1px solid #141414;padding:6px 11px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;" onclick="openEssayPdfPreview('1I42_mrcbk4wsAL_0r3HHoYk9xIanNgiM','05 · 12-Pillar Master Playbook Book (16p)')">Preview 16-Page Playbook PDF In-App</button>
+    </div>
+    <div id="essayPdfModal" style="display:none;position:fixed;inset:0;z-index:99;background:rgba(20,20,20,0.5);align-items:center;justify-content:center;padding:12px;" onclick="if(event.target===this)this.style.display='none'">
+      <div style="background:#fdfcf9;width:100%;max-width:880px;height:86vh;border-radius:12px;border:1px solid #141414;display:flex;flex-direction:column;overflow:hidden;">
+        <div style="padding:10px 14px;border-bottom:1px solid #e2ded5;display:flex;justify-content:space-between;align-items:center;background:#fff;">
+          <strong id="ePdfTitle" style="font-size:14px;">Playbook PDF</strong>
+          <button style="padding:4px 9px;border:1px solid #e2ded5;border-radius:6px;background:#fff;cursor:pointer;" onclick="document.getElementById('essayPdfModal').style.display='none';document.getElementById('ePdfFrame').src='';">Close <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+        </div>
+        <iframe id="ePdfFrame" style="width:100%;flex:1;border:none;" src=""></iframe>
+      </div>
+    </div>
+    <div class="sec-title">Google Drive Essay Kit &amp; Progress Backup</div>
+    <div class="card">
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <a class="btn teal" target="_blank" href="https://drive.google.com/drive/folders/1X-0eopJ8Mx5_JRI7mTscCwiVHXVmAOk_">Open Drive Folder</a>
+        <a class="btn outline" target="_blank" href="https://drive.google.com/file/d/10qgRbpy8mNgqc1rQfchfoig6q9m1g5Kr/view?usp=drivesdk">v7 Quant Audit PDF</a>
+        <a class="btn outline" target="_blank" href="https://drive.google.com/file/d/1LONT4BpvcYreK6P3qlwyXgGXhSTVXNvY/view?usp=drivesdk">v7 Master Excel (7 Tabs)</a>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button class="btn outline" onclick="exportBackup()">Download Progress Backup (.json)</button>
+        <button class="btn outline" onclick="document.getElementById('import-file').click()">Restore Backup (.json)</button>
+        <input type="file" id="import-file" accept=".json" style="display:none" onchange="importBackup(event)">
+      </div>
+    </div>
+
+    <div class="sec-title" style="margin-top:14px;">Verified Topper Alpha Vault (17 Key Profiles, 100–175/250)</div>
+    <div class="controls">
+      <input id="top-search" class="input" placeholder="Search topper name, PESTEL, Hindi check, Layman test..." oninput="renderToppers()">
+    </div>
+    <div id="topper-list" class="grid-2"></div>
+  </section>
+</main>
+
+<!-- SLIDE-UP PILLAR DETAIL SHEET -->
+<div class="sheet-backdrop" id="sheet-backdrop" onclick="if(event.target===this) closeSheet()">
+  <div class="sheet" id="sheet-content"></div>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav">
+  <button class="b-tab active" onclick="switchTab('playbooks', this)"><span class="b-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>Playbooks</span></button>
+  <button class="b-tab" onclick="switchTab('pyqs', this)"><span class="b-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>121 PYQs</span></button>
+  <button class="b-tab" onclick="switchTab('syntax', this)"><span class="b-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><span>Syntax</span></button>
+  <button class="b-tab" onclick="switchTab('sim', this)"><span class="b-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></span><span>Exam Sim</span></button>
+  <button class="b-tab" onclick="switchTab('toppers', this)"><span class="b-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span><span>Toppers</span></button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = {"playbooks": [{"rank": 1, "id": "self_mastery_inner_peace", "title": "Self-Mastery, Contentment & Inner Peace", "tier": "CORE (Top 10)", "dominant_syntax": "Metaphor / Maxim / Paradox", "core_tension": "Inner sufficiency & emotional regulation vs. endless external craving, status anxiety, and hedonic treadmill.", "paired_hooks": [{"icon": "Emperor Ashoka / Diogenes & Alexander", "intro": "Contrast Alexander the Great—conqueror of the known world weeping because no worlds remained to conquer—with Diogenes of Sinope asking him merely to step out of his sunlight. One possessed empires yet felt impoverished; the other owned a wooden bowl yet lacked nothing.", "closing_quote": "Close by echoing Diogenes' sunlight: 'True wealth is not the accumulation of what is scarce, but the quiet mastery of what is enough.'"}, {"icon": "Viktor Frankl (Man's Search for Meaning)", "intro": "Inside Auschwitz, stripped of possessions, title, and family, psychiatrist Viktor Frankl noticed that survival often hinged not on physical strength alone, but on the tiny internal space between what happens to a person and how they choose to respond.", "closing_quote": "Return to Frankl's space of inner freedom: 'Between stimulus and response lies a space—and in that space rests our dignity, our growth, and our peace.'"}], "psych_bridges": ["Hedonic Adaptation (Brickman & Campbell): Explain in lay prose how humans rapidly get used to luxury—a new promotion or car gives a brief dopamine spike, then resets our baseline to dissatisfaction, turning luxury into 'artificial poverty'.", "Seligman's PERMA & Gratitude Rewiring: Show how practicing gratitude shifts the brain away from evolutionary threat-scanning toward positive emotion, deeper relationships, and measurable resilience against burnout.", "Indian Psychology (Triguna & Sthitaprajna): Translate the Gita's 'steady wisdom' not as passive detachment from duty, but as emotional steadiness amid success and failure—vital for ethical civil service."], "india_global_cases": ["Contrasting Dyad — Bhutan's Gross National Happiness (GNH) vs. South Korea/Japan's high-GDP loneliness & burnout crisis.", "India's Mission LiFE (Lifestyle for Environment): Translating personal contentment ('mindful consumption') into global climate sustainability.", "Post-pandemic mental health & consumer debt surge among urban youth chasing social-media status symbols."], "antithesis": "The Dark Shadow of Passive Contentment (35% Counter-View): Contentment must never be weaponized to tell the marginalized to accept poverty, caste indignity, or lack of opportunity. Healthy aspiration for dignity, education, and public goods is not greed—complacency disguised as 'inner peace' halts social reform and scientific progress.", "synthesis_close": "Synthesize 'Mindful Aspiration': pair fierce external effort for justice and excellence with internal freedom from status-obsession—echoing Diogenes' sunlight or Frankl's inner space."}, {"rank": 2, "id": "ethics_duty_moral_courage", "title": "Ethics, Duty & Moral Courage", "tier": "CORE (Top 10)", "dominant_syntax": "Binary Antithesis / Maxim", "core_tension": "Principled action under uncertainty vs. moral procrastination, blind conformity, and silent complicity.", "paired_hooks": [{"icon": "Stanislav Petrov (1983 Nuclear False Alarm)", "intro": "On September 26, 1983, Soviet duty officer Stanislav Petrov saw five incoming US missiles flash on his radar. Protocol demanded immediate retaliation; shelving the decision meant catastrophe, while blindly obeying meant nuclear war. Trusting reason over panic, he called it a false alarm—saving millions.", "closing_quote": "Loop back to Petrov's console: 'History rarely remembers the comfortable silence of those who waited; it turns on the quiet courage of those who chose right when hesitation was easier.'"}, {"icon": "Savitribai Phule (1848 Pune)", "intro": "When Savitribai Phule walked to India's first girls' school in 1848 carrying an extra saree because orthodox crowds threw mud at her, customary morality told her to stay silent. She refused to shelve the hard decision of dignity for another generation.", "closing_quote": "Return to Savitribai's extra saree: 'Every constitutional right we inherit today was once a hard decision someone refused to postpone.'"}], "psych_bridges": ["Kohlberg's Moral Development (Lay Prose): Explain the leap from 'customary morality' (obeying rules just to fit in or avoid punishment) to 'principled conscience' (upholding universal human dignity even when society disagrees)—exactly how Psychology topper Nivedita Balaraddiyavar scored 148/250.", "Asch Conformity & Milgram Obedience: Show why ordinary, decent bureaucrats and citizens shelve hard ethical calls—social pressure and deference to hierarchy numb personal responsibility.", "Status-Quo Bias & Omission Bias: People irrationally fear the blame of a wrong action more than the silent devastation of doing nothing—explaining why 'shelving hard decisions' feels safe but is ethically fatal."], "india_global_cases": ["Supreme Court Constitutional Morality Rulings (Navtej Singh Johar / Sec 377, Sabarimala, Triple Talaq): Replacing inherited customary bias with constitutional ethics.", "Contrasting Dyad — 1991 Economic Reforms (taking a hard, politically risky decision to avert default) vs. decades of postponed climate/urban air-quality action.", "Whistleblowers & Civil Service Integrity: Satyendra Dubey and upright district magistrates resisting local capture."], "antithesis": "When 'Acting Fast' Turns Reckless (35% Counter-View): Moral courage is not impulsive dogmatism. Acting hastily without evidence, empathy, or institutional deliberation—whether in rushed legislation, vigilante justice, or foreign military interventions—can inflict irreversible harm. Sometimes strategic patience and due process are the highest ethical duty.", "synthesis_close": "Synthesize 'Deliberate Moral Courage': pair evidence-based humility with timely, accountable action anchored in Article 51A and Gandhi's Talisman."}, {"rank": 3, "id": "creativity_vision_ideas", "title": "Creativity, Vision & Transformative Ideas", "tier": "CORE (Top 10)", "dominant_syntax": "Metaphor / Paradox / Binary Antithesis", "core_tension": "Imaginative vision & simple foundational ideas vs. bureaucratic rigidity, blind logic, and over-engineering.", "paired_hooks": [{"icon": "Vikram Sarabhai & Bicycle Rocket Parts (Thumba, 1963)", "intro": "In 1963, Indian scientists transported a Nike-Apache rocket nose cone on a bicycle to a fishing-village church in Thumba. Pure cold logic said a poor, newly independent nation had no business in space; vision saw satellites connecting remote classrooms and forecasting cyclones.", "closing_quote": "Echo Thumba's bicycle beside Chandrayaan-3: 'Logic calculates what already exists; imagination builds the bridge to what ought to exist.'"}, {"icon": "Zero (Aryabhata) & The Simple Idea of UPI", "intro": "The most world-altering breakthroughs rarely arrive as ornate machinery—they begin as radical simplifications: India's ancient concept of 'zero' unlocked modern mathematics, and a single open payment rail (UPI) brought hundreds of millions into formal finance.", "closing_quote": "Close on simplicity's power: 'Complexity impresses the specialist, but simplicity transforms a civilization.'"}], "psych_bridges": ["Guilford's Divergent vs. Convergent Thinking: Explain in everyday terms that logic (convergent thinking) narrows down to one safe answer, while creativity (divergent thinking) sees 'the magical in the mundane'—both must work together.", "Kahneman's Intuition + Deliberate Reasoning: Visionary decisions happen where trained intuition (pattern recognition built from deep experience) is stress-tested by slow, disciplined logic.", "Functional Fixedness: Why organizations miss obvious breakthroughs—our brains lock objects and institutions into 'the way it's always been done' until someone reframes the problem."], "india_global_cases": ["India's Digital Public Infrastructure (UPI, Aadhaar, ONDC): Turning a simple interoperable protocol into global financial inclusion.", "Contrasting Dyad — Kodak (clung to logical short-term film margins and collapsed) vs. ISRO (frugal innovation turning tight budgets into Mars & Moon milestones).", "Literature & Social Imagination: Premchand, Tagore, and constitutional framers imagining a democratic republic out of colonial fragmentation."], "antithesis": "Unchecked Imagination Without Guardrails (35% Counter-View): Vision divorced from empirical reality and ethical logic breeds utopian disasters—from reckless financial engineering (2008 crash) and untested geoengineering to seductive ideological 'simple ideas' that oversimplify plural societies into dangerous populism.", "synthesis_close": "Synthesize 'Disciplined Imagination': let intuition and empathy spark the vision, and let logic and constitutional ethics steer it safely to shore."}, {"rank": 4, "id": "inquiry_doubt_education", "title": "Inquiry, Doubt & True Education", "tier": "CORE (Top 10)", "dominant_syntax": "Paradox / Binary Antithesis / Maxim", "core_tension": "Skeptical questioning, dialectical debate & lifelong learning vs. rote certainty, echo chambers, and ideological dogma.", "paired_hooks": [{"icon": "Galileo & Indian Shastrartha Tradition", "intro": "Long before modern peer review, ancient Indian universities like Nalanda institutionalized 'Shastrartha'—structured debate where even the greatest scholar had to defend every claim before an opposing team. Truth did not fear questions; it needed them to breathe.", "closing_quote": "Return to Nalanda's debate halls: 'An education that hands out final answers produces clerks; an education that sharpens questions produces citizens.'"}, {"icon": "Ignaz Semmelweis & Handwashing", "intro": "In 1847 Vienna, physician Ignaz Semmelweis doubted the medical consensus of his age and proved that simple handwashing slashed maternal deaths—yet his colleagues ridiculed him because certainty felt more comfortable than doubt.", "closing_quote": "Echo Semmelweis's clinical doubt: 'Progress begins the exact moment someone politely refuses to accept that the current answer is good enough.'"}], "psych_bridges": ["Piaget's Accommodation (Lay Prose): Real learning only happens when a new, uncomfortable fact forces us to reshape our mental map—mere memorization ('assimilation') leaves our old biases untouched.", "Dweck's Growth Mindset & Intellectual Humility: Treating being wrong as data rather than a threat to ego turns every opposing argument into an intellectual gym.", "Confirmation Bias & Groupthink (Janis): Without an 'opposite team' (devil's advocate), even brilliant rooms fall into catastrophic blind spots—from corporate failures to policy blunders."], "india_global_cases": ["NEP 2020's shift from rote board-exam recall toward multidisciplinary, inquiry-driven pedagogy and foundational literacy (NIPUN Bharat).", "Contrasting Dyad — Parliamentary Standing Committees & Dissenting Supreme Court Judgments (Justice H.R. Khanna in ADM Jabalpur) vs. algorithmic social-media echo chambers.", "Karl Popper's Falsifiability & Modern Science: Why Einstein's relativity replaced Newton only because science welcomes its own refutation."], "antithesis": "When Doubt Becomes Paralysis or Cynicism (35% Counter-View): Healthy scientific doubt is worlds apart from manufactured skepticism—climate denialism, vaccine misinformation, and 'post-truth' cynicism weaponize doubt to stall urgent public action. Education must teach *how* to evaluate evidence, not how to doubt everything endlessly.", "synthesis_close": "Synthesize 'Constructive Inquiry': cultivate Article 51A(h)'s scientific temper—holding convictions firmly enough to act, yet lightly enough to revise when better evidence arrives."}, {"rank": 5, "id": "truth_reality_perspective", "title": "Truth, Reality & Perspective", "tier": "CORE (Top 10)", "dominant_syntax": "Paradox / Maxim", "core_tension": "Objective universal truth vs. subjective perception, framing biases, polarization, and 'post-truth' narratives.", "paired_hooks": [{"icon": "The Jain Parable of Anekantavada (Blind Men & Elephant)", "intro": "Six blind travellers touching an elephant each swore they held the whole truth—a rope, a wall, a spear, a tree. None was lying, yet every one was wrong about the whole. Modern polarized discourse often mistakes a single angle for the entire horizon.", "closing_quote": "Return to Anekantavada: 'Truth itself wears no partisan colour; it is only our narrow lenses that dye it before we look.'"}, {"icon": "Rashomon / Deepfakes in the Information Age", "intro": "In Akira Kurosawa's classic film 'Rashomon', four eyewitnesses recount the exact same forest crime in four incompatible ways—each bending memory to protect ego. Today, generative deepfakes and partisan feeds scale that human frailty to billions.", "closing_quote": "Close on clarity beyond noise: 'In an era of synthetic realities, seeking uncoloured truth is no longer just a philosophical virtue—it is democratic self-defense.'"}], "psych_bridges": ["Top-Down Perception & Schema Filtering: Our brains don't record reality like a camera; our expectations, culture, and emotions actively edit what we see before we even notice.", "Festinger's Cognitive Dissonance: When hard facts clash with our identity or political tribe, it hurts psychologically—so people often distort the truth to save face rather than change their mind.", "Framing Effect (Tversky & Kahneman): Presenting the exact same statistic as '90% survival' vs. '10% mortality' flips human choices—proving how language colors perceived truth."], "india_global_cases": ["Satyameva Jayate (Mundaka Upanishad) & Independent Fact-Checking / Statistical Integrity (NSO, CAG audits, RTI transparency).", "Contrasting Dyad — Open-source peer-reviewed epidemiology during COVID-19 vs. WhatsApp health misinformation & electoral deepfakes.", "Justice & Blindfolded Lady Justice (evolving in India's Supreme Court to open-eyed, Constitution-holding Justice—seeing context without bias)."], "antithesis": "The Danger of Extreme Relativism (35% Counter-View): Respecting multiple perspectives must never slide into 'everyone has their own facts.' Gravity, carbon emissions, human rights violations, and audited inflation are objective realities—treating lies and evidence as 'two equal perspectives' destroys public trust and justice.", "synthesis_close": "Synthesize 'Perspectival Humility + Evidentiary Rigor': listen to diverse lived experiences with empathy, while anchoring public decisions in verifiable, uncoloured facts."}, {"rank": 6, "id": "society_gender_justice", "title": "Society, Gender, Equality & Justice", "tier": "CORE (Top 10)", "dominant_syntax": "Binary Antithesis / Metaphor", "core_tension": "Structural conditioning & inherited hierarchies vs. agency, dignity, and inclusive human flourishing.", "paired_hooks": [{"icon": "Two Siblings in the Same Household (2023 Restriction vs. Demand)", "intro": "In countless Indian homes, a teenage daughter is handed a curfew ('don't go out after dark') while her brother is handed a silent burden ('don't cry, carry the family's income alone'). Both grow up inside invisible cages—one built of restrictions, the other of impossible demands.", "closing_quote": "Return to the two siblings: 'True equality is not lifting one gender by crushing another; it is unlocking both cages so every human can breathe fully.'"}, {"icon": "Amartya Sen's 'Missing Women' & Kudumbashree", "intro": "Decades ago, Amartya Sen quantified how silent social bias produced millions of 'missing women' across Asia. Yet in Kerala's Kudumbashree network and India's women-led SHGs, giving women agency didn't just uplift women—it transformed nutrition, schooling, and local governance.", "closing_quote": "Echo Sen's capability lens: 'Development that leaves half of humanity as passive beneficiaries instead of active authors is neither sustainable nor just.'"}], "psych_bridges": ["Self-Fulfilling Prophecy & Stereotype Threat (Steele): When society repeatedly tells girls they 'aren't built for STEM or leadership'—or boys that 'empathy is weakness'—both internalize the label and perform inside the box.", "Allport's Contact Hypothesis: Prejudice shrinks not through abstract lectures, but through equal-status cooperation toward shared goals—seen in co-ed classrooms, armed forces integration, and mixed panchayats.", "Tajfel's Social Identity Theory: Explains why caste, gender, and communal hierarchies persist—in-group favoritism gives fragile egos status at the expense of out-group dignity."], "india_global_cases": ["Nari Shakti Vandan Adhiniyam (Women's Reservation Act) & Women Scientists leading ISRO's Chandrayaan/Aditya-L1 missions.", "Contrasting Dyad — Rising female higher-education enrollment in India vs. stubbornly low urban Female Labour Force Participation (FLFPR) & unpaid care burden.", "Global Care Economy & Paternity Leave Policies (Nordic models normalizing shared caregiving to free men from rigid breadwinner demands too)."], "antithesis": "Tokenism vs. Substantive Empowerment (35% Counter-View): Legal quotas and corporate diversity slogans fail when structural barriers—safe transport, creches, property rights, and domestic power-sharing—remain untouched. Similarly, polarizing 'gender wars' alienate allies; lasting social justice requires bringing families and men into the conversation.", "synthesis_close": "Synthesize 'Constitutional Fraternity & Capability': move from charity-based welfare to dignity-based agency anchored in Articles 14, 15, and 21."}, {"rank": 7, "id": "tech_progress_humanity", "title": "Technology, Progress & Humanity", "tier": "CORE (Top 10)", "dominant_syntax": "Binary Antithesis / Direct Proposition", "core_tension": "Technological acceleration, AI & hyper-connectivity vs. human agency, mental health, ethics, and dignified livelihoods.", "paired_hooks": [{"icon": "The Printing Press vs. The Smartphone Scroll", "intro": "Gutenberg's printing press democratized knowledge and sparked the Renaissance—yet also fueled a century of pamphlet-driven wars. Five centuries later, the smartphone in a teenager's pocket carries the Library of Alexandria in one hand and an engine of comparison, FOMO, and loneliness in the other.", "closing_quote": "Loop back to the pocket screen: 'Technology is never our destiny; it is a mirror that magnifies whatever wisdom—or recklessness—we bring to it.'"}, {"icon": "J. Robert Oppenheimer & AI Alignment", "intro": "When humanity split the atom, scientific brilliance outpaced ethical governance by decades. Today, as generative AI reshapes jobs, classrooms, and truth itself, we face a quieter but deeper test: ensuring our tools remain servants of human flourishing, not architects of our distraction.", "closing_quote": "Close on human-centric tech: 'The measure of a digital civilization is not how fast its algorithms think, but how deeply its people still feel, connect, and flourish.'"}], "psych_bridges": ["Festinger's Social Comparison Theory & FOMO: Social media curates everyone else's highlight reel against our behind-the-scenes reality, triggering chronic inadequacy, anxiety, and loneliness among youth (directly tested in UPSC 2024!).", "Variable-Ratio Reinforcement (Skinner): Infinite-scroll feeds exploit the exact same intermittent reward loop as slot machines, hijacking adolescent attention spans and sleep.", "Cognitive Offloading: Relying blindly on AI for every thought risks atrophying human critical reasoning unless education redesigns around judgment and synthesis."], "india_global_cases": ["Contrasting Dyad — India's Digital Public Infrastructure (UPI, Tele-MANAS mental health helpline, Bhashini) vs. unregulated dark patterns, online gaming addiction, and deepfake scams.", "DPDP Act (Digital Personal Data Protection) & Global AI Safety Governance (EU AI Act, IndiaAI Mission).", "Telemedicine & Precision Agriculture: Technology closing the rural–urban divide when designed for inclusion."], "antithesis": "Neo-Luddism Is Not the Answer (35% Counter-View): Fear-driven bans on technology ignore how automation, vaccines, digital payments, and assistive tech liberate millions from drudgery and disability. The enemy is not innovation itself, but unaccountable business models that monetize human attention and widen inequality.", "synthesis_close": "Synthesize 'Human-in-the-Loop Progress': anchor tech policy in digital literacy, algorithmic accountability, and ethical guardrails so innovation serves human dignity."}, {"rank": 8, "id": "process_journey_patience", "title": "Process, Journey, Time & Patience", "tier": "CORE (Top 10)", "dominant_syntax": "Metaphor / Binary Antithesis", "core_tension": "Compounding time, mastery & intrinsic joy of the process vs. instant-gratification culture and destination obsession.", "paired_hooks": [{"icon": "The Bamboo Tree / Muddy Pond & Japanese Kaizen", "intro": "For four years after planting, a Chinese bamboo seed shows barely a sprout above the soil while building an intricate root system underground; in year five, it shoots up eighty feet in weeks. Yet our instant-delivery era wants the harvest on day two and abandons the roots.", "closing_quote": "Return to the bamboo roots: 'What looks like sudden brilliance to the crowd is almost always quiet patience compounding in the dark.'"}, {"icon": "Constitutional Nation-Building (1950–Present)", "intro": "In 1947, skeptics predicted India's democracy would fracture within a decade. They judged a newborn republic as a finished destination rather than a living journey—forgetting that institutions, like muddy water, clarify through patient, steady constitutional practice.", "closing_quote": "Close on the living journey: 'Destinations expire the moment we reach them; only a worthy process keeps a person—and a republic—alive.'"}], "psych_bridges": ["Self-Determination Theory (Deci & Ryan): People driven by intrinsic love of the craft (journey) outperform and outlast those chasing purely external trophies (destination), who suffer 'arrival fallacy' emptiness once they win.", "Mischel's Delay of Gratification: The capacity to tolerate short-term discomfort for long-term compounding separates sustainable personal, financial, and ecological health from impulsive self-sabotage.", "Flow State (Csikszentmihalyi) & Nishkama Karma: Full absorption in disciplined action without anxious fixation on outcomes produces both peak performance and inner calm."], "india_global_cases": ["Contrasting Dyad — 1991 Reforms & Green/White Revolutions (multi-decade institutional compounding) vs. short-term electoral freebies / quarterly corporate myopia.", "ISRO's 60-year patient trajectory from sounding rockets to Gaganyaan, and India's polio eradication campaign (decades of door-to-door persistence).", "Personal & Civil Service Craft: Why long-horizon administrative reforms (land digitization, primary health) outlast headline-chasing quick fixes."], "antithesis": "When 'Patience' Excuses Delay & Injustice (35% Counter-View): Telling a starving family or a litigant waiting 20 years for justice that 'muddy water clears if left alone' is cruel complacency. In emergencies—pandemics, judicial pendency, domestic violence, climate tipping points—time is an enemy, and decisive, outcome-driven urgency is mandatory.", "synthesis_close": "Synthesize 'Urgency in Action, Patience in Compounding': measure milestones ruthlessly while honoring the steady daily craft that builds lasting institutions."}, {"rank": 9, "id": "nature_ecology_harmony", "title": "Nature, Ecology & Civilizational Harmony", "tier": "CORE (Top 10)", "dominant_syntax": "Metaphor / Allegory", "core_tension": "Ecological interdependence & regenerative stewardship vs. extractive anthropocentrism and short-term GDP greed.", "paired_hooks": [{"icon": "Mesopotamia, Indus Decline & Joshimath/Wayanad", "intro": "The fertile valleys of Mesopotamia once birthed humanity's earliest cities—until relentless irrigation salinized the soil and turned granaries into dust. Four millennia later, Himalayan landslides and urban heat islands whisper the exact same warning: forests precede civilizations, and deserts follow hubris.", "closing_quote": "Echo the ancient valleys: 'We do not stand outside nature negotiating a treaty; we are a single thread inside its web.'"}, {"icon": "Bishnoi Community & Sacred Groves (Orans / Devarakadus)", "intro": "Long before carbon credits existed, India's indigenous communities protected sacred groves—treating rivers, forests, and wildlife not as 'natural resources' to be mined, but as living symbols of spirit and intergenerational trust.", "closing_quote": "Return to the sacred groves: 'When a civilization forgets that nature is its mother and treats it only as a warehouse, its prosperity turns to sand.'"}], "psych_bridges": ["Kaplan's Attention Restoration Theory & Biophilia (Wilson): Empirical psychology shows natural environments directly restore exhausted human attention, lower cortisol, and nurture awe—explaining why 'nature is the symbol of the spirit.'", "Tragedy of the Commons & Temporal Discounting: Humans struggle psychologically with slow, invisible threats like climate change because our brains evolved to react to immediate predators, not 30-year atmospheric curves.", "Behavioral Nudges (Thaler & Sunstein): Why India's Mission LiFE works better than guilt-tripping—changing default social norms makes sustainable choices effortless."], "india_global_cases": ["Contrasting Dyad — Costa Rica (doubled forest cover while growing GDP) & India's International Solar Alliance / Mangrove Initiative (MISHTI) vs. Aral Sea desiccation & urban lake encroachment (Bengaluru/Chennai floods).", "Supreme Court's 2024 recognition of the Right against Adverse Impacts of Climate Change under Articles 14 & 21.", "Circular Economy & Natural Farming (Zero-Budget / Regenerative models restoring soil carbon)."], "antithesis": "The False Choice Between Ecology and Poverty Eradication (35% Counter-View): Romantic environmentalism that ignores developing nations' right to electricity, clean cooking fuel, and roads is unjust—poverty itself is a severe polluter. The Global South cannot be asked to stay poor to offset the Global North's historical carbon debt (CBDR principle).", "synthesis_close": "Synthesize 'Regenerative Development': combine green technology, climate justice (CBDR), and frugal sufficiency so prosperity heals rather than hollows out the biosphere."}, {"rank": 10, "id": "power_conflict_strategy", "title": "Power, Conflict, Diplomacy & Strategy", "tier": "CORE (Top 10)", "dominant_syntax": "Paradox / Metaphor / Binary Antithesis", "core_tension": "Restrained power, institutional checks & win-win diplomacy vs. hubris, zero-sum warfare, and collateral suffering.", "paired_hooks": [{"icon": "African Proverb (Two Elephants) & Global South Supply Shocks", "intro": "When major powers clash over trade corridors or territory, the artillery rarely lands on boardrooms—it lands as soaring food, fuel, and fertilizer prices in Sub-Saharan Africa and South Asia. When two elephants fight, it is always the grass that gets trampled.", "closing_quote": "Return to the trampled grass: 'True statecraft is not measured by how loudly empires collide, but by how faithfully they protect the ordinary lives beneath their feet.'"}, {"icon": "Nelson Mandela vs. Robert Mugabe (Character Under Power)", "intro": "Both Nelson Mandela and Robert Mugabe endured brutal imprisonment with extraordinary dignity—proving adversity rarely breaks strong leaders. Yet once handed state power, Mandela chose constitutional restraint and reconciliation while Mugabe clung to absolute control. Adversity tests endurance; power exposes character.", "closing_quote": "Echo Mandela's restraint: 'The highest test of strength is knowing you can crush an opponent—and choosing institutions, diplomacy, and dignity instead.'"}], "psych_bridges": ["Zimbardo's Power & Empathy Erosion (Keltner): Psychological research shows unchecked power literally reduces perspective-taking and breeds illusion of invulnerability—making constitutional checks-and-balances a psychological necessity.", "Osgood's GRIT & Sherif's Robbers Cave Experiment: Intergroup hostility escalates through mutual fear, but breaks down when rivals pursue 'superordinate goals' (shared survival targets like climate, pandemics, or trade).", "Zero-Sum Bias: Humans instinctively treat competition as 'your gain is my loss', blinding leaders to Sun Tzu's supreme art—winning security through alliances and soft power without firing a shot."], "india_global_cases": ["India's 'Vasudhaiva Kutumbakam' & Strategic Autonomy (Voice of Global South Summit, Vaccine Maitri, balancing Quad and BRICS).", "Contrasting Dyad — Marshall Plan & European Union (turning historic enemies into partners) vs. Treaty of Versailles (humiliation breeding WWII).", "Kautilya's Sama–Dana–Bheda–Danda (placing force/Danda strictly as the last resort) & Constitutional Separation of Powers."], "antithesis": "When Pacifism Invites Aggression (35% Counter-View): 'Subduing without fighting' is not naive weakness. History—from appeasement in 1938 Munich to unchecked cross-border terrorism—shows that without credible deterrence, economic resilience, and sovereign readiness, diplomacy loses its backbone.", "synthesis_close": "Synthesize 'Credible Deterrence with Humane Diplomacy': pair institutional checks on domestic power with firm, dialogue-first strategic autonomy abroad."}, {"rank": 11, "id": "adversity_resilience_growth", "title": "Adversity, Failure & Post-Traumatic Growth", "tier": "BUFFER (#11 — Safe Choice Floor)", "dominant_syntax": "Metaphor / Maxim", "core_tension": "Transformative growth through hardship vs. romanticizing unnecessary suffering and systemic neglect.", "paired_hooks": [{"icon": "Kintsugi (Japanese Golden Joinery) & Chandrayaan-2 → 3", "intro": "In 2019, when Chandrayaan-2's Vikram lander lost contact two kilometres above the lunar surface, the nation wept. Four years later, every single sensor failure from that bitter night became the exact engineering blueprint that landed Chandrayaan-3 on the lunar South Pole. A thorn, tended with discipline, becomes a changed bud.", "closing_quote": "Return to Chandrayaan's telemetry: 'Failure is not the opposite of excellence; it is the raw material out of which excellence is forged.'"}, {"icon": "Dr. B.R. Ambedkar & Turning Exclusion into Constitutional Architecture", "intro": "Forced to sit outside his classroom as a child, B.R. Ambedkar absorbed the bitterest sting of social exclusion—yet instead of letting bitterness curdle into vengeance, he forged it into India's constitutional shield of equality and fraternity.", "closing_quote": "Echo Ambedkar's alchemy: 'Bitter experiences alone do not make us wise; it is the courage to turn personal scars into public empathy that transforms a life.'"}], "psych_bridges": ["Lazarus's Cognitive Appraisal Theory: Stress is not purely what happens to us, but how we appraise it—viewing a setback as a 'challenge' rather than a permanent 'threat' unlocks problem-focused coping.", "Seligman's Learned Helplessness vs. Post-Traumatic Growth (Tedeschi & Calhoun): Adversity can either paralyze agency or deepen meaning, empathy, and resilience—depending on social support and explanatory style.", "Stress Inoculation: Controlled exposure to difficulty builds psychological immunity, much like vaccines train the immune system."], "india_global_cases": ["1991 Balance of Payments Crisis → Liberalization & India's modern economic rise; 2004 Tsunami → NDMA & world-class Odisha cyclone evacuation (Phailin/Fani).", "Contrasting Dyad — Post-WWII Japan & Germany rebuilding into industrial powerhouses vs. nations trapped in grievance cycles.", "Para-athletes (Avani Lekhara, Sumit Antil) redefining disability from limitation to national triumph."], "antithesis": "Never Glorify Preventable Suffering (35% Counter-View): Saying 'bitter experiences teach the best lessons' must never excuse preventable tragedies—malnutrition, unsafe workplaces, farmer distress, or institutional failure. A welfare state's job is to *prevent* needless hardship, not congratulate citizens for surviving it.", "synthesis_close": "Synthesize 'Resilient Individuals + Compassionate Safety Nets': honor personal grit while building responsive institutions that learn from every crisis before it repeats."}, {"rank": 12, "id": "community_compassion_leadership", "title": "Community, Compassion & Servant Leadership", "tier": "BUFFER (#12 — Safe Choice Floor)", "dominant_syntax": "Paradox / Maxim", "core_tension": "Empathetic, decentralized servant leadership vs. command-and-control ego, alienation, and populist pandering.", "paired_hooks": [{"icon": "Mahatma Gandhi's 1915 Train Journey Across India", "intro": "When Mohandas Gandhi returned to India in 1915, Gokhale gave him one instruction: keep your mouth shut and travel third-class for a year. Before leading millions, Gandhi followed the followers—listening to Champaran indigo farmers and Ahmedabad mill workers until their pain shaped his politics.", "closing_quote": "Loop back to that third-class carriage: 'A leader who stops listening becomes a monument; a leader who keeps following the quietest voice builds a movement.'"}, {"icon": "Verghese Kurien & Amul's Farmer Cooperative", "intro": "Instead of building a top-down corporate dairy empire, Verghese Kurien placed ownership directly in the hands of Kaira's small dairy farmers—proving that the strongest institutions grow when leaders empower the grassroots to lead.", "closing_quote": "Return to Amul's cooperative model: 'Command creates compliance for a season; trust and shared ownership build prosperity for generations.'"}], "psych_bridges": ["Bass's Transformational vs. Transactional Leadership: Transactional bosses trade rewards and fear; transformational leaders elevate shared purpose, listening, and intrinsic motivation.", "J.B.P. Sinha's Nurturant-Task Leadership (Indian Psychology): Grounded in Indian workplace culture—combining genuine care and empathy (nurturance) with clear accountability (task) outperforms cold authoritarianism.", "Bystander Effect & Prosocial Empathy: Communities fracture into apathy when responsibility is diffused; servant leadership restores personal ownership and civic fraternity."], "india_global_cases": ["73rd & 74th Constitutional Amendments (Panchayati Raj & Gram Sabhas) + Aspirational Districts Programme (bottom-up data + local innovation).", "Contrasting Dyad — Kerala/Odisha community-led disaster & pandemic response (ASHA workers, Kudumbashree) vs. top-down bureaucratic schemes that fail last-mile adoption.", "Corporate & Civic Stewardship: Jamsetji Tata's township ethos and community-run water conservation (Rajendra Singh's johads in Alwar)."], "antithesis": "Servant Leadership vs. Weak Populism (35% Counter-View): 'Following the followers' does not mean chasing every angry trend or pandering to majoritarian prejudice. When the crowd demands short-term populism or scapegoating, a true leader must stand firmly *ahead* of public opinion—guided by the Constitution, not applause.", "synthesis_close": "Synthesize 'Listening with Empathy, Leading with Principle': pair deep grassroots humility with the moral spine to make unpopular right choices when history demands it."}], "syntaxes": [{"id": "PARADOX_CHIASMUS", "name": "1. Paradox / Chiasmus (Self-Inverting Twist)", "modern_share": "27.1% (13 / 48 prompts in 2021–2026)", "examples": ["A good leader is one who follows the followers. (2026)", "The supreme art of war is to subdue the enemy without fighting. (2025)", "There is no path to happiness; Happiness is the path. (2024)", "Not all who wander are lost. (2023)"], "trap": "Reading the twist literally or treating it as a riddle instead of diagnosing the hidden inversion of conventional wisdom.", "blueprint": ["Step 1 (Expose the Surface Contradiction): Open with a concrete story that shows why ordinary logic says the statement sounds impossible (e.g., leaders lead, not follow).", "Step 2 (Resolve the Inversion Upfront): State in plain English what the second half truly means (e.g., 'following the followers' = listening, institutional feedback, servant leadership).", "Step 3 (Cross-Domain Proof): Prove the paradox across 4–5 distinct arenas—Personal mind, History/Polity, Science/Tech, Economy/Governance, Global order.", "Step 4 (65/35 Antithesis): Show where the paradox breaks down if taken to an extreme (e.g., populist pandering disguised as 'following followers' destroys statesmanship).", "Step 5 (Synthesis & Throwback): Synthesize the middle path and loop directly back to your opening story."]}, {"id": "METAPHOR_ALLEGORY", "name": "2. Concrete Metaphor / Allegory (Physical Image → Abstract Truth)", "modern_share": "25.0% (12 / 48 prompts in 2021–2026)", "examples": ["When two elephants fight, it is the grass that gets trampled. (2026)", "A thorn is a changed bud. (2026)", "Muddy water is best cleared by leaving it alone. (2025)", "Forests precede civilizations and deserts follow them. (2024)"], "trap": "Staying stuck in the literal physical image (writing 8 pages about actual trees or elephants) instead of translating each symbol into human/societal reality.", "blueprint": ["Step 1 (Decode Every Symbol in Paragraph 2): Explicitly map each physical noun to its conceptual meaning (e.g., Elephants = superpowers/corporates/factional elites; Grass = ordinary citizens, Global South, ecosystems).", "Step 2 (Concentric Expansion): Move outward from Individual psychology → Family/Community → Nation-State → Global geopolitics → Environment.", "Step 3 (Concrete Real-World Pegs): Pair every abstract claim with 1 fresh India/global event (e.g., US–China tariff wars hurting developing supply chains; Aravalli mining).", "Step 4 (65/35 Antithesis): Test when the metaphor's opposite is true (e.g., sometimes muddy water DOES require active filtering—systemic injustice doesn't clear itself by waiting).", "Step 5 (Metaphor-Extension Close): Extend the prompt's own physical image in the final paragraph (turning the 'thorn' into a protective shield, or regrowing the 'forest' of regenerative governance)."]}, {"id": "BINARY_ANTITHESIS", "name": "3. Binary Antithesis (A vs. B / Not X, But Y)", "modern_share": "22.9% (11 / 48 prompts in 2021–2026)", "examples": ["Contentment is natural wealth; luxury is artificial poverty. (2025)", "It is best to see life as a journey, not as a destination. (2025)", "The cost of being wrong is less than the cost of doing nothing. (2024)", "Girls are weighed down by restrictions, boys with demands. (2023)"], "trap": "Writing 80% on Side A and ignoring Side B, or turning Side B into a cartoonish villain instead of showing why humans fall for it.", "blueprint": ["Step 1 (Dual-Hook Intro): Open with a crisp real-world contrast illustrating both halves simultaneously (e.g., Bhutan's GNH vs. burnout consumerism; Chandrayaan-2 crash enabling Chandrayaan-3).", "Step 2 (Define Both Poles Fairly): Explain the psychological/social appeal of the rejected pole AND the deeper value of the championed pole.", "Step 3 (Symmetric Proof): Dedicate balanced analytical blocks across individual, institutional, economic, and civilizational layers—always linking both halves of the prompt.", "Step 4 (65/35 Antithesis — The Boundary Condition): Ask 'When does the championed pole become dangerous?' (e.g., 'doing something' recklessly—unchecked nuclear or AI deployment—can cost far more than prudent restraint).", "Step 5 (Higher-Order Synthesis): Fuse A and B into a mature administrative principle (e.g., calibrated courage, sustainable sufficiency)."]}, {"id": "MAXIM_APHORISM", "name": "4. Universal Maxim / Aphorism (Crisp Value Proposition)", "modern_share": "22.9% (11 / 48 prompts in 2021–2026)", "examples": ["A grateful mind is very beautiful. (2026)", "Truth knows no color. (2025)", "Best lessons are learnt through bitter experiences. (2025)", "Shelving hard decisions is the least ethical course. (2026)"], "trap": "Drifting into preachy moralizing or vague sermonizing ('We should all be grateful') with zero analytical structure.", "blueprint": ["Step 1 (Concrete Human Scene, Not a Sermon): Open with a specific individual or historical turning point that demonstrates the maxim in action.", "Step 2 (Q&A Deconstruction Engine): Break the maxim into 4 sharp questions—What does it truly mean? Why does it hold psychologically & socially? Where does it manifest in governance/history? When does it fail or get weaponized?", "Step 3 (Psychology + Institutional Depth): Explain the *mechanism* (how gratitude rewires threat-bias; how moral procrastination compounds institutional rot) in crisp lay prose.", "Step 4 (65/35 Antithesis): Show the dark shadow or limit of the maxim (e.g., toxic gratitude used to silence legitimate demands for rights and justice).", "Step 5 (Constitutional & Personal Vision): Anchor the closing in constitutional values (dignity, fraternity, scientific temper) and echo the opening character."]}], "pyqs": [{"y": 2026, "s": "A", "q": 1, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "truth_reality_perspective", "p": 1, "t": "Oxymorons reflect the ironies of life.", "wc": 6}, {"y": 2026, "s": "A", "q": 2, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "self_mastery_inner_peace", "p": 1, "t": "A grateful mind is very beautiful.", "wc": 6}, {"y": 2026, "s": "A", "q": 3, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "adversity_resilience_growth", "p": 1, "t": "A thorn is a changed bud.", "wc": 6}, {"y": 2026, "s": "A", "q": 4, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "power_conflict_strategy", "p": 1, "t": "When two elephants fight, it is the grass that gets trampled.", "wc": 11}, {"y": 2026, "s": "B", "q": 5, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "nature_ecology_harmony", "p": 1, "t": "Nature is the symbol of the spirit.", "wc": 7}, {"y": 2026, "s": "B", "q": 6, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "inquiry_doubt_education", "p": 1, "t": "A well-educated mind will always have more questions than answers.", "wc": 11}, {"y": 2026, "s": "B", "q": 7, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "ethics_duty_moral_courage", "p": 1, "t": "Shelving hard decisions is the least ethical course.", "wc": 8}, {"y": 2026, "s": "B", "q": 8, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "community_compassion_leadership", "p": 1, "t": "A good leader is one who follows the followers.", "wc": 9}, {"y": 2025, "s": "A", "q": 1, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "truth_reality_perspective", "p": 1, "t": "Truth knows no color.", "wc": 4}, {"y": 2025, "s": "A", "q": 2, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "power_conflict_strategy", "p": 1, "t": "The supreme art of war is to subdue the enemy without fighting.", "wc": 12}, {"y": 2025, "s": "A", "q": 3, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "creativity_vision_ideas", "p": 1, "t": "Thought finds a world and creates one also.", "wc": 8}, {"y": 2025, "s": "A", "q": 4, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "adversity_resilience_growth", "p": 1, "t": "Best lessons are learnt through bitter experiences.", "wc": 7}, {"y": 2025, "s": "B", "q": 5, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "process_journey_patience", "p": 1, "t": "Muddy water is best cleared by leaving it alone.", "wc": 9}, {"y": 2025, "s": "B", "q": 6, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "process_journey_patience", "p": 1, "t": "The years teach much which the days never know.", "wc": 9}, {"y": 2025, "s": "B", "q": 7, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "process_journey_patience", "p": 1, "t": "It is best to see life as a journey, not as a destination.", "wc": 13}, {"y": 2025, "s": "B", "q": 8, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "self_mastery_inner_peace", "p": 1, "t": "Contentment is natural wealth; luxury is artificial poverty.", "wc": 8}, {"y": 2024, "s": "A", "q": 1, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "nature_ecology_harmony", "p": 1, "t": "Forests precede civilizations and deserts follow them.", "wc": 7}, {"y": 2024, "s": "A", "q": 2, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "creativity_vision_ideas", "p": 1, "t": "The empires of the future will be the empires of the mind.", "wc": 12}, {"y": 2024, "s": "A", "q": 3, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "self_mastery_inner_peace", "p": 1, "t": "There is no path to happiness; Happiness is the path.", "wc": 10}, {"y": 2024, "s": "A", "q": 4, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "inquiry_doubt_education", "p": 1, "t": "The doubter is a true man of science.", "wc": 8}, {"y": 2024, "s": "B", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Social media is triggering 'Fear of Missing Out' amongst the youth, precipitating depression and loneliness.", "wc": 15}, {"y": 2024, "s": "B", "q": 6, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "power_conflict_strategy", "p": 1, "t": "Nearly all men can stand adversity, but to test the character, give him power.", "wc": 14}, {"y": 2024, "s": "B", "q": 7, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "creativity_vision_ideas", "p": 1, "t": "All ideas having large consequences are always simple.", "wc": 8}, {"y": 2024, "s": "B", "q": 8, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "ethics_duty_moral_courage", "p": 1, "t": "The cost of being wrong is less than the cost of doing nothing.", "wc": 13}, {"y": 2023, "s": "A", "q": 1, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "inquiry_doubt_education", "p": 1, "t": "Thinking is like a game, it does not begin unless there is an opposite team.", "wc": 15}, {"y": 2023, "s": "A", "q": 2, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "creativity_vision_ideas", "p": 1, "t": "Visionary decision-making happens at the intersection of intuition and logic.", "wc": 11}, {"y": 2023, "s": "A", "q": 3, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "process_journey_patience", "p": 1, "t": "Not all who wander are lost.", "wc": 6}, {"y": 2023, "s": "A", "q": 4, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "creativity_vision_ideas", "p": 1, "t": "Inspiration for creativity springs from the effort to look for the magical in the mundane.", "wc": 15}, {"y": 2023, "s": "B", "q": 5, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "society_gender_justice", "p": 1, "t": "Girls are weighed down by restrictions, boys with demands - two equally harmful disciplines.", "wc": 13}, {"y": 2023, "s": "B", "q": 6, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "inquiry_doubt_education", "p": 0, "t": "Mathematics is the music of reason.", "wc": 6}, {"y": 2023, "s": "B", "q": 7, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "society_gender_justice", "p": 1, "t": "A society that has more justice is a society that needs less charity.", "wc": 13}, {"y": 2023, "s": "B", "q": 8, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "inquiry_doubt_education", "p": 1, "t": "Education is what remains after one has forgotten what one has learned in school.", "wc": 14}, {"y": 2022, "s": "A", "q": 1, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "nature_ecology_harmony", "p": 1, "t": "Forests are the best case studies for economic excellence.", "wc": 9}, {"y": 2022, "s": "A", "q": 2, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "creativity_vision_ideas", "p": 0, "t": "Poets are the unacknowledged legislators of the world.", "wc": 8}, {"y": 2022, "s": "A", "q": 3, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "history_change_flux", "p": 1, "t": "History is a series of victories won by the scientific man over the romantic man.", "wc": 15}, {"y": 2022, "s": "A", "q": 4, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "adversity_resilience_growth", "p": 1, "t": "A ship in harbour is safe, but that is not what ship is for.", "wc": 14}, {"y": 2022, "s": "B", "q": 5, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "process_journey_patience", "p": 1, "t": "The time to repair the roof is when the sun is shining.", "wc": 12}, {"y": 2022, "s": "B", "q": 6, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "history_change_flux", "p": 1, "t": "You cannot step twice in the same river.", "wc": 8}, {"y": 2022, "s": "B", "q": 7, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "community_compassion_leadership", "p": 1, "t": "A smile is the chosen vehicle for all ambiguities.", "wc": 9}, {"y": 2022, "s": "B", "q": 8, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "ethics_duty_moral_courage", "p": 1, "t": "Just because you have a choice, it does not mean that any of them has to be right.", "wc": 18}, {"y": 2021, "s": "A", "q": 1, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "tech_progress_humanity", "p": 1, "t": "The process of self-discovery has now been technologically outsourced.", "wc": 10}, {"y": 2021, "s": "A", "q": 2, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "truth_reality_perspective", "p": 1, "t": "Your perception of me is a reflection of you; my reaction to you is an awareness of me.", "wc": 18}, {"y": 2021, "s": "A", "q": 3, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "self_mastery_inner_peace", "p": 1, "t": "Philosophy of wantlessness is Utopian, while materialism is a chimera.", "wc": 10}, {"y": 2021, "s": "A", "q": 4, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "truth_reality_perspective", "p": 1, "t": "The real is rational and the rational is real.", "wc": 9}, {"y": 2021, "s": "B", "q": 5, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "society_gender_justice", "p": 1, "t": "Hand that rocks the cradle rules the world.", "wc": 8}, {"y": 2021, "s": "B", "q": 6, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "inquiry_doubt_education", "p": 1, "t": "What is research, but a blind date with knowledge!", "wc": 9}, {"y": 2021, "s": "B", "q": 7, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "history_change_flux", "p": 0, "t": "History repeats itself, first as a tragedy, second as a farce.", "wc": 11}, {"y": 2021, "s": "B", "q": 8, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "inquiry_doubt_education", "p": 1, "t": "There are better practices to 'best practices'.", "wc": 7}, {"y": 2020, "s": "A", "q": 1, "f": "PHIL", "syn": "METAPHOR_ALLEGORY", "a": "community_compassion_leadership", "p": 1, "t": "Life is a long journey between human being and being humane.", "wc": 11}, {"y": 2020, "s": "A", "q": 2, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "self_mastery_inner_peace", "p": 1, "t": "Mindful manifesto is the catalyst to a tranquil self.", "wc": 9}, {"y": 2020, "s": "A", "q": 3, "f": "PHIL", "syn": "PARADOX_CHIASMUS", "a": "self_mastery_inner_peace", "p": 1, "t": "Ships do not sink because of water around them, ships sink because of water that gets into them.", "wc": 18}, {"y": 2020, "s": "A", "q": 4, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "self_mastery_inner_peace", "p": 1, "t": "Simplicity is the ultimate sophistication.", "wc": 5}, {"y": 2020, "s": "B", "q": 5, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "society_gender_justice", "p": 1, "t": "Culture is what we are, civilization is what we have.", "wc": 10}, {"y": 2020, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "There can be no social justice without economic prosperity but economic prosperity without social justice is meaningless.", "wc": 17}, {"y": 2020, "s": "B", "q": 7, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "Patriarchy is the least noticed yet the most significant structure of social inequality.", "wc": 13}, {"y": 2020, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 0, "t": "Technology as the silent factor in international relations.", "wc": 8}, {"y": 2019, "s": "A", "q": 1, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "truth_reality_perspective", "p": 1, "t": "Wisdom finds truth.", "wc": 3}, {"y": 2019, "s": "A", "q": 2, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "ethics_duty_moral_courage", "p": 1, "t": "Values are not what humanity is, but what humanity ought to be.", "wc": 12}, {"y": 2019, "s": "A", "q": 3, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "community_compassion_leadership", "p": 1, "t": "Best for an individual is not necessarily best for the society.", "wc": 11}, {"y": 2019, "s": "A", "q": 4, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "adversity_resilience_growth", "p": 1, "t": "Courage to accept and dedication to improve are two keys to success.", "wc": 12}, {"y": 2019, "s": "B", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "South-Asian societies are woven not around the state, but around their plural cultures and plural identities.", "wc": 17}, {"y": 2019, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 1, "t": "Neglect of primary health care and education in India are reasons for its backwardness.", "wc": 14}, {"y": 2019, "s": "B", "q": 7, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "truth_reality_perspective", "p": 1, "t": "Biased media is a real threat to Indian democracy.", "wc": 9}, {"y": 2019, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Rise of Artificial Intelligence: the threat of jobless future or better job opportunities through reskilling and upskilling.", "wc": 17}, {"y": 2018, "s": "A", "q": 1, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "nature_ecology_harmony", "p": 0, "t": "Alternative technologies for a climate change resilient India.", "wc": 8}, {"y": 2018, "s": "A", "q": 2, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "community_compassion_leadership", "p": 1, "t": "A good life is one inspired by love and guided by knowledge.", "wc": 12}, {"y": 2018, "s": "A", "q": 3, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "society_gender_justice", "p": 1, "t": "Poverty anywhere is a threat to prosperity everywhere.", "wc": 8}, {"y": 2018, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "power_conflict_strategy", "p": 0, "t": "Management of Indian border disputes - a complex task.", "wc": 8}, {"y": 2018, "s": "B", "q": 5, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "ethics_duty_moral_courage", "p": 1, "t": "Customary morality cannot be a guide to modern life.", "wc": 9}, {"y": 2018, "s": "B", "q": 6, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "history_change_flux", "p": 1, "t": "'The past' is a permanent dimension of human consciousness and values.", "wc": 11}, {"y": 2018, "s": "B", "q": 7, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "ethics_duty_moral_courage", "p": 1, "t": "A people that values its privileges above its principles loses both.", "wc": 11}, {"y": 2018, "s": "B", "q": 8, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "truth_reality_perspective", "p": 1, "t": "Reality does not conform to the ideal, but confirms it.", "wc": 10}, {"y": 2017, "s": "A", "q": 1, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Farming has lost the ability to be a source of subsistence for majority of farmers in India.", "wc": 17}, {"y": 2017, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Impact of new economic measures on fiscal ties between the union and states in India.", "wc": 15}, {"y": 2017, "s": "A", "q": 3, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "inquiry_doubt_education", "p": 1, "t": "Destiny of a nation is shaped in its classrooms.", "wc": 9}, {"y": 2017, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "power_conflict_strategy", "p": 0, "t": "Has the Non-Alignment Movement (NAM) lost its relevance in a multi-polar world?", "wc": 14}, {"y": 2017, "s": "B", "q": 5, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "self_mastery_inner_peace", "p": 1, "t": "Joy is the simplest form of gratitude.", "wc": 7}, {"y": 2017, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "Fulfillment of 'new woman' in India is a myth.", "wc": 9}, {"y": 2017, "s": "B", "q": 7, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "nature_ecology_harmony", "p": 1, "t": "We may brave human laws but cannot resist natural laws.", "wc": 10}, {"y": 2017, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Social media is inherently a selfish medium.", "wc": 7}, {"y": 2016, "s": "A", "q": 1, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "If development is not engendered, it is endangered.", "wc": 8}, {"y": 2016, "s": "A", "q": 2, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "self_mastery_inner_peace", "p": 1, "t": "Need brings greed, if greed increases it spoils bread.", "wc": 9}, {"y": 2016, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Water disputes between States in federal India.", "wc": 7}, {"y": 2016, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "creativity_vision_ideas", "p": 1, "t": "Innovation is the key determinant of economic growth and social welfare.", "wc": 11}, {"y": 2016, "s": "B", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Cooperative federalism: Myth or reality.", "wc": 5}, {"y": 2016, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Cyberspace and Internet: Blessing or curse to the human civilization in the long run.", "wc": 14}, {"y": 2016, "s": "B", "q": 7, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Near jobless growth in India: An anomaly or an outcome of economic reforms.", "wc": 13}, {"y": 2016, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Digital Economy: A leveller or a source of economic inequality.", "wc": 10}, {"y": 2015, "s": "A", "q": 1, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "community_compassion_leadership", "p": 1, "t": "Lending hands to someone is better than giving a dole.", "wc": 10}, {"y": 2015, "s": "A", "q": 2, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "process_journey_patience", "p": 1, "t": "Quick but steady wins the race.", "wc": 6}, {"y": 2015, "s": "A", "q": 3, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "ethics_duty_moral_courage", "p": 1, "t": "Character of an institution is reflected in its leader.", "wc": 9}, {"y": 2015, "s": "A", "q": 4, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "inquiry_doubt_education", "p": 1, "t": "Education without values, as useful as it is, seems rather to make a man more clever devil.", "wc": 17}, {"y": 2015, "s": "B", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 1, "t": "Technology cannot replace manpower.", "wc": 4}, {"y": 2015, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "ethics_duty_moral_courage", "p": 1, "t": "Crisis faced in India - moral or economic.", "wc": 7}, {"y": 2015, "s": "B", "q": 7, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "creativity_vision_ideas", "p": 1, "t": "Dreams which should not let India sleep.", "wc": 7}, {"y": 2015, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Can capitalism bring inclusive growth?", "wc": 5}, {"y": 2014, "s": "A", "q": 1, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "ethics_duty_moral_courage", "p": 1, "t": "With greater power comes greater responsibility.", "wc": 6}, {"y": 2014, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "adversity_resilience_growth", "p": 1, "t": "Is the growing level of competition good for the youth?", "wc": 10}, {"y": 2014, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "inquiry_doubt_education", "p": 1, "t": "Are the standardized tests good measure of academic ability or progress?", "wc": 11}, {"y": 2014, "s": "A", "q": 4, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "truth_reality_perspective", "p": 1, "t": "Words are sharper than the two-edged sword.", "wc": 8}, {"y": 2014, "s": "B", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Was it the policy paralysis or the paralysis of implementation which slowed the growth of our country?", "wc": 17}, {"y": 2014, "s": "B", "q": 6, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "ethics_duty_moral_courage", "p": 1, "t": "Is sting operation an invasion on privacy?", "wc": 7}, {"y": 2014, "s": "B", "q": 7, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "adversity_resilience_growth", "p": 1, "t": "Fifty Golds in Olympics: Can this be a reality for India?", "wc": 11}, {"y": 2014, "s": "B", "q": 8, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Tourism: Can this be the next big thing for India?", "wc": 10}, {"y": 2013, "s": "A", "q": 1, "f": "PHIL", "syn": "MAXIM_APHORISM", "a": "ethics_duty_moral_courage", "p": 1, "t": "Be the change you want to see in others - Gandhiji.", "wc": 10}, {"y": 2013, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "history_change_flux", "p": 1, "t": "Is the colonial mentality hindering India's success?", "wc": 8}, {"y": 2013, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 1, "t": "GDP (Gross Domestic Product) along with GDH (Gross Domestic Happiness) would be the right indices for judging the well-being of a country.", "wc": 23}, {"y": 2013, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "tech_progress_humanity", "p": 0, "t": "Science and Technology are the panaceas for the growth and security of the nation.", "wc": 14}, {"y": 2012, "s": "A", "q": 1, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "Indian women in international sports.", "wc": 5}, {"y": 2012, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "nature_ecology_harmony", "p": 0, "t": "Cultivation of organic foods.", "wc": 4}, {"y": 2012, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Foreign Direct Investment in retail - boon or bane?", "wc": 8}, {"y": 2012, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "How effective are our systems and institutions in dealing with disasters?", "wc": 11}, {"y": 2012, "s": "A", "q": 5, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Food security - legislation and implementation.", "wc": 5}, {"y": 2011, "s": "A", "q": 1, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "economy_state_governance", "p": 0, "t": "Creation of smaller states and the consequent administrative, economic and developmental implications.", "wc": 12}, {"y": 2011, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "society_gender_justice", "p": 1, "t": "Does Indian cinema shape our popular culture or merely reflect it?", "wc": 11}, {"y": 2011, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "inquiry_doubt_education", "p": 1, "t": "Credit-based higher education system - status, opportunities, and challenges.", "wc": 9}, {"y": 2011, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "power_conflict_strategy", "p": 1, "t": "In the Indian context, both human intelligence and technical intelligence are crucial in combating terrorism.", "wc": 15}, {"y": 2010, "s": "A", "q": 1, "f": "PHIL", "syn": "BINARY_ANTITHESIS", "a": "history_change_flux", "p": 0, "t": "Geography may remain the same; history need not.", "wc": 8}, {"y": 2010, "s": "A", "q": 2, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "nature_ecology_harmony", "p": 1, "t": "Should a moratorium be imposed on all fresh mining in tribal areas of the country?", "wc": 15}, {"y": 2010, "s": "A", "q": 3, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "power_conflict_strategy", "p": 1, "t": "Preparedness of our society for India's global leadership role.", "wc": 10}, {"y": 2010, "s": "A", "q": 4, "f": "POLICY", "syn": "DIRECT_POLICY_PROPOSITION", "a": "community_compassion_leadership", "p": 1, "t": "From traditional Indian philanthropy to the Gates-Buffett model - a natural progression or a paradigm shift?", "wc": 16}], "toppers": [{"name": "Apurva Pandey", "yr": 2017, "rank": "AIR 39", "score": 175, "tag": "Alpha", "tip": "High-conviction stance backed by crisp contrasting facts; self-written couplet + 'Meena' recurring persona; 30-min outline.", "url": "https://decodecivils.com/muditjainblog/apurva-pandey-air-39-cse-17-175-marks-in-essay/"}, {"name": "Vikram Grewal", "yr": 2018, "rank": "AIR 51", "score": 161, "tag": "Alpha", "tip": "Never look at Section B while writing Section A; zero-dilemma topic lock; pop-culture/film references to wake up bored examiners.", "url": "https://besankahalwa.blogspot.com/2019/07/essay-kaise-by-vikram-grewal-air-51.html"}, {"name": "Saumya Sharma", "yr": 2017, "rank": "AIR 9", "score": 160, "tag": "Alpha", "tip": "Anti-Monotony Pairing Rule: never start Essay 1 and Essay 2 with the same hook; drop optional jargon for generalist flow.", "url": "https://saumya711.wordpress.com/category/my-upsc-journey/"}, {"name": "Tanai Sultania", "yr": 2016, "rank": "AIR 63", "score": 159, "tag": "Alpha", "tip": "Repeat prompt keywords in every dimension to prevent drift; 1-line movie summaries as crisp illustrations.", "url": "https://www.insightsonindia.com/2017/06/08/essay-strategy-ias-topper-rank-63-tanai-sultania-essay-marks-110-159/"}, {"name": "Anudeep Durishetty", "yr": 2017, "rank": "AIR 1", "score": 155, "tag": "Beta+Alpha", "tip": "Breath-test sentence splitting; 5 modular lenses; circular character 'Echo' conclusion; 3 explicit paragraph bridge devices.", "url": "https://anudeepdurishetty.in/writing-a-good-essay-in-upsc-mains-explained/"}, {"name": "Kajol Singh", "yr": 2022, "rank": "AIR 149", "score": 151, "tag": "Alpha", "tip": "Never open with a quote on quote-based prompts; personify historical icons (Buddha as ship); non-UPSC Layman Boredom Test.", "url": "http://www.youtube.com/watch?v=lZX9fsEgCSw"}, {"name": "Mudit Jain", "yr": 2017, "rank": "AIR 173", "score": 150, "tag": "Alpha", "tip": "Elimination-first (>=10 dimensions gate); paired 20 intro anecdotes + 20 closing quotes from the SAME icons; cite unselected prompts.", "url": "https://decodecivils.com/muditjainblog/essay-writing-strategy-mudit-jain-ex-ips-ex-irs/"}, {"name": "Gautam Vivekanandan", "yr": 2022, "rank": "AIR 211", "score": 149, "tag": "Alpha", "tip": "Word-by-word keyword deconstruction; anti-PESTEL; read classic British essays for simple flow; non-UPSC family feedback.", "url": "http://www.youtube.com/watch?v=7HQTL4h-lUk"}, {"name": "Akshat Jain", "yr": 2018, "rank": "AIR 2", "score": 148, "tag": "Beta+Alpha", "tip": "Comfort beats topic rarity (ignore 90% crowd fear); cinematic full-circle closure; outside-the-bubble feedback from father/seniors.", "url": "http://www.youtube.com/watch?v=-u8KBslpzCc"}, {"name": "Nivedita Balaraddiyavar", "yr": 2018, "rank": "AIR 303", "score": 148, "tag": "Alpha", "tip": "PSYCHOLOGY OPTIONAL: translated Kohlberg's moral stages into everyday prose; Hindi-translation check on tricky words; 80/20 stance.", "url": "https://www.insightsonindia.com/2019/06/25/https-www-insightsonindia-com-2019-04-20-motivation-strategyessay-148-nivedita-s-balaraddiyavar-rank-303-psychology-optional-insightsias-core-batch-student-nivedita-s-balaraddiyavar-rank-303-ias-top/"}, {"name": "Taritla Prateek Rao", "yr": 2020, "rank": "Selected", "score": 147, "tag": "Beta+Alpha", "tip": "Strict 3–4 line max paragraphs (~10 pages); 65/35 balance; dedicated 0.5–1 page pre-conclusion resolving tensions before close.", "url": "https://www.prateekrao.com/upsc-essay"}, {"name": "Harshita Goyal", "yr": 2024, "rank": "AIR 2", "score": 144, "tag": "Alpha", "tip": "2024 Highest (144 vs AIR 1's 100): 40–60w indented micro-paragraphs; bans copying viral pre-Mains topper copies & mechanical PESTEL.", "url": "http://www.youtube.com/watch?v=2fucwNEl7q8"}, {"name": "Radhika Gupta", "yr": 2020, "rank": "AIR 18", "score": 141, "tag": "Alpha", "tip": "Write for a '60-yr-old evaluator'; zero diagrams; biweekly Sunday essays; Layman Boredom Test via non-UPSC doctor friend.", "url": "http://www.youtube.com/watch?v=8pJ4QgZmxPw"}, {"name": "Raj Krishna", "yr": 2021, "rank": "AIR 158", "score": 141, "tag": "Alpha", "tip": "Mid-brainstorm bailout rule (abort at min 5–7 if shallow); Hindi translation fallback to decode 'chimera'; Q&A engine.", "url": "https://decodecivils.com/muditjainblog/raj-krishna-air-158-cse-21-essay-strategy/"}, {"name": "R. Rangamanju", "yr": 2024, "rank": "AIR 24", "score": 139, "tag": "Alpha", "tip": "Rejects PESTEL & over-quoted icons (Gandhi/Kalam); Math/Music/Lit lenses; original rhyming poem; 12th-grade biology teacher review.", "url": "http://www.youtube.com/watch?v=L-LYJ_XcvUE"}, {"name": "Animesh Pradhan", "yr": 2023, "rank": "AIR 2", "score": 133, "tag": "Alpha", "tip": "10x ROI framing (40–45m Essay spread); contrasting historical dyads (Akbar vs Aurangzeb, Mandela vs Mugabe); cyclical close.", "url": "http://www.youtube.com/watch?v=iIyzIt-Y0Mk"}, {"name": "Shakti Dubey", "yr": 2024, "rank": "AIR 1", "score": 100, "tag": "Alpha", "tip": "Dual-Architecture Split (GS paper-wise Essay 1 + Q&A Essay 2); strictly bans isolated single-essay tests in favor of 3-hr full sims.", "url": "http://www.youtube.com/watch?v=ZdC7GnbgKm4"}]};
+const STORAGE_KEY = 'upsc_essay_playbook_v1_mastery';
+const MASTERY_LABELS = ['0 Unseen','1 Read','2 Unpacked','3 Rehearsed','4 Timed','5 Battle-Ready'];
+const SYN_LABELS = {
+  PARADOX_CHIASMUS: 'Paradox / Twist',
+  METAPHOR_ALLEGORY: 'Metaphor / Allegory',
+  BINARY_ANTITHESIS: 'Binary Contrast',
+  MAXIM_APHORISM: 'Universal Maxim',
+  CONDITIONAL_CAUSAL: 'Conditional',
+  DIRECT_POLICY_PROPOSITION: 'Direct Policy / GS'
+};
+
+let mastery = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+let pbFilter = 'ALL';
+let timerSec = 20 * 60;
+let timerInt = null;
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.style.display = 'block';
+  setTimeout(() => t.style.display = 'none', 2200);
+}
+
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  document.querySelectorAll('.nav-btn, .b-tab').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll(`[onclick*="switchTab('${id}'"]`).forEach(b => b.classList.add('active'));
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function setPbFilter(f, btn) {
+  pbFilter = f;
+  document.querySelectorAll('#pb-chips .chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  renderPlaybooks();
+}
+
+function updateProgress() {
+  let total = 0, ready = 0;
+  DATA.playbooks.forEach(p => {
+    const lvl = mastery[p.id] || 0;
+    total += lvl;
+    if (lvl >= 4) ready++;
+  });
+  const pct = Math.round((total / (DATA.playbooks.length * 5)) * 100);
+  document.getElementById('kpi-mastered').textContent = `${ready} / ${DATA.playbooks.length}`;
+  document.getElementById('prog-pct').textContent = pct + '%';
+  document.getElementById('prog-bar').style.width = pct + '%';
+}
+
+function renderPlaybooks() {
+  const q = (document.getElementById('pb-search').value || '').toLowerCase();
+  const grid = document.getElementById('pb-grid');
+  grid.innerHTML = '';
+  DATA.playbooks.forEach(p => {
+    const lvl = mastery[p.id] || 0;
+    if (pbFilter === 'CORE' && p.rank > 10) return;
+    if (pbFilter === 'BUFFER' && p.rank <= 10) return;
+    if (pbFilter === 'LOW' && lvl > 2) return;
+    const blob = (p.title + ' ' + p.core_tension + ' ' + p.psych_bridges.join(' ') + ' ' + p.india_global_cases.join(' ')).toLowerCase();
+    if (q && !blob.includes(q)) return;
+    const pyqs = DATA.pyqs.filter(x => x.a === p.id);
+    const mod = pyqs.filter(x => x.y >= 2021).length;
+    const div = document.createElement('div');
+    div.className = 'card clickable';
+    div.onclick = () => openPillar(p.id);
+    div.innerHTML = `
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
+        <span class="pill ${p.rank<=10?'teal':'amber'}">#${p.rank} · ${p.rank<=10?'Core 10':'Buffer'}</span>
+        <span class="pill ${lvl>=4?'teal':''}">${MASTERY_LABELS[lvl]}</span>
+      </div>
+      <div class="p-title">${p.title}</div>
+      <div class="p-meta" style="margin-bottom:6px;">${p.core_tension}</div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; font-size:12px; color:var(--muted);">
+        <span><strong>${pyqs.length}</strong> PYQs</span>
+        <span>· <strong>${mod}</strong> recent (2021–26)</span>
+        <span>· Syntax: ${p.dominant_syntax}</span>
+      </div>`;
+    grid.appendChild(div);
+  });
+  updateProgress();
+}
+
+function openPillar(id) {
+  const p = DATA.playbooks.find(x => x.id === id);
+  if (!p) return;
+  const lvl = mastery[p.id] || 0;
+  const pyqs = DATA.pyqs.filter(x => x.a === p.id).sort((a,b) => b.y - a.y);
+  const mBtns = MASTERY_LABELS.map((lbl, idx) =>
+    `<button class="m-btn ${lvl===idx?'active':''}" onclick="setMastery('${p.id}', ${idx})">${idx}<br><span style="font-size:10px;font-weight:500;">${lbl.split(' ')[1]}</span></button>`
+  ).join('');
+
+  const pyqHtml = pyqs.map(q =>
+    `<div style="padding:6px 0; border-bottom:1px solid #E2E8F0; font-size:13px;">
+      <span class="pill">${q.y} Sec ${q.s}</span> <span class="pill teal">${SYN_LABELS[q.syn]||q.syn}</span>
+      <div style="margin-top:3px;">${q.t}</div>
+    </div>`
+  ).join('');
+
+  const hooksHtml = p.paired_hooks.map((h, i) =>
+    `<div class="card" style="background:#FAFAF9; margin-bottom:8px;">
+      <div class="mini-hdr">Paired Hook #${i+1} — ${h.icon}</div>
+      <p style="font-size:13px; margin:0 0 6px;"><strong>Opening:</strong> ${h.intro}</p>
+      <p style="font-size:13px; margin:0;"><strong>Circular Close:</strong> ${h.closing_quote}</p>
+    </div>`
+  ).join('');
+
+  document.getElementById('sheet-content').innerHTML = `
+    <div class="sheet-top">
+      <div>
+        <span class="pill ${p.rank<=10?'teal':'amber'}">Pillar #${p.rank} · ${p.tier}</span>
+        <div class="p-title" style="font-size:19px; margin-top:5px;">${p.title}</div>
+        <div class="p-meta">${p.core_tension}</div>
+      </div>
+      <button class="close-btn" onclick="closeSheet()">Close <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+
+    <div class="mini-hdr">Your Earned Mastery (0–5 Scale)</div>
+    <div class="mastery-bar">${mBtns}</div>
+
+    <div style="margin-bottom:12px;">
+      <button class="btn teal" style="width:100%;" onclick="copyTutorPrompt('${p.id}')">Copy AI Socratic Essay Tutor Prompt (1-Tap)</button>
+      <button style="margin-top:6px;width:100%;padding:8px;border:1px solid #e2ded5;border-radius:8px;background:#ffffff;color:#141414;font-weight:600;font-size:12.5px;cursor:pointer;" onclick="sharePillar('${p.id}')">Copy Direct Share Link (?pillar=${p.id})</button>
+    </div>
+    <div class="card" style="margin-top:10px;border:1px solid #e2ded5;border-radius:8px;padding:10px;">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#57534e;margin-bottom:6px;">Cross-Paper Knowledge Graph Jumps</div>
+      <div id="pillarCrossLinks" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+    </div>
+    <div class="card" style="margin-top:10px;border:1px solid #e2ded5;border-radius:8px;padding:10px;">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#57534e;margin-bottom:5px;">Personal Anecdotes &amp; Quotes (Saved Locally)</div>
+      <textarea id="pillarNoteInput" style="width:100%;min-height:72px;border:1px solid #e2ded5;border-radius:6px;padding:8px;font-family:inherit;font-size:13px;background:#fdfcf9;" placeholder="Jot fresh Indian anecdotes, books, or quotes for this pillar...">${(JSON.parse(localStorage.getItem('upsc_essay_notes_v3')||'{}')[p.id]||'').replace(/</g,'&lt;')}</textarea>
+      <button style="margin-top:6px;background:#141414;color:#fff;border:1px solid #141414;padding:5px 10px;border-radius:6px;font-size:11.5px;font-weight:600;cursor:pointer;" onclick="savePillarNote('${p.id}')">Save Note</button>
+    </div>
+
+    <div class="card">
+      <div class="mini-hdr">Every Real UPSC Prompt in This Pillar (${pyqs.length} Prompts)</div>
+      ${pyqHtml}
+    </div>
+
+    <div class="mini-hdr">2 Paired Opening Anecdotes &amp; Matching Closing Quotes</div>
+    ${hooksHtml}
+
+    <div class="card">
+      <div class="mini-hdr">3 Lay-Prose Psychology Optional Bridges (Zero Jargon)</div>
+      <ul style="margin:0; padding-left:18px; font-size:13px;">${p.psych_bridges.map(x=>`<li style="margin-bottom:6px;">${x}</li>`).join('')}</ul>
+    </div>
+
+    <div class="card">
+      <div class="mini-hdr">3 Fresh India &amp; Global Cases / Contrasting Dyads</div>
+      <ul style="margin:0; padding-left:18px; font-size:13px;">${p.india_global_cases.map(x=>`<li style="margin-bottom:6px;">${x}</li>`).join('')}</ul>
+    </div>
+
+    <div class="card" style="background:var(--red-bg); border-color:#FECACA;">
+      <div class="mini-hdr" style="color:var(--red);">Sharpest 65/35 Antithesis (Devil's Advocate)</div>
+      <p style="margin:0; font-size:13px;">${p.antithesis}</p>
+    </div>
+
+    <div class="card" style="background:var(--teal-bg); border-color:#99F6E4; margin-bottom:0;">
+      <div class="mini-hdr" style="color:var(--teal);">Constitutional Synthesis &amp; Closing Direction</div>
+      <p style="margin:0; font-size:13px;">${p.synthesis_close}</p>
+    </div>`;
+  document.getElementById('sheet-backdrop').classList.add('open');
+}
+
+function closeSheet() { document.getElementById('sheet-backdrop').classList.remove('open'); }
+
+function setMastery(id, lvl) {
+  mastery[id] = lvl;
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(mastery));
+  renderPlaybooks();
+  openPillar(id);
+  showToast('Saved: ' + MASTERY_LABELS[lvl]);
+}
+
+function copyTutorPrompt(id) {
+  const p = DATA.playbooks.find(x => x.id === id);
+  const pyqs = DATA.pyqs.filter(x => x.a === id).slice(0, 3).map(q => `- "${q.t}" (${q.y})`).join('\n');
+  const txt = `Act as a strict Socratic UPSC CSE Essay Tutor (targeting 145+/250). Drill me on Pillar #${p.rank}: "${p.title}".\nRecent real UPSC prompts:\n${pyqs}\n\nRules:\n1. Pick ONE prompt and ask me to unpack every keyword + state my thesis in 3 sentences.\n2. Challenge my essay outline with a Devil's Advocate counter-argument (65/35 dialectic) and test whether I am falling into a robotic PESTEL checklist.\n3. Check if my Psychology Optional examples sound like plain everyday English (zero textbook jargon) and apply a non-UPSC 'Layman Boredom Test'.\n4. Do not lecture—ask me one sharp question at a time.`;
+  navigator.clipboard.writeText(txt).then(() => showToast('Socratic Essay Tutor prompt copied!'));
+}
+
+function renderPyqs() {
+  const q = (document.getElementById('pyq-search').value || '').toLowerCase();
+  const yr = document.getElementById('pyq-year').value;
+  const syn = document.getElementById('pyq-syn').value;
+  const list = document.getElementById('pyq-list');
+  const pbMap = Object.fromEntries(DATA.playbooks.map(p => [p.id, p]));
+  const filtered = DATA.pyqs.filter(e => {
+    if (yr !== 'ALL' && String(e.y) !== yr) return false;
+    if (syn !== 'ALL' && e.syn !== syn) return false;
+    if (q && !(e.t + ' ' + e.a + ' ' + e.y).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('pyq-count').textContent = `Showing ${filtered.length} of ${DATA.pyqs.length} verbatim UPSC prompts`;
+  list.innerHTML = filtered.map(e => {
+    const pb = pbMap[e.a];
+    return `<div class="card ${pb?'clickable':''}" ${pb?`onclick="openPillar('${pb.id}')"`:''}>
+      <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:5px;">
+        <span class="pill">${e.y} · Sec ${e.s}</span>
+        <span class="pill ${e.f==='PHIL'?'teal':'red'}">${SYN_LABELS[e.syn]||e.syn}</span>
+        <span class="pill ${pb?'teal':'amber'}">${pb?`Pillar #${pb.rank}: ${pb.title}`:'Excluded Tail: '+e.a}</span>
+        ${e.p?'<span class="pill">Psych Edge</span>':''}
+      </div>
+      <div style="font-size:14.5px; font-weight:600;">${e.t}</div>
+    </div>`;
+  }).join('');
+}
+
+function renderSyntaxes() {
+  document.getElementById('syntax-list').innerHTML = DATA.syntaxes.map(s => `
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+        <div class="p-title" style="margin:0;">${s.name}</div>
+        <span class="pill teal">${s.modern_share}</span>
+      </div>
+      <div class="p-meta" style="margin-bottom:6px;"><strong>Recent UPSC Examples:</strong> ${s.examples.join(' · ')}</div>
+      <div class="card" style="background:var(--red-bg); border-color:#FECACA; padding:8px 10px; font-size:12.5px; margin-bottom:8px;">
+        <strong>Trap to Avoid:</strong> ${s.trap}
+      </div>
+      <ol style="margin:0; padding-left:18px; font-size:13px;">${s.blueprint.map(b=>`<li style="margin-bottom:4px;">${b}</li>`).join('')}</ol>
+    </div>`).join('');
+}
+
+function updateDualSplit() {
+  const h = document.getElementById('dual-hook').value;
+  const b = document.getElementById('dual-body').value;
+  const recHook = h === 'story' ? 'Sharp Historical Contrasting Dyad (e.g., Mandela vs. Mugabe) or Counter-Intuitive Science Fact' :
+                  h === 'contrast' ? 'Vivid Everyday Human Story / Fictional Character (with Circular Throwback)' :
+                  'Personification of a Historical Icon or Original 2-Line Verse';
+  const recBody = b === 'concentric' ? 'Question–Answer Deconstruction (What / Why / Where / When It Fails) + 65/35 Antithesis' :
+                  b === 'thematic' ? 'Concentric Circles (Individual → Family → Nation → Biosphere) + Metaphor-Extension Close' :
+                  'Past–Present–Future Historical Spine + Cross-Disciplinary Pegs';
+  document.getElementById('dual-out').innerHTML = `
+    <div class="mini-hdr" style="color:var(--teal);">Recommended Essay 2 Architecture (Zero Examiner Fatigue)</div>
+    <p style="margin:0 0 5px; font-size:13.5px;"><strong>Essay 2 Hook:</strong> ${recHook}</p>
+    <p style="margin:0; font-size:13.5px;"><strong>Essay 2 Flow:</strong> ${recBody}</p>`;
+}
+
+const SCORECARD_ITEMS = [
+  {l:'Checked English + Hindi wording — zero ambiguity', pts:20},
+  {l:'Can jot ≥10 distinct cross-domain points in 3 minutes (no PESTEL)', pts:20},
+  {l:'At least 3 Psychology Optional ideas fit in plain everyday English', pts:15},
+  {l:'Clear 65/35 counter-argument (Antithesis) + India/global examples', pts:15},
+  {l:'Strong opening story/contrast that loops back in conclusion', pts:15},
+  {l:'Uses a DIFFERENT pillar & structure than my other essay', pts:15}
+];
+
+function renderSim() {
+  const yr = Number(document.getElementById('sim-year').value);
+  const pbMap = Object.fromEntries(DATA.playbooks.map(p => [p.id, p]));
+  const paper = document.getElementById('sim-paper');
+  paper.innerHTML = ['A','B'].map(sec => {
+    const qs = DATA.pyqs.filter(e => e.y === yr && e.s === sec);
+    const cov = qs.filter(e => pbMap[e.a]).length;
+    return `<div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong>Section ${sec} (Pick 1 of ${qs.length} · 125m)</strong>
+        <span class="pill teal">${cov} / ${qs.length} Prepared</span>
+      </div>
+      ${qs.map(q => {
+        const pb = pbMap[q.a];
+        return `<div style="padding:7px 0; border-top:1px solid #E2E8F0; font-size:13px; cursor:${pb?'pointer':'default'};" ${pb?`onclick="openPillar('${pb.id}')"`:''}>
+          <div>${q.q}. ${q.t}</div>
+          <div style="margin-top:4px;">
+            <span class="pill ${pb?'teal':'red'}">${pb?`Pillar #${pb.rank}`:'Tail'}</span>
+            <span class="pill">${SYN_LABELS[q.syn]||q.syn}</span>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>`;
+  }).join('');
+}
+
+function renderScorecard() {
+  document.getElementById('scorecard-checks').innerHTML = SCORECARD_ITEMS.map((it, i) => `
+    <label style="display:flex; gap:8px; align-items:flex-start; padding:6px 0; border-bottom:1px solid #E2E8F0; cursor:pointer;">
+      <input type="checkbox" class="sc-cb" data-pts="${it.pts}" onchange="calcScorecard()" style="margin-top:3px;">
+      <span>${it.l} <strong>(+${it.pts})</strong></span>
+    </label>`).join('');
+  calcScorecard();
+}
+
+function calcScorecard() {
+  let s = 0;
+  document.querySelectorAll('.sc-cb:checked').forEach(c => s += Number(c.dataset.pts));
+  const el = document.getElementById('scorecard-total');
+  el.textContent = `Score: ${s} / 100 — ` + (s >= 80 ? 'LOCK THIS PROMPT!' : s >= 60 ? 'Borderline — check other 3 options' : 'SKIP / BAIL OUT');
+  el.style.color = s >= 80 ? 'var(--teal)' : s >= 60 ? 'var(--amber)' : 'var(--red)';
+}
+
+function updateTimerUI() {
+  const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
+  const s = String(timerSec % 60).padStart(2, '0');
+  document.getElementById('timer-display').textContent = `${m}:${s}`;
+}
+function setTimerMode(mins) { pauseTimer(); timerSec = mins * 60; updateTimerUI(); }
+function startTimer() {
+  if (timerInt) return;
+  timerInt = setInterval(() => {
+    if (timerSec > 0) { timerSec--; updateTimerUI(); }
+    else { pauseTimer(); showToast('Time is up!'); }
+  }, 1000);
+}
+function pauseTimer() { clearInterval(timerInt); timerInt = null; }
+
+function renderToppers() {
+  const q = (document.getElementById('top-search').value || '').toLowerCase();
+  const list = document.getElementById('topper-list');
+  list.innerHTML = DATA.toppers.filter(t => !q || (t.name + ' ' + t.tip + ' ' + t.yr).toLowerCase().includes(q)).map(t => `
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
+        <strong>${t.name} (${t.yr}, ${t.rank})</strong>
+        <span class="pill ${t.score>=145?'teal':''}">${t.score}/250</span>
+      </div>
+      <p style="font-size:13px; margin:0 0 7px;">${t.tip}</p>
+      <a href="${t.url}" target="_blank" style="font-size:12.5px; color:var(--teal); font-weight:600;">Open Verified Source ↗</a>
+    </div>`).join('');
+}
+
+function exportBackup() {
+  const blob = new Blob([JSON.stringify({mastery, exported: new Date().toISOString()}, null, 2)], {type:'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'upsc_essay_playbook_backup.json'; a.click();
+  showToast('Backup downloaded!');
+}
+function importBackup(ev) {
+  const f = ev.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const d = JSON.parse(r.result);
+      if (d.mastery) { mastery = d.mastery; localStorage.setItem(STORAGE_KEY, JSON.stringify(mastery)); renderPlaybooks(); showToast('Progress restored!'); }
+    } catch(e) { showToast('Invalid backup file'); }
+  };
+  r.readAsText(f);
+}
+
+// Init
+(function init() {
+  const yrs = [...new Set(DATA.pyqs.map(e => e.y))].sort((a,b) => b - a);
+  const pyqSel = document.getElementById('pyq-year');
+  yrs.forEach(y => pyqSel.innerHTML += `<option value="${y}">${y}</option>`);
+  const simSel = document.getElementById('sim-year');
+  yrs.filter(y => y >= 2018).forEach(y => simSel.innerHTML += `<option value="${y}">UPSC CSE Mains ${y} Essay Paper</option>`);
+  renderPlaybooks();
+  renderPyqs();
+  renderSyntaxes();
+  updateDualSplit();
+  renderSim();
+  renderScorecard();
+  renderToppers();
+})();
+</script>
+
+<script>
+(function(){
+  const PILLAR_CROSS = {
+    1: { gs4:[["A01","Essence of Ethics"],["A17","Moral Thinkers"]], psych:[["P1:narrative_self","Narrative Self"],["P1:humanistic_pers","Humanistic Psych"]] },
+    2: { gs4:[["A03","Human Values"],["A18","Indian Thinkers"]], psych:[["P1:reasoning","Reasoning & Logic"],["P1:creativity","Creativity"]] },
+    3: { gs4:[["A24","Accountability"],["A28","Probity & RTI"]], psych:[["P2:social_integration","Social Integration"],["P2:community_consciousness","Community Psych"]] },
+    4: { gs4:[["A01","Ethics & Interface"],["A23","Laws vs Conscience"]], psych:[["P1:attitude_change_values","Attitude & Values"],["P1:cognitive_dissonance","Cognitive Dissonance"]] },
+    5: { gs4:[["A22","AI & Digital Ethics"],["A27","Climate Ethics"]], psych:[["P1:ai_computers","AI & Cognition"],["P2:it_tech_impact","IT & Tech Impact"]] },
+    6: { gs4:[["A14","Emotional Intelligence"],["A09","Compassion & Empathy"]], psych:[["P1:prejudice_stereotypes","Prejudice"],["P2:disadvantaged_interventions","Disadvantaged Groups"]] },
+    7: { gs4:[["A21","Admin Dilemmas"],["A31","Public Funds"]], psych:[["P2:org_behavior_ocb","Org Behavior"],["P2:leadership_trans","Leadership"]] },
+    8: { gs4:[["A27","Environmental Ethics"],["A25","Intl Ethics"]], psych:[["P2:env_pollution","Env Psychology"],["P2:population_psych","Population Psych"]] },
+    9: { gs4:[["A04","Role of Family/Edu"],["A16","EI in Society"]], psych:[["P2:teaching_learning","Teaching & Learning"],["P1:iq_aptitude","IQ & Aptitude"]] },
+    10:{ gs4:[["A26","Corporate & CSR"],["A30","Work Culture"]], psych:[["P2:ach_mot_econ_dev","Achievement & Econ Dev"],["P2:entrepreneurship","Entrepreneurship"]] },
+    11:{ gs4:[["A02","Private vs Public"],["A15","EI Stress Mgmt"]], psych:[["P2:mental_health_biopsych","Mental Health"],["P1:wellbeing_youth","Youth Wellbeing"]] },
+    12:{ gs4:[["A25","Global Ethics"],["A19","Western Thinkers"]], psych:[["P2:social_conflict_res","Conflict Resolution"],["P1:ingroup_outgroup","Ingroup/Outgroup"]] }
+  };
+
+  let eqIdx = 0, eqSec = 45, eqTid = null;
+  function getP(){ return (typeof DATA!=='undefined' && DATA.playbooks && DATA.playbooks.length) ? DATA.playbooks[eqIdx % DATA.playbooks.length] : null; }
+  function renderEq(){
+    const p = getP(); if(!p) return;
+    const el = document.getElementById('eqPrompt');
+    if(el) el.innerHTML = '<strong>P' + String(p.rank).padStart(2,'0') + ' (' + p.tier + ') · ' + p.title + '</strong><br><span style="color:#57534e;">In 45 seconds, state: (1) Opening Anecdote, (2) Core Tension &amp; Anti-Thesis, (3) 1 Psychology/GS4 Bridge, (4) Synthesis Close.</span>';
+    const db = document.getElementById('eqDevilBox');
+    if(db){ db.style.display='none'; db.innerHTML = '<strong>Anti-Thesis / Devil\'s Advocate:</strong> ' + (p.antithesis || 'Challenge the thesis from the opposite perspective before synthesizing.'); }
+    const ab = document.getElementById('eqAnsBox');
+    if(ab){ ab.style.display='none'; ab.innerHTML = '<strong>Core Tension:</strong> ' + (p.core_tension||'') + '<br><strong>Paired Hooks:</strong> ' + ((p.paired_hooks||[]).slice(0,3).join(' · ')) + '<br><strong>Synthesis:</strong> ' + (p.synthesis_close||''); }
+    const clk = document.getElementById('eqClock'); if(clk) clk.textContent = '00:' + String(eqSec).padStart(2,'0');
+  }
+  window.eqStartTimer = function(){
+    if(eqTid) clearInterval(eqTid); eqSec = 45; renderEq();
+    eqTid = setInterval(()=>{ eqSec--; const clk=document.getElementById('eqClock'); if(clk) clk.textContent='00:'+String(Math.max(0,eqSec)).padStart(2,'0'); if(eqSec<=0){ clearInterval(eqTid); eqTid=null; if(typeof showToast==='function') showToast('45s up! Check Anti-Thesis & Core Tension.'); } }, 1000);
+  };
+  window.eqToggleDevil = function(){ const b=document.getElementById('eqDevilBox'); if(b) b.style.display = b.style.display==='none'?'block':'none'; };
+  window.eqToggleAns = function(){ const b=document.getElementById('eqAnsBox'); if(b) b.style.display = b.style.display==='none'?'block':'none'; };
+  window.eqNext = function(){ if(eqTid){clearInterval(eqTid);eqTid=null;} eqIdx++; eqSec=45; renderEq(); };
+  window.savePillarNote = function(pid){
+    const val = (document.getElementById('pillarNoteInput')||{}).value || '';
+    const map = JSON.parse(localStorage.getItem('upsc_essay_notes_v3')||'{}');
+    map[pid] = val; localStorage.setItem('upsc_essay_notes_v3', JSON.stringify(map));
+    if(typeof showToast==='function') showToast('Note saved for ' + pid);
+  };
+  window.sharePillar = function(pid){
+    const url = location.origin + location.pathname + '?pillar=' + pid;
+    navigator.clipboard.writeText(url).then(()=>{ if(typeof showToast==='function') showToast('Share link copied: ?pillar=' + pid); });
+  };
+  window.openEssayPdfPreview = function(id, title){
+    document.getElementById('ePdfTitle').textContent = title;
+    document.getElementById('ePdfFrame').src = 'https://drive.google.com/file/d/' + id + '/preview';
+    document.getElementById('essayPdfModal').style.display = 'flex';
+  };
+
+  // Hook openPillar to populate Cross-Paper Jumps & URL state
+  const origOpenPillar = window.openPillar;
+  if(typeof origOpenPillar === 'function'){
+    window.openPillar = function(id){
+      origOpenPillar(id);
+      const p = DATA.playbooks.find(x=>x.id===id);
+      const box = document.getElementById('pillarCrossLinks');
+      if(box && p){
+        const m = PILLAR_CROSS[p.rank] || PILLAR_CROSS[1];
+        box.innerHTML =
+          m.gs4.map(g=>`<a href="/ethics/?topic=${g[0]}" style="text-decoration:none;font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:6px;border:1px solid #fde68a;background:#fffbeb;color:#92400e;">GS4 ${g[0]}: ${g[1]} ↗</a>`).join('') +
+          m.psych.map(y=>`<a href="/?node=${encodeURIComponent(y[0])}" style="text-decoration:none;font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:6px;border:1px solid #bfdbfe;background:#eff6ff;color:#1e3a8a;">Psych: ${y[1]} ↗</a>`).join('');
+      }
+      try{ history.replaceState(null, '', '?pillar=' + id); }catch(e){}
+    };
+  }
+  setTimeout(()=>{
+    renderEq();
+    const qp = new URLSearchParams(location.search).get('pillar');
+    if(qp && typeof window.openPillar === 'function'){
+      const p = DATA.playbooks.find(x=>x.id===qp || ('P'+String(x.rank).padStart(2,'0'))===qp.toUpperCase());
+      if(p) window.openPillar(p.id);
+    }
+  }, 150);
+})();
+</script>
+</body>
+</html>

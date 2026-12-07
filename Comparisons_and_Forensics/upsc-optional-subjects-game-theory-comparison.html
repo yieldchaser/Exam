@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPSC Optional Subjects — Game-Theoretic &amp; Crowding Comparison</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*
+  Design decisions:
+  Tier 3 Utilitarian / Deep Research · asymmetric hero split with 9.3x crowding numeral ·
+  section order: hero -> crowding & score spread SVG -> full optional payoff matrix (Table 1) ->
+  full-bleed band explaining why predictability works differently in crowded vs uncrowded cohorts ->
+  head-to-head Psychology vs Sociology audit (Table 2) -> pull quote -> sources ·
+  fonts: Space Grotesk (display) + Inter (body) + JetBrains Mono (table headers, ticks, inline numerics) ·
+  palette: Cool architectural grey #F3F4F6 surface, #E8ECEF single full-bleed band, #0F172A ink,
+  #3730A3 indigo accent (#272082 text AAA), #B45309 amber-rust accent-2 (#8A3D06 text AAA) ·
+  image radius: 0 (SVG charts only) ·
+  emphasis moment: 9.3x crowding ratio hero numeral ·
+  signature element: horizontal cohort crowding & spread SVG ·
+  chart types: horizontal bar chart comparing Mains candidate crowding across optionals
+*/
+:root {
+  --paper: #F3F4F6;
+  --band: #E8ECEF;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #3730A3;
+  --accent-text: #272082;
+  --accent-2: #B45309;
+  --accent-2-text: #8A3D06;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); }
+.page { padding: 56px clamp(24px, 8.5vw, 112px) 84px; }
+.measure { max-width: 68ch; }
+
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: end;
+  padding-bottom: 34px;
+  border-bottom: 2px solid var(--ink);
+}
+
+h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(36px, 4.1vw, 50px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+
+.deck { font-size: 17px; line-height: 1.55; color: var(--ink2); margin: 0; max-width: 60ch; }
+
+.hero-stat { border-left: 2px solid var(--accent); padding-left: 22px; }
+
+.hero-num {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(44px, 5vw, 66px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--accent-text);
+  white-space: nowrap;
+  margin-bottom: 8px;
+}
+
+.hero-stat p { font-size: 14px; line-height: 1.5; color: var(--ink2); margin: 0; }
+
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+
+h3 { font-family: "Space Grotesk", sans-serif; font-size: 18px; font-weight: 600; color: var(--ink); margin: 0 0 10px; }
+p { margin: 0 0 16px; color: var(--ink2); font-size: 16px; line-height: 1.65; }
+p:last-child { margin-bottom: 0; }
+strong { color: var(--ink); font-weight: 600; }
+
+a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--ink); }
+
+.mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace; font-size: 0.9em; white-space: nowrap; }
+
+.sec { margin-top: 64px; }
+.sec-rule { border-top: 1px solid var(--hair); padding-top: 32px; }
+
+.full-band {
+  background: var(--band);
+  margin: 64px calc(-1 * clamp(24px, 8.5vw, 112px)) 0;
+  padding: 52px clamp(24px, 8.5vw, 112px) 56px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.split-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin-top: 24px; }
+.col-item { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+figure { margin: 28px 0 32px; padding: 0; }
+.fig-title { font-family: "Space Grotesk", sans-serif; font-size: 18px; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
+figcaption { font-size: 13px; line-height: 1.5; color: var(--mute); margin-top: 10px; }
+svg.chart { display: block; width: 100%; height: auto; }
+
+.table-wrap { width: 100%; overflow-x: auto; margin-top: 20px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+
+thead th {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--ink);
+  padding: 10px 12px 10px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  white-space: nowrap;
+}
+
+thead th.num, tbody td.num {
+  text-align: right;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  white-space: nowrap;
+  padding-right: 14px;
+}
+
+tbody td {
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  vertical-align: top;
+}
+
+tbody td:first-child { color: var(--ink); font-weight: 600; }
+
+.tag-win { color: var(--accent-text); font-weight: 600; white-space: nowrap; }
+.tag-warn { color: var(--accent-2-text); font-weight: 600; white-space: nowrap; }
+
+.pullquote {
+  margin: 56px 0 0;
+  padding: 24px 0 24px 28px;
+  border-left: 3px solid var(--accent);
+  max-width: 62ch;
+}
+.pullquote p { font-family: "Space Grotesk", sans-serif; font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; line-height: 1.38; color: var(--ink); margin: 0; }
+
+ol.sources { margin: 16px 0 0; padding: 0; list-style: none; counter-reset: src; }
+ol.sources li { counter-increment: src; position: relative; padding-left: 30px; margin-bottom: 10px; font-size: 14px; line-height: 1.5; color: var(--ink2); }
+ol.sources li::before { content: counter(src) "."; position: absolute; left: 0; top: 0; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace; font-size: 13px; color: var(--mute); }
+
+@media (max-width: 840px) {
+  .hero-split, .split-2 { grid-template-columns: 1fr; gap: 24px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Hero -->
+  <header class="hero-split">
+    <div>
+      <h1>Why Psychology beats crowded optionals on selection ROI</h1>
+      <p class="deck">
+        Every static UPSC optional repeats past themes, so raw predictability alone does not pick the winner.
+        Under your exact objective—<strong>maximum selection probability per study hour while avoiding Indian domestic politics</strong>—cohort crowding,
+        downside variance, and rebuild time decide the optimal trade across Psychology, Sociology, Anthropology, PSIR, Philosophy, Economics, and Mathematics.
+      </p>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num">9.3×</div>
+      <p>
+        Sociology had <strong>1,836</strong> Mains writers in 2022 versus just <strong>197</strong> in Psychology
+        (<a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise</a>)—making
+        top-2% outlier differentiation vastly cheaper in Psychology.
+      </p>
+    </div>
+  </header>
+
+  <!-- Section 1: Crowding Visual & Full Payoff Matrix -->
+  <section class="sec">
+    <div class="measure">
+      <h2>Crowding turns predictable optionals into high-variance traps</h2>
+      <p>
+        When 1,800 to 2,000 candidates write the same optional using the exact same coaching notes, predicting the question stops being an edge—everyone
+        in the exam hall predicted it too. Examiners respond by compressing average marks and penalizing templated answers, which widens score dispersion.
+        In CSE 2025, Sociology's selected candidates spanned an <strong>89-mark range</strong> (<span class="mono">212</span> to <span class="mono">301</span>, mean <span class="mono">260</span>,
+        <span class="mono">n=41</span>), whereas Psychology held a tight <span class="mono">262–290</span> floor with a <strong>275</strong> mean
+        (<a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS 2025</a>).
+      </p>
+    </div>
+
+    <figure>
+      <div class="fig-title">Sociology and PSIR crowd 9x–10x more Mains writers into the same grading pool than Psychology</div>
+      <svg class="chart" viewBox="0 0 700 300" role="img" aria-label="Horizontal bar chart comparing 2022 UPSC Mains candidate crowding across major optionals">
+        <!-- 5 horizontal bars, 52px per row, x=156..590 maps 0..2200 writers -->
+        <!-- PSIR ~2000: w=394 -->
+        <text x="144" y="54" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">PSIR</text>
+        <rect x="156" y="34" width="394" height="30" fill="#94A3B8"/>
+        <text x="560" y="54" fill="#334155" font-family="JetBrains Mono, monospace" font-size="13">~2,000 writers</text>
+
+        <!-- Sociology 1836: w=362 -->
+        <text x="144" y="106" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">Sociology</text>
+        <rect x="156" y="86" width="362" height="30" fill="#B45309"/>
+        <text x="528" y="106" fill="#8A3D06" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1,836 writers</text>
+
+        <!-- Anthropology ~1200: w=237 -->
+        <text x="144" y="158" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">Anthropology</text>
+        <rect x="156" y="138" width="237" height="30" fill="#94A3B8"/>
+        <text x="403" y="158" fill="#334155" font-family="JetBrains Mono, monospace" font-size="13">~1,200 writers</text>
+
+        <!-- Mathematics ~350: w=69 -->
+        <text x="144" y="210" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">Mathematics</text>
+        <rect x="156" y="190" width="69" height="30" fill="#94A3B8"/>
+        <text x="235" y="210" fill="#334155" font-family="JetBrains Mono, monospace" font-size="13">~350 writers</text>
+
+        <!-- Psychology 197: w=39 -->
+        <text x="144" y="262" fill="#272082" font-family="Inter, sans-serif" font-size="14" font-weight="700" text-anchor="end">Psychology</text>
+        <rect x="156" y="242" width="39" height="30" fill="#3730A3"/>
+        <text x="205" y="262" fill="#272082" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">197 writers (uncrowded)</text>
+      </svg>
+      <figcaption>
+        Units: Annual UPSC CSE Mains candidate pool size (exact 2022 counts for Sociology and Psychology from LotusArise / UPSC Annual Reports; approximate cohort ranges for PSIR, Anthropology, and Mathematics).
+      </figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Optional</th>
+            <th class="num">Time to 1st Pass</th>
+            <th>Predictability Profile</th>
+            <th>Crowding &amp; Downside Risk</th>
+            <th>Fit With Your Constraints</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Psychology</td>
+            <td class="num">4–5 mo</td>
+            <td>Closed 160-topic core; 94.6% P2 repeat rate; scientific rubric</td>
+            <td>Tiny pool (197); high floor (262–290 in CSE 25)</td>
+            <td><span class="tag-win">Optimal</span> (zero Indian politics, engineering logic)</td>
+          </tr>
+          <tr>
+            <td>Sociology</td>
+            <td class="num">3.5–4.5 mo</td>
+            <td>Slightly higher unit concentration; strong GS1/Essay overlap</td>
+            <td>Severe crowding (1,836); 89-mark spread (212–301); rate fell 9.2%→7.8%</td>
+            <td><span class="tag-warn">Runner-up</span> (harder to stand out)</td>
+          </tr>
+          <tr>
+            <td>Anthropology</td>
+            <td class="num">4–5 mo</td>
+            <td>Compact static core + diagrams; high repeat rate</td>
+            <td>Heavy crowding (~1,200+); strict examiner penalty on generic notes</td>
+            <td><span class="tag-warn">Crowded</span> (no edge over Psychology)</td>
+          </tr>
+          <tr>
+            <td>PSIR</td>
+            <td class="num">6–7 mo</td>
+            <td>High overlap with GS2, but heavy current-affairs drift</td>
+            <td>Extreme crowding (~2,000+); heavy Indian politics &amp; daily updates</td>
+            <td><span class="tag-warn">Eliminated</span> (fails time &amp; politics filters)</td>
+          </tr>
+          <tr>
+            <td>Philosophy</td>
+            <td class="num">3–4 mo</td>
+            <td>Shortest syllabus, abstract analytical arguments</td>
+            <td>Small pool, but volatile subjective marking &amp; low 300+ frequency</td>
+            <td><span class="tag-warn">High Variance</span> (lower ceiling)</td>
+          </tr>
+          <tr>
+            <td>Economics</td>
+            <td class="num">6–8 mo</td>
+            <td>Quantitative + policy models; strong GS3 overlap</td>
+            <td>Requires technical graduate-level rigor + constant Indian data updates</td>
+            <td><span class="tag-warn">Heavy Lift</span> (violates minimum study)</td>
+          </tr>
+          <tr>
+            <td>Mathematics</td>
+            <td class="num">9–12 mo</td>
+            <td>Zero subjectivity; highest raw ceiling (330+)</td>
+            <td>Brutal time cost after 4–5 yr gap; zero GS overlap; binary partial credit</td>
+            <td><span class="tag-warn">Eliminated</span> (fails time cap)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 2: Full-Bleed Band — Does Predictability Apply Everywhere? -->
+  <section class="full-band">
+    <div class="measure">
+      <h2>Does PYQ predictability work in every UPSC optional?</h2>
+      <p>
+        Yes—<strong>topic repetition exists in almost every static optional</strong> (Sociology, Anthropology, Philosophy, Geography, Psychology).
+        What changes across subjects is whether predicting the topic actually translates into a <strong>300+ outlier score</strong>.
+      </p>
+    </div>
+
+    <div class="split-2">
+      <div class="col-item">
+        <h3>Why crowded Humanities optionals cap your edge</h3>
+        <p>
+          In Sociology or PSIR, predicting a question on caste, secularism, or Marx puts you on the exact same starting line as 1,800 other candidates
+          who read the same coaching handouts. Because evaluation is relative within the cohort, predictability gives you <em>survival</em> (250–260),
+          not outlier alpha (300+).
+        </p>
+      </div>
+      <div class="col-item">
+        <h3>Why Psychology converts predictability into outlier alpha</h3>
+        <p>
+          In Psychology, the cohort is tiny (~200 writers), coaching infrastructure is thin, and most candidates write flat textbook summaries.
+          Once you master the 160-topic core and upgrade <strong>Form</strong> (researcher names, landmark experiments, boxed diagrams, fresh Indian schemes),
+          you immediately separate into the top 1–2% of the grading curve.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Table 2 — Empirical Head-to-Head: Psychology vs Sociology -->
+  <section class="sec">
+    <div class="measure">
+      <h2>Empirical head-to-head: Psychology (751 Qs) vs. Sociology (722 Qs)</h2>
+      <p>
+        Comparing our full multi-year parsed PYQ datasets side by side confirms the exact trade-off:
+        Sociology wins marginally on unit concentration and GS1 overlap, while Psychology wins decisively on
+        <strong>cohort uncrowdedness, downside floor, CSE 2025 average, and zero Indian domestic politics</strong>.
+      </p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Quantitative / Game-Theoretic Factor</th>
+            <th>Psychology Optional</th>
+            <th>Sociology Optional</th>
+            <th>Winner for Your Goal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Unit Entropy (<span class="mono">H_norm</span>, lower = more concentrated)</td>
+            <td>P1 <span class="mono">0.9983</span> · P2 <span class="mono">0.9979</span> (uniform)</td>
+            <td>P1 <span class="mono">0.9760</span> · P2 <span class="mono">0.9844</span></td>
+            <td>Sociology (slight)</td>
+          </tr>
+          <tr>
+            <td>Mains Cohort Crowding (2022 writers)</td>
+            <td><strong>197 writers</strong></td>
+            <td>1,836 writers (9.3× larger)</td>
+            <td><span class="tag-win">Psychology (huge)</span></td>
+          </tr>
+          <tr>
+            <td>3-Year Success Rate Trend (2020–2022)</td>
+            <td><strong>8.4%</strong> (stable)</td>
+            <td>8.4% avg (falling: 9.2% → 8.5% → 7.8%)</td>
+            <td><span class="tag-win">Psychology</span></td>
+          </tr>
+          <tr>
+            <td>CSE 2025 Selected Marks (Avg / Min–Max)</td>
+            <td><strong>275</strong> (262–290; 28-pt range, n=3)</td>
+            <td>260 (212–301; 89-pt range, n=41)</td>
+            <td><span class="tag-win">Psychology</span></td>
+          </tr>
+          <tr>
+            <td>GS / Essay Overlap</td>
+            <td>GS4 Ethics (highest-scoring GS, 115 avg) + Essay</td>
+            <td>GS1 Indian Society + GS2 Social Justice + Essay</td>
+            <td>Sociology</td>
+          </tr>
+          <tr>
+            <td>Scientific Objectivity &amp; Zero-Politics Fit</td>
+            <td>Experiments, stats, clinical/OB models; zero politics</td>
+            <td>Heavy Indian caste/religion/political sociology</td>
+            <td><span class="tag-win">Psychology</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <blockquote class="pullquote">
+      <p>Predictability gets you into the room; an uncrowded grading pool with an objective experimental rubric is what lets you walk out at 300+.</p>
+    </blockquote>
+  </section>
+
+  <!-- Sources -->
+  <section class="sec sec-rule">
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li><a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise — UPSC Optional Subject Success Rates &amp; Candidate Counts (2020–2022)</a></li>
+      <li><a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS — UPSC CSE 2025 Optional Subject Marks Analysis (245 Selected Candidates)</a></li>
+      <li><a href="https://www.drishtiias.com/upsc-optional-subjects/psychology" target="_blank" rel="noopener noreferrer">Drishti IAS — UPSC Psychology Optional 2017–2026 Question Papers</a> and <a href="https://edukemy.com/blog/upsc-mains-2016-psychology-optional-previous-year-paper/" target="_blank" rel="noopener noreferrer">Edukemy 2016 Papers</a></li>
+      <li><a href="https://www.legacyias.com/psychology-optional-strategy/" target="_blank" rel="noopener noreferrer">Legacy IAS — Psychology Optional Strategy &amp; Booklist</a></li>
+      <li><a href="https://acmeias.com/upsc-mains-answer-writing/psychology" target="_blank" rel="noopener noreferrer">Acme AI — UPSC Psychology Optional 300+ Answer-Writing Rubric</a></li>
+    </ol>
+  </section>
+
+</div>
+</body>
+</html>

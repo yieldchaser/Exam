@@ -1,0 +1,122 @@
+year,section,qno,form,word_count,syntax_class,psych_overlap,prompt,archetype
+2026,A,1,PHIL,6,PARADOX_CHIASMUS,1,Oxymorons reflect the ironies of life.,truth_reality_perspective
+2026,A,2,PHIL,6,MAXIM_APHORISM,1,A grateful mind is very beautiful.,self_mastery_inner_peace
+2026,A,3,PHIL,6,METAPHOR_ALLEGORY,1,A thorn is a changed bud.,adversity_resilience_growth
+2026,A,4,PHIL,11,METAPHOR_ALLEGORY,1,"When two elephants fight, it is the grass that gets trampled.",power_conflict_strategy
+2026,B,5,PHIL,7,METAPHOR_ALLEGORY,1,Nature is the symbol of the spirit.,nature_ecology_harmony
+2026,B,6,PHIL,11,BINARY_ANTITHESIS,1,A well-educated mind will always have more questions than answers.,inquiry_doubt_education
+2026,B,7,PHIL,8,MAXIM_APHORISM,1,Shelving hard decisions is the least ethical course.,ethics_duty_moral_courage
+2026,B,8,PHIL,9,PARADOX_CHIASMUS,1,A good leader is one who follows the followers.,community_compassion_leadership
+2025,A,1,PHIL,4,MAXIM_APHORISM,1,Truth knows no color.,truth_reality_perspective
+2025,A,2,PHIL,12,PARADOX_CHIASMUS,1,The supreme art of war is to subdue the enemy without fighting.,power_conflict_strategy
+2025,A,3,PHIL,8,MAXIM_APHORISM,1,Thought finds a world and creates one also.,creativity_vision_ideas
+2025,A,4,PHIL,7,MAXIM_APHORISM,1,Best lessons are learnt through bitter experiences.,adversity_resilience_growth
+2025,B,5,PHIL,9,METAPHOR_ALLEGORY,1,Muddy water is best cleared by leaving it alone.,process_journey_patience
+2025,B,6,PHIL,9,MAXIM_APHORISM,1,The years teach much which the days never know.,process_journey_patience
+2025,B,7,PHIL,13,METAPHOR_ALLEGORY,1,"It is best to see life as a journey, not as a destination.",process_journey_patience
+2025,B,8,PHIL,8,BINARY_ANTITHESIS,1,Contentment is natural wealth; luxury is artificial poverty.,self_mastery_inner_peace
+2024,A,1,PHIL,7,METAPHOR_ALLEGORY,1,Forests precede civilizations and deserts follow them.,nature_ecology_harmony
+2024,A,2,PHIL,12,METAPHOR_ALLEGORY,1,The empires of the future will be the empires of the mind.,creativity_vision_ideas
+2024,A,3,PHIL,10,PARADOX_CHIASMUS,1,There is no path to happiness; Happiness is the path.,self_mastery_inner_peace
+2024,A,4,PHIL,8,MAXIM_APHORISM,1,The doubter is a true man of science.,inquiry_doubt_education
+2024,B,5,POLICY,15,DIRECT_POLICY_PROPOSITION,1,"Social media is triggering 'Fear of Missing Out' amongst the youth, precipitating depression and loneliness.",tech_progress_humanity
+2024,B,6,PHIL,14,BINARY_ANTITHESIS,1,"Nearly all men can stand adversity, but to test the character, give him power.",power_conflict_strategy
+2024,B,7,PHIL,8,MAXIM_APHORISM,1,All ideas having large consequences are always simple.,creativity_vision_ideas
+2024,B,8,PHIL,13,BINARY_ANTITHESIS,1,The cost of being wrong is less than the cost of doing nothing.,ethics_duty_moral_courage
+2023,A,1,PHIL,15,METAPHOR_ALLEGORY,1,"Thinking is like a game, it does not begin unless there is an opposite team.",inquiry_doubt_education
+2023,A,2,PHIL,11,BINARY_ANTITHESIS,1,Visionary decision-making happens at the intersection of intuition and logic.,creativity_vision_ideas
+2023,A,3,PHIL,6,PARADOX_CHIASMUS,1,Not all who wander are lost.,process_journey_patience
+2023,A,4,PHIL,15,METAPHOR_ALLEGORY,1,Inspiration for creativity springs from the effort to look for the magical in the mundane.,creativity_vision_ideas
+2023,B,5,PHIL,13,BINARY_ANTITHESIS,1,"Girls are weighed down by restrictions, boys with demands - two equally harmful disciplines.",society_gender_justice
+2023,B,6,PHIL,6,PARADOX_CHIASMUS,0,Mathematics is the music of reason.,inquiry_doubt_education
+2023,B,7,PHIL,13,BINARY_ANTITHESIS,1,A society that has more justice is a society that needs less charity.,society_gender_justice
+2023,B,8,PHIL,14,MAXIM_APHORISM,1,Education is what remains after one has forgotten what one has learned in school.,inquiry_doubt_education
+2022,A,1,PHIL,9,METAPHOR_ALLEGORY,1,Forests are the best case studies for economic excellence.,nature_ecology_harmony
+2022,A,2,PHIL,8,PARADOX_CHIASMUS,0,Poets are the unacknowledged legislators of the world.,creativity_vision_ideas
+2022,A,3,PHIL,15,MAXIM_APHORISM,1,History is a series of victories won by the scientific man over the romantic man.,history_change_flux
+2022,A,4,PHIL,14,METAPHOR_ALLEGORY,1,"A ship in harbour is safe, but that is not what ship is for.",adversity_resilience_growth
+2022,B,5,PHIL,12,PARADOX_CHIASMUS,1,The time to repair the roof is when the sun is shining.,process_journey_patience
+2022,B,6,PHIL,8,METAPHOR_ALLEGORY,1,You cannot step twice in the same river.,history_change_flux
+2022,B,7,PHIL,9,PARADOX_CHIASMUS,1,A smile is the chosen vehicle for all ambiguities.,community_compassion_leadership
+2022,B,8,PHIL,18,BINARY_ANTITHESIS,1,"Just because you have a choice, it does not mean that any of them has to be right.",ethics_duty_moral_courage
+2021,A,1,PHIL,10,MAXIM_APHORISM,1,The process of self-discovery has now been technologically outsourced.,tech_progress_humanity
+2021,A,2,PHIL,18,BINARY_ANTITHESIS,1,Your perception of me is a reflection of you; my reaction to you is an awareness of me.,truth_reality_perspective
+2021,A,3,PHIL,10,PARADOX_CHIASMUS,1,"Philosophy of wantlessness is Utopian, while materialism is a chimera.",self_mastery_inner_peace
+2021,A,4,PHIL,9,PARADOX_CHIASMUS,1,The real is rational and the rational is real.,truth_reality_perspective
+2021,B,5,PHIL,8,PARADOX_CHIASMUS,1,Hand that rocks the cradle rules the world.,society_gender_justice
+2021,B,6,PHIL,9,BINARY_ANTITHESIS,1,"What is research, but a blind date with knowledge!",inquiry_doubt_education
+2021,B,7,PHIL,11,PARADOX_CHIASMUS,0,"History repeats itself, first as a tragedy, second as a farce.",history_change_flux
+2021,B,8,PHIL,7,BINARY_ANTITHESIS,1,There are better practices to 'best practices'.,inquiry_doubt_education
+2020,A,1,PHIL,11,METAPHOR_ALLEGORY,1,Life is a long journey between human being and being humane.,community_compassion_leadership
+2020,A,2,PHIL,9,MAXIM_APHORISM,1,Mindful manifesto is the catalyst to a tranquil self.,self_mastery_inner_peace
+2020,A,3,PHIL,18,PARADOX_CHIASMUS,1,"Ships do not sink because of water around them, ships sink because of water that gets into them.",self_mastery_inner_peace
+2020,A,4,PHIL,5,MAXIM_APHORISM,1,Simplicity is the ultimate sophistication.,self_mastery_inner_peace
+2020,B,5,PHIL,10,MAXIM_APHORISM,1,"Culture is what we are, civilization is what we have.",society_gender_justice
+2020,B,6,POLICY,17,DIRECT_POLICY_PROPOSITION,1,There can be no social justice without economic prosperity but economic prosperity without social justice is meaningless.,society_gender_justice
+2020,B,7,POLICY,13,DIRECT_POLICY_PROPOSITION,1,Patriarchy is the least noticed yet the most significant structure of social inequality.,society_gender_justice
+2020,B,8,POLICY,8,DIRECT_POLICY_PROPOSITION,0,Technology as the silent factor in international relations.,tech_progress_humanity
+2019,A,1,PHIL,3,MAXIM_APHORISM,1,Wisdom finds truth.,truth_reality_perspective
+2019,A,2,PHIL,12,BINARY_ANTITHESIS,1,"Values are not what humanity is, but what humanity ought to be.",ethics_duty_moral_courage
+2019,A,3,PHIL,11,BINARY_ANTITHESIS,1,Best for an individual is not necessarily best for the society.,community_compassion_leadership
+2019,A,4,PHIL,12,BINARY_ANTITHESIS,1,Courage to accept and dedication to improve are two keys to success.,adversity_resilience_growth
+2019,B,5,POLICY,17,DIRECT_POLICY_PROPOSITION,1,"South-Asian societies are woven not around the state, but around their plural cultures and plural identities.",society_gender_justice
+2019,B,6,POLICY,14,DIRECT_POLICY_PROPOSITION,1,Neglect of primary health care and education in India are reasons for its backwardness.,economy_state_governance
+2019,B,7,POLICY,9,DIRECT_POLICY_PROPOSITION,1,Biased media is a real threat to Indian democracy.,truth_reality_perspective
+2019,B,8,POLICY,17,DIRECT_POLICY_PROPOSITION,1,Rise of Artificial Intelligence: the threat of jobless future or better job opportunities through reskilling and upskilling.,tech_progress_humanity
+2018,A,1,POLICY,8,DIRECT_POLICY_PROPOSITION,0,Alternative technologies for a climate change resilient India.,nature_ecology_harmony
+2018,A,2,PHIL,12,MAXIM_APHORISM,1,A good life is one inspired by love and guided by knowledge.,community_compassion_leadership
+2018,A,3,PHIL,8,MAXIM_APHORISM,1,Poverty anywhere is a threat to prosperity everywhere.,society_gender_justice
+2018,A,4,POLICY,8,DIRECT_POLICY_PROPOSITION,0,Management of Indian border disputes - a complex task.,power_conflict_strategy
+2018,B,5,PHIL,9,BINARY_ANTITHESIS,1,Customary morality cannot be a guide to modern life.,ethics_duty_moral_courage
+2018,B,6,PHIL,11,MAXIM_APHORISM,1,'The past' is a permanent dimension of human consciousness and values.,history_change_flux
+2018,B,7,PHIL,11,MAXIM_APHORISM,1,A people that values its privileges above its principles loses both.,ethics_duty_moral_courage
+2018,B,8,PHIL,10,BINARY_ANTITHESIS,1,"Reality does not conform to the ideal, but confirms it.",truth_reality_perspective
+2017,A,1,POLICY,17,DIRECT_POLICY_PROPOSITION,0,Farming has lost the ability to be a source of subsistence for majority of farmers in India.,economy_state_governance
+2017,A,2,POLICY,15,DIRECT_POLICY_PROPOSITION,0,Impact of new economic measures on fiscal ties between the union and states in India.,economy_state_governance
+2017,A,3,PHIL,9,MAXIM_APHORISM,1,Destiny of a nation is shaped in its classrooms.,inquiry_doubt_education
+2017,A,4,POLICY,14,DIRECT_POLICY_PROPOSITION,0,Has the Non-Alignment Movement (NAM) lost its relevance in a multi-polar world?,power_conflict_strategy
+2017,B,5,PHIL,7,MAXIM_APHORISM,1,Joy is the simplest form of gratitude.,self_mastery_inner_peace
+2017,B,6,POLICY,9,DIRECT_POLICY_PROPOSITION,1,Fulfillment of 'new woman' in India is a myth.,society_gender_justice
+2017,B,7,PHIL,10,BINARY_ANTITHESIS,1,We may brave human laws but cannot resist natural laws.,nature_ecology_harmony
+2017,B,8,POLICY,7,DIRECT_POLICY_PROPOSITION,1,Social media is inherently a selfish medium.,tech_progress_humanity
+2016,A,1,POLICY,8,DIRECT_POLICY_PROPOSITION,1,"If development is not engendered, it is endangered.",society_gender_justice
+2016,A,2,PHIL,9,MAXIM_APHORISM,1,"Need brings greed, if greed increases it spoils bread.",self_mastery_inner_peace
+2016,A,3,POLICY,7,DIRECT_POLICY_PROPOSITION,0,Water disputes between States in federal India.,economy_state_governance
+2016,A,4,POLICY,11,DIRECT_POLICY_PROPOSITION,1,Innovation is the key determinant of economic growth and social welfare.,creativity_vision_ideas
+2016,B,5,POLICY,5,DIRECT_POLICY_PROPOSITION,0,Cooperative federalism: Myth or reality.,economy_state_governance
+2016,B,6,POLICY,14,DIRECT_POLICY_PROPOSITION,1,Cyberspace and Internet: Blessing or curse to the human civilization in the long run.,tech_progress_humanity
+2016,B,7,POLICY,13,DIRECT_POLICY_PROPOSITION,0,Near jobless growth in India: An anomaly or an outcome of economic reforms.,economy_state_governance
+2016,B,8,POLICY,10,DIRECT_POLICY_PROPOSITION,1,Digital Economy: A leveller or a source of economic inequality.,tech_progress_humanity
+2015,A,1,PHIL,10,BINARY_ANTITHESIS,1,Lending hands to someone is better than giving a dole.,community_compassion_leadership
+2015,A,2,PHIL,6,BINARY_ANTITHESIS,1,Quick but steady wins the race.,process_journey_patience
+2015,A,3,PHIL,9,MAXIM_APHORISM,1,Character of an institution is reflected in its leader.,ethics_duty_moral_courage
+2015,A,4,PHIL,17,BINARY_ANTITHESIS,1,"Education without values, as useful as it is, seems rather to make a man more clever devil.",inquiry_doubt_education
+2015,B,5,POLICY,4,DIRECT_POLICY_PROPOSITION,1,Technology cannot replace manpower.,tech_progress_humanity
+2015,B,6,POLICY,7,DIRECT_POLICY_PROPOSITION,1,Crisis faced in India - moral or economic.,ethics_duty_moral_courage
+2015,B,7,PHIL,7,BINARY_ANTITHESIS,1,Dreams which should not let India sleep.,creativity_vision_ideas
+2015,B,8,POLICY,5,DIRECT_POLICY_PROPOSITION,0,Can capitalism bring inclusive growth?,economy_state_governance
+2014,A,1,PHIL,6,MAXIM_APHORISM,1,With greater power comes greater responsibility.,ethics_duty_moral_courage
+2014,A,2,POLICY,10,DIRECT_POLICY_PROPOSITION,1,Is the growing level of competition good for the youth?,adversity_resilience_growth
+2014,A,3,POLICY,11,DIRECT_POLICY_PROPOSITION,1,Are the standardized tests good measure of academic ability or progress?,inquiry_doubt_education
+2014,A,4,PHIL,8,MAXIM_APHORISM,1,Words are sharper than the two-edged sword.,truth_reality_perspective
+2014,B,5,POLICY,17,DIRECT_POLICY_PROPOSITION,0,Was it the policy paralysis or the paralysis of implementation which slowed the growth of our country?,economy_state_governance
+2014,B,6,POLICY,7,DIRECT_POLICY_PROPOSITION,1,Is sting operation an invasion on privacy?,ethics_duty_moral_courage
+2014,B,7,POLICY,11,DIRECT_POLICY_PROPOSITION,1,Fifty Golds in Olympics: Can this be a reality for India?,adversity_resilience_growth
+2014,B,8,POLICY,10,DIRECT_POLICY_PROPOSITION,0,Tourism: Can this be the next big thing for India?,economy_state_governance
+2013,A,1,PHIL,10,MAXIM_APHORISM,1,Be the change you want to see in others - Gandhiji.,ethics_duty_moral_courage
+2013,A,2,POLICY,8,DIRECT_POLICY_PROPOSITION,1,Is the colonial mentality hindering India's success?,history_change_flux
+2013,A,3,POLICY,23,DIRECT_POLICY_PROPOSITION,1,GDP (Gross Domestic Product) along with GDH (Gross Domestic Happiness) would be the right indices for judging the well-being of a country.,economy_state_governance
+2013,A,4,POLICY,14,DIRECT_POLICY_PROPOSITION,0,Science and Technology are the panaceas for the growth and security of the nation.,tech_progress_humanity
+2012,A,1,POLICY,5,DIRECT_POLICY_PROPOSITION,1,Indian women in international sports.,society_gender_justice
+2012,A,2,POLICY,4,DIRECT_POLICY_PROPOSITION,0,Cultivation of organic foods.,nature_ecology_harmony
+2012,A,3,POLICY,8,DIRECT_POLICY_PROPOSITION,0,Foreign Direct Investment in retail - boon or bane?,economy_state_governance
+2012,A,4,POLICY,11,DIRECT_POLICY_PROPOSITION,0,How effective are our systems and institutions in dealing with disasters?,economy_state_governance
+2012,A,5,POLICY,5,DIRECT_POLICY_PROPOSITION,0,Food security - legislation and implementation.,economy_state_governance
+2011,A,1,POLICY,12,DIRECT_POLICY_PROPOSITION,0,"Creation of smaller states and the consequent administrative, economic and developmental implications.",economy_state_governance
+2011,A,2,POLICY,11,DIRECT_POLICY_PROPOSITION,1,Does Indian cinema shape our popular culture or merely reflect it?,society_gender_justice
+2011,A,3,POLICY,9,DIRECT_POLICY_PROPOSITION,1,"Credit-based higher education system - status, opportunities, and challenges.",inquiry_doubt_education
+2011,A,4,POLICY,15,DIRECT_POLICY_PROPOSITION,1,"In the Indian context, both human intelligence and technical intelligence are crucial in combating terrorism.",power_conflict_strategy
+2010,A,1,PHIL,8,BINARY_ANTITHESIS,0,Geography may remain the same; history need not.,history_change_flux
+2010,A,2,POLICY,15,DIRECT_POLICY_PROPOSITION,1,Should a moratorium be imposed on all fresh mining in tribal areas of the country?,nature_ecology_harmony
+2010,A,3,POLICY,10,DIRECT_POLICY_PROPOSITION,1,Preparedness of our society for India's global leadership role.,power_conflict_strategy
+2010,A,4,POLICY,16,DIRECT_POLICY_PROPOSITION,1,From traditional Indian philanthropy to the Gates-Buffett model - a natural progression or a paradigm shift?,community_compassion_leadership
