@@ -97,10 +97,16 @@
       <div id="bars"></div>
     </div>
     <div class="card">
-      <h2>Preparation Coverage (Pie Breakdown)</h2>
-      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
-        <svg id="pie" width="150" height="150" viewBox="0 0 32 32"></svg>
-        <div id="legend" style="font-size:12px;line-height:1.7;"></div>
+      <h2>Preparation Coverage (Click Slice to Filter)</h2>
+      <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+        <div style="position:relative;width:160px;height:160px;flex-shrink:0;">
+          <svg id="pie" width="160" height="160" viewBox="0 0 36 36" style="transform:rotate(-90deg);cursor:pointer;"></svg>
+          <div id="pie-center" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:18px;">
+            <strong id="pie-val" style="font-size:18px;line-height:1.1;">999</strong>
+            <span id="pie-lbl" style="font-size:10px;color:#6b675f;line-height:1.2;">Total Files</span>
+          </div>
+        </div>
+        <div id="legend" style="font-size:12px;line-height:1.75;flex:1;min-width:160px;"></div>
       </div>
     </div>
   </div>
@@ -128,27 +134,57 @@ document.getElementById('bars').innerHTML = VAULT.map((s, i) => `
   </div>
 `).join('');
 
-// Render SVG Pie
+// Render Interactive SVG Donut
 const total = VAULT.reduce((a, b) => a + b.count, 0) || 1;
 let acc = 0;
 const pie = document.getElementById('pie');
 const legend = document.getElementById('legend');
+const pieVal = document.getElementById('pie-val');
+const pieLbl = document.getElementById('pie-lbl');
+document.getElementById('pie-val').textContent = total;
+
+function selectModule(secId) {
+  document.querySelectorAll('.pill').forEach(b => {
+    b.classList.toggle('active', b.dataset.sec === secId);
+  });
+  activeSec = secId;
+  render();
+}
+
 VAULT.forEach((s, i) => {
   if (!s.count) return;
   const pct = (s.count / total) * 100;
   const c = COLORS[i % COLORS.length];
+  const shortName = s.title.split(' (')[0];
   const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-  circle.setAttribute('r', '15.915');
-  circle.setAttribute('cx', '16');
-  circle.setAttribute('cy', '16');
+  circle.setAttribute('r', '13.5');
+  circle.setAttribute('cx', '18');
+  circle.setAttribute('cy', '18');
   circle.setAttribute('fill', 'transparent');
   circle.setAttribute('stroke', c);
-  circle.setAttribute('stroke-width', '32');
-  circle.setAttribute('stroke-dasharray', `${pct} ${100 - pct}`);
-  circle.setAttribute('stroke-dashoffset', `${-acc}`);
+  circle.setAttribute('stroke-width', '6.5');
+  circle.setAttribute('stroke-dasharray', `${pct * 0.8482} ${84.82 - pct * 0.8482}`);
+  circle.setAttribute('stroke-dashoffset', `${-acc * 0.8482}`);
+  circle.style.transition = 'stroke-width 0.15s ease, opacity 0.15s ease';
+  circle.addEventListener('mouseenter', () => {
+    circle.setAttribute('stroke-width', '8');
+    pieVal.textContent = s.count;
+    pieLbl.textContent = `${shortName} (${pct.toFixed(1)}%)`;
+  });
+  circle.addEventListener('mouseleave', () => {
+    circle.setAttribute('stroke-width', '6.5');
+    pieVal.textContent = total;
+    pieLbl.textContent = 'Total Files';
+  });
+  circle.addEventListener('click', () => selectModule(activeSec === s.id ? 'all' : s.id));
   pie.appendChild(circle);
   acc += pct;
-  legend.innerHTML += `<div><span style="display:inline-block;width:10px;height:10px;background:${c};border-radius:2px;margin-right:6px;"></span>${s.title.split(' (')[0]}: <strong>${s.count}</strong> (${pct.toFixed(1)}%)</div>`;
+
+  const row = document.createElement('div');
+  row.style.cursor = 'pointer';
+  row.innerHTML = `<span style="display:inline-block;width:10px;height:10px;background:${c};border-radius:2px;margin-right:6px;"></span>${shortName}: <strong>${s.count}</strong> (${pct.toFixed(1)}%)`;
+  row.addEventListener('click', () => selectModule(activeSec === s.id ? 'all' : s.id));
+  legend.appendChild(row);
 });
 
 let activeSec = 'all';
