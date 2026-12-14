@@ -57,7 +57,7 @@
   .file-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
   .file-meta { font-size: 10.5px; color: #6b675f; white-space: nowrap; }
   .bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 12px; }
-  .bar-label { width: 175px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+  .bar-label { width: 210px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
   .bar-track { flex: 1; height: 10px; background: #f0ede6; border-radius: 999px; overflow: hidden; }
   .bar-fill { height: 100%; background: #141414; border-radius: 999px; }
   .bar-val { width: 36px; text-align: right; font-weight: 700; }
@@ -67,6 +67,7 @@
   .md-table td { padding: 6px 8px; border-bottom: 1px solid #e2ded5; vertical-align: top; }
   .tag-pill { display: inline-block; background: #f6f4ee; border: 1px solid #d6d1c4; border-radius: 4px; padding: 1px 5px; font-family: monospace; font-size: 11px; color: #991b1b; }
 </style>
+<style>@media(max-width:640px){.suite-bar{overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.suite-bar::-webkit-scrollbar{display:none;}.suite-bar a{flex:0 0 auto!important;padding:7px 10px!important;}}</style>
 </head>
 <body>
 <div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #e2ded5;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
@@ -224,6 +225,7 @@ function formatInlineMd(txt) {
     if (line.startsWith('### ')) out.push(`<h4 style="margin:12px 0 4px;">${inlineFmt(line.slice(4))}</h4>`);
     else if (line.startsWith('## ')) out.push(`<h3 style="margin:14px 0 6px;font-family:Georgia,serif;">${inlineFmt(line.slice(3))}</h3>`);
     else if (line.startsWith('# ')) out.push(`<h2 style="margin:16px 0 8px;font-family:Georgia,serif;">${inlineFmt(line.slice(2))}</h2>`);
+    else if (line.startsWith('- ') || line.startsWith('* ')) out.push(`<div style="padding-left:14px;margin-bottom:3px;">&bull; ${inlineFmt(line.slice(2))}</div>`);
     else if (line === '') out.push('<div style="height:6px;"></div>');
     else out.push(`<p style="margin-bottom:4px;">${inlineFmt(line)}</p>`);
   }
@@ -275,7 +277,7 @@ function render() {
           <details class="subgrp" ${openAttr}>
             <summary>
               <span>${sg.name}</span>
-              <span class="sub-count">${filtered.length} files</span>
+              <span class="sub-count">${filtered.length} ${filtered.length===1?'file':'files'}</span>
             </summary>
             <div class="file-grid">
               ${filtered.map(f => `
@@ -294,7 +296,7 @@ function render() {
         <div class="sec" id="${s.id}">
           <div class="sec-head">
             <h3>${s.title}</h3>
-            <span class="badge">${matchedCount} files</span>
+            <span class="badge">${matchedCount} ${matchedCount===1?'file':'files'}</span>
           </div>
           ${subHtml}
         </div>
