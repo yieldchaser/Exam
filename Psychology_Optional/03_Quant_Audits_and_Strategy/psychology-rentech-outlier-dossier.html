@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RenTech Quant Audit &amp; 300+ Outlier Playbook — UPSC Psychology Optional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*
+  Design decisions:
+  Tier 3 Utilitarian / Deep Research · numeral-led compact answer-first hero ·
+  section order: hero -> game-theoretic optional verdict (Table 1) -> Markov hazard curve (SVG 1) ->
+  combinatorial 5-of-8 set-cover optimizer & unit-mixing proof (SVG 2 + Table 3) ->
+  full-bleed outlier marking band (Manish Kumar / Bhuvaneshram / Manasvi + Table 2) -> pull quote -> sources ·
+  fonts: Space Grotesk (display) + Inter (body) + JetBrains Mono (table headers, axis ticks, inline numerics) ·
+  palette: Cool slate-white #F8FAFC surface, #EEF2F6 single full-bleed band, #0F172A ink,
+  #3730A3 indigo accent (#272082 text AAA), #B45309 amber-rust accent-2 (#8A3D06 text AAA) ·
+  image radius: 0 (SVG quantitative charts only) ·
+  emphasis moment: asymmetric hero split with +25.0 marks emphasis numeral ·
+  signature element: Empirical Markov Hazard Curve SVG ·
+  chart types: dual-series Markov hazard line SVG + grouped bar OOS optimizer comparison SVG
+*/
+:root {
+  --paper: #F8FAFC;
+  --band: #EEF2F6;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #3730A3;
+  --accent-text: #272082;
+  --accent-2: #B45309;
+  --accent-2-text: #8A3D06;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.page {
+  padding: 56px clamp(24px, 8.5vw, 112px) 84px;
+}
+
+.measure { max-width: 68ch; }
+
+/* Hero split (text left, emphasis numeral right) */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: end;
+  padding-bottom: 34px;
+  border-bottom: 2px solid var(--ink);
+}
+
+h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(36px, 4.1vw, 50px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+
+.deck {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink2);
+  margin: 0;
+  max-width: 60ch;
+}
+
+.hero-stat {
+  border-left: 2px solid var(--accent);
+  padding-left: 22px;
+}
+
+.hero-num {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(44px, 5vw, 66px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--accent-text);
+  white-space: nowrap;
+  margin-bottom: 8px;
+}
+
+.hero-stat p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink2);
+  margin: 0;
+}
+
+/* Headings & prose */
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+p {
+  margin: 0 0 16px;
+  color: var(--ink2);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+p:last-child { margin-bottom: 0; }
+strong { color: var(--ink); font-weight: 600; }
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover { color: var(--ink); }
+
+.mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+/* Sections */
+.sec { margin-top: 64px; }
+.sec-rule { border-top: 1px solid var(--hair); padding-top: 32px; }
+
+/* Full-bleed band (max 1) */
+.full-band {
+  background: var(--band);
+  margin: 64px calc(-1 * clamp(24px, 8.5vw, 112px)) 0;
+  padding: 52px clamp(24px, 8.5vw, 112px) 56px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+/* Open multi-column strip */
+.cols-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.col-item {
+  border-top: 1px solid var(--hair);
+  padding-top: 16px;
+}
+
+/* Figures & SVGs */
+figure {
+  margin: 28px 0 32px;
+  padding: 0;
+}
+
+.fig-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+figcaption {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--mute);
+  margin-top: 10px;
+}
+
+svg.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Open Tables (max 3, 0 cards, 0 zebra stripes) */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+thead th {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--ink);
+  padding: 10px 12px 10px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  white-space: nowrap;
+}
+
+thead th.num, tbody td.num {
+  text-align: right;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  white-space: nowrap;
+  padding-right: 14px;
+}
+
+tbody td {
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  vertical-align: top;
+}
+
+tbody td:first-child {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.tag-win {
+  color: var(--accent-text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tag-warn {
+  color: var(--accent-2-text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Pull quote */
+.pullquote {
+  margin: 56px 0 0;
+  padding: 24px 0 24px 28px;
+  border-left: 3px solid var(--accent);
+  max-width: 62ch;
+}
+
+.pullquote p {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Sources */
+ol.sources {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: src;
+}
+
+ol.sources li {
+  counter-increment: src;
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink2);
+}
+
+ol.sources li::before {
+  content: counter(src) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 13px;
+  color: var(--mute);
+}
+
+@media (max-width: 840px) {
+  .hero-split { grid-template-columns: 1fr; gap: 24px; }
+  .cols-3 { grid-template-columns: 1fr; gap: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Hero -->
+  <header class="hero-split">
+    <div>
+      <h1>Uncrowded optional alpha beats higher raw predictability</h1>
+      <p class="deck">
+        Expanding our UPSC Psychology dataset with verbatim 2016 papers to <strong>751 sub-questions</strong>
+        (14 consecutive Paper 1 cycles, 2013–2026; 13 Paper 2 cycles) and running Renaissance-style hazard,
+        set-cover, and crowding tests shows why Psychology dominates your minimum-study selection vector—and
+        how a <strong>135-topic combinatorial basket</strong> plus topper-grade Form pushes you into the 300+ outlier tail.
+      </p>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num">+25.0 m</div>
+      <p>
+        Out-of-sample mark gain on Paper 1 (<span class="mono">206.2</span> vs. <span class="mono">181.2/250</span> at <span class="mono">K=80</span>)
+        by replacing naive topic frequency with a <strong>Greedy 5-of-8 Set-Cover Optimizer</strong>.
+      </p>
+    </div>
+  </header>
+
+  <!-- Section 1: Game-Theoretic Answer on Other Optionals -->
+  <section class="sec">
+    <div class="measure">
+      <h2>Would Sociology or another optional yield higher selection ROI?</h2>
+      <p>
+        A true quant never defends a prior pick out of confirmation bias, so here is the exact trade-off.
+        On raw syllabus unit concentration alone, <strong>Sociology is slightly more concentrated</strong>
+        (<span class="mono">H_norm = 0.9760</span> P1 and <span class="mono">0.9844</span> P2 across 722 PYQs vs. Psychology's
+        <span class="mono">0.9983</span> and <span class="mono">0.9979</span>), and it overlaps heavily with GS1 and Essay.
+        If your only goal were memorizing fewer chapters, Sociology or Anthropology would look competitive on paper.
+      </p>
+      <p>
+        In a relative-ranking game, however, <strong>crowding destroys alpha</strong>. Sociology had
+        <strong>1,836 Mains writers</strong> in 2022—over <strong>9× Psychology's 197 writers</strong>
+        (<a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise 2020–2022 data</a>)—all
+        reciting the exact same coaching notes. In CSE 2025, Sociology's selected-candidate spread stretched to
+        <strong>89 marks</strong> (<span class="mono">212</span> to <span class="mono">301</span>, mean <span class="mono">260/500</span>,
+        <span class="mono">n=41</span>), whereas Psychology averaged <strong>275/500</strong> with a tight <span class="mono">262–290</span> floor
+        (<a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS 2025 marks</a>).
+        Because UPSC scales and evaluates within each optional cohort, breaking into the top 1–2% outlier tail against ~200 mostly textbook-bound Psychology writers
+        requires far less differentiation cost than beating 1,800 hyper-coached Sociology writers.
+      </p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Optional Subject</th>
+            <th class="num">2022 Writers</th>
+            <th class="num">3y Success</th>
+            <th class="num">CSE 25 Avg (Range)</th>
+            <th>Minimum-Study Vector</th>
+            <th>Game-Theoretic Verdict</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Psychology</td>
+            <td class="num">197</td>
+            <td class="num">8.4%</td>
+            <td class="num">275 (262–290)</td>
+            <td>135–160 closed topics; 2–3 core books; zero politics</td>
+            <td><span class="tag-win">Pareto Optimal</span></td>
+          </tr>
+          <tr>
+            <td>Sociology</td>
+            <td class="num">1,836</td>
+            <td class="num">8.4% ↓</td>
+            <td class="num">260 (212–301)</td>
+            <td>Higher unit concentration, high GS1 overlap, heavy crowding</td>
+            <td><span class="tag-warn">High Variance</span></td>
+          </tr>
+          <tr>
+            <td>Anthropology</td>
+            <td class="num">1,200+</td>
+            <td class="num">~8.5%</td>
+            <td class="num">Crowded cohort</td>
+            <td>Compact static core, but intense anti-template scrutiny</td>
+            <td><span class="tag-warn">Crowded Alpha</span></td>
+          </tr>
+          <tr>
+            <td>PSIR</td>
+            <td class="num">2,000+</td>
+            <td class="num">~8.5%</td>
+            <td class="num">High CA drag</td>
+            <td>Massive Indian politics + current-affairs maintenance</td>
+            <td><span class="tag-warn">Fails Time Cap</span></td>
+          </tr>
+          <tr>
+            <td>Mathematics</td>
+            <td class="num">~350</td>
+            <td class="num">~7.5%</td>
+            <td class="num">330+ ceiling</td>
+            <td>Zero subjectivity, but 9–12 mo rebuild after 4–5 yr gap</td>
+            <td><span class="tag-warn">Fails Time Cap</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 2: RenTech Discovery 1 — Empirical Markov Hazard Curve -->
+  <section class="sec sec-rule">
+    <div class="measure">
+      <h2>Paper 1 exhibits real examiner cool-down; Paper 2 is nearly memoryless</h2>
+      <p>
+        Most aspirants fall for the gambler's fallacy: assuming any topic asked last year will not repeat next year.
+        We tested that hypothesis formally across all recurring micro-topics (<span class="mono">≥ 3</span> historical appearances;
+        674 post-first-hit trials in Paper 1 and 601 trials in Paper 2) by computing the exact empirical conditional hazard rate
+        <span class="mono">P(Hit in year t | Gap since last hit = g)</span>.
+      </p>
+      <p>
+        The two papers behave like completely different stochastic processes. In <strong>Paper 1</strong>, immediate back-to-back repeats drop to
+        <span class="mono">28.4%</span> (<span class="mono">75/264</span>), then climb monotonically to <span class="mono">45.2%</span> at a 4-year gap and
+        <span class="mono">45.9%</span> at a 5+ year gap—a <strong>+7.2 percentage-point cool-down effect</strong>
+        (<span class="mono">z = +1.94, p = 0.0519</span>). In <strong>Paper 2</strong>, however, topics repeat back-to-back
+        <strong>42.5% of the time</strong> (<span class="mono">116/273</span>) with no statistically significant cool-down
+        (<span class="mono">z = +0.80, p = 0.4258</span>). Trading rule: <em>overweight 4–5 year overdue topics in Paper 1, but never drop a 2026 Paper 2 topic.</em>
+      </p>
+    </div>
+
+    <figure>
+      <div class="fig-title">Paper 1 hit probability surges 1.6x after a 4-year gap, while Paper 2 stays flat above 40%</div>
+      <svg class="chart" viewBox="0 0 700 390" role="img" aria-label="Empirical Markov hazard rate curve comparing Paper 1 and Paper 2">
+        <!-- Gridlines Y: 20% to 60%, chart x=72..640, y=36..316 (7px per 1%) -->
+        <g stroke="#CBD5E1" stroke-width="1">
+          <line x1="72" y1="36" x2="640" y2="36"/>
+          <line x1="72" y1="106" x2="640" y2="106"/>
+          <line x1="72" y1="176" x2="640" y2="176"/>
+          <line x1="72" y1="246" x2="640" y2="246"/>
+          <line x1="72" y1="316" x2="640" y2="316" stroke="#0F172A" stroke-width="1.2"/>
+        </g>
+
+        <!-- Y-axis ticks -->
+        <g fill="#475569" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="end">
+          <text x="60" y="41">60%</text>
+          <text x="60" y="111">50%</text>
+          <text x="60" y="181">40%</text>
+          <text x="60" y="251">30%</text>
+          <text x="60" y="321">20%</text>
+        </g>
+
+        <!-- X-axis ticks: 5 buckets at x=120, 238, 356, 474, 592 -->
+        <g fill="#475569" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle">
+          <text x="120" y="342">1 yr</text>
+          <text x="238" y="342">2 yrs</text>
+          <text x="356" y="342">3 yrs</text>
+          <text x="474" y="342">4 yrs</text>
+          <text x="592" y="342">5+ yrs</text>
+        </g>
+
+        <!-- Axis titles -->
+        <text x="356" y="374" fill="#334155" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">Gap since micro-topic was last tested</text>
+        <text x="18" y="176" fill="#334155" font-family="Inter, sans-serif" font-size="13" text-anchor="middle" transform="rotate(-90 18 176)">Empirical probability of appearing (%)</text>
+
+        <!-- Paper 2 line (Amber-Rust #B45309):
+             1yr: 42.5% -> y=158.5
+             2yr: 50.3% -> y=103.9
+             3yr: 41.7% -> y=164.1
+             4yr: 43.9% -> y=148.7
+             5+yr: 40.6% -> y=171.8 -->
+        <polyline fill="none" stroke="#B45309" stroke-width="3"
+          points="120,158.5 238,103.9 356,164.1 474,148.7 592,171.8"/>
+        <g fill="#B45309">
+          <circle cx="120" cy="158.5" r="5"/>
+          <circle cx="238" cy="103.9" r="5"/>
+          <circle cx="356" cy="164.1" r="5"/>
+          <circle cx="474" cy="148.7" r="5"/>
+          <circle cx="592" cy="171.8" r="5"/>
+        </g>
+
+        <!-- Paper 1 line (Indigo #3730A3):
+             1yr: 28.4% -> y=257.2
+             2yr: 28.8% -> y=254.4
+             3yr: 35.5% -> y=207.5
+             4yr: 45.2% -> y=139.6
+             5+yr: 45.9% -> y=134.7 -->
+        <polyline fill="none" stroke="#3730A3" stroke-width="3"
+          points="120,257.2 238,254.4 356,207.5 474,139.6 592,134.7"/>
+        <g fill="#3730A3">
+          <circle cx="120" cy="257.2" r="5"/>
+          <circle cx="238" cy="254.4" r="5"/>
+          <circle cx="356" cy="207.5" r="5"/>
+          <circle cx="474" cy="139.6" r="5.5"/>
+          <circle cx="592" cy="134.7" r="5.5"/>
+        </g>
+
+        <!-- Direct non-overlapping labels -->
+        <text x="238" y="88" fill="#8A3D06" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Paper 2 (p = 0.43, flat)</text>
+        <text x="120" y="144" fill="#8A3D06" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">42.5%</text>
+        <text x="592" y="194" fill="#8A3D06" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">40.6%</text>
+
+        <text x="592" y="114" fill="#272082" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">Paper 1 (p = 0.052, cool-down)</text>
+        <text x="120" y="278" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">28.4%</text>
+        <text x="474" y="126" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">45.2%</text>
+        <text x="592" y="154" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">45.9%</text>
+      </svg>
+      <figcaption>
+        Units: Conditional hit probability across all recurring micro-topics (≥ 3 hits, 2013–2026: 60 Paper 1 tags, 674 trials; 56 Paper 2 tags, 601 trials). Two-proportion z-test compares Gap ≥ 2 years against immediate repeats (Gap = 1 year).
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- Section 3: Combinatorial Set-Cover Optimizer & Unit-Mixing Proof -->
+  <section class="sec sec-rule">
+    <div class="measure">
+      <h2>Combinatorial 5-of-8 optimization and the zero-single-unit proof</h2>
+      <p>
+        Standard PYQ lists rank topics by raw frequency, which ignores how UPSC's exam structure actually pays out.
+        Across all <strong>161 optional 50-mark questions</strong> (Q2–Q4 and Q6–Q8 across 2013–2026),
+        <strong>0.0% came from a single syllabus unit</strong>: exactly <span class="mono">90.4%</span> of Paper 1 optional questions
+        (<span class="mono">75/83</span>) and <span class="mono">85.9%</span> of Paper 2 optional questions (<span class="mono">67/78</span>)
+        deliberately bundle <strong>three distinct syllabus units</strong> into one 50-mark question.
+        Skipping even three chapters contaminates your optionality baskets with unanswerable 15- and 20-mark sub-parts.
+      </p>
+      <p>
+        When we replace naive frequency with a <strong>Greedy Marginal-Utility Set-Cover Optimizer</strong> trained on 2013–2022 to maximize the exact
+        5-of-8 payoff (Q1+Q5 compulsory + best 3-of-6 optional with ≥1 per section), out-of-sample 2023–2026 Paper 1 capture jumps by
+        <strong>+25.0 marks (+10.0 percentage points)</strong> at <span class="mono">K=80</span> topics (<span class="mono">206.2/250</span> vs. <span class="mono">181.2/250</span>).
+      </p>
+    </div>
+
+    <figure>
+      <div class="fig-title">Greedy 5-of-8 optimization captures +25.0 more out-of-sample Paper 1 marks at K = 80</div>
+      <svg class="chart" viewBox="0 0 700 370" role="img" aria-label="Grouped bar comparison of Naive Frequency vs Greedy 5-of-8 Optimizer on unseen 2023-2026 Paper 1">
+        <!-- Gridlines Y: 0 to 250 marks, chart x=72..650, y=36..306 (270px / 250 = 1.08px/mark) -->
+        <g stroke="#CBD5E1" stroke-width="1">
+          <line x1="72" y1="36" x2="650" y2="36"/>
+          <line x1="72" y1="90" x2="650" y2="90"/>
+          <line x1="72" y1="144" x2="650" y2="144"/>
+          <line x1="72" y1="198" x2="650" y2="198"/>
+          <line x1="72" y1="252" x2="650" y2="252"/>
+          <line x1="72" y1="306" x2="650" y2="306" stroke="#0F172A" stroke-width="1.2"/>
+        </g>
+
+        <g fill="#475569" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="end">
+          <text x="60" y="41">250</text>
+          <text x="60" y="95">200</text>
+          <text x="60" y="149">150</text>
+          <text x="60" y="203">100</text>
+          <text x="60" y="257">50</text>
+          <text x="60" y="311">0</text>
+        </g>
+
+        <!-- Legend (top left inside open chart space) -->
+        <rect x="86" y="48" width="14" height="14" fill="#94A3B8"/>
+        <text x="108" y="60" fill="#334155" font-family="Inter, sans-serif" font-size="13">Naive Frequency</text>
+        <rect x="236" y="48" width="14" height="14" fill="#3730A3"/>
+        <text x="258" y="60" fill="#272082" font-family="Inter, sans-serif" font-size="13" font-weight="600">Greedy 5-of-8 Set-Cover</text>
+
+        <!-- 4 groups: K=20, K=65, K=80, K=95 -->
+        <!-- K=20: Naive 78.8 (h=85.1, y=220.9), Greedy 88.8 (h=95.9, y=210.1) -->
+        <rect x="112" y="220.9" width="38" height="85.1" fill="#94A3B8"/>
+        <rect x="154" y="210.1" width="38" height="95.9" fill="#3730A3"/>
+        <text x="131" y="213" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">78.8</text>
+        <text x="173" y="202" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" text-anchor="middle">88.8</text>
+        <text x="152" y="330" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle">K = 20</text>
+
+        <!-- K=65: Naive 180.0 (h=194.4, y=111.6), Greedy 177.5 (h=191.7, y=114.3) -->
+        <rect x="252" y="111.6" width="38" height="194.4" fill="#94A3B8"/>
+        <rect x="294" y="114.3" width="38" height="191.7" fill="#3730A3"/>
+        <text x="271" y="104" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">180.0</text>
+        <text x="313" y="106" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" text-anchor="middle">177.5</text>
+        <text x="292" y="330" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle">K = 65</text>
+
+        <!-- K=80: Naive 181.2 (h=195.7, y=110.3), Greedy 206.2 (h=222.7, y=83.3) -->
+        <rect x="392" y="110.3" width="38" height="195.7" fill="#94A3B8"/>
+        <rect x="434" y="83.3" width="38" height="222.7" fill="#3730A3"/>
+        <text x="411" y="102" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">181.2</text>
+        <text x="453" y="75" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" text-anchor="middle">206.2</text>
+        <text x="432" y="330" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" text-anchor="middle">K = 80 (+25m)</text>
+
+        <!-- K=95: Naive 215.0 (h=232.2, y=73.8), Greedy 221.2 (h=238.9, y=67.1) -->
+        <rect x="532" y="73.8" width="38" height="232.2" fill="#94A3B8"/>
+        <rect x="574" y="67.1" width="38" height="238.9" fill="#3730A3"/>
+        <text x="551" y="66" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">215.0</text>
+        <text x="593" y="59" fill="#272082" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" text-anchor="middle">221.2</text>
+        <text x="572" y="330" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle">K = 95</text>
+
+        <text x="361" y="360" fill="#334155" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">Paper 1 micro-topics mastered (trained on 2013–2022, evaluated strictly OOS on 2023–2026)</text>
+        <text x="18" y="171" fill="#334155" font-family="Inter, sans-serif" font-size="13" text-anchor="middle" transform="rotate(-90 18 171)">OOS marks covered (out of 250)</text>
+      </svg>
+      <figcaption>
+        Units: Mean out-of-sample attempted marks covered out of 250 on unseen 2023–2026 UPSC Paper 1 exams (112 sub-questions). Greedy 5-of-8 explicitly selects topics that complete high-yield optional tranches and compulsory Q1+Q5 slots.
+      </figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Minimum-Study Pareto Regime</th>
+            <th class="num">Total Topics</th>
+            <th class="num">OOS Attempted</th>
+            <th class="num">OOS Optional</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lean Sprint (80 P1 Greedy + 55 P2 Hazard)</td>
+            <td class="num">135</td>
+            <td class="num">431.2 / 500 (86.2%)</td>
+            <td class="num">288.8 / 300 (96.3%)</td>
+            <td>Working professionals targeting maximum marks per hour</td>
+          </tr>
+          <tr>
+            <td>Outlier Core (95 P1 Greedy + 65 P2 Greedy)</td>
+            <td class="num">160</td>
+            <td class="num">458.7 / 500 (91.7%)</td>
+            <td class="num">296.2 / 300 (98.8%)</td>
+            <td><strong>Recommended target:</strong> 300+ topper attempt with 4–5 revisions</td>
+          </tr>
+          <tr>
+            <td>Full Closure (110 P1 + 72 P2 Train Universe)</td>
+            <td class="num">182</td>
+            <td class="num">463.7 / 500 (92.7%)</td>
+            <td class="num">296.2 / 300 (98.8%)</td>
+            <td>Zero-gap coverage; only +5.0 marks above the 160-topic core</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 4: Full-Bleed Band — Outlier Marking Mechanics (Manish Kumar + Bhuvaneshram + Manasvi) -->
+  <section class="full-band">
+    <div class="measure">
+      <h2>How 300+ Psychology outliers actually beat the examiner rubric</h2>
+      <p>
+        Predicting 92% of the paper only gets you to <strong>250–265</strong> if you write textbook prose.
+        Three verified high-rankers—<strong>Manish Kumar</strong> (AIR 61, CSE 2017; IIT Kanpur, Deutsche Bank IB, creator of
+        <em>Hardworking Human</em>), <strong>T. Bhuvaneshram</strong> (AIR 41, CSE 2023; <strong>293 marks</strong>, highest in 2023),
+        and <strong>Manasvi Sharma</strong> (AIR 101, CSE 2022; <strong>300 marks</strong>, highest in 2022)—independently pinpoint
+        the exact structural levers that separate a 245 script from a 300+ outlier.
+      </p>
+    </div>
+
+    <div class="cols-3">
+      <div class="col-item">
+        <h3>Manish Kumar (AIR 61 · Hardworking Human)</h3>
+        <p>
+          Working full-time as an investment banker, Manish explicitly optimized <strong>marks per hour spent</strong>
+          (<a href="https://www.insightsonindia.com/2018/06/12/toppers-strategy-manish-kumar-rank-61-cse-2017-post-prelims-the-road-is-not-easy-but-did-you-expect-it/" target="_blank" rel="noopener noreferrer">InsightsIAS post</a>,
+          <a href="http://www.youtube.com/watch?v=mFzvVm7A-BI" target="_blank" rel="noopener noreferrer">Hardworking Human video</a>).
+          He capped Psychology to <strong>2–3 books</strong> (NCERT XI–XII + Ciccarelli for P1; Smarak Swain + NCERT for P2),
+          prioritized <em>Memory &amp; Presentation</em> over endless reading, practiced <strong>mental answer writing</strong> to upgrade
+          3/10 drafts to 6–7/10, and built reusable mnemonic frameworks (<span class="mono">ZEBRA</span>, <span class="mono">COW</span>, <span class="mono">DGP</span>)
+          for rapid Paper 2 structuring.
+        </p>
+      </div>
+      <div class="col-item">
+        <h3>T. Bhuvaneshram (AIR 41 · 293 Marks)</h3>
+        <p>
+          Stuck at <strong>260–270</strong> across earlier Mains despite full content mastery, he jumped to <strong>293</strong>
+          solely by upgrading <strong>Form</strong> (<a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">DKT 2024 interview</a>):
+          opening with a standard psychologist definition, naming researchers/studies on every sub-part, boxing flowcharts to trigger examiner
+          <em>halo effect</em>, using a <strong>Syllabus-Sweep</strong> (Learning → Memory → Personality → Motivation) on googly questions,
+          and replacing stale Smarak Swain NGOs with fresh Indian schemes and recent papers.
+        </p>
+      </div>
+      <div class="col-item">
+        <h3>Manasvi Sharma (AIR 101 · 300 Marks)</h3>
+        <p>
+          Stagnant in the <strong>240s</strong> across 2019–2020 due to rigid, bookish answers, she surged <strong>+55–60 marks to 300</strong>
+          (<a href="http://www.youtube.com/watch?v=2zMumE9Zyyk" target="_blank" rel="noopener noreferrer">Chrome IAS 2023 talk</a>)
+          by injecting contemporary practicality into every theoretical answer, boxing clean diagrams, obsessively drilling repeating PYQ themes,
+          and compressing notes tightly enough to execute <strong>two complete revisions inside the 5-day Mains gap</strong>.
+        </p>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top: 32px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Marking Lever</th>
+            <th>240–260 Average Script</th>
+            <th>290–310+ Outlier Script</th>
+            <th>How to Automate in Your LLM Pipeline</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Empirical Anchoring</td>
+            <td>Generic textbook summary of a theory</td>
+            <td>Standard definition + 2 named experiments with researcher &amp; year</td>
+            <td>Force LLM to output a mandatory 2-study citation table per micro-topic</td>
+          </tr>
+          <tr>
+            <td>Visual Break / Halo</td>
+            <td>Dense walls of prose across 3 pages</td>
+            <td>1 neat boxed flowchart, graph, or brain schematic per 15/20-marker</td>
+            <td>Generate 1 ASCII/box diagram template per topic to memorize by hand</td>
+          </tr>
+          <tr>
+            <td>Paper 2 Freshness</td>
+            <td>Same 10-year-old Smarak Swain examples</td>
+            <td>Indian govt schemes, NEP/RPwD/DIPR cases, fresh NGOs &amp; recent studies</td>
+            <td>Maintain a 40-item Indian Case Bank tagged to all 14 Paper 2 units</td>
+          </tr>
+          <tr>
+            <td>Googly Hedge</td>
+            <td>Panics or writes GS-style common sense</td>
+            <td>Bhuvaneshram Syllabus-Sweep (maps issue across P1 cognitive/social units)</td>
+            <td>Drill 10 unseen applied prompts using the 14-unit Paper 1 checklist</td>
+          </tr>
+          <tr>
+            <td>Revision Velocity</td>
+            <td>1–2 slow reads across 6+ heavy books</td>
+            <td>4–5 passes on 160 one-page sheets + 2 rapid passes in the 5-day gap</td>
+            <td>Compress every one of the 160 core topics strictly onto ≤ 1 page</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Pull Quote -->
+  <section class="sec">
+    <blockquote class="pullquote">
+      <p>The outlier edge is a two-factor trade: compress the 160-topic combinatorial core to capture 91.7% of the paper, then beat the 197-writer cohort on Form, diagrams, and fresh Indian studies.</p>
+    </blockquote>
+  </section>
+
+  <!-- Sources -->
+  <section class="sec sec-rule">
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li><a href="https://www.insightsonindia.com/2018/06/12/toppers-strategy-manish-kumar-rank-61-cse-2017-post-prelims-the-road-is-not-easy-but-did-you-expect-it/" target="_blank" rel="noopener noreferrer">InsightsIAS — Manish Kumar (AIR 61, CSE 2017 / Hardworking Human) Post-Prelims &amp; Psychology Optional Strategy</a></li>
+      <li><a href="http://www.youtube.com/watch?v=mFzvVm7A-BI" target="_blank" rel="noopener noreferrer">Hardworking Human (YouTube) — PURE Psychology And All Other Optional: Way to Increase Marks by Manish Kumar AIR 61</a></li>
+      <li><a href="http://www.youtube.com/watch?v=b3LVnX9AIsQ" target="_blank" rel="noopener noreferrer">Delhi Knowledge Track — Strategy for Psychology Optional (293 Marks) by T. Bhuvaneshram, AIR 41 CSE 2023</a></li>
+      <li><a href="http://www.youtube.com/watch?v=2zMumE9Zyyk" target="_blank" rel="noopener noreferrer">Chrome IAS Academy — Manasvi Sharma (300 Marks, AIR 101 CSE 2022) Psychology Optional Transformation</a></li>
+      <li><a href="https://edukemy.com/blog/upsc-mains-2016-psychology-optional-previous-year-paper/" target="_blank" rel="noopener noreferrer">Edukemy — UPSC Mains 2016 Psychology Optional Paper 1 &amp; Paper 2 Verbatim Question Papers</a></li>
+      <li><a href="https://www.drishtiias.com/upsc-optional-subjects/psychology" target="_blank" rel="noopener noreferrer">Drishti IAS — UPSC Psychology Optional 2017–2026 Question Papers</a> and <a href="https://princeluthra.com/upsc-psychology-optional-2026-paper-1-model-answers/" target="_blank" rel="noopener noreferrer">Prince Luthra 2026 Paper 1</a> / <a href="https://princeluthra.com/upsc-psychology-optional-2026-paper-2-model-answers/" target="_blank" rel="noopener noreferrer">Paper 2</a></li>
+      <li><a href="https://mrunal.org/2013/12/download-psychology-mains-2013-paper-1-paper-2-for-upsc-civil-service-ias-ips-exam-optional-subject-paper.html" target="_blank" rel="noopener noreferrer">Mrunal 2013</a>, <a href="https://mrunal.org/2014/12/download-upsc-mains-2014-psychology-optional-question-paper-1-2-including-hindi-medium-pdf.html" target="_blank" rel="noopener noreferrer">2014</a>, and <a href="https://iasexamportal.com/ias-mains/papers/2015/psychology-optional" target="_blank" rel="noopener noreferrer">IASExamPortal 2015 Psychology Papers</a></li>
+      <li><a href="https://www.unlockias.in/upsc-optional-marks-2025" target="_blank" rel="noopener noreferrer">UnlockIAS — UPSC CSE 2025 Optional Subject Marks Analysis (245 Selected Candidates)</a></li>
+      <li><a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise — UPSC Optional Subject Success Rates &amp; Candidate Counts (2020–2022)</a></li>
+    </ol>
+  </section>
+
+</div>
+</body>
+</html>

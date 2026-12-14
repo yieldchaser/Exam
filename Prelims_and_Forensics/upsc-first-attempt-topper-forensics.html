@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How 1st- and 2nd-Attempt UPSC Toppers Compress a 4-Year Exam Into 12 Months</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Utilitarian Deep Research · Answer-first hero with inline KPI strip · Verdict -> Data -> Case Studies -> Anti-Playbook -> Turnarounds -> Optionals -> 2023-26 AI Shift -> Sources · Space Grotesk + Inter + JetBrains Mono · Crisp white #FFFFFF + slate ink #0F172A + teal #0F766E + amber #B45309 · 0px radius · Emphasis numeral 6.2% · 1,000-Mark Engine stacked bar · 3 SVG charts (stacked bar, cutoff/attempt trend, optional conversion bar) */
+:root {
+  --paper: #FFFFFF;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #0F766E;
+  --accent-text: #115E59;
+  --accent-2: #B45309;
+  --accent-2-text: #92400E;
+  --band: #F8FAFC;
+  --display: 'Space Grotesk', system-ui, sans-serif;
+  --body: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.65;
+  padding: 64px clamp(24px, 9vw, 112px) 92px;
+}
+.page { max-width: 1120px; margin: 0 auto; }
+.measure { max-width: 68ch; }
+a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--ink); }
+
+/* Hero */
+header.hero { padding-bottom: 40px; border-bottom: 2px solid var(--ink); }
+h1 {
+  font-family: var(--display);
+  font-size: clamp(36px, 4.4vw, 54px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  max-width: 24ch;
+  margin-bottom: 18px;
+}
+.deck {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink2);
+  max-width: 64ch;
+  margin-bottom: 32px;
+}
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hair);
+}
+.hm-val {
+  font-family: var(--display);
+  font-size: clamp(32px, 3.6vw, 46px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.hm-val.teal { color: var(--accent-text); }
+.hm-val.amber { color: var(--accent-2-text); }
+.hm-desc {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--mute);
+  margin-top: 6px;
+}
+
+/* Sections */
+.sec { margin-top: 68px; }
+h2 {
+  font-family: var(--display);
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+h3 {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.28;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+p { font-size: 16px; color: var(--ink2); margin-bottom: 15px; }
+p strong { color: var(--ink); font-weight: 600; }
+
+/* Open-Canvas Splits & Multi-Column Strips (0 cards) */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 32px;
+  align-items: start;
+}
+.cols-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+}
+.cols-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+}
+.col-item { padding-top: 4px; }
+.col-item + .col-item { border-left: 1px solid var(--hair); padding-left: 24px; }
+
+/* Full-Bleed Band (max 1) */
+.band {
+  margin: 68px calc(-1 * clamp(24px, 9vw, 112px)) 0;
+  padding: 52px clamp(24px, 9vw, 112px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.band-inner { max-width: 1120px; margin: 0 auto; }
+
+/* Lists */
+ul.clean, ol.clean { list-style: none; padding: 0; margin: 12px 0 18px; }
+ul.clean li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+  font-size: 15.5px;
+  color: var(--ink2);
+}
+ul.clean li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+}
+ol.ranked { counter-reset: item; list-style: none; padding: 0; }
+ol.ranked li {
+  counter-increment: item;
+  position: relative;
+  padding: 14px 0 14px 38px;
+  border-top: 1px solid var(--hair);
+  font-size: 15.5px;
+  color: var(--ink2);
+}
+ol.ranked li::before {
+  content: counter(item, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 15px;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+/* Pull Quote */
+blockquote.pull {
+  margin: 44px 0;
+  padding: 20px 0 20px 28px;
+  border-left: 3px solid var(--ink);
+  font-family: var(--display);
+  font-size: clamp(22px, 2.3vw, 28px);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+  max-width: 44ch;
+}
+blockquote.pull footer {
+  font-family: var(--body);
+  font-size: 14px;
+  color: var(--mute);
+  margin-top: 10px;
+  font-weight: 400;
+}
+
+/* Figures & Inline SVG Charts */
+figure { margin: 32px 0; }
+.fig-title {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.28;
+}
+figcaption {
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-top: 8px;
+  line-height: 1.45;
+}
+svg { display: block; width: 100%; height: auto; }
+
+/* Open Tables (max 3) */
+.tbl-wrap { width: 100%; overflow-x: auto; margin: 20px 0 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+thead th {
+  text-align: left;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  padding: 10px 12px 10px 0;
+  border-bottom: 2px solid var(--ink);
+  white-space: nowrap;
+}
+tbody td {
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+  line-height: 1.48;
+}
+tbody td.num { font-family: var(--mono); font-size: 13px; white-space: nowrap; color: var(--ink); }
+tbody td strong { color: var(--ink); }
+
+/* Emphasis Big Numeral */
+.big-stat {
+  font-family: var(--display);
+  font-size: clamp(56px, 6vw, 72px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent-2-text);
+}
+
+/* Sources */
+ol.sources { padding-left: 22px; column-count: 2; column-gap: 36px; margin-top: 14px; }
+ol.sources li { font-size: 13px; line-height: 1.5; color: var(--mute); margin-bottom: 7px; break-inside: avoid; }
+
+@media (max-width: 820px) {
+  .hero-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split, .cols-2, .cols-3 { grid-template-columns: 1fr; gap: 22px; }
+  .col-item + .col-item { border-left: none; border-top: 1px solid var(--hair); padding-left: 0; padding-top: 18px; }
+  ol.sources { column-count: 1; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <h1>First-Attempt UPSC Toppers Don’t Out-Read Veterans — They Engineer Higher Return Per Hour</h1>
+    <p class="deck">A forensic synthesis of 60+ YouTube strategy talks, 40+ primary topper blogs, official UPSC Annual Reports (2013–2022), and verified marksheets through CSE 2025 (results declared March 2026) isolating what separates 10–14 month General-category crackers from 4–6 year repeaters.</p>
+    <div class="hero-metrics">
+      <div>
+        <div class="hm-val amber">6.2%</div>
+        <div class="hm-desc">First-attempt share of final UPSC selections in CSE 2022, down from 14.8% in 2013 (<a href="https://www.legacyias.com/upsc-success-rate-2024-best-age-attempt-optional-subject-to-crack-ias/" target="_blank" rel="noopener noreferrer">UPSC 74th Report</a>).</div>
+      </div>
+      <div>
+        <div class="hm-val teal">64.6%</div>
+        <div class="hm-desc">Mean written score generated by Optional + Essay + Ethics (1,000 marks) among top 1st/2nd-attempt rankers.</div>
+      </div>
+      <div>
+        <div class="hm-val">Oct–Jan</div>
+        <div class="hm-desc">Hard deadline by which fast crackers lock their Optional syllabus before pivoting to Prelims mocks.</div>
+      </div>
+      <div>
+        <div class="hm-val">92.66 / 963</div>
+        <div class="hm-desc">CSE 2025 General Prelims and Final cutoffs after the 2023 elimination-proof shock (<a href="https://lotusarise.com/upsc/upsc-cut-off/" target="_blank" rel="noopener noreferrer">LotusArise</a>).</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <div class="split">
+      <div>
+        <h2>The core verdict: preparation architecture beats years on the clock</h2>
+      </div>
+      <div class="measure">
+        <p>Across more than 40 verified toppers spanning 2013 to 2026, clearing UPSC CSE in Attempt 1 or 2 is not an intelligence advantage. Official UPSC data analyzed by <a href="https://factly.in/data-share-of-candidates-attempting-upsc-cse-first-time-and-clearing-the-exam-declining/" target="_blank" rel="noopener noreferrer">Factly</a> and <a href="https://www.legacyias.com/upsc-success-rate-2024-best-age-attempt-optional-subject-to-crack-ias/" target="_blank" rel="noopener noreferrer">Legacy IAS</a> shows repeaters now outnumber freshers in Prelims (51% vs. 49%), and selections peak in Attempt 4 (22%). Yet a distinct cohort of engineers, doctors, analysts, and fresh graduates still clears the General-category list in 9 to 14 months—often while holding full-time jobs.</p>
+        <p>They do it by inverting the default coaching sequence. Multi-attempt veterans spend 70% of their first two years consuming passive lectures, hoarding monthly current-affairs booklets, writing textbook-length notes, and delaying answer writing until Prelims results arrive. Fast crackers treat UPSC as a constrained optimization problem: lock the Optional 5 to 8 months before Prelims, treat Prelims strictly as a qualifying error-diagnostic filter, extract roughly two-thirds of written Mains marks from the high-variance 1,000-mark engine (Optional + Essay + Ethics), and enforce 100% paper completion under a stopwatch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>The 1,000-mark engine absorbs weak GS papers and wins top ranks</h2>
+    <p class="measure">GS Papers 1, 2, and 3 compress tightly across serious candidates because generalist examiners penalize extremes and cap outlier scores. By contrast, Optional (500), Essay (250), and Ethics (250) routinely create 100-to-200-mark swings. Even when a topper posts a below-average GS score—<a href="https://answerwriting.com/tina-dabi-upsc-air-1-cse-2015-strategy-and-the-making-of-a-historic-rank" target="_blank" rel="noopener noreferrer">Tina Dabi’s 84 in GS2</a>, <a href="https://www.clearias.com/upsc-civil-services-exam-2013-topper-rank-1-gaurav-agrawals-marks/" target="_blank" rel="noopener noreferrer">Gaurav Agrawal’s 63 in GS2</a>, or <a href="https://upscprepnotes.in/upsc-topper/divya-tanwar-rank-105-2022" target="_blank" rel="noopener noreferrer">Divya Tanwar’s 77 in GS3</a>—a dominant 1,000-mark engine still carries them into the top tier.</p>
+
+    <figure>
+      <div class="fig-title">Optional, Essay, and Ethics generate 63.8% to 69.3% of written marks among fast-cracking toppers</div>
+      <svg viewBox="0 0 700 390" width="100%" role="img" aria-label="Horizontal stacked bar chart comparing 1,000-mark engine scores against GS1-3 scores for five verified toppers">
+        <line x1="210" y1="36" x2="210" y2="330" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="315" y1="36" x2="315" y2="330" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="420" y1="36" x2="420" y2="330" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="525" y1="36" x2="525" y2="330" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="630" y1="36" x2="630" y2="330" stroke="#E2E8F0" stroke-width="1"/>
+
+        <!-- Legend -->
+        <rect x="210" y="10" width="12" height="12" fill="#0F766E"/>
+        <text x="228" y="21" font-family="Inter, sans-serif" font-size="13" fill="#0F172A">1,000-Mark Engine (Opt + Essay + GS4)</text>
+        <rect x="495" y="10" width="12" height="12" fill="#94A3B8"/>
+        <text x="513" y="21" font-family="Inter, sans-serif" font-size="13" fill="#475569">GS1–3 (750 Marks)</text>
+
+        <!-- Scale: 0..1000 written marks -> x=210..630 (0.42 px per mark) -->
+        <!-- Row 1: Kanishak Kataria 610 + 332 = 942 (64.8%) -->
+        <text x="200" y="70" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Kanishak Kataria</text>
+        <text x="200" y="87" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">AIR 1 · 1st · Maths</text>
+        <rect x="210" y="54" width="256" height="30" fill="#0F766E"/>
+        <rect x="466" y="54" width="139" height="30" fill="#94A3B8"/>
+        <text x="338" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">610 (64.8%)</text>
+        <text x="535" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FFFFFF">332</text>
+        <text x="613" y="74" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">942</text>
+
+        <!-- Row 2: Akshat Jain 565 + 317 = 882 (64.1%) -->
+        <text x="200" y="128" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Akshat Jain</text>
+        <text x="200" y="145" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">AIR 2 · 2nd · Anthro</text>
+        <rect x="210" y="112" width="237" height="30" fill="#0F766E"/>
+        <rect x="447" y="112" width="133" height="30" fill="#94A3B8"/>
+        <text x="328" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">565 (64.1%)</text>
+        <text x="513" y="132" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FFFFFF">317</text>
+        <text x="588" y="132" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">882</text>
+
+        <!-- Row 3: Tina Dabi 554 + 314 = 868 (63.8%) -->
+        <text x="200" y="186" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Tina Dabi</text>
+        <text x="200" y="203" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">AIR 1 · 1st · PSIR</text>
+        <rect x="210" y="170" width="233" height="30" fill="#0F766E"/>
+        <rect x="443" y="170" width="132" height="30" fill="#94A3B8"/>
+        <text x="326" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">554 (63.8%)</text>
+        <text x="509" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FFFFFF">314</text>
+        <text x="583" y="190" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">868</text>
+
+        <!-- Row 4: Divya Tanwar 546 + 288 = 834 (65.5%) -->
+        <text x="200" y="244" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Divya Tanwar</text>
+        <text x="200" y="261" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">AIR 105 · 2nd · Hindi</text>
+        <rect x="210" y="228" width="229" height="30" fill="#0F766E"/>
+        <rect x="439" y="228" width="121" height="30" fill="#94A3B8"/>
+        <text x="324" y="248" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">546 (65.5%)</text>
+        <text x="499" y="248" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FFFFFF">288</text>
+        <text x="568" y="248" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">834</text>
+
+        <!-- Row 5: Gaurav Agrawal 533 + 236 = 769 (69.3%) -->
+        <text x="200" y="302" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Gaurav Agrawal</text>
+        <text x="200" y="319" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">AIR 1 · 2nd · Econ</text>
+        <rect x="210" y="286" width="224" height="30" fill="#0F766E"/>
+        <rect x="434" y="286" width="99" height="30" fill="#94A3B8"/>
+        <text x="322" y="306" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">533 (69.3%)</text>
+        <text x="483" y="306" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FFFFFF">236</text>
+        <text x="541" y="306" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">769</text>
+
+        <!-- X-axis ticks -->
+        <text x="210" y="352" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">0</text>
+        <text x="315" y="352" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">250</text>
+        <text x="420" y="352" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">500</text>
+        <text x="525" y="352" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">750</text>
+        <text x="630" y="352" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">1,000</text>
+        <text x="420" y="376" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#475569">Total Mains written marks (out of 1,750)</text>
+      </svg>
+      <figcaption>Verified UPSC Mains marksheets from ClearIAS, ExamBinge, AnswerWriting, and UPSCPrepNotes. Engine share = (Optional + Essay + GS4) ÷ Total Written Marks.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Case studies in extreme compression: Manish Kumar, Shreyansh Barodiya, and short-window crackers</h2>
+    <p class="measure">Two standout examples illustrate how short-window crackers compress a multi-year syllabus without sacrificing rank—one from the pre-AI working-professional era and one from the 2025 AI-assisted quant era.</p>
+
+    <div class="cols-2">
+      <div class="col-item">
+        <h3>Manish Kumar (Hardworking Human · AIR 61, CSE 2017)</h3>
+        <p>Working 10–12 hour days at Deutsche Bank Mumbai, IIT Kanpur alumnus Manish Kumar scored <strong>863 Written + 201 Interview = 1,064/2,025</strong> on his 2nd attempt (<a href="https://www.sanskritiias.com/uploaded_files/pdf/Mks-Recdd-Candts-CSE-2017-R.pdf" target="_blank" rel="noopener noreferrer">UPSC 2017 Marks PDF</a>) after clearing CFA Level 3, RBI Grade B (AIR 49), and UPSC Prelims inside a 15-day window (<a href="https://www.insightsonindia.com/2018/05/11/toppers-strategy-manish-kumar-rank-61-cse-2017-how-to-prepare-effectively-and-how-to-make-use-of-insights-prelims-mock-tests-for-upsc-prelims-2018-in-remaining-days/" target="_blank" rel="noopener noreferrer">InsightsIAS Prelims</a>).</p>
+        <ul class="clean">
+          <li><strong>Marks-per-hour triage:</strong> Spent only ₹6,400 on Insights Prelims Test Series (32 tests); started at 49–61 marks, extracted 10–15 novel facts per mock onto A4 sheets in 1 hour, glanced through them nightly, and hit 120+ in his final 5 mocks.</li>
+          <li><strong>99-question probability buffer:</strong> Attempted ~99 Prelims questions knowing a 2:1 accuracy ratio still scores 110 (<a href="https://www.youtube.com/watch?v=EgluYVBfjsM" target="_blank" rel="noopener noreferrer">Hardworking Human YT</a>), plus mined 3 years of CDS, CAPF, IES, and Medical current affairs.</li>
+          <li><strong>25-day Mains sprint &amp; 3-book Psychology cap:</strong> Joined zero Mains test series, wrote only 5 practice answers once, built 100+ reusable frameworks (<strong>ZEBRA, COW, HBS, DGP, BOGUS</strong>) (<a href="https://www.youtube.com/watch?v=w2258_VpTcE" target="_blank" rel="noopener noreferrer">Framework YT</a>), and capped Psychology at NCERTs + Ciccarelli (P1) and Smarak Swain + NCERTs (P2) (<a href="https://www.youtube.com/watch?v=ClhLhc8cW4g" target="_blank" rel="noopener noreferrer">DKT Psychology</a>).</li>
+          <li><strong>Explicit refusals:</strong> Zero daily newspapers, zero Mains test series, skipped Medieval History and bulky reference texts.</li>
+        </ul>
+      </div>
+
+      <div class="col-item">
+        <h3>Shreyansh Barodiya (IIT Bombay HFT · AIR 194, CSE 2025)</h3>
+        <p>Often linked on social media to Jane Street, verified interviews confirm IIT Bombay CSE (2018) alumnus Shreyansh Barodiya worked six years in Gurgaon high-frequency trading firms—leaving a <a href="https://english.dainikjagranmpcg.com/states/madhya-pradesh/69b63f7fd812c/article-15361" target="_blank" rel="noopener noreferrer">₹2.3 crore package</a> in August 2024—to clear CSE 2025 on his <strong>1st attempt in 9 months</strong> with <strong>773 Written + 211 Interview = 984/2,025</strong> (<a href="https://www.insightsonindia.com/wp-content/uploads/2026/03/LIST-OF-RECOMMENDED-CANDIDATES-upsc-mains-2025.pdf" target="_blank" rel="noopener noreferrer">CSE 2025 Marks PDF</a>; <a href="https://indianmasterminds.com/feature-stories-on-bureaucrats-changemakers/shreyansh-barodiya-upsc-cse-2025-air-194-first-attempt-success-story-204991/" target="_blank" rel="noopener noreferrer">Indian Masterminds</a>).</p>
+        <ul class="clean">
+          <li><strong>1.5x–2x compression &amp; trading loop:</strong> With zero humanities background, watched GS foundation videos at 1.5x–2x speed and ran a quant loop (<em>Test → Analyse → Fix → Repeat</em>) treating PYQs as backtests (<a href="https://www.youtube.com/watch?v=8CwDTPm4w7E" target="_blank" rel="noopener noreferrer">DKT Strategy Talk</a>).</li>
+          <li><strong>Zero pre-Prelims writing → 80-day sprint:</strong> Used Mathematics Optional as an objective mental switch, skipped all answer writing before Prelims, then compressed Mains into 80 days via Q&amp;A modular notes and rapid self-evaluation.</li>
+          <li><strong>Surgical ChatGPT leverage:</strong> Used ChatGPT to generate theme-wise quotes/poems for Essay (scoring 108 in 4–5 days of prep) and to simulate deep DAF cross-questioning for his <strong>211/275 Interview</strong>, paired with daily peer video-call mocks.</li>
+          <li><strong>Explicit refusals:</strong> Refused newspaper note-making, pre-Prelims answer writing, and slow institutional copy evaluation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Topper (Year · Rank)</th>
+            <th>Attempt &amp; Window</th>
+            <th>Optional</th>
+            <th>Verified Score</th>
+            <th>Signature Compression Mechanic</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Animesh Pradhan</strong><br><a href="https://www.hindustantimes.com/education/features/air-2-animesh-pradhan-interview-detailed-insight-into-his-ias-preparation-strategy-and-much-more-101716877936064.html" target="_blank" rel="noopener noreferrer">2023 · AIR 2</a></td>
+            <td>1st · Full-time IOCL (5–6h/day)</td>
+            <td>Sociology (286)</td>
+            <td class="num">892 + 175 = 1,067</td>
+            <td>Zero work leave; skipped daily newspapers for weekly PDFs; wrote 40–45 Sunday Mains tests over 11 months (<a href="https://www.youtube.com/watch?v=j0g7I0-V_a4" target="_blank" rel="noopener noreferrer">YT</a>).</td>
+          </tr>
+          <tr>
+            <td><strong>Donuru Ananya Reddy</strong><br><a href="https://blog.oureducation.in/donuru-ananya-reddy-upsc-topper-strategy/" target="_blank" rel="noopener noreferrer">2023 · AIR 3</a></td>
+            <td>1st · Fresh DU grad</td>
+            <td>Anthropology (275)</td>
+            <td class="num">875 + 190 = 1,065</td>
+            <td>50+ Prelims mocks spending 2× time analyzing vs. taking tests; 4–5× static revisions; 1 Essay/week (136 Essay, 136 GS4).</td>
+          </tr>
+          <tr>
+            <td><strong>Aishwarya Sheoran</strong><br><a href="https://indianexpress.com/article/jobs/upsc-civil-service-model-turned-aishwarya-sheron-shares-her-strategy-to-crack-upsc-cse-6556073/" target="_blank" rel="noopener noreferrer">2019 · AIR 93</a></td>
+            <td>1st · 10 months, zero coaching</td>
+            <td>Economics</td>
+            <td class="num">804 + 193 = 997</td>
+            <td>10+8+6 formula (study/sleep/rest); phone switched off 10 months; strict 7 min per 10-mark Mains question.</td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Roman Saini</strong><br><a href="https://mrunal.org/2014/06/toppers-interview-dr-roman-saini-cse-2013air-18-first-attempt-309-prelims-100-marks-gs-mains-134-medical-science-optional-aiims.html" target="_blank" rel="noopener noreferrer">2013 · AIR 18</a></td>
+            <td>1st · AIIMS MBBS internship</td>
+            <td>Medical Sci (221)</td>
+            <td class="num">730 + 154 = 884</td>
+            <td>Zero handwritten notes; 90% digital reading; harvested 10–15 min hospital gaps; 9-8-7 hourly Mains pacing; 100/100 Prelims attempts.</td>
+          </tr>
+          <tr>
+            <td><strong>Srushti Deshmukh</strong><br><a href="https://www.insightsonindia.com/2019/05/06/toppers-strategy-srushti-jayant-deshmukh-rank-5-upsc-cse-2018-religious-follower-of-all-insights-initiatives-especially-secure-ethics-marks-124/" target="_blank" rel="noopener noreferrer">2018 · AIR 5</a></td>
+            <td>1st · Final-year B.E.</td>
+            <td>Sociology</td>
+            <td class="num">895 + 173 = 1,068</td>
+            <td>Zero GS coaching; tracked every phone unlock on Save My Time app; 3–4 daily Insights SECURE answers with stopwatch (470 GS, 124 Ethics).</td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Anuj Agnihotri</strong><br><a href="https://www.youtube.com/watch?v=KIr6dWSqspI" target="_blank" rel="noopener noreferrer">2025 · AIR 1</a></td>
+            <td>3rd · Home self-study</td>
+            <td>Medical Sci</td>
+            <td class="num">867 + 204 = 1,071</td>
+            <td>Never moved to Delhi, zero newspaper notes, skipped CA magazines &amp; Mains test series; compared answers against 3 toppers simultaneously; 3-line max intro.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="band-inner">
+      <h2>The Anti-Playbook: what AIR 1–10 toppers explicitly refused to do</h2>
+      <p class="measure">Listening to 60+ topper talks reveals a startling pattern: first-attempt rankers are defined less by what they added than by the sacred coaching rituals they ruthlessly deleted to protect revision cycles.</p>
+      <ol class="ranked">
+        <li><strong>Zero newspaper notes and zero monthly CA magazines:</strong> <a href="https://www.youtube.com/watch?v=KIr6dWSqspI" target="_blank" rel="noopener noreferrer">Dr. Anuj Agnihotri (AIR 1, 2025)</a> skipped both newspaper note-making and monthly CA compilations, reading <em>Indian Express</em> with Google/Wikipedia open to trace static linkages live. <a href="https://answerwriting.com/animesh-pradhan-upsc-air-2-cse-2023-strategy-and-a-story-that-deserves-to-be-told" target="_blank" rel="noopener noreferrer">Animesh Pradhan (AIR 2, 2023)</a> and <a href="https://www.insightsonindia.com/2018/06/12/toppers-strategy-manish-kumar-rank-61-cse-2017-post-prelims-the-road-is-not-easy-but-did-you-expect-it/" target="_blank" rel="noopener noreferrer">Manish Kumar (AIR 61)</a> skipped daily newspapers altogether.</li>
+        <li><strong>Skipping full-time GS classroom coaching:</strong> <a href="https://answerwriting.com/tina-dabi-upsc-air-1-cse-2015-strategy-and-the-making-of-a-historic-rank" target="_blank" rel="noopener noreferrer">Tina Dabi</a>, <a href="https://answerwriting.com/garima-lohia-upsc-air-2-cse-2022-strategy" target="_blank" rel="noopener noreferrer">Garima Lohia</a>, <a href="https://answerwriting.com/ishita-kishore-upsc-air-1-cse-2022-strategy-and-the-comeback-that-topped-the-country" target="_blank" rel="noopener noreferrer">Ishita Kishore</a>, <a href="https://answerwriting.com/jagrati-awasthi-air-2-in-upsc-cse-2020-strategy-and-the-story-behind-the-rank" target="_blank" rel="noopener noreferrer">Jagrati Awasthi</a>, Animesh Pradhan, Donuru Ananya Reddy, and Aishwarya Sheoran all skipped full-time GS classroom courses to avoid passive 10-month lecture drift.</li>
+        <li><strong>Zero subject notes on first reading:</strong> <a href="https://thebetterindia.com/249899/how-to-top-upsc-exams-jatin-kishore-all-india-rank-preliminary-notes-current-affair-risks-cse-ias-information-examination-tips-vid01/" target="_blank" rel="noopener noreferrer">Jatin Kishore (AIR 2, 2019)</a> made zero notes for any subject (revising core books 4× directly), while <a href="https://visionias.in/blog/toppers-strategy/upsc-preparation-strategy-from-archit-dongre-air-3" target="_blank" rel="noopener noreferrer">Archit Dongre (AIR 3, 2024)</a> and <a href="https://jainanuraj.wordpress.com/psychology/" target="_blank" rel="noopener noreferrer">Anuraj Jain (AIR 24, 333 Psych)</a> explicitly warned against making short notes on Day 1.</li>
+        <li><strong>Rejecting rigid hourly timetables and 14-hour grinds:</strong> <a href="https://answerwriting.com/ishita-kishore-upsc-air-1-cse-2022-strategy-and-the-comeback-that-topped-the-country" target="_blank" rel="noopener noreferrer">Ishita Kishore (AIR 1, 2022)</a> capped study at 40–45 hours/week (6–7 hours/day); Kanishak Kataria, Donuru Ananya Reddy, Jatin Kishore, and Dr. Anuj Agnihotri all rejected hour-by-hour timetables for flexible weekly syllabus targets.</li>
+        <li><strong>Hard source freeze in the final 90 days:</strong> <a href="https://answerwriting.com/garima-lohia-upsc-air-2-cse-2022-strategy" target="_blank" rel="noopener noreferrer">Garima Lohia</a>, <a href="https://visionias.in/blog/toppers-strategy/harshita-goyals-upsc-preparation-strategy-from-ca-to-air-2-with-visionias-foundation" target="_blank" rel="noopener noreferrer">Harshita Goyal (AIR 2, 2024)</a>, and <a href="https://www.youtube.com/watch?v=z01JsU4ofK8" target="_blank" rel="noopener noreferrer">Shobhika Pathak (AIR 37)</a> refused to open a single new book or YouTube strategy video in the final revision window.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Six repeater traps and the exact Attempt 1 → Attempt 2 surgical fixes</h2>
+    <p class="measure">The clearest proof of what actually moves a candidate from failure to top-10 comes from 2nd-attempt jumpers—people whose raw intelligence did not change in 12 months, only their preparation loop.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Failure Dimension</th>
+            <th>4–6 Year Repeater Trap</th>
+            <th>1st/2nd-Attempt Fix &amp; Verified Turnaround Proof</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Source FOMO &amp; Overload</strong></td>
+            <td>Hoards Telegram PDFs, coaching magazines, and bulky reference texts (<a href="https://www.youtube.com/watch?v=ywub5n351_E" target="_blank" rel="noopener noreferrer">Shivali 5-Fail Post-Mortem</a>).</td>
+            <td><strong>Garima Lohia (Fail Pre → AIR 2):</strong> Cut sources sharply &amp; froze new books during revision. <strong>Nancy Singh (AIR 34, +39m jump):</strong> Dropped Haralambos/Ritzer FOMO, anchored strictly to PYQs (<a href="https://www.youtube.com/watch?v=RNMqfNkjPns" target="_blank" rel="noopener noreferrer">YT</a>).</td>
+          </tr>
+          <tr>
+            <td><strong>Prelims Risk Miscalibration</strong></td>
+            <td>Plays overly safe (65–72 attempts) or guesses blindly without logging error types.</td>
+            <td><strong>Jatin Kishore (Fail Pre → AIR 2):</strong> Jumped from 70 to ~90 attempts via mock risk calibration. <strong>Jagrati Awasthi (Fail Pre → AIR 2):</strong> Built a mistake diary splitting knowledge, revision &amp; elimination errors (<a href="https://www.youtube.com/watch?v=eTEBwguubzc" target="_blank" rel="noopener noreferrer">Vision YT</a>).</td>
+          </tr>
+          <tr>
+            <td><strong>Ignoring CSAT</strong></td>
+            <td>Assumes STEM degree guarantees 33% (66.67/200), losing an entire year to inference RC &amp; Number Systems.</td>
+            <td><strong>Harshita Goyal (CSAT Fail → AIR 2):</strong> Treated CSAT via PYQs &amp; timed tests (<a href="https://www.youtube.com/watch?v=IWw6iZwb8KU" target="_blank" rel="noopener noreferrer">DKT YT</a>). <strong>Dr. Anuj Agnihotri (AIR 1):</strong> Cleared CSAT by just 2 marks and flagged it as the #1 silent killer.</td>
+          </tr>
+          <tr>
+            <td><strong>Untimed Mains Perfectionism</strong></td>
+            <td>Delays writing until Prelims results; writes 14 polished answers and leaves 4–6 blank.</td>
+            <td><strong>Anudeep Durishetty (Fail → AIR 1):</strong> First timed ForumIAS test took 3h 42m (87 marks); cutting time under 3h by Test 4 unlocked AIR 1 (<a href="https://anudeepdurishetty.in/my-upsc-journey-from-despair-to-destiny/" target="_blank" rel="noopener noreferrer">Blog</a>). <strong>Aditya Srivastava (AIR 1):</strong> Enforced adequate answers to all 20 Qs.</td>
+          </tr>
+          <tr>
+            <td><strong>Wrong Examiner Register</strong></td>
+            <td>Writes academic optional prose in GS1–3 or generic GS prose in Optional Paper 2.</td>
+            <td><strong>Gaurav Agrawal &amp; Pratyush Pandey:</strong> PhD specialist register in Optional vs. crisp Breadth-over-Depth bullet structure in GS1–3 (<a href="https://pratyushpandey.com/strategy-upsc/" target="_blank" rel="noopener noreferrer">Pratyush Blog</a>).</td>
+          </tr>
+          <tr>
+            <td><strong>Optional Cannibalization</strong></td>
+            <td>Enters March–May with unfinished Optional (fails Prelims) or enters Mains with zero Optional notes.</td>
+            <td><strong>Akshat Jain (Fail Pre by 2m → AIR 2):</strong> Locked Anthropology by October, compressed notes every 7th day (2p→1p→0.5p). <strong>Abhijeet Sinha (218 → 288 Econ):</strong> Revised P2 4–5× between Prelims &amp; Mains (<a href="https://abhijeetsinhaupsc.wordpress.com/2018/05/21/economics-strategy/" target="_blank" rel="noopener noreferrer">Blog</a>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <blockquote class="pull">
+      “In optionals, one can write a PhD types answer and be confident of getting good marks – because the examiner who is checking an economics paper would be an economist herself. But in GS this will not work... our answer should be such that they make the life easier for the examiner.”
+      <footer>— Gaurav Agrawal (AIR 1, CSE 2013), cited verbatim by <a href="https://pratyushpandey.com/strategy-upsc/" target="_blank" rel="noopener noreferrer">Pratyush Pandey (AIR 21, CSE 2019, 1st Attempt)</a></footer>
+    </blockquote>
+  </section>
+
+  <section class="sec">
+    <h2>How the 2023–2026 exam shift changed Prelims, CSAT, and Optional selection</h2>
+    <p class="measure">Two structural forces reshaped UPSC between 2023 and 2026. First, Prelims 2023 introduced <strong>47 non-eliminable multi-statement count questions</strong> (“Only one / Only two / All three”) and 18 Assertion–Reason items, collapsing the General cutoff to <strong>75.41</strong> before stabilizing at <strong>87.98 (2024)</strong> and rebounding to <strong>92.66 (2025)</strong> (<a href="https://superkalam.com/upsc-prelims/previous-year-question-paper/2023/gs-analysis" target="_blank" rel="noopener noreferrer">SuperKalam 2023</a>; <a href="https://lotusarise.com/upsc/upsc-cut-off/" target="_blank" rel="noopener noreferrer">LotusArise Cutoffs</a>). Crucially, static concepts still drove <strong>63% of Prelims</strong> vs. 37% current affairs.</p>
+
+    <figure>
+      <div class="fig-title">General Prelims cutoffs rebounded 17.25 marks after the 2023 shock while final UR cutoffs hit 963</div>
+      <svg viewBox="0 0 700 380" width="100%" role="img" aria-label="Dual-panel chart of UPSC General Prelims GS-I cutoffs 2020-2025 and attempt-wise selection share in CSE 2022">
+        <!-- Left Panel: Prelims Cutoffs 2020-2025 -->
+        <text x="54" y="24" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" fill="#0F172A">General Prelims Cutoff (out of 200)</text>
+        <line x1="54" y1="60" x2="365" y2="60" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="54" y1="140" x2="365" y2="140" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="54" y1="220" x2="365" y2="220" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="54" y1="300" x2="365" y2="300" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="46" y="64" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">100</text>
+        <text x="46" y="144" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">90</text>
+        <text x="46" y="224" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">80</text>
+        <text x="46" y="304" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">70</text>
+        <!-- y = 300 - (val - 70) * 8 -->
+        <!-- 2020: 92.51 -> y=119.9; 2021: 87.54 -> 159.7; 2022: 88.22 -> 154.2; 2023: 75.41 -> 256.7; 2024: 87.98 -> 156.2; 2025: 92.66 -> 118.7 -->
+        <polyline fill="none" stroke="#0F766E" stroke-width="3" points="70,120 126,160 182,154 238,257 294,156 350,119"/>
+        <circle cx="70" cy="120" r="4.5" fill="#0F766E"/><text x="70" y="108" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#0F172A">92.5</text>
+        <circle cx="126" cy="160" r="4.5" fill="#0F766E"/><text x="126" y="180" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#334155">87.5</text>
+        <circle cx="182" cy="154" r="4.5" fill="#0F766E"/><text x="182" y="142" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#334155">88.2</text>
+        <circle cx="238" cy="257" r="5.5" fill="#B45309"/><text x="238" y="280" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#92400E">75.41</text>
+        <circle cx="294" cy="156" r="4.5" fill="#0F766E"/><text x="294" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#334155">88.0</text>
+        <circle cx="350" cy="119" r="5.5" fill="#0F766E"/><text x="350" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#115E59">92.66</text>
+
+        <text x="70" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">2020</text>
+        <text x="126" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">2021</text>
+        <text x="182" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">2022</text>
+        <text x="238" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#92400E">2023</text>
+        <text x="294" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">2024</text>
+        <text x="350" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#115E59">2025</text>
+
+        <!-- Right Panel: Attempt Distribution CSE 2022 -->
+        <text x="430" y="24" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" fill="#0F172A">CSE 2022 Selection Share by Attempt</text>
+        <line x1="430" y1="300" x2="675" y2="300" stroke="#CBD5E1" stroke-width="1"/>
+        <!-- Scale: 0..25% -> height 220px (8.8 px per %) -->
+        <!-- 1st: 6.2% (55px), 2nd: 15% (132px), 3rd: 18% (158px), 4th: 22% (194px) -->
+        <rect x="444" y="245" width="42" height="55" fill="#B45309"/>
+        <text x="465" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#92400E">6.2%</text>
+        <text x="465" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">1st</text>
+
+        <rect x="504" y="168" width="42" height="132" fill="#0F766E"/>
+        <text x="525" y="159" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#115E59">15%</text>
+        <text x="525" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">2nd</text>
+
+        <rect x="564" y="142" width="42" height="158" fill="#64748B"/>
+        <text x="585" y="133" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#334155">18%</text>
+        <text x="585" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">3rd</text>
+
+        <rect x="624" y="106" width="42" height="194" fill="#334155"/>
+        <text x="645" y="97" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0F172A">22%</text>
+        <text x="645" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">4th</text>
+      </svg>
+      <figcaption>Left: Official UPSC General-category Prelims GS-I cutoffs (<a href="https://lotusarise.com/upsc/upsc-cut-off/" target="_blank" rel="noopener noreferrer">LotusArise</a>). Right: Attempt-wise share of 1,020 recommended candidates in CSE 2022 (<a href="https://www.legacyias.com/upsc-success-rate-2024-best-age-attempt-optional-subject-to-crack-ias/" target="_blank" rel="noopener noreferrer">UPSC 74th Annual Report via Legacy IAS</a>).</figcaption>
+    </figure>
+
+    <figure>
+      <div class="fig-title">Psychology (8.4%) beats the 8.1% all-India optional conversion baseline without Big-6 crowding</div>
+      <svg viewBox="0 0 700 440" width="100%" role="img" aria-label="Horizontal bar chart of 3-year pooled UPSC Optional Mains-to-Final conversion rates">
+        <!-- Scale: 0..14% -> x=200..620 (30 px per 1%) -->
+        <!-- Baseline 8.1% at x=443 -->
+        <line x1="200" y1="20" x2="200" y2="392" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="443" y1="20" x2="443" y2="392" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="448" y="34" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#92400E">8.1% All-India Baseline</text>
+
+        <!-- Rows: y starts 52, step 34 -->
+        <text x="190" y="68" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Commerce &amp; Acc.</text>
+        <rect x="200" y="53" width="363" height="20" fill="#64748B"/><text x="571" y="68" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#0F172A">12.1%</text>
+
+        <text x="190" y="102" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Economics</text>
+        <rect x="200" y="87" width="360" height="20" fill="#64748B"/><text x="568" y="102" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#0F172A">12.0%</text>
+
+        <text x="190" y="136" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Law</text>
+        <rect x="200" y="121" width="348" height="20" fill="#64748B"/><text x="556" y="136" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#0F172A">11.6%</text>
+
+        <text x="190" y="170" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Medical Science</text>
+        <rect x="200" y="155" width="339" height="20" fill="#64748B"/><text x="547" y="170" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#0F172A">11.3%</text>
+
+        <text x="190" y="204" text-anchor="end" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#115E59">Psychology (n=479)</text>
+        <rect x="200" y="189" width="252" height="20" fill="#0F766E"/><text x="460" y="204" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#115E59">8.4%</text>
+
+        <text x="190" y="238" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Sociology (n=4,168)</text>
+        <rect x="200" y="223" width="252" height="20" fill="#94A3B8"/><text x="460" y="238" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#334155">8.4%</text>
+
+        <text x="190" y="272" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">PSIR (n=5,812)</text>
+        <rect x="200" y="257" width="249" height="20" fill="#94A3B8"/><text x="457" y="272" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#334155">8.3%</text>
+
+        <text x="190" y="306" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Anthropology (n=4,170)</text>
+        <rect x="200" y="291" width="237" height="20" fill="#94A3B8"/><text x="445" y="306" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#334155">7.9%</text>
+
+        <text x="190" y="340" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Geography (n=3,661)</text>
+        <rect x="200" y="325" width="210" height="20" fill="#CBD5E1"/><text x="418" y="340" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">7.0%</text>
+
+        <text x="190" y="374" text-anchor="end" font-family="Inter, sans-serif" font-size="13.5" fill="#0F172A">Mathematics (n=1,932)</text>
+        <rect x="200" y="359" width="201" height="20" fill="#CBD5E1"/><text x="409" y="374" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#475569">6.7%</text>
+
+        <text x="200" y="416" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">0%</text>
+        <text x="320" y="416" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">4%</text>
+        <text x="440" y="416" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">8%</text>
+        <text x="560" y="416" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#475569">12%</text>
+      </svg>
+      <figcaption>Pooled UPSC 72nd–74th Annual Reports (CSE 2020–2022, n = 32,048 Mains candidates, 2,601 recommended) via <a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise Official Audit</a>. Commerce, Economics, Law, and Medical Science reflect degree-gated self-selection.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Cross-optional mastery and the 2024–2026 AI stack</h2>
+    <p class="measure">In Psychology specifically, verified 290–333 scorers—<a href="https://jainanuraj.wordpress.com/psychology/" target="_blank" rel="noopener noreferrer">Anuraj Jain (333, +66 jump)</a>, <a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">Mittali Sethi (302, zero coaching)</a>, <a href="https://ravijainupsc.wordpress.com/psychology/" target="_blank" rel="noopener noreferrer">Ravi Jain (AIR 9)</a>, and <a href="https://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Sai Krishna (290, CSE 2025)</a>—all pinpoint the same 255–275 plateau trap: reproducing cloned coaching notes verbatim without NCERT Indian-context examples, fresh empirical studies, Paper 1–2 cross-links, and timed 2h 50m mocks.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Track / Tool</th>
+            <th>Winning 1st/2nd-Attempt Workflow</th>
+            <th>Fatal Mistake / Mandatory Guardrail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Psychology Optional</strong><br>(8.4% conv.)</td>
+            <td>Lock consolidated short notes for all 28 topics by Dec–Jan; merge NCERT + Baron + Smarak Swain; use digital watch (7.5m/10m, 11m/15m, 14m/20m) &amp; 72-hour cold self-evaluation (<a href="https://jainanuraj.wordpress.com/psychology/" target="_blank" rel="noopener noreferrer">Anuraj Jain</a>; <a href="https://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Sai Krishna</a>).</td>
+            <td>Cloned coaching prose without Indian examples or studies caps scores at 255–275; never write technical jargon inside GS4/Essay.</td>
+          </tr>
+          <tr>
+            <td><strong>Sociology &amp; Anthro</strong><br>(8.4% / 7.9%)</td>
+            <td>Lock static syllabus by Oct–Dec (<a href="https://exambinge.com/upsc/toppers/ias-akshat-jain/" target="_blank" rel="noopener noreferrer">Akshat Jain</a>); cite thinker + book + year (e.g., Malinowski 1922) and lesser-known thinkers (<a href="https://pratyushpandey.com/useful-cse-links/" target="_blank" rel="noopener noreferrer">Pratyush Pandey</a>).</td>
+            <td>Writing generic GS1 Indian Society prose in Paper 2 without sociological/anthropological anchoring.</td>
+          </tr>
+          <tr>
+            <td><strong>PSIR &amp; Maths</strong><br>(8.3% / 6.7%)</td>
+            <td>PSIR: anchor Paper 2 with scholar quotes for 165–171 spikes (<a href="https://upscprepnotes.in/upsc-topper/ishita-kishore-rank-1-2022" target="_blank" rel="noopener noreferrer">Ishita Kishore</a>). Maths: lock early via theorem/counterexample sheets for 350+ ceiling (<a href="https://www.clearias.com/upsc-topper-2018-marks-kanishak-kataria/" target="_blank" rel="noopener noreferrer">Kanishak Kataria</a>).</td>
+            <td>Letting dynamic IR or endless Maths problem sets cannibalize the March–May Prelims window.</td>
+          </tr>
+          <tr>
+            <td><strong>ChatGPT &amp; Claude</strong><br>(2024–2026)</td>
+            <td>24/7 Socratic mentor (<a href="https://www.youtube.com/watch?v=byibFuyxTEE" target="_blank" rel="noopener noreferrer">Pakshal Secretry, AIR 8</a>), PYQ pattern analysis (<a href="https://www.youtube.com/watch?v=_VCujzCYJ7M" target="_blank" rel="noopener noreferrer">Aryan Yadav, AIR 31</a>), Essay quote banks &amp; DAF cross-questioning (<a href="https://www.youtube.com/watch?v=thHcbHeVg-Q" target="_blank" rel="noopener noreferrer">Harshita Goyal</a>; Shreyansh Barodiya).</td>
+            <td>High hallucination risk on exact Articles, dates, GDP data &amp; SC cases (<a href="https://answerwriting.com/ai-hallucination-upsc-fact-check" target="_blank" rel="noopener noreferrer">AnswerWriting</a>); never let AI write your Mains answers.</td>
+          </tr>
+          <tr>
+            <td><strong>NotebookLM &amp; Perplexity</strong></td>
+            <td>Upload NCERTs, ARC reports &amp; 15-yr PYQ PDFs into NotebookLM for source-grounded frequency mapping &amp; quizzes (<a href="https://www.youtube.com/watch?v=TiQWrVU7WiM" target="_blank" rel="noopener noreferrer">Tarun Kumar Yadav, AIR 49</a>); Perplexity for fast primary-report tracing (<a href="https://www.youtube.com/watch?v=XqECBoUCR0M" target="_blank" rel="noopener noreferrer">UPSCprep</a>).</td>
+            <td>Uploading bloated coaching compilations amplifies noise; always follow <em>Find → Verify → Understand → Condense</em>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>The 12-month compression blueprint for a General-category top rank</h2>
+    <div class="cols-3">
+      <div class="col-item">
+        <h3>Months 1–6: Lock the 1,000-Mark Core</h3>
+        <p>Decode 15–25 years of PYQs before opening books. Finish 100% of your Optional static syllabus and condensed topic notes by December–January, alongside one standard book per GS static pillar and weekly Essay/Ethics structuring.</p>
+      </div>
+      <div class="col-item">
+        <h3>Months 7–9: Prelims &amp; CSAT Diagnostics</h3>
+        <p>Freeze all new sources. Run 30–50 mocks strictly as error diagnostics (knowledge vs. revision vs. elimination logs), dissect all four options of 15-year UPSC PYQs, practice CSAT in afternoon slots, and calibrate attempt volume to 85–95+ questions.</p>
+      </div>
+      <div class="col-item">
+        <h3>Months 10–12: Timed Mains Output</h3>
+        <p>Execute full 3-hour simulations on a 2h 50m clock enforcing 100% paper completion (all 20 Qs), 72-hour cold self-evaluation against 3 topper copies simultaneously, and 1-page micro-theme recall sheets sized to the 5-day Mains gap.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li><a href="https://www.sanskritiias.com/uploaded_files/pdf/Mks-Recdd-Candts-CSE-2017-R.pdf" target="_blank" rel="noopener noreferrer">UPSC CSE 2017 Official Marks PDF (Manish Kumar AIR 61)</a></li>
+      <li><a href="https://www.insightsonindia.com/2018/05/11/toppers-strategy-manish-kumar-rank-61-cse-2017-how-to-prepare-effectively-and-how-to-make-use-of-insights-prelims-mock-tests-for-upsc-prelims-2018-in-remaining-days/" target="_blank" rel="noopener noreferrer">Manish Kumar (AIR 61) — Prelims Mock Strategy (InsightsIAS)</a></li>
+      <li><a href="https://www.insightsonindia.com/2018/06/12/toppers-strategy-manish-kumar-rank-61-cse-2017-post-prelims-the-road-is-not-easy-but-did-you-expect-it/" target="_blank" rel="noopener noreferrer">Manish Kumar (AIR 61) — 25-Day Mains Sprint (InsightsIAS)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=w2258_VpTcE" target="_blank" rel="noopener noreferrer">Manish Kumar (Hardworking Human) — Answer Writing Frameworks (YouTube)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=ClhLhc8cW4g" target="_blank" rel="noopener noreferrer">Manish Kumar — Psychology Optional Strategy (DKT YouTube)</a></li>
+      <li><a href="https://www.insightsonindia.com/wp-content/uploads/2026/03/LIST-OF-RECOMMENDED-CANDIDATES-upsc-mains-2025.pdf" target="_blank" rel="noopener noreferrer">UPSC CSE 2025 Recommended Candidates Marks PDF (Shreyansh Barodiya AIR 194)</a></li>
+      <li><a href="https://indianmasterminds.com/feature-stories-on-bureaucrats-changemakers/shreyansh-barodiya-upsc-cse-2025-air-194-first-attempt-success-story-204991/" target="_blank" rel="noopener noreferrer">Shreyansh Barodiya (AIR 194, CSE 2025) — First-Attempt Profile (Indian Masterminds)</a></li>
+      <li><a href="https://english.dainikjagranmpcg.com/states/madhya-pradesh/69b63f7fd812c/article-15361" target="_blank" rel="noopener noreferrer">Shreyansh Barodiya HFT Package &amp; 9-Month Timeline (Dainik Jagran)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=8CwDTPm4w7E" target="_blank" rel="noopener noreferrer">Shreyansh Barodiya (AIR 194) — Complete Strategy &amp; ChatGPT Workflow (DKT YouTube)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=_VCujzCYJ7M" target="_blank" rel="noopener noreferrer">Aryan Yadav (AIR 31, CSE 2025) — GS3 82→102 &amp; ChatGPT PYQ Analysis (DKT YouTube)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=KIr6dWSqspI" target="_blank" rel="noopener noreferrer">Dr. Anuj Agnihotri (AIR 1, CSE 2025) — 90-Min Strategy Talk (DKT YouTube)</a></li>
+      <li><a href="https://www.hindustantimes.com/education/features/air-2-animesh-pradhan-interview-detailed-insight-into-his-ias-preparation-strategy-and-much-more-101716877936064.html" target="_blank" rel="noopener noreferrer">Animesh Pradhan (AIR 2, CSE 2023) — Full-Time Job Strategy (Hindustan Times)</a></li>
+      <li><a href="https://blog.oureducation.in/donuru-ananya-reddy-upsc-topper-strategy/" target="_blank" rel="noopener noreferrer">Donuru Ananya Reddy (AIR 3, CSE 2023) — First-Attempt Strategy</a></li>
+      <li><a href="https://indianexpress.com/article/jobs/upsc-civil-service-model-turned-aishwarya-sheron-shares-her-strategy-to-crack-upsc-cse-6556073/" target="_blank" rel="noopener noreferrer">Aishwarya Sheoran (AIR 93, CSE 2019) — 10-Month Self-Study (Indian Express)</a></li>
+      <li><a href="https://mrunal.org/2014/06/toppers-interview-dr-roman-saini-cse-2013air-18-first-attempt-309-prelims-100-marks-gs-mains-134-medical-science-optional-aiims.html" target="_blank" rel="noopener noreferrer">Dr. Roman Saini (AIR 18, CSE 2013) — Full Interview (Mrunal)</a></li>
+      <li><a href="https://www.clearias.com/upsc-topper-2018-marks-kanishak-kataria/" target="_blank" rel="noopener noreferrer">Kanishak Kataria (AIR 1, CSE 2018) — Verified Marksheet (ClearIAS)</a></li>
+      <li><a href="https://exambinge.com/upsc/toppers/ias-akshat-jain/" target="_blank" rel="noopener noreferrer">Akshat Jain (AIR 2, CSE 2018) — Marksheet &amp; October Optional Lock (ExamBinge)</a></li>
+      <li><a href="https://www.insightsonindia.com/2019/05/06/toppers-strategy-srushti-jayant-deshmukh-rank-5-upsc-cse-2018-religious-follower-of-all-insights-initiatives-especially-secure-ethics-marks-124/" target="_blank" rel="noopener noreferrer">Srushti Jayant Deshmukh (AIR 5, CSE 2018) — First-Person Strategy (InsightsIAS)</a></li>
+      <li><a href="https://thebetterindia.com/249899/how-to-top-upsc-exams-jatin-kishore-all-india-rank-preliminary-notes-current-affair-risks-cse-ias-information-examination-tips-vid01/" target="_blank" rel="noopener noreferrer">Jatin Kishore (AIR 2, CSE 2019) — Risk Calibration &amp; Zero-Notes Strategy (The Better India)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=eTEBwguubzc" target="_blank" rel="noopener noreferrer">Jagrati Awasthi (AIR 2, CSE 2020) — Mistake Diary &amp; Prelims Mocks (Vision IAS YouTube)</a></li>
+      <li><a href="https://answerwriting.com/garima-lohia-upsc-air-2-cse-2022-strategy" target="_blank" rel="noopener noreferrer">Garima Lohia (AIR 2, CSE 2022) — 2nd-Attempt Turnaround (AnswerWriting)</a></li>
+      <li><a href="https://answerwriting.com/shruti-sharma-upsc-air-1-cse-2021-strategy-and-journey" target="_blank" rel="noopener noreferrer">Shruti Sharma (AIR 1, CSE 2021) — Marksheet &amp; PYQ-First Method (AnswerWriting)</a></li>
+      <li><a href="https://anudeepdurishetty.in/my-upsc-journey-from-despair-to-destiny/" target="_blank" rel="noopener noreferrer">Anudeep Durishetty (AIR 1, CSE 2017) — Primary Blog (My UPSC Journey)</a></li>
+      <li><a href="https://pratyushpandey.com/strategy-upsc/" target="_blank" rel="noopener noreferrer">Pratyush Pandey (AIR 21, CSE 2019) — Seeing UPSC With New Eyes</a></li>
+      <li><a href="https://jainanuraj.wordpress.com/psychology/" target="_blank" rel="noopener noreferrer">Anuraj Jain (AIR 24, CSE 2018) — Psychology 267→333 Blog</a></li>
+      <li><a href="https://www.insightsonindia.com/2017/07/07/psychology-strategy-civil-services-strategy-booklist-resources-notes-mittali-sethi-air-56-302-marks/" target="_blank" rel="noopener noreferrer">Mittali Sethi (AIR 56, CSE 2016) — Psychology 302 Zero-Coaching Blog</a></li>
+      <li><a href="https://www.youtube.com/watch?v=BpU9rSXl-cI" target="_blank" rel="noopener noreferrer">Sai Krishna (AIR 125, CSE 2025) — Psychology 290 &amp; 72-Hr Self-Evaluation (DKT YouTube)</a></li>
+      <li><a href="https://factly.in/data-share-of-candidates-attempting-upsc-cse-first-time-and-clearing-the-exam-declining/" target="_blank" rel="noopener noreferrer">Factly — Declining Share of First-Attempt UPSC CSE Selections (2013–2020)</a></li>
+      <li><a href="https://www.legacyias.com/upsc-success-rate-2024-best-age-attempt-optional-subject-to-crack-ias/" target="_blank" rel="noopener noreferrer">Legacy IAS — UPSC 74th Annual Report Attempt Distribution (CSE 2022)</a></li>
+      <li><a href="https://lotusarise.com/upsc/upsc-cut-off/" target="_blank" rel="noopener noreferrer">LotusArise — Official UPSC CSE Cutoffs (2014–2025)</a></li>
+      <li><a href="https://lotusarise.com/optional/optional-subject-success-rate-upsc/" target="_blank" rel="noopener noreferrer">LotusArise — Optional Subject Success Rates (72nd–74th UPSC Annual Reports)</a></li>
+      <li><a href="https://superkalam.com/upsc-prelims/previous-year-question-paper/2023/gs-analysis" target="_blank" rel="noopener noreferrer">SuperKalam — UPSC Prelims 2023 Elimination-Proof Structural Audit</a></li>
+      <li><a href="https://www.youtube.com/watch?v=byibFuyxTEE" target="_blank" rel="noopener noreferrer">Pakshal Secretry (AIR 8, CSE 2025) — Claude &amp; ChatGPT as Personal Mentor (DKT YouTube)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=TiQWrVU7WiM" target="_blank" rel="noopener noreferrer">Tarun Kumar Yadav (AIR 49) — NotebookLM for 15-Year PYQ Analysis (LevelUp IAS YouTube)</a></li>
+      <li><a href="https://answerwriting.com/ai-hallucination-upsc-fact-check" target="_blank" rel="noopener noreferrer">AnswerWriting — AI Hallucinations &amp; UPSC Fact-Check Checklist</a></li>
+    </ol>
+  </section>
+
+</div>
+</body>
+</html>

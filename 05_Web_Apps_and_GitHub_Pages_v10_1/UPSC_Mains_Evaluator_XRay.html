@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>UPSC Mains Evaluator X-Ray: 3.5/10 vs 6.5/10 Copy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #fdfcf9;
+      color: #141414;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 58px 14px 40px;
+    }
+    .hdr {
+      margin-bottom: 14px;
+    }
+    .hdr h1 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #141414;
+      margin-bottom: 3px;
+    }
+    .hdr p {
+      font-size: 12.5px;
+      color: #4a4843;
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .seg-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid #d6d1c4;
+      border-radius: 6px;
+      background: #f6f4ee;
+      color: #141414;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: #141414;
+      color: #ffffff;
+      border-color: #141414;
+    }
+    .xray-btn {
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+      border-radius: 6px;
+      background: #eff4ff;
+      color: #1e3a5f;
+      cursor: pointer;
+    }
+    .xray-btn.on {
+      background: #1e3a5f;
+      color: #ffffff;
+    }
+    .q-banner {
+      background: #f6f4ee;
+      border: 1px solid #141414;
+      border-radius: 8px;
+      padding: 10px 13px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #141414;
+    }
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 680px) {
+      .split-grid { grid-template-columns: 1fr; }
+    }
+    .sheet {
+      background: #ffffff;
+      border: 1px solid #d6d1c4;
+      border-radius: 8px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+    .sheet-good {
+      border-color: #166534;
+    }
+    .sheet-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2ded5;
+    }
+    .sheet-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #141414;
+    }
+    .score-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+    .pill-bad {
+      background: #fdf2f2;
+      color: #991b1b;
+      border: 1px solid #991b1b;
+    }
+    .pill-good {
+      background: #eef7f1;
+      color: #166534;
+      border: 1px solid #166534;
+    }
+    .answer-body {
+      font-size: 13px;
+      line-height: 1.55;
+      color: #1f2937;
+      background: #fdfcf9;
+      border: 1px solid #e2ded5;
+      border-radius: 6px;
+      padding: 12px;
+    }
+    .answer-body p { margin-bottom: 8px; }
+    .answer-body p:last-child { margin-bottom: 0; }
+    .sub-hd {
+      display: inline-block;
+      padding: 2px 7px;
+      border: 1px solid #141414;
+      border-radius: 4px;
+      background: #f6f4ee;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #141414;
+      margin: 4px 0;
+    }
+    .ul-key {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: #141414;
+    }
+    .mini-flow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .flow-node {
+      background: #ffffff;
+      border: 1px solid #1e3a5f;
+      color: #1e3a5f;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .eye-zone { transition: all 0.18s ease; border-radius: 4px; }
+    .xray-on .eye-hit {
+      background: #fef3c7;
+      padding: 2px 4px;
+      border: 1px solid #d97706;
+    }
+    .xray-on .eye-skip {
+      opacity: 0.35;
+    }
+    .metrics { display: flex; flex-direction: column; gap: 7px; }
+    .m-row { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+    .m-top { display: flex; justify-content: space-between; font-weight: 600; color: #374151; }
+    .m-track {
+      height: 7px;
+      background: #e5e7eb;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .m-fill-bad { height: 100%; background: #dc2626; border-radius: 99px; }
+    .m-fill-good { height: 100%; background: #16a34a; border-radius: 99px; }
+    .verdict {
+      font-size: 12px;
+      color: #374151;
+      background: #f6f4ee;
+      border: 1px solid #e2ded5;
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="root-wrap">
+    <div class="hdr">
+      <h1>UPSC Mains Evaluator X-Ray: 3.5/10 vs 6.5/10 Copy</h1>
+      <p>Switch papers and toggle 45-Second Eye-Track to see exactly what an exhausted evaluator scans vs. skips.</p>
+    </div>
+
+    <div class="top-bar">
+      <div class="seg-group" role="group" aria-label="Paper selector">
+        <button type="button" class="seg-btn active" data-paper="gs2">GS2 Polity</button>
+        <button type="button" class="seg-btn" data-paper="psych">Psych P2</button>
+        <button type="button" class="seg-btn" data-paper="essay">Essay</button>
+      </div>
+      <button type="button" class="xray-btn" id="btn-xray">45s Eye-Track: OFF</button>
+    </div>
+
+    <div class="q-banner" id="q-banner"></div>
+    <div class="split-grid" id="split-grid"></div>
+  </div>
+
+  <script>
+    const CASES = {
+      gs2: {
+        q: 'GS2 (10m, 7 min): "Judicial overreach threatens separation of powers in India." Critically examine.',
+        badScore: '3.5 / 10',
+        goodScore: '6.5 / 10',
+        badHtml: `<p class="eye-zone eye-hit">The judiciary in India is very important for democracy. Separation of powers is a key feature of our Constitution. Sometimes courts pass orders that belong to the executive.</p>
+          <p class="eye-zone eye-skip">This is called judicial overreach and many experts say it is bad because judges are not elected by the people. However courts also do judicial activism to protect citizens when government fails to act. Therefore there should be a proper balance between judiciary and executive so that democracy works smoothly and constitutional goals are achieved.</p>`,
+        goodHtml: `<p class="eye-zone eye-hit"><span class="ul-key">Thesis:</span> While <span class="ul-key">Art. 50</span> mandates separation of powers, judicial overreach occurs when courts replace policy-making—though calibrated activism protects <span class="ul-key">Art. 21</span>.</p>
+          <div class="eye-zone eye-hit"><span class="sub-hd">1. Overreach Risks</span></div>
+          <p class="eye-zone eye-hit">1. <span class="ul-key">Democratic Deficit:</span> Unelected judges micro-managing highway liquor bans (2016) or NJAC strike-down.</p>
+          <div class="mini-flow eye-zone eye-hit"><span class="flow-node">Exec Vacuum</span><span>&rarr;</span><span class="flow-node">PIL Activism</span><span>&rarr;</span><span class="flow-node">Policy Overreach</span></div>
+          <div class="eye-zone eye-hit"><span class="sub-hd">2. Counter-Balance</span></div>
+          <p class="eye-zone eye-hit">2. <span class="ul-key">Constitutional Guardrail:</span> <span class="ul-key">Vishaka (1997)</span> &amp; <span class="ul-key">Puttaswamy (2017)</span> filled legislative vacuums.</p>
+          <p class="eye-zone eye-hit"><span class="ul-key">Close:</span> Adopt <span class="ul-key">Divisional Bench restraint</span> (Asif Hameed case)—activism for rights, restraint on fiscal policy.</p>`,
+        badMetrics: [['Directive & Balance', 40], ['Articles / SC Cases', 10], ['45s Visual Pop', 20]],
+        goodMetrics: [['Directive & Balance', 90], ['Articles / SC Cases', 95], ['45s Visual Pop', 92]],
+        badNote: 'Evaluator reaction: Wall of prose, zero Articles/cases, generic coaching conclusion. Default 3.5/10.',
+        goodNote: 'Evaluator reaction: Art. 50/21 + 3 SC cases + flowchart spotted in 35 seconds. Instant 6.5/10.'
+      },
+      psych: {
+        q: 'Psychology P2 (15m, 11 min): Evaluate community-based mental health interventions in rural India.',
+        badScore: '5.5 / 15',
+        goodScore: '9.5 / 15',
+        badHtml: `<p class="eye-zone eye-hit">Mental health is a major problem in rural India due to stigma and lack of doctors. People often go to faith healers instead of psychologists.</p>
+          <p class="eye-zone eye-skip">Community psychology helps by training local workers and spreading awareness in villages. The government has started schemes to improve mental health clinics in districts. More funding and awareness camps should be organized so that rural populations get timely psychological treatment and stigma reduces over time.</p>`,
+        goodHtml: `<p class="eye-zone eye-hit"><span class="ul-key">Core:</span> With <span class="ul-key">NMHS (2016)</span> showing an 83% treatment gap, rural India needs task-shifted community models over hospital-centric psychiatry.</p>
+          <div class="eye-zone eye-hit"><span class="sub-hd">1. Proven Indian Field Models</span></div>
+          <p class="eye-zone eye-hit">1. <span class="ul-key">Bellary Model (DMHP):</span> Integrated psychiatric care into PHCs via ASHAs. 2. <span class="ul-key">Atmiyata (Gujarat):</span> Peer-led distress counselling.</p>
+          <div class="mini-flow eye-zone eye-hit"><span class="flow-node">Stigma Barrier</span><span>&rarr;</span><span class="flow-node">ASHA Task-Shift</span><span>&rarr;</span><span class="flow-node">Tele-MANAS</span></div>
+          <div class="eye-zone eye-hit"><span class="sub-hd">2. Structural Critique</span></div>
+          <p class="eye-zone eye-hit"><span class="ul-key">Psych Link:</span> Bio-psycho-social framing (Engel) fails if ASHA burnout &amp; drug stockouts persist.</p>`,
+        badMetrics: [['Psych Terminology', 30], ['Indian Field Models', 15], ['45s Visual Pop', 25]],
+        goodMetrics: [['Psych Terminology', 88], ['Indian Field Models', 94], ['45s Visual Pop', 90]],
+        badNote: 'Evaluator reaction: Reads like a GS2 newspaper note—zero Psych models, zero Indian field studies.',
+        goodNote: 'Evaluator reaction: NMHS data + Bellary/Atmiyata + Engel model + Tele-MANAS flow. Top-1% 9.5/15.'
+      },
+      essay: {
+        q: 'Essay Opening (125m): "Ships do not sink because of water around them, but water that gets in them."',
+        badScore: '52 / 125',
+        goodScore: '76 / 125',
+        badHtml: `<p class="eye-zone eye-hit">This quote means that external problems cannot destroy us. Internal weaknesses destroy us. Many empires fell due to internal fights. People also fail when they lose confidence.</p>
+          <p class="eye-zone eye-skip">In this essay we will discuss individual, social, economic, and political dimensions of this topic. First, at the individual level, negativity is harmful. Second, at the national level, corruption weakens the state. Thus we must stay strong from within.</p>`,
+        goodHtml: `<p class="eye-zone eye-hit">In 1912, the North Atlantic did not crush the Titanic from outside; a narrow tear let the ocean cross the hull. <span class="ul-key">Water outside is environment. Water inside is surrender.</span></p>
+          <p class="eye-zone eye-hit">History echoes this architecture of collapse. Ashoka's Mauryan empire withstood foreign armies for a century before internal fiscal and administrative fissures hollowed it out; modern democracies rarely fall to tanks, yet erode quietly when institutional cynicism seeps into everyday civic trust.</p>
+          <p class="eye-zone eye-hit"><span class="ul-key">Tension:</span> Yet internal resilience alone is romanticism—when external storms are structural (climate shocks, caste exclusion), the hull itself must be redesigned.</p>`,
+        badMetrics: [['Provost Rhythm & Voice', 20], ['Depth & Tension', 30], ['Anti-LLM Originality', 15]],
+        goodMetrics: [['Provost Rhythm & Voice', 94], ['Depth & Tension', 90], ['Anti-LLM Originality', 92]],
+        badNote: 'Evaluator reaction: Monotonous 5-word cadence (Provost red block) + robotic PESTLE roadmap.',
+        goodNote: 'Evaluator reaction: Short-medium-long musical cadence, vivid image, built-in 65/35 antithesis.'
+      }
+    };
+
+    let currentPaper = 'gs2';
+    let xrayOn = false;
+
+    function renderBars(list, isGood) {
+      return list.map(([lbl, val]) => `
+        <div class="m-row">
+          <div class="m-top"><span>${lbl}</span><span>${val}%</span></div>
+          <div class="m-track"><div class="${isGood ? 'm-fill-good' : 'm-fill-bad'}" style="width:${val}%;"></div></div>
+        </div>
+      `).join('');
+    }
+
+    function render() {
+      const c = CASES[currentPaper];
+      document.getElementById('q-banner').textContent = c.q;
+      document.getElementById('root-wrap').classList.toggle('xray-on', xrayOn);
+      document.getElementById('split-grid').innerHTML = `
+        <div class="sheet">
+          <div class="sheet-hdr">
+            <span class="sheet-title">Average Copy (Dense Wall)</span>
+            <span class="score-pill pill-bad">${c.badScore}</span>
+          </div>
+          <div class="answer-body">${c.badHtml}</div>
+          <div class="metrics">${renderBars(c.badMetrics, false)}</div>
+          <div class="verdict">${c.badNote}</div>
+        </div>
+        <div class="sheet sheet-good">
+          <div class="sheet-hdr">
+            <span class="sheet-title">Top-1% Copy (45s Scan Pop)</span>
+            <span class="score-pill pill-good">${c.goodScore}</span>
+          </div>
+          <div class="answer-body">${c.goodHtml}</div>
+          <div class="metrics">${renderBars(c.goodMetrics, true)}</div>
+          <div class="verdict">${c.goodNote}</div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('.seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentPaper = btn.dataset.paper;
+        render();
+      });
+    });
+
+    const xrayBtn = document.getElementById('btn-xray');
+    xrayBtn.addEventListener('click', () => {
+      xrayOn = !xrayOn;
+      xrayBtn.classList.toggle('on', xrayOn);
+      xrayBtn.textContent = xrayOn ? '45s Eye-Track: ON' : '45s Eye-Track: OFF';
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

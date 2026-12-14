@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>UPSC CSE 2028 — Remaining Human Alpha &amp; Surgical Execution Dashboard</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #fdfcf9;
+    color: #141414;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  .suite-bar {
+    position: sticky; top: 0; z-index: 60;
+    border-bottom: 1px solid #e2ded5;
+    padding: 6px 8px;
+    display: flex; gap: 5px;
+    background: rgba(253,252,249,0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  .suite-btn {
+    flex: 1; min-width: 0; text-align: center; text-decoration: none;
+    font-size: 11px; font-weight: 600; line-height: 1.2; padding: 7px 3px;
+    border: 1px solid #e2ded5; border-radius: 6px; background: #f6f4ee; color: #141414;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .suite-btn.arena { border-color: #141414; background: #fef9ec; }
+  .suite-btn.active { border-color: #141414; background: #141414; color: #ffffff; }
+
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 18px 14px 68px; }
+  .hero {
+    background: #f6f4ee; border: 1px solid #141414; border-radius: 8px;
+    padding: 18px 20px; margin-bottom: 18px;
+  }
+  .kicker {
+    font-size: 10.5px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.06em; color: #991b1b; margin-bottom: 5px;
+  }
+  h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 23px; font-weight: 700; line-height: 1.22; color: #141414; margin-bottom: 8px;
+  }
+  .sub { font-size: 13.5px; color: #3f3d38; }
+  .pdf-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .pdf-pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 11.5px; font-weight: 600; text-decoration: none;
+    color: #141414; background: #ffffff; border: 1px solid #d6d1c4;
+    border-radius: 6px; padding: 6px 10px;
+  }
+  .pdf-pill:hover { border-color: #141414; background: #fef9ec; }
+
+  h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px; font-weight: 700; color: #141414;
+    margin: 26px 0 10px; padding-bottom: 5px; border-bottom: 1px solid #141414;
+  }
+  .card {
+    background: #ffffff; border: 1px solid #d6d1c4; border-radius: 8px;
+    padding: 15px 16px; margin-bottom: 14px;
+  }
+  .card-title { font-size: 14.5px; font-weight: 700; color: #141414; margin-bottom: 2px; }
+  .card-sub { font-size: 12px; color: #57534e; margin-bottom: 12px; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+  @media (max-width: 760px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
+  .callout {
+    background: #f6f4ee; border: 1px solid #d6d1c4; border-radius: 8px;
+    padding: 12px 14px; font-size: 13px;
+  }
+  .callout strong { color: #141414; }
+  .callout-tag {
+    display: inline-block; font-size: 10px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.05em; padding: 2px 6px; border: 1px solid #d6d1c4;
+    border-radius: 4px; background: #ffffff; color: #991b1b; margin-bottom: 6px;
+  }
+
+  /* Donut Widget */
+  .donut-layout {
+    display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 18px; align-items: center;
+  }
+  @media (max-width: 680px) { .donut-layout { grid-template-columns: 1fr; justify-items: center; } }
+  .donut-svg { width: 205px; height: 205px; display: block; }
+  .donut-slice { cursor: pointer; transition: opacity 0.15s ease, transform 0.15s ease; transform-origin: 100px 100px; }
+  .donut-slice:hover { opacity: 0.88; }
+  .donut-slice.active { stroke: #141414; stroke-width: 2.5px; }
+  .legend-list { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+  .legend-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 8px 10px; border: 1px solid #e2ded5; border-radius: 6px;
+    background: #fdfcf9; cursor: pointer; font-size: 12.5px;
+  }
+  .legend-row.active { border-color: #141414; background: #fef9ec; font-weight: 600; }
+  .legend-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .swatch { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; }
+  .detail-box {
+    margin-top: 10px; padding: 10px 12px; border: 1px solid #d6d1c4;
+    border-radius: 6px; background: #f6f4ee; font-size: 12.5px; width: 100%;
+  }
+  .detail-box h4 { font-size: 12px; font-weight: 700; margin-bottom: 6px; color: #141414; }
+  .detail-item {
+    display: flex; justify-content: space-between; gap: 10px; padding: 4px 0;
+    border-top: 1px solid #e2ded5;
+  }
+  .detail-item:first-of-type { border-top: none; }
+
+  /* Grouped Bar Chart */
+  .bar-legend { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; font-size: 12px; }
+  .bar-legend-item { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+  .bar-rows { display: flex; flex-direction: column; gap: 10px; }
+  .bar-group {
+    padding: 8px 10px; border: 1px solid #e2ded5; border-radius: 6px; background: #fdfcf9;
+  }
+  .bar-group-lbl { font-size: 12.5px; font-weight: 700; margin-bottom: 6px; color: #141414; }
+  .bar-track-row { display: grid; grid-template-columns: 115px minmax(0, 1fr) 48px; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 11.5px; }
+  .bar-track-row:last-child { margin-bottom: 0; }
+  .bar-sname { color: #57534e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { height: 12px; background: #ece8de; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .bar-val { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; color: #141414; }
+
+  /* Roadmap */
+  .phase-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+  .phase {
+    display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px;
+    background: #ffffff; border: 1px solid #d6d1c4; border-radius: 8px; padding: 12px 14px;
+  }
+  @media (max-width: 600px) { .phase { grid-template-columns: 1fr; gap: 6px; } }
+  .phase-date {
+    font-size: 11.5px; font-weight: 800; color: #991b1b; text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .phase-title { font-size: 14px; font-weight: 700; color: #141414; margin-bottom: 3px; }
+  .phase-desc { font-size: 12.5px; color: #3f3d38; }
+
+  /* Checklist */
+  .chk-cat {
+    font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;
+    color: #57534e; margin: 12px 0 6px;
+  }
+  .chk-row {
+    display: flex; align-items: flex-start; gap: 10px; padding: 9px 11px;
+    border: 1px solid #e2ded5; border-radius: 6px; background: #fdfcf9;
+    margin-bottom: 6px; cursor: pointer;
+  }
+  .chk-row.done { background: #ecfdf5; border-color: #059669; }
+  .chk-row input { margin-top: 3px; width: 16px; height: 16px; accent-color: #059669; cursor: pointer; }
+  .chk-lbl { font-size: 13px; font-weight: 600; color: #141414; }
+  .chk-row.done .chk-lbl { text-decoration: line-through; color: #065f46; }
+  .chk-sub { font-size: 11.5px; color: #57534e; margin-top: 2px; }
+  .chk-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 12px; font-weight: 700; margin-bottom: 8px;
+  }
+  .reset-btn {
+    font-size: 11px; font-weight: 600; padding: 4px 8px; border: 1px solid #d6d1c4;
+    border-radius: 5px; background: #ffffff; color: #141414; cursor: pointer;
+  }
+  .reset-btn:hover { border-color: #141414; }
+</style>
+</head>
+<body>
+<div class="suite-bar">
+  <a class="suite-btn arena" href="../arena/">Arena OS</a>
+  <a class="suite-btn" href="../">Psych (206)</a>
+  <a class="suite-btn" href="../playbook/">Essay (12)</a>
+  <a class="suite-btn" href="../ethics/">GS4 (42)</a>
+  <a class="suite-btn" href="../forensics/">Forensics</a>
+  <a class="suite-btn active" href="../alpha/">Alpha</a>
+  <a class="suite-btn" href="../vault/">Vault</a>
+</div>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">UPSC CSE 2028 · Post-AI Surgical Audit &amp; Execution Blueprint</div>
+    <h1>The Remaining Human Alpha in UPSC CSE 2028</h1>
+    <p class="sub">
+      Information compression is now worth zero alpha. Inside a zero-AI, 27-hour handwritten exam hall, 90% of the remaining edge lives in stress-resistant biological recall, 45-second visual execution, and escaping the LLM centroid.
+    </p>
+    <div class="pdf-strip">
+      <a class="pdf-pill" href="./pdfs/01_The_Remaining_Human_Alpha_in_UPSC_2028.pdf" target="_blank">PDF 01 · Remaining Human Alpha</a>
+      <a class="pdf-pill" href="./pdfs/02_Paper_by_Paper_Alpha_Playbook_Psych_GS4_Essay_GS123.pdf" target="_blank">PDF 02 · Paper-by-Paper Playbook</a>
+      <a class="pdf-pill" href="./pdfs/03_17_Month_CSE_2028_Execution_Progression_Roadmap.pdf" target="_blank">PDF 03 · 17-Month Roadmap</a>
+      <a class="pdf-pill" href="./pdfs/04_Surgical_Self_Audit_and_Cross_Domain_Alpha_Surgery.pdf" target="_blank">PDF 04 · Surgical Self-Audit</a>
+    </div>
+  </div>
+
+  <h2>1. Where Remaining Human Alpha Actually Lives (2028)</h2>
+  <div class="card" id="donut-alphaStack"></div>
+  <div class="grid-2">
+    <div class="callout">
+      <div class="callout-tag">MIT Media Lab EEG (Kosmyna et al., 2025)</div>
+      <p><strong>Brain-to-LLM beats LLM-to-Brain:</strong> Writers who used AI before drafting suffered cognitive debt and weaker neural connectivity, while writers who drafted unaided first and used AI only to critique saw a network-wide spike in neural coupling and higher recall.</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Goodhart's Law (AnswerWriting 2026 / Science Advances 2024)</div>
+      <p><strong>Why AI Graders Lie:</strong> GPT-4 agrees with human examiners only 0.34 zero-shot and 0.47 with rubrics. Optimize blindly for an AI Photo Grader and you converge onto the sterile LLM centroid that Doshi &amp; Hauser proved destroys novelty.</p>
+    </div>
+  </div>
+
+  <h2>2. Where to Focus: The Taleb Barbell (Not Balanced +10/Paper)</h2>
+  <div class="card" id="bar-markBands"></div>
+  <div class="grid-3">
+    <div class="callout">
+      <div class="callout-tag">Spike Targets (Wide Variance)</div>
+      <p><strong>Interview (195–210+):</strong> 93-mark spread in CSE 2025; +10 PT ≈ +95 ranks.<br>
+      <strong>GS4 Ethics (135–142):</strong> 1h15m/1h45m split + 6-step case matrix.<br>
+      <strong>Essay (138–150):</strong> 3m pick + 12m skeleton + 65/35 dialectic.<br>
+      <strong>GS2 Polity (122–132):</strong> Articles, 30 SC cases, 2nd ARC, 4-box IR.</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Honest Optional Pricing</div>
+      <p><strong>Psychology (285–300 EV):</strong> Highest verified CSE 2025 score was 290 (Sai Krishna, AIR 125). Price realistically at 280–295 with 1-line biological basis (P1), Indian field models like Bellary (P2), and 72-hr cold self-audits—let GS2/GS4/Essay/PT supply the Top-50 spike.</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Defensive Floors (Tight Ceiling)</div>
+      <p><strong>GS1 (108–115):</strong> 20-second sketch maps + Psychology Society overlap.<br>
+      <strong>GS3 (95–102):</strong> Budget/Survey data anchors + plug-and-play SAMADHAN/Sendai frames. Do not burn 200 hours chasing 115 in GS3.</p>
+    </div>
+  </div>
+
+  <h2>3. Sprinter Mindset, Daily Architecture &amp; Attempt-1 Odds</h2>
+  <div class="card" id="bar-sprinterVsBahana"></div>
+  <div class="card" id="donut-dailySplit"></div>
+  <div class="card" id="bar-attemptOdds"></div>
+  <div class="card" id="donut-oddsLevers"></div>
+
+  <h2>4. Six Cancerous Blind Spots &amp; Cross-Domain Transfers</h2>
+  <div class="grid-2">
+    <div class="callout">
+      <div class="callout-tag">45-Second Examiner Scan</div>
+      <p>Evaluators grade 30–50 scripts/day; each 15-marker gets a 45–75s F-pattern scan. Write 15% fewer words with 40% higher visual pop (top 2 lines, left-margin boxed subheadings, center diagram, final 2 lines).</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Prelims Ruin-Risk Fix</div>
+      <p>Because P(IAS) = P(Prelims) × P(Mains), run a 15-minute daily Prelims Ruin-Insurance loop from Month 1 (10 multi-statement PYQs/morning = 3,600+ calibrated decisions before Dec 2027).</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Chess &amp; Marathon Pacing</div>
+      <p><strong>Opening Book:</strong> Pre-compile 25-second intros + diagrams for top 80 themes.<br>
+      <strong>5-Q Splits:</strong> Q1–5 (34m), Q6–10 (35m), Q11–15 (53m), Q16–20 (54m), 4m buffer with a low-drag 0.5–0.7mm gel pen.</p>
+    </div>
+    <div class="callout">
+      <div class="callout-tag">Polarized 80/20 &amp; Game-Tape Attribution</div>
+      <p><strong>80/20 Prep:</strong> Kill grey-zone passive reading; 80% calm base + 20% race-pace 7m/11m sprints &amp; 6-hr double-headers.<br>
+      <strong>Tag Lost Marks:</strong> (A) Ignorance, (B) Retrieval Blank, (C) Directive Misread, (D) Clock Bleed—only Bucket A justifies reading more.</p>
+    </div>
+  </div>
+
+  <h2>5. 17-Month CSE 2028 Progression Roadmap</h2>
+  <div class="phase-list">
+    <div class="phase">
+      <div class="phase-date">Dec 2026 – Mar 2027</div>
+      <div>
+        <div class="phase-title">Phase 1 · Psych NCERTs Raw + 160 Core + 25 WPM Motor Floor</div>
+        <div class="phase-desc">Read Class XI–XII Psychology NCERTs raw (Brain-to-LLM), run Divide-by-30 cold unit diagnostics in Arena OS, start the 15-min daily Prelims Ruin-Insurance loop, and hit 25+ legible WPM with 120+ timed handwritten answers.</div>
+      </div>
+    </div>
+    <div class="phase">
+      <div class="phase-date">Apr 2027 – Jul 2027</div>
+      <div>
+        <div class="phase-title">Phase 2 · GS4 Ethics + Essay 12 Pillars + Psych P2 Indianization</div>
+        <div class="phase-desc">Verify all 42 GS4 dossiers (1h15m/1h45m split) and 12 Essay pillars in FSRS; write 8 full timed Essays and build your Non-LLM Indian Field Case Bank for Psychology Paper 2.</div>
+      </div>
+    </div>
+    <div class="phase">
+      <div class="phase-date">Aug 2027 – Nov 2027</div>
+      <div>
+        <div class="phase-title">Phase 3 · Lean GS1–3 Value-Add + First 8 Human-Graded 3-Hr Mocks</div>
+        <div class="phase-desc">Build 1-page GS2 Alpha Bank (Articles, 30 SC cases, 2nd ARC), GS1 20s map sheets, and GS3 Security/DM frames. Get 8 full 3-hour pen-and-paper mocks shredded by a harsh human evaluator.</div>
+      </div>
+    </div>
+    <div class="phase">
+      <div class="phase-date">Dec 2027 – May 2028</div>
+      <div>
+        <div class="phase-title">Phase 4 · Prelims 2028 600-Hr Tail-Risk Conquest + CSAT Floor</div>
+        <div class="phase-desc">Lock Big-6 static floor (never starve History/Geo), digest Budget 2028 + Economic Survey + PIB reviews, and run 45+ mocks strictly at 9:30 AM plus biweekly CSAT papers tracking Brier calibration.</div>
+      </div>
+    </div>
+    <div class="phase">
+      <div class="phase-date">Jun 2028 – Sep 2028</div>
+      <div>
+        <div class="phase-title">Phase 5 · 6-Hour Mains Double-Headers &amp; 195+ Interview Prep</div>
+        <div class="phase-desc">Run 10–15 timed Qs/day and 6 full 6-hour double-header simulations (~8,000 words/day) including Q16–Q20-first fatigue drills; post-Mains, run 40h DAF triangulation (MIT Manipal, Vidson/Zetwerk, Bihar/Patna, BAS) + 6 mock boards.</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>6. Non-Negotiable Surgical Kill Rules (Start Today)</h2>
+  <div class="card" id="checklist-box"></div>
+</div>
+
+<script>
+const DATA = {"donuts": [{"id": "alphaStack", "title": "Remaining Human Alpha in Post-AI UPSC CSE 2028", "subtitle": "Tap any slice to inspect the exact sub-drivers of the 100% alpha stack", "centerLabel": "Total Alpha", "centerVal": "100%", "unit": "%", "slices": [{"key": "recall", "label": "Stress-Resistant Biological Recall", "value": 30, "color": "#1e3a5f", "details": [{"name": "Cortisol-immune retrieval via active testing (Smith et al., Science)", "val": "15%"}, {"name": "Pre-compiled 4–7 slot working-memory chunks (Cowan, 2010)", "val": "15%"}]}, {"key": "execution", "label": "Structural Execution & Motor Stamina", "value": 30, "color": "#b45309", "details": [{"name": "25+ legible WPM gel-pen speed across 6-hr double-headers", "val": "15%"}, {"name": "45-second F-pattern visual legibility & 20/20 completion", "val": "15%"}]}, {"key": "judgment", "label": "Anti-Centroid Voice & Calibration", "value": 30, "color": "#059669", "details": [{"name": "Non-LLM empirical/regional anchors escaping AI homogenization", "val": "15%"}, {"name": "69-statement Prelims claim-judgment & 195+ Interview composure", "val": "15%"}]}, {"key": "compression", "label": "Content & PYQ Compression (Commoditized)", "value": 10, "color": "#94a3b8", "details": [{"name": "Already solved by your 322-file Master Vault & Arena v9.1", "val": "10%"}]}]}, {"id": "dailySplit", "title": "Daily 4.5-Hr Dopamine Architecture (Multivariate Brain)", "subtitle": "Trading-desk time split — 270 minutes/day engineered for zero passive drift", "centerLabel": "Daily Core", "centerVal": "270m", "unit": "m", "slices": [{"key": "base", "label": "Interleaved Raw Base (Brain-to-LLM)", "value": 95, "color": "#1e3a5f", "details": [{"name": "60m Raw NCERT / Psych primary text (no AI first)", "val": "60m"}, {"name": "35m Surgical patching of ONLY what failed yesterday", "val": "35m"}]}, {"key": "ink", "label": "Live-Clock Ink Sprints (Race Pace)", "value": 80, "color": "#b45309", "details": [{"name": "60m 3–4 timed handwritten PYQs (7m/11m hard splits)", "val": "60m"}, {"name": "20m 72-hr cold self-audit & game-tape error tagging", "val": "20m"}]}, {"key": "fast", "label": "High-Speed Gamified Drills (High Dopamine)", "value": 55, "color": "#059669", "details": [{"name": "15m Morning Prelims Ruin-Insurance (10 statement PYQs)", "val": "15m"}, {"name": "40m Arena FSRS Voice/Skeleton sprints (under 30s lock)", "val": "40m"}]}, {"key": "edge", "label": "Non-LLM Field Anchors", "value": 40, "color": "#7c3aed", "details": [{"name": "40m PIB / Economic Survey / Bihar & Indian Psych case harvesting", "val": "40m"}]}]}, {"id": "oddsLevers", "title": "What Moves Your Odds From Path A (10%) to Path C (60%)", "subtitle": "Controllable execution levers weighted by marginal impact on Attempt-1 selection", "centerLabel": "Your Levers", "centerVal": "100%", "unit": "%", "slices": [{"key": "focus", "label": "Zero-Leak Focus (Kill Side-Quests & Meta-Prep)", "value": 35, "color": "#991b1b", "details": [{"name": "Mon–Sat strict UPSC firewall (markets/projects Sunday 2h only)", "val": "20%"}, {"name": "Hard Code & Strategy Freeze (at most 2 hrs/month)", "val": "15%"}]}, {"key": "ink", "label": "Raw Timed Ink Volume + Human Hostility", "value": 30, "color": "#1e3a5f", "details": [{"name": "80–100 timed pen-and-paper tests (40+ pages/week, 25+ WPM)", "val": "18%"}, {"name": "20 full 3-hr papers shredded by harsh human evaluators", "val": "12%"}]}, {"key": "prelims", "label": "Daily Prelims Ruin-Insurance & CSAT Floor", "value": 20, "color": "#b45309", "details": [{"name": "15m/day Brier-calibrated statement PYQs starting Dec 2026", "val": "15%"}, {"name": "Biweekly CSAT & Tail-Risk History/Geo floor", "val": "5%"}]}, {"key": "temperament", "label": "Cold Trader Temperament (Zero Bahana)", "value": 15, "color": "#059669", "details": [{"name": "90-min non-negotiable floor on bad/low-motivation days", "val": "10%"}, {"name": "Process-over-mood tracking (weekly P&L scoreboard)", "val": "5%"}]}]}], "bars": [{"id": "markBands", "title": "CSE 2021–2025 Verified Mark Bands by Paper (Where Variance Lives)", "subtitle": "Selected Floor vs. Top-Cohort Median vs. Top-1% Ceiling (Optional per 250m paper; Interview /275)", "unit": "m", "max": 230, "labels": ["Interview", "Optional/2", "Essay", "GS4 Ethics", "GS2 Polity", "GS1 Soc/Geo", "GS3 Econ/Sec"], "series": [{"name": "Selected Floor", "color": "#94a3b8", "values": [150, 118, 100, 102, 106, 89, 83]}, {"name": "Top-Cohort Median", "color": "#1e3a5f", "values": [184, 136, 115, 118, 122, 104, 93]}, {"name": "Top-1% Ceiling", "color": "#b45309", "values": [215, 158, 148, 143, 137, 121, 108]}]}, {"id": "sprinterVsBahana", "title": "1st-Attempt Sprinter (9–15 Mos) vs. 5-Year Bahana Loop (% Weekly Hours)", "subtitle": "Where weekly preparation hours actually go", "unit": "%", "max": 60, "labels": ["Timed Writing & Mocks", "Cold Recall / FSRS", "Core Primary Reading", "Hoarding / Meta-Prep"], "series": [{"name": "1st-Attempt Sprinter", "color": "#059669", "values": [35, 25, 30, 10]}, {"name": "5-Year Bahana Loop", "color": "#dc2626", "values": [8, 7, 35, 50]}]}, {"id": "attemptOdds", "title": "Bayesian Probability of Clearing CSE 2028 on Attempt 1 (%)", "subtitle": "Estimated odds based on UPSC base rates + your verified profile, runway & execution discipline", "unit": "%", "max": 70, "labels": ["Serious Cohort Base", "Path A: Current Drift", "Path B: 70% Disciplined", "Path C: Monk-Trader Lock"], "series": [{"name": "Final Selection (Any Service)", "color": "#1e3a5f", "values": [3, 10, 40, 60]}, {"name": "Top-100 IAS", "color": "#b45309", "values": [0.5, 2, 18, 32]}]}], "checklist": [{"id": "k1", "cat": "Hard Kill Rules", "label": "Enforce Hard Code Freeze (at most 2 hrs/month on tools or vaults)", "sub": "Judge every week strictly by timed handwritten pages written (target 40+/week)"}, {"id": "k2", "cat": "Hard Kill Rules", "label": "Strict Brain-to-LLM Order on every topic", "sub": "Read raw NCERT or attempt blank-page recall BEFORE opening any AI summary"}, {"id": "k3", "cat": "Hard Kill Rules", "label": "72-Hour Cold Read + 20 Human-Graded 3-Hour Mocks", "sub": "Treat AI Photo Grader as a structural linter; hire human hostility to kill LLM clichés"}, {"id": "d1", "cat": "Daily Operating Loop", "label": "15-Min Morning Prelims Ruin-Insurance (10 multi-statement PYQs)", "sub": "Builds 3,600+ calibrated decisions before Dec 2027"}, {"id": "d2", "cat": "Daily Operating Loop", "label": "30-Min Arena FSRS Queue + IMPOSSIBLE.md clearance", "sub": "Stop adding new syllabus if 7-day Revert Rate exceeds 20%"}, {"id": "d3", "cat": "Daily Operating Loop", "label": "60-Min Gel-Pen Handwritten Sprint (3–4 PYQs under 7m/11m splits)", "sub": "Include at least 1 non-LLM Indian/empirical anchor per 15-marker"}]};
+
+function polar(cx, cy, r, deg) {
+  const rad = (deg - 90) * Math.PI / 180;
+  return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
+}
+
+function arcPath(cx, cy, rOuter, rInner, startDeg, endDeg) {
+  const sweep = endDeg - startDeg >= 359.99 ? 359.99 : (endDeg - startDeg);
+  const e = startDeg + sweep;
+  const [x1, y1] = polar(cx, cy, rOuter, startDeg);
+  const [x2, y2] = polar(cx, cy, rOuter, e);
+  const [x3, y3] = polar(cx, cy, rInner, e);
+  const [x4, y4] = polar(cx, cy, rInner, startDeg);
+  const large = sweep > 180 ? 1 : 0;
+  return `M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${rOuter} ${rOuter} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} L ${x3.toFixed(2)} ${y3.toFixed(2)} A ${rInner} ${rInner} 0 ${large} 0 ${x4.toFixed(2)} ${y4.toFixed(2)} Z`;
+}
+
+function renderDonut(cfg) {
+  const host = document.getElementById('donut-' + cfg.id);
+  let activeKey = cfg.slices[0].key;
+  const total = cfg.slices.reduce((a, b) => a + b.value, 0);
+
+  function paint() {
+    let angle = 0;
+    const paths = cfg.slices.map(s => {
+      const span = (s.value / total) * 360;
+      const d = arcPath(100, 100, 88, 52, angle, angle + span);
+      angle += span;
+      const isAct = s.key === activeKey;
+      return `<path class="donut-slice ${isAct ? 'active' : ''}" data-key="${s.key}" d="${d}" fill="${s.color}" />`;
+    }).join('');
+
+    const cur = cfg.slices.find(s => s.key === activeKey) || cfg.slices[0];
+    const legendHtml = cfg.slices.map(s => {
+      const pct = Math.round((s.value / total) * 100);
+      const isAct = s.key === activeKey;
+      return `<div class="legend-row ${isAct ? 'active' : ''}" data-key="${s.key}">
+        <div class="legend-left"><span class="swatch" style="background:${s.color}"></span><span>${s.label}</span></div>
+        <strong>${s.value}${cfg.unit} (${pct}%)</strong>
+      </div>`;
+    }).join('');
+
+    const detailsHtml = cur.details.map(d => `<div class="detail-item"><span>${d.name}</span><strong>${d.val}</strong></div>`).join('');
+
+    host.innerHTML = `
+      <div class="card-title">${cfg.title}</div>
+      <div class="card-sub">${cfg.subtitle}</div>
+      <div class="donut-layout">
+        <svg class="donut-svg" viewBox="0 0 200 200" role="img" aria-label="${cfg.title}">
+          ${paths}
+          <text x="100" y="95" text-anchor="middle" font-size="11" fill="#57534e" font-weight="700">${cfg.centerLabel}</text>
+          <text x="100" y="116" text-anchor="middle" font-size="20" fill="#141414" font-weight="800">${cfg.centerVal}</text>
+        </svg>
+        <div style="width:100%;">
+          <div class="legend-list">${legendHtml}</div>
+          <div class="detail-box">
+            <h4>${cur.label} — Sub-Drivers</h4>
+            ${detailsHtml}
+          </div>
+        </div>
+      </div>`;
+
+    host.querySelectorAll('[data-key]').forEach(el => {
+      el.addEventListener('click', () => {
+        activeKey = el.getAttribute('data-key');
+        paint();
+      });
+    });
+  }
+  paint();
+}
+
+function renderBar(cfg) {
+  const host = document.getElementById('bar-' + cfg.id);
+  const legend = cfg.series.map(s => `<span class="bar-legend-item"><span class="swatch" style="background:${s.color}"></span>${s.name}</span>`).join('');
+  const groups = cfg.labels.map((lbl, idx) => {
+    const rows = cfg.series.map(s => {
+      const v = s.values[idx];
+      const w = Math.max(2, Math.min(100, (v / cfg.max) * 100));
+      return `<div class="bar-track-row">
+        <span class="bar-sname">${s.name}</span>
+        <div class="bar-track"><div class="bar-fill" style="width:${w.toFixed(1)}%;background:${s.color}"></div></div>
+        <span class="bar-val">${v}${cfg.unit}</span>
+      </div>`;
+    }).join('');
+    return `<div class="bar-group"><div class="bar-group-lbl">${lbl}</div>${rows}</div>`;
+  }).join('');
+  host.innerHTML = `
+    <div class="card-title">${cfg.title}</div>
+    <div class="card-sub">${cfg.subtitle}</div>
+    <div class="bar-legend">${legend}</div>
+    <div class="bar-rows">${groups}</div>`;
+}
+
+function renderChecklist() {
+  const KEY = 'upsc_cse_2028_surgical_kill_rules_v1';
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  const host = document.getElementById('checklist-box');
+
+  function paint() {
+    const doneCount = DATA.checklist.filter(i => state[i.id]).length;
+    const cats = [...new Set(DATA.checklist.map(i => i.cat))];
+    const body = cats.map(c => {
+      const rows = DATA.checklist.filter(i => i.cat === c).map(i => {
+        const ck = !!state[i.id];
+        return `<label class="chk-row ${ck ? 'done' : ''}">
+          <input type="checkbox" data-id="${i.id}" ${ck ? 'checked' : ''}>
+          <div><div class="chk-lbl">${i.label}</div><div class="chk-sub">${i.sub}</div></div>
+        </label>`;
+      }).join('');
+      return `<div class="chk-cat">${c}</div>${rows}`;
+    }).join('');
+
+    host.innerHTML = `
+      <div class="chk-bar">
+        <span>Surgical Kill Rules Completed: ${doneCount} / ${DATA.checklist.length}</span>
+        <button class="reset-btn" id="chkResetBtn" type="button">Reset</button>
+      </div>
+      ${body}`;
+
+    host.querySelectorAll('input[data-id]').forEach(inp => {
+      inp.addEventListener('change', () => {
+        state[inp.getAttribute('data-id')] = inp.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+        paint();
+      });
+    });
+    document.getElementById('chkResetBtn').addEventListener('click', () => {
+      state = {};
+      try { localStorage.setItem(KEY, '{}'); } catch (e) {}
+      paint();
+    });
+  }
+  paint();
+}
+
+DATA.donuts.forEach(renderDonut);
+DATA.bars.forEach(renderBar);
+renderChecklist();
+</script>
+</body>
+</html>

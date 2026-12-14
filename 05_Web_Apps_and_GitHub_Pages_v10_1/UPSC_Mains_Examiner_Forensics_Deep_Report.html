@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>UPSC Mains Examiner Forensics — 12 Side-by-Side Failed vs Top-1% Copy Dissections</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #fdfcf9;
+    color: #141414;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 58px 14px 64px;
+  }
+  .hero {
+    background: #f6f4ee;
+    border: 1px solid #141414;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+  }
+  .kicker {
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #991b1b;
+    margin-bottom: 5px;
+  }
+  h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #141414;
+    margin-bottom: 6px;
+  }
+  .sub { font-size: 13px; color: #4a4843; }
+
+  h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #141414;
+    margin: 22px 0 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #141414;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 720px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .kpi {
+    background: #ffffff;
+    border: 1px solid #d6d1c4;
+    border-radius: 8px;
+    padding: 11px 12px;
+  }
+  .kpi-lbl { font-size: 10px; font-weight: 700; text-transform: uppercase; color: #57534e; }
+  .kpi-val { font-size: 15px; font-weight: 800; color: #141414; margin: 3px 0; }
+  .kpi-sub { font-size: 11.5px; color: #4a4843; }
+
+  .autopsy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  @media (max-width: 680px) { .autopsy-grid { grid-template-columns: 1fr; } }
+  .autopsy-card {
+    background: #ffffff;
+    border: 1px solid #d6d1c4;
+    border-radius: 8px;
+    padding: 11px 13px;
+    font-size: 12.5px;
+  }
+  .autopsy-card strong { color: #991b1b; }
+
+  /* Sticky Controls for the 12 Dissections */
+  .ctrl-bar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(253, 252, 249, 0.96);
+    backdrop-filter: blur(8px);
+    border: 1px solid #d6d1c4;
+    border-radius: 8px;
+    padding: 9px 10px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .pill-group { display: flex; flex-wrap: wrap; gap: 5px; }
+  .f-btn {
+    padding: 6px 10px;
+    font-size: 11.5px;
+    font-weight: 700;
+    border: 1px solid #d6d1c4;
+    border-radius: 6px;
+    background: #f6f4ee;
+    color: #141414;
+    cursor: pointer;
+  }
+  .f-btn.active { background: #141414; color: #ffffff; border-color: #141414; }
+  .xray-btn {
+    padding: 6px 12px;
+    font-size: 11.5px;
+    font-weight: 700;
+    border: 1px solid #1e3a5f;
+    border-radius: 6px;
+    background: #eff4ff;
+    color: #1e3a5f;
+    cursor: pointer;
+  }
+  .xray-btn.on { background: #1e3a5f; color: #ffffff; }
+
+  /* Case Blocks */
+  .case-block {
+    background: #ffffff;
+    border: 1px solid #141414;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 18px;
+  }
+  .case-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .paper-tag {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: #f6f4ee;
+    border: 1px solid #141414;
+    color: #141414;
+  }
+  .case-q {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #141414;
+    margin-bottom: 12px;
+  }
+  .split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 700px) { .split { grid-template-columns: 1fr; } }
+  .sheet {
+    background: #fdfcf9;
+    border: 1px solid #d6d1c4;
+    border-radius: 6px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+  }
+  .sheet-good { border-color: #166534; }
+  .sheet-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e2ded5;
+  }
+  .sheet-lbl { font-size: 12.5px; font-weight: 800; }
+  .sc-bad { font-family: ui-monospace, monospace; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: #fdf2f2; color: #991b1b; border: 1px solid #991b1b; }
+  .sc-good { font-family: ui-monospace, monospace; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: #eef7f1; color: #166534; border: 1px solid #166534; }
+  .ans-txt { font-size: 12.8px; line-height: 1.54; color: #1f2937; }
+  .ans-txt p { margin-bottom: 7px; }
+  .ans-txt p:last-child { margin-bottom: 0; }
+  .sub-hd {
+    display: inline-block;
+    padding: 2px 6px;
+    border: 1px solid #141414;
+    border-radius: 4px;
+    background: #f6f4ee;
+    font-size: 11px;
+    font-weight: 700;
+    color: #141414;
+    margin: 3px 0;
+  }
+  .ul-key { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; color: #141414; }
+  .mini-flow { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; margin: 6px 0; font-size: 11px; font-weight: 700; }
+  .flow-node { background: #ffffff; border: 1px solid #1e3a5f; color: #1e3a5f; padding: 2px 7px; border-radius: 4px; }
+  .eye-zone { transition: all 0.16s ease; border-radius: 4px; }
+  .xray-on .eye-hit { background: #fef3c7; padding: 2px 4px; border: 1px solid #d97706; }
+  .xray-on .eye-skip { opacity: 0.34; }
+
+  .bars { display: flex; flex-direction: column; gap: 5px; }
+  .b-row { font-size: 11.5px; }
+  .b-top { display: flex; justify-content: space-between; font-weight: 600; color: #374151; margin-bottom: 2px; }
+  .b-track { height: 6px; background: #e5e7eb; border-radius: 99px; overflow: hidden; }
+  .b-bad { height: 100%; background: #dc2626; }
+  .b-good { height: 100%; background: #16a34a; }
+
+  .redpen {
+    margin-top: 10px;
+    background: #f6f4ee;
+    border: 1px solid #d6d1c4;
+    border-radius: 6px;
+    padding: 9px 11px;
+    font-size: 12.2px;
+    color: #141414;
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="app-root">
+  <div class="hero">
+    <div class="kicker">UPSC CSE 2028 · Examiner-Side Forensic Manual · 12 Complete Dissections</div>
+    <h1>Inside the UPSC Mains Copy-Checker&rsquo;s Brain</h1>
+    <p class="sub">How Additional Examiners &amp; Head Examiners actually award 3.5/10 vs. 6.5/10—with 12 side-by-side Failed vs. Top-1% answer dissections across GS1, GS2, GS3, GS4, Psychology P1/P2, and Essay.</p>
+  </div>
+
+  <h2>1. The Two-Gate Evaluator Machine &amp; Official Rubric (AWIS · CD&amp;VA · S&amp;F · P&amp;R)</h2>
+  <div class="grid-4">
+    <div class="kpi">
+      <div class="kpi-lbl">Gate 1: Additional Examiner</div>
+      <div class="kpi-val">45-75 sec / Q</div>
+      <div class="kpi-sub">Per-script honorarium; hunts for AWIS, visual pop &amp; zero clutter.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Gate 2: Head Examiner</div>
+      <div class="kpi-val">Re-checks Top Pile</div>
+      <div class="kpi-sub">Paper-setter professor; exposes shallow AI/coaching templates.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Halo Effect Window</div>
+      <div class="kpi-val">Q1 to Q3</div>
+      <div class="kpi-sub">First 3 answers lock your perceived tier for the next 17 Qs.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Moderation Reality</div>
+      <div class="kpi-val">Inter-Examiner</div>
+      <div class="kpi-sub">Strict vs liberal AEs moderated statistically; top awards final.</div>
+    </div>
+  </div>
+
+  <h2>2. Six Red-Pen Autopsies of Rejected 700&ndash;720 Mains Copies</h2>
+  <div class="autopsy-grid">
+    <div class="autopsy-card"><strong>1. Failed AWIS (Wrote What You Knew):</strong> Dumps memorized notes on the broad keyword while skipping the second sub-part or directive (&ldquo;Assess&rdquo;, &ldquo;Critically Examine&rdquo;). Instant 3.5 cap.</div>
+    <div class="autopsy-card"><strong>2. Generic Nouns Without Bolted Anchors:</strong> Writes &ldquo;peasant movements&rdquo;, &ldquo;courts ruled&rdquo;, or &ldquo;studies show&rdquo; instead of <em>Faraizi/Tebhaga</em>, <em>Puttaswamy (2017)</em>, or <em>NMHS (2016)</em>.</div>
+    <div class="autopsy-card"><strong>3. Flat List Dumping (No Thematic Grouping):</strong> Runs bullets 1 to 8 with zero boxed sub-headings, forcing a tired evaluator to reconstruct your argument mentally.</div>
+    <div class="autopsy-card"><strong>4. Provost Monotony in Essay:</strong> Uniform 5-word declarative sentences + robotic &ldquo;In this essay we will cover PESTLE&rdquo; roadmap—instantly flagged as AI/coaching template.</div>
+    <div class="autopsy-card"><strong>5. GS-ification of Psychology Optional:</strong> Writes newspaper opinions in Paper 2 with zero biological basis, zero named psychologists, and zero Indian field models (e.g., Bellary/Atmiyata).</div>
+    <div class="autopsy-card"><strong>6. Heroic Monologues in GS4 Case Studies:</strong> &ldquo;I will arrest the minister even if transferred&rdquo;—ignores institutional process, worker livelihoods, and the 6-step administrative matrix.</div>
+  </div>
+
+  <h2>3. Twelve Side-by-Side Failed Copy vs. Top-1% Copy Dissections</h2>
+  <div class="ctrl-bar">
+    <div class="pill-group" id="filter-group">
+      <button type="button" class="f-btn active" data-f="ALL">All 12</button>
+      <button type="button" class="f-btn" data-f="GS1">GS1 (2)</button>
+      <button type="button" class="f-btn" data-f="GS2">GS2 (3)</button>
+      <button type="button" class="f-btn" data-f="GS3">GS3 (2)</button>
+      <button type="button" class="f-btn" data-f="GS4">GS4 (2)</button>
+      <button type="button" class="f-btn" data-f="PSYCH">Psych (2)</button>
+      <button type="button" class="f-btn" data-f="ESSAY">Essay (1)</button>
+    </div>
+    <button type="button" class="xray-btn" id="btn-xray">45s Eye-Track X-Ray: OFF</button>
+  </div>
+
+  <div id="cases-root"></div>
+</div>
+
+<script>
+const CASES = [{"id": "gs1_hist", "paper": "GS1", "badge": "GS1 · Modern History (10m, 7m)", "q": "Issues of women were at the centre of the discourse of 19th-century socio-religious reform movements. Assess their contribution to women's emancipation.", "badScore": "3.0 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>In the 19th century, Indian society had many social evils against women such as sati, child marriage, and lack of education. Great reformers like Raja Ram Mohan Roy and Ishwar Chandra Vidyasagar fought against these evils.</p><p class='eye-zone eye-skip'>Because of their efforts, the British passed laws banning sati and allowing widow remarriage. Girls' schools were also opened in Bengal and Maharashtra. Therefore, socio-religious reform movements played a very positive and important role in improving the condition of women in India and laying the foundation for gender equality today.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Thesis:</span> 19th-century reforms dismantled overt patriarchal customs legally, yet remained <span class='ul-key'>upper-caste, urban, and paternalistic</span> in scope.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Legal &amp; Institutional Gains</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Bodily &amp; Marital Rights:</span> <span class='ul-key'>Bengal Sati Reg. (1829)</span> via Ram Mohan Roy; <span class='ul-key'>Widow Remarriage Act (1856)</span> via Vidyasagar; <span class='ul-key'>Age of Consent (1891)</span> via Malabari.<br>2. <span class='ul-key'>Women's Agency:</span> <span class='ul-key'>Savitribai Phule</span> (Pune girls' school, 1848) &amp; <span class='ul-key'>Tarabai Shinde</span> (<em>Stri Purush Tulana</em>, 1882).</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Critical Limitations (The 'Assess' Demand)</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Upper-Caste Bias:</span> Sati/widowhood norms barely touched lower-caste agrarian women.<br>2. <span class='ul-key'>Domestic Ideal:</span> Reformers sought &ldquo;educated mothers&rdquo; rather than economic autonomy.</p><p class='eye-zone eye-hit'><span class='ul-key'>Close:</span> Reforms created the legal floor, while mass emancipation awaited Gandhian mobilisation &amp; <span class='ul-key'>Art. 15</span>.</p>", "redPen": "Failed copy misses the directive 'Assess' (pure praise, zero critique) and lists generic nouns. Top copy nails AWIS (gains + limitations) and bolts 5 dated statutory/agency anchors.", "metricsBad": [["AWIS (Directive)", 40], ["CD & VA (Anchors)", 25], ["45s Visual Pop", 20]], "metricsGood": [["AWIS (Directive)", 95], ["CD & VA (Anchors)", 92], ["45s Visual Pop", 90]]}, {"id": "gs1_geo", "paper": "GS1", "badge": "GS1 · Geography & Resources (15m, 11m)", "q": "Examine the spatial distribution of critical minerals in India and the strategic bottlenecks in leveraging them for the clean-energy transition.", "badScore": "4.5 / 15", "goodScore": "9.5 / 15", "badHtml": "<p class='eye-zone eye-hit'>Critical minerals like lithium, cobalt, and rare earths are very important for electric vehicles, solar panels, and batteries. India wants to achieve net zero by 2070, so it needs these minerals.</p><p class='eye-zone eye-skip'>Currently India imports most of these minerals from China and other countries. Recently lithium was found in Jammu and Kashmir. However, India lacks mining technology and faces environmental clearance issues. The government should invest more in exploration, sign international agreements, and promote recycling to become self-reliant in critical minerals.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Hook:</span> India's <span class='ul-key'>500 GW (2030)</span> renewable target hinges on <span class='ul-key'>30 notified Critical Minerals (2023)</span>, yet China controls ~60-85% of global processing.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Spatial Distribution (India Micro-Map Anchors)</span></div><p class='eye-zone eye-hit'>&bull; <span class='ul-key'>Lithium:</span> Reasi (J&amp;K, 5.9 MT inferred) &amp; Mandya (Karnataka).<br>&bull; <span class='ul-key'>Rare Earths (Monazite):</span> Kerala-Odisha-AP coastal placers (IREL).<br>&bull; <span class='ul-key'>Cobalt/Nickel:</span> Sukinda Valley (Odisha) &amp; Singhbhum belt (Jharkhand).</p><div class='mini-flow eye-zone eye-hit'><span class='flow-node'>Exploration (&lt;10% OGP)</span><span>&rarr;</span><span class='flow-node'>Midstream Refining Gap</span><span>&rarr;</span><span class='flow-node'>Import Dependence</span></div><div class='eye-zone eye-hit'><span class='sub-hd'>2. Bottlenecks &amp; Institutional Fix</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Refining Chokepoint:</span> Raw ore without hydrometallurgical refining still routes through China.<br>2. <span class='ul-key'>Fix:</span> <span class='ul-key'>National Critical Mineral Mission</span>, <span class='ul-key'>KABIL</span> JV in Argentina's Lithium Triangle, &amp; urban e-waste mining.</p>", "redPen": "Failed copy gives zero geographic locations beyond 'J&K' and confuses extraction with refining. Top copy maps 5 exact Indian belts, isolates the midstream refining chokepoint, and cites KABIL/NCMM.", "metricsBad": [["Spatial Specificity", 20], ["Analytical Depth", 35], ["45s Visual Pop", 25]], "metricsGood": [["Spatial Specificity", 95], ["Analytical Depth", 92], ["45s Visual Pop", 94]]}, {"id": "gs2_jud", "paper": "GS2", "badge": "GS2 · Polity (10m, 7m)", "q": "\"Judicial overreach threatens separation of powers in India.\" Critically examine.", "badScore": "3.5 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>The judiciary in India is very important for democracy. Separation of powers is a key feature of our Constitution. Sometimes courts pass orders that belong to the executive.</p><p class='eye-zone eye-skip'>This is called judicial overreach and many experts say it is bad because judges are not elected by the people. However courts also do judicial activism to protect citizens when government fails to act. Therefore there should be a proper balance between judiciary and executive so that democracy works smoothly.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Thesis:</span> While <span class='ul-key'>Art. 50</span> mandates separation of powers, overreach arises when courts substitute policy-making—though calibrated activism safeguards <span class='ul-key'>Art. 21</span>.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Overreach Risks</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Democratic Deficit:</span> Unelected benches micromanaging highway liquor bans (2016) or striking down NJAC.<br>2. <span class='ul-key'>Institutional Capacity:</span> Courts lack fiscal/technical bandwidth for administrative execution.</p><div class='mini-flow eye-zone eye-hit'><span class='flow-node'>Exec Vacuum</span><span>&rarr;</span><span class='flow-node'>PIL Activism</span><span>&rarr;</span><span class='flow-node'>Policy Overreach</span></div><div class='eye-zone eye-hit'><span class='sub-hd'>2. Constitutional Guardrail</span></div><p class='eye-zone eye-hit'><span class='ul-key'>Vishaka (1997)</span> &amp; <span class='ul-key'>Puttaswamy (2017)</span> legitimately filled legislative vacuums.<br><span class='ul-key'>Close:</span> Institutionalise <span class='ul-key'>Asif Hameed</span> judicial self-restraint—activism for rights, restraint on fiscal policy.</p>", "redPen": "Zero Constitutional Articles and zero Supreme Court cases in the failed copy = instant 3.5 ceiling. Top copy drops Art. 50/21 + 4 exact SC rulings in under 150 words.", "metricsBad": [["AWIS (Directive)", 45], ["Articles / SC Cases", 10], ["45s Visual Pop", 20]], "metricsGood": [["AWIS (Directive)", 92], ["Articles / SC Cases", 96], ["45s Visual Pop", 92]]}, {"id": "gs2_elec", "paper": "GS2", "badge": "GS2 · Governance & Elections (15m, 11m)", "q": "Criminalisation of politics and opaque funding erode electoral integrity in India. Evaluate structural reforms needed.", "badScore": "5.0 / 15", "goodScore": "9.5 / 15", "badHtml": "<p class='eye-zone eye-hit'>Free and fair elections are the backbone of Indian democracy. However, today many politicians have criminal cases against them and spend huge amounts of black money during campaigns.</p><p class='eye-zone eye-skip'>Voters often vote based on caste and religion instead of merit. The Election Commission tries to stop this using the Model Code of Conduct, but it is not enough. Political parties should not give tickets to criminals, fast-track courts should punish guilty leaders quickly, and voters must be educated to choose clean candidates.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Data Hook:</span> Per <span class='ul-key'>ADR (2024)</span>, 46% of 18th Lok Sabha MPs face criminal charges (31% serious), threatening <span class='ul-key'>Art. 324</span> electoral purity.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Structural Drivers</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Winnability &amp; Muscle:</span> Self-financing candidates lower party cost.<br>2. <span class='ul-key'>Opaque Funding:</span> Struck down in <span class='ul-key'>Electoral Bonds (2024)</span> as violating Art. 19(1)(a) voter's right to know.<br>3. <span class='ul-key'>Trial Delays:</span> Under Sec. 8 RPA 1951, disqualification waits for conviction.</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Committee-Backed Reforms</span></div><p class='eye-zone eye-hit'>&bull; <span class='ul-key'>Law Commission (244th):</span> Disqualify at charge-framing for heinous offences (5+ yr sentence).<br>&bull; <span class='ul-key'>Indrajit Gupta Committee:</span> Partial state funding in kind + mandatory <span class='ul-key'>CAG-audited</span> party accounts.<br>&bull; <span class='ul-key'>SC Precedents:</span> Enforce <span class='ul-key'>Lily Thomas (2013)</span> &amp; <span class='ul-key'>Rambabu Singh (2020)</span> party justification mandates.</p>", "redPen": "Failed copy sounds like a newspaper op-ed ('voters must be educated'). Top copy mirrors AIR-2 level committee stacking: ADR data + RPA Sec 8 + 244th Law Comm + Indrajit Gupta + 3 SC judgments.", "metricsBad": [["Statutory/Committee Hooks", 15], ["Data Anchoring", 10], ["45s Visual Pop", 25]], "metricsGood": [["Statutory/Committee Hooks", 96], ["Data Anchoring", 92], ["45s Visual Pop", 94]]}, {"id": "gs2_ir", "paper": "GS2", "badge": "GS2 · International Relations (10m, 7m)", "q": "How does India balance its strategic autonomy in West Asia amidst competing regional rivalries?", "badScore": "3.5 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>West Asia is very important for India because we import a lot of oil from there and millions of Indians work in Gulf countries and send remittances back home.</p><p class='eye-zone eye-skip'>India has good relations with Israel, Iran, and Arab nations like UAE and Saudi Arabia. Even during conflicts, India maintains neutrality and calls for peace and dialogue. This shows India's balanced foreign policy which protects our national interest and diaspora safety.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Frame:</span> India executes <span class='ul-key'>de-hyphenated multi-alignment</span> across the Arab-Israel-Iran triangle to safeguard energy (~60% crude) and an ~8.9M diaspora.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Convergences &amp; Mini-Laterals</span></div><p class='eye-zone eye-hit'>&bull; <span class='ul-key'>Gulf (UAE/Saudi):</span> CEPA trade, UPI linkage, &amp; <span class='ul-key'>IMEC</span> corridor.<br>&bull; <span class='ul-key'>Israel:</span> Defence, agri-tech, &amp; <span class='ul-key'>I2U2</span>.<br>&bull; <span class='ul-key'>Iran:</span> <span class='ul-key'>Chabahar Port</span> (10-yr pact) &amp; <span class='ul-key'>INSTC</span> access to Central Asia.</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Frictions &amp; Calibrated Way Forward</span></div><p class='eye-zone eye-hit'>&bull; <span class='ul-key'>Stressors:</span> Red Sea Houthi shipping spikes, US sanctions overhang on Iran, &amp; Gaza fallout.<br>&bull; <span class='ul-key'>Way Forward:</span> Naval escort (<span class='ul-key'>Op Sankalp</span>), rupee-dirham settlement, &amp; two-state diplomatic consistency.</p>", "redPen": "Failed copy gives generic narrative ('good relations with all'). Top copy deploys the exact 4-Box IR Template: multi-alignment frame + mini-laterals (IMEC/I2U2/INSTC) + concrete stressors + Op Sankalp.", "metricsBad": [["IR Vocabulary & Pacts", 20], ["4-Box Structure", 25], ["45s Visual Pop", 20]], "metricsGood": [["IR Vocabulary & Pacts", 95], ["4-Box Structure", 94], ["45s Visual Pop", 92]]}, {"id": "gs3_econ", "paper": "GS3", "badge": "GS3 · Economy & Agriculture (15m, 11m)", "q": "Administered pricing and input subsidies distort Indian cropping patterns and fiscal sustainability. Discuss with structural remedies.", "badScore": "4.5 / 15", "goodScore": "9.0 / 15", "badHtml": "<p class='eye-zone eye-hit'>MSP and fertilizer subsidies help Indian farmers get fair income and keep food prices low for the poor. However, MSP is mostly given for rice and wheat, so farmers grow less pulses and oilseeds.</p><p class='eye-zone eye-skip'>This causes groundwater depletion in Punjab and Haryana and increases India's import bill for edible oils. Subsidies also put pressure on the government budget. Therefore, the government should encourage crop diversification, promote organic farming, and improve storage facilities for farmers.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Data Anchor:</span> While agriculture employs ~45% of India's workforce for ~18% GVA, open-ended paddy/wheat procurement &amp; subsidised urea skew acreage away from deficit crops.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Three Structural Distortions</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Edible Oil Trap:</span> Skewed MSP drives ~55% edible-oil import dependence; differentiated ethanol pricing further pulls acreage into maize over pulses.<br>2. <span class='ul-key'>Ecological &amp; Soil Imbalance:</span> Heavily subsidised urea distorts the ideal <span class='ul-key'>4:2:1 NPK ratio</span>; free power accelerates NW groundwater depletion.<br>3. <span class='ul-key'>Fiscal Drag:</span> Food + fertilizer subsidies crowd out rural <span class='ul-key'>CapEx</span> (cold chains, R&amp;D).</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Structural Remedies</span></div><p class='eye-zone eye-hit'>&bull; <span class='ul-key'>Price-Deficiency Payments:</span> Scale <span class='ul-key'>PM-AASHA (PDPS)</span> over physical procurement.<br>&bull; <span class='ul-key'>Input Reform:</span> Shift to per-hectare <span class='ul-key'>DBT</span> (Shanta Kumar Committee) + <span class='ul-key'>PM-PRANAM</span> + <span class='ul-key'>e-NAM</span> integration.</p>", "redPen": "GS3 is brutally capped at 85-103. Failed copy stays qualitative and scores 4.5. Top copy breaks the ceiling via hard ratios (45% workforce/18% GVA, 4:2:1 NPK, 55% oil imports) + Shanta Kumar/PM-AASHA/PM-PRANAM.", "metricsBad": [["Hard Macro Data", 10], ["Policy/Scheme Precision", 25], ["45s Visual Pop", 25]], "metricsGood": [["Hard Macro Data", 92], ["Policy/Scheme Precision", 94], ["45s Visual Pop", 90]]}, {"id": "gs3_dm", "paper": "GS3", "badge": "GS3 · Disaster Management (10m, 7m)", "q": "Unplanned infrastructure in the Indian Himalayan Region amplifies disaster vulnerability. Suggest a resilient framework.", "badScore": "3.5 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>The Himalayas are young fold mountains and are ecologically very fragile. Rapid construction of roads, dams, and hotels has increased landslides and floods in Uttarakhand and Himachal Pradesh.</p><p class='eye-zone eye-skip'>Climate change is also melting glaciers faster. When heavy rainfall happens, huge loss of life and property occurs. The government should do proper environmental impact assessment before projects, restrict tourism, and strengthen disaster response teams like NDRF.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Context:</span> Recurrent shocks—<span class='ul-key'>Joshimath subsidence</span>, <span class='ul-key'>South Lhonak GLOF (Sikkim)</span>, &amp; <span class='ul-key'>Dharali flash floods (2025)</span>—expose the mismatch between linear road/hydro expansion and young tectonic fragility.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Anthropogenic Amplifiers</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Slope Destabilisation:</span> Vertical hill-cutting without retaining drainage (Char Dham / tunneling).<br>2. <span class='ul-key'>Floodplain Encroachment:</span> Tourism construction inside high-hazard river valleys.</p><div class='mini-flow eye-zone eye-hit'><span class='flow-node'>Pre: Carrying Capacity</span><span>&rarr;</span><span class='flow-node'>During: GLOF EWS</span><span>&rarr;</span><span class='flow-node'>Post: Build Back Better</span></div><div class='eye-zone eye-hit'><span class='sub-hd'>2. Resilient Framework (Sendai + NDMA)</span></div><p class='eye-zone eye-hit'>&bull; Enforce <span class='ul-key'>Carrying Capacity Audits</span> (SC 2023 mandate) &amp; <span class='ul-key'>NDMA GLOF Guidelines</span>.<br>&bull; Align with <span class='ul-key'>Sendai Priority 3</span> (resilient infra) &amp; <span class='ul-key'>PM's 10-Point DRR Agenda</span>.</p>", "redPen": "Failed copy stays at Class-9 geography level. Top copy plugs in 3 verified Himalayan disasters + NDMA Pre-During-Post cycle + Sendai Priority 3 + SC Carrying Capacity mandate.", "metricsBad": [["Case Anchors", 20], ["NDMA/Sendai Frame", 15], ["45s Visual Pop", 25]], "metricsGood": [["Case Anchors", 95], ["NDMA/Sendai Frame", 94], ["45s Visual Pop", 92]]}, {"id": "gs4_quote", "paper": "GS4", "badge": "GS4 · Ethics Sec A Quote (10m, 7m)", "q": "\"In law a man is guilty when he violates the rights of others. In ethics he is guilty if he only thinks of doing so.\" — Immanuel Kant. Examine its relevance to civil services.", "badScore": "3.5 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>Immanuel Kant was a great German philosopher who believed in duty and morality. This quote tells us that law only punishes our external actions, while ethics judges our inner thoughts and intentions.</p><p class='eye-zone eye-skip'>A person may follow all laws out of fear of police and courts, yet have corrupt thoughts inside. In civil services, officers have huge power and discretion. If they are not ethical from within, they will find loopholes in the law to do corruption. Hence ethical training and moral values are very important for bureaucrats.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Decoded Concept:</span> Kant contrasts <span class='ul-key'>External Compliance (Law)</span> with <span class='ul-key'>Internal Conscience &amp; Moral Intent (Ethics)</span>—vital where administrative discretion exceeds statutory rules.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Law vs. Ethics in Governance</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Letter vs. Spirit:</span> Legal loopholes allow technically valid yet unethical cronyism (<em>eg:</em> conflict-of-interest post-retirement).<br>2. <span class='ul-key'>Discretionary Integrity:</span> Where CCTV/RTI cannot reach, internal <span class='ul-key'>Nishkama Karma</span> &amp; conscience govern (<em>eg:</em> <span class='ul-key'>Satyendra Dubey</span> exposing NHAI graft).</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Operationalising Kant in Bureaucracy</span></div><p class='eye-zone eye-hit'>&bull; Move from rule-based <span class='ul-key'>Code of Conduct</span> to value-based <span class='ul-key'>Code of Ethics</span> (<span class='ul-key'>2nd ARC 4th Report</span>).<br>&bull; Institutionalise <span class='ul-key'>Mission Karmayogi</span> behavioural nudges &amp; Nolan's <em>Selflessness</em>.</p>", "redPen": "Shakti Dubey (141/250) proved that writing mini-essays on quotes stalls at 3.5. Top copy decodes the quote into static syllabus terms (Law vs. Ethics), fuses Satyendra Dubey + 2nd ARC + Mission Karmayogi.", "metricsBad": [["Concept Decoding", 35], ["Examples & 2nd ARC", 10], ["45s Visual Pop", 25]], "metricsGood": [["Concept Decoding", 95], ["Examples & 2nd ARC", 95], ["45s Visual Pop", 92]]}, {"id": "gs4_case", "paper": "GS4", "badge": "GS4 · Ethics Sec B Case Study (20m, 15m)", "q": "As DM, a politically connected contractor is illegally sand-mining a river near a tribal belt. Stopping it risks your transfer and local job loss; ignoring it triggers ecological &amp; flood damage.", "badScore": "7.5 / 20", "goodScore": "13.5 / 20", "badHtml": "<p class='eye-zone eye-hit'>This is a difficult ethical dilemma for a District Magistrate. On one hand there is political pressure and fear of transfer, and on the other hand there is environmental damage and tribal welfare.</p><p class='eye-zone eye-skip'>As an honest IAS officer, I will never bow down to political pressure. I will immediately arrest the contractor and ban all mining in the area. Even if I get transferred, my conscience will be clear because duty to the Constitution is supreme. I will also ask the government to provide alternative jobs to poor labourers.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Core Framing:</span> Conflict between <span class='ul-key'>Rule of Law &amp; Inter-generational Equity (Art. 48A)</span> vs. short-term livelihood &amp; political patronage.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Stakeholders &amp; Dilemmas</span></div><p class='eye-zone eye-hit'>Stakeholders: Tribal villagers, daily labourers, District Admin, State Ecology, Political Executive. Dilemmas: Probity vs. Career safety; Ecology vs. Immediate livelihood.</p><div class='eye-zone eye-hit'><span class='sub-hd'>2. Structured Option Matrix</span></div><p class='eye-zone eye-hit'>&bull; <em>Opt 1 (Ignore):</em> Avoids friction | <span class='ul-key'>Reject:</span> Violates NGT norms &amp; civil service integrity.<br>&bull; <em>Opt 2 (Solo Raid):</em> High moral signal | <span class='ul-key'>Risk:</span> Easy transfer &amp; abrupt labourer distress.<br>&bull; <em>Opt 3 (Institutional Crackdown + Livelihood Cushion):</em> <span class='ul-key'>CHOSEN</span> — Joint raid (Police + Mining + PCB) with documented geo-tagged proof + <span class='ul-key'>MGNREGA</span> job absorption + written briefing to Chief Secretary.</p><p class='eye-zone eye-hit'><span class='ul-key'>Way Forward:</span> Drone/GPS mineral transit passes &amp; <span class='ul-key'>PESA Gram Sabha</span> vigilance committees.</p>", "redPen": "Failed copy is a heroic Bollywood monologue ('I will arrest everyone even if transferred') that ignores institutional durability and worker livelihoods. Top copy runs the exact 6-step administrative matrix.", "metricsBad": [["Administrative Realism", 30], ["6-Step Case Matrix", 20], ["45s Visual Pop", 25]], "metricsGood": [["Administrative Realism", 94], ["6-Step Case Matrix", 96], ["45s Visual Pop", 92]]}, {"id": "psych_p1", "paper": "PSYCH", "badge": "Psychology P1 · Memory (10m, 7m)", "q": "Explain the biological and cognitive mechanisms of memory consolidation. How do amnesia cases illuminate this process?", "badScore": "3.5 / 10", "goodScore": "6.5 / 10", "badHtml": "<p class='eye-zone eye-hit'>Memory consolidation is the process by which short-term memories become long-term memories in the brain. According to Atkinson and Shiffrin, rehearsal moves information from STM to LTM.</p><p class='eye-zone eye-skip'>Amnesia is the loss of memory due to brain injury or trauma. Patients with anterograde amnesia cannot form new memories, while retrograde amnesia affects old memories. This proves that different parts of the brain handle different types of memory.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Core:</span> Consolidation stabilizes fragile neural traces into durable networks via two distinct biological stages: <span class='ul-key'>Synaptic</span> (hours) and <span class='ul-key'>Systems</span> (years).</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Biological &amp; Cognitive Mechanisms</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Synaptic (Hebb, 1949; Kandel):</span> <span class='ul-key'>Long-Term Potentiation (LTP)</span> strengthens hippocampal NMDA synapses.<br>2. <span class='ul-key'>Systems (Squire &amp; Alvarez):</span> Sleep-dependent hippocampal-neocortical replay shifts traces to cortex (debated by <span class='ul-key'>Nadel &amp; Moscovitch Multiple Trace Theory</span>).</p><div class='mini-flow eye-zone eye-hit'><span class='flow-node'>Encoding</span><span>&rarr;</span><span class='flow-node'>Hippocampal LTP</span><span>&rarr;</span><span class='flow-node'>Slow-Wave Sleep Replay</span><span>&rarr;</span><span class='flow-node'>Neocortical Storage</span></div><div class='eye-zone eye-hit'><span class='sub-hd'>2. Clinical Proof (Amnesia)</span></div><p class='eye-zone eye-hit'><span class='ul-key'>Patient H.M. (Scoville &amp; Milner, 1957):</span> Bilateral MTL removal caused severe anterograde declarative amnesia yet spared <span class='ul-key'>mirror-drawing procedural memory</span>—proving dual memory systems.</p>", "redPen": "Head Examiners in Psychology are university professors. Failed copy stops at Class-11 Atkinson-Shiffrin. Top copy hits Hebb/Kandel LTP, Squire vs. Multiple Trace Theory, and Scoville & Milner (1957) H.M. dissociation.", "metricsBad": [["Bio/Neuro Depth", 15], ["Empirical Citations", 20], ["45s Visual Pop", 25]], "metricsGood": [["Bio/Neuro Depth", 96], ["Empirical Citations", 95], ["45s Visual Pop", 92]]}, {"id": "psych_p2", "paper": "PSYCH", "badge": "Psychology P2 · Community Health (15m, 11m)", "q": "Evaluate community-based mental health interventions in rural India.", "badScore": "5.5 / 15", "goodScore": "9.5 / 15", "badHtml": "<p class='eye-zone eye-hit'>Mental health is a major problem in rural India due to stigma and lack of doctors. People often go to faith healers instead of psychologists.</p><p class='eye-zone eye-skip'>Community psychology helps by training local workers and spreading awareness in villages. The government has started schemes to improve mental health clinics in districts. More funding and awareness camps should be organized so that rural populations get timely psychological treatment.</p>", "goodHtml": "<p class='eye-zone eye-hit'><span class='ul-key'>Core:</span> With <span class='ul-key'>NMHS (2016)</span> documenting an 83% treatment gap, rural India requires task-shifted community models over hospital-centric psychiatry.</p><div class='eye-zone eye-hit'><span class='sub-hd'>1. Proven Indian Field Models</span></div><p class='eye-zone eye-hit'>1. <span class='ul-key'>Bellary Model (DMHP):</span> Decentralized psychiatric care into PHCs via trained ASHAs.<br>2. <span class='ul-key'>Atmiyata (Gujarat) &amp; Sangath (Goa):</span> Lay peer-counsellors delivering stepped depression care (Patel et al., <em>Lancet</em>).</p><div class='mini-flow eye-zone eye-hit'><span class='flow-node'>Stigma Barrier</span><span>&rarr;</span><span class='flow-node'>ASHA Task-Shift</span><span>&rarr;</span><span class='flow-node'>Tele-MANAS Escalation</span></div><div class='eye-zone eye-hit'><span class='sub-hd'>2. Psychological Critique</span></div><p class='eye-zone eye-hit'><span class='ul-key'>Engel's Bio-Psycho-Social Frame:</span> Models stall if ASHA emotional burnout, drug stockouts, &amp; cultural idioms of distress (<em>dhat</em>, somatic complaints) go unaddressed.</p>", "redPen": "Failed copy reads like a generic GS2 note—zero Psychology identity. Top copy deploys T. Bhuvanesh Ram's 'Two Hats' play: NMHS data + Bellary/Atmiyata/Sangath + Engel model + cultural idioms of distress.", "metricsBad": [["Psych Identity", 25], ["Indian Field Cases", 15], ["45s Visual Pop", 25]], "metricsGood": [["Psych Identity", 92], ["Indian Field Cases", 96], ["45s Visual Pop", 92]]}, {"id": "essay_phil", "paper": "ESSAY", "badge": "Essay · Philosophical Opening (125m)", "q": "\"Ships do not sink because of water around them, but because of water that gets in them.\"", "badScore": "52 / 125", "goodScore": "76 / 125", "badHtml": "<p class='eye-zone eye-hit'>This quote means that external problems cannot destroy us. Internal weaknesses destroy us. Many empires fell due to internal fights. People also fail when they lose confidence.</p><p class='eye-zone eye-skip'>In this essay we will discuss individual, social, economic, and political dimensions of this topic. First, at the individual level, negativity is harmful. Second, at the national level, corruption weakens the state. Thus we must stay strong from within.</p>", "goodHtml": "<p class='eye-zone eye-hit'>In 1912, the North Atlantic did not crush the Titanic from outside; a narrow tear let the ocean cross the hull. <span class='ul-key'>Water outside is environment. Water inside is surrender.</span></p><p class='eye-zone eye-hit'>History echoes this architecture of collapse. Ashoka's Mauryan empire withstood foreign armies for a century before internal fiscal and administrative fissures hollowed it out; modern democracies rarely fall to tanks, yet erode quietly when institutional cynicism seeps into everyday civic trust.</p><p class='eye-zone eye-hit'><span class='ul-key'>65/35 Antithesis:</span> Yet romanticising inner grit alone is dangerous—when external storms are structural (climate shocks, caste exclusion), endurance requires redesigning the hull itself, not merely blaming the sailor.</p>", "redPen": "Failed copy commits Gary Provost's exact monotonous 5-word sin + robotic PESTLE announcement. Top copy sings with short-medium-long musical cadence, vivid concrete imagery, and built-in philosophical tension.", "metricsBad": [["Provost Cadence", 20], ["Philosophical Tension", 25], ["Anti-LLM Voice", 15]], "metricsGood": [["Provost Cadence", 95], ["Philosophical Tension", 94], ["Anti-LLM Voice", 95]]}];
+let activeFilter = 'ALL';
+let xrayOn = false;
+
+function barsHtml(arr, good) {
+  return arr.map(([lbl, val]) => `
+    <div class="b-row">
+      <div class="b-top"><span>${lbl}</span><span>${val}%</span></div>
+      <div class="b-track"><div class="${good ? 'b-good' : 'b-bad'}" style="width:${val}%"></div></div>
+    </div>
+  `).join('');
+}
+
+function render() {
+  document.getElementById('app-root').classList.toggle('xray-on', xrayOn);
+  const filtered = activeFilter === 'ALL' ? CASES : CASES.filter(c => c.paper === activeFilter);
+  document.getElementById('cases-root').innerHTML = filtered.map((c, idx) => `
+    <div class="case-block">
+      <div class="case-top">
+        <span class="paper-tag">#${idx + 1} · ${c.badge}</span>
+      </div>
+      <div class="case-q">${c.q}</div>
+      <div class="split">
+        <div class="sheet">
+          <div class="sheet-hdr">
+            <span class="sheet-lbl">Failed / Average Copy</span>
+            <span class="sc-bad">${c.badScore}</span>
+          </div>
+          <div class="ans-txt">${c.badHtml}</div>
+          <div class="bars">${barsHtml(c.metricsBad, false)}</div>
+        </div>
+        <div class="sheet sheet-good">
+          <div class="sheet-hdr">
+            <span class="sheet-lbl">Top-1% Copy (Gate 1 + Gate 2 Pass)</span>
+            <span class="sc-good">${c.goodScore}</span>
+          </div>
+          <div class="ans-txt">${c.goodHtml}</div>
+          <div class="bars">${barsHtml(c.metricsGood, true)}</div>
+        </div>
+      </div>
+      <div class="redpen"><strong>Examiner Red-Pen Autopsy:</strong> ${c.redPen}</div>
+    </div>
+  `).join('');
+}
+
+document.getElementById('filter-group').addEventListener('click', (e) => {
+  const btn = e.target.closest('.f-btn');
+  if (!btn) return;
+  document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeFilter = btn.dataset.f;
+  render();
+});
+
+const xBtn = document.getElementById('btn-xray');
+xBtn.addEventListener('click', () => {
+  xrayOn = !xrayOn;
+  xBtn.classList.toggle('on', xrayOn);
+  xBtn.textContent = xrayOn ? '45s Eye-Track X-Ray: ON' : '45s Eye-Track X-Ray: OFF';
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
