@@ -123,7 +123,9 @@
   <div style="max-width:940px;margin:0 auto;background:#fdfcf9;border:1px solid #141414;border-radius:10px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.25);">
     <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2ded5;padding-bottom:10px;margin-bottom:14px;">
       <strong id="reader-title" style="font-family:Georgia,serif;font-size:17px;">Document</strong>
-      <button onclick="document.getElementById('reader-modal').style.display='none'" style="padding:5px 12px;border:1px solid #141414;border-radius:6px;background:#141414;color:#fff;font-weight:600;cursor:pointer;">Close</button>
+      <div style="display:flex;gap:8px;">
+        <button onclick="printModal()" style="padding:5px 12px;border:1px solid #d6d1c4;border-radius:6px;background:#f6f4ee;color:#141414;font-weight:600;cursor:pointer;">Print / Save PDF</button>
+        <button onclick="document.getElementById('reader-modal').style.display='none'" style="padding:5px 12px;border:1px solid #141414;border-radius:6px;background:#141414;color:#fff;font-weight:600;cursor:pointer;">Close</button></div>
     </div>
     <div id="reader-body" style="font-size:13.5px;line-height:1.65;overflow-x:auto;"></div>
   </div>
@@ -234,6 +236,15 @@ function formatInlineMd(txt) {
   return out.join('');
 }
 
+
+function printModal() {
+  const w = window.open('', '_blank');
+  w.document.write('<html><head><title>' + document.getElementById('reader-title').textContent + '</title><style>body{font-family:Georgia,serif;padding:24px;line-height:1.6;color:#141414;}table{width:100%;border-collapse:collapse;font-size:12px;}th,td{border:1px solid #ccc;padding:6px;text-align:left;}th{background:#f6f4ee;}</style></head><body>' + document.getElementById('reader-body').innerHTML + '<button onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" style="position:fixed;right:18px;bottom:18px;z-index:80;padding:8px 13px;border:1px solid #141414;border-radius:999px;background:#141414;color:#fff;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,0.2);">↑ Top</button>
+</body></html>');
+  w.document.close();
+  w.focus();
+  w.print();
+}
 async function openInline(path, name, ext) {
   const modal = document.getElementById('reader-modal');
   const title = document.getElementById('reader-title');
@@ -264,7 +275,20 @@ async function openInline(path, name, ext) {
 }
 
 function prettyName(fn) {
-  return fn.replace(/\.(pdf|md|csv|xlsx|html|pptx)$/i, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+  let s = fn.replace(/\.(pdf|md|csv|xlsx|html|pptx)$/i, '');
+  // Clean Tag001-Tag160 naming: "06_Tag006_trends_21st_Master_Dossier" -> "Tag 06 · Trends 21st"
+  const tagM = s.match(/^(\d+)_Tag(\d+)_(.+?)(?:_Master_Dossier)?$/i);
+  if (tagM) {
+    const label = tagM[3].replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    return `Tag ${tagM[2]}: ${label}`;
+  }
+  // Clean GS4 A01/B01 dossiers
+  const gs4M = s.match(/^([AB]\d+)_(.+?)(?:_Master_Dossier)?$/i);
+  if (gs4M) {
+    const label = gs4M[2].replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    return `${gs4M[1]}: ${label}`;
+  }
+  return s.replace(/_Master_Dossier$/i, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
 }
 const qEl = document.getElementById('q');
 function render() {
@@ -314,5 +338,6 @@ document.querySelectorAll('.pill').forEach(btn => {
 qEl.addEventListener('input', render);
 render();
 </script>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" style="position:fixed;right:18px;bottom:18px;z-index:80;padding:8px 13px;border:1px solid #141414;border-radius:999px;background:#141414;color:#fff;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,0.2);">↑ Top</button>
 </body>
 </html>

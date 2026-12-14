@@ -304,7 +304,7 @@
   .sheet-backdrop { display: none; position: fixed; inset: 0; background: rgba(20,20,20,0.42); z-index: 60; }
   aside.inspector {
     width: 395px; background: var(--panel); border-left: 1px solid var(--border);
-    padding: 18px; position: sticky; top: 57px; height: calc(100dvh - 57px);
+    padding: 18px; position: sticky; top: 57px; max-height: calc(100dvh - 57px); height: auto;
     overflow-y: auto; flex-shrink: 0;
   }
   .insp-top {
@@ -418,7 +418,7 @@
     aside.inspector.sheet-open { transform: translateY(0); }
   }
 
-html, body { overflow-x: hidden; max-width: 100%; }
+html, body { overflow-x: clip; max-width: 100%; }
 .suite-bar { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(253,252,249,0.92) !important; }
 .suite-btn { display: inline-flex !important; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: transform .1s ease, background .15s ease; }
 .suite-btn:active, .btn:active, .chip:active, .card:active { transform: scale(0.985); }
@@ -1007,7 +1007,7 @@ const ATLAS = {"nodes": [{"id": "P1:adolescence_dev", "paper": "P1", "unit": "U0
 
   // TOPIC INSPECTOR / SLIDE-UP SHEET
   function renderInspector() {
-    const panel = document.getElementById("inspectorPanel");
+    const panel = document.getElementById("inspectorPanel"); if (panel) panel.scrollTop = 0;
     const backdrop = document.getElementById("sheetBackdrop");
     const n = state.selectedId ? nodeMap[state.selectedId] : null;
 
@@ -1030,7 +1030,7 @@ const ATLAS = {"nodes": [{"id": "P1:adolescence_dev", "paper": "P1", "unit": "U0
     html += '<button type="button" class="icon-btn" id="btnCloseSheet" style="min-height:32px;padding:4px 10px;">Done</button></div>';
 
     // Direct Drive PDF Launchpad
-    html += '<div class="insp-block"><div class="insp-lbl">Study PDFs (Google Drive)</div><div class="pdf-actions">';
+    html += '<div class="insp-block"><div class="insp-lbl">STUDY PDFS (LOCAL VAULT)</div><div class="pdf-actions">';
     html += '<a class="pdf-link-btn" href="' + esc(n.drive.primary_url) + '" target="_blank" rel="noopener"><span>' + esc(n.drive.primary_label) + '</span><span>↗</span></a>';
     html += '<a class="pdf-link-btn secondary" href="' + esc(n.drive.secondary_url) + '" target="_blank" rel="noopener"><span>' + esc(n.drive.secondary_label) + '</span><span>↗</span></a>';
     if (n.drive.comp_url) {
@@ -1514,5 +1514,6 @@ window.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" style="position:fixed;right:18px;bottom:18px;z-index:80;padding:8px 13px;border:1px solid #141414;border-radius:999px;background:#141414;color:#fff;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,0.2);">↑ Top</button>
 </body>
 </html>
