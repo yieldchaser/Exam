@@ -205,7 +205,7 @@ function render() {
           </div>
           <div class="file-grid">
             ${filtered.map(f => `
-              <a class="file-item" href="${f.path}" target="_blank" rel="noopener">
+              <a class="file-item" href="${f.path}" ${(f.ext==='md'||f.ext==='csv')?`onclick="event.preventDefault();openInline('${f.path}','${f.name}','${f.ext}')"`:`target="_blank" rel="noopener"`}>
                 <span class="file-name" title="${f.rel}">${f.name}</span>
                 <span class="file-meta">${f.ext.toUpperCase()} • ${f.size_kb} KB</span>
               </a>
@@ -227,5 +227,53 @@ document.querySelectorAll('.pill').forEach(btn => {
 qEl.addEventListener('input', render);
 render();
 </script>
+
+<div id="reader-modal" style="display:none;position:fixed;inset:0;z-index:100;background:rgba(20,20,20,0.65);backdrop-filter:blur(4px);padding:20px;overflow:auto;">
+  <div style="max-width:920px;margin:0 auto;background:#fdfcf9;border:1px solid #141414;border-radius:10px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.25);">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2ded5;padding-bottom:10px;margin-bottom:14px;">
+      <strong id="reader-title" style="font-family:Georgia,serif;font-size:17px;">Document</strong>
+      <button onclick="document.getElementById('reader-modal').style.display='none'" style="padding:5px 12px;border:1px solid #141414;border-radius:6px;background:#141414;color:#fff;font-weight:600;cursor:pointer;">Close</button>
+    </div>
+    <div id="reader-body" style="font-size:13.5px;line-height:1.6;overflow-x:auto;"></div>
+  </div>
+</div>
+<script>
+async function openInline(path, name, ext) {
+  const modal = document.getElementById('reader-modal');
+  const title = document.getElementById('reader-title');
+  const body = document.getElementById('reader-body');
+  title.textContent = name;
+  body.innerHTML = '<p style="color:#6b675f;">Loading...</p>';
+  modal.style.display = 'block';
+  try {
+    const res = await fetch(path);
+    const txt = await res.text();
+    if (ext === 'csv') {
+      const rows = txt.trim().split(/\r?\n/).slice(0, 250).map(r => r.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/));
+      let t = '<table style="width:100%;border-collapse:collapse;font-size:12px;">';
+      rows.forEach((cols, idx) => {
+        t += '<tr>' + cols.map(c => {
+          const val = c.replace(/^"|"$/g, '').replace(/</g, '&lt;');
+          return idx === 0
+            ? `<th style="text-align:left;padding:6px 8px;border-bottom:2px solid #141414;background:#f6f4ee;">${val}</th>`
+            : `<td style="padding:5px 8px;border-bottom:1px solid #e2ded5;">${val}</td>`;
+        }).join('') + '</tr>';
+      });
+      t += '</table>';
+      body.innerHTML = t;
+    } else {
+      const safe = txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+        .replace(/^### (.*)$/gm, '<h4 style="margin:12px 0 4px;">$1</h4>')
+        .replace(/^## (.*)$/gm, '<h3 style="margin:14px 0 6px;font-family:Georgia,serif;">$1</h3>')
+        .replace(/^# (.*)$/gm, '<h2 style="margin:16px 0 8px;font-family:Georgia,serif;">$1</h2>')
+        .replace(/\n/g, '<br>');
+      body.innerHTML = safe;
+    }
+  } catch (e) {
+    body.innerHTML = '<p style="color:#991b1b;">Could not load file inline.</p>';
+  }
+}
+</script>
+
 </body>
 </html>
