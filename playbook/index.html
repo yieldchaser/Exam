@@ -381,8 +381,8 @@ html, body { overflow-x: hidden; max-width: 100%; }
     <div class="card">
       <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
         <a class="btn teal" target="_blank" href="../vault/#essay">Open Essay Vault</a>
-        <a class="btn outline" target="_blank" href="../Essay/05_UPSC_Essay_12_Pillar_Master_Playbook_Book.pdf">v7 Quant Audit PDF</a>
-        <a class="btn outline" target="_blank" href="../Essay/02_UPSC_Essay_Quant_Audit_2010_2026.pdf">v7 Master Excel (7 Tabs)</a>
+        <a class="btn outline" target="_blank" href="../Essay/01_Essay_Playbook.pdf">v7 Quant Audit PDF</a>
+        <a class="btn outline" target="_blank" href="../Essay/02_Essay_Quant_Audit.pdf">v7 Master Excel (7 Tabs)</a>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:8px;">
         <button class="btn outline" onclick="exportBackup()">Download Progress Backup (.json)</button>
@@ -819,7 +819,7 @@ function importBackup(ev) {
   };
   window.openEssayPdfPreview = function(id, title){
     document.getElementById('ePdfTitle').textContent = title;
-    document.getElementById('ePdfFrame').src = '../Essay/05_UPSC_Essay_12_Pillar_Master_Playbook_Book.pdf' + id + '/preview';
+    document.getElementById('ePdfFrame').src = '../Essay/01_Essay_Playbook.pdf' + id + '/preview';
     document.getElementById('essayPdfModal').style.display = 'flex';
   };
 

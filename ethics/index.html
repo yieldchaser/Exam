@@ -180,6 +180,36 @@ html, body { overflow-x: hidden; max-width: 100%; }
 </div>
 
 
+
+<div id="secbFlowSvg" style="display:none;max-width:1120px;margin:0 auto 12px;padding:12px 14px;border:1px solid #d6d1c7;border-radius:8px;background:#fdfcf9;">
+  <div style="font-size:11px;font-weight:700;color:#1f3a5f;margin-bottom:6px;">6-STEP CASE STUDY ARCHITECTURE (SEC B: 90M = 6 x 15M CAP)</div>
+  <svg viewBox="0 0 780 68" style="width:100%;height:auto;display:block;">
+    <rect x="4" y="12" width="112" height="44" rx="5" fill="#ffffff" stroke="#1f3a5f" stroke-width="1.5"/>
+    <text x="60" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#1f3a5f">1. Hook</text>
+    <text x="60" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Facts &amp; Law</text>
+    <line x1="116" y1="34" x2="134" y2="34" stroke="#141414" stroke-width="1.4"/>
+    <rect x="134" y="12" width="114" height="44" rx="5" fill="#ffffff" stroke="#141414" stroke-width="1.4"/>
+    <text x="191" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">2. Stakeholders</text>
+    <text x="191" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Primary / State</text>
+    <line x1="248" y1="34" x2="266" y2="34" stroke="#141414" stroke-width="1.4"/>
+    <rect x="266" y="12" width="114" height="44" rx="5" fill="#ffffff" stroke="#9a3412" stroke-width="1.5"/>
+    <text x="323" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">3. Dilemmas</text>
+    <text x="323" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Value vs Duty</text>
+    <line x1="380" y1="34" x2="398" y2="34" stroke="#141414" stroke-width="1.4"/>
+    <rect x="398" y="12" width="114" height="44" rx="5" fill="#ffffff" stroke="#141414" stroke-width="1.4"/>
+    <text x="455" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">4. Options</text>
+    <text x="455" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Merits / Demerits</text>
+    <line x1="512" y1="34" x2="530" y2="34" stroke="#141414" stroke-width="1.4"/>
+    <rect x="530" y="12" width="114" height="44" rx="5" fill="#ffffff" stroke="#1f3a5f" stroke-width="1.5"/>
+    <text x="587" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#1f3a5f">5. Action</text>
+    <text x="587" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Short + Medium</text>
+    <line x1="644" y1="34" x2="662" y2="34" stroke="#141414" stroke-width="1.4"/>
+    <rect x="662" y="12" width="114" height="44" rx="5" fill="#ffffff" stroke="#9a3412" stroke-width="1.5"/>
+    <text x="719" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">6. Systemic SOP</text>
+    <text x="719" y="46" text-anchor="middle" font-size="9.5" fill="#57534e">Nolan / 2nd ARC</text>
+  </svg>
+</div>
+
 <main class="container">
 
   <!-- VIEW 1: MAP -->
@@ -189,6 +219,7 @@ html, body { overflow-x: hidden; max-width: 100%; }
       <button class="chip active" onclick="setMapFilter('ALL',this)">All 42</button>
       <button class="chip" onclick="setMapFilter('SECA',this)">Sec A Theory (33)</button>
       <button class="chip" onclick="setMapFilter('SECB',this)">Sec B Cases (9)</button>
+      <button class="chip" id="btnQuoteBank" onclick="openQuoteBank()">Quote Bank (32)</button>
       <button class="chip" onclick="setMapFilter('FRONTIER',this)">Top Yield / Frontier</button>
       <button class="chip" onclick="setMapFilter('LOW',this)">Needs Work (0–2)</button>
     </div>
@@ -483,7 +514,7 @@ function switchTab(id, btn){
   window.scrollTo({top:0,behavior:"instant"});
 }
 
-function setMapFilter(f, btn){
+function setMapFilter(f, btn){ const _sf=document.getElementById("secbFlowSvg"); if(_sf)_sf.style.display=(f==="SECB")?"block":"none";
   mapFilter = f;
   document.querySelectorAll("#mapChips .chip").forEach(c=>c.classList.remove("active"));
   btn.classList.add("active");
@@ -876,5 +907,86 @@ const urlTopic = new URLSearchParams(location.search).get("topic");
 if(urlTopic){ setTimeout(()=>openInspector(urlTopic.toUpperCase()), 80); }
 </script>
 <script>document.addEventListener("keydown",e=>{if(e.key==="Escape"){document.querySelectorAll("#pdfModal,#libModal").forEach(m=>{if(m)m.style.display="none";});}});</script>
+
+<div id="quoteModal" style="display:none;position:fixed;inset:0;z-index:210;background:rgba(20,20,20,0.6);padding:20px;overflow:auto;">
+  <div style="max-width:960px;margin:0 auto;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:10px;padding:20px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d6d1c7;padding-bottom:10px;margin-bottom:12px;">
+      <div>
+        <div style="font-size:11px;font-weight:700;color:#9a3412;">PERMANENT THINKER &amp; QUOTE BANK (20-40M/YR)</div>
+        <h2 style="font-family:Georgia,serif;font-size:20px;margin:0;">32 High-Yield GS4 Quotes &amp; Exam Applications</h2>
+      </div>
+      <button onclick="document.getElementById('quoteModal').style.display='none'" style="padding:6px 12px;border:1px solid #d6d1c7;border-radius:6px;background:#141414;color:#fff;font-weight:600;cursor:pointer;">Close</button>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+      <input id="qbSearch" type="search" placeholder="Filter by thinker, quote, or theme..." oninput="renderQuotes()" style="flex:1;min-width:200px;padding:8px 12px;border:1px solid #d6d1c7;border-radius:7px;font-size:13px;">
+      <select id="qbTheme" onchange="renderQuotes()" style="padding:8px 10px;border:1px solid #d6d1c7;border-radius:7px;background:#fff;font-size:12.5px;">
+        <option value="ALL">All Themes (32)</option>
+        <option value="Duty">Duty &amp; Integrity</option>
+        <option value="Justice">Justice &amp; Equity</option>
+        <option value="Compassion">Compassion &amp; Empathy</option>
+        <option value="Governance">Governance &amp; Power</option>
+        <option value="Conscience">Conscience &amp; Courage</option>
+      </select>
+    </div>
+    <div id="qbGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px;"></div>
+  </div>
+</div>
+<script>
+const GS4_QUOTES = [
+  {t:"Mahatma Gandhi",th:"Duty",q:"Means are to ends what the seed is to the tree.",a:"Use in Sec A ends-means & Sec B anti-shortcut governance dilemmas."},
+  {t:"Mahatma Gandhi",th:"Compassion",q:"Recall the face of the poorest and weakest man whom you may have seen (Talisman).",a:"Anchor welfare targeting, PDS, and displacement rehabilitation."},
+  {t:"Mahatma Gandhi",th:"Governance",q:"Earth provides enough to satisfy every man's needs, but not every man's greed.",a:"Apply to environmental ethics, mining clearances, and CSR."},
+  {t:"Mahatma Gandhi",th:"Conscience",q:"There is a higher court than courts of justice and that is the court of conscience.",a:"Cite in crisis of conscience and whistleblower protection cases."},
+  {t:"Immanuel Kant",th:"Duty",q:"Act so that you treat humanity always as an end and never merely as a means.",a:"Core deontological shield against utilitarian coercion or data exploitation."},
+  {t:"Immanuel Kant",th:"Duty",q:"Act only according to that maxim whereby you can will that it become a universal law.",a:"Categorical Imperative test for nepotism, bribery, and rule bending."},
+  {t:"Aristotle",th:"Duty",q:"We are what we repeatedly do. Excellence, then, is not an act, but a habit.",a:"Link virtue ethics to civil-service training and institutional culture."},
+  {t:"Aristotle",th:"Conscience",q:"I count him braver who overcomes his desires than him who conquers his enemies.",a:"Quote for emotional intelligence, self-mastery, and temptation resistance."},
+  {t:"Gautama Buddha",th:"Compassion",q:"Hatred does not cease by hatred, but only by love; this is the eternal rule.",a:"Apply to communal harmony, restorative justice, and LWE rehabilitation."},
+  {t:"Gautama Buddha",th:"Duty",q:"Be a lamp unto yourself (Appa Deepo Bhava).",a:"Use for moral autonomy when institutional SOPs are ambiguous."},
+  {t:"Dr. B.R. Ambedkar",th:"Justice",q:"Constitutional morality is not a natural sentiment. It has to be cultivated.",a:"Pair with Navtej Johar (2018) whenever law clashes with social prejudice."},
+  {t:"Dr. B.R. Ambedkar",th:"Justice",q:"Political democracy cannot last unless there lies at the base of it social democracy.",a:"Connect affirmative action, dignity, and inclusive governance."},
+  {t:"Kautilya",th:"Governance",q:"In the happiness of his subjects lies the king's happiness; in their welfare his welfare.",a:"Arthashastra anchor for citizen-centric governance and fiduciary duty."},
+  {t:"Kautilya",th:"Governance",q:"Just as fish moving under water cannot be detected when drinking water, corrupt officials cannot easily be caught.",a:"Justify e-governance, RTI, social audits, and vigilance transparency."},
+  {t:"John Rawls",th:"Justice",q:"Justice is the first virtue of social institutions, as truth is of systems of thought.",a:"Veil of Ignorance + Difference Principle for equitable resource allocation."},
+  {t:"Swami Vivekananda",th:"Compassion",q:"They alone live who live for others; the rest are more dead than alive.",a:"Spirit of public service, dedication, and disaster relief leadership."},
+  {t:"Swami Vivekananda",th:"Conscience",q:"Arise, awake, and stop not till the goal is reached.",a:"Perseverance in difficult district postings and reform implementation."},
+  {t:"Socrates",th:"Conscience",q:"The unexamined life is not worth living.",a:"Self-audit, reflective practice, and ethical competence."},
+  {t:"Plato",th:"Governance",q:"The price good men pay for indifference to public affairs is to be ruled by evil men.",a:"Civic virtue, voter ethics, and active administrative responsibility."},
+  {t:"Confucius",th:"Governance",q:"Lead the people with virtue and regulate them by propriety, and they will have a sense of shame and become good.",a:"Role-modeling by senior officers over purely punitive enforcement."},
+  {t:"Abraham Lincoln",th:"Governance",q:"Nearly all men can stand adversity, but if you want to test a man's character, give him power.",a:"Probity in public office and restraint in discretionary authority."},
+  {t:"Martin Luther King Jr.",th:"Justice",q:"Injustice anywhere is a threat to justice everywhere.",a:"International ethics, refugee protection, and human rights."},
+  {t:"Martin Luther King Jr.",th:"Conscience",q:"The time is always right to do what is right.",a:"Moral courage against political pressure or delayed action."},
+  {t:"Nelson Mandela",th:"Compassion",q:"A good head and a good heart are always a formidable combination.",a:"Balance IQ (rule-of-law) with EQ (empathy) in public administration."},
+  {t:"Rabindranath Tagore",th:"Conscience",q:"Where the mind is without fear and the head is held high...",a:"Fearless, transparent administration and freedom of expression."},
+  {t:"Thiruvalluvar",th:"Governance",q:"Even if an act yields gain, abstain from it if it violates righteousness (Thirukkural).",a:"Indian ethical anchor rejecting corrupt expediency."},
+  {t:"Lord Nolan",th:"Governance",q:"Selflessness, Integrity, Objectivity, Accountability, Openness, Honesty, Leadership.",a:"Gold-standard 7-point checklist for every GS4 Sec A & Sec B answer."},
+  {t:"J.S. Mill",th:"Justice",q:"The only purpose for which power can be rightfully exercised is to prevent harm to others.",a:"Harm Principle for balancing liberty vs. public order regulation."},
+  {t:"Jeremy Bentham",th:"Justice",q:"The greatest happiness of the greatest number is the foundation of morals and legislation.",a:"Use carefully as utilitarian check, paired with Rawlsian minority protection."},
+  {t:"Thomas Hobbes",th:"Governance",q:"Without a common power to keep them in awe, life is solitary, poor, nasty, brutish, and short.",a:"Social contract basis for rule of law and state legitimacy."},
+  {t:"Marcus Aurelius",th:"Conscience",q:"Waste no more time arguing about what a good man should be. Be one.",a:"Stoic composure and bias-for-action under crisis pressure."},
+  {t:"Amartya Sen",th:"Justice",q:"Poverty is not just lowness of income, but the deprivation of basic capabilities.",a:"Capability Approach for health, education, and multidimensional welfare."}
+];
+function openQuoteBank() {
+  document.getElementById('quoteModal').style.display = 'block';
+  renderQuotes();
+}
+function renderQuotes() {
+  const q = (document.getElementById('qbSearch').value || '').trim().toLowerCase();
+  const th = document.getElementById('qbTheme').value;
+  const rows = GS4_QUOTES.filter(x => (th === 'ALL' || x.th === th) && (!q || x.t.toLowerCase().includes(q) || x.q.toLowerCase().includes(q) || x.a.toLowerCase().includes(q)));
+  document.getElementById('qbGrid').innerHTML = rows.map(x => `
+    <div style="border:1px solid #d6d1c7;border-radius:8px;padding:10px 12px;background:#ffffff;">
+      <div style="font-size:10.5px;font-weight:700;color:#9a3412;margin-bottom:3px;">${x.t} &middot; ${x.th}</div>
+      <div style="font-family:Georgia,serif;font-size:13px;font-weight:600;color:#141414;margin-bottom:5px;">"${x.q}"</div>
+      <div style="font-size:12px;color:#57534e;">${x.a}</div>
+    </div>
+  `).join('');
+}
+</script>
+<style>
+.s5-ans, .model-ans { line-height: 1.6; }
+.s5-ans br { display: block; content: ""; margin-top: 6px; }
+</style>
+
 </body>
 </html>

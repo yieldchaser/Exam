@@ -1021,7 +1021,31 @@ const ATLAS = {"nodes": [{"id": "P1:adolescence_dev", "paper": "P1", "unit": "U0
   }
 
   // TOPIC INSPECTOR / SLIDE-UP SHEET
-  function renderInspector() {
+  
+function psychSplitHtml(n) {
+  const unit = (n.unit || '').toLowerCase();
+  const isMethod = unit.includes('method') || unit.includes('research') || unit.includes('stat');
+  const svg = isMethod
+    ? `<svg viewBox="0 0 340 86" style="width:100%;height:auto;display:block;"><rect x="8" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#1f3a5f" stroke-width="1.4"/><text x="56" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#1f3a5f">IV / Control</text><line x1="104" y1="42" x2="122" y2="42" stroke="#141414" stroke-width="1.3"/><rect x="122" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#9a3412" stroke-width="1.4"/><text x="170" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#9a3412">Process / DV</text><line x1="218" y1="42" x2="236" y2="42" stroke="#141414" stroke-width="1.3"/><rect x="236" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#141414" stroke-width="1.4"/><text x="284" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#141414">Validity Check</text></svg>`
+    : `<svg viewBox="0 0 340 86" style="width:100%;height:auto;display:block;"><rect x="8" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#1f3a5f" stroke-width="1.4"/><text x="56" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#1f3a5f">Theory / Model</text><line x1="104" y1="42" x2="122" y2="42" stroke="#141414" stroke-width="1.3"/><rect x="122" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#9a3412" stroke-width="1.4"/><text x="170" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#9a3412">Empirical Study</text><line x1="218" y1="42" x2="236" y2="42" stroke="#141414" stroke-width="1.3"/><rect x="236" y="22" width="96" height="40" rx="4" fill="#fdfcf9" stroke="#141414" stroke-width="1.4"/><text x="284" y="45" text-anchor="middle" font-size="9" font-weight="700" fill="#141414">Indian Bridge</text></svg>`;
+  return `
+    <div style="margin:10px 0;padding:10px;border:1px solid #d6d1c7;border-radius:8px;background:#fdfcf9;">
+      <div style="display:flex;gap:6px;margin-bottom:8px;">
+        <button type="button" onclick="document.getElementById('ps10').style.display='block';document.getElementById('ps50').style.display='none';this.style.background='#141414';this.style.color='#fff';this.nextElementSibling.style.background='#f7f4ee';this.nextElementSibling.style.color='#141414';" style="flex:1;padding:5px 6px;border:1px solid #141414;border-radius:6px;background:#141414;color:#fff;font-size:11px;font-weight:700;cursor:pointer;">10m Q1/Q5 Short Note (7m)</button>
+        <button type="button" onclick="document.getElementById('ps50').style.display='block';document.getElementById('ps10').style.display='none';this.style.background='#141414';this.style.color='#fff';this.previousElementSibling.style.background='#f7f4ee';this.previousElementSibling.style.color='#141414';" style="flex:1;padding:5px 6px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;font-size:11px;font-weight:700;cursor:pointer;">20m/50m Optional Depth (15m)</button>
+      </div>
+      <div id="ps10" style="font-size:12px;color:#141414;line-height:1.45;">
+        <strong>7-Min Short-Note Formula:</strong> Crisp operational definition + 1 classic study + 1 Indian anchor + Drawable schematic below.
+      </div>
+      <div id="ps50" style="display:none;font-size:12px;color:#141414;line-height:1.45;">
+        <strong>15-Min Depth Formula:</strong> Competing theoretical perspectives + methodological/cultural critique + applied Indian policy/clinical bridge.
+      </div>
+      <div style="margin-top:8px;">${svg}</div>
+    </div>
+  `;
+}
+
+function renderInspector() {
     const panel = document.getElementById("inspectorPanel"); if (panel) panel.scrollTop = 0;
     const backdrop = document.getElementById("sheetBackdrop");
     const n = state.selectedId ? nodeMap[state.selectedId] : null;
@@ -1061,6 +1085,8 @@ const ATLAS = {"nodes": [{"id": "P1:adolescence_dev", "paper": "P1", "unit": "U0
       html += '<button type="button" class="' + cls + '" data-set-lvl="' + i + '">' + i + '</button>';
     }
     html += '</div><div class="scale-caption">Current: <strong>' + esc(LEVEL_NAMES[m.lvl]) + '</strong>' + (m.lvl ? ' · ' + Math.round(m.R * 100) + '% fresh · ' + m.checks + ' check(s)' : '') + '</div></div>';
+
+    html += psychSplitHtml(n);
 
     // Exam Summary
     html += '<div class="insp-block"><div class="insp-lbl">Exam Summary</div><p style="margin:0;font-size:13px;line-height:1.5;">' + esc(n.gist) + '</p></div>';
@@ -1384,7 +1410,15 @@ const ATLAS = {"nodes": [{"id": "P1:adolescence_dev", "paper": "P1", "unit": "U0
     const pts = pChecked.reduce((a,i)=>a+pChecks[i][1], 0);
     card.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-        <div><div style="font-weight:700;font-size:15px;">Exam-Hall Answer Timer &amp; 20-Mark Rubric</div><div style="font-size:11px;color:#57534e;">Practice 10m (7 min), 15m (10 min), or 20m (15 min) Psychology answers</div></div>
+        <div><div style="font-weight:700;font-size:15px;">Exam-Hall Answer Timer &amp; 20-Mark Rubric</div>
+<div style="display:flex;gap:6px;margin-bottom:8px;">
+  <button type="button" onclick="document.getElementById('rubric10Note').style.display='none'" style="padding:5px 10px;border:1px solid #1f3a5f;border-radius:6px;background:#1f3a5f;color:#fff;font-size:11.5px;font-weight:700;cursor:pointer;">20-Mark Rubric</button>
+  <button type="button" onclick="document.getElementById('rubric10Note').style.display='block'" style="padding:5px 10px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;font-size:11.5px;font-weight:700;cursor:pointer;">10-Mark Short-Note Rubric</button>
+</div>
+<div id="rubric10Note" style="display:none;padding:8px 10px;margin-bottom:8px;border:1px solid #d6d1c7;border-radius:6px;background:#fdfcf9;font-size:12px;">
+  <strong>10-Mark Short Note (7m Cap, 150 Words):</strong> Definition (2m) + 1 Classic Experiment (3m) + 1 Indian Anchor (2.5m) + Boxed Diagram (2.5m).
+</div>
+<div style="font-size:11px;color:#57534e;">Practice 10m (7 min), 15m (10 min), or 20m (15 min) Psychology answers</div></div>
         <div id="pExamClk" style="font-family:monospace;font-size:22px;font-weight:700;padding:4px 12px;border:1px solid #e2ded5;border-radius:8px;background:#f6f4ee;">${fmt(pSec)}</div>
       </div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
