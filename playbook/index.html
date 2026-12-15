@@ -221,6 +221,11 @@ html, body { overflow-x: hidden; max-width: 100%; }
   </div>
 </header>
 
+<div style="max-width:1120px;margin:10px auto 0;padding:0 14px;">
+  <input id="essayGlobalSearch" type="search" placeholder="Search all 12 Essay Pillars, philosophers, quotes, PYQs..." style="width:100%;padding:10px 14px;border:1px solid #d6d1c7;border-radius:8px;background:#ffffff;color:#141414;font-size:13.5px;" />
+</div>
+
+
 <div style="max-width:1120px;margin:12px auto 0;padding:14px 16px;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:8px;">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
     <div>
@@ -844,5 +849,20 @@ function importBackup(ev) {
   }, 150);
 })();
 </script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const inp = document.getElementById('essayGlobalSearch');
+  if (!inp) return;
+  inp.addEventListener('input', function() {
+    const q = inp.value.trim().toLowerCase();
+    document.querySelectorAll('.pillar-card, .pyq-row, .card').forEach(el => {
+      if (el.closest('.suite-bar')) return;
+      el.style.display = (!q || el.textContent.toLowerCase().includes(q)) ? '' : 'none';
+    });
+  });
+});
+</script>
+
 </body>
 </html>

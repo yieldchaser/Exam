@@ -290,7 +290,7 @@
           <option value="GS4">GS4 Ethics (42)</option>
           <option value="ESSAY">Essay</option><option value="ANCHOR">Force-Multiplier-30>Essay Pillars (12)</option>
         </select>
-<div id="minimaxPresets" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+<div id="minimaxPresets" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;"><span style="font-size:11px;font-weight:700;color:#9a3412;">Savage Minimax Timer:</span>
   <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(420)">7m (GS 10-Marker)</button>
   <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(660)">11m (GS 15-Marker)</button>
   <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(900)">15m (GS4 Case Study)</button>
@@ -1326,7 +1326,24 @@ document.getElementById('btnClearApiKey').addEventListener('click', () => {
 });
 
 document.getElementById('btnExportJson').addEventListener('click', () => {
-  const blob = new Blob([JSON.stringify(STATE, null, 2)], { type: 'application/json' });
+    const ALL_KEYS = [
+      'upsc_cse_2028_surgical_kill_rules_v1',
+      'upsc_gs123_atlas_v17_state',
+      'upsc_psych_atlas_v6_state',
+      'upsc_gs4_atlas_v3_state',
+      'upsc_essay_playbook_v1_mastery',
+      'upsc_essay_notes_v3',
+      'upsc_100x_arena_os_v9_state'
+    ];
+    const payload = { exported_at: new Date().toISOString(), unified_keys: {} };
+    ALL_KEYS.forEach(k => {
+      try { payload.unified_keys[k] = JSON.parse(localStorage.getItem(k) || 'null'); }
+      catch(err) { payload.unified_keys[k] = localStorage.getItem(k); }
+    });
+    const blob = new Blob([JSON.stringify(payload, null, 2)], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'upsc_cse_2028_unified_backup.json'; a.click();
+  });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url; a.download = 'upsc_100x_arena_backup.json'; a.click();
