@@ -49,7 +49,7 @@
   .suite-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
 
   /* App Header & Main Tabs */
-  .app-shell { max-width: 1080px; margin: 0 auto; padding: 14px 14px calc(92px + env(safe-area-inset-bottom)); }
+  .app-shell { max-width: 1120px; margin: 0 auto; padding: 14px 14px calc(92px + env(safe-area-inset-bottom)); }
   .top-header {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
     gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
@@ -290,6 +290,13 @@
           <option value="GS4">GS4 Ethics (42)</option>
           <option value="ESSAY">Essay</option><option value="ANCHOR">Force-Multiplier-30>Essay Pillars (12)</option>
         </select>
+<div id="minimaxPresets" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(420)">7m (GS 10-Marker)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(660)">11m (GS 15-Marker)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(900)">15m (GS4 Case Study)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(5400)">90m (Essay Half)</button>
+</div>
+
         <select class="select" id="qStatusFilter">
           <option value="DUE">Due Now / Unverified</option>
           <option value="FAILED">In IMPOSSIBLE.md</option>
