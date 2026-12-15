@@ -290,12 +290,6 @@
           <option value="GS4">GS4 Ethics (42)</option>
           <option value="ESSAY">Essay</option><option value="ANCHOR">Force-Multiplier-30>Essay Pillars (12)</option>
         </select>
-<div id="minimaxPresets" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;"><span style="font-size:11px;font-weight:700;color:#9a3412;">Exam Timer:</span>
-  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(420)">7m (GS 10-Marker)</button>
-  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(660)">11m (GS 15-Marker)</button>
-  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(900)">15m (GS4 Case Study)</button>
-  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(5400)">90m (Essay Half)</button>
-</div>
 
         <select class="select" id="qStatusFilter">
           <option value="DUE">Due Now / Unverified</option>
@@ -331,6 +325,12 @@
           <option value="900">GS4 Case Study (15m)</option>
           <option value="5400">Essay Medallion Split (90m / 90m)</option>
         </select>
+<div id="minimaxPresets" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;"><span style="font-size:11px;font-weight:700;color:#9a3412;">Exam Timer:</span>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(420)">7m (GS 10-Marker)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(660)">11m (GS 15-Marker)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(900)">15m (GS4 Case Study)</button>
+  <button type="button" class="btn btn-sm" onclick="setMinimaxPreset(5400)">90m (Essay Half)</button>
+</div>
       </div>
 
       <div class="card" style="background:var(--surface-2);margin-bottom:12px;">
@@ -1382,6 +1382,15 @@ updateApiPill();
 renderKPIs();
 renderQueue();
 renderImpossible();
+
+function setMinimaxPreset(sec) {
+  const sel = document.getElementById('photoDuration');
+  if (sel) { sel.value = String(sec); }
+  if (typeof clockSeconds !== 'undefined') clockSeconds = sec;
+  const disp = document.getElementById('clockDisplay');
+  if (disp && typeof fmtTime === 'function') disp.textContent = fmtTime(sec);
+}
+
 </script>
 </body>
 </html>
