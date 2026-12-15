@@ -1344,12 +1344,7 @@ document.getElementById('btnExportJson').addEventListener('click', () => {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
     a.download = 'upsc_cse_2028_unified_backup.json'; a.click();
   });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url; a.download = 'upsc_100x_arena_backup.json'; a.click();
-  URL.revokeObjectURL(url);
-  showToast('Exported FSRS & IMPOSSIBLE.md backup');
-});
+
 
 document.getElementById('btnImportJson').addEventListener('click', () => {
   document.getElementById('importFileInput').click();
