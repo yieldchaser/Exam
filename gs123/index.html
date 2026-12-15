@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exam: GS1-3 Quant</title>
+<style>
+  :root {
+    --bg: #fdfcf9;
+    --surface: #f5f2eb;
+    --border: #d6d1c7;
+    --primary: #1f3a5f;
+    --accent: #9a3412;
+    --teal: #0f766e;
+    --ink: #141414;
+    --muted: #4b5563;
+    --good-bg: #eef7f0;
+    --good: #166534;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 18px 48px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 14px 18px; margin-bottom: 18px;
+  }
+  .brand h1 { font-family: Georgia, serif; font-size: 1.45rem; margin: 0; color: var(--primary); }
+  .brand p { margin: 3px 0 0; font-size: 0.88rem; color: var(--muted); }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .nav-links a {
+    text-decoration: none; font-size: 0.84rem; font-weight: 600; color: var(--primary);
+    border: 1px solid var(--border); background: var(--bg); padding: 6px 11px; border-radius: 6px;
+  }
+  .nav-links a:hover { background: var(--primary); color: #fff; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .card {
+    border: 1px solid var(--border); background: var(--bg); border-radius: 8px; padding: 14px 16px;
+  }
+  .kpi-lbl { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .kpi-val { font-size: 1.45rem; font-weight: 800; color: var(--primary); margin: 4px 0 2px; }
+  .kpi-sub { font-size: 0.82rem; color: var(--muted); }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 12px 14px; margin-bottom: 16px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 6px; }
+  button {
+    cursor: pointer; border: 1px solid var(--border); background: var(--bg); color: var(--ink);
+    font-size: 0.85rem; font-weight: 600; padding: 7px 12px; border-radius: 6px;
+  }
+  button.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  input[type="search"] {
+    border: 1px solid var(--border); background: var(--bg); padding: 7px 11px; border-radius: 6px;
+    font-size: 0.88rem; min-width: 220px; color: var(--ink);
+  }
+  .bars { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .bar-track { height: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 99px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; border-radius: 99px; }
+  .table-wrap { border: 1px solid var(--border); border-radius: 8px; overflow-x: auto; background: var(--bg); margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { border-bottom: 1px solid var(--border); padding: 9px 10px; text-align: left; }
+  th { background: var(--primary); color: #fff; font-weight: 700; position: sticky; top: 0; }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.core td { background: var(--good-bg); }
+  .badge {
+    display: inline-block; font-size: 0.74rem; font-weight: 700; padding: 2px 7px; border-radius: 4px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+  }
+  .badge.yes { background: #dcfce7; color: var(--good); border-color: #86efac; }
+  .anchor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .anchor-grid h3 { margin: 0 0 8px; font-family: Georgia, serif; color: var(--primary); font-size: 1.05rem; }
+  .anchor-grid ul { margin: 0; padding-left: 18px; font-size: 0.88rem; }
+  .anchor-grid li { margin-bottom: 6px; }
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23b45309' stroke-width='2'/%3E%3Cpath d='M20 18h24v6H27v6h14v5H27v7h17v6H20V18z' fill='%23fdfcf9'/%3E%3Ccircle cx='47' cy='19' r='3.5' fill='%23d97706'/%3E%3C/svg%3E">
+<style>@media(max-width:640px){.suite-bar{overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.suite-bar::-webkit-scrollbar{display:none;}.suite-bar a{flex:0 0 auto!important;padding:7px 10px!important;}}</style>
+</head>
+<body>
+<div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #d6d1c7;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
+  <a href="../alpha/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Alpha</a>
+  <a href="../vault/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Vault</a>
+  <a href="../gs123/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #141414;border-radius:6px;background:#141414;color:#ffffff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS1-3</a>
+  <a href="../" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Psych (206)</a>
+  <a href="../ethics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS4 (42)</a>
+  <a href="../playbook/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Essay (12)</a>
+  <a href="../forensics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Forensics</a>
+  <a href="../arena/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f6f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Arena OS</a>
+</div>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">
+      <h1>GS1, GS2 &amp; GS3 Frontier Quant Execution OS (v10)</h1>
+      <p>860 Official PYQs (2013&ndash;2026) &middot; 83 Micro-Topics &middot; DeepSeek V4 Birkhoff mHC + RLOO + Taleb Barbell Knapsack</p>
+    </div>
+    <div class="nav-links">
+      <a href="../">&larr; Main Exam Suite</a>
+      <a href="PDFs/00_GS123_Master_Frontier_AI_Synthesis_and_Barbell_Playbook.pdf">Master PDF</a>
+      <a href="PDFs/01_GS1_Quant_Audit_and_2028_Conquest_Playbook.pdf">GS1 PDF</a>
+      <a href="PDFs/02_GS2_Quant_Audit_and_2028_Conquest_Playbook.pdf">GS2 PDF</a>
+      <a href="PDFs/03_GS3_Quant_Audit_and_2028_Conquest_Playbook.pdf">GS3 PDF</a>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="btn-group" id="budgetBtns">
+      <button data-b="350h">350h Lean (43 Topics)</button>
+      <button data-b="450h" class="active">450h Optimal Core (54 Topics)</button>
+      <button data-b="550h">550h Full Fortress (63 Topics)</button>
+    </div>
+    <div class="btn-group" id="paperBtns">
+      <button data-p="ALL" class="active">All 83</button>
+      <button data-p="GS1">GS1 (28)</button>
+      <button data-p="GS2">GS2 (26)</button>
+      <button data-p="GS3">GS3 (29)</button>
+    </div>
+    <input type="search" id="searchBox" placeholder="Filter topic, domain, or ID...">
+  </div>
+
+  <div class="kpi-grid" id="kpiGrid"></div>
+  <div class="bars" id="paperBars"></div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:36px">Done</th>
+          <th>Paper</th>
+          <th>Topic ID</th>
+          <th>Domain</th>
+          <th>Micro-Topic</th>
+          <th class="num">v10 Prob</th>
+          <th class="num">Exp Marks</th>
+          <th class="num">Eff Hrs</th>
+          <th class="num">ROI (m/h)</th>
+          <th>In Budget?</th>
+        </tr>
+      </thead>
+      <tbody id="topicBody"></tbody>
+    </table>
+  </div>
+
+  <div class="anchor-grid" id="anchorGrid"></div>
+</div>
+
+<script>
+const DATA = {"topics": [{"paper": "GS1", "id": "S6_GLOBAL_TECH_SOC", "domain": "Society", "name": "Globalization, Digital Empowerment, Youth & Consumer Culture", "prob": 3.9, "marks": 9.76, "hrs": 4.95, "roi": 1.971, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S1_DIVERSITY_PLURAL", "domain": "Society", "name": "Salient Features of Indian Society, Diversity, Continuity & Values", "prob": 3.67, "marks": 9.17, "hrs": 5.67, "roi": 1.617, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S3_WOMEN_FAMILY", "domain": "Society", "name": "Women Empowerment, Patriarchy, Gender Equity, Marriage & Family", "prob": 3.75, "marks": 9.38, "hrs": 6.05, "roi": 1.55, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S7_SECULAR_COMMUNAL", "domain": "Society", "name": "Secularism, Communalism, Regionalism & Regional Disparity", "prob": 3.67, "marks": 9.18, "hrs": 6.0, "roi": 1.529, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S8_POVERTY_INCLUSION", "domain": "Society", "name": "Poverty, Affirmative Action, Disability & Inclusive Governance", "prob": 3.65, "marks": 9.12, "hrs": 6.0, "roi": 1.52, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S4_POP_DEMOGRAPHY", "domain": "Society", "name": "Population Dynamics, Demographic Transition, Aging & Human Dev", "prob": 3.6, "marks": 9.0, "hrs": 6.12, "roi": 1.47, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S5_URBAN_MIGRATION", "domain": "Society", "name": "Urbanization, Migration, Smart Cities & Urban Marginalization", "prob": 3.69, "marks": 9.24, "hrs": 6.3, "roi": 1.466, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "S2_CASTE_TRIBE", "domain": "Society", "name": "Caste Dynamics, Tribal Communities, Sects & Social Stratification", "prob": 3.87, "marks": 9.67, "hrs": 6.6, "roi": 1.465, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "G5_CRYOSPHERE_CLIMATE", "domain": "Geography", "name": "Cryosphere, Glaciers, Sea-Level Rise & Climate Change Impacts", "prob": 3.59, "marks": 8.98, "hrs": 7.11, "roi": 1.263, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "G3_CYCLONES_EXTREME", "domain": "Geography", "name": "Tropical Cyclones, Extreme Weather, Tsunamis & Landslides", "prob": 3.65, "marks": 9.14, "hrs": 7.92, "roi": 1.153, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "G6_WATER_RIVERS", "domain": "Geography", "name": "Freshwater Crisis, Groundwater, Urban Floods & River Disputes", "prob": 3.77, "marks": 9.41, "hrs": 9.0, "roi": 1.046, "in350": true, "in450": true, "in550": true}, {"paper": "GS1", "id": "G7_FOREST_LANDUSE", "domain": "Geography", "name": "Forests, Natural Vegetation, Mountain Ecology & Land-Use Change", "prob": 3.52, "marks": 8.8, "hrs": 9.4, "roi": 0.936, "in350": false, "in450": true, "in550": true}, {"paper": "GS1", "id": "G8_AGRI_PRIMARY", "domain": "Geography", "name": "Agriculture, Primary Activities & Geospatial/Satellite Planning", "prob": 3.69, "marks": 9.22, "hrs": 10.34, "roi": 0.891, "in350": false, "in450": true, "in550": true}, {"paper": "GS1", "id": "G10_INDUSTRY_TRADE_GEO", "domain": "Geography", "name": "Industrial Location, Corridors, Trade Chokepoints & Geopolitics", "prob": 3.8, "marks": 9.49, "hrs": 11.28, "roi": 0.841, "in350": false, "in450": false, "in550": true}, {"paper": "GS1", "id": "G4_OCEANOGRAPHY", "domain": "Geography", "name": "Oceanography, Currents, Salinity, Corals, Mangroves & Coastlines", "prob": 3.57, "marks": 8.92, "hrs": 10.67, "roi": 0.836, "in350": false, "in450": true, "in550": true}, {"paper": "GS1", "id": "H3_BHAKTI_SUFI_SYN", "domain": "History", "name": "Bhakti-Sufi Movements, Syncretism & Medieval Socio-Tech Change", "prob": 3.29, "marks": 8.22, "hrs": 10.08, "roi": 0.815, "in350": false, "in450": false, "in550": true}, {"paper": "GS1", "id": "G9_MINERALS_ENERGY", "domain": "Geography", "name": "Mineral, Fossil Fuel & Renewable Energy Resource Distribution", "prob": 3.67, "marks": 9.19, "hrs": 11.28, "roi": 0.814, "in350": false, "in450": false, "in550": true}, {"paper": "GS1", "id": "H8_POST_INDEP_CONSOL", "domain": "History", "name": "Post-Independence Integration, Linguistic States & Planned Economy", "prob": 3.65, "marks": 9.12, "hrs": 12.32, "roi": 0.74, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H5_REFORM_SUBALTERN", "domain": "History", "name": "19th-20th c. Socio-Religious Reforms, 1857 & Tribal/Subaltern Resistance", "prob": 3.44, "marks": 8.6, "hrs": 12.16, "roi": 0.707, "in350": false, "in450": false, "in550": true}, {"paper": "GS1", "id": "H6_GANDHI_MASS", "domain": "History", "name": "Gandhian Mass Movements, Mobilization & Constructive Programmes", "prob": 3.4, "marks": 8.5, "hrs": 12.16, "roi": 0.699, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "G2_CLIMATOLOGY_WINDS", "domain": "Geography", "name": "Climatology, Atmosphere, Monsoons, Local Winds & Deserts", "prob": 3.7, "marks": 9.26, "hrs": 13.58, "roi": 0.682, "in350": false, "in450": false, "in550": true}, {"paper": "GS1", "id": "G1_GEOMORPH_TECTON", "domain": "Geography", "name": "Geomorphology, Plate Tectonics, Volcanism, Rocks & Landforms", "prob": 3.71, "marks": 9.28, "hrs": 14.0, "roi": 0.663, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H2_LIT_PHIL_REL", "domain": "History", "name": "Ancient/Medieval Literature, Philosophy, Epigraphy & Travellers", "prob": 3.6, "marks": 9.01, "hrs": 15.84, "roi": 0.569, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H1_ARCH_SCULP", "domain": "History", "name": "Temple, Rock-Cut, Harappan & Dynastic Architecture/Sculpture", "prob": 3.85, "marks": 9.62, "hrs": 16.92, "roi": 0.568, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H9_POST_INDEP_FP", "domain": "History", "name": "Post-Independence Wars & Foreign Policy Landmarks (1965/1971)", "prob": 2.04, "marks": 5.1, "hrs": 9.7, "roi": 0.526, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H7_NON_GANDHI_IDEOL", "domain": "History", "name": "Moderates, Ideological Strands, Personalities & Transfer of Power", "prob": 3.05, "marks": 7.64, "hrs": 15.84, "roi": 0.482, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H4_COLONIAL_ECON", "domain": "History", "name": "British Colonial Expansion, Military, Education & Economic Impact", "prob": 3.61, "marks": 9.03, "hrs": 21.34, "roi": 0.423, "in350": false, "in450": false, "in550": false}, {"paper": "GS1", "id": "H10_WORLD_HIST", "domain": "History", "name": "World History: Revolutions, World Wars, Decolonization & Ideologies", "prob": 3.6, "marks": 9.0, "hrs": 26.32, "roi": 0.342, "in350": false, "in450": false, "in550": false}, {"paper": "GS2", "id": "G03", "domain": "Governance", "name": "Transparency, Accountability, Citizen's Charter, RTI & Participatory Governance", "prob": 4.02, "marks": 10.04, "hrs": 5.2, "roi": 1.931, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "G04", "domain": "Governance", "name": "Civil Services in Democracy: Generalist vs Specialist, Integrity & Reforms", "prob": 3.29, "marks": 8.22, "hrs": 4.55, "roi": 1.807, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P11", "domain": "Polity", "name": "Comparative Constitutions (India vs USA, UK, France)", "prob": 3.69, "marks": 9.23, "hrs": 6.3, "roi": 1.465, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "S04", "domain": "Social Justice", "name": "Poverty, Hunger, Malnutrition & Inclusive Development", "prob": 3.99, "marks": 9.96, "hrs": 7.2, "roi": 1.384, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "S03", "domain": "Social Justice", "name": "Education, Skill Development & Human Capital Formation", "prob": 3.88, "marks": 9.7, "hrs": 7.2, "roi": 1.347, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "G02", "domain": "Governance", "name": "e-Governance, Digital Public Infrastructure (DPI) & ICT Delivery", "prob": 3.73, "marks": 9.34, "hrs": 7.65, "roi": 1.22, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P07", "domain": "Polity", "name": "Parliamentary Committees & Executive Accountability", "prob": 3.02, "marks": 7.56, "hrs": 6.3, "roi": 1.2, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "S02", "domain": "Social Justice", "name": "Public Health, Healthcare Governance & Social Equity", "prob": 3.35, "marks": 8.38, "hrs": 7.2, "roi": 1.164, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "G05", "domain": "Governance", "name": "Development Processes: Civil Society, NGOs, SHGs, Pressure Groups & Multi-Level Planning", "prob": 5.22, "marks": 13.04, "hrs": 11.25, "roi": 1.159, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "I03", "domain": "IR", "name": "Regional & Plurilateral Groupings (Quad, BRICS, SCO, BIMSTEC, I2U2, NATO)", "prob": 4.58, "marks": 11.44, "hrs": 9.9, "roi": 1.156, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "S01", "domain": "Social Justice", "name": "Welfare Schemes & Rights-Based Architecture for Vulnerable Sections", "prob": 4.47, "marks": 11.17, "hrs": 9.75, "roi": 1.146, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "G01", "domain": "Governance", "name": "Statutory, Regulatory & Quasi-Judicial Bodies (NHRC, CCI, NCPCR, NCW, CIC)", "prob": 3.86, "marks": 9.65, "hrs": 8.5, "roi": 1.135, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P02", "domain": "Polity", "name": "Basic Structure, Constitutional Amendment & Constitutional Morality", "prob": 3.26, "marks": 8.14, "hrs": 7.2, "roi": 1.131, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P04", "domain": "Polity", "name": "Fiscal Federalism, Finance Commission & GST Council", "prob": 3.11, "marks": 7.77, "hrs": 7.2, "roi": 1.079, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "I01", "domain": "IR", "name": "India & Neighbourhood / South Asia & Indian Ocean Geopolitics", "prob": 4.39, "marks": 10.99, "hrs": 10.2, "roi": 1.077, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P10", "domain": "Polity", "name": "Elections, Representation of the People Act (RPA 1951), ECI & Electoral Reforms", "prob": 3.63, "marks": 9.08, "hrs": 8.5, "roi": 1.068, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P09", "domain": "Polity", "name": "Tribunals, Alternative Dispute Resolution (ADR) & Free Legal Aid", "prob": 3.03, "marks": 7.58, "hrs": 7.2, "roi": 1.053, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "I04", "domain": "IR", "name": "Global Governance, International Institutions & Indian Diaspora", "prob": 5.36, "marks": 13.4, "hrs": 12.75, "roi": 1.051, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P08", "domain": "Polity", "name": "Higher Judiciary: Collegium, Independence, PIL, Separation of Powers & Judicial Legislation", "prob": 4.14, "marks": 10.34, "hrs": 10.4, "roi": 0.994, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P12", "domain": "Polity", "name": "Local Self-Government: PRIs, ULBs & Decentralisation (73rd/74th CAA)", "prob": 3.36, "marks": 8.39, "hrs": 8.5, "roi": 0.987, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P13", "domain": "Polity", "name": "Constitutional Bodies (CAG, NCSC, NCST, NCBC, UPSC)", "prob": 3.08, "marks": 7.7, "hrs": 8.1, "roi": 0.951, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "I02", "domain": "IR", "name": "Bilateral Strategic Partnerships, Major Powers & Energy Diplomacy", "prob": 4.51, "marks": 11.27, "hrs": 11.9, "roi": 0.947, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P03", "domain": "Polity", "name": "Centre-State Political/Admin/Asymmetric Federalism & Art 356/UTs", "prob": 4.33, "marks": 10.82, "hrs": 11.7, "roi": 0.925, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P01", "domain": "Polity", "name": "Fundamental Rights, Privacy, Liberty & Equality Jurisprudence", "prob": 3.79, "marks": 9.48, "hrs": 10.5, "roi": 0.903, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P05", "domain": "Polity", "name": "Union & State Executive: Governor, President, Cabinet & Attorney General", "prob": 3.41, "marks": 8.52, "hrs": 9.9, "roi": 0.86, "in350": true, "in450": true, "in550": true}, {"paper": "GS2", "id": "P06", "domain": "Polity", "name": "Parliament & State Legislatures: Speaker, Anti-Defection & Legislative Functioning", "prob": 3.51, "marks": 8.78, "hrs": 11.7, "roi": 0.75, "in350": false, "in450": false, "in550": true}, {"paper": "GS3", "id": "A6_LAND_REFORMS", "domain": "Agriculture", "name": "Land Reforms, Tenancy & Land Ceiling Policies", "prob": 2.85, "marks": 7.13, "hrs": 6.0, "roi": 1.189, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "D2_SPECIFIC_HAZARDS", "domain": "DisasterMgmt", "name": "Specific Disasters (Urban Floods, Landslides, Earthquakes, Cloudbursts, Coastal/Dams)", "prob": 3.67, "marks": 9.18, "hrs": 8.0, "roi": 1.148, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "D1_DM_FRAMEWORKS_RESILIENCE", "domain": "DisasterMgmt", "name": "Disaster Preparedness, Resilience, Sendai Framework, Community & Infra-DRR", "prob": 3.55, "marks": 8.87, "hrs": 8.0, "roi": 1.108, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "A1_CROPPING_DIVERSIFICATION", "domain": "Agriculture", "name": "Cropping Patterns, Diversification, Millets, Horticulture, Organic & IFS", "prob": 4.35, "marks": 10.89, "hrs": 10.0, "roi": 1.089, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "I2_TERRORISM_EXTREMISM_LWE", "domain": "Security", "name": "Terrorism, LWE/Naxalism, J&K & North-East Insurgency & External Actors", "prob": 5.01, "marks": 12.53, "hrs": 12.0, "roi": 1.044, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "A5_FOOD_PROC_SUPPLY_MKT", "domain": "Agriculture", "name": "Food Processing, Supply Chain, Agri-Marketing (APMC/e-Comm) & e-Tech", "prob": 4.16, "marks": 10.39, "hrs": 10.0, "roi": 1.039, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "I5_SECURITY_FORCES_LAWS", "domain": "Security", "name": "Security Forces, Intelligence/Investigative Agencies (NIA/UAPA) & Mandates", "prob": 2.49, "marks": 6.23, "hrs": 6.0, "roi": 1.038, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "I4_MONEY_LAUNDERING_ORG_CRIME", "domain": "Security", "name": "Money Laundering, Counterfeit Currency, Terror Financing & Narco/Organised Crime", "prob": 3.28, "marks": 8.2, "hrs": 8.0, "roi": 1.025, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "A2_IRRIGATION_WATER_AGRI", "domain": "Agriculture", "name": "Irrigation Systems, Micro-Irrigation, Watershed & Agri-Groundwater", "prob": 3.27, "marks": 8.18, "hrs": 8.0, "roi": 1.023, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "I1_BORDER_MARITIME_SEC", "domain": "Security", "name": "Border Management (China/Pak/Myanmar/BADP/UAVs) & Maritime/Coastal Security", "prob": 4.04, "marks": 10.11, "hrs": 10.0, "roi": 1.011, "in350": true, "in450": true, "in550": true}, {"paper": "GS3", "id": "I3_CYBER_DATA_DISINFO", "domain": "Security", "name": "Cyber Security, Data Protection (DPDP), Social Media & Fake News/Disinformation", "prob": 3.79, "marks": 9.48, "hrs": 10.0, "roi": 0.948, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "V1_POLLUTION_WASTE_MGMT", "domain": "Environment", "name": "Air/Water/Oil/Mining Pollution, Solid & Toxic Waste Management (NCAP/SWM)", "prob": 3.72, "marks": 9.3, "hrs": 10.0, "roi": 0.93, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "A4_PDS_BUFFER_FOOD_SEC", "domain": "Agriculture", "name": "PDS, Buffer Stocks, NFSA & Food/Nutritional Security", "prob": 2.92, "marks": 7.3, "hrs": 8.0, "roi": 0.913, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "S3_BIOTECH_HEALTH_NANO", "domain": "ScienceTech", "name": "Biotechnology, Vaccines/Health Tech, Agri-Biotech & Nanotechnology", "prob": 4.3, "marks": 10.74, "hrs": 12.0, "roi": 0.895, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "S1_SPACE_TECH", "domain": "ScienceTech", "name": "Space Technology, ISRO Missions, Satellites & Space Exploration", "prob": 3.55, "marks": 8.88, "hrs": 10.0, "roi": 0.888, "in350": false, "in450": false, "in550": true}, {"paper": "GS3", "id": "E7_INVESTMENT_PPP_MODELS", "domain": "Economy", "name": "Investment Models, PPP, Capital Formation & Concession Agreements", "prob": 2.79, "marks": 6.97, "hrs": 8.0, "roi": 0.871, "in350": false, "in450": true, "in550": true}, {"paper": "GS3", "id": "S5_IPR_INDIGENOUS_SCI", "domain": "ScienceTech", "name": "Intellectual Property Rights (IPR), Traditional Knowledge & Indian Scientists", "prob": 2.77, "marks": 6.93, "hrs": 8.0, "roi": 0.867, "in350": false, "in450": false, "in550": true}, {"paper": "GS3", "id": "V4_EIA_ENV_GOVERNANCE", "domain": "Environment", "name": "Environmental Impact Assessment (EIA), Sand Mining, Forest Laws & Env NGOs", "prob": 2.68, "marks": 6.7, "hrs": 8.0, "roi": 0.838, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "V3_BIODIVERSITY_WETLANDS_WATER", "domain": "Environment", "name": "Biodiversity (KM-GBF), Wetlands/Ramsar, Carrying Capacity & Freshwater/Aquifers", "prob": 3.69, "marks": 9.24, "hrs": 12.0, "roi": 0.77, "in350": false, "in450": false, "in550": true}, {"paper": "GS3", "id": "A3_SUBSIDIES_MSP_WTO", "domain": "Agriculture", "name": "Farm Subsidies, MSP, Agricultural Pricing & WTO Agreement on Agriculture", "prob": 3.05, "marks": 7.62, "hrs": 10.0, "roi": 0.762, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "V2_CLIMATE_GLOBAL_FRAMEWORKS", "domain": "Environment", "name": "Climate Change, Global Warming, CCUS, Paris/COP/Kyoto & Sea-Level Rise", "prob": 3.51, "marks": 8.78, "hrs": 12.0, "roi": 0.732, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "S4_NUCLEAR_CLEAN_ENERGY_TECH", "domain": "ScienceTech", "name": "Nuclear Tech (FBR/ITER), Clean Energy Tech (EVs/Solar/Biofuels) & Defence Tech", "prob": 3.51, "marks": 8.77, "hrs": 12.0, "roi": 0.731, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "S2_AI_IT_ELECTRONICS", "domain": "ScienceTech", "name": "Frontier IT, AI/Agentic AI, Semiconductors, Digital & Electronic Systems", "prob": 3.44, "marks": 8.6, "hrs": 12.0, "roi": 0.717, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E4_EMPLOYMENT_LABOUR_SKILLS", "domain": "Economy", "name": "Employment, Unemployment Measurement, Labour Codes & Care Economy", "prob": 2.87, "marks": 7.17, "hrs": 10.0, "roi": 0.717, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E2_INCLUSIVE_GROWTH_FIN_INC", "domain": "Economy", "name": "Inclusive Growth, Inequality (HDI/IHDI), Financial Inclusion & CBDC", "prob": 3.36, "marks": 8.41, "hrs": 12.0, "roi": 0.701, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E5_INDUSTRY_TRADE_STARTUPS", "domain": "Economy", "name": "Liberalisation, Industrial Policy (PLI/MSME), Startups & Global Trade", "prob": 3.52, "marks": 8.81, "hrs": 14.0, "roi": 0.629, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E6_INFRA_TRANSPORT_ENERGY", "domain": "Economy", "name": "Core Infrastructure (Roads/Rail/UDAN/Ports) & Energy Security", "prob": 3.31, "marks": 8.27, "hrs": 14.0, "roi": 0.591, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E3_FISCAL_BUDGET_TAX", "domain": "Economy", "name": "Government Budgeting, Fiscal Policy, GST, FRBM & Fiscal Health", "prob": 3.38, "marks": 8.45, "hrs": 16.0, "roi": 0.528, "in350": false, "in450": false, "in550": false}, {"paper": "GS3", "id": "E1_GROWTH_PLANNING", "domain": "Economy", "name": "Macro Growth, GDP/Potential GDP, Planning & NITI Aayog", "prob": 3.15, "marks": 7.87, "hrs": 18.0, "roi": 0.437, "in350": false, "in450": false, "in550": false}], "budgets": {"350h": {"topics": 43, "hours": 350.8, "marks": 412.4, "cov": 55.0, "roi": 1.176, "by_paper": {"GS3": {"topics": 7, "hours": 64.0, "expected_marks": 69.1}, "GS2": {"topics": 25, "hours": 215.2, "expected_marks": 241.2}, "GS1": {"topics": 11, "hours": 71.7, "expected_marks": 102.1}}}, "450h": {"topics": 54, "hours": 451.2, "marks": 505.7, "cov": 67.4, "roi": 1.121, "by_paper": {"GS3": {"topics": 15, "hours": 134.0, "expected_marks": 135.5}, "GS2": {"topics": 25, "hours": 215.2, "expected_marks": 241.2}, "GS1": {"topics": 14, "hours": 102.2, "expected_marks": 129.0}}}, "550h": {"topics": 63, "hours": 551.3, "marks": 584.3, "cov": 77.9, "roi": 1.06, "by_paper": {"GS3": {"topics": 18, "hours": 164.0, "expected_marks": 160.5}, "GS2": {"topics": 26, "hours": 226.8, "expected_marks": 250.0}, "GS1": {"topics": 19, "hours": 160.6, "expected_marks": 173.8}}}}, "anchors": {"GS1": ["Kosi & Gandak avulsion geomorphology (18 km/century channel migration) + Patna Urban Heat Island & Ganga flood-plain encroachment (G1, G5, G6)", "Bihar Caste-Based Survey 2023 empirical stratification (EBC 36.01%, OBC 27.12%, SC 19.65%) + Psychology-grounded inter-group contact theory (Allport) for S2/S7", "Mauryan & Pala sculptural continuity (Didarganj Yakshi, Nalanda Mahavihara terracotta) anchored to spatial site diagrams (H1, H2)"], "GS2": ["Bihar Panchayati Raj 50% Women Reservation (2006 pioneer) & Gram Kachahari dispute resolution as empirical federalism/decentralization proof (P03, P05, S02)", "Cooperative vs. Competitive Federalism: 16th Finance Commission devolution formula, Bihar Special Category vs. Purvodaya CapEx package (P03, G03)", "Indo-Nepal open-border water diplomacy (Kosi High Dam, Pancheshwar) & BIMSTEC Bay of Bengal maritime connectivity (I01, I03)"], "GS3": ["Bihar Ethanol Production Promotion Policy (first state policy, maize/broken-rice feedstock) & Makhana GI-tag value-chain food processing (A1, A5, E7)", "Mechanical/Systems Engineering lens on National Infrastructure Pipeline, Hybrid Annuity Model (HAM) PPP risk-allocation, and Pumped-Storage Hydropower grid balancing (E5, E7)", "Zero-casualty LWE contraction in Gaya/Aurangabad/Jamui (SAMADHAN + civic-action roads) & NDMA Flood Early Warning + Sendai Framework in North Bihar (I2, D1)"]}, "papers": {"GS1": {"n": 28, "oracle": 0.07269, "v7": 0.0028, "v8": 0.01026, "v10": 0.006, "beats": 8}, "GS2": {"n": 26, "oracle": 0.08414, "v7": 0.00688, "v8": 0.00118, "v10": 0.00152, "beats": 7}, "GS3": {"n": 29, "oracle": 0.09171, "v7": 0.00784, "v8": 0.01497, "v10": 0.01432, "beats": 6}}};
+let curBudget = "450h";
+let curPaper = "ALL";
+let searchQ = "";
+const DONE_KEY = "upsc_gs123_done_v10";
+let doneMap = JSON.parse(localStorage.getItem(DONE_KEY) || "{}");
+
+function saveDone() { localStorage.setItem(DONE_KEY, JSON.stringify(doneMap)); }
+
+function renderKPIs() {
+  const b = DATA.budgets[curBudget];
+  const doneCount = Object.values(doneMap).filter(Boolean).length;
+  document.getElementById("kpiGrid").innerHTML = `
+    <div class="card"><div class="kpi-lbl">Selected Portfolio</div><div class="kpi-val">${b.topics} / 83</div><div class="kpi-sub">${b.hours} effective hours</div></div>
+    <div class="card"><div class="kpi-lbl">Expected Coverage</div><div class="kpi-val">${b.marks} / 750m</div><div class="kpi-sub">${b.cov}% of GS1+GS2+GS3 marks</div></div>
+    <div class="card"><div class="kpi-lbl">Blended Study ROI</div><div class="kpi-val">${b.roi} m/hr</div><div class="kpi-sub">After Psych/Essay/GS4 synergy</div></div>
+    <div class="card"><div class="kpi-lbl">Personal Mastery</div><div class="kpi-val">${doneCount} / 83</div><div class="kpi-sub">Saved locally in browser</div></div>
+  `;
+  const colors = { GS1: "#0f766e", GS2: "#9a3412", GS3: "#1f3a5f" };
+  const roles = { GS1: "Defensive Floor (Target 108-115)", GS2: "Spike Engine (Target 122-132)", GS3: "Hard Ceiling Cap (Target 95-102)" };
+  document.getElementById("paperBars").innerHTML = ["GS2", "GS1", "GS3"].map(p => {
+    const bp = b.by_paper[p];
+    const pct = Math.min(100, Math.round((bp.expected_marks / 250) * 100));
+    const m = DATA.papers[p];
+    return `<div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <strong>${p} &middot; ${roles[p]}</strong>
+        <span style="font-size:0.84rem;font-weight:700;color:${colors[p]}">${bp.expected_marks}m / 250m (${pct}%)</span>
+      </div>
+      <div style="font-size:0.8rem;color:#4b5563;margin-top:2px">${bp.topics}/${m.n} topics &middot; ${bp.hours} eff hrs &middot; v10 beat Uniform ${m.beats}/9 blind yrs</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${colors[p]}"></div></div>
+    </div>`;
+  }).join("");
+}
+
+function renderTable() {
+  const flag = curBudget === "350h" ? "in350" : (curBudget === "450h" ? "in450" : "in550");
+  const rows = DATA.topics.filter(t => {
+    if (curPaper !== "ALL" && t.paper !== curPaper) return false;
+    if (searchQ && !(t.id + " " + t.domain + " " + t.name + " " + t.paper).toLowerCase().includes(searchQ)) return false;
+    return true;
+  }).sort((a, b) => (b[flag] - a[flag]) || (b.roi - a.roi));
+
+  document.getElementById("topicBody").innerHTML = rows.map(t => {
+    const k = t.paper + "::" + t.id;
+    const chk = doneMap[k] ? "checked" : "";
+    const inB = t[flag];
+    return `<tr class="${inB ? "core" : ""}">
+      <td><input type="checkbox" data-k="${k}" ${chk}></td>
+      <td><strong>${t.paper}</strong></td>
+      <td><code>${t.id}</code></td>
+      <td>${t.domain}</td>
+      <td>${t.name}</td>
+      <td class="num">${t.prob.toFixed(2)}%</td>
+      <td class="num">${t.marks.toFixed(1)}m</td>
+      <td class="num">${t.hrs.toFixed(1)}h</td>
+      <td class="num"><strong>${t.roi.toFixed(2)}</strong></td>
+      <td><span class="badge ${inB ? "yes" : ""}">${inB ? curBudget + " Core" : "Tail"}</span></td>
+    </tr>`;
+  }).join("");
+
+  document.querySelectorAll("#topicBody input[type=checkbox]").forEach(cb => {
+    cb.addEventListener("change", e => {
+      doneMap[e.target.dataset.k] = e.target.checked;
+      saveDone();
+      renderKPIs();
+    });
+  });
+}
+
+function renderAnchors() {
+  document.getElementById("anchorGrid").innerHTML = ["GS1", "GS2", "GS3"].map(p => `
+    <div class="card">
+      <h3>${p} Anti-Centroid Anchors (Patna / Bihar + Mech Engg)</h3>
+      <ul>${DATA.anchors[p].map(a => `<li>${a}</li>`).join("")}</ul>
+    </div>
+  `).join("");
+}
+
+document.querySelectorAll("#budgetBtns button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#budgetBtns button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    curBudget = btn.dataset.b;
+    renderKPIs(); renderTable();
+  });
+});
+document.querySelectorAll("#paperBtns button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#paperBtns button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    curPaper = btn.dataset.p;
+    renderTable();
+  });
+});
+document.getElementById("searchBox").addEventListener("input", e => {
+  searchQ = e.target.value.trim().toLowerCase();
+  renderTable();
+});
+
+renderKPIs(); renderTable(); renderAnchors();
+</script>
+
+  <section style="margin-top:24px;padding:18px;background:#ffffff;border:1px solid #d6d1c7;border-radius:8px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#9a3412;margin-bottom:6px;">Wave-4 &amp; Wave-5 (v11 &rarr; v17) Frontier Upgrade &amp; 250/250 Completion Paradox</div>
+    <h2 style="margin:0 0 10px 0;font-size:20px;color:#141414;">New GS2 Record (v17b +0.01314) &amp; 30-Hour Universal Bouncer Survival Engine</h2>
+    <p style="margin:0 0 12px 0;font-size:14px;color:#44403c;">Strictly causal (Year &lt; T) validation across 17 architectures proves topic predictability caps at 14.1% (GS1), 15.6% (GS2), and 16.3% (GS3) of the hindsight Static Oracle. Adding a 30-hour Universal Bouncer Survival Engine (8 AlphaFold demand grammars + Manish Kumar / Animesh Pradhan scaffolds + Anton chassis) solves the 250/250 Completion Paradox, adding +43.1 net marks and lifting expected GS1+GS2+GS3 scores from 300.5 to 343.6/750 (S3, 580h) or 342.1/750 (S4, 480h, 71.3 marks/100h).</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;">
+      <div style="padding:10px;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:6px;"><div style="font-size:11px;color:#57534e;font-weight:700;">GS2 v17b RECORD</div><div style="font-size:18px;font-weight:800;color:#1f3a5f;">+0.01314 nats</div><div style="font-size:12px;color:#44403c;">15.6% Oracle via GS1-Soc &rarr; GS2-SJ inhibition (r=&minus;0.888)</div></div>
+      <div style="padding:10px;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:6px;"><div style="font-size:11px;color:#57534e;font-weight:700;">TOPPER HYBRID (S3)</div><div style="font-size:18px;font-weight:800;color:#1f3a5f;">343.6 / 750</div><div style="font-size:12px;color:#44403c;">550h Core-63 + 30h Scaffolds (71.1% Top-50 odds)</div></div>
+      <div style="padding:10px;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:6px;"><div style="font-size:11px;color:#57534e;font-weight:700;">AI SPRINTER (S4)</div><div style="font-size:18px;font-weight:800;color:#1f3a5f;">71.3m / 100h</div><div style="font-size:12px;color:#44403c;">450h Core-54 + 30h Scaffolds = 342.1m (2.62&times; S1)</div></div>
+      <div style="padding:10px;background:#fdfcf9;border:1px solid #d6d1c7;border-radius:6px;"><div style="font-size:11px;color:#57534e;font-weight:700;">PLATT RISK FLOORS</div><div style="font-size:18px;font-weight:800;color:#1f3a5f;">+10m to +20m</div><div style="font-size:12px;color:#44403c;">GS1 K15&ge;115m &middot; GS2 K15&ge;130m &middot; GS3 K20&ge;165m</div></div>
+    </div>
+  </section>
+
+</body>
+</html>
