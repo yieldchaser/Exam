@@ -102,17 +102,23 @@ def main():
 
     p1_children = [reg({'id': f"PSYCH:P1:{k}", 'label': k.replace('P1 · ', ''), 'paper': 'Psych', 'core': True, 'yield': 35, 'children': v}) for k, v in sorted(p1_units.items())]
     p2_children = [reg({'id': f"PSYCH:P2:{k}", 'label': k.replace('P2 · ', ''), 'paper': 'Psych', 'core': True, 'yield': 35, 'children': v}) for k, v in sorted(p2_units.items())]
-    psych_branch = reg({
-        'id': 'BRANCH:PSYCH',
-        'label': f'Psychology ({len(p_nodes)})',
+    psych_p1_branch = reg({
+        'id': 'PSYCH:P1',
+        'label': 'Psychology P1 (250m)',
         'paper': 'Psych',
         'core': True,
-        'yield': 500,
-        'quota': 'Core-160 (445.6/500 blind replay) + Extra-46 Q1/Q5 shield',
-        'children': [
-            reg({'id': 'PSYCH:P1', 'label': f'Paper 1 ({sum(len(c["children"]) for c in p1_children)})', 'paper': 'Psych', 'core': True, 'yield': 250, 'children': p1_children}),
-            reg({'id': 'PSYCH:P2', 'label': f'Paper 2 ({sum(len(c["children"]) for c in p2_children)})', 'paper': 'Psych', 'core': True, 'yield': 250, 'children': p2_children}),
-        ],
+        'yield': 250,
+        'quota': f"95 Core + Extra Q1/Q5 tags ({sum(len(c['children']) for c in p1_children)} topics)",
+        'children': p1_children,
+    })
+    psych_p2_branch = reg({
+        'id': 'PSYCH:P2',
+        'label': 'Psychology P2 (250m)',
+        'paper': 'Psych',
+        'core': True,
+        'yield': 250,
+        'quota': f"65 Core + Extra Q1/Q5 tags ({sum(len(c['children']) for c in p2_children)} topics)",
+        'children': p2_children,
     })
 
     # 2. GS 1-3 (gs123/index.html -> TOPICS, BI_HOOKS)
@@ -150,31 +156,21 @@ def main():
         })
         gs_papers[p].setdefault(dom, []).append(leaf)
 
-    gs_branch_children = []
+    gs_paper_branches = {}
     for p in ('GS1', 'GS2', 'GS3'):
         dom_nodes = [
             reg({'id': f"GS:{p}:{d}", 'label': f"{d} ({len(ls)})", 'paper': p, 'core': True, 'yield': 40, 'children': ls})
             for d, ls in sorted(gs_papers[p].items())
         ]
-        gs_branch_children.append(reg({
+        gs_paper_branches[p] = reg({
             'id': f"GS:{p}",
-            'label': f"{p} ({sum(len(d['children']) for d in dom_nodes)})",
+            'label': f"{p[:2]} {p[2:]} (250m)",
             'paper': p,
             'core': True,
             'yield': 250,
-            'quota': quota_note[p],
+            'quota': f"{sum(len(d['children']) for d in dom_nodes)} topics · {quota_note[p]}",
             'children': dom_nodes,
-        }))
-
-    gs_branch = reg({
-        'id': 'BRANCH:GS123',
-        'label': f'GS 1-3 ({len(gs_topics)})',
-        'paper': 'GS1',
-        'core': True,
-        'yield': 750,
-        'quota': '63 Core + 20 Bouncer-Only = 83 micro-topics · R1 Hard Domain Quotas',
-        'children': gs_branch_children,
-    })
+        })
 
     # 3. GS 4 Ethics (ethics/index.html -> DB, GS4_QUOTES)
     with open(os.path.join(REPO, 'ethics', 'index.html'), 'r', encoding='utf-8') as f:
@@ -229,11 +225,11 @@ def main():
 
     eth_branch = reg({
         'id': 'BRANCH:GS4',
-        'label': f"GS 4 Ethics ({len(eth_db.get('dossiers', []))})",
+        'label': 'GS 4 Ethics (250m)',
         'paper': 'GS4',
         'core': True,
         'yield': 250,
-        'quota': '90m Sec B first (6x15m) + 90m Sec A (13x6.8m)',
+        'quota': f"{len(eth_db.get('dossiers', []))} dossiers · 90m Sec B first (6x15m) + 90m Sec A (13x6.8m)",
         'children': [
             reg({'id': 'GS4:SECA_CORE', 'label': f'Sec A Core ({len(sec_a_core)})', 'paper': 'GS4', 'core': True, 'yield': 120, 'children': sec_a_core}),
             reg({'id': 'GS4:SECA_EXT', 'label': f'Sec A Extended ({len(sec_a_ext)})', 'paper': 'GS4', 'core': False, 'yield': 50, 'children': sec_a_ext}),
@@ -277,11 +273,11 @@ def main():
 
     essay_branch = reg({
         'id': 'BRANCH:ESSAY',
-        'label': f"Essay ({len(pb_data.get('playbooks', []))} Pillars)",
+        'label': 'Essay (250m)',
         'paper': 'Essay',
         'core': True,
         'yield': 250,
-        'quota': 'Causal K=6-8 orthogonal pillars (90m/90m hard split)',
+        'quota': f"{len(pb_data.get('playbooks', []))} pillars · Causal K=6-8 orthogonal pillars (90m/90m hard split)",
         'children': [
             reg({'id': 'ESSAY:CORE', 'label': f'Core 8 Pillars ({len(essay_core)})', 'paper': 'Essay', 'core': True, 'yield': 200, 'children': essay_core}),
             reg({'id': 'ESSAY:BUF', 'label': f'Safe Buffer Pillars ({len(essay_buf)})', 'paper': 'Essay', 'core': False, 'yield': 50, 'children': essay_buf}),
@@ -323,7 +319,16 @@ def main():
         'core': True,
         'yield': 1750,
         'quota': 'Target 908.6-924 / 1,750 Written Mains',
-        'children': [psych_branch, gs_branch, eth_branch, essay_branch, arch_branch],
+        'children': [
+            essay_branch,
+            gs_paper_branches['GS1'],
+            gs_paper_branches['GS2'],
+            gs_paper_branches['GS3'],
+            eth_branch,
+            psych_p1_branch,
+            psych_p2_branch,
+            arch_branch,
+        ],
     })
 
     # 6. Cross-paper Synapse Edges
