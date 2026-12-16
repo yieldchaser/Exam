@@ -1185,6 +1185,7 @@ function renderInspector() {
     renderInspector();
   }
 
+  window.openNode = openNode;
   function openNode(nid, viaJump) {
     if (!nodeMap[nid]) return;
     if (viaJump && state.selectedId && state.selectedId !== nid) {

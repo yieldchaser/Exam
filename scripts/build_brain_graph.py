@@ -51,6 +51,13 @@ def extract_js_literal(html_text, var_name):
     return json.loads(res.stdout)
 
 
+
+def clean_anchor(val, limit=180):
+    txt = str(val).strip()
+    if len(txt) <= limit:
+        return txt
+    return txt[:limit].rsplit(' ', 1)[0].rstrip(',;:- ') + '...'
+
 def main():
     nodes_by_id = {}
     edges = []
@@ -83,7 +90,7 @@ def main():
             'core': is_core,
             'yield': max(10, yield_val),
             'quota': f"{'Core-160' if is_core else 'Extra-46 (Q1/Q5 Breadth)'} · {n.get('pyq_count', 0)} PYQs",
-            'anchors': thinkers + (studies[:3] if isinstance(studies, list) else []),
+            'anchors': [clean_anchor(x) for x in (thinkers + (studies[:4] if isinstance(studies, list) else []))],
             'summary': n.get('gist') or n.get('summary') or '',
             'blueprint': '10m Q1/Q5 (7m): Definition + 1 Classic Study + 1 Indian Anchor + Boxed Schematic | 20m/50m: Competing Theories + Critique + Applied Bridge.',
             'dossierUrl': f"../?node={nid}",
@@ -134,7 +141,7 @@ def main():
             'core': is_core,
             'yield': int(round(float(t.get('marks') or 10))),
             'quota': f"{t['tier']} · {t.get('hours', 5)}h · {quota_note[p]}",
-            'anchors': [x for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data')] if x],
+            'anchors': [clean_anchor(x) for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data')] if x],
             'summary': t.get('notes', ''),
             'blueprint': t.get('topper_skeleton', 'Intro -> 3 Micro-headings -> Drawable Diagram -> Way Forward'),
             'dossierUrl': '../gs123/',
@@ -191,7 +198,7 @@ def main():
             'core': is_top15,
             'yield': int(d.get('marks_total') or 20),
             'quota': f"{'Sec B Case Archetype' if is_sec_b else ('Top-15 Core' if is_top15 else 'Sec A Breadth')} · {d.get('pyq_count', 0)} PYQs",
-            'anchors': landmarks + ([d['arc_strip']] if d.get('arc_strip') else []),
+            'anchors': [clean_anchor(x) for x in (landmarks + ([d['arc_strip']] if d.get('arc_strip') else []))],
             'summary': (d.get('intuition') or [''])[0][:280],
             'blueprint': 'Sec B (15m cap): Hook -> Stakeholders -> Dilemmas -> Options -> Action -> Systemic SOP | Sec A (6.8m): Definition + Thinker/Quote + Indian Governance Example.',
             'dossierUrl': f"../ethics/?topic={code}",
