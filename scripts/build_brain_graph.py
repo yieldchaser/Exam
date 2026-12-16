@@ -52,10 +52,15 @@ def extract_js_literal(html_text, var_name):
 
 
 
-def clean_anchor(val, limit=180):
+def clean_anchor(val, limit=320):
     txt = str(val).strip()
     if len(txt) <= limit:
         return txt
+    chunk = txt[:limit]
+    best = max(chunk.rfind('.'), chunk.rfind('?'), chunk.rfind('!'))
+    if best >= int(limit * 0.4):
+        return chunk[:best + 1].strip()
+    return chunk.rsplit(' ', 1)[0].rstrip(',;:- ') + '…'
     return txt[:limit].rsplit(' ', 1)[0].rstrip(',;:- ') + '...'
 
 def main():
@@ -150,7 +155,7 @@ def main():
             'anchors': [clean_anchor(x) for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data')] if x],
             'summary': t.get('notes', ''),
             'blueprint': t.get('topper_skeleton', 'Intro -> 3 Micro-headings -> Drawable Diagram -> Way Forward'),
-            'dossierUrl': '../gs123/',
+            'dossierUrl': f"../gs123/?topic={t['id']}",
             'arenaPrompt': f"[{p} · {dom}] {t['name']}",
             'arenaDur': 420 if float(t.get('marks') or 10) <= 10 else 660,
         })
@@ -195,7 +200,7 @@ def main():
             'yield': int(d.get('marks_total') or 20),
             'quota': f"{'Sec B Case Archetype' if is_sec_b else ('Top-15 Core' if is_top15 else 'Sec A Breadth')} · {d.get('pyq_count', 0)} PYQs",
             'anchors': [clean_anchor(x) for x in (landmarks + ([d['arc_strip']] if d.get('arc_strip') else []))],
-            'summary': (d.get('intuition') or [''])[0][:280],
+            'summary': clean_anchor((d.get('intuition') or [''])[0], 320),
             'blueprint': 'Sec B (15m cap): Hook -> Stakeholders -> Dilemmas -> Options -> Action -> Systemic SOP | Sec A (6.8m): Definition + Thinker/Quote + Indian Governance Example.',
             'dossierUrl': f"../ethics/?topic={code}",
             'arenaPrompt': f"[GS4 {code}] {d['title']}",

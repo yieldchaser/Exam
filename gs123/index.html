@@ -322,6 +322,7 @@ function gsModalSvg(paper) {
   </svg>`;
 }
 
+window.openTopic = openTopic;
 function openTopic(id) {
   const t = TOPICS.find(x => x.id === id);
   if (!t) return;
@@ -442,6 +443,13 @@ function qClearUpdate() {
 document.getElementById('q').addEventListener('input', () => { qClearUpdate(); render(); });
 qClearUpdate();
 render();
+(function() {
+  const tp = new URLSearchParams(window.location.search).get('topic');
+  if (tp && typeof TOPICS !== 'undefined') {
+    const match = TOPICS.find(t => t.id && t.id.toLowerCase() === tp.toLowerCase());
+    if (match) openTopic(match.id);
+  }
+})();
 </script>
 </body>
 </html>

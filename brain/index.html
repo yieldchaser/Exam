@@ -64,7 +64,7 @@
   }
   @media(max-width:960px) { .main-grid { grid-template-columns: 1fr; } }
   .canvas-box {
-    position: relative; height: 640px; border: 1px solid var(--border); border-radius: 10px;
+    position: relative; height: calc(100vh - 205px); min-height: 460px; max-height: 660px; border: 1px solid var(--border); border-radius: 10px;
     background: #ffffff; overflow: hidden; user-select: none;
   }
   @media(max-width:640px) { .canvas-box { height: 460px; } }
@@ -78,7 +78,7 @@
   }
   .inspector {
     border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 14px;
-    max-height: 640px; overflow-y: auto;
+    height: calc(100vh - 205px); min-height: 460px; max-height: 660px; overflow-y: auto;
   }
   .crumb { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
   .ins-title { font-family: Georgia, serif; font-size: 18px; font-weight: 700; margin-bottom: 6px; }
@@ -304,7 +304,7 @@
     const w = box.width || 720, h = box.height || 640;
     let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
     pts.forEach(p => {
-      minX = Math.min(minX, p.x - 40);
+      minX = Math.min(minX, p.x - 115);
       maxX = Math.max(maxX, p.x + 210); // right padding for leaf labels
       minY = Math.min(minY, p.y - 35);
       maxY = Math.max(maxY, p.y + 35);
@@ -414,18 +414,84 @@
     renderInspector(id);
   }
 
+  function getDescendantLeaves(node) {
+    let out = [];
+    if (!node.children || !node.children.length) {
+      if (node.dossierUrl || node.storeKey) out.push(node);
+      return out;
+    }
+    node.children.forEach(c => { out = out.concat(getDescendantLeaves(c)); });
+    return out;
+  }
+
+  function atlasLinkFor(nd) {
+    const p = (nd.paper || '').toUpperCase();
+    if (p === 'GS1' || p === 'GS2' || p === 'GS3') return { url: '../gs123/', label: `Open ${p} Atlas &rarr;` };
+    if (p === 'GS4') return { url: '../ethics/', label: 'Open GS4 Ethics Atlas &rarr;' };
+    if (p === 'PSYCH') return { url: '../', label: 'Open Psychology Atlas &rarr;' };
+    if (p === 'ESSAY') return { url: '../playbook/', label: 'Open Essay Playbook &rarr;' };
+    if (p === 'ARCH') return { url: '../forensics/', label: 'Open Copy Lab &rarr;' };
+    return { url: '../vault/', label: 'Open Library Vault &rarr;' };
+  }
+
   function renderInspector(id) {
     const nd = BY_ID[id];
     if (!nd) return;
+    const treeNode = findNode(TREE, id);
+    const isBranch = !!(treeNode && treeNode.children && treeNode.children.length > 0);
+
     const crumbs = [];
     let cur = id;
     while (cur) { crumbs.unshift(BY_ID[cur] ? BY_ID[cur].label : cur); cur = parentMap[cur]; }
 
+    const insp = document.getElementById('cmdInspector');
+
+    if (isBranch) {
+      const desc = getDescendantLeaves(treeNode);
+      const total = desc.length || 1;
+      const mastered45 = desc.filter(x => getMastery(x) >= 4).length;
+      const weak01 = desc.filter(x => getMastery(x) <= 1).length;
+      const coreCnt = desc.filter(x => x.core !== false).length;
+      const pct = Math.round((mastered45 / total) * 100);
+      const atlas = atlasLinkFor(nd);
+
+      insp.innerHTML = `
+        <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
+        <div class="ins-title">${nd.label}</div>
+        ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+        <div class="sec-box">
+          <div class="sec-lbl">BRANCH MASTERY ROLLUP</div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;">
+            <span>Mastered (Lv 4&ndash;5): <strong>${mastered45} / ${desc.length}</strong></span>
+            <span style="color:var(--primary);font-weight:700;">${pct}%</span>
+          </div>
+          <div style="height:8px;border:1px solid var(--border);border-radius:999px;background:#fff;overflow:hidden;margin-bottom:8px;">
+            <div style="height:100%;width:${pct}%;background:#1f3a5f;"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;color:#3f3d38;">
+            <span>Weakest (Lv 0&ndash;1): <strong style="color:var(--accent);">${weak01}</strong></span>
+            <span>High-ROI Core: <strong>${coreCnt}</strong></span>
+          </div>
+        </div>
+        <div class="act-row">
+          <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
+        </div>
+      `;
+      insp.scrollTop = 0;
+      return;
+    }
+
     const lvl = getMastery(nd);
     const bridges = adj[id] || [];
     const anchorsHtml = (nd.anchors || []).length
-      ? nd.anchors.map(a => `<div style="margin-bottom:3px;">&bull; ${String(a).replace(/</g,'&lt;')}</div>`).join('')
-      : '<div>Core syllabus synthesis node.</div>';
+      ? nd.anchors.map(a => `<div style="margin-bottom:4px;">&bull; ${String(a).replace(/</g,'&lt;')}</div>`).join('')
+      : '<div>Topic framework ready.</div>';
+
+    const stickyActions = nd.dossierUrl ? `
+      <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
+        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
+        <a class="act-link" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="../arena/?tab=2&prompt=${encodeURIComponent(nd.arenaPrompt || nd.label)}&dur=${nd.arenaDur || 420}">Write Timed Sprint in Arena &rarr;</a>
+      </div>` : '';
 
     const masteryHtml = nd.storeKey ? `
       <div class="sec-box">
@@ -443,17 +509,11 @@
         }).join('')}
       </div>` : '';
 
-    const actionsHtml = nd.dossierUrl ? `
-      <div class="act-row">
-        <a class="act-link primary" href="../arena/?tab=2&prompt=${encodeURIComponent(nd.arenaPrompt || nd.label)}&dur=${nd.arenaDur || 420}">Write Timed Sprint in Arena &rarr;</a>
-        <a class="act-link" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
-      </div>` : '';
-
-    const insp = document.getElementById('cmdInspector');
     insp.innerHTML = `
       <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
       <div class="ins-title">${nd.label}</div>
       ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+      ${stickyActions}
       <div style="margin-bottom:10px;">
         <button class="btn" id="btnBlind">${blindRecall ? 'Reveal Anchors' : 'Hide Answers to Test Recall'}</button>
       </div>
@@ -465,7 +525,6 @@
       ${nd.blueprint ? `<div class="sec-box"><div class="sec-lbl">ANSWER-WRITING BLUEPRINT</div><div>${nd.blueprint}</div></div>` : ''}
       ${masteryHtml}
       ${bridgesHtml}
-      ${actionsHtml}
     `;
     insp.scrollTop = 0;
 
