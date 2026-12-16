@@ -325,8 +325,9 @@
     const w = box.width || 720, h = box.height || 640;
     let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
     pts.forEach(p => {
+      const isLeaf = !p.node.children || !p.node.children.length;
       minX = Math.min(minX, p.x - 115);
-      maxX = Math.max(maxX, p.x + 210); // right padding for leaf labels
+      maxX = Math.max(maxX, p.x + (isLeaf ? Math.min(380, p.node.label.length * 6.5 + 30) : 185));
       minY = Math.min(minY, p.y - 35);
       maxY = Math.max(maxY, p.y + 35);
     });
@@ -374,7 +375,8 @@
       const isSel = nd.id === selectedId;
       const dash = nd.core === false ? 'stroke-dasharray="3 2"' : '';
       const hasHiddenKids = nd.children && nd.children.length && !expanded.has(nd.id);
-      const shortLbl = nd.label.length > 32 ? nd.label.slice(0, 30) + '...' : nd.label;
+      const isLeaf = !nd.children || !nd.children.length;
+      const shortLbl = isLeaf ? nd.label : (nd.label.length > 32 ? nd.label.slice(0, 30) + '...' : nd.label);
       const safeLbl = shortLbl.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
       // Root label placed centered ABOVE circle so Bezier connectors never strike through it
