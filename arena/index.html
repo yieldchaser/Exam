@@ -227,7 +227,7 @@
   <div class="top-header">
     <div class="brand">
       <h1>UPSC CSE 2028 — 100x Execution OS</h1>
-      <p>Earned FSRS Mastery · Handwritten Photo Examiner · Voice Cold Recall · IMPOSSIBLE.md Ledger</p>
+      <p>Earned Spaced Recall · Handwritten Photo Examiner · Voice Cold Recall · Failure Ledger</p>
     </div>
     <div class="hdr-actions">
       <button type="button" class="btn btn-sm" id="btnApiSettings">Vision API Key</button>
@@ -240,38 +240,38 @@
   <!-- Osmani's 3 Guardrail Metrics + Verified Mastery -->
   <div class="kpi-grid">
     <div class="kpi-card" id="kpiRevertCard">
-      <div class="kpi-label">Revert / Repeat-Fail Rate</div>
+      <div class="kpi-label">Repeat-Fail Rate</div>
       <div class="kpi-val" id="kpiRevert">0%</div>
       <div class="kpi-sub">Target &le; 20% (7-day window)</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Avg Skeleton Latency</div>
+      <div class="kpi-label">Avg Outline Time</div>
       <div class="kpi-val" id="kpiLatency">0.0s</div>
       <div class="kpi-sub">Cold PYQ &rarr; 3-part plan (&le;30s)</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Earned FSRS Mastery</div>
+      <div class="kpi-label">Earned Spaced Recall</div>
       <div class="kpi-val" id="kpiMastered">0 / 272</div>
       <div class="kpi-sub">Zero self-rating; test-earned only</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Active IMPOSSIBLE.md</div>
+      <div class="kpi-label">Active Failure Ledger</div>
       <div class="kpi-val" id="kpiFailures">0</div>
       <div class="kpi-sub">Open failure ledger items</div>
     </div>
   </div>
 
   <div class="guardrail-banner" id="revertBanner">
-    STOP SCALING NEW SYLLABUS — Your Revert Rate exceeds 20%. Clear your IMPOSSIBLE.md Failure Ledger before adding new units.
+    STOP SCALING NEW SYLLABUS — Your Repeat-Fail Rate exceeds 20%. Clear your Failure Ledger before adding new units.
   </div>
 
   <!-- Main 5 Execution Tabs -->
   <div class="tab-bar" id="mainTabs">
-    <button type="button" class="tab-btn active" data-tab="queue">1. Daily FSRS Queue</button>
+    <button type="button" class="tab-btn active" data-tab="queue">1. Daily Recall Queue</button>
     <button type="button" class="tab-btn" data-tab="photo">2. Handwritten Photo Grader</button>
     <button type="button" class="tab-btn" data-tab="voice">3. Voice Cold Recall (60s)</button>
     <button type="button" class="tab-btn" data-tab="div30">4. Divide-by-30 Unit Test</button>
-    <button type="button" class="tab-btn" data-tab="impossible">5. IMPOSSIBLE.md Ledger</button>
+    <button type="button" class="tab-btn" data-tab="impossible">5. Failure Ledger</button>
   </div>
 
   <!-- TAB 1: DAILY FSRS QUEUE -->
@@ -299,8 +299,8 @@
 
         <select class="select" id="qStatusFilter">
           <option value="DUE">Due Now / Unverified</option>
-          <option value="FAILED">In IMPOSSIBLE.md</option>
-          <option value="MASTERED">Verified (FSRS &ge; 7d)</option>
+          <option value="FAILED">In Failure Ledger</option>
+          <option value="MASTERED">Verified (Recall &ge; 7d)</option>
           <option value="ALL">All Items</option>
         </select>
         <input type="text" class="input" id="qSearch" placeholder="Search topic, thinker, PYQ...">
@@ -388,7 +388,7 @@
               <option value="MISSING_INDIA_CASE">Cause: Missing Indian Case</option>
               <option value="TIME_OVERRUN">Cause: Time Overrun</option>
             </select>
-            <button type="button" class="btn btn-primary" id="btnCommitPhotoAudit">Commit Grade &amp; Update FSRS</button>
+            <button type="button" class="btn btn-primary" id="btnCommitPhotoAudit">Commit Grade &amp; Update Recall</button>
           </div>
         </div>
       </div>
@@ -457,17 +457,17 @@
     <div class="card">
       <div class="card-hdr">
         <div>
-          <div class="card-title">IMPOSSIBLE.md — Live Failure Ledger &amp; Revert Tracker</div>
+          <div class="card-title">Failure Ledger — Live Gap &amp; Repeat-Fail Tracker</div>
           <div class="muted">Every missed thinker, Prelims trap, or failed directive lives here until you pass cold verification twice without reverting.</div>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary btn-sm" id="btnDownloadImpossible">Download IMPOSSIBLE.md</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnDownloadImpossible">Download Failure Ledger</button>
           <button type="button" class="btn btn-sm" id="btnPruneStale">Show 14-Day Untested Kill List</button>
         </div>
       </div>
       <div id="impossibleList"></div>
       <div style="margin-top:12px;">
-        <div class="card-title" style="font-size:12px;margin-bottom:6px;">Live IMPOSSIBLE.md Preview</div>
+        <div class="card-title" style="font-size:12px;margin-bottom:6px;">Live Failure Ledger Preview</div>
         <pre class="mono-pre" id="impossibleMdPreview"></pre>
       </div>
     </div>
@@ -727,9 +727,9 @@ function renderQueue() {
     const f = STATE.fsrs[it.id];
     const isFail = openFailIds.has(it.id);
     const badge = isFail
-      ? `<span class="pill pill-red">IMPOSSIBLE.md</span>`
+      ? `<span class="pill pill-red">Failure Ledger</span>`
       : f
-        ? `<span class="pill ${f.s >= 7 ? 'pill-green' : ''}">FSRS ${Math.round(f.s)}d · Last ${f.lastScore}%</span>`
+        ? `<span class="pill ${f.s >= 7 ? 'pill-green' : ''}">Recall ${Math.round(f.s)}d · Last ${f.lastScore}%</span>`
         : `<span class="pill">Unverified</span>`;
     const atlasBtn = IS_NETLIFY && (it.deepLink.startsWith('../') || it.deepLink.startsWith('/'))
       ? `<a class="btn btn-sm" href="${it.deepLink}" style="text-decoration:none;">Read Dossier</a>`
@@ -982,7 +982,7 @@ document.getElementById('btnRunVisionGrade').addEventListener('click', async () 
     box.innerHTML = `<div class="card" style="background:var(--surface-2);">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
         <strong>Examiner Score: ${parsed.score} / ${parsed.max_marks || currentPhotoItem.marks} (${pct}%)</strong>
-        <span class="pill ${pct >= 55 ? 'pill-green' : 'pill-red'}">Next FSRS: ${fsrsRes.intervalDays}d</span>
+        <span class="pill ${pct >= 55 ? 'pill-green' : 'pill-red'}">Next Recall: ${fsrsRes.intervalDays}d</span>
       </div>
       <div class="muted" style="margin-bottom:6px;">Directive Hit: <strong>${parsed.directive_hit ? 'YES' : 'NO'}</strong> · Indian Context: <strong>${parsed.indian_context_hit ? 'YES' : 'NO'}</strong></div>
       <p style="font-size:12px;margin-bottom:6px;">${esc(parsed.brutal_critique)}</p>
@@ -1007,10 +1007,10 @@ document.getElementById('btnCommitPhotoAudit').addEventListener('click', () => {
   const res = updateFSRS(currentPhotoItem.id, pct);
   if (pct < 70) {
     logFailure(currentPhotoItem, cause, missed);
-    showToast(`Logged ${pct}% -> Added ${missed.length} gaps to IMPOSSIBLE.md (FSRS: ${res.intervalDays}d)`);
+    showToast(`Logged ${pct}% -> Added ${missed.length} gaps to Failure Ledger (Recall: ${res.intervalDays}d)`);
   } else {
     resolveFailure(currentPhotoItem.id);
-    showToast(`Verified ${pct}% -> FSRS scheduled in ${res.intervalDays} days`);
+    showToast(`Verified ${pct}% -> Next Recall in ${res.intervalDays} days`);
   }
   renderQueue();
   renderImpossible();
@@ -1127,7 +1127,7 @@ document.getElementById('btnVerifyVoice').addEventListener('click', () => {
   document.getElementById('voiceVerifyOut').innerHTML = `<div class="card" style="background:var(--surface-2);">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
       <strong>Deterministic Recall Score: ${hits.length} / ${kws.length} Anchors (${pct}%)</strong>
-      <span class="pill ${pct >= 65 ? 'pill-green' : 'pill-red'}">FSRS Next: ${res.intervalDays}d</span>
+      <span class="pill ${pct >= 65 ? 'pill-green' : 'pill-red'}">Next Recall: ${res.intervalDays}d</span>
     </div>
     <div class="kw-wrap">
       ${hits.map(h => `<span class="kw-hit">&#10003; ${esc(h)}</span>`).join('')}
@@ -1199,7 +1199,7 @@ document.getElementById('btnLaunchDiv30').addEventListener('click', () => {
     </div>`;
     renderQueue();
     renderImpossible();
-    showToast(`Diagnostic complete: ${broken.length} gaps queued in FSRS & IMPOSSIBLE.md`);
+    showToast(`Diagnostic complete: ${broken.length} gaps queued in Recall & Failure Ledger`);
   });
 });
 
