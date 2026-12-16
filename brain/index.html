@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Exam: Brain Map</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231f3a5f'/%3E%3Cstop offset='100%25' stop-color='%23141414'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23d97706' stroke-width='2.2' opacity='0.95'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23fdfcf9' stroke-width='1.5' opacity='0.35'/%3E%3Cg stroke='%23fdfcf9' stroke-width='2.4' stroke-linecap='round'%3E%3Cline x1='32' y1='13' x2='32' y2='22'/%3E%3Cline x1='32' y1='42' x2='32' y2='51'/%3E%3Cline x1='13' y1='32' x2='22' y2='32'/%3E%3Cline x1='42' y1='32' x2='51' y2='32'/%3E%3Cline x1='18.5' y1='18.5' x2='24.8' y2='24.8'/%3E%3Cline x1='39.2' y1='39.2' x2='45.5' y2='45.5'/%3E%3Cline x1='45.5' y1='18.5' x2='39.2' y2='24.8'/%3E%3Cline x1='24.8' y1='39.2' x2='18.5' y2='45.5'/%3E%3C/g%3E%3Cpolygon points='32,22 38,32 32,42 26,32' fill='%23fdfcf9'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23d97706'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fdfcf9; --ink: #141414; --primary: #1f3a5f; --accent: #9a3412;
+    --border: #d6d1c7; --surface: #f7f4ee;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg); color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13.5px; line-height: 1.45; overflow-x: clip;
+  }
+  @media(max-width:640px){.suite-bar{overflow-x:auto!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.suite-bar::-webkit-scrollbar{display:none;}.suite-bar a{flex:0 0 auto!important;padding:7px 10px!important;}}
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 12px 14px 36px; }
+  .head-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 16px; margin-bottom: 10px; display: flex; justify-content: space-between;
+    align-items: center; flex-wrap: wrap; gap: 10px;
+  }
+  .head-card h1 { font-family: Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.2; }
+  .head-sub { font-size: 12px; color: #57534e; margin-top: 2px; }
+  .global-pill {
+    padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px;
+    background: #fff; font-size: 12px; font-weight: 700; color: var(--primary);
+  }
+  .ctrl-bar {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px 12px; margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .search-wrap { position: relative; flex: 1; min-width: 220px; }
+  .search-in {
+    width: 100%; padding: 8px 12px; border: 1px solid var(--border); border-radius: 7px;
+    font-size: 13px; background: var(--bg); color: var(--ink);
+  }
+  .search-dd {
+    display: none; position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 90;
+    background: #fff; border: 1px solid var(--border); border-radius: 8px; max-height: 280px; overflow-y: auto;
+  }
+  .dd-item {
+    padding: 8px 10px; border-bottom: 1px solid var(--border); cursor: pointer; font-size: 12.5px;
+    display: flex; justify-content: space-between; gap: 8px;
+  }
+  .dd-item:last-child { border-bottom: none; }
+  .dd-item:hover { background: var(--surface); }
+  .pill {
+    padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px;
+    background: var(--surface); color: var(--ink); font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .pill.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .btn {
+    padding: 6px 10px; border: 1px solid var(--border); border-radius: 7px;
+    background: #fff; color: var(--ink); font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .btn:hover { background: var(--surface); }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .main-grid {
+    display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 12px; align-items: start;
+  }
+  @media(max-width:960px) { .main-grid { grid-template-columns: 1fr; } }
+  .canvas-box {
+    position: relative; height: 640px; border: 1px solid var(--border); border-radius: 10px;
+    background: #ffffff; overflow: hidden; user-select: none;
+  }
+  @media(max-width:640px) { .canvas-box { height: 460px; } }
+  .canvas-tools {
+    position: absolute; top: 10px; right: 10px; z-index: 10; display: flex; gap: 4px; flex-wrap: wrap;
+  }
+  .legend-strip {
+    position: absolute; bottom: 10px; left: 10px; z-index: 10; background: rgba(253,252,249,0.95);
+    border: 1px solid var(--border); border-radius: 7px; padding: 5px 9px; font-size: 10.5px;
+    display: flex; gap: 8px; flex-wrap: wrap; color: #57534e;
+  }
+  .inspector {
+    border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 14px;
+    max-height: 640px; overflow-y: auto;
+  }
+  .crumb { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+  .ins-title { font-family: Georgia, serif; font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+  .quota-tag {
+    display: inline-block; padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--surface); font-size: 11px; font-weight: 600; color: var(--primary); margin-bottom: 10px;
+  }
+  .sec-box {
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px; background: var(--bg);
+    margin-bottom: 10px; font-size: 12.5px;
+  }
+  .sec-lbl { font-size: 10.5px; font-weight: 800; text-transform: uppercase; color: var(--primary); margin-bottom: 4px; }
+  .m-row { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+  .m-btn {
+    padding: 5px 10px; border: 1px solid var(--border); border-radius: 6px; background: #fff;
+    font-weight: 700; font-size: 12px; cursor: pointer;
+  }
+  .m-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .bridge-item {
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: #fff;
+    margin-bottom: 5px; cursor: pointer; font-size: 12px;
+  }
+  .bridge-item:hover { border-color: var(--accent); background: var(--surface); }
+  .act-row { display: flex; flex-direction: column; gap: 7px; margin-top: 10px; }
+  .act-link {
+    display: block; text-align: center; padding: 8px 12px; border: 1px solid var(--border);
+    border-radius: 7px; text-decoration: none; font-size: 12.5px; font-weight: 700; color: var(--ink); background: var(--surface);
+  }
+  .act-link.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  svg text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+</head>
+<body>
+<div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #d6d1c7;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
+  <a href="../arena/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Daily Practice</a>
+  <a href="../playbook/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Essay (12)</a>
+  <a href="../gs123/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 1-3 (83)</a>
+  <a href="../ethics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 4 Ethics (42)</a>
+  <a href="../" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Psychology (206)</a>
+  <a href="../vault/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Library</a>
+  <a href="../alpha/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Strategy</a>
+  <a href="../forensics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Copy Lab</a>
+  <a href="../brain/" style="flex:0 0 auto;text-align:center;text-decoration:none;font-size:11px;font-weight:700;line-height:1.2;padding:7px 9px;border:1px solid #141414;border-radius:6px;background:#141414;color:#ffffff;white-space:nowrap;">Brain</a>
+</div>
+
+<div class="wrap">
+  <div class="head-card">
+    <div>
+      <h1>UPSC CSE 2028 Hybrid Knowledge Brain</h1>
+      <div class="head-sub">Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs &middot; Click nodes to expand, inspect, or jump</div>
+    </div>
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+      <span class="global-pill" id="globalMastery">0% Mastery</span>
+      <button class="btn" id="btnExpandCore">Expand High-ROI</button>
+      <button class="btn" id="btnCollapseAll">Collapse All</button>
+    </div>
+  </div>
+
+  <div class="ctrl-bar">
+    <div class="search-wrap">
+      <input id="bSearch" class="search-in" type="search" placeholder="Press / to search topics, thinkers, Articles, SC cases (e.g., Kesavananda, Bandura)..." />
+      <div class="search-dd" id="bDropdown"></div>
+    </div>
+    <button class="pill active" data-f="ALL" id="pillAll">All</button>
+    <button class="pill" data-f="CORE">High-ROI Core Only</button>
+    <button class="pill" data-f="WEAK">Weakest (Lv 0-1)</button>
+    <button class="pill" data-f="BRIDGES">Cross-Paper Bridges</button>
+  </div>
+
+  <div class="main-grid">
+    <div class="canvas-box" id="canvasBox">
+      <div class="canvas-tools">
+        <button class="btn" id="zIn">+</button>
+        <button class="btn" id="zOut">-</button>
+        <button class="btn" id="zReset">Reset View</button>
+      </div>
+      <svg id="brainSvg" width="100%" height="100%" style="cursor:grab;"></svg>
+      <div class="legend-strip">
+        <span><strong style="color:#e5e0d8;">&#9679;</strong> Lv 0</span>
+        <span><strong style="color:#d97706;">&#9679;</strong> Lv 1-2</span>
+        <span><strong style="color:#1f3a5f;">&#9679;</strong> Lv 3-4</span>
+        <span><strong style="color:#15803d;">&#9679;</strong> Lv 5</span>
+        <span>&mdash; Core &middot; -- Extra &middot; <span style="color:#9a3412;">-- Synapse Arc</span></span>
+      </div>
+    </div>
+
+    <aside class="inspector" id="cmdInspector">
+      <div style="color:#57534e;font-size:13px;">Select any node in the tree or search above to inspect anchors, blueprints, cross-paper bridges, and update mastery.</div>
+    </aside>
+  </div>
+</div>
+
+<script src="graph-data.js"></script>
+<script>
+(function() {
+  const D = window.BRAIN_DATA;
+  const TREE = D.tree;
+  const BY_ID = D.nodesById;
+  const EDGES = D.edges;
+
+  const parentMap = {};
+  function mapParents(node, pid) {
+    if (pid) parentMap[node.id] = pid;
+    (node.children || []).forEach(c => mapParents(c, node.id));
+  }
+  mapParents(TREE, null);
+
+  // Build adjacency map for bridges
+  const adj = {};
+  EDGES.forEach(e => {
+    (adj[e.source] = adj[e.source] || []).push({ id: e.target, label: e.label });
+    (adj[e.target] = adj[e.target] || []).push({ id: e.source, label: e.label });
+  });
+
+  // Live localStorage mastery read/write across canonical keys
+  function getMastery(nd) {
+    if (!nd || !nd.storeKey || !nd.storeId) return 0;
+    try {
+      const raw = JSON.parse(localStorage.getItem(nd.storeKey) || '{}');
+      if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
+        const entry = (raw.nodes && raw.nodes[nd.storeId]) || raw[nd.storeId];
+        return typeof entry === 'object' ? (entry.level || 0) : (Number(entry) || 0);
+      }
+      if (nd.storeKey === 'upsc_gs4_atlas_v3_state') {
+        return (raw.levels && Number(raw.levels[nd.storeId])) || 0;
+      }
+      return Number(raw[nd.storeId]) || 0;
+    } catch (e) { return 0; }
+  }
+
+  function setMastery(nd, lvl) {
+    if (!nd || !nd.storeKey || !nd.storeId) return;
+    try {
+      const raw = JSON.parse(localStorage.getItem(nd.storeKey) || '{}');
+      if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
+        raw.nodes = raw.nodes || {};
+        raw.nodes[nd.storeId] = Object.assign({}, raw.nodes[nd.storeId] || {}, { level: lvl, lastReviewed: Date.now() });
+      } else if (nd.storeKey === 'upsc_gs4_atlas_v3_state') {
+        raw.levels = raw.levels || {};
+        raw.levels[nd.storeId] = lvl;
+      } else {
+        raw[nd.storeId] = lvl;
+      }
+      localStorage.setItem(nd.storeKey, JSON.stringify(raw));
+    } catch (e) {}
+    updateGlobalMastery();
+    renderTree();
+    renderInspector(nd.id);
+  }
+
+  const leaves = Object.values(BY_ID).filter(n => n.storeKey && n.storeId);
+  function updateGlobalMastery() {
+    const mastered = leaves.filter(n => getMastery(n) >= 3).length;
+    const pct = leaves.length ? Math.round((mastered / leaves.length) * 100) : 0;
+    document.getElementById('globalMastery').textContent = `${pct}% Mastery (${mastered}/${leaves.length})`;
+    document.getElementById('pillAll').textContent = `All (${Object.keys(BY_ID).length - 1})`;
+  }
+
+  function masteryColor(lvl) {
+    if (lvl >= 5) return '#15803d';
+    if (lvl >= 3) return '#1f3a5f';
+    if (lvl >= 1) return '#d97706';
+    return '#e5e0d8';
+  }
+
+  // Expansion state: start folded to L0 -> L1
+  const expanded = new Set(['ROOT']);
+  let activeFilter = 'ALL';
+  let selectedId = 'ROOT';
+  let hoverId = null;
+  let blindRecall = false;
+
+  // Pan & zoom state
+  let tx = 40, ty = 310, scale = 0.88;
+  const svg = document.getElementById('brainSvg');
+  let posMap = {};
+
+  function nodeMatchesFilter(node) {
+    if (activeFilter === 'ALL') return true;
+    const check = (n) => {
+      if (activeFilter === 'CORE') return n.core !== false;
+      if (activeFilter === 'WEAK') return !n.storeKey || getMastery(n) <= 1;
+      if (activeFilter === 'BRIDGES') return (adj[n.id] && adj[n.id].length > 0);
+      return true;
+    };
+    if (!node.children || !node.children.length) return check(node);
+    return node.children.some(c => nodeMatchesFilter(c)) || check(node);
+  }
+
+  function layoutTree() {
+    posMap = {};
+    const visibleEdges = [];
+    let leafY = 0;
+    const X_STEP = 235;
+    const Y_STEP = 34;
+
+    function walk(node, depth) {
+      if (!nodeMatchesFilter(node)) return null;
+      const kids = expanded.has(node.id) ? (node.children || []).map(c => walk(c, depth + 1)).filter(Boolean) : [];
+      let y;
+      if (kids.length) {
+        y = (kids[0].y + kids[kids.length - 1].y) / 2;
+      } else {
+        y = leafY * Y_STEP;
+        leafY++;
+      }
+      const x = depth * X_STEP;
+      const item = { node, x, y, depth, kids };
+      posMap[node.id] = item;
+      kids.forEach(k => visibleEdges.push({ from: item, to: k }));
+      return item;
+    }
+
+    const rootItem = walk(TREE, 0);
+    if (rootItem) {
+      const dy = -rootItem.y;
+      Object.values(posMap).forEach(p => { p.y += dy; });
+    }
+    return visibleEdges;
+  }
+
+  function renderTree() {
+    const branchEdges = layoutTree();
+    const focusId = hoverId || selectedId;
+    const synEdges = (focusId && adj[focusId]) ? adj[focusId] : [];
+
+    let out = `<g id="vp" transform="translate(${tx},${ty}) scale(${scale})">`;
+    // Branch bezier connectors
+    branchEdges.forEach(e => {
+      const mx = (e.from.x + e.to.x) / 2;
+      out += `<path d="M${e.from.x},${e.from.y} C${mx},${e.from.y} ${mx},${e.to.y} ${e.to.x},${e.to.y}" fill="none" stroke="#d6d1c7" stroke-width="1.4"/>`;
+    });
+
+    // Obsidian local synapse arcs
+    if (focusId && posMap[focusId]) {
+      const src = posMap[focusId];
+      synEdges.forEach(se => {
+        const dst = posMap[se.id];
+        if (dst) {
+          const cx = (src.x + dst.x) / 2 - 40;
+          const cy = (src.y + dst.y) / 2 - 50;
+          out += `<path d="M${src.x},${src.y} Q${cx},${cy} ${dst.x},${dst.y}" fill="none" stroke="#9a3412" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.85"/>`;
+        }
+      });
+    }
+
+    // Nodes
+    Object.values(posMap).forEach(p => {
+      const nd = p.node;
+      const lvl = getMastery(nd);
+      const fill = nd.storeKey ? masteryColor(lvl) : '#1f3a5f';
+      const r = Math.min(11, Math.max(5.5, Math.sqrt((nd.yield || 20) / 5) + 4));
+      const isSel = nd.id === selectedId;
+      const dash = nd.core === false ? 'stroke-dasharray="3 2"' : '';
+      const hasHiddenKids = nd.children && nd.children.length && !expanded.has(nd.id);
+      const shortLbl = nd.label.length > 32 ? nd.label.slice(0, 30) + '...' : nd.label;
+
+      out += `<g class="b-node" data-id="${nd.id}" style="cursor:pointer;">
+        <circle cx="${p.x}" cy="${p.y}" r="${isSel ? r + 3 : r}" fill="${fill}" stroke="${isSel ? '#9a3412' : '#141414'}" stroke-width="${isSel ? 2.4 : 1.3}" ${dash}/>
+        ${hasHiddenKids ? `<circle cx="${p.x}" cy="${p.y}" r="2.2" fill="#fdfcf9"/>` : ''}
+        <text x="${p.x + r + 6}" y="${p.y + 4}" font-size="11.5" font-weight="${isSel || p.depth <= 1 ? 700 : 500}" fill="#141414">${shortLbl.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text>
+      </g>`;
+    });
+    out += `</g>`;
+    svg.innerHTML = out;
+
+    svg.querySelectorAll('.b-node').forEach(g => {
+      g.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        const id = g.dataset.id;
+        const nd = findNode(TREE, id);
+        if (nd && nd.children && nd.children.length) {
+          if (expanded.has(id)) expanded.delete(id); else expanded.add(id);
+        }
+        selectedId = id;
+        renderTree();
+        renderInspector(id);
+      });
+      g.addEventListener('mouseenter', () => { hoverId = g.dataset.id; renderSynOnly(); });
+    });
+  }
+
+  function renderSynOnly() {
+    // Re-render lightweight tree to show hover arcs
+    renderTree();
+  }
+
+  function findNode(root, id) {
+    if (root.id === id) return root;
+    for (const c of (root.children || [])) {
+      const f = findNode(c, id);
+      if (f) return f;
+    }
+    return null;
+  }
+
+  function expandTo(id) {
+    let cur = parentMap[id];
+    while (cur) { expanded.add(cur); cur = parentMap[cur]; }
+    selectedId = id;
+    renderTree();
+    const p = posMap[id];
+    if (p) {
+      const box = document.getElementById('canvasBox').getBoundingClientRect();
+      tx = box.width * 0.32 - p.x * scale;
+      ty = box.height * 0.5 - p.y * scale;
+      renderTree();
+    }
+    renderInspector(id);
+  }
+
+  function renderInspector(id) {
+    const nd = BY_ID[id];
+    if (!nd) return;
+    const crumbs = [];
+    let cur = id;
+    while (cur) { crumbs.unshift(BY_ID[cur] ? BY_ID[cur].label : cur); cur = parentMap[cur]; }
+
+    const lvl = getMastery(nd);
+    const bridges = adj[id] || [];
+    const anchorsHtml = (nd.anchors || []).length
+      ? nd.anchors.map(a => `<div style="margin-bottom:3px;">&bull; ${String(a).replace(/</g,'&lt;')}</div>`).join('')
+      : '<div>Core syllabus synthesis node.</div>';
+
+    const masteryHtml = nd.storeKey ? `
+      <div class="sec-box">
+        <div class="sec-lbl">LIVE MASTERY (${nd.storeKey})</div>
+        <div class="m-row">${[0,1,2,3,4,5].map(n => `<button class="m-btn ${lvl===n?'active':''}" data-lvl="${n}">${n}</button>`).join('')}</div>
+      </div>` : '';
+
+    const bridgesHtml = bridges.length ? `
+      <div class="sec-box">
+        <div class="sec-lbl">CROSS-PAPER BRIDGES (${bridges.length})</div>
+        ${bridges.map(b => {
+          const tnd = BY_ID[b.id];
+          const hiddenTag = posMap[b.id] ? '' : ' <span style="color:#9a3412;font-size:10px;">(expand)</span>';
+          return `<div class="bridge-item" data-target="${b.id}"><span><strong>${tnd ? tnd.paper : ''}:</strong> ${tnd ? tnd.label : b.id}${hiddenTag}</span><span style="color:#57534e;font-size:10.5px;">${b.label}</span></div>`;
+        }).join('')}
+      </div>` : '';
+
+    const actionsHtml = nd.dossierUrl ? `
+      <div class="act-row">
+        <a class="act-link primary" href="../arena/?tab=2&prompt=${encodeURIComponent(nd.arenaPrompt || nd.label)}&dur=${nd.arenaDur || 420}">Write Timed Sprint in Arena &rarr;</a>
+        <a class="act-link" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
+      </div>` : '';
+
+    document.getElementById('cmdInspector').innerHTML = `
+      <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
+      <div class="ins-title">${nd.label}</div>
+      ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+      <div style="margin-bottom:10px;">
+        <button class="btn" id="btnBlind">${blindRecall ? 'Reveal Anchors' : 'Hide Answers to Test Recall'}</button>
+      </div>
+      <div class="sec-box" style="${blindRecall ? 'filter:blur(5px);user-select:none;' : ''}">
+        <div class="sec-lbl">KEY PROOF ANCHORS</div>
+        ${anchorsHtml}
+        ${nd.summary ? `<div style="margin-top:6px;color:#3f3d38;">${String(nd.summary).replace(/</g,'&lt;')}</div>` : ''}
+      </div>
+      ${nd.blueprint ? `<div class="sec-box"><div class="sec-lbl">ANSWER-WRITING BLUEPRINT</div><div>${nd.blueprint}</div></div>` : ''}
+      ${masteryHtml}
+      ${bridgesHtml}
+      ${actionsHtml}
+    `;
+
+    const bBtn = document.getElementById('btnBlind');
+    if (bBtn) bBtn.onclick = () => { blindRecall = !blindRecall; renderInspector(id); };
+    document.querySelectorAll('.m-btn').forEach(b => {
+      b.onclick = () => setMastery(nd, Number(b.dataset.lvl));
+    });
+    document.querySelectorAll('.bridge-item').forEach(el => {
+      el.onclick = () => expandTo(el.dataset.target);
+    });
+  }
+
+  // Pan & Zoom
+  let dragging = false, lx = 0, ly = 0;
+  svg.addEventListener('mousedown', e => { dragging = true; lx = e.clientX; ly = e.clientY; svg.style.cursor = 'grabbing'; });
+  window.addEventListener('mouseup', () => { dragging = false; svg.style.cursor = 'grab'; });
+  window.addEventListener('mousemove', e => {
+    if (!dragging) return;
+    tx += e.clientX - lx; ty += e.clientY - ly; lx = e.clientX; ly = e.clientY;
+    const vp = document.getElementById('vp');
+    if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
+  });
+  svg.addEventListener('wheel', e => {
+    e.preventDefault();
+    const factor = e.deltaY < 0 ? 1.12 : 0.89;
+    scale = Math.min(2.2, Math.max(0.35, scale * factor));
+    renderTree();
+  }, { passive: false });
+
+  document.getElementById('zIn').onclick = () => { scale = Math.min(2.2, scale * 1.18); renderTree(); };
+  document.getElementById('zOut').onclick = () => { scale = Math.max(0.35, scale * 0.85); renderTree(); };
+  document.getElementById('zReset').onclick = () => { tx = 40; ty = 310; scale = 0.88; renderTree(); };
+
+  document.getElementById('btnCollapseAll').onclick = () => { expanded.clear(); expanded.add('ROOT'); renderTree(); };
+  document.getElementById('btnExpandCore').onclick = () => {
+    expanded.clear(); expanded.add('ROOT');
+    (TREE.children || []).forEach(c => { expanded.add(c.id); (c.children || []).forEach(g => expanded.add(g.id)); });
+    renderTree();
+  };
+
+  document.querySelectorAll('.ctrl-bar .pill').forEach(p => {
+    p.onclick = () => {
+      document.querySelectorAll('.ctrl-bar .pill').forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+      activeFilter = p.dataset.f;
+      if (activeFilter !== 'ALL') {
+        (TREE.children || []).forEach(c => expanded.add(c.id));
+      }
+      renderTree();
+    };
+  });
+
+  // Search with / shortcut
+  const sIn = document.getElementById('bSearch');
+  const sDd = document.getElementById('bDropdown');
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && document.activeElement !== sIn) { e.preventDefault(); sIn.focus(); }
+  });
+  sIn.addEventListener('input', () => {
+    const q = sIn.value.trim().toLowerCase();
+    if (!q) { sDd.style.display = 'none'; return; }
+    const hits = Object.values(BY_ID).filter(n => {
+      const hay = (n.label + ' ' + (n.anchors || []).join(' ') + ' ' + (n.summary || '') + ' ' + (n.quota || '')).toLowerCase();
+      return hay.includes(q);
+    }).slice(0, 18);
+    sDd.innerHTML = hits.map(h => `<div class="dd-item" data-id="${h.id}"><span>${h.label}</span><span style="color:#9a3412;font-weight:700;">${h.paper}</span></div>`).join('') || '<div class="dd-item">No matches</div>';
+    sDd.style.display = 'block';
+    sDd.querySelectorAll('.dd-item[data-id]').forEach(el => {
+      el.onclick = () => { sDd.style.display = 'none'; expandTo(el.dataset.id); };
+    });
+  });
+
+  updateGlobalMastery();
+  renderTree();
+  renderInspector('ROOT');
+})();
+</script>
+</body>
+</html>

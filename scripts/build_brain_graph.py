@@ -1,0 +1,380 @@
+import json
+import os
+import re
+import subprocess
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def extract_js_literal(html_text, var_name):
+    """Extract a JS object/array literal assigned to `const <var_name> = ...;` using Node for exact parsing."""
+    m = re.search(rf'const\s+{re.escape(var_name)}\s*=\s*', html_text)
+    if not m:
+        raise ValueError(f"Variable {var_name} not found")
+    start = m.end()
+    # Find matching closing brace/bracket
+    open_ch = html_text[start]
+    close_ch = '}' if open_ch == '{' else ']'
+    depth = 0
+    in_str = None
+    esc = False
+    end = start
+    for i in range(start, len(html_text)):
+        ch = html_text[i]
+        if esc:
+            esc = False
+            continue
+        if in_str:
+            if ch == '\\':
+                esc = True
+            elif ch == in_str:
+                in_str = None
+            continue
+        if ch in ('"', "'", '`'):
+            in_str = ch
+        elif ch == open_ch:
+            depth += 1
+        elif ch == close_ch:
+            depth -= 1
+            if depth == 0:
+                end = i + 1
+                break
+    raw = html_text[start:end]
+    res = subprocess.run(
+        ['node', '-e', 'const fs=require("fs");const s=fs.readFileSync(0,"utf8");console.log(JSON.stringify(eval("("+s+")")));'],
+        input=raw,
+        capture_output=True,
+        text=True,
+        encoding='utf-8',
+        check=True,
+    )
+    return json.loads(res.stdout)
+
+
+def main():
+    nodes_by_id = {}
+    edges = []
+
+    def reg(node):
+        nodes_by_id[node['id']] = {k: v for k, v in node.items() if k != 'children'}
+        return node
+
+    # 1. Psychology (index.html -> ATLAS)
+    with open(os.path.join(REPO, 'index.html'), 'r', encoding='utf-8') as f:
+        psych_html = f.read()
+    atlas = extract_js_literal(psych_html, 'ATLAS')
+    p_nodes = atlas.get('nodes', [])
+
+    p1_units, p2_units = {}, {}
+    for n in p_nodes:
+        nid = n['id']
+        is_core = bool(n.get('core', True))
+        paper = n.get('paper', 'P1')
+        u_key = f"{paper} · {n.get('unit', 'U00')} {n.get('unit_name', '')}".strip()
+        yield_val = int(n.get('marks') or (n.get('pyq_count') or 1) * 10)
+        thinkers = n.get('thinkers') or []
+        studies = n.get('studies') or n.get('anchors') or []
+        leaf = reg({
+            'id': nid,
+            'label': n.get('title', nid),
+            'paper': 'Psych',
+            'storeKey': 'upsc_psych_atlas_v6_state',
+            'storeId': nid,
+            'core': is_core,
+            'yield': max(10, yield_val),
+            'quota': f"{'Core-160' if is_core else 'Extra-46 (Q1/Q5 Breadth)'} · {n.get('pyq_count', 0)} PYQs",
+            'anchors': thinkers + (studies[:3] if isinstance(studies, list) else []),
+            'summary': n.get('gist') or n.get('summary') or '',
+            'blueprint': '10m Q1/Q5 (7m): Definition + 1 Classic Study + 1 Indian Anchor + Boxed Schematic | 20m/50m: Competing Theories + Critique + Applied Bridge.',
+            'dossierUrl': f"../?node={nid}",
+            'arenaPrompt': f"[{paper} {n.get('unit', '')}] {n.get('title', '')}",
+            'arenaDur': 420 if not is_core else 900,
+        })
+        target_map = p1_units if paper == 'P1' else p2_units
+        target_map.setdefault(u_key, []).append(leaf)
+
+    p1_children = [reg({'id': f"PSYCH:P1:{k}", 'label': k.replace('P1 · ', ''), 'paper': 'Psych', 'core': True, 'yield': 35, 'children': v}) for k, v in sorted(p1_units.items())]
+    p2_children = [reg({'id': f"PSYCH:P2:{k}", 'label': k.replace('P2 · ', ''), 'paper': 'Psych', 'core': True, 'yield': 35, 'children': v}) for k, v in sorted(p2_units.items())]
+    psych_branch = reg({
+        'id': 'BRANCH:PSYCH',
+        'label': f'Psychology ({len(p_nodes)})',
+        'paper': 'Psych',
+        'core': True,
+        'yield': 500,
+        'quota': 'Core-160 (445.6/500 blind replay) + Extra-46 Q1/Q5 shield',
+        'children': [
+            reg({'id': 'PSYCH:P1', 'label': f'Paper 1 ({sum(len(c["children"]) for c in p1_children)})', 'paper': 'Psych', 'core': True, 'yield': 250, 'children': p1_children}),
+            reg({'id': 'PSYCH:P2', 'label': f'Paper 2 ({sum(len(c["children"]) for c in p2_children)})', 'paper': 'Psych', 'core': True, 'yield': 250, 'children': p2_children}),
+        ],
+    })
+
+    # 2. GS 1-3 (gs123/index.html -> TOPICS, BI_HOOKS)
+    with open(os.path.join(REPO, 'gs123', 'index.html'), 'r', encoding='utf-8') as f:
+        gs_html = f.read()
+    gs_topics = extract_js_literal(gs_html, 'TOPICS')
+    bi_hooks = extract_js_literal(gs_html, 'BI_HOOKS')
+
+    quota_note = {
+        'GS1': 'R1 Post-2017 Quotas: History 75m · Society 10.3m/topic',
+        'GS2': 'R1 Post-2017 Quotas: IR 50m (12.5m/topic) · Gov 10.1m/topic',
+        'GS3': 'R1 Post-2017 Quotas: Economy 50m · Security 50m (10.0m/topic) · Agri 50-60m',
+    }
+    gs_papers = {'GS1': {}, 'GS2': {}, 'GS3': {}}
+    for t in gs_topics:
+        p = t['paper']
+        dom = t.get('domain', 'General')
+        is_core = t.get('tier') != 'Bouncer-20'
+        nid = f"GS123:{t['id']}"
+        leaf = reg({
+            'id': nid,
+            'label': t['name'],
+            'paper': p,
+            'storeKey': 'upsc_gs123_atlas_v17_state',
+            'storeId': t['id'],
+            'core': is_core,
+            'yield': int(round(float(t.get('marks') or 10))),
+            'quota': f"{t['tier']} · {t.get('hours', 5)}h · {quota_note[p]}",
+            'anchors': [x for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data')] if x],
+            'summary': t.get('notes', ''),
+            'blueprint': t.get('topper_skeleton', 'Intro -> 3 Micro-headings -> Drawable Diagram -> Way Forward'),
+            'dossierUrl': '../gs123/',
+            'arenaPrompt': f"[{p} · {dom}] {t['name']}",
+            'arenaDur': 420 if float(t.get('marks') or 10) <= 10 else 660,
+        })
+        gs_papers[p].setdefault(dom, []).append(leaf)
+
+    gs_branch_children = []
+    for p in ('GS1', 'GS2', 'GS3'):
+        dom_nodes = [
+            reg({'id': f"GS:{p}:{d}", 'label': f"{d} ({len(ls)})", 'paper': p, 'core': True, 'yield': 40, 'children': ls})
+            for d, ls in sorted(gs_papers[p].items())
+        ]
+        gs_branch_children.append(reg({
+            'id': f"GS:{p}",
+            'label': f"{p} ({sum(len(d['children']) for d in dom_nodes)})",
+            'paper': p,
+            'core': True,
+            'yield': 250,
+            'quota': quota_note[p],
+            'children': dom_nodes,
+        }))
+
+    gs_branch = reg({
+        'id': 'BRANCH:GS123',
+        'label': f'GS 1-3 ({len(gs_topics)})',
+        'paper': 'GS1',
+        'core': True,
+        'yield': 750,
+        'quota': '63 Core + 20 Bouncer-Only = 83 micro-topics · R1 Hard Domain Quotas',
+        'children': gs_branch_children,
+    })
+
+    # 3. GS 4 Ethics (ethics/index.html -> DB, GS4_QUOTES)
+    with open(os.path.join(REPO, 'ethics', 'index.html'), 'r', encoding='utf-8') as f:
+        eth_html = f.read()
+    eth_db = extract_js_literal(eth_html, 'DB')
+    eth_quotes = extract_js_literal(eth_html, 'GS4_QUOTES')
+
+    sec_a_core, sec_a_ext, sec_b = [], [], []
+    for d in eth_db.get('dossiers', []):
+        code = d['code']
+        is_sec_b = d.get('section') == 'B'
+        is_top15 = bool(d.get('frontier')) or is_sec_b
+        nid = f"GS4:{code}"
+        landmarks = [lm[0] for lm in (d.get('landmarks') or [])[:4] if lm]
+        leaf = reg({
+            'id': nid,
+            'label': f"{code}: {d['title']}",
+            'paper': 'GS4',
+            'storeKey': 'upsc_gs4_atlas_v3_state',
+            'storeId': code,
+            'core': is_top15,
+            'yield': int(d.get('marks_total') or 20),
+            'quota': f"{'Sec B Case Archetype' if is_sec_b else ('Top-15 Core' if is_top15 else 'Sec A Breadth')} · {d.get('pyq_count', 0)} PYQs",
+            'anchors': landmarks + ([d['arc_strip']] if d.get('arc_strip') else []),
+            'summary': (d.get('intuition') or [''])[0][:280],
+            'blueprint': 'Sec B (15m cap): Hook -> Stakeholders -> Dilemmas -> Options -> Action -> Systemic SOP | Sec A (6.8m): Definition + Thinker/Quote + Indian Governance Example.',
+            'dossierUrl': f"../ethics/?topic={code}",
+            'arenaPrompt': f"[GS4 {code}] {d['title']}",
+            'arenaDur': 900 if is_sec_b else 420,
+        })
+        if is_sec_b:
+            sec_b.append(leaf)
+        elif is_top15:
+            sec_a_core.append(leaf)
+        else:
+            sec_a_ext.append(leaf)
+
+    quote_leaf = reg({
+        'id': 'GS4:QUOTE_BANK',
+        'label': f'Permanent Quote Bank ({len(eth_quotes)} Quotes)',
+        'paper': 'GS4',
+        'core': True,
+        'yield': 40,
+        'quota': '20-40m/yr guaranteed Quote Questions',
+        'anchors': [f"{q['t']}: {q['q']}" for q in eth_quotes[:6]],
+        'summary': 'Curated quotes from Gandhi, Kant, Aristotle, Buddha, Ambedkar, Kautilya, Rawls, Vivekananda mapped to administrative dilemmas.',
+        'blueprint': 'Unpack Quote Core -> Contrast Opposite View -> 2 Indian Administrative Examples -> Constitutional/Nolan Synthesis.',
+        'dossierUrl': '../ethics/',
+        'arenaPrompt': '[GS4 Quote] Means are to ends what the seed is to the tree.',
+        'arenaDur': 420,
+    })
+
+    eth_branch = reg({
+        'id': 'BRANCH:GS4',
+        'label': f"GS 4 Ethics ({len(eth_db.get('dossiers', []))})",
+        'paper': 'GS4',
+        'core': True,
+        'yield': 250,
+        'quota': '90m Sec B first (6x15m) + 90m Sec A (13x6.8m)',
+        'children': [
+            reg({'id': 'GS4:SECA_CORE', 'label': f'Sec A Core ({len(sec_a_core)})', 'paper': 'GS4', 'core': True, 'yield': 120, 'children': sec_a_core}),
+            reg({'id': 'GS4:SECA_EXT', 'label': f'Sec A Extended ({len(sec_a_ext)})', 'paper': 'GS4', 'core': False, 'yield': 50, 'children': sec_a_ext}),
+            reg({'id': 'GS4:SECB', 'label': f'Sec B Case Archetypes ({len(sec_b)})', 'paper': 'GS4', 'core': True, 'yield': 120, 'children': sec_b}),
+            quote_leaf,
+        ],
+    })
+
+    # 4. Essay (playbook/index.html -> DATA, PILLAR_CROSS)
+    with open(os.path.join(REPO, 'playbook', 'index.html'), 'r', encoding='utf-8') as f:
+        pb_html = f.read()
+    pb_data = extract_js_literal(pb_html, 'DATA')
+    pillar_cross = extract_js_literal(pb_html, 'PILLAR_CROSS')
+
+    essay_core, essay_buf = [], []
+    for p in pb_data.get('playbooks', []):
+        rank = p.get('rank', 1)
+        pid = p['id']
+        is_core = rank <= 8
+        nid = f"ESSAY:{pid}"
+        leaf = reg({
+            'id': nid,
+            'label': f"P{rank:02d}: {p['title']}",
+            'paper': 'Essay',
+            'storeKey': 'upsc_essay_playbook_v1_mastery',
+            'storeId': pid,
+            'core': is_core,
+            'yield': 125 if is_core else 60,
+            'quota': f"{'Core-8 Orthogonal Pillar' if is_core else 'Buffer Pillar'} · {p.get('pyq_count', 0)} PYQs",
+            'anchors': (p.get('quotes') or [])[:3] + (p.get('anchors') or [])[:3],
+            'summary': p.get('thesis', ''),
+            'blueprint': '90m/90m Medallion Split: 12m Skeleton -> Hook Anecdote -> 65% Thesis / 35% Antithesis Dialectic Arc -> Circular Conclusion.',
+            'dossierUrl': f"../playbook/?pillar={pid}",
+            'arenaPrompt': f"[Essay P{rank:02d}] {p['title']}",
+            'arenaDur': 5400,
+        })
+        if is_core:
+            essay_core.append(leaf)
+        else:
+            essay_buf.append(leaf)
+
+    essay_branch = reg({
+        'id': 'BRANCH:ESSAY',
+        'label': f"Essay ({len(pb_data.get('playbooks', []))} Pillars)",
+        'paper': 'Essay',
+        'core': True,
+        'yield': 250,
+        'quota': 'Causal K=6-8 orthogonal pillars (90m/90m hard split)',
+        'children': [
+            reg({'id': 'ESSAY:CORE', 'label': f'Core 8 Pillars ({len(essay_core)})', 'paper': 'Essay', 'core': True, 'yield': 200, 'children': essay_core}),
+            reg({'id': 'ESSAY:BUF', 'label': f'Safe Buffer Pillars ({len(essay_buf)})', 'paper': 'Essay', 'core': False, 'yield': 50, 'children': essay_buf}),
+        ],
+    })
+
+    # 5. Built-in L1 Branch: Topper Answer Architecture (5 blueprints)
+    arch_specs = [
+        ('ARCH:GS10', 'GS 10-Marker (7m / 2p)', 'GS1', 10, 'Intro (15w: Article/Data) -> 3 Micro-headings -> 1 Pen Diagram -> Way Forward (20w).', '../forensics/'),
+        ('ARCH:GS15', 'GS 15-Marker (11m / 3p)', 'GS2', 15, 'Intro (25w) -> 2-Part Core Matrix (3-4 pts each) -> 2x2/Triangle Diagram -> Institutional Way Forward.', '../forensics/'),
+        ('ARCH:GS4CASE', 'GS4 Case Study (15m / 6-Step)', 'GS4', 20, 'Hook -> Stakeholders -> Core Dilemmas -> Options (Merits/Demerits) -> Action (Short+Med) -> Systemic SOP (Nolan/2nd ARC).', '../ethics/'),
+        ('ARCH:ESSAY90', 'Essay (90m / Circular Arc)', 'Essay', 125, '3m Pick + 12m Skeleton -> Vivid Anecdote -> 65/35 PESTEL + Psych/Philosophical Dialectic -> Circular Return.', '../playbook/'),
+        ('ARCH:PSYCH', 'Psychology 10m Q1/Q5 vs 20m Optional', 'Psych', 20, '10m (7m): Definition + 1 Classic Study + 1 Indian Anchor + Boxed Schematic | 20m/50m (15m): Competing Theories + Critique + Applied Bridge.', '../'),
+    ]
+    arch_children = [
+        reg({
+            'id': aid, 'label': lbl, 'paper': pap, 'core': True, 'yield': yld,
+            'quota': 'Exam-Hall Execution Blueprint',
+            'anchors': ['45-second F-pattern visual scan', '25+ WPM legible gel-pen pace', '20/20 completion rule'],
+            'summary': bp, 'blueprint': bp, 'dossierUrl': url,
+            'arenaPrompt': f"[Blueprint] {lbl}", 'arenaDur': 420 if yld == 10 else (660 if yld == 15 else (900 if yld == 20 else 5400)),
+        })
+        for aid, lbl, pap, yld, bp, url in arch_specs
+    ]
+    arch_branch = reg({
+        'id': 'BRANCH:ARCH',
+        'label': 'Topper Answer Architecture (5)',
+        'paper': 'Arch',
+        'core': True,
+        'yield': 100,
+        'quota': '5 Mandatory Pen-and-Paper Blueprints',
+        'children': arch_children,
+    })
+
+    tree = reg({
+        'id': 'ROOT',
+        'label': 'UPSC CSE 2028 Mains Brain',
+        'paper': 'Root',
+        'core': True,
+        'yield': 1750,
+        'quota': 'Target 908.6-924 / 1,750 Written Mains',
+        'children': [psych_branch, gs_branch, eth_branch, essay_branch, arch_branch],
+    })
+
+    # 6. Cross-paper Synapse Edges
+    seen_edges = set()
+
+    def add_edge(src, dst, label):
+        if src in nodes_by_id and dst in nodes_by_id and src != dst:
+            key = tuple(sorted([src, dst])) + (label,)
+            if key not in seen_edges:
+                seen_edges.add(key)
+                edges.append({'source': src, 'target': dst, 'label': label})
+
+    # From PILLAR_CROSS in playbook
+    rank_to_pid = {p['rank']: f"ESSAY:{p['id']}" for p in pb_data.get('playbooks', [])}
+    for r_str, links in pillar_cross.items():
+        e_id = rank_to_pid.get(int(r_str))
+        if not e_id:
+            continue
+        for code, _ in links.get('gs4', []):
+            add_edge(e_id, f"GS4:{code}", 'Essay <-> GS4 Bridge')
+        for pid, _ in links.get('psych', []):
+            add_edge(e_id, pid, 'Essay <-> Psych Bridge')
+
+    # Concept/keyword bridges across Psych <-> GS4 <-> Essay <-> GS1-3
+    concept_groups = [
+        ('Attitude & Persuasion', ['attitude', 'persuasion', 'nudge', 'prejudice']),
+        ('Emotional Intelligence', ['emotional intelligence', 'empathy', 'compassion']),
+        ('Cognitive Bias & Decision', ['bias', 'heuristic', 'decision', 'problem solving', 'bounded']),
+        ('Social Influence & Conformity', ['social influence', 'conformity', 'obedience', 'milgram', 'asch']),
+        ('Inequality, Caste & Gender', ['gender', 'women', 'caste', 'poverty', 'disadvantaged', 'inclusion']),
+        ('Technology, AI & Attention', ['digital', 'media', 'ai', 'cyber', 'attention', 'internet']),
+        ('Leadership & Motivation', ['leadership', 'motivation', 'work', 'organization', 'aptitude']),
+        ('Constitutional Morality & Justice', ['constitutional morality', 'justice', 'secular', 'rights', 'probity']),
+    ]
+    all_leaves = [nid for nid, nd in nodes_by_id.items() if nd.get('dossierUrl')]
+    for cname, kws in concept_groups:
+        by_paper = {}
+        for nid in all_leaves:
+            nd = nodes_by_id[nid]
+            blob = (nd.get('label', '') + ' ' + nd.get('summary', '')).lower()
+            if any(kw in blob for kw in kws):
+                by_paper.setdefault(nd['paper'], []).append(nid)
+        papers = list(by_paper.keys())
+        for i in range(len(papers)):
+            for j in range(i + 1, len(papers)):
+                for s in by_paper[papers[i]][:2]:
+                    for d in by_paper[papers[j]][:2]:
+                        add_edge(s, d, cname)
+
+    out_dir = os.path.join(REPO, 'brain')
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, 'graph-data.js')
+    payload = {'tree': tree, 'nodesById': nodes_by_id, 'edges': edges}
+    with open(out_path, 'w', encoding='utf-8') as f:
+        f.write('window.BRAIN_DATA = ' + json.dumps(payload, ensure_ascii=False) + ';\n')
+
+    print(f"Generated {out_path}: {len(nodes_by_id)} nodes, {len(edges)} cross-paper edges.")
+
+
+if __name__ == '__main__':
+    main()
