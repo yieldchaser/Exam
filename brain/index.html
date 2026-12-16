@@ -251,7 +251,7 @@
 
   const leaves = Object.values(BY_ID).filter(n => n.storeKey && n.storeId);
   function updateGlobalMastery() {
-    const mastered = leaves.filter(n => getMastery(n) >= 3).length;
+    const mastered = leaves.filter(n => getMastery(n) >= 4).length;
     const pct = leaves.length ? Math.round((mastered / leaves.length) * 100) : 0;
     document.getElementById('globalMastery').textContent = `${pct}% Mastery (${mastered}/${leaves.length})`;
     document.getElementById('pillAll').textContent = `All (${Object.keys(BY_ID).length - 1})`;
@@ -332,9 +332,9 @@
       maxY = Math.max(maxY, p.y + 35);
     });
     const gw = Math.max(200, maxX - minX), gh = Math.max(120, maxY - minY);
-    scale = Math.min(1.15, Math.max(0.35, Math.min((w - 50) / gw, (h - 70) / gh)));
+    scale = Math.min(1.15, Math.max(0.62, Math.min((w - 50) / gw, (h - 70) / gh)));
     tx = (w - gw * scale) / 2 - minX * scale;
-    ty = (h - gh * scale) / 2 - minY * scale;
+    ty = (gh * scale > h - 70) ? (28 - minY * scale) : ((h - gh * scale) / 2 - minY * scale);
     const vp = document.getElementById('vp');
     if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
   }
@@ -530,21 +530,20 @@
 
     if (isBranch) {
       const desc = getDescendantLeaves(treeNode);
-      const total = desc.length || 1;
-      const mastered45 = desc.filter(x => getMastery(x) >= 4).length;
-      const weak01 = desc.filter(x => getMastery(x) <= 1).length;
-      const coreCnt = desc.filter(x => x.core !== false).length;
-      const pct = Math.round((mastered45 / total) * 100);
+      const trackable = desc.filter(x => x.storeKey && x.storeId);
       const atlas = atlasLinkFor(nd);
-
-      insp.innerHTML = `
-        <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
-        <div class="ins-title">${nd.label}</div>
-        ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+      let rollupHtml = '';
+      if (trackable.length > 0) {
+        const total = trackable.length;
+        const mastered45 = trackable.filter(x => getMastery(x) >= 4).length;
+        const weak01 = trackable.filter(x => getMastery(x) <= 1).length;
+        const coreCnt = trackable.filter(x => x.core !== false).length;
+        const pct = Math.round((mastered45 / total) * 100);
+        rollupHtml = `
         <div class="sec-box">
           <div class="sec-lbl">BRANCH MASTERY ROLLUP</div>
           <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;">
-            <span>Mastered (Lv 4&ndash;5): <strong>${mastered45} / ${desc.length}</strong></span>
+            <span>Mastered (Lv 4&ndash;5): <strong>${mastered45} / ${total}</strong></span>
             <span style="color:var(--primary);font-weight:700;">${pct}%</span>
           </div>
           <div style="height:8px;border:1px solid var(--border);border-radius:999px;background:#fff;overflow:hidden;margin-bottom:8px;">
@@ -554,7 +553,20 @@
             <span>Weakest (Lv 0&ndash;1): <strong style="color:var(--accent);">${weak01}</strong></span>
             <span>High-ROI Core: <strong>${coreCnt}</strong></span>
           </div>
-        </div>
+        </div>`;
+      } else {
+        rollupHtml = `
+        <div class="sec-box">
+          <div class="sec-lbl">REFERENCE ARCHITECTURE</div>
+          <div style="font-size:12.5px;color:#3f3d38;">Reference Blueprints: <strong>${desc.length}</strong></div>
+        </div>`;
+      }
+
+      insp.innerHTML = `
+        <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
+        <div class="ins-title">${nd.label}</div>
+        ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+        ${rollupHtml}
         <div class="act-row">
           <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
         </div>

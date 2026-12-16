@@ -808,6 +808,12 @@ function loadPhotoItem(item) {
       <span>${esc(c)}</span>
     </label>
   `).join('');
+  const autoDur = (item.engine === 'ESSAY' || item.marks >= 100) ? '5400'
+    : (item.marks >= 20) ? '900'
+    : (item.marks >= 15) ? '660'
+    : '420';
+  const durSel = document.getElementById('photoDuration');
+  if (durSel) durSel.value = String(autoDur);
   resetClock();
 }
 
