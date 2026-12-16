@@ -152,9 +152,9 @@ def main():
             'core': is_core,
             'yield': int(round(float(t.get('marks') or 10))),
             'quota': f"{t['tier']} · {t.get('hours', 5)}h · {quota_note[p]}",
-            'anchors': [clean_anchor(x) for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data')] if x],
+            'anchors': [clean_anchor(x) for x in [t.get('articles'), t.get('sc_cases'), t.get('committees_data'), f"Trap: {t['examiner_trap']}" if t.get('examiner_trap') else None] if x],
             'summary': t.get('notes', ''),
-            'blueprint': t.get('topper_skeleton', 'Intro -> 3 Micro-headings -> Drawable Diagram -> Way Forward'),
+            'blueprint': t.get('topper_skeleton', "Intro -> 3 Micro-headings -> Drawable Diagram -> Balanced 'Thus...' Synthesis"),
             'dossierUrl': f"../gs123/?topic={t['id']}",
             'arenaPrompt': f"[{p} · {dom}] {t['name']}",
             'arenaDur': 420 if float(t.get('marks') or 10) <= 10 else 660,
@@ -201,7 +201,11 @@ def main():
             'quota': f"{'Sec B Case Archetype' if is_sec_b else ('Top-15 Core' if is_top15 else 'Sec A Breadth')} · {d.get('pyq_count', 0)} PYQs",
             'anchors': [clean_anchor(x) for x in (landmarks + ([d['arc_strip']] if d.get('arc_strip') else []))],
             'summary': clean_anchor((d.get('intuition') or [''])[0], 320),
-            'blueprint': 'Sec B (15m cap): Hook -> Stakeholders -> Dilemmas -> Options -> Action -> Systemic SOP | Sec A (6.8m): Definition + Thinker/Quote + Indian Governance Example.',
+            'blueprint': (
+                'Sec B (15m/4p): 2-Line Ethical Principle Hook -> Exact Prompt Sub-Parts (or Stakeholders/Dilemmas/Options) -> Phased Officer Action -> Systemic SOP'
+                if is_sec_b else
+                'Sec A (6.8m/2p): Crisp Definition/Statute -> Prompt-Matched Sub-heads -> 2 Fresh Indian IAS/Civic Examples -> Constitutional/Golden-Mean Close'
+            ),
             'dossierUrl': f"../ethics/?topic={code}",
             'arenaPrompt': f"[GS4 {code}] {d['title']}",
             'arenaDur': 900 if is_sec_b else 420,
