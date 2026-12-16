@@ -193,25 +193,40 @@
     (adj[e.target] = adj[e.target] || []).push({ id: e.source, label: e.label });
   });
 
+  const STORE_KEYS = [
+    'upsc_psych_atlas_v6_state',
+    'upsc_gs123_atlas_v17_state',
+    'upsc_gs4_atlas_v3_state',
+    'upsc_essay_playbook_v1_mastery'
+  ];
+  let storeCache = {};
+  function refreshStoreCache() {
+    storeCache = {};
+    STORE_KEYS.forEach(k => {
+      try { storeCache[k] = JSON.parse(localStorage.getItem(k) || '{}'); }
+      catch (e) { storeCache[k] = {}; }
+    });
+  }
+  refreshStoreCache();
+
   function getMastery(nd) {
     if (!nd || !nd.storeKey || !nd.storeId) return 0;
-    try {
-      const raw = JSON.parse(localStorage.getItem(nd.storeKey) || '{}');
-      if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
-        const entry = (raw.nodes && raw.nodes[nd.storeId]) || raw[nd.storeId];
-        return typeof entry === 'object' ? (entry.level || 0) : (Number(entry) || 0);
-      }
-      if (nd.storeKey === 'upsc_gs4_atlas_v3_state') {
-        return (raw.levels && Number(raw.levels[nd.storeId])) || 0;
-      }
-      return Number(raw[nd.storeId]) || 0;
-    } catch (e) { return 0; }
+    const raw = storeCache[nd.storeKey];
+    if (!raw) return 0;
+    if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
+      const entry = (raw.nodes && raw.nodes[nd.storeId]) || raw[nd.storeId];
+      return typeof entry === 'object' ? (entry.level || 0) : (Number(entry) || 0);
+    }
+    if (nd.storeKey === 'upsc_gs4_atlas_v3_state') {
+      return (raw.levels && Number(raw.levels[nd.storeId])) || 0;
+    }
+    return Number(raw[nd.storeId]) || 0;
   }
 
   function setMastery(nd, lvl) {
     if (!nd || !nd.storeKey || !nd.storeId) return;
     try {
-      const raw = JSON.parse(localStorage.getItem(nd.storeKey) || '{}');
+      const raw = storeCache[nd.storeKey] || (storeCache[nd.storeKey] = {});
       if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
         raw.nodes = raw.nodes || {};
         raw.nodes[nd.storeId] = Object.assign({}, raw.nodes[nd.storeId] || {}, { level: lvl, lastReviewed: Date.now() });
@@ -224,7 +239,13 @@
       localStorage.setItem(nd.storeKey, JSON.stringify(raw));
     } catch (e) {}
     updateGlobalMastery();
-    renderTree();
+    if (activeFilter === 'WEAK') {
+      renderTree();
+    } else {
+      const g = svg.querySelector(`.b-node[data-id="${CSS.escape(nd.id)}"]`);
+      const c = g && g.querySelector('circle');
+      if (c) c.setAttribute('fill', masteryColor(lvl));
+    }
     renderInspector(nd.id);
   }
 
@@ -362,7 +383,7 @@
         : `<text x="${p.x + r + 6}" y="${p.y + 4}" font-size="11.5" font-weight="${isSel || p.depth <= 1 ? 700 : 500}" fill="#141414">${safeLbl}</text>`;
 
       out += `<g class="b-node" data-id="${nd.id}" style="cursor:pointer;">
-        <circle cx="${p.x}" cy="${p.y}" r="${isSel ? r + 3 : r}" fill="${fill}" stroke="${isSel ? '#9a3412' : '#141414'}" stroke-width="${isSel ? 2.4 : 1.3}" ${dash}/>
+        <circle data-r="${r}" cx="${p.x}" cy="${p.y}" r="${isSel ? r + 3 : r}" fill="${fill}" stroke="${isSel ? '#9a3412' : '#141414'}" stroke-width="${isSel ? 2.4 : 1.3}" ${dash}/>
         ${hasHiddenKids ? `<circle cx="${p.x}" cy="${p.y}" r="2.2" fill="#fdfcf9"/>` : ''}
         ${textEl}
       </g>`;
@@ -370,25 +391,84 @@
     out += `</g>`;
     svg.innerHTML = out;
     renderSynLayer();
-
-    svg.querySelectorAll('.b-node').forEach(g => {
-      g.addEventListener('click', (ev) => {
-        if (dragDist >= 5) return;
-        ev.stopPropagation();
-        const id = g.dataset.id;
-        const nd = findNode(TREE, id);
-        if (nd && nd.children && nd.children.length) {
-          if (expanded.has(id)) expanded.delete(id); else expanded.add(id);
-        }
-        selectedId = id;
-        renderTree();
-        if (nd && nd.children && nd.children.length) fitView();
-        renderInspector(id);
-      });
-      g.addEventListener('mouseenter', () => { hoverId = g.dataset.id; renderSynLayer(); });
-      g.addEventListener('mouseleave', () => { hoverId = null; renderSynLayer(); });
-    });
   }
+
+  function updateNodeSelection(prevId, nextId) {
+    if (prevId && prevId !== nextId) {
+      const prevG = svg.querySelector(`.b-node[data-id="${CSS.escape(prevId)}"]`);
+      if (prevG) {
+        const pc = prevG.querySelector('circle[data-r]');
+        if (pc) {
+          pc.setAttribute('r', pc.getAttribute('data-r'));
+          pc.setAttribute('stroke', '#141414');
+          pc.setAttribute('stroke-width', '1.3');
+        }
+        const pt = prevG.querySelector('text');
+        const pInfo = posMap[prevId];
+        if (pt && pInfo && pInfo.depth > 0) {
+          pt.setAttribute('font-weight', pInfo.depth <= 1 ? '700' : '500');
+        }
+      }
+    }
+    if (nextId) {
+      const nextG = svg.querySelector(`.b-node[data-id="${CSS.escape(nextId)}"]`);
+      if (nextG) {
+        const nc = nextG.querySelector('circle[data-r]');
+        if (nc) {
+          const baseR = parseFloat(nc.getAttribute('data-r')) || 6;
+          nc.setAttribute('r', String(baseR + 3));
+          nc.setAttribute('stroke', '#9a3412');
+          nc.setAttribute('stroke-width', '2.4');
+        }
+        const nt = nextG.querySelector('text');
+        if (nt) nt.setAttribute('font-weight', '700');
+      }
+    }
+  }
+
+  svg.addEventListener('click', (ev) => {
+    if (dragDist >= 5) return;
+    const g = ev.target.closest('.b-node');
+    if (!g) return;
+    ev.stopPropagation();
+    const id = g.dataset.id;
+    const nd = findNode(TREE, id);
+    if (nd && nd.children && nd.children.length) {
+      if (expanded.has(id)) expanded.delete(id); else expanded.add(id);
+      selectedId = id;
+      renderTree();
+      fitView();
+      renderInspector(id);
+    } else {
+      const prevId = selectedId;
+      selectedId = id;
+      updateNodeSelection(prevId, id);
+      renderSynLayer();
+      renderInspector(id);
+    }
+  });
+
+  svg.addEventListener('mouseover', (ev) => {
+    const g = ev.target.closest('.b-node');
+    if (!g) return;
+    const rel = ev.relatedTarget && ev.relatedTarget.closest && ev.relatedTarget.closest('.b-node');
+    if (rel === g) return;
+    if (hoverId !== g.dataset.id) {
+      hoverId = g.dataset.id;
+      renderSynLayer();
+    }
+  });
+
+  svg.addEventListener('mouseout', (ev) => {
+    const g = ev.target.closest('.b-node');
+    if (!g) return;
+    const rel = ev.relatedTarget && ev.relatedTarget.closest && ev.relatedTarget.closest('.b-node');
+    if (rel === g) return;
+    if (hoverId !== null) {
+      hoverId = null;
+      renderSynLayer();
+    }
+  });
 
   function findNode(root, id) {
     if (root.id === id) return root;
@@ -539,7 +619,7 @@
   }
 
   // Pan & Center-Anchored Zoom with < 5px drag threshold
-  let dragging = false, sx = 0, sy = 0, lx = 0, ly = 0, dragDist = 0;
+  let dragging = false, sx = 0, sy = 0, lx = 0, ly = 0, dragDist = 0, panRaf = 0;
   svg.addEventListener('mousedown', e => {
     dragging = true; sx = lx = e.clientX; sy = ly = e.clientY; dragDist = 0;
     svg.style.cursor = 'grabbing';
@@ -549,8 +629,13 @@
     if (!dragging) return;
     dragDist = Math.hypot(e.clientX - sx, e.clientY - sy);
     tx += e.clientX - lx; ty += e.clientY - ly; lx = e.clientX; ly = e.clientY;
-    const vp = document.getElementById('vp');
-    if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
+    if (!panRaf) {
+      panRaf = requestAnimationFrame(() => {
+        panRaf = 0;
+        const vp = document.getElementById('vp');
+        if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
+      });
+    }
   });
 
   function zoomAt(factor, cx, cy) {
@@ -580,8 +665,10 @@
     expanded.clear(); expanded.add('ROOT'); renderTree(); fitView();
   };
   document.getElementById('btnExpandCore').onclick = () => {
+    activeFilter = 'CORE';
+    document.querySelectorAll('.ctrl-bar .pill').forEach(x => x.classList.toggle('active', x.dataset.f === 'CORE'));
     expanded.clear(); expanded.add('ROOT');
-    (TREE.children || []).forEach(c => { expanded.add(c.id); (c.children || []).forEach(g => expanded.add(g.id)); });
+    (TREE.children || []).forEach(c => expanded.add(c.id));
     renderTree(); fitView();
   };
 
