@@ -176,6 +176,10 @@
       <div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:6px;">DIRECTION-B CROSS-PAPER HOOKS</div>
       <div id="sm-hooks" style="font-size:12.5px;"></div>
     </div>
+    <div id="sm-textbooks-wrap" style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;background:#fff;margin-bottom:14px;display:none;">
+      <div style="font-size:11.5px;font-weight:700;color:var(--primary);margin-bottom:6px;">PRIMARY TEXTBOOK SOURCES</div>
+      <div id="sm-textbooks" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+    </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;">
       <a id="sm-pdf" href="#" target="_blank" rel="noopener" class="hbtn primary" style="text-decoration:none;">Open Paper Master Notes PDF &rarr;</a>
       <a href="../vault/#gs123-hub" class="hbtn" style="text-decoration:none;">30 Cross-Paper Anchors (Score in 3-6 Papers)</a>
@@ -326,6 +330,46 @@ function gsModalSvg(paper) {
   </svg>`;
 }
 
+const STANDARD_BOOKS = [{"name": "GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf", "path": "../vault/downloads/standard_books/GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf"}, {"name": "GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf", "path": "../vault/downloads/standard_books/GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf"}, {"name": "GS2_Polity_M_Laxmikanth_8th_Ed.pdf", "path": "../vault/downloads/standard_books/GS2_Polity_M_Laxmikanth_8th_Ed.pdf"}, {"name": "GS3_Econ_Vivek_Singh_7th_Ed.pdf", "path": "../vault/downloads/standard_books/GS3_Econ_Vivek_Singh_7th_Ed.pdf"}, {"name": "GS3_Env_Shankar_IAS_Environment.pdf", "path": "../vault/downloads/standard_books/GS3_Env_Shankar_IAS_Environment.pdf"}];
+function getPrimaryTextbooks(t) {
+  const base = '../vault/downloads/textbooks_ncert/';
+  const d = (t.domain || '').toLowerCase();
+  const p = t.paper || '';
+  const list = [];
+  if (p === 'GS1' && d.includes('geo')) {
+    list.push(['NCERT 11: Physical Geog', base + 'GS1_Geo_NCERT_11_Fundamentals_of_Physical_Geography.pdf']);
+    list.push(['NCERT 11: India Physical Env', base + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf']);
+    list.push(['NCERT 12: Human Geog', base + 'GS1_Geo_NCERT_12_Fundamentals_of_Human_Geography.pdf']);
+    list.push(['NCERT 12: India People & Econ', base + 'GS1_Geo_NCERT_12_India_People_and_Economy.pdf']);
+  } else if (p === 'GS1' && d.includes('hist')) {
+    list.push(['NCERT 11: Indian Art Pt 1', base + 'GS1_Art_NCERT_11_Introduction_to_Indian_Art_Part1.pdf']);
+    list.push(['NCERT 12: Themes History I', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part1.pdf']);
+    list.push(['NCERT 12: Themes History II', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part2.pdf']);
+    list.push(['NCERT 12: Themes History III', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part3.pdf']);
+  } else if (p === 'GS1' && d.includes('soc')) {
+    list.push(['NCERT 12: Indian Society', base + 'GS1_Soc_NCERT_12_Indian_Society.pdf']);
+    list.push(['NCERT 12: Social Change & Dev', base + 'GS1_Soc_NCERT_12_Social_Change_and_Development.pdf']);
+  } else if (p === 'GS2') {
+    list.push(['NCERT 11: Indian Constitution at Work', base + 'GS2_Polity_NCERT_11_Indian_Constitution_at_Work.pdf']);
+  } else if (p === 'GS3' && (d.includes('econ') || d.includes('agri'))) {
+    list.push(['NCERT 11: Indian Econ Dev', base + 'GS3_Econ_NCERT_11_Indian_Economic_Development.pdf']);
+    list.push(['NCERT 12: Macroeconomics', base + 'GS3_Econ_NCERT_12_Introductory_Macroeconomics.pdf']);
+  } else if (p === 'GS3' && d.includes('env')) {
+    list.push(['NCERT 12: Biology Ecology (Ch 13-16)', base + 'GS3_Env_NCERT_12_Biology_Ecology_Chapters.pdf']);
+  }
+  const kwMap = {
+    Geo: ['geo', 'atlas'], Hist: ['hist', 'spectrum', 'modern', 'art', 'singhania'],
+    Soc: ['soc'], GS2: ['polity', 'laxmikanth', 'gov', 'ir'],
+    Econ: ['econ', 'vivek', 'ramesh', 'agri'], Env: ['env', 'shankar', 'pmf']
+  };
+  const keys = p === 'GS2' ? kwMap.GS2 : (d.includes('geo') ? kwMap.Geo : d.includes('hist') ? kwMap.Hist : d.includes('soc') ? kwMap.Soc : (d.includes('econ') || d.includes('agri')) ? kwMap.Econ : d.includes('env') ? kwMap.Env : []);
+  (STANDARD_BOOKS || []).forEach(b => {
+    const bn = b.name.toLowerCase();
+    if (keys.some(k => bn.includes(k))) list.push([b.name.replace(/\.pdf$/i, ''), b.path]);
+  });
+  return list;
+}
+
 window.openTopic = openTopic;
 function openTopic(id) {
   const t = TOPICS.find(x => x.id === id);
@@ -346,6 +390,15 @@ function openTopic(id) {
   document.getElementById('sm-hooks').innerHTML = hooks.length
     ? hooks.map(h => `<div style="margin-bottom:5px;"><strong>${h.paper}:</strong> ${h.hook}</div>`).join('')
     : 'Cross-link with 30 Cross-Paper Anchors (Score in 3-6 Papers) in Master Vault.';
+  const tbs = getPrimaryTextbooks(t);
+  const tbWrap = document.getElementById('sm-textbooks-wrap');
+  const tbEl = document.getElementById('sm-textbooks');
+  if (tbs.length && tbWrap && tbEl) {
+    tbEl.innerHTML = tbs.map(([lbl, href]) => `<a href="${href}" target="_blank" rel="noopener" class="hbtn" style="text-decoration:none;font-size:11.5px;padding:5px 9px;">${lbl} &rarr;</a>`).join('');
+    tbWrap.style.display = 'block';
+  } else if (tbWrap) {
+    tbWrap.style.display = 'none';
+  }
   openModal('studyModal');
 }
 
