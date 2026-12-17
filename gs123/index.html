@@ -331,31 +331,46 @@ function gsModalSvg(paper) {
 }
 
 const STANDARD_BOOKS = [{"name": "GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf", "path": "../vault/downloads/standard_books/GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf"}, {"name": "GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf", "path": "../vault/downloads/standard_books/GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf"}, {"name": "GS2_Polity_M_Laxmikanth_8th_Ed.pdf", "path": "../vault/downloads/standard_books/GS2_Polity_M_Laxmikanth_8th_Ed.pdf"}, {"name": "GS3_Econ_Vivek_Singh_7th_Ed.pdf", "path": "../vault/downloads/standard_books/GS3_Econ_Vivek_Singh_7th_Ed.pdf"}, {"name": "GS3_Env_Shankar_IAS_Environment.pdf", "path": "../vault/downloads/standard_books/GS3_Env_Shankar_IAS_Environment.pdf"}];
+const STD_LABELS = {
+  'GS2_Polity_M_Laxmikanth_8th_Ed.pdf': 'M. Laxmikanth — Indian Polity (8th Ed)',
+  'GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf': 'Spectrum — Modern India (878p)',
+  'GS3_Econ_Vivek_Singh_7th_Ed.pdf': 'Vivek Singh — Indian Economy (7th Ed)',
+  'GS3_Env_Shankar_IAS_Environment.pdf': 'Shankar IAS — Environment',
+  'GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf': 'Oxford Student Atlas (35th Ed)'
+};
 function getPrimaryTextbooks(t) {
   const base = '../vault/downloads/textbooks_ncert/';
+  const sbase = '../vault/downloads/standard_books/';
   const d = (t.domain || '').toLowerCase();
   const p = t.paper || '';
   const list = [];
+  const seen = new Set();
+  const add = (lbl, href) => { if (!seen.has(href)) { seen.add(href); list.push([lbl, href]); } };
   if (p === 'GS1' && d.includes('geo')) {
-    list.push(['NCERT 11: Physical Geog', base + 'GS1_Geo_NCERT_11_Fundamentals_of_Physical_Geography.pdf']);
-    list.push(['NCERT 11: India Physical Env', base + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf']);
-    list.push(['NCERT 12: Human Geog', base + 'GS1_Geo_NCERT_12_Fundamentals_of_Human_Geography.pdf']);
-    list.push(['NCERT 12: India People & Econ', base + 'GS1_Geo_NCERT_12_India_People_and_Economy.pdf']);
+    add('NCERT 11: Physical Geog', base + 'GS1_Geo_NCERT_11_Fundamentals_of_Physical_Geography.pdf');
+    add('NCERT 11: India Physical Env', base + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf');
+    add('NCERT 12: Human Geog', base + 'GS1_Geo_NCERT_12_Fundamentals_of_Human_Geography.pdf');
+    add('NCERT 12: India People & Econ', base + 'GS1_Geo_NCERT_12_India_People_and_Economy.pdf');
   } else if (p === 'GS1' && d.includes('hist')) {
-    list.push(['NCERT 11: Indian Art Pt 1', base + 'GS1_Art_NCERT_11_Introduction_to_Indian_Art_Part1.pdf']);
-    list.push(['NCERT 12: Themes History I', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part1.pdf']);
-    list.push(['NCERT 12: Themes History II', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part2.pdf']);
-    list.push(['NCERT 12: Themes History III', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part3.pdf']);
+    add('NCERT 11: Indian Art Pt 1', base + 'GS1_Art_NCERT_11_Introduction_to_Indian_Art_Part1.pdf');
+    add('NCERT 12: Themes History I', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part1.pdf');
+    add('NCERT 12: Themes History II', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part2.pdf');
+    add('NCERT 12: Themes History III', base + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part3.pdf');
   } else if (p === 'GS1' && d.includes('soc')) {
-    list.push(['NCERT 12: Indian Society', base + 'GS1_Soc_NCERT_12_Indian_Society.pdf']);
-    list.push(['NCERT 12: Social Change & Dev', base + 'GS1_Soc_NCERT_12_Social_Change_and_Development.pdf']);
+    add('NCERT 12: Indian Society', base + 'GS1_Soc_NCERT_12_Indian_Society.pdf');
+    add('NCERT 12: Social Change & Dev', base + 'GS1_Soc_NCERT_12_Social_Change_and_Development.pdf');
+  } else if (p === 'GS2' && d === 'ir') {
+    add('Oxford Student Atlas (35th Ed)', sbase + 'GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf');
+    add('M. Laxmikanth — Indian Polity (8th Ed)', sbase + 'GS2_Polity_M_Laxmikanth_8th_Ed.pdf');
   } else if (p === 'GS2') {
-    list.push(['NCERT 11: Indian Constitution at Work', base + 'GS2_Polity_NCERT_11_Indian_Constitution_at_Work.pdf']);
+    add('NCERT 11: Indian Constitution at Work', base + 'GS2_Polity_NCERT_11_Indian_Constitution_at_Work.pdf');
   } else if (p === 'GS3' && (d.includes('econ') || d.includes('agri'))) {
-    list.push(['NCERT 11: Indian Econ Dev', base + 'GS3_Econ_NCERT_11_Indian_Economic_Development.pdf']);
-    list.push(['NCERT 12: Macroeconomics', base + 'GS3_Econ_NCERT_12_Introductory_Macroeconomics.pdf']);
+    add('NCERT 11: Indian Econ Dev', base + 'GS3_Econ_NCERT_11_Indian_Economic_Development.pdf');
+    add('NCERT 12: Macroeconomics', base + 'GS3_Econ_NCERT_12_Introductory_Macroeconomics.pdf');
   } else if (p === 'GS3' && d.includes('env')) {
-    list.push(['NCERT 12: Biology Ecology (Ch 13-16)', base + 'GS3_Env_NCERT_12_Biology_Ecology_Chapters.pdf']);
+    add('NCERT 12: Biology Ecology (Ch 10-13)', base + 'GS3_Env_NCERT_12_Biology_Ecology_Chapters.pdf');
+  } else if (p === 'GS3' && d.includes('disaster')) {
+    add('NCERT 11: India Physical Env', base + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf');
   }
   const kwMap = {
     Geo: ['geo', 'atlas'], Hist: ['hist', 'spectrum', 'modern', 'art', 'singhania'],
@@ -365,7 +380,9 @@ function getPrimaryTextbooks(t) {
   const keys = p === 'GS2' ? kwMap.GS2 : (d.includes('geo') ? kwMap.Geo : d.includes('hist') ? kwMap.Hist : d.includes('soc') ? kwMap.Soc : (d.includes('econ') || d.includes('agri')) ? kwMap.Econ : d.includes('env') ? kwMap.Env : []);
   (STANDARD_BOOKS || []).forEach(b => {
     const bn = b.name.toLowerCase();
-    if (keys.some(k => bn.includes(k))) list.push([b.name.replace(/\.pdf$/i, ''), b.path]);
+    if (keys.some(k => bn.includes(k))) {
+      add(STD_LABELS[b.name] || b.name.replace(/\.pdf$/i, '').replace(/_/g, ' '), b.path);
+    }
   });
   return list;
 }

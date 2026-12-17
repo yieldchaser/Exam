@@ -133,6 +133,7 @@
     </div>
     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
       <span class="global-pill" id="globalMastery">0% Mastery</span>
+      <a class="btn" href="../vault/?filter=prelims-pyqs" style="text-decoration:none;">Prelims PYQs (2016&ndash;2026) &rarr;</a>
       <button class="btn" id="btnExpandCore">Expand High-ROI</button>
       <button class="btn" id="btnCollapseAll">Collapse All</button>
     </div>
@@ -514,6 +515,51 @@
     return { url: '../vault/', label: 'Open Library Vault &rarr;' };
   }
 
+  function getBrainTextbooks(nd, crumbs) {
+    const nc = '../vault/downloads/textbooks_ncert/';
+    const sb = '../vault/downloads/standard_books/';
+    const p = (nd.paper || '').toUpperCase();
+    const ctx = (crumbs.join(' ') + ' ' + (nd.label || '')).toLowerCase();
+    const out = [];
+    if (p === 'GS1' && ctx.includes('geo')) {
+      out.push(['NCERT 11: Physical Geog', nc + 'GS1_Geo_NCERT_11_Fundamentals_of_Physical_Geography.pdf']);
+      out.push(['NCERT 11: India Physical Env', nc + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf']);
+      out.push(['NCERT 12: Human Geog', nc + 'GS1_Geo_NCERT_12_Fundamentals_of_Human_Geography.pdf']);
+      out.push(['NCERT 12: India People & Econ', nc + 'GS1_Geo_NCERT_12_India_People_and_Economy.pdf']);
+      out.push(['Oxford Student Atlas (35th Ed)', sb + 'GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf']);
+    } else if (p === 'GS1' && ctx.includes('hist')) {
+      out.push(['NCERT 11: Indian Art Pt 1', nc + 'GS1_Art_NCERT_11_Introduction_to_Indian_Art_Part1.pdf']);
+      out.push(['NCERT 12: Themes History I', nc + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part1.pdf']);
+      out.push(['NCERT 12: Themes History II', nc + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part2.pdf']);
+      out.push(['NCERT 12: Themes History III', nc + 'GS1_Hist_NCERT_12_Themes_in_Indian_History_Part3.pdf']);
+      out.push(['Spectrum — Modern India (878p)', sb + 'GS1_Hist_Spectrum_Modern_India_Rajiv_Ahir.pdf']);
+    } else if (p === 'GS1' && ctx.includes('soc')) {
+      out.push(['NCERT 12: Indian Society', nc + 'GS1_Soc_NCERT_12_Indian_Society.pdf']);
+      out.push(['NCERT 12: Social Change & Dev', nc + 'GS1_Soc_NCERT_12_Social_Change_and_Development.pdf']);
+    } else if (p === 'GS2' && (ctx.includes('ir') || ctx.includes('international') || ctx.includes('neighbourhood') || ctx.includes('bilateral') || ctx.includes('grouping') || ctx.includes('diaspora'))) {
+      out.push(['Oxford Student Atlas (35th Ed)', sb + 'GS1_Geo_Oxford_Student_Atlas_35th_Ed.pdf']);
+      out.push(['M. Laxmikanth — Indian Polity (8th Ed)', sb + 'GS2_Polity_M_Laxmikanth_8th_Ed.pdf']);
+    } else if (p === 'GS2') {
+      out.push(['NCERT 11: Indian Constitution at Work', nc + 'GS2_Polity_NCERT_11_Indian_Constitution_at_Work.pdf']);
+      out.push(['M. Laxmikanth — Indian Polity (8th Ed)', sb + 'GS2_Polity_M_Laxmikanth_8th_Ed.pdf']);
+    } else if (p === 'GS3' && (ctx.includes('econ') || ctx.includes('agri') || ctx.includes('land') || ctx.includes('pds') || ctx.includes('subsid') || ctx.includes('crop') || ctx.includes('irrig'))) {
+      out.push(['NCERT 11: Indian Econ Dev', nc + 'GS3_Econ_NCERT_11_Indian_Economic_Development.pdf']);
+      out.push(['NCERT 12: Macroeconomics', nc + 'GS3_Econ_NCERT_12_Introductory_Macroeconomics.pdf']);
+      out.push(['Vivek Singh — Indian Economy (7th Ed)', sb + 'GS3_Econ_Vivek_Singh_7th_Ed.pdf']);
+    } else if (p === 'GS3' && ctx.includes('env')) {
+      out.push(['NCERT 12: Biology Ecology (Ch 10-13)', nc + 'GS3_Env_NCERT_12_Biology_Ecology_Chapters.pdf']);
+      out.push(['Shankar IAS — Environment', sb + 'GS3_Env_Shankar_IAS_Environment.pdf']);
+    } else if (p === 'GS3' && ctx.includes('disaster')) {
+      out.push(['NCERT 11: India Physical Env (Hazards)', nc + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf']);
+    } else if (p === 'PSYCH') {
+      out.push(['OpenStax Psychology 2e', '../Psychology_Optional/Textbooks/OpenStax_Psychology_2e.pdf']);
+      out.push(['UMN Research Methods', '../Psychology_Optional/Textbooks/UMN_Research_Methods.pdf']);
+      out.push(['Vault: Psychology Shelf', '../vault/?filter=psychology']);
+    }
+    if (!out.length) return '';
+    return `<div class="sec-box"><div class="sec-lbl">PRIMARY TEXTBOOK SOURCES</div><div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">${out.map(([l, u]) => `<a class="btn" style="text-decoration:none;font-size:11px;padding:4px 8px;" href="${u}" ${u.endsWith('.pdf') ? 'target="_blank" rel="noopener"' : ''}>${l} &rarr;</a>`).join('')}</div></div>`;
+  }
+
   function renderInspector(id) {
     const nd = BY_ID[id];
     if (!nd) return;
@@ -525,6 +571,8 @@
     while (cur) { crumbs.unshift(BY_ID[cur] ? BY_ID[cur].label : cur); cur = parentMap[cur]; }
 
     const insp = document.getElementById('cmdInspector');
+
+    const tbHtml = getBrainTextbooks(nd, crumbs);
 
     if (isBranch) {
       const desc = getDescendantLeaves(treeNode);
@@ -565,6 +613,7 @@
         <div class="ins-title">${nd.label}</div>
         ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
         ${rollupHtml}
+        ${tbHtml}
         <div class="act-row">
           <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
         </div>
@@ -616,6 +665,7 @@
       </div>
       ${nd.blueprint ? `<div class="sec-box"><div class="sec-lbl">ANSWER-WRITING BLUEPRINT</div><div>${nd.blueprint}</div></div>` : ''}
       ${masteryHtml}
+      ${tbHtml}
       ${bridgesHtml}
     `;
     insp.scrollTop = 0;
