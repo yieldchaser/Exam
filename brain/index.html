@@ -290,7 +290,7 @@
     posMap = {};
     const visibleEdges = [];
     let leafY = 0;
-    const X_STEP = 235;
+    const DEPTH_X = [0, 220, 460, 810];
     const Y_STEP = 34;
 
     function walk(node, depth) {
@@ -303,7 +303,7 @@
         y = leafY * Y_STEP;
         leafY++;
       }
-      const x = depth * X_STEP;
+      const x = DEPTH_X[depth] ?? (depth * 270);
       const item = { node, x, y, depth, kids };
       posMap[node.id] = item;
       kids.forEach(k => visibleEdges.push({ from: item, to: k }));
@@ -325,15 +325,14 @@
     const w = box.width || 720, h = box.height || 640;
     let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
     pts.forEach(p => {
-      const isLeaf = !p.node.children || !p.node.children.length;
-      minX = Math.min(minX, p.x - 115);
-      maxX = Math.max(maxX, p.x + (isLeaf ? Math.min(380, p.node.label.length * 6.5 + 30) : 185));
+      minX = Math.min(minX, p.x - (p.node.id === 'ROOT' ? 145 : 30));
+      maxX = Math.max(maxX, p.x + Math.min(420, p.node.label.length * 7 + 36));
       minY = Math.min(minY, p.y - 35);
       maxY = Math.max(maxY, p.y + 35);
     });
     const gw = Math.max(200, maxX - minX), gh = Math.max(120, maxY - minY);
     scale = Math.min(1.15, Math.max(0.62, Math.min((w - 50) / gw, (h - 70) / gh)));
-    tx = (w - gw * scale) / 2 - minX * scale;
+    tx = (gw * scale > w - 50) ? (20 - minX * scale) : ((w - gw * scale) / 2 - minX * scale);
     ty = (gh * scale > h - 70) ? (28 - minY * scale) : ((h - gh * scale) / 2 - minY * scale);
     const vp = document.getElementById('vp');
     if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
@@ -375,8 +374,7 @@
       const isSel = nd.id === selectedId;
       const dash = nd.core === false ? 'stroke-dasharray="3 2"' : '';
       const hasHiddenKids = nd.children && nd.children.length && !expanded.has(nd.id);
-      const isLeaf = !nd.children || !nd.children.length;
-      const shortLbl = isLeaf ? nd.label : (nd.label.length > 32 ? nd.label.slice(0, 30) + '...' : nd.label);
+      const shortLbl = nd.label;
       const safeLbl = shortLbl.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
       // Root label placed centered ABOVE circle so Bezier connectors never strike through it
