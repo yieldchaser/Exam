@@ -552,6 +552,14 @@
     } else if (p === 'GS3' && ctx.includes('disaster')) {
       out.push(['NCERT 11: India Physical Env (Hazards)', nc + 'GS1_Geo_NCERT_11_India_Physical_Environment.pdf']);
     } else if (p === 'PSYCH') {
+      const isP1 = ctx.includes('p1') || ctx.includes('paper 1');
+      const isP2 = ctx.includes('p2') || ctx.includes('paper 2');
+      if (isP1 || !isP2) {
+        out.push(['Baron & Misra — Psychology (Paper 1)', '../Psychology_Optional/Textbooks/Baron_Misra_Psychology_Indian_Subcontinent_Ed.pdf']);
+      }
+      if (isP2 || !isP1) {
+        out.push(['Smarak Swain — Applied Psychology (Paper 2)', '../Psychology_Optional/Textbooks/Smarak_Swain_Applied_Psychology_3rd_Ed.pdf']);
+      }
       out.push(['OpenStax Psychology 2e', '../Psychology_Optional/Textbooks/OpenStax_Psychology_2e.pdf']);
       out.push(['UMN Research Methods', '../Psychology_Optional/Textbooks/UMN_Research_Methods.pdf']);
       out.push(['Vault: Psychology Shelf', '../vault/?filter=psychology']);

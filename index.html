@@ -1077,6 +1077,11 @@ function renderInspector() {
     if (n.drive.comp_url) {
       html += '<a class="pdf-link-btn secondary" href="' + esc(n.drive.comp_url) + '" target="_blank" rel="noopener"><span>Open Full 5-Spread Compendium PDF</span><span>↗</span></a>';
     }
+    if (n.paper === 'P1') {
+      html += '<a class="pdf-link-btn secondary" href="Psychology_Optional/Textbooks/Baron_Misra_Psychology_Indian_Subcontinent_Ed.pdf" target="_blank" rel="noopener"><span>Textbook: Baron &amp; Misra — Psychology (Paper 1)</span><span>↗</span></a>';
+    } else {
+      html += '<a class="pdf-link-btn secondary" href="Psychology_Optional/Textbooks/Smarak_Swain_Applied_Psychology_3rd_Ed.pdf" target="_blank" rel="noopener"><span>Textbook: Smarak Swain — Applied Psychology (Paper 2)</span><span>↗</span></a>';
+    }
     html += '</div></div>';
 
     // Strict 0-5 Mastery Scale
