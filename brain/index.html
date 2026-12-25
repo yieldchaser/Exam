@@ -119,6 +119,7 @@
   <a href="../gs123/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 1-3 (83)</a>
   <a href="../ethics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 4 Ethics (42)</a>
   <a href="../" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Psychology (206)</a>
+  <a href="../sebi/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">SEBI (84)</a>
   <a href="../vault/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Library</a>
   <a href="../alpha/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Strategy</a>
   <a href="../forensics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Copy Lab</a>
@@ -128,8 +129,12 @@
 <div class="wrap">
   <div class="head-card">
     <div>
-      <h1>UPSC CSE 2028 Hybrid Knowledge Brain</h1>
-      <div class="head-sub">Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs &middot; Click nodes to expand, inspect, or jump</div>
+      <div id="examFlipBar" style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
+        <button type="button" id="flipUpsc" class="pill active">UPSC CSE 2028 (343)</button>
+        <button type="button" id="flipSebi" class="pill">SEBI Grade A (91)</button>
+      </div>
+      <h1 id="brainTitle">UPSC CSE 2028 Hybrid Knowledge Brain</h1>
+      <div class="head-sub" id="brainSub">Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs &middot; Click nodes to expand, inspect, or jump</div>
     </div>
     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
       <span class="global-pill" id="globalMastery">0% Mastery</span>
@@ -145,9 +150,9 @@
       <div class="search-dd" id="bDropdown"></div>
     </div>
     <button class="pill active" data-f="ALL" id="pillAll">All</button>
-    <button class="pill" data-f="CORE">High-ROI Core Only</button>
-    <button class="pill" data-f="WEAK">Weakest (Lv 0-1)</button>
-    <button class="pill" data-f="BRIDGES">Cross-Paper Bridges</button>
+    <button class="pill" data-f="CORE" id="pillCore">High-ROI Core Only</button>
+    <button class="pill" data-f="WEAK" id="pillWeak">Weakest (Lv 0-1)</button>
+    <button class="pill" data-f="BRIDGES" id="pillBridges">Cross-Paper Bridges</button>
   </div>
 
   <div class="main-grid">
@@ -176,29 +181,111 @@
 <script src="graph-data.js"></script>
 <script>
 (function() {
-  const D = window.BRAIN_DATA;
-  const TREE = D.tree;
-  const BY_ID = D.nodesById;
-  const EDGES = D.edges;
+  let activeExam = 'upsc';
+  const UPSC_DATA = window.BRAIN_DATA;
+  let SEBI_DATA = null;
 
-  const parentMap = {};
-  function mapParents(node, pid) {
-    if (pid) parentMap[node.id] = pid;
-    (node.children || []).forEach(c => mapParents(c, node.id));
+  let D = UPSC_DATA;
+  let TREE = D.tree;
+  let BY_ID = D.nodesById;
+  let EDGES = D.edges;
+  let parentMap = {};
+  let adj = {};
+  let leaves = [];
+
+  function rebuildGraphIndexes() {
+    parentMap = {};
+    function mapParents(node, pid) {
+      if (pid) parentMap[node.id] = pid;
+      (node.children || []).forEach(c => mapParents(c, node.id));
+    }
+    mapParents(TREE, null);
+
+    adj = {};
+    EDGES.forEach(e => {
+      if (e.externalExam) {
+        (adj[e.source] = adj[e.source] || []).push({ id: e.target, label: e.label, externalExam: e.externalExam });
+      } else {
+        (adj[e.source] = adj[e.source] || []).push({ id: e.target, label: e.label });
+        (adj[e.target] = adj[e.target] || []).push({ id: e.source, label: e.label });
+      }
+    });
+    leaves = Object.values(BY_ID).filter(n => n.storeKey && n.storeId);
   }
-  mapParents(TREE, null);
+  rebuildGraphIndexes();
 
-  const adj = {};
-  EDGES.forEach(e => {
-    (adj[e.source] = adj[e.source] || []).push({ id: e.target, label: e.label });
-    (adj[e.target] = adj[e.target] || []).push({ id: e.source, label: e.label });
-  });
+  function buildSebiDataset(raw) {
+    const byId = {};
+    const reg = (o) => { byId[o.id] = o; return o; };
+    const branches = (raw.branches || []).map(br => {
+      const kids = (br.children || []).map(ch => {
+        const isEng = String(ch.id || '').startsWith('ENG');
+        const isInt = String(ch.id || '').startsWith('INT');
+        const dUrl = ch.vault_jump
+          ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
+          : (isEng ? '../sebi/#arena' : (isInt ? '../sebi/#strategy' : `../sebi/#vault?topic=${encodeURIComponent(ch.id)}`));
+        const anchors = [];
+        if (ch.key_hook) anchors.push(ch.key_hook);
+        if (ch.upsc_overlap && ch.upsc_overlap !== 'None') anchors.push(`Cross-Exam Overlap: ${ch.upsc_overlap}`);
+        if (ch.q_type) anchors.push(`Question Type: ${ch.q_type}`);
+        return reg({
+          id: ch.id,
+          label: ch.short_label ? `${ch.id}: ${ch.short_label}` : (ch.label || ch.id),
+          paper: 'SEBI',
+          pillar: ch.pillar || br.label,
+          storeKey: 'sebi_quant_os_v1',
+          storeId: ch.id,
+          core: !!ch.is_high_roi,
+          yield: ch.tier === 'S' ? 25 : (ch.tier === 'A' ? 16 : 10),
+          quota: `${ch.tier ? 'Tier ' + ch.tier : 'SEBI'}${ch.q_type ? ' · ' + ch.q_type : ''}${ch.upsc_overlap && ch.upsc_overlap !== 'None' ? ' · ' + ch.upsc_overlap : ''}`,
+          anchors,
+          summary: ch.label || '',
+          blueprint: isEng
+            ? '30m Essay (250–270w PESTLE-Micro) + 30m Précis (140–160w) + 40m RC · Keep spellcheck off and avoid Space+Enter.'
+            : (isInt
+              ? '15% Final Merit · Psychometric + SEBI board defense grounded in Finance, Companies Act, and Indian capital markets.'
+              : 'Bounded 6-Pillar MCQ (100 Qs, -0.25 neg) · Lock Tier S concepts + numerical formulas + Companies Act day/penalty traps.'),
+          dossierUrl: dUrl,
+          arenaPrompt: `[SEBI ${ch.pillar || ''}] ${ch.short_label || ch.label}`,
+          arenaDur: isEng ? 1800 : 420
+        });
+      });
+      return reg({
+        id: br.id,
+        label: br.label,
+        paper: 'SEBI',
+        core: true,
+        yield: 45,
+        quota: br.meta || `${kids.length} topics`,
+        children: kids
+      });
+    });
+
+    const tree = reg({
+      id: 'ROOT',
+      label: 'SEBI Grade A (General) Brain',
+      paper: 'SEBI',
+      core: true,
+      yield: 100,
+      quota: raw.target_badge || 'Target 78–82+ Paper 2 / 74.5–78.5 Final',
+      children: branches
+    });
+
+    const edges = (raw.synapse_bridges || []).map(b => {
+      if (String(b.to || '').startsWith('UPSC:')) {
+        return { source: b.from, target: b.to, label: b.label, externalExam: 'upsc' };
+      }
+      return { source: b.from, target: b.to, label: b.label };
+    });
+    return { tree, nodesById: byId, edges };
+  }
 
   const STORE_KEYS = [
     'upsc_psych_atlas_v6_state',
     'upsc_gs123_atlas_v17_state',
     'upsc_gs4_atlas_v3_state',
-    'upsc_essay_playbook_v1_mastery'
+    'upsc_essay_playbook_v1_mastery',
+    'sebi_quant_os_v1'
   ];
   let storeCache = {};
   function refreshStoreCache() {
@@ -214,6 +301,9 @@
     if (!nd || !nd.storeKey || !nd.storeId) return 0;
     const raw = storeCache[nd.storeKey];
     if (!raw) return 0;
+    if (nd.storeKey === 'sebi_quant_os_v1') {
+      return (raw.mastery && Number(raw.mastery[nd.storeId])) || 0;
+    }
     if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
       const entry = (raw.nodes && raw.nodes[nd.storeId]) || raw[nd.storeId];
       return typeof entry === 'object' ? (entry.level || 0) : (Number(entry) || 0);
@@ -228,7 +318,11 @@
     if (!nd || !nd.storeKey || !nd.storeId) return;
     try {
       const raw = storeCache[nd.storeKey] || (storeCache[nd.storeKey] = {});
-      if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
+      if (nd.storeKey === 'sebi_quant_os_v1') {
+        raw.mastery = raw.mastery || {};
+        raw.mastery[nd.storeId] = lvl;
+        raw.updatedAt = Date.now();
+      } else if (nd.storeKey === 'upsc_psych_atlas_v6_state') {
         raw.nodes = raw.nodes || {};
         raw.nodes[nd.storeId] = Object.assign({}, raw.nodes[nd.storeId] || {}, { level: lvl, lastReviewed: Date.now() });
       } else if (nd.storeKey === 'upsc_gs4_atlas_v3_state') {
@@ -250,12 +344,13 @@
     renderInspector(nd.id);
   }
 
-  const leaves = Object.values(BY_ID).filter(n => n.storeKey && n.storeId);
   function updateGlobalMastery() {
     const mastered = leaves.filter(n => getMastery(n) >= 4).length;
     const pct = leaves.length ? Math.round((mastered / leaves.length) * 100) : 0;
     document.getElementById('globalMastery').textContent = `${pct}% Mastery (${mastered}/${leaves.length})`;
-    document.getElementById('pillAll').textContent = `All (${Object.keys(BY_ID).length - 1})`;
+    document.getElementById('pillAll').textContent = activeExam === 'sebi'
+      ? `All (${leaves.length})`
+      : `All (${Object.keys(BY_ID).length - 1})`;
   }
 
   function masteryColor(lvl) {
@@ -506,6 +601,7 @@
   }
 
   function atlasLinkFor(nd) {
+    if (activeExam === 'sebi') return { url: '../sebi/', label: 'Open SEBI Hub &rarr;' };
     const p = (nd.paper || '').toUpperCase();
     if (p === 'GS1' || p === 'GS2' || p === 'GS3') return { url: '../gs123/', label: `Open ${p} Atlas &rarr;` };
     if (p === 'GS4') return { url: '../ethics/', label: 'Open GS4 Ethics Atlas &rarr;' };
@@ -516,6 +612,15 @@
   }
 
   function getBrainTextbooks(nd, crumbs) {
+    if (activeExam === 'sebi') {
+      const sOut = [['SEBI 6-Pillar Study Vault PDF', '../sebi/docs/03_SEBI_Paper2_6_Pillar_Master_Study_Vault.pdf']];
+      if ((nd.label || '').toLowerCase().includes('english') || String(nd.id || '').startsWith('ENG')) {
+        sOut.push(['Phase 2 English Syntax Engine PDF', '../sebi/docs/04_SEBI_Phase2_Descriptive_English_Syntax_Engine.pdf']);
+      } else {
+        sOut.push(['SEBI Quant Audit v1–v5 PDF', '../sebi/docs/01_SEBI_Quant_Audit_v1_to_v5_Master_Report.pdf']);
+      }
+      return `<div class="sec-box"><div class="sec-lbl">SEBI STUDY DOCUMENTS</div><div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">${sOut.map(([l, u]) => `<a class="btn" style="text-decoration:none;font-size:11px;padding:4px 8px;" href="${u}" target="_blank" rel="noopener">${l} &rarr;</a>`).join('')}</div></div>`;
+    }
     const nc = '../vault/downloads/textbooks_ncert/';
     const sb = '../vault/downloads/standard_books/';
     const p = (nd.paper || '').toUpperCase();
@@ -636,11 +741,15 @@
       ? nd.anchors.map(a => `<div style="margin-bottom:4px;">&bull; ${String(a).replace(/</g,'&lt;')}</div>`).join('')
       : '<div>Topic framework ready.</div>';
 
-    const stickyActions = nd.dossierUrl ? `
+    const stickyActions = nd.dossierUrl ? (activeExam === 'sebi' ? `
+      <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
+        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open in SEBI Hub &rarr;</a>
+        <a class="act-link" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="../sebi/#arena">Descriptive Typing Arena &rarr;</a>
+      </div>` : `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
         <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
         <a class="act-link" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="../arena/?tab=2&prompt=${encodeURIComponent(nd.arenaPrompt || nd.label)}&dur=${nd.arenaDur || 420}">Write Timed Sprint in Arena &rarr;</a>
-      </div>` : '';
+      </div>`) : '';
 
     const masteryHtml = nd.storeKey ? `
       <div class="sec-box">
@@ -650,8 +759,11 @@
 
     const bridgesHtml = bridges.length ? `
       <div class="sec-box">
-        <div class="sec-lbl">CROSS-PAPER BRIDGES (${bridges.length})</div>
+        <div class="sec-lbl">${activeExam === 'sebi' ? 'CROSS-PILLAR &amp; CROSS-EXAM BRIDGES' : 'CROSS-PAPER BRIDGES'} (${bridges.length})</div>
         ${bridges.map(b => {
+          if (b.externalExam === 'upsc') {
+            return `<div class="bridge-item" data-external-upsc="${b.id}"><span><strong>UPSC:</strong> ${b.label}</span><span style="color:#1f3a5f;font-size:10.5px;font-weight:700;">Flip &rarr;</span></div>`;
+          }
           const tnd = BY_ID[b.id];
           const hiddenTag = posMap[b.id] ? '' : ' <span style="color:#9a3412;font-size:10px;">(expand)</span>';
           return `<div class="bridge-item" data-target="${b.id}"><span><strong>${tnd ? tnd.paper : ''}:</strong> ${tnd ? tnd.label : b.id}${hiddenTag}</span><span style="color:#57534e;font-size:10.5px;">${b.label}</span></div>`;
@@ -683,8 +795,25 @@
     document.querySelectorAll('.m-btn').forEach(b => {
       b.onclick = () => setMastery(nd, Number(b.dataset.lvl));
     });
-    document.querySelectorAll('.bridge-item').forEach(el => {
+    document.querySelectorAll('.bridge-item[data-target]').forEach(el => {
       el.onclick = () => expandTo(el.dataset.target);
+    });
+    document.querySelectorAll('.bridge-item[data-external-upsc]').forEach(el => {
+      el.onclick = () => {
+        const key = el.dataset.externalUpsc;
+        const map = {
+          'UPSC:Psych-P1-U09': 'PSYCH:P1',
+          'UPSC:Psych-P2-Org': 'PSYCH:P2',
+          'UPSC:Psych-P1-U13': 'PSYCH:P1',
+          'UPSC:GS4-Ethics': 'GS:GS4',
+          'UPSC:GS3-Econ': 'GS:GS3',
+          'UPSC:Essay-Playbook': 'BRANCH:ESSAY'
+        };
+        setExam('upsc').then(() => {
+          const tid = map[key];
+          if (tid && BY_ID[tid]) expandTo(tid);
+        });
+      };
     });
   }
 
@@ -774,10 +903,57 @@
     });
   });
 
+  async function setExam(mode) {
+    if (mode === 'sebi' && !SEBI_DATA) {
+      const resp = await fetch('../sebi/data/sebi_brain_graph.json');
+      if (!resp.ok) throw new Error('Failed to load SEBI brain graph');
+      const raw = await resp.json();
+      SEBI_DATA = buildSebiDataset(raw);
+    }
+    activeExam = mode;
+    D = mode === 'sebi' ? SEBI_DATA : UPSC_DATA;
+    TREE = D.tree;
+    BY_ID = D.nodesById;
+    EDGES = D.edges;
+    rebuildGraphIndexes();
+    refreshStoreCache();
+
+    document.getElementById('flipUpsc').classList.toggle('active', mode === 'upsc');
+    document.getElementById('flipSebi').classList.toggle('active', mode === 'sebi');
+    document.getElementById('brainTitle').textContent = mode === 'sebi' ? 'SEBI Grade A Hybrid Knowledge Brain' : 'UPSC CSE 2028 Hybrid Knowledge Brain';
+    document.getElementById('brainSub').textContent = mode === 'sebi'
+      ? '8 Branches · 91 Bounded Nodes · Cross-Exam UPSC/Psych/Mech Synapse Arcs'
+      : 'Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs · Click nodes to expand, inspect, or jump';
+    document.getElementById('bSearch').placeholder = mode === 'sebi'
+      ? 'Press / to search 91 SEBI nodes, sections (Sec 68, Sec 123), formulas (DuPont, EOQ), thinkers...'
+      : 'Press / to search topics, thinkers, Articles, SC cases (e.g., Kesavananda, Bandura)...';
+    document.getElementById('pillBridges').textContent = mode === 'sebi' ? 'Cross-Exam Bridges' : 'Cross-Paper Bridges';
+
+    activeFilter = 'ALL';
+    document.querySelectorAll('.ctrl-bar .pill').forEach(x => x.classList.toggle('active', x.dataset.f === 'ALL'));
+    sIn.value = '';
+    sDd.style.display = 'none';
+    expanded.clear();
+    expanded.add('ROOT');
+    selectedId = 'ROOT';
+    hoverId = null;
+    updateGlobalMastery();
+    renderTree();
+    fitView();
+    renderInspector('ROOT');
+  }
+
+  document.getElementById('flipUpsc').onclick = () => setExam('upsc');
+  document.getElementById('flipSebi').onclick = () => setExam('sebi').catch(err => alert(err.message));
+
   updateGlobalMastery();
   renderTree();
   fitView();
   renderInspector('ROOT');
+
+  if (new URLSearchParams(window.location.search).get('exam') === 'sebi') {
+    setExam('sebi').catch(() => {});
+  }
 })();
 </script>
 </body>

@@ -1,0 +1,1869 @@
+{
+  "meta": {
+    "exam": "SEBI Grade A (General Stream) — Quantitative Conquest OS",
+    "version": "v5.2-with-brain-and-forensics",
+    "generated_date": "2026-12-25",
+    "target_cycles": [
+      "2027 Practice / Early Shot",
+      "2028 Primary Backup alongside UPSC CSE 2028"
+    ],
+    "critical_eligibility_alert": "23 Dec 2026 Advance Intimation replaced standalone B.Tech clause with Graduation in any discipline >= 60% marks (6.75 CGPA if university formula undefined) OR 2-yr PG / CA / CFA / CS / CMA. Max age 30 yrs.",
+    "official_pattern_2024_onwards": {
+      "phase1_p1": {
+        "qs": 80,
+        "marks": 100,
+        "mins": 60,
+        "neg": -0.3125,
+        "min_pct": 30,
+        "merit_weight": 0
+      },
+      "phase1_p2": {
+        "qs": 50,
+        "marks": 100,
+        "mins": 40,
+        "neg": -0.5,
+        "min_pct": 40,
+        "merit_weight": 0
+      },
+      "phase2_p1": {
+        "format": "Typed Descriptive English (Essay 30 + Precis 30 + RC 40)",
+        "marks": 100,
+        "mins": 60,
+        "neg": 0,
+        "min_pct": 30,
+        "merit_weight": 28.33
+      },
+      "phase2_p2": {
+        "qs": 100,
+        "marks": 100,
+        "mins": 90,
+        "neg": -0.25,
+        "min_pct": 40,
+        "merit_weight": 56.67
+      },
+      "phase3_interview": {
+        "marks": 15,
+        "merit_weight": 15.0
+      }
+    }
+  },
+  "quant_audit": {
+    "pyq_counts": {
+      "2020": [
+        8,
+        9,
+        10,
+        8,
+        8,
+        6
+      ],
+      "2022": [
+        9,
+        5,
+        6,
+        11,
+        9,
+        9
+      ],
+      "2024": [
+        17,
+        18,
+        18,
+        16,
+        12,
+        19
+      ],
+      "2025-26": [
+        12,
+        20,
+        31,
+        10,
+        16,
+        11
+      ]
+    },
+    "numerical_counts": {
+      "2020": [
+        5,
+        0,
+        2,
+        0,
+        3,
+        0
+      ],
+      "2022": [
+        7,
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      "2024": [
+        2,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      "2025-26": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    "ur_cutoffs": {
+      "phase2": {
+        "2020": 66.0,
+        "2022": 62.34,
+        "2024": 66.5,
+        "2025-26": 66.5
+      },
+      "final": {
+        "2020": 69.24,
+        "2022": 64.82,
+        "2024": 69.3,
+        "2025-26": 70.286
+      }
+    },
+    "oos_strategies": [
+      {
+        "strategy": "Naive Equal-Weight (240h, No FSRS)",
+        "total_hours": 240.0,
+        "avg_p2": 60.57,
+        "worst_p2": 59.81,
+        "avg_tws": 62.38,
+        "avg_final": 64.27,
+        "worst_final_margin": -6.44,
+        "years_cleared": 0,
+        "yearly": [
+          {
+            "year": "2020",
+            "hours_alloc": [
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0
+            ],
+            "p2_score": 60.78,
+            "p1_score": 66.0,
+            "tws": 62.52,
+            "final_score": 64.39,
+            "ph2_cutoff": 66.0,
+            "final_cutoff": 69.24,
+            "margin_ph2": -3.48,
+            "margin_final": -4.85,
+            "cleared_final": false
+          },
+          {
+            "year": "2022",
+            "hours_alloc": [
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0
+            ],
+            "p2_score": 61.13,
+            "p1_score": 66.0,
+            "tws": 62.75,
+            "final_score": 64.59,
+            "ph2_cutoff": 62.34,
+            "final_cutoff": 64.82,
+            "margin_ph2": 0.41,
+            "margin_final": -0.23,
+            "cleared_final": false
+          },
+          {
+            "year": "2024",
+            "hours_alloc": [
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0
+            ],
+            "p2_score": 60.55,
+            "p1_score": 66.0,
+            "tws": 62.37,
+            "final_score": 64.26,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 69.3,
+            "margin_ph2": -4.13,
+            "margin_final": -5.04,
+            "cleared_final": false
+          },
+          {
+            "year": "2025-26",
+            "hours_alloc": [
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0,
+              40.0
+            ],
+            "p2_score": 59.81,
+            "p1_score": 66.0,
+            "tws": 61.87,
+            "final_score": 63.84,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 70.286,
+            "margin_ph2": -4.63,
+            "margin_final": -6.44,
+            "cleared_final": false
+          }
+        ]
+      },
+      {
+        "strategy": "Pure Greedy ROI (240h, No Floor)",
+        "total_hours": 240.0,
+        "avg_p2": 56.53,
+        "worst_p2": 54.75,
+        "avg_tws": 59.69,
+        "avg_final": 61.98,
+        "worst_final_margin": -9.31,
+        "years_cleared": 0,
+        "yearly": [
+          {
+            "year": "2020",
+            "hours_alloc": [
+              10.8,
+              73.7,
+              10.8,
+              73.7,
+              60.2,
+              10.8
+            ],
+            "p2_score": 57.9,
+            "p1_score": 66.0,
+            "tws": 60.6,
+            "final_score": 62.76,
+            "ph2_cutoff": 66.0,
+            "final_cutoff": 69.24,
+            "margin_ph2": -5.4,
+            "margin_final": -6.48,
+            "cleared_final": false
+          },
+          {
+            "year": "2022",
+            "hours_alloc": [
+              10.8,
+              78.5,
+              10.8,
+              71.0,
+              58.1,
+              10.8
+            ],
+            "p2_score": 58.13,
+            "p1_score": 66.0,
+            "tws": 60.75,
+            "final_score": 62.89,
+            "ph2_cutoff": 62.34,
+            "final_cutoff": 64.82,
+            "margin_ph2": -1.59,
+            "margin_final": -1.93,
+            "cleared_final": false
+          },
+          {
+            "year": "2024",
+            "hours_alloc": [
+              10.8,
+              63.7,
+              10.8,
+              82.6,
+              61.3,
+              10.8
+            ],
+            "p2_score": 55.34,
+            "p1_score": 66.0,
+            "tws": 58.89,
+            "final_score": 61.31,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 69.3,
+            "margin_ph2": -7.61,
+            "margin_final": -7.99,
+            "cleared_final": false
+          },
+          {
+            "year": "2025-26",
+            "hours_alloc": [
+              10.8,
+              69.9,
+              10.8,
+              80.3,
+              57.4,
+              10.8
+            ],
+            "p2_score": 54.75,
+            "p1_score": 66.0,
+            "tws": 58.5,
+            "final_score": 60.98,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 70.286,
+            "margin_ph2": -8.0,
+            "margin_final": -9.31,
+            "cleared_final": false
+          }
+        ]
+      },
+      {
+        "strategy": "Tail-Risk+EB+FSRS (240h Core)",
+        "total_hours": 240.0,
+        "avg_p2": 78.34,
+        "worst_p2": 78.01,
+        "avg_tws": 74.22,
+        "avg_final": 74.34,
+        "worst_final_margin": 3.87,
+        "years_cleared": 4,
+        "yearly": [
+          {
+            "year": "2020",
+            "hours_alloc": [
+              49.6,
+              29.7,
+              52.5,
+              29.7,
+              33.9,
+              44.6
+            ],
+            "p2_score": 78.58,
+            "p1_score": 66.0,
+            "tws": 74.39,
+            "final_score": 74.48,
+            "ph2_cutoff": 66.0,
+            "final_cutoff": 69.24,
+            "margin_ph2": 8.39,
+            "margin_final": 5.24,
+            "cleared_final": true
+          },
+          {
+            "year": "2022",
+            "hours_alloc": [
+              49.1,
+              31.0,
+              57.7,
+              29.4,
+              33.6,
+              39.2
+            ],
+            "p2_score": 78.44,
+            "p1_score": 66.0,
+            "tws": 74.29,
+            "final_score": 74.4,
+            "ph2_cutoff": 62.34,
+            "final_cutoff": 64.82,
+            "margin_ph2": 11.95,
+            "margin_final": 9.58,
+            "cleared_final": true
+          },
+          {
+            "year": "2024",
+            "hours_alloc": [
+              50.6,
+              27.8,
+              52.1,
+              31.9,
+              34.6,
+              43.0
+            ],
+            "p2_score": 78.33,
+            "p1_score": 66.0,
+            "tws": 74.22,
+            "final_score": 74.33,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 69.3,
+            "margin_ph2": 7.72,
+            "margin_final": 5.03,
+            "cleared_final": true
+          },
+          {
+            "year": "2025-26",
+            "hours_alloc": [
+              50.3,
+              28.7,
+              52.8,
+              30.9,
+              32.9,
+              44.3
+            ],
+            "p2_score": 78.01,
+            "p1_score": 66.0,
+            "tws": 74.0,
+            "final_score": 74.15,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 70.286,
+            "margin_ph2": 7.5,
+            "margin_final": 3.87,
+            "cleared_final": true
+          }
+        ]
+      },
+      {
+        "strategy": "AIR-1 Push (320h+EB+FSRS)",
+        "total_hours": 320.0,
+        "avg_p2": 83.14,
+        "worst_p2": 82.96,
+        "avg_tws": 78.25,
+        "avg_final": 78.52,
+        "worst_final_margin": 8.14,
+        "years_cleared": 4,
+        "yearly": [
+          {
+            "year": "2020",
+            "hours_alloc": [
+              66.2,
+              39.6,
+              70.0,
+              39.6,
+              45.2,
+              59.4
+            ],
+            "p2_score": 83.27,
+            "p1_score": 68.5,
+            "tws": 78.34,
+            "final_score": 78.59,
+            "ph2_cutoff": 66.0,
+            "final_cutoff": 69.24,
+            "margin_ph2": 12.34,
+            "margin_final": 9.35,
+            "cleared_final": true
+          },
+          {
+            "year": "2022",
+            "hours_alloc": [
+              65.5,
+              41.4,
+              77.0,
+              39.2,
+              44.7,
+              52.2
+            ],
+            "p2_score": 83.19,
+            "p1_score": 68.5,
+            "tws": 78.29,
+            "final_score": 78.55,
+            "ph2_cutoff": 62.34,
+            "final_cutoff": 64.82,
+            "margin_ph2": 15.95,
+            "margin_final": 13.73,
+            "cleared_final": true
+          },
+          {
+            "year": "2024",
+            "hours_alloc": [
+              67.5,
+              37.1,
+              69.5,
+              42.6,
+              46.1,
+              57.3
+            ],
+            "p2_score": 83.13,
+            "p1_score": 68.5,
+            "tws": 78.25,
+            "final_score": 78.51,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 69.3,
+            "margin_ph2": 11.75,
+            "margin_final": 9.21,
+            "cleared_final": true
+          },
+          {
+            "year": "2025-26",
+            "hours_alloc": [
+              67.1,
+              38.3,
+              70.3,
+              41.3,
+              43.8,
+              59.1
+            ],
+            "p2_score": 82.96,
+            "p1_score": 68.5,
+            "tws": 78.14,
+            "final_score": 78.42,
+            "ph2_cutoff": 66.5,
+            "final_cutoff": 70.286,
+            "margin_ph2": 11.64,
+            "margin_final": 8.14,
+            "cleared_final": true
+          }
+        ]
+      }
+    ],
+    "monte_carlo_frontier": [
+      {
+        "p2_score": 68,
+        "mean_final": 69.3,
+        "p_select_ur": 22.7,
+        "p_top10": 0.1,
+        "p_air1": 0.0
+      },
+      {
+        "p2_score": 70,
+        "mean_final": 70.43,
+        "p_select_ur": 54.2,
+        "p_top10": 1.8,
+        "p_air1": 0.0
+      },
+      {
+        "p2_score": 72,
+        "mean_final": 71.57,
+        "p_select_ur": 83.6,
+        "p_top10": 11.9,
+        "p_air1": 0.0
+      },
+      {
+        "p2_score": 74,
+        "mean_final": 72.7,
+        "p_select_ur": 96.8,
+        "p_top10": 36.8,
+        "p_air1": 0.0
+      },
+      {
+        "p2_score": 76,
+        "mean_final": 73.83,
+        "p_select_ur": 99.7,
+        "p_top10": 70.5,
+        "p_air1": 1.0
+      },
+      {
+        "p2_score": 78,
+        "mean_final": 74.97,
+        "p_select_ur": 100.0,
+        "p_top10": 92.0,
+        "p_air1": 7.8
+      },
+      {
+        "p2_score": 80,
+        "mean_final": 76.1,
+        "p_select_ur": 100.0,
+        "p_top10": 98.9,
+        "p_air1": 29.2
+      },
+      {
+        "p2_score": 82,
+        "mean_final": 77.23,
+        "p_select_ur": 100.0,
+        "p_top10": 100.0,
+        "p_air1": 62.0
+      },
+      {
+        "p2_score": 84,
+        "mean_final": 78.37,
+        "p_select_ur": 100.0,
+        "p_top10": 100.0,
+        "p_air1": 88.1
+      }
+    ],
+    "predictability_vs_upsc": [
+      {
+        "exam": "SEBI Grade A Ph2 Paper 2",
+        "bounded": 24,
+        "static": 22,
+        "objectivity": 25,
+        "cutoff": 13,
+        "weights": 6,
+        "total": 90,
+        "note": "100% MCQ, 6 bounded pillars, fixed 7 Cos Act chapters; only subject-weight variance (-4)"
+      },
+      {
+        "exam": "SEBI Grade A Ph2 Paper 1",
+        "bounded": 23,
+        "static": 21,
+        "objectivity": 16,
+        "cutoff": 13,
+        "weights": 10,
+        "total": 83,
+        "note": "Fixed 30+30+40 structure; tight UR band (61.5-68); typed subjective scoring"
+      },
+      {
+        "exam": "UPSC Psychology Optional",
+        "bounded": 21,
+        "static": 23,
+        "objectivity": 14,
+        "cutoff": 11,
+        "weights": 9,
+        "total": 78,
+        "note": "Core-160 covers 89.1% OOS (445.6/500), but subjective scaling adds variance"
+      },
+      {
+        "exam": "UPSC GS4 Ethics",
+        "bounded": 18,
+        "static": 19,
+        "objectivity": 13,
+        "cutoff": 11,
+        "weights": 8,
+        "total": 69,
+        "note": "42-Dossier static signal (p=0.012) + 9 case archetypes; subjective rubric"
+      },
+      {
+        "exam": "UPSC CSE Prelims (GS)",
+        "bounded": 10,
+        "static": 14,
+        "objectivity": 25,
+        "cutoff": 9,
+        "weights": 5,
+        "total": 63,
+        "note": "Objective MCQ, but unbounded current affairs & severe year-to-year shocks"
+      },
+      {
+        "exam": "UPSC GS1-GS3 Mains",
+        "bounded": 12,
+        "static": 15,
+        "objectivity": 12,
+        "cutoff": 10,
+        "weights": 6,
+        "total": 55,
+        "note": "83 broad topics, dynamic policy drift, heavy evaluator compression"
+      },
+      {
+        "exam": "UPSC Essay Paper",
+        "bounded": 8,
+        "static": 6,
+        "objectivity": 11,
+        "cutoff": 10,
+        "weights": 8,
+        "total": 43,
+        "note": "0/72 verbatim repeats, 97.3% Shannon entropy; conquered via Syntax Engines"
+      }
+    ]
+  },
+  "micro_topics_84": [
+    {
+      "id": "ACC-01",
+      "pillar": "Commerce & Accountancy",
+      "title": "Accounting as a Financial Information System & Accounting Standards (Ind AS / AS)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Matching, Going Concern, Accrual, Conservatism, Materiality; Ind AS 1, 2, 7, 16, 115",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-02",
+      "pillar": "Commerce & Accountancy",
+      "title": "Accounting for Share Capital (Issue, Forfeiture, Reissue, Calls-in-Arrears)",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Capital Reserve = Forfeited amt on reissued shares - Discount on reissue; Sec 52 Securities Premium",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-03",
+      "pillar": "Commerce & Accountancy",
+      "title": "Bonus Shares, Rights Issue, ESOP & Buyback of Shares",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Sec 63 Bonus (no revaluation reserve); Sec 68 Buyback max 25% paid-up+free reserves, post D/E <= 2:1",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-04",
+      "pillar": "Commerce & Accountancy",
+      "title": "Issue & Redemption of Debentures (DRR, DRI, Sinking Fund)",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "A",
+      "key_hook": "Sec 71; DRR 10% for unlisted NBFC/HFC/others as applicable; DRI 15% by April 30",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-05",
+      "pillar": "Commerce & Accountancy",
+      "title": "Accounting for Depreciation (SLM, WDV, Change in Method)",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "A",
+      "key_hook": "Ind AS 16 / AS 10; Prospective change in estimate; Depreciable amt = Cost - Residual Value",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-06",
+      "pillar": "Commerce & Accountancy",
+      "title": "Inventory Valuation (FIFO, LIFO, Weighted Avg, NRV — Ind AS 2)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Lower of Cost or NRV; LIFO prohibited under Ind AS 2 / AS 2",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-07",
+      "pillar": "Commerce & Accountancy",
+      "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Current vs Non-Current operating cycle (12m default); Contingent liabilities in Notes",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-08",
+      "pillar": "Commerce & Accountancy",
+      "title": "Cash Flow Statement (AS 3 / Ind AS 7 — Operating, Investing, Financing)",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Indirect method: NPBT + Non-cash (Dep/Amort) - WC increase; Interest paid = Financing (Ind AS 7)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-09",
+      "pillar": "Commerce & Accountancy",
+      "title": "Fund Flow Statement & Working Capital Changes",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "Funds from Operations; Current Asset up = Working Capital up; Non-current vs Current",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-10",
+      "pillar": "Commerce & Accountancy",
+      "title": "Ratio Analysis — Liquidity & Solvency Ratios",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Current Ratio (CA/CL), Quick Ratio ((CA-Inv-Prepaid)/CL), Debt-Equity, Interest Coverage (EBIT/Int)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-11",
+      "pillar": "Commerce & Accountancy",
+      "title": "Ratio Analysis — Profitability, Turnover & Valuation Ratios",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "ROE = Net Margin × Asset Turnover × Equity Multiplier (DuPont); EPS, P/E, Inventory Turnover",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-12",
+      "pillar": "Commerce & Accountancy",
+      "title": "Accounting for Revenue Recognition (Ind AS 115 5-Step Model)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Identify contract -> Performance obligations -> Transaction price -> Allocate -> Recognize",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-13",
+      "pillar": "Commerce & Accountancy",
+      "title": "IFRS Convergence, Ind AS Road Map & Conceptual Framework",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "NFRA, NACAS, MCA Phase I/II (>500 Cr / >250 Cr net worth); Fair value hierarchy Level 1-3",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACC-14",
+      "pillar": "Commerce & Accountancy",
+      "title": "Accounting for Leases, Taxes & Provisions (Ind AS 116, 12, 37)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "ROU Asset + Lease Liability; Deferred Tax Asset/Liability (temporary differences); Contingent vs Provision",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-01",
+      "pillar": "Management",
+      "title": "Management: Nature, Scope, Fayol's 14 Principles & Mintzberg's 10 Roles",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Fayol (Unity of Command vs Direction, Scalar Chain, Gang Plank); Mintzberg (Interpersonal/Informational/Decisional)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-02",
+      "pillar": "Management",
+      "title": "Management Processes: Planning, Organizing, Staffing, Directing, Controlling",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "MBO (Peter Drucker), Span of Control (Graicunas formula), Delegation vs Decentralization",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-03",
+      "pillar": "Management",
+      "title": "Evolution of Management Thought (Taylor, Weber, Hawthorne/Mayo, Systems)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Scientific Mgmt (Time/Motion study, Differential piece rate), Elton Mayo Hawthorne Effect",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-04",
+      "pillar": "Management",
+      "title": "Motivation — Content Theories (Maslow, Herzberg, Alderfer ERG, McClelland)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Herzberg Hygiene vs Motivators; Alderfer Frustration-Regression; McClelland nAch/nAff/nPow",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-05",
+      "pillar": "Management",
+      "title": "Motivation — Process Theories (Vroom Expectancy, Adams Equity, Locke Goal, Porter-Lawler)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Vroom: Motivation = Valence × Expectancy × Instrumentality; Adams: O/I ratio; Skinner Reinforcement",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-06",
+      "pillar": "Management",
+      "title": "Morale, Incentives & Job Design (Hackman-Oldham Job Characteristics Model)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "MPS = [(Skill + Identity + Significance)/3] × Autonomy × Feedback; Job Enrichment vs Enlargement",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-07",
+      "pillar": "Management",
+      "title": "Leadership — Trait, Behavioral (Ohio, Michigan, Blake-Mouton Grid) & Styles",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Blake-Mouton (1,1 Impoverished; 9,9 Team; 1,9 Country Club; 9,1 Authority-Compliance)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-08",
+      "pillar": "Management",
+      "title": "Leadership — Contingency & Modern Theories (Fiedler, Hersey-Blanchard, Path-Goal, Transformational)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Fiedler LPC score; Hersey-Blanchard S1-S4 (Telling/Selling/Participating/Delegating); Bass 4 I's",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-09",
+      "pillar": "Management",
+      "title": "Human Resource Development (HRD) Concept, Goals & TV Rao Framework",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Training vs Development; Kirkpatrick 4-level evaluation; 360-degree feedback, BARS, MBO appraisal",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-10",
+      "pillar": "Management",
+      "title": "Communication Process, Channels, Networks (Wheel/Chain/Y/Circle/All-Channel) & Grapevine",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Keith Davis Grapevine (Single strand, Gossip, Probability, Cluster); Johari Window (4 panes)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-11",
+      "pillar": "Management",
+      "title": "Barriers to Communication & Active Listening / Non-Verbal Cues",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Semantic, Psychological, Organizational, Personal barriers; Shannon-Weaver Noise model",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-12",
+      "pillar": "Management",
+      "title": "Organizational Structure, Culture & Change Management (Lewin, Kotter)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Lewin (Unfreeze-Change-Refreeze); Kotter 8-step; Schein 3 levels of culture; Matrix vs Functional",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-13",
+      "pillar": "Management",
+      "title": "Group Dynamics, Conflict Resolution (Thomas-Kilmann) & Emotional Intelligence (Goleman)",
+      "upsc_overlap": "Psych-Org",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Tuckman (Forming-Storming-Norming-Performing-Adjourning); Groupthink (Janis); EI 5 components",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "MGT-14",
+      "pillar": "Management",
+      "title": "Corporate Governance, Business Ethics & Role of Manager in an Organization",
+      "upsc_overlap": "UPSC-GS4",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Kotak Committee, SEBI LODR Independent Directors, CSR Sec 135 (2% of 3-yr avg NP)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-01",
+      "pillar": "Finance",
+      "title": "Financial System Architecture & Regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-02",
+      "pillar": "Finance",
+      "title": "RBI Functions, Monetary Policy Instruments (Repo, SDF, MSF, CRR, SLR, OMO, LTRO)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "MPC 6 members (3 RBI + 3 Govt, 4% +/-2% CPI); SDF has no collateral; MSF = Repo + 25 bps",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-03",
+      "pillar": "Finance",
+      "title": "Primary & Secondary Capital Markets (IPO, FPO, OFS, QIP, ASBA, T+1/T+0 Settlement)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Book building vs Fixed price; Anchor investor lock-in; T+0 optional beta settlement; Demat NSDL/CDSL",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-04",
+      "pillar": "Finance",
+      "title": "Money Market Instruments (T-Bills, CMB, Call/Notice/Term, CD, CP, TREPS, Repo)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "T-Bills (91/182/364d, zero coupon); CP min ₹5L (7d–1y); CD min ₹5L (7d–1y banks, 1–3y AIFIs)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-05",
+      "pillar": "Finance",
+      "title": "Bond Valuation, Yield Curve, Duration & Credit Ratings",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Current Yield = Coupon/Price; YTM inverse to Price; Modified Duration = Macaulay / (1 + y/k)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-06",
+      "pillar": "Finance",
+      "title": "Derivatives — Forwards, Futures, Options (Call/Put Payoffs) & Swaps",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Long Call payoff = max(S-K, 0) - Premium; Put-Call Parity: C + PV(K) = P + S; Contango vs Backwardation",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-07",
+      "pillar": "Finance",
+      "title": "Forex Market, Exchange Rate Regimes, NEER/REER, FEMA & Balance of Payments",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "LRS $250,000/FY; Spot (T+2) vs Forward; Interest Rate Parity; Current vs Capital Account",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-08",
+      "pillar": "Finance",
+      "title": "Banking Regulation, Basel III Norms, NPA Classification & PCA Framework",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "CRAR 9% + CCB 2.5% = 11.5% (India); LCR >= 100%, NSFR >= 100%; Substandard <=12m, Doubtful, Loss",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-09",
+      "pillar": "Finance",
+      "title": "Non-Banking Financial Companies (NBFCs — Scale-Based Regulation: Base/Middle/Upper/Top)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "RBI 4-layer SBR; Principal Business Criteria (50-50 test: >50% fin assets & >50% fin income)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-10",
+      "pillar": "Finance",
+      "title": "Mutual Funds, ETFs, REITs, InvITs, AIFs (Cat I/II/III) & SM-REITs",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "AIF min ticket ₹1 Cr; REIT min 80% completed rent-generating assets, 90% NDCF distribution",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-11",
+      "pillar": "Finance",
+      "title": "Recent SEBI Regulatory Developments (LODR, ICDR, PIT, SAST, Finfluencers, Algo Trading)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "2025-26 31% Finance surge driver: SEBI circulars, SCORES 2.0, SMART ODR, UPI block ASBA, T+0",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-12",
+      "pillar": "Finance",
+      "title": "FinTech, Digital Payments (UPI, CBDC e₹, Account Aggregator, ONDC, OCEN, Sandbox)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "NPCI, PIDF, UPI Lite/123Pay, RBI Regulatory Sandbox, Digital Lending Guidelines",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-13",
+      "pillar": "Finance",
+      "title": "Financial Inclusion, Priority Sector Lending (PSL), Microfinance & Financial Literacy",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "PSL 40% ANBC (Agri 18%, Weaker 12%, Micro 7.5%); SFBs 75% (revised 60% per 2025 RBI circular)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-14",
+      "pillar": "Finance",
+      "title": "Direct & Indirect Taxes (Income Tax Slabs, LTCG/STCG, STT, GST Council, Finance Commission)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "16th Finance Commission (Arvind Panagariya); LTCG 12.5% (>₹1.25L), STCG 20%; Art 279A GST Council",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-15",
+      "pillar": "Finance",
+      "title": "Inflation (CPI, WPI, Core, GDP Deflator) & Union Budget / Fiscal Indicators",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Fiscal Deficit, Revenue Deficit, Effective Revenue Deficit, Primary Deficit (FD - Interest); FRBM",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "FIN-16",
+      "pillar": "Finance",
+      "title": "Capital Budgeting (NPV, IRR, Payback, PI) & Cost of Capital (WACC, CAPM)",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "A",
+      "key_hook": "CAPM: Ke = Rf + Beta*(Rm - Rf); WACC = We*Ke + Wd*Kd*(1-t); Accept if NPV > 0 or IRR > WACC",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-01",
+      "pillar": "Economics",
+      "title": "Demand, Supply, Elasticity (Price, Income, Cross) & Consumer Surplus",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Ed = (%dQ/%dP); Giffen vs Veblen goods; Engel curve; Cross elasticity >0 substitutes, <0 complements",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-02",
+      "pillar": "Economics",
+      "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Equilibrium: MRSxy = Px/Py; Convex to origin; Income + Substitution effect (Hicks vs Slutsky)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-03",
+      "pillar": "Economics",
+      "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "MC cuts AC & AVC at minimum; Shut-down point P < AVC; Economies of scale (LRAC envelope)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-04",
+      "pillar": "Economics",
+      "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "MR = MC; Monopoly Lerner Index (P-MC)/P = 1/|Ed|; Sweezy Kinked Demand (price rigidity); Cournot/Bertrand",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-05",
+      "pillar": "Economics",
+      "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "GDP = C + I + G + (X - M); GNP = GDP + NFIA; NNP at FC = National Income; GDP Deflator = Nom/Real × 100",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-06",
+      "pillar": "Economics",
+      "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "k = 1 / (1 - MPC) = 1 / MPS; Tax multiplier = -MPC / (1 - MPC); Balanced budget multiplier = 1",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-07",
+      "pillar": "Economics",
+      "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "IS downward sloping (goods market), LM upward (money market); Liquidity trap -> vertical/flat LM -> fiscal works",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-08",
+      "pillar": "Economics",
+      "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Tobin's q = Market Value / Replacement Cost (>1 invest); Accelerator principle",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-09",
+      "pillar": "Economics",
+      "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "MV = PT (Fisher); M3 = M1 + Time Deposits; Money Multiplier = (1+c)/(c+r)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-10",
+      "pillar": "Economics",
+      "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "SRPC inverse trade-off; LRPC vertical at NAIRU (Friedman-Phelps); Sacrifice ratio; Okun's Law",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-11",
+      "pillar": "Economics",
+      "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "Expansion -> Peak -> Contraction -> Trough; Yield curve inversion as leading indicator",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-12",
+      "pillar": "Economics",
+      "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "Impossible Trinity: Fixed FX + Free Capital + Independent Monetary Policy (pick 2); Marshall-Lerner",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-13",
+      "pillar": "Economics",
+      "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Non-rival + Non-excludable; Pigouvian tax for negative externalities; Coase theorem; Moral hazard",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ECO-14",
+      "pillar": "Economics",
+      "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
+      "upsc_overlap": "UPSC-Econ",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "SDR basket (USD, EUR, CNY, JPY, GBP); IMF Quota & EFF; WTO Amber/Blue/Green box",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-01",
+      "pillar": "Costing",
+      "title": "Overview of Cost & Management Accounting, Cost Classification & Cost Sheet",
+      "upsc_overlap": "None",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Prime Cost = DM + DL + DE; Factory Cost = Prime + FOH; COGS = COP + Op FG - Cl FG",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-02",
+      "pillar": "Costing",
+      "title": "Material Costing (EOQ, Reorder/Min/Max Stock Levels, ABC Analysis, VED)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "EOQ = sqrt(2*A*O / C); Reorder Level = Max Usage × Max Lead Time; Min = ROL - (Avg U × Avg LT)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-03",
+      "pillar": "Costing",
+      "title": "Labour Costing (Halsey, Rowan, Taylor Differential Piece Rate, Labour Turnover)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "A",
+      "key_hook": "Halsey: T*R + 50%*(S-T)*R; Rowan: T*R + (T/S)*(S-T)*R; Separation/Replacement/Flux methods",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-04",
+      "pillar": "Costing",
+      "title": "Overheads Allocation, Apportionment & Absorption (Under/Over Absorption)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "A",
+      "key_hook": "Primary vs Secondary distribution (Direct, Step-ladder, Simultaneous eqn); Machine Hour Rate",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-05",
+      "pillar": "Costing",
+      "title": "Single/Output, Job & Batch Costing (EBQ)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "A",
+      "key_hook": "EBQ = sqrt(2*D*S / C); Job cost sheet for customized non-repetitive orders",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-06",
+      "pillar": "Costing",
+      "title": "Contract Costing (Notional Profit, Escalation Clause, Work Certified)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "Retention money; Profit recognition based on % completion (<25% nil, 25-50% 1/3, >=50% 2/3)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-07",
+      "pillar": "Costing",
+      "title": "Process Costing (Normal Loss, Abnormal Loss/Gain, Equivalent Production — FIFO/Avg)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Normal loss absorbed by good units (scrap deducted from cost); Abnormal loss valued at normal cost/unit",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-08",
+      "pillar": "Costing",
+      "title": "Joint Products & By-Products (Split-off Point, NRV, Physical Units Method)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "Joint costs allocated up to split-off point; Further processing decision: Incremental Rev > Incremental Cost",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-09",
+      "pillar": "Costing",
+      "title": "Service / Operating Costing (Transport, Hospital, Hotel, Power — Composite Units)",
+      "upsc_overlap": "None",
+      "type": "Conceptual",
+      "tier": "B",
+      "key_hook": "Passenger-km, Tonne-km (Absolute vs Commercial), Patient-days, kWh",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-10",
+      "pillar": "Costing",
+      "title": "Marginal Costing & CVP Analysis (Contribution, P/V Ratio, BEP, Margin of Safety)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "Contribution = S - VC; P/V = C/S; BEP(₹) = FC / (P/V); MoS = Actual Sales - BEP Sales = Profit / (P/V)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-11",
+      "pillar": "Costing",
+      "title": "Standard Costing & Variance Analysis (Material, Labour, Overhead, Sales Variances)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Hybrid",
+      "tier": "S",
+      "key_hook": "MCV = (SQ*SP) - (AQ*AP); MPV = AQ*(SP-AP); MUV = SP*(SQ-AQ); Idle time variance always Adverse",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "CST-12",
+      "pillar": "Costing",
+      "title": "Lean System & Innovation (JIT, Kaizen, 5S, TPM, Six Sigma, BPR, Cellular Mfg, ABC Costing)",
+      "upsc_overlap": "Mech-Ind",
+      "type": "Conceptual",
+      "tier": "S",
+      "key_hook": "High PYQ favorite! 5S (Seiri/Seiton/Seiso/Seiketsu/Shitsuke); 7+1 Wastes (TIMWOOD); Six Sigma 3.4 DPMO; DMAIC",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-01",
+      "pillar": "Companies Act 2013",
+      "title": "Ch III (Sec 23–32): Prospectus, Shelf Prospectus (1 yr), Red Herring & Abridged Prospectus",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 24 SEBI powers for listed cos; Sec 26 prospectus filing with RoC; Sec 31 Shelf max 1 yr; Sec 32 RHP 3 days prior",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-02",
+      "pillar": "Companies Act 2013",
+      "title": "Ch III (Sec 33–42): Civil/Criminal Liability, Minimum Subscription (90%), Private Placement (Sec 42)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 39 min sub 90%, refund 15d; Sec 42 max 200 persons/FY (excl QIB/ESOP), allot within 60d else refund 15d @ 12%",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-03",
+      "pillar": "Companies Act 2013",
+      "title": "Ch IV (Sec 43–55): Kinds of Share Capital, DVR, Sweat Equity (Sec 54), Preference Shares (Sec 55)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 52 Securities Premium 5 uses; Sec 53 prohibition of discount (except Sweat Equity); Sec 55 max 20 yrs (30 yrs infra)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-04",
+      "pillar": "Companies Act 2013",
+      "title": "Ch IV (Sec 56–66): Transfer/Transmission, Further Issue/Rights (Sec 62), Bonus (Sec 63), Reduction (Sec 66)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 56 SH-4 60d transfer, 1m certificate; Sec 62 Rights 15-30d offer; Sec 66 NCLT confirmation",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-05",
+      "pillar": "Companies Act 2013",
+      "title": "Ch IV (Sec 67–72): Buyback of Securities (Sec 68) & Debentures (Sec 71)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 68: <=10% Board res, <=25% Special res; 1-yr cooling off; extinguish within 7d; post D/E <= 2:1; 12m completion",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-06",
+      "pillar": "Companies Act 2013",
+      "title": "Ch VIII (Sec 123–127): Declaration & Payment of Dividend, Unpaid Account & IEPF",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 123 deposit in separate scheduled bank within 5 days; Sec 124 pay within 30d, unpaid a/c within 7d, IEPF after 7 yrs; Sec 127 18% p.a. penalty",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-07",
+      "pillar": "Companies Act 2013",
+      "title": "Ch X (Sec 139–142): Appointment, Rotation & Removal of Auditors",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 139: 1st auditor 30d Board/90d EGM; 5-yr term; Rotation: Ind 1×5y, Firm 2×5y + 5y cooling off; Sec 140 removal SR + CG approval",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-08",
+      "pillar": "Companies Act 2013",
+      "title": "Ch X (Sec 143–148): Powers/Duties, Fraud Reporting (≥₹1 Cr), Prohibited Services (Sec 144) & Cost Audit",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144 9 prohibited services; Sec 148 Cost Audit",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-09",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XI (Sec 149–151): Board Composition, Women Director, Independent Director & Small Shareholders' Director",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 149: Min 3 Public/2 Pvt/1 OPC, Max 15 (SR for >15); Resident 182d; ID 1/3rd listed, 2×5y + 3y cool-off; Sec 151 SSD 1000 or 1/10th, max 3y non-rotational",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-10",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XI (Sec 152–160): DIN (Sec 153–159), Rotational Directors (2/3rd & 1/3rd) & Casual Vacancy",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "A",
+      "key_hook": "Sec 152: 2/3rd rotational, 1/3rd retire at AGM; Sec 156 intimate DIN to Co within 1m; Sec 157 Co to RoC within 15d",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-11",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XI (Sec 161–172): Additional/Alternate/Nominee Director, Disqualifications (Sec 164), Max Directorships (Sec 165)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 161 Alternate if absent >=3m from India; Sec 165 max 20 cos (max 10 public); Sec 167 vacation if absent all BM for 12m",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-12",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XII (Sec 173–176): Board Meetings (4/yr, 120d gap, 7d notice) & Quorum (Sec 174)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 173: 1st BM within 30d, min 4/yr, max 120d gap, 7d notice; Sec 174 quorum 1/3rd or 2 whichever higher (Section 8: 25% or 8)",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-13",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XII (Sec 177–195): Audit Committee, NRC, SRC, CSR, Loans (Sec 185/186) & RPT (Sec 188)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 177 Audit Comm min 3 dir (majority ID); Sec 178 NRC min 3 NED (>=1/2 ID); Sec 186 max 60% PUC+FR+SP or 100% FR+SP; Sec 196 MD age 21–70",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    },
+    {
+      "id": "ACT-14",
+      "pillar": "Companies Act 2013",
+      "title": "Ch XXVII (Sec 407–434): NCLT, NCLAT, Appeals, Rectification (2 yrs) & Supreme Court Appeal (60+60d)",
+      "upsc_overlap": "None",
+      "type": "Statutory",
+      "tier": "S",
+      "key_hook": "Sec 408 NCLT, Sec 410 NCLAT; Sec 420 rectify order within 2 yrs; Sec 421 NCLAT appeal 45+45d; Sec 423 SC appeal 60+60d",
+      "status": "Not Started",
+      "fsrs_interval_days": 0
+    }
+  ],
+  "fsrs_flashcards": [
+    {
+      "id": "FC-01",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 123–124: Exact day limits for Dividend bank deposit, payment, unpaid transfer, and IEPF transfer?",
+      "a": "5 days (separate scheduled bank) -> 30 days (payment) -> 7 days (Unpaid Dividend A/c) -> 7 years (IEPF). Default penalty u/s 127: 18% p.a. simple interest + up to 2 yrs imprisonment."
+    },
+    {
+      "id": "FC-02",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 68 Buyback: Board vs Special Resolution limits, post-buyback D/E ratio, and extinguishment window?",
+      "a": "<=10% (Paid-up Equity + Free Reserves) via Board Res; <=25% (Total Paid-up + Free Reserves) via Special Res. Post-buyback Debt/Equity <= 2:1. Extinguish certificates within 7 days; 1-yr cooling off."
+    },
+    {
+      "id": "FC-03",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 42 Private Placement: Max offerees, allotment deadline, and refund interest?",
+      "a": "Max 200 persons in a FY (excluding QIBs & ESOPs); allot within 60 days of receipt of application money; else refund within 15 days, failing which 12% p.a. interest from 60th day."
+    },
+    {
+      "id": "FC-04",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 149 Independent Director & Sec 151 Small Shareholders' Director tenure rules?",
+      "a": "ID: max 2 consecutive terms of 5 yrs each + 3-yr cooling off; 1/3rd of listed board. SSD: elected by 1,000 or 1/10th small shareholders (<=₹20,000 nominal value), max 3 yrs, non-rotational, max 2 cos."
+    },
+    {
+      "id": "FC-05",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 173 & 174 Board Meeting cadence, notice, and quorum?",
+      "a": "First BM within 30d of incorporation; min 4/yr; max 120d gap; min 7 days written notice. Quorum: 1/3rd of total strength or 2 directors, whichever is higher."
+    },
+    {
+      "id": "FC-06",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 177 Audit Committee vs Sec 178 NRC composition?",
+      "a": "Audit Comm: min 3 directors with Independent Directors forming majority. NRC: min 3 Non-Executive Directors with at least 1/2 Independent Directors."
+    },
+    {
+      "id": "FC-07",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 420–423 NCLT/NCLAT/SC appeal & rectification timelines?",
+      "a": "Sec 420 NCLT rectification: 2 yrs. Sec 421 Appeal to NCLAT: 45d (+45d condonation). Sec 423 Appeal to Supreme Court (question of law): 60d (+60d condonation)."
+    },
+    {
+      "id": "FC-08",
+      "pillar": "Companies Act 2013",
+      "q": "Sec 139 Auditor Rotation & Sec 143(12) Fraud Reporting threshold?",
+      "a": "Individual: 1 term of 5 yrs; Firm: 2 terms of 5 yrs; 5-yr cooling off. Fraud >= ₹1 Cr: report to Board within 2d, await reply 45d, report to Central Govt within 15d (max 60d)."
+    },
+    {
+      "id": "FC-09",
+      "pillar": "Commerce & Accountancy",
+      "q": "DuPont ROE 3-Factor Formula & Ind AS 2 Inventory rule?",
+      "a": "ROE = Net Profit Margin × Asset Turnover × Equity Multiplier. Ind AS 2: Lower of Cost or NRV; LIFO strictly prohibited."
+    },
+    {
+      "id": "FC-10",
+      "pillar": "Commerce & Accountancy",
+      "q": "Ind AS 7 Cash Flow Classification for Non-Financial Enterprises: Interest Paid, Dividend Paid, Interest Received?",
+      "a": "Interest Paid = Financing; Dividend Paid = Financing; Interest & Dividend Received = Investing. (For Financial Enterprises: Interest paid/received & Dividend received = Operating)."
+    },
+    {
+      "id": "FC-11",
+      "pillar": "Commerce & Accountancy",
+      "q": "Sec 52: 5 permissible uses of Securities Premium Account?",
+      "a": "(1) Fully paid bonus shares, (2) Write off preliminary expenses, (3) Write off issue expenses/commission/discount on shares/debentures, (4) Premium on redemption of pref shares/debentures, (5) Buyback u/s 68."
+    },
+    {
+      "id": "FC-12",
+      "pillar": "Costing",
+      "q": "EOQ, Reorder Level, and Halsey vs Rowan Bonus Plan?",
+      "a": "EOQ = sqrt(2AO/C); ROL = Max Usage × Max Lead Time. Halsey = T*R + 0.5*(S-T)*R; Rowan = T*R + (T/S)*(S-T)*R (Rowan > Halsey when Time Saved < 50% of Std Time)."
+    },
+    {
+      "id": "FC-13",
+      "pillar": "Costing",
+      "q": "CVP Core Identities: P/V Ratio, BEP, Margin of Safety, and Angle of Incidence?",
+      "a": "P/V = Contribution/Sales = dProfit/dSales; BEP(₹) = FC / (P/V); MoS = Profit / (P/V). High Angle of Incidence + High MoS = strong monopoly/profitability."
+    },
+    {
+      "id": "FC-14",
+      "pillar": "Costing",
+      "q": "5S Japanese Terms & Six Sigma Defect Rate?",
+      "a": "Seiri (Sort), Seiton (Set in order), Seiso (Shine), Seiketsu (Standardize), Shitsuke (Sustain). Six Sigma = 3.4 defects per million opportunities (DPMO), DMAIC."
+    },
+    {
+      "id": "FC-15",
+      "pillar": "Finance",
+      "q": "Basel III India Capital Adequacy & Liquidity Ratios?",
+      "a": "Min CRAR 9% (Tier 1 >=7%, CET1 >=5.5%) + CCB 2.5% = 11.5% total. LCR >= 100% (30-day stress HQLA); NSFR >= 100% (1-yr stable funding)."
+    },
+    {
+      "id": "FC-16",
+      "pillar": "Finance",
+      "q": "Put-Call Parity & Modified Duration Formula?",
+      "a": "C + PV(K) = P + S (European options). Modified Duration = Macaulay Duration / (1 + y/k); approx % price change = -ModDur × dYield."
+    },
+    {
+      "id": "FC-17",
+      "pillar": "Finance",
+      "q": "NBFC Principal Business Criteria (50-50 Test) & 4 Scale-Based Layers?",
+      "a": "Financial assets > 50% of total assets AND income from financial assets > 50% of gross income. Layers: Base (NBFC-BL), Middle (ML), Upper (UL), Top (TL)."
+    },
+    {
+      "id": "FC-18",
+      "pillar": "Finance",
+      "q": "REITs vs InvITs vs AIFs minimum thresholds?",
+      "a": "REIT: >=80% completed rent-generating assets, distribute >=90% NDCF. AIF (Cat I/II/III): min investment ₹1 Cr (₹25L employees/directors)."
+    },
+    {
+      "id": "FC-19",
+      "pillar": "Management",
+      "q": "Blake-Mouton Managerial Grid 5 Coordinates?",
+      "a": "(1,1) Impoverished, (1,9) Country Club, (9,1) Authority-Compliance, (5,5) Middle-of-the-Road, (9,9) Team Management."
+    },
+    {
+      "id": "FC-20",
+      "pillar": "Management",
+      "q": "Vroom Expectancy vs Herzberg Two-Factor vs Alderfer ERG?",
+      "a": "Vroom: M = V × E × I. Herzberg: Hygiene prevents dissatisfaction (pay, policy); Motivators drive satisfaction (achievement, growth). Alderfer adds Frustration-Regression."
+    },
+    {
+      "id": "FC-21",
+      "pillar": "Management",
+      "q": "Mintzberg's 10 Managerial Roles (3 Groups)?",
+      "a": "Interpersonal (Figurehead, Leader, Liaison); Informational (Monitor, Disseminator, Spokesperson); Decisional (Entrepreneur, Disturbance Handler, Resource Allocator, Negotiator)."
+    },
+    {
+      "id": "FC-22",
+      "pillar": "Economics",
+      "q": "IS-LM Liquidity Trap vs Classical Case Policy Effectiveness?",
+      "a": "Liquidity Trap (horizontal LM): Monetary policy ineffective, Fiscal policy maximally effective (zero crowding out). Classical (vertical LM): Fiscal policy fully crowds out, Monetary maximally effective."
+    },
+    {
+      "id": "FC-23",
+      "pillar": "Economics",
+      "q": "Keynesian Spending Multiplier vs Tax Multiplier vs Balanced Budget Multiplier?",
+      "a": "Spending k = 1/(1-MPC); Tax kt = -MPC/(1-MPC); Balanced Budget (dG = dT) = +1."
+    },
+    {
+      "id": "FC-24",
+      "pillar": "Economics",
+      "q": "Monopoly Lerner Index & Mundell-Fleming Impossible Trinity?",
+      "a": "Lerner Index L = (P-MC)/P = 1/|Ed|. Impossible Trinity: Cannot simultaneously hold Fixed FX, Free Capital Mobility, and Independent Monetary Policy."
+    }
+  ],
+  "arena_prompts": [
+    {
+      "id": "ENG-01",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2025-26 PYQ",
+      "prompt": "Quick commerce in India: Sustainable retail revolution or unsustainable unit-economics trap?"
+    },
+    {
+      "id": "ENG-02",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2025-26 PYQ",
+      "prompt": "Role of social media in modern democratic elections: Democratizing voice or amplifying polarization?"
+    },
+    {
+      "id": "ENG-03",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2024 PYQ",
+      "prompt": "ESG compliance norms: Regulatory burden or long-term value catalyst for Indian corporates?"
+    },
+    {
+      "id": "ENG-04",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2024 PYQ",
+      "prompt": "Artificial Intelligence and human workers: Augmentation frontier or structural displacement?"
+    },
+    {
+      "id": "ENG-05",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2027-28 Forecast",
+      "prompt": "Finfluencers and retail investor protection: Balancing digital literacy with regulatory guardrails."
+    },
+    {
+      "id": "ENG-06",
+      "type": "Essay (250-270w, 30m)",
+      "year": "2027-28 Forecast",
+      "prompt": "T+0 settlement and algorithmic trading: Are Indian capital markets outpacing retail risk literacy?"
+    },
+    {
+      "id": "ENG-07",
+      "type": "Précis (140-160w + Title, 30m)",
+      "year": "2025-26 PYQ",
+      "prompt": "Summarize a 450-word macroeconomic passage on US–China tariff truces and global supply chain realignment in 140–160 words with a crisp title."
+    },
+    {
+      "id": "ENG-08",
+      "type": "Précis (140-160w + Title, 30m)",
+      "year": "2024 PYQ",
+      "prompt": "Summarize a 450-word passage on India's online gaming industry regulation and taxation in 140–160 words with a crisp title."
+    },
+    {
+      "id": "ENG-09",
+      "type": "RC (5 Qs, 40m)",
+      "year": "2025-26 PYQ",
+      "prompt": "AI data center expansion and freshwater stress: Extract 5 direct, evidence-anchored typed answers in 2–3 sentences each."
+    },
+    {
+      "id": "ENG-10",
+      "type": "RC (5 Qs, 40m)",
+      "year": "2024 PYQ",
+      "prompt": "Influencer marketing regulation and consumer trust: Answer 5 comprehension questions concisely without lifting verbatim paragraphs."
+    }
+  ],
+  "vacancy_formula_and_forecast": {
+    "mechanism": "Two-Regime Stock-Flow + Sanctioned-Cap Trigger (9/9 On/Off Cycle Hit Rate 2018-2026, RMSE 15.6 General posts vs Pure Attrition RMSE 91.6)",
+    "formula": "Headroom_Gap(t) = Sanctioned_Cap(t) - (PIP(t) + Active_Pipeline(t)); General cycle fires iff Headroom_Gap >= 80 AND no active General batch is mid-exam/pre-joining (9-12 mo lag).",
+    "rti_anchors_2026": [
+      {
+        "date": "2026-01-31",
+        "sanctioned_grade_af": 1166,
+        "pip": 1030,
+        "ongoing": 135,
+        "unnotified_gap": 1,
+        "source": "RTI Appeal 6796/2026"
+      },
+      {
+        "date": "2026-03-31",
+        "sanctioned_grade_af": 1166,
+        "pip": 1028,
+        "ongoing": 135,
+        "unnotified_gap": 3,
+        "source": "RTI Appeal 6862/2026"
+      },
+      {
+        "date": "2026-09-30",
+        "sanctioned_grade_af": 1166,
+        "pip": 1153,
+        "ongoing": 0,
+        "unnotified_gap": 13,
+        "source": "RTI Appeal 7175/2026"
+      },
+      {
+        "date": "2026-12-23",
+        "sanctioned_grade_af": "1337-1350+ (implied cap hike)",
+        "pip": 1153,
+        "ongoing": 184,
+        "unnotified_gap": 0,
+        "source": "Dec 23 2026 Advance Intimation (125 Gen / 184 Total)"
+      }
+    ],
+    "demographic_wave": {
+      "cohort_51_60_fy18": 77,
+      "cohort_51_60_fy26": 195,
+      "growth_multiple": "2.53x",
+      "steady_state_exits_per_yr": "35-40/yr (2027-2030)"
+    },
+    "forecast_2027_2030": [
+      {
+        "year": "2027 (Active)",
+        "general_forecast": "125 (LOCKED)",
+        "total_forecast": "184",
+        "note": "Detailed ad 29 Jan 2027; record General batch"
+      },
+      {
+        "year": "2028 (Late)",
+        "general_forecast": "55-68 (or Skip to early 2029)",
+        "total_forecast": "85-102 or 0",
+        "note": "Boundary year: fires if cap=1,350 & ~10% drop-off; slips if cap=1,337"
+      },
+      {
+        "year": "2029",
+        "general_forecast": "0 (Base) / 95-105 (Growth Cap Hike)",
+        "total_forecast": "0 / 159",
+        "note": "Depends on whether SEBI Board approves next +8% cap hike"
+      },
+      {
+        "year": "2030",
+        "general_forecast": "55-60 (Base)",
+        "total_forecast": "88",
+        "note": "Attrition alone crosses 80-post threshold every ~2 yrs"
+      }
+    ]
+  },
+  "competition_funnel_2025_26": {
+    "total_apps_all_streams": 86588,
+    "general_apps_inclusive": 50137,
+    "phase1_appeared_general": 29785,
+    "phase1_qualified_general": 5625,
+    "phase1_pass_rate_pct": 18.89,
+    "phase2_appeared_general": 5126,
+    "phase2_appeared_ur": 2855,
+    "interview_shortlisted_general": 235,
+    "interview_shortlisted_ur": 96,
+    "finally_selected_general": 77,
+    "finally_selected_ur": 30,
+    "appeared_to_final_odds": "1 in 386.8 (vs UPSC CSE 1 in 602; RBI Grade B 1 in 867 / 1,748)",
+    "estimated_serious_pool_general": "800-1,200 nationwide (~450-650 UR) — ~5x smaller than UPSC's ~5,000"
+  },
+  "exit_and_amc_rules_jul_2026": {
+    "source": "SEBI (Employees' Service) Regulations, 2001 (Amended upto 11 July 2026)",
+    "reg_55_3_amc_join": "1-year prior written approval to join any SEBI-registered intermediary (AMC, broker, AIF, PMS, IB) — applies to both resignation and retirement; 90-day deemed approval (Reg 55(5)).",
+    "reg_55_6_representation_ban": "NEW (11 Jul 2026): Strict 2-year ban on appearing before or representing anyone before/against SEBI in proceedings, adjudication, settlements, or approvals.",
+    "reg_54_2_negotiation_disclosure": "Must disclose all future employment negotiations within 1 month from the end of that month.",
+    "reg_64_1_direct_equity_ban": "Employee AND dependent family members strictly barred from fresh investment in direct stocks or derivatives while serving. Only regulated Mutual Funds, REITs, InvITs permitted (25% single-AMC cap).",
+    "realistic_amc_roles": "CCO, Head/VP Compliance, Regulatory Affairs, Legal, Risk, Operations/Trustee Oversight, Product Structuring, MII Regulatory ED — NOT direct Front-Office Equity Research/Fund Manager without CFA/Tier-1 MBA.",
+    "optimal_exit_timing": "Grade C/D (7-10+ yrs) commands ₹30-60L+ CCO/Director exits; 3-5 yr exits often flat vs SEBI's ₹23-29L all-in package."
+  }
+}

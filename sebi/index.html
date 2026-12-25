@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Exam: SEBI Grade A (84)</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root {
+    --bg: #fdfcf9;
+    --ink: #141414;
+    --primary: #1f3a5f;
+    --accent: #9a3412;
+    --border: #d6d1c7;
+    --surface: #f7f4ee;
+    --muted: #57534e;
+    --ok: #15803d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 14px 16px 48px; }
+  .hero-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .kicker { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+  h1 { font-family: Georgia, serif; font-size: 22px; line-height: 1.25; margin: 2px 0; }
+  .sub { font-size: 12.5px; color: var(--muted); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 7px 12px; border: 1px solid var(--border); border-radius: 7px;
+    background: #ffffff; color: var(--ink); font-size: 12px; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+  }
+  .btn:hover { background: var(--surface); }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+  .btn.accent { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+  .btn.sm { padding: 5px 9px; font-size: 11.5px; }
+  .tab-bar {
+    display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px;
+  }
+  .tab-btn {
+    padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px;
+    background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 700;
+    cursor: pointer;
+  }
+  .tab-btn.active { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .card {
+    border: 1px solid var(--border); border-radius: 10px; background: #ffffff;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .card.soft { background: var(--surface); }
+  .card-title { font-family: Georgia, serif; font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+  .card-sub { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-bottom: 14px;
+  }
+  .kpi {
+    border: 1px solid var(--border); border-radius: 8px; background: #ffffff; padding: 12px;
+  }
+  .kpi-lbl { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+  .kpi-val { font-family: Georgia, serif; font-size: 22px; font-weight: 700; margin: 2px 0; color: var(--ink); }
+  .kpi-sub { font-size: 11px; color: var(--muted); }
+  .alert-box {
+    border: 1px solid var(--accent); border-radius: 9px; background: #fdf4f0;
+    padding: 12px 14px; margin-bottom: 14px; font-size: 12.5px; color: var(--ink);
+  }
+  .slider-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 12px;
+  }
+  .slider-box {
+    border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 12px;
+  }
+  .slider-box input[type="range"] { width: 100%; accent-color: var(--primary); margin-top: 6px; }
+  .badge {
+    display: inline-block; padding: 3px 9px; border: 1px solid var(--border); border-radius: 999px;
+    font-size: 11px; font-weight: 700; background: var(--surface); color: var(--ink);
+  }
+  .badge.air1 { background: #15803d; border-color: #15803d; color: #fff; }
+  .badge.top10 { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .badge.sel { background: #d97706; border-color: #d97706; color: #fff; }
+  .badge.below { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .badge.tier-S { background: #1f3a5f; border-color: #1f3a5f; color: #fff; }
+  .badge.tier-A { background: #f7f4ee; border-color: #1f3a5f; color: #1f3a5f; }
+  .badge.tier-B { background: #f7f4ee; border-color: #d6d1c7; color: #57534e; }
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th {
+    background: var(--primary); color: #ffffff; text-align: left;
+    padding: 8px 10px; font-size: 11.5px; font-weight: 700; white-space: nowrap;
+  }
+  td { padding: 8px 10px; border-top: 1px solid var(--border); vertical-align: top; }
+  tr:nth-child(even) td { background: #faf8f4; }
+  .bar-row { display: grid; grid-template-columns: 185px 1fr 56px; gap: 8px; align-items: center; margin-bottom: 7px; font-size: 12px; }
+  @media(max-width:600px) { .bar-row { grid-template-columns: 120px 1fr 48px; font-size: 11px; } }
+  .bar-track { height: 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--primary); }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .in, .sel-in {
+    padding: 7px 10px; border: 1px solid var(--border); border-radius: 7px;
+    background: #ffffff; color: var(--ink); font-size: 12.5px;
+  }
+  .in { flex: 1; min-width: 180px; }
+  .topic-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 10px;
+  }
+  @media(max-width:640px) { .topic-grid { grid-template-columns: 1fr; } }
+  .t-card {
+    border: 1px solid var(--border); border-radius: 9px; background: #ffffff; padding: 12px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+  }
+  .t-card.hl { border-color: var(--accent); background: #fdf4f0; }
+  .t-title { font-family: Georgia, serif; font-size: 14.5px; font-weight: 700; line-height: 1.3; }
+  .t-hook { font-size: 12px; color: #3f3d38; }
+  .m-row { display: flex; gap: 4px; flex-wrap: wrap; }
+  .m-btn {
+    width: 28px; height: 26px; border: 1px solid var(--border); border-radius: 5px;
+    background: #ffffff; color: var(--ink); font-size: 11px; font-weight: 700; cursor: pointer;
+  }
+  .m-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+  .m-btn.active.lvl5 { background: var(--ok); border-color: var(--ok); }
+  .m-btn.active.lvl-low { background: #d97706; border-color: #d97706; }
+  .flip-card {
+    border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+    padding: 24px 20px; min-height: 190px; display: flex; flex-direction: column;
+    justify-content: center; cursor: pointer; text-align: center; margin-bottom: 12px;
+  }
+  .flip-card.revealed { background: #ffffff; border-color: var(--primary); }
+  .arena-ta {
+    width: 100%; min-height: 290px; padding: 14px; border: 1px solid var(--border);
+    border-radius: 8px; font-family: 'Courier New', monospace; font-size: 13.5px;
+    line-height: 1.6; background: #ffffff; color: var(--ink); resize: vertical;
+  }
+  .doc-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px;
+  }
+  .doc-card {
+    border: 1px solid var(--border); border-radius: 8px; padding: 12px; background: var(--surface);
+    text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 4px;
+  }
+  .doc-card:hover { border-color: var(--primary); background: #ffffff; }
+  .toast {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+    background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; z-index: 90; display: none;
+  }
+</style>
+</head>
+<body>
+<div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #d6d1c7;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
+  <a href="../arena/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Daily Practice</a>
+  <a href="../playbook/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Essay (12)</a>
+  <a href="../gs123/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 1-3 (83)</a>
+  <a href="../ethics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">GS 4 Ethics (42)</a>
+  <a href="../" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Psychology (206)</a>
+  <a href="./" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:700;line-height:1.2;padding:7px 3px;border:1px solid #141414;border-radius:6px;background:#141414;color:#ffffff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">SEBI (84)</a>
+  <a href="../vault/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Library</a>
+  <a href="../alpha/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Strategy</a>
+  <a href="../forensics/" style="flex:1;min-width:0;text-align:center;text-decoration:none;font-size:11px;font-weight:600;line-height:1.2;padding:7px 3px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Copy Lab</a>
+  <a href="../brain/" style="flex:0 0 auto;text-align:center;text-decoration:none;font-size:11px;font-weight:700;line-height:1.2;padding:7px 9px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#1f3a5f;white-space:nowrap;">Brain</a>
+</div>
+
+<div class="wrap">
+  <div class="hero-card">
+    <div>
+      <div class="kicker">SEBI Grade A (General Stream) &middot; v5.2 Quant Conquest OS</div>
+      <h1>SEBI Grade A Quant Conquest Hub</h1>
+      <div class="sub">84 Bounded Paper-2 Topics &middot; 24 Spaced-Recall Cards &middot; Phase 2 IBPS-Bug Typing Arena &middot; Vacancy Trigger Model</div>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+      <span class="badge" id="hdrMastery">0% Mastery (0/84)</span>
+      <a class="btn primary sm" href="../brain/?exam=sebi">Open SEBI Brain Map (91) &rarr;</a>
+      <button class="btn sm" id="btnExport">Export JSON</button>
+      <button class="btn sm" id="btnImport">Import JSON</button>
+      <input type="file" id="importInput" accept=".json" style="display:none;" />
+    </div>
+  </div>
+
+  <div class="tab-bar" role="tablist">
+    <button class="tab-btn active" data-tab="audit">1. Quant Audit &amp; Simulator</button>
+    <button class="tab-btn" data-tab="vault">2. 84-Topic Syllabus Grid</button>
+    <button class="tab-btn" data-tab="fsrs">3. 24-Card Recall Deck</button>
+    <button class="tab-btn" data-tab="arena">4. Phase 2 Typing Arena</button>
+    <button class="tab-btn" data-tab="strategy">5. Vacancy, Funnel &amp; Docs</button>
+  </div>
+
+  <!-- TAB 1: AUDIT & SIMULATOR -->
+  <section class="tab-panel active" id="tab-audit">
+    <div class="alert-box">
+      <div class="kicker" style="margin-bottom:2px;">23 Dec 2026 Eligibility Guardrail &middot; 125 Record General Vacancies</div>
+      <div id="eligAlertText">Loading eligibility intimation...</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Interactive Phase 2 + Interview Merit Simulator</div>
+      <div class="card-sub">Weights: Phase 2 Paper 1 English (28.33%) + Paper 2 Six Pillars (56.67%) + Phase 3 Interview (15.00%). TWS = (P1 &times; 1/3) + (P2 &times; 2/3). Final = 0.85 &times; TWS + Interview.</div>
+      <div class="slider-grid">
+        <div class="slider-box">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;">
+            <span>Phase 2 P1 — English</span><span id="valP1">66.0 / 100</span>
+          </div>
+          <input type="range" id="slP1" min="30" max="80" step="0.5" value="66" />
+          <div class="sub">UR band typically 61.5–68.0 (min 30%)</div>
+        </div>
+        <div class="slider-box">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;">
+            <span>Phase 2 P2 — 6 Pillars</span><span id="valP2">78.0 / 100</span>
+          </div>
+          <input type="range" id="slP2" min="40" max="90" step="0.5" value="78" />
+          <div class="sub">100 MCQs, -0.25 neg (min 40%)</div>
+        </div>
+        <div class="slider-box">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;">
+            <span>Phase 3 — Interview</span><span id="valInt">11.5 / 15</span>
+          </div>
+          <input type="range" id="slInt" min="6" max="15" step="0.5" value="11.5" />
+          <div class="sub">Psychometric + board panel (15%)</div>
+        </div>
+      </div>
+      <div class="kpi-grid" style="margin-bottom:0;">
+        <div class="kpi">
+          <div class="kpi-lbl">Phase 2 TWS (/100)</div>
+          <div class="kpi-val" id="outTws">--</div>
+          <div class="kpi-sub">2025–26 UR Cutoff: 66.50</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-lbl">Final Merit (/100)</div>
+          <div class="kpi-val" id="outFinal">--</div>
+          <div class="kpi-sub">2025–26 UR Cutoff: 70.29</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-lbl">Projected Band</div>
+          <div style="margin-top:6px;"><span class="badge" id="outBadge">--</span></div>
+          <div class="kpi-sub" style="margin-top:6px;">AIR-1 &ge; 76.83 &middot; Top-10 &ge; 73.13 &middot; UR &ge; 70.29</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">2020–2026 Pillar Volatility &amp; Numerical Collapse (24.5% &rarr; 7.0%)</div>
+      <div class="card-sub">Numerical questions fell from 12/49 (24.5%) in 2022 to 9/100 (9.0%) in 2024 and 7/100 (7.0%) in 2025–26. Numbers show total Qs (numericals in parentheses).</div>
+      <div class="tbl-wrap"><table id="tblVolatility"></table></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Zero-Look-Ahead Out-of-Sample Backtest (2020–2025/26)</div>
+      <div class="card-sub">Greedy ROI chasing fails 0/4 cycles due to pillar weight variance; Tail-Risk floor + Empirical Bayes + Spaced Recall clears 4/4 cycles.</div>
+      <div class="tbl-wrap"><table id="tblOos"></table></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Predictability Index: SEBI Grade A vs UPSC CSE</div>
+      <div class="card-sub">Scored across Bounded Syllabus (25), Static Nature (25), Scoring Objectivity (25), Cutoff Stability (15), and Weight Predictability (10).</div>
+      <div id="predBars" style="margin-bottom:12px;"></div>
+      <div class="tbl-wrap"><table id="tblPred"></table></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Monte Carlo Paper 2 Score-to-Rank Frontier</div>
+      <div class="card-sub">Simulated conversion from Phase 2 Paper 2 score to UR selection, Top-10, and AIR-1 probability.</div>
+      <div class="tbl-wrap"><table id="tblMc"></table></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: 84-TOPIC VAULT -->
+  <section class="tab-panel" id="tab-vault">
+    <div class="kpi-grid" id="vaultKpis"></div>
+    <div class="card">
+      <div class="filter-row">
+        <input class="in" id="vSearch" type="search" placeholder="Search 84 topics, section numbers (Sec 68, Sec 123), formulas (DuPont, EOQ), thinkers..." />
+        <select class="sel-in" id="vPillar"><option value="ALL">All 6 Pillars</option></select>
+        <select class="sel-in" id="vTier">
+          <option value="ALL">All Tiers</option>
+          <option value="S">Tier S (Core High-ROI)</option>
+          <option value="A">Tier A (Important)</option>
+          <option value="B">Tier B (Tail Cover)</option>
+        </select>
+        <select class="sel-in" id="vOverlap">
+          <option value="ALL">All Overlap Types</option>
+          <option value="OVERLAP">UPSC / Psych / Mech Overlap</option>
+          <option value="NONE">Net-New Only</option>
+        </select>
+      </div>
+      <div class="sub" id="vCount" style="margin-bottom:10px;">Showing 84 / 84 topics</div>
+      <div class="topic-grid" id="vGrid"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: 24-CARD RECALL DECK -->
+  <section class="tab-panel" id="tab-fsrs">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-lbl">Due Today</div><div class="kpi-val" id="fcDue">24</div><div class="kpi-sub">Cards needing recall</div></div>
+      <div class="kpi"><div class="kpi-lbl">Reviewed</div><div class="kpi-val" id="fcRev">0</div><div class="kpi-sub">Total scheduled cards</div></div>
+      <div class="kpi"><div class="kpi-lbl">Deck Size</div><div class="kpi-val" id="fcTotal">24</div><div class="kpi-sub">Companies Act &amp; Core Formulas</div></div>
+    </div>
+    <div class="card">
+      <div class="filter-row" style="justify-content:space-between;">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <select class="sel-in" id="fcPillar"><option value="ALL">All Pillars</option></select>
+          <label style="font-size:12px;display:flex;align-items:center;gap:5px;cursor:pointer;">
+            <input type="checkbox" id="fcDueOnly" /> Due Only
+          </label>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <span class="badge" id="fcIdxLbl">Card 1 / 24</span>
+          <button class="btn sm" id="fcResetDeck">Reset Deck</button>
+        </div>
+      </div>
+      <div class="flip-card" id="fcCard">
+        <div class="kicker" id="fcMeta" style="margin-bottom:6px;">--</div>
+        <div id="fcText" style="font-family:Georgia,serif;font-size:18px;line-height:1.45;color:var(--ink);"></div>
+        <div class="sub" id="fcHint" style="margin-top:12px;">Click card (or Space) to reveal answer</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+        <button class="btn" data-rate="1">Again (1d)</button>
+        <button class="btn" data-rate="3">Hard (3d)</button>
+        <button class="btn primary" data-rate="7">Good (7d)</button>
+        <button class="btn accent" data-rate="18">Easy (18d)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: DESCRIPTIVE ENGLISH ARENA -->
+  <section class="tab-panel" id="tab-arena">
+    <div class="card">
+      <div class="card-title">Phase 2 Descriptive English Typing Arena (60 Min &middot; 28.33% Merit)</div>
+      <div class="card-sub">Spellcheck is disabled to replicate the real IBPS exam interface. Target zones: Essay 250–270 words (30m), Pr&eacute;cis 140–160 words (30m).</div>
+      <div class="filter-row">
+        <select class="sel-in" id="arPromptSel" style="flex:1;min-width:240px;"></select>
+        <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
+          <input type="checkbox" id="arBugMode" checked /> IBPS UI Bug Mode
+        </label>
+      </div>
+      <div class="card soft" style="padding:12px 14px;margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+          <span class="badge" id="arType">--</span>
+          <span class="badge" id="arYear">--</span>
+        </div>
+        <div id="arPromptText" style="font-family:Georgia,serif;font-size:15px;font-weight:700;"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+        <div style="display:flex;gap:6px;align-items:center;">
+          <span class="badge" id="arTimer" style="font-size:13px;padding:5px 11px;">60:00</span>
+          <button class="btn sm primary" id="arStart">Start</button>
+          <button class="btn sm" id="arPause">Pause</button>
+          <button class="btn sm" id="arReset">Reset</button>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="badge" id="arWords">0 words</span>
+          <span class="badge" id="arTarget">Target: --</span>
+        </div>
+      </div>
+      <div id="arBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;">
+        <strong>IBPS UI Bug Warning:</strong> Detected <code>Space + Enter</code> (or trailing space before newline). In the live IBPS console this can swallow words or jump cursor focus — avoid trailing spaces before pressing Enter!
+      </div>
+      <textarea class="arena-ta" id="arTextarea" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (spellcheck disabled, draft auto-saved locally)..."></textarea>
+    </div>
+  </section>
+
+  <!-- TAB 5: STRATEGY, VACANCY, FUNNEL & DOCS -->
+  <section class="tab-panel" id="tab-strategy">
+    <div class="card">
+      <div class="card-title">SEBI Master PDFs &amp; Tracker Workbook</div>
+      <div class="card-sub">Stored locally in <code>sebi/docs/</code> (all 753 frozen UPSC Vault files remain untouched).</div>
+      <div class="doc-grid">
+        <a class="doc-card" href="./docs/01_SEBI_Quant_Audit_v1_to_v5_Master_Report.pdf" target="_blank" rel="noopener">
+          <span class="kicker">PDF Report</span>
+          <strong>01 SEBI Quant Audit (v1–v5)</strong>
+          <span class="sub">Backtest, numerical collapse &amp; cutoffs</span>
+        </a>
+        <a class="doc-card" href="./docs/03_SEBI_Paper2_6_Pillar_Master_Study_Vault.pdf" target="_blank" rel="noopener">
+          <span class="kicker">PDF Study Vault</span>
+          <strong>03 Paper 2 Six-Pillar Study Vault</strong>
+          <span class="sub">84 bounded micro-topics &amp; traps</span>
+        </a>
+        <a class="doc-card" href="./docs/04_SEBI_Phase2_Descriptive_English_Syntax_Engine.pdf" target="_blank" rel="noopener">
+          <span class="kicker">PDF Playbook</span>
+          <strong>04 Phase 2 English Syntax Engine</strong>
+          <span class="sub">Essay, Pr&eacute;cis &amp; RC frameworks</span>
+        </a>
+        <a class="doc-card" href="./docs/02_SEBI_Quant_Audit_and_Master_Tracker.xlsx" target="_blank" rel="noopener">
+          <span class="kicker">Excel Workbook</span>
+          <strong>02 Quant Audit &amp; Master Tracker</strong>
+          <span class="sub">Interactive spreadsheet &amp; formulas</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Vacancy Trigger Model &amp; 2027–2030 Forecast</div>
+      <div class="card-sub" id="vacMech">--</div>
+      <div class="card soft" style="padding:10px 12px;font-family:monospace;font-size:12px;margin-bottom:12px;" id="vacFormula"></div>
+      <div class="kpi-grid" id="vacWaveKpis"></div>
+      <div class="tbl-wrap" style="margin-bottom:12px;"><table id="tblRti"></table></div>
+      <div class="tbl-wrap"><table id="tblForecast"></table></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">2025–26 Serious Competition Funnel (1 in 386.8 Odds)</div>
+      <div class="card-sub">~5x smaller serious cohort than UPSC CSE (~800–1,200 nationwide vs ~5,000 in UPSC).</div>
+      <div id="funnelBars" style="margin-bottom:12px;"></div>
+      <div class="kpi-grid" id="funnelKpis"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">July 11, 2026 Exit, AMC Cooling-Off &amp; Reg 64 Direct-Equity Ban</div>
+      <div class="card-sub" id="exitSource">--</div>
+      <div id="exitList" style="display:grid;gap:8px;"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">UPSC 2028 + SEBI 2027–28 Zero-Cannibalization Calendar</div>
+      <div class="card-sub">Full SEBI pause from March to August 2028 protects UPSC CSE 2028 Prelims (May 28) &amp; Mains (Aug 25–Sep 3).</div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Window</th><th>Primary Focus</th><th>SEBI Mode</th><th>Weekly Hours Split</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Dec 2026 – Feb 2027</strong></td><td>SEBI 2027 Early Shot (if eligible) + UPSC Core</td><td>Active Sprint (125 Gen ad 29 Jan 2027)</td><td>60% UPSC / 40% SEBI (Overlap: Econ, Org Psych, Ethics)</td></tr>
+            <tr><td><strong>Mar 2027 – Sep 2027</strong></td><td>UPSC Optional (Psych Core-160) + GS4 + Essay</td><td>Light Spaced Recall (24-card deck)</td><td>85% UPSC / 15% SEBI</td></tr>
+            <tr><td><strong>Oct 2027 – Feb 2028</strong></td><td>SEBI 6-Pillar Mock Consolidation + UPSC Prelims Base</td><td>Moderate Maintenance + Typing Arena</td><td>75% UPSC / 25% SEBI</td></tr>
+            <tr><td><strong>Mar 2028 – Aug 2028</strong></td><td>UPSC CSE 2028 Prelims &amp; Mains Lock</td><td><strong>FULL PAUSE (0h new SEBI)</strong></td><td>100% UPSC CSE 2028</td></tr>
+            <tr><td><strong>Sep 2028 – Dec 2028</strong></td><td>SEBI 2028 Primary Backup + UPSC PT Prep</td><td>Full 240–320h AIR-1 Push</td><td>75% SEBI / 25% UPSC PT</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function() {
+  const STORE_KEY = 'sebi_quant_os_v1';
+  let PORTAL = null;
+  let state = loadState();
+
+  function loadState() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+      return {
+        mastery: (raw && raw.mastery && typeof raw.mastery === 'object') ? raw.mastery : {},
+        fsrs: (raw && raw.fsrs && typeof raw.fsrs === 'object') ? raw.fsrs : {},
+        arenaDrafts: (raw && raw.arenaDrafts && typeof raw.arenaDrafts === 'object') ? raw.arenaDrafts : {},
+        updatedAt: raw.updatedAt || 0
+      };
+    } catch (e) {
+      return { mastery: {}, fsrs: {}, arenaDrafts: {}, updatedAt: 0 };
+    }
+  }
+  function saveState() {
+    state.updatedAt = Date.now();
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(showToast._tm);
+    showToast._tm = setTimeout(() => { t.style.display = 'none'; }, 2400);
+  }
+  function esc(s) {
+    return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  // Tabs & Hash Routing
+  function switchTab(tab, updateHash) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tab));
+    if (updateHash !== false) history.replaceState(null, '', '#' + tab);
+  }
+  document.querySelectorAll('.tab-btn').forEach(b => {
+    b.addEventListener('click', () => switchTab(b.dataset.tab));
+  });
+
+  function updateHeaderMastery() {
+    if (!PORTAL) return;
+    const topics = PORTAL.micro_topics_84;
+    const mastered = topics.filter(t => (Number(state.mastery[t.id]) || 0) >= 4).length;
+    const pct = Math.round((mastered / topics.length) * 100);
+    document.getElementById('hdrMastery').textContent = `${pct}% Mastery (${mastered}/${topics.length})`;
+  }
+
+  // --- TAB 1: AUDIT & SIMULATOR ---
+  function calcSim() {
+    const p1 = parseFloat(document.getElementById('slP1').value);
+    const p2 = parseFloat(document.getElementById('slP2').value);
+    const iv = parseFloat(document.getElementById('slInt').value);
+    document.getElementById('valP1').textContent = `${p1.toFixed(1)} / 100`;
+    document.getElementById('valP2').textContent = `${p2.toFixed(1)} / 100`;
+    document.getElementById('valInt').textContent = `${iv.toFixed(1)} / 15`;
+    const tws = (p1 / 3) + (p2 * 2 / 3);
+    const fin = (tws * 0.85) + iv;
+    document.getElementById('outTws').textContent = tws.toFixed(2);
+    document.getElementById('outFinal').textContent = fin.toFixed(2);
+    const badge = document.getElementById('outBadge');
+    badge.className = 'badge';
+    if (fin >= 76.83) { badge.classList.add('air1'); badge.textContent = 'AIR-1 ZONE (>=76.83)'; }
+    else if (fin >= 73.13) { badge.classList.add('top10'); badge.textContent = 'TOP-10 UR (>=73.13)'; }
+    else if (fin >= 70.29) { badge.classList.add('sel'); badge.textContent = 'UR SELECTED (>=70.29)'; }
+    else { badge.classList.add('below'); badge.textContent = 'BELOW UR CUTOFF (<70.29)'; }
+  }
+  ['slP1','slP2','slInt'].forEach(id => document.getElementById(id).addEventListener('input', calcSim));
+
+  function renderAudit() {
+    document.getElementById('eligAlertText').textContent = PORTAL.meta.critical_eligibility_alert;
+    calcSim();
+
+    const pillars = ['Comm & Acct', 'Management', 'Finance', 'Economics', 'Costing', 'Cos Act'];
+    const pyq = PORTAL.quant_audit.pyq_counts;
+    const num = PORTAL.quant_audit.numerical_counts;
+    const yrs = Object.keys(pyq);
+    let vh = `<thead><tr><th>Cycle</th>${pillars.map(p => `<th>${p}</th>`).join('')}<th>Total Qs</th><th>Numericals (%)</th><th>UR Final Cutoff</th></tr></thead><tbody>`;
+    yrs.forEach(yr => {
+      const pq = pyq[yr], nm = num[yr];
+      const totQ = pq.reduce((a,b) => a+b, 0);
+      const totN = nm.reduce((a,b) => a+b, 0);
+      const pct = totQ ? (totN / totQ * 100).toFixed(1) : '0.0';
+      const cut = PORTAL.quant_audit.ur_cutoffs.final[yr];
+      vh += `<tr><td><strong>${esc(yr)}</strong></td>${pq.map((q,i) => `<td>${q} <span style="color:var(--muted);">(${nm[i]})</span></td>`).join('')}<td><strong>${totQ}</strong></td><td><strong>${totN} (${pct}%)</strong></td><td>${cut}</td></tr>`;
+    });
+    vh += '</tbody>';
+    document.getElementById('tblVolatility').innerHTML = vh;
+
+    let oh = '<thead><tr><th>Strategy</th><th>Hours</th><th>Avg P2</th><th>Avg Final</th><th>Worst Margin</th><th>Cycles Cleared</th></tr></thead><tbody>';
+    PORTAL.quant_audit.oos_strategies.forEach(s => {
+      oh += `<tr><td><strong>${esc(s.strategy)}</strong></td><td>${s.total_hours}h</td><td>${s.avg_p2.toFixed(2)}</td><td>${s.avg_final.toFixed(2)}</td><td style="color:${s.worst_final_margin>=0?'var(--ok)':'var(--accent)'};font-weight:700;">${s.worst_final_margin>=0?'+':''}${s.worst_final_margin.toFixed(2)}</td><td><strong>${s.years_cleared} / 4</strong></td></tr>`;
+    });
+    oh += '</tbody>';
+    document.getElementById('tblOos').innerHTML = oh;
+
+    const preds = PORTAL.quant_audit.predictability_vs_upsc;
+    document.getElementById('predBars').innerHTML = preds.map(pr => `
+      <div class="bar-row">
+        <div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(pr.exam)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pr.total}%;background:${pr.exam.startsWith('SEBI')?'#1f3a5f':'#9a3412'};"></div></div>
+        <div style="font-weight:700;text-align:right;">${pr.total}/100</div>
+      </div>`).join('');
+    document.getElementById('tblPred').innerHTML = '<thead><tr><th>Exam / Paper</th><th>Total</th><th>Bounded</th><th>Static</th><th>Obj.</th><th>Cutoff</th><th>Wt.</th><th>Key Driver</th></tr></thead><tbody>' +
+      preds.map(pr => `<tr><td><strong>${esc(pr.exam)}</strong></td><td><strong>${pr.total}</strong></td><td>${pr.bounded}</td><td>${pr.static}</td><td>${pr.objectivity}</td><td>${pr.cutoff}</td><td>${pr.weights}</td><td>${esc(pr.note)}</td></tr>`).join('') + '</tbody>';
+
+    document.getElementById('tblMc').innerHTML = '<thead><tr><th>Paper 2 Score</th><th>Mean Final</th><th>P(UR Select)</th><th>P(Top-10)</th><th>P(AIR-1)</th></tr></thead><tbody>' +
+      PORTAL.quant_audit.monte_carlo_frontier.map(r => `<tr><td><strong>${r.p2_score}</strong></td><td>${r.mean_final.toFixed(2)}</td><td>${r.p_select_ur.toFixed(1)}%</td><td>${r.p_top10.toFixed(1)}%</td><td><strong>${r.p_air1.toFixed(1)}%</strong></td></tr>`).join('') + '</tbody>';
+  }
+
+  // --- TAB 2: 84-TOPIC VAULT ---
+  let highlightTopicId = null;
+  function initVaultFilters() {
+    const pillars = Array.from(new Set(PORTAL.micro_topics_84.map(t => t.pillar))).sort();
+    const sel = document.getElementById('vPillar');
+    sel.innerHTML = '<option value="ALL">All 6 Pillars</option>' + pillars.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+    ['vSearch','vPillar','vTier','vOverlap'].forEach(id => {
+      document.getElementById(id).addEventListener(id === 'vSearch' ? 'input' : 'change', renderVault);
+    });
+  }
+
+  function renderVault() {
+    const topics = PORTAL.micro_topics_84;
+    const q = document.getElementById('vSearch').value.trim().toLowerCase();
+    const pil = document.getElementById('vPillar').value;
+    const tier = document.getElementById('vTier').value;
+    const ov = document.getElementById('vOverlap').value;
+
+    const m45 = topics.filter(t => (Number(state.mastery[t.id]) || 0) >= 4).length;
+    const m13 = topics.filter(t => { const l = Number(state.mastery[t.id]) || 0; return l >= 1 && l <= 3; }).length;
+    const m01 = topics.filter(t => (Number(state.mastery[t.id]) || 0) <= 1).length;
+    document.getElementById('vaultKpis').innerHTML = `
+      <div class="kpi"><div class="kpi-lbl">Mastered (Lv 4–5)</div><div class="kpi-val">${m45} / ${topics.length}</div><div class="kpi-sub">Synced with /brain/</div></div>
+      <div class="kpi"><div class="kpi-lbl">In Progress (Lv 1–3)</div><div class="kpi-val">${m13}</div><div class="kpi-sub">Active revision</div></div>
+      <div class="kpi"><div class="kpi-lbl">Weakest (Lv 0–1)</div><div class="kpi-val" style="color:var(--accent);">${m01}</div><div class="kpi-sub">Priority drills</div></div>
+      <div class="kpi"><div class="kpi-lbl">Tier S Core</div><div class="kpi-val">${topics.filter(t => t.tier === 'S').length}</div><div class="kpi-sub">Highest ROI topics</div></div>
+    `;
+
+    const shown = topics.filter(t => {
+      if (pil !== 'ALL' && t.pillar !== pil) return false;
+      if (tier !== 'ALL' && t.tier !== tier) return false;
+      const hasOv = t.upsc_overlap && t.upsc_overlap !== 'None';
+      if (ov === 'OVERLAP' && !hasOv) return false;
+      if (ov === 'NONE' && hasOv) return false;
+      if (q) {
+        const hay = `${t.id} ${t.pillar} ${t.title} ${t.key_hook} ${t.upsc_overlap} ${t.type}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    document.getElementById('vCount').textContent = `Showing ${shown.length} / ${topics.length} topics`;
+
+    document.getElementById('vGrid').innerHTML = shown.map(t => {
+      const lvl = Number(state.mastery[t.id]) || 0;
+      const hl = highlightTopicId === t.id ? ' hl' : '';
+      const ovBadge = t.upsc_overlap && t.upsc_overlap !== 'None' ? `<span class="badge">${esc(t.upsc_overlap)}</span>` : '';
+      return `<div class="t-card${hl}" id="topic-${esc(t.id)}">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;flex-wrap:wrap;">
+            <span style="font-size:11px;font-weight:700;color:var(--accent);">${esc(t.id)} &middot; ${esc(t.pillar)}</span>
+            <div style="display:flex;gap:4px;">
+              <span class="badge tier-${esc(t.tier)}">Tier ${esc(t.tier)}</span>
+              ${ovBadge}
+            </div>
+          </div>
+          <div class="t-title">${esc(t.title)}</div>
+          <div class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;border-top:1px solid var(--border);padding-top:8px;">
+          <div class="m-row">
+            ${[0,1,2,3,4,5].map(n => `<button class="m-btn ${lvl===n ? 'active' + (n===5?' lvl5':(n<=2?' lvl-low':'')) : ''}" data-tid="${esc(t.id)}" data-lvl="${n}">${n}</button>`).join('')}
+          </div>
+          <span style="font-size:11px;font-weight:700;color:var(--muted);">Lv ${lvl}/5</span>
+        </div>
+      </div>`;
+    }).join('');
+
+    document.querySelectorAll('#vGrid .m-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.mastery[btn.dataset.tid] = Number(btn.dataset.lvl);
+        saveState();
+        updateHeaderMastery();
+        renderVault();
+      });
+    });
+  }
+
+  // --- TAB 3: 24-CARD RECALL DECK ---
+  let fcQueue = [];
+  let fcPos = 0;
+  let fcRevealed = false;
+  function initFsrs() {
+    const pils = Array.from(new Set(PORTAL.fsrs_flashcards.map(c => c.pillar))).sort();
+    document.getElementById('fcPillar').innerHTML = '<option value="ALL">All Pillars</option>' + pils.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+    document.getElementById('fcPillar').addEventListener('change', () => { fcPos = 0; fcRevealed = false; renderFsrs(); });
+    document.getElementById('fcDueOnly').addEventListener('change', () => { fcPos = 0; fcRevealed = false; renderFsrs(); });
+    document.getElementById('fcCard').addEventListener('click', () => { fcRevealed = !fcRevealed; renderFsrsCard(); });
+    document.getElementById('fcResetDeck').addEventListener('click', () => {
+      state.fsrs = {};
+      saveState();
+      fcPos = 0; fcRevealed = false;
+      renderFsrs();
+      showToast('Recall deck reset');
+    });
+    document.querySelectorAll('#tab-fsrs [data-rate]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!fcQueue.length) return;
+        const card = fcQueue[fcPos % fcQueue.length];
+        const days = Number(btn.dataset.rate);
+        const prev = state.fsrs[card.id] || { reps: 0 };
+        state.fsrs[card.id] = {
+          interval: days,
+          due: Date.now() + days * 86400000,
+          reps: prev.reps + 1,
+          lastRating: btn.textContent.trim()
+        };
+        saveState();
+        fcRevealed = false;
+        fcPos = (fcPos + 1) % Math.max(1, fcQueue.length);
+        renderFsrs();
+        showToast(`Scheduled ${card.id} in ${days} day(s)`);
+      });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.code === 'Space' && document.getElementById('tab-fsrs').classList.contains('active') && e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+        e.preventDefault();
+        fcRevealed = !fcRevealed;
+        renderFsrsCard();
+      }
+    });
+  }
+  function renderFsrs() {
+    const now = Date.now();
+    const all = PORTAL.fsrs_flashcards;
+    const dueCount = all.filter(c => !state.fsrs[c.id] || state.fsrs[c.id].due <= now).length;
+    const revCount = Object.keys(state.fsrs).length;
+    document.getElementById('fcDue').textContent = dueCount;
+    document.getElementById('fcRev').textContent = revCount;
+    document.getElementById('fcTotal').textContent = all.length;
+
+    const pil = document.getElementById('fcPillar').value;
+    const dueOnly = document.getElementById('fcDueOnly').checked;
+    fcQueue = all.filter(c => {
+      if (pil !== 'ALL' && c.pillar !== pil) return false;
+      if (dueOnly && state.fsrs[c.id] && state.fsrs[c.id].due > now) return false;
+      return true;
+    });
+    if (fcPos >= fcQueue.length) fcPos = 0;
+    renderFsrsCard();
+  }
+  function renderFsrsCard() {
+    const box = document.getElementById('fcCard');
+    if (!fcQueue.length) {
+      document.getElementById('fcIdxLbl').textContent = '0 / 0';
+      document.getElementById('fcMeta').textContent = 'ALL CAUGHT UP';
+      document.getElementById('fcText').textContent = 'No cards due in this filter. Uncheck "Due Only" to practice ahead.';
+      document.getElementById('fcHint').textContent = '';
+      box.classList.remove('revealed');
+      return;
+    }
+    const c = fcQueue[fcPos];
+    const sched = state.fsrs[c.id];
+    document.getElementById('fcIdxLbl').textContent = `Card ${fcPos + 1} / ${fcQueue.length}`;
+    document.getElementById('fcMeta').textContent = `${c.id} · ${c.pillar}${sched ? ' · Last: ' + sched.interval + 'd' : ' · New'}`;
+    document.getElementById('fcText').textContent = fcRevealed ? c.a : c.q;
+    document.getElementById('fcHint').textContent = fcRevealed ? 'Answer shown — rate recall below' : 'Click card (or Space) to reveal answer';
+    box.classList.toggle('revealed', fcRevealed);
+  }
+
+  // --- TAB 4: DESCRIPTIVE ENGLISH ARENA ---
+  let arSec = 3600;
+  let arInt = null;
+  let arCurrent = null;
+  function initArena() {
+    const sel = document.getElementById('arPromptSel');
+    sel.innerHTML = PORTAL.arena_prompts.map(p => `<option value="${esc(p.id)}">${esc(p.id)} · ${esc(p.type)} — ${esc(p.prompt.slice(0,55))}${p.prompt.length>55?'...':''}</option>`).join('');
+    sel.addEventListener('change', loadArenaPrompt);
+    loadArenaPrompt();
+
+    const ta = document.getElementById('arTextarea');
+    ta.addEventListener('input', () => {
+      updateArenaWords();
+      if (arCurrent) {
+        state.arenaDrafts[arCurrent.id] = { text: ta.value, updatedAt: Date.now() };
+        saveState();
+      }
+    });
+    ta.addEventListener('keydown', e => {
+      if (!document.getElementById('arBugMode').checked) return;
+      if (e.key === 'Enter') {
+        const pos = ta.selectionStart || 0;
+        if (pos > 0 && ta.value[pos - 1] === ' ') {
+          document.getElementById('arBugWarn').style.display = 'block';
+        }
+      }
+    });
+    ta.addEventListener('wheel', e => {
+      if (document.getElementById('arBugMode').checked) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+
+    document.getElementById('arStart').addEventListener('click', () => {
+      if (arInt) return;
+      arInt = setInterval(() => {
+        if (arSec > 0) { arSec--; fmtArTimer(); }
+        else { clearInterval(arInt); arInt = null; showToast('60-minute timer complete!'); }
+      }, 1000);
+    });
+    document.getElementById('arPause').addEventListener('click', () => { clearInterval(arInt); arInt = null; });
+    document.getElementById('arReset').addEventListener('click', () => { clearInterval(arInt); arInt = null; arSec = 3600; fmtArTimer(); document.getElementById('arBugWarn').style.display = 'none'; });
+  }
+  function fmtArTimer() {
+    const m = Math.floor(arSec / 60), s = arSec % 60;
+    document.getElementById('arTimer').textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  }
+  function loadArenaPrompt() {
+    const id = document.getElementById('arPromptSel').value;
+    arCurrent = PORTAL.arena_prompts.find(p => p.id === id) || PORTAL.arena_prompts[0];
+    if (!arCurrent) return;
+    document.getElementById('arType').textContent = arCurrent.type;
+    document.getElementById('arYear').textContent = arCurrent.year;
+    document.getElementById('arPromptText').textContent = arCurrent.prompt;
+    const draft = state.arenaDrafts[arCurrent.id];
+    document.getElementById('arTextarea').value = draft ? draft.text : '';
+    document.getElementById('arBugWarn').style.display = 'none';
+    updateArenaWords();
+  }
+  function updateArenaWords() {
+    const txt = document.getElementById('arTextarea').value.trim();
+    const wc = txt ? txt.split(/\s+/).length : 0;
+    const wEl = document.getElementById('arWords');
+    const tEl = document.getElementById('arTarget');
+    wEl.textContent = `${wc} word${wc===1?'':'s'}`;
+    let lo = 100, hi = 250, label = 'Target: 100–250w';
+    if (arCurrent && /Essay/i.test(arCurrent.type)) { lo = 250; hi = 270; label = 'Target: 250–270w'; }
+    else if (arCurrent && /Pr[eé]cis/i.test(arCurrent.type)) { lo = 140; hi = 160; label = 'Target: 140–160w'; }
+    tEl.textContent = label;
+    wEl.className = 'badge';
+    if (wc >= lo && wc <= hi) wEl.classList.add('air1');
+    else if (wc > hi) wEl.classList.add('below');
+    else if (wc > 0) wEl.classList.add('sel');
+  }
+
+  // --- TAB 5: STRATEGY ---
+  function renderStrategy() {
+    const vf = PORTAL.vacancy_formula_and_forecast;
+    document.getElementById('vacMech').textContent = vf.mechanism;
+    document.getElementById('vacFormula').textContent = vf.formula;
+    const dw = vf.demographic_wave;
+    document.getElementById('vacWaveKpis').innerHTML = `
+      <div class="kpi"><div class="kpi-lbl">Age 51–60 Cohort (FY18)</div><div class="kpi-val">${dw.cohort_51_60_fy18}</div><div class="kpi-sub">Pre-wave baseline</div></div>
+      <div class="kpi"><div class="kpi-lbl">Age 51–60 Cohort (FY26)</div><div class="kpi-val">${dw.cohort_51_60_fy26}</div><div class="kpi-sub">${esc(dw.growth_multiple)} expansion</div></div>
+      <div class="kpi"><div class="kpi-lbl">Steady-State Exits</div><div class="kpi-val" style="font-size:18px;">${esc(dw.steady_state_exits_per_yr)}</div><div class="kpi-sub">2027–2030 window</div></div>
+    `;
+    document.getElementById('tblRti').innerHTML = '<thead><tr><th>Date</th><th>Sanctioned (Grade A–F)</th><th>PIP</th><th>Ongoing</th><th>Unnotified Gap</th><th>Source</th></tr></thead><tbody>' +
+      vf.rti_anchors_2026.map(r => `<tr><td>${esc(r.date)}</td><td>${esc(r.sanctioned_grade_af)}</td><td>${r.pip}</td><td>${r.ongoing}</td><td><strong>${r.unnotified_gap}</strong></td><td>${esc(r.source)}</td></tr>`).join('') + '</tbody>';
+    document.getElementById('tblForecast').innerHTML = '<thead><tr><th>Cycle</th><th>General Forecast</th><th>Total Forecast</th><th>Notes</th></tr></thead><tbody>' +
+      vf.forecast_2027_2030.map(r => `<tr><td><strong>${esc(r.year)}</strong></td><td><strong>${esc(r.general_forecast)}</strong></td><td>${esc(r.total_forecast)}</td><td>${esc(r.note)}</td></tr>`).join('') + '</tbody>';
+
+    const fn = PORTAL.competition_funnel_2025_26;
+    const fRows = [
+      ['General Applications', fn.general_apps_inclusive],
+      ['Phase 1 Appeared', fn.phase1_appeared_general],
+      ['Phase 1 Qualified (18.9%)', fn.phase1_qualified_general],
+      ['Phase 2 Appeared (Gen)', fn.phase2_appeared_general],
+      ['Interview Shortlisted', fn.interview_shortlisted_general],
+      ['Finally Selected (Gen)', fn.finally_selected_general],
+    ];
+    document.getElementById('funnelBars').innerHTML = fRows.map(([lbl, val]) => `
+      <div class="bar-row">
+        <div style="font-weight:600;">${esc(lbl)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${Math.max(2, (val / fn.general_apps_inclusive * 100)).toFixed(2)}%;"></div></div>
+        <div style="font-weight:700;text-align:right;">${val.toLocaleString()}</div>
+      </div>`).join('');
+    document.getElementById('funnelKpis').innerHTML = `
+      <div class="kpi"><div class="kpi-lbl">Appeared-to-Final Odds</div><div class="kpi-val" style="font-size:16px;">1 in 386.8</div><div class="kpi-sub">${esc(fn.appeared_to_final_odds)}</div></div>
+      <div class="kpi"><div class="kpi-lbl">Serious Pool (Gen)</div><div class="kpi-val" style="font-size:16px;">800–1,200</div><div class="kpi-sub">${esc(fn.estimated_serious_pool_general)}</div></div>
+      <div class="kpi"><div class="kpi-lbl">UR Final Selected</div><div class="kpi-val">${fn.finally_selected_ur}</div><div class="kpi-sub">Out of ${fn.phase2_appeared_ur.toLocaleString()} UR Ph2</div></div>
+    `;
+
+    const ex = PORTAL.exit_and_amc_rules_jul_2026;
+    document.getElementById('exitSource').textContent = ex.source;
+    const exItems = [
+      ['Reg 55(3) — AMC / Intermediary Cooling-Off', ex.reg_55_3_amc_join],
+      ['Reg 55(6) — 2-Year Representation Ban (NEW 11 Jul 2026)', ex.reg_55_6_representation_ban],
+      ['Reg 54(2) — Negotiation Disclosure', ex.reg_54_2_negotiation_disclosure],
+      ['Reg 64(1) — Direct-Equity & F&O Ban', ex.reg_64_1_direct_equity_ban],
+      ['Realistic AMC Exit Roles', ex.realistic_amc_roles],
+      ['Optimal Exit Timing', ex.optimal_exit_timing],
+    ];
+    document.getElementById('exitList').innerHTML = exItems.map(([k, v]) => `
+      <div style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;background:var(--surface);font-size:12.5px;">
+        <div style="font-weight:700;color:var(--primary);margin-bottom:2px;">${esc(k)}</div>
+        <div>${esc(v)}</div>
+      </div>`).join('');
+  }
+
+  // Export / Import JSON
+  document.getElementById('btnExport').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'sebi_quant_os_v1_backup.json';
+    a.click();
+    showToast('Exported sebi_quant_os_v1_backup.json');
+  });
+  document.getElementById('btnImport').addEventListener('click', () => document.getElementById('importInput').click());
+  document.getElementById('importInput').addEventListener('change', e => {
+    const f = e.target.files[0];
+    if (!f) return;
+    const r = new FileReader();
+    r.onload = () => {
+      try {
+        const parsed = JSON.parse(r.result);
+        state = {
+          mastery: (parsed.mastery && typeof parsed.mastery === 'object') ? parsed.mastery : {},
+          fsrs: (parsed.fsrs && typeof parsed.fsrs === 'object') ? parsed.fsrs : {},
+          arenaDrafts: (parsed.arenaDrafts && typeof parsed.arenaDrafts === 'object') ? parsed.arenaDrafts : {},
+          updatedAt: Date.now()
+        };
+        saveState();
+        updateHeaderMastery();
+        renderVault();
+        renderFsrs();
+        loadArenaPrompt();
+        showToast('Imported SEBI backup successfully');
+      } catch (err) {
+        showToast('Invalid JSON backup file');
+      }
+    };
+    r.readAsText(f);
+    e.target.value = '';
+  });
+
+  function applyHash() {
+    const raw = (window.location.hash || '').replace(/^#/, '');
+    if (!raw) return;
+    const [tabPart, qPart] = raw.split('?');
+    if (['audit','vault','fsrs','arena','strategy'].includes(tabPart)) {
+      switchTab(tabPart, false);
+    }
+    if (qPart) {
+      const qp = new URLSearchParams(qPart);
+      const tid = qp.get('topic');
+      if (tid) {
+        highlightTopicId = tid;
+        switchTab('vault', false);
+        renderVault();
+        const el = document.getElementById('topic-' + tid);
+        if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+      }
+    }
+  }
+
+  fetch('./data/sebi_portal_data.json')
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(data => {
+      PORTAL = data;
+      updateHeaderMastery();
+      renderAudit();
+      initVaultFilters();
+      renderVault();
+      initFsrs();
+      renderFsrs();
+      initArena();
+      renderStrategy();
+      applyHash();
+      window.addEventListener('hashchange', applyHash);
+    })
+    .catch(err => {
+      document.getElementById('eligAlertText').textContent = 'Failed to load SEBI data: ' + err.message;
+    });
+})();
+</script>
+</body>
+</html>
