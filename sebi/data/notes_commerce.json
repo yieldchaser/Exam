@@ -50,7 +50,7 @@
           "Events after the period",
           "Ind AS 10",
           "AS 4",
-          "Declared dividend is not a liability in either"
+          "Dividend declared after year end is not a liability in either"
         ],
         [
           "Income taxes",
@@ -182,7 +182,7 @@
           "Financial instruments",
           "Ind AS 109, 32, 107",
           "AS 13 (investments)",
-          "Expected credit loss against incurred loss"
+          "Expected credit loss vs no full AS equivalent (AS 13 covers investments)"
         ],
         [
           "Fair value",
@@ -238,7 +238,7 @@
       "figs": [
         {
           "title": "The accounting equation, debit and credit",
-          "svg": "<svg viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Accounting equation: assets equal liabilities plus equity. Assets and expenses rise on the debit side. Liabilities, equity and income rise on the credit side.\"><rect class=\"bx b1\" x=\"4\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"50\" y=\"30\" class=\"b\" text-anchor=\"middle\">Assets</text><text x=\"50\" y=\"48\" class=\"s\" text-anchor=\"middle\">what it owns</text><rect class=\"bx b2\" x=\"116\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"162\" y=\"30\" class=\"b\" text-anchor=\"middle\">Liabilities</text><text x=\"162\" y=\"48\" class=\"s\" text-anchor=\"middle\">owed to others</text><rect class=\"bx b2\" x=\"224\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"270\" y=\"30\" class=\"b\" text-anchor=\"middle\">Equity</text><text x=\"270\" y=\"48\" class=\"s\" text-anchor=\"middle\">owners&#x27; share</text><text x=\"106\" y=\"39\" class=\"b\" text-anchor=\"middle\">=</text><text x=\"216\" y=\"39\" class=\"b\" text-anchor=\"middle\">+</text><rect class=\"bx b1\" x=\"4\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"80\" y=\"91\" class=\"b\" text-anchor=\"middle\">Debit side</text><text x=\"80\" y=\"110\" text-anchor=\"middle\">raises assets</text><text x=\"80\" y=\"128\" text-anchor=\"middle\">and expenses</text><rect class=\"bx b2\" x=\"164\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"240\" y=\"91\" class=\"b\" text-anchor=\"middle\">Credit side</text><text x=\"240\" y=\"110\" text-anchor=\"middle\">raises liabilities,</text><text x=\"240\" y=\"128\" text-anchor=\"middle\">equity and income</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Accounting equation: assets equal liabilities plus equity. Assets and expenses rise on the debit side. Liabilities, equity and income rise on the credit side.\"><rect class=\"bx b1\" x=\"4\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"50\" y=\"30\" class=\"b\" text-anchor=\"middle\">Assets</text><text x=\"50\" y=\"48\" class=\"s\" text-anchor=\"middle\">what it owns</text><rect class=\"bx b2\" x=\"116\" y=\"10\" width=\"90\" height=\"48\" rx=\"4\"/><text x=\"161\" y=\"30\" class=\"b\" text-anchor=\"middle\">Liabilities</text><text x=\"161\" y=\"48\" class=\"s\" text-anchor=\"middle\">owed to others</text><rect class=\"bx b2\" x=\"226\" y=\"10\" width=\"90\" height=\"48\" rx=\"4\"/><text x=\"271\" y=\"30\" class=\"b\" text-anchor=\"middle\">Equity</text><text x=\"271\" y=\"48\" class=\"s\" text-anchor=\"middle\">owners' share</text><text x=\"106\" y=\"39\" class=\"b\" text-anchor=\"middle\">=</text><text x=\"216\" y=\"39\" class=\"b\" text-anchor=\"middle\">+</text><rect class=\"bx b1\" x=\"4\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"80\" y=\"91\" class=\"b\" text-anchor=\"middle\">Debit side</text><text x=\"80\" y=\"110\" text-anchor=\"middle\">raises assets</text><text x=\"80\" y=\"128\" text-anchor=\"middle\">and expenses</text><rect class=\"bx b2\" x=\"164\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"240\" y=\"91\" class=\"b\" text-anchor=\"middle\">Credit side</text><text x=\"240\" y=\"110\" text-anchor=\"middle\">raises liabilities,</text><text x=\"240\" y=\"128\" text-anchor=\"middle\">equity and income</text></svg>",
           "cap": "Every entry has equal debits and credits, so the equation always holds. Buying goods on credit for ₹500 raises an asset (stock) and a liability (creditor) by ₹500.",
           "table": {
             "cols": [
@@ -405,11 +405,11 @@
         {
           "q": "Which statement about Ind AS 118 is INCORRECT?",
           "options": [
-            "It replaces Ind AS 1",
+            "It replaces and supersedes Ind AS 1",
             "It was notified in December 2026",
-            "It applies to accounts for the year ended 31 March 2027",
-            "It requires new subtotals in the profit and loss statement",
-            "It sorts income and expenses into categories"
+            "It applies to FY 2026–27 accounts",
+            "It adds mandatory P&L subtotals",
+            "It sorts items into five categories"
           ],
           "answer": 2,
           "why": "It applies to years beginning on or after 1 April 2027, so FY 2027–28 is the first."
@@ -454,11 +454,11 @@
         {
           "q": "A firm changes its inventory formula from FIFO to weighted average, and separately cuts the estimated life of a machine from 10 to 7 years. How are they treated under Ind AS 8?",
           "options": [
-            "Formula: prospective; life: retrospective",
-            "Formula: retrospective policy change; life: prospective estimate change",
-            "Both are prior period errors",
-            "Both are applied prospectively",
-            "Both are applied retrospectively"
+            "Estimate (retrospective); policy (prospective)",
+            "Policy (retrospective); estimate (prospective)",
+            "Both treated as prior-period errors",
+            "Both applied prospectively under Ind AS 8",
+            "Both applied retrospectively under Ind AS 8"
           ],
           "answer": 1,
           "why": "The cost formula is an accounting policy. Useful life is an estimate, so only current and future years change.",
@@ -529,7 +529,7 @@
         "On forfeiture, debit Share Capital with the amount CALLED up and credit Forfeited Shares with the amount RECEIVED, excluding premium.",
         "Premium already received is never reversed on forfeiture. Premium due but unpaid is reversed by debiting Securities Premium.",
         "The discount on reissue cannot exceed the amount forfeited on those shares. This is not an issue at a discount under Sec 53.",
-        "Only the gain on shares actually REISSUED goes to Capital Reserve. The balance on shares not reissued stays in the Forfeited Shares account and is shown with share capital.",
+        "Only the gain on shares actually REISSUED goes to Capital Reserve. The balance on shares not reissued stays in Forfeited Shares (disclosed with share capital notes).",
         "Shares issued for a business or asset: number of shares = purchase price ÷ issue price per share."
       ],
       "numbers": [
@@ -659,8 +659,8 @@
         {
           "q": "After some forfeited shares are reissued, the balance relating to shares NOT yet reissued is",
           "options": [
-            "transferred to general reserve",
-            "kept in Forfeited Shares and shown with share capital",
+            "transferred to general reserve immediately",
+            "kept in Forfeited Shares (with share capital)",
             "credited to profit and loss for the year",
             "moved to capital reserve with the rest",
             "written off against securities premium"
@@ -683,27 +683,27 @@
         {
           "q": "Shares are oversubscribed and allotted pro rata. Excess application money is normally",
           "options": [
-            "treated as income of the company in the year of issue",
-            "credited to capital reserve",
-            "treated as calls in arrears",
-            "credited to securities premium",
-            "adjusted towards allotment, any surplus being refunded"
+            "recognised as revenue income in the year of issue",
+            "credited directly to capital reserve account",
+            "recorded as calls in arrears in the ledger",
+            "credited directly to securities premium account",
+            "adjusted to allotment; surplus refunded"
           ],
           "answer": 4,
           "why": "It belongs to applicants and is adjusted against later dues if the terms allow.",
           "was": 2
         },
         {
-          "q": "200 shares of ₹10 issued at par are forfeited for non-payment of the ₹3 final call. 150 of them are reissued at ₹8 fully paid. How much goes to Capital Reserve?",
+          "q": "100 shares of ₹10 issued at ₹12 (₹2 premium due on allotment) are forfeited after only ₹3 application money was paid (allotment ₹5 incl. premium and final call ₹4 unpaid). On forfeiture, how much is debited to Share Capital and Securities Premium respectively?",
           "options": [
-            "₹1,100",
-            "₹300",
-            "₹750",
-            "₹1,050",
-            "₹1,400"
+            "₹1,200 and ₹0",
+            "₹1,000 and ₹0",
+            "₹1,000 and ₹200",
+            "₹800 and ₹200",
+            "₹1,200 and ₹200"
           ],
           "answer": 2,
-          "why": "₹7 a share was forfeited. On 150 shares that is ₹1,050, less the ₹2 reissue discount of ₹300, giving ₹750.",
+          "why": "Share Capital is debited with called-up face value (100 × ₹10 = ₹1,000) and Securities Premium with unpaid premium (100 × ₹2 = ₹200). Calls in Arrears ₹900 and Forfeited Shares ₹300 are credited.",
           "x": 1
         },
         {
@@ -765,12 +765,12 @@
       "numbers": [
         [
           "Buyback ceiling with special resolution",
-          "25% of paid-up capital + free reserves",
+          "25% of paid-up capital + free reserves (incl. securities premium); equity cap 25%/FY",
           "Sec 68(2)(c)"
         ],
         [
           "Buyback by board resolution",
-          "Up to 10% of paid-up equity + free reserves",
+          "Up to 10% of paid-up equity + free reserves (incl. securities premium)",
           "Sec 68(2)(b)"
         ],
         [
@@ -1003,7 +1003,7 @@
         "Debentures are debt. Interest is a charge against profit, payable even in a loss, and allowed for tax. Dividend is an appropriation.",
         "Debentures may be issued at a discount; Sec 53 bars only discounted shares. They can never carry voting rights (Sec 71(2)).",
         "Loss on issue = discount on issue + premium payable on redemption. It is recorded at issue because the premium is a known liability.",
-        "DRR is created out of profits available for dividend. Listed companies, NBFCs and HFCs need none; other unlisted companies need 10% of outstanding debentures.",
+        "DRR is created out of profits available for dividend. Banks, AIFIs, listed companies, NBFCs and HFCs need none; other unlisted companies need 10% of outstanding debentures.",
         "On full redemption, DRR goes to general reserve. A sinking fund puts money in outside investments; DRR alone is only an appropriation.",
         "Under Ind AS 109, debentures are carried at amortised cost, so discount, premium and issue costs enter through the effective interest rate."
       ],
@@ -1015,7 +1015,7 @@
         ],
         [
           "Debenture redemption investment or deposit",
-          "15% of debentures maturing in the year to next 31 March, by 30 April",
+          "15% of debentures maturing in the year to next 31 March, by 30 April (public issues of listed cos/NBFCs/HFCs; private placements of other unlisted cos)",
           "Rule 18(7)"
         ],
         [
@@ -1169,16 +1169,16 @@
           "why": "It is a capital profit on redemption, so textbooks transfer it to capital reserve."
         },
         {
-          "q": "₹10 lakh of 9% debentures are issued at a 5% discount and are redeemable at a 10% premium. What is the total loss on issue of debentures?",
+          "q": "A company issues ₹100 lakh of 8% debentures on 1 April at par after paying ₹4 lakh issue costs (net carrying amount ₹96 lakh). If the effective interest rate is 9%, what interest expense is recognised in Year 1 under Ind AS 109?",
           "options": [
-            "₹90,000",
-            "₹1,40,000",
-            "₹1,00,000",
-            "₹50,000",
-            "₹1,50,000"
+            "₹8.00 lakh",
+            "₹9.00 lakh",
+            "₹7.68 lakh",
+            "₹9.36 lakh",
+            "₹8.64 lakh"
           ],
           "answer": 4,
-          "why": "The discount of ₹50,000 plus the redemption premium of ₹1,00,000 are both recorded as loss on issue.",
+          "why": "Under the effective interest method, interest expense equals opening carrying amount × effective rate: 96 × 9% = ₹8.64 lakh. The ₹0.64 lakh excess over the ₹8 lakh coupon amortises the issue costs.",
           "x": 1
         },
         {
@@ -1228,6 +1228,13 @@
         "Cost means everything needed to make it ready: price, freight, installation and testing. Leave out GST you can claim back and staff training.",
         "If you now think the machine will last longer or shorter, spread the REMAINING amount over the REMAINING life. Do not touch past years.",
         "If parts have clearly different lives, depreciate each part on its own. If the machine's recoverable value falls below its book value, write it down (impairment)."
+      ],
+      "figs": [
+        {
+          "title": "SLM vs WDV: carrying amount over 10 years",
+          "svg": "<svg viewBox=\"0 0 360 218\" role=\"img\" aria-label=\"Carrying amount over 10 years for an asset costing 100: SLM at 10% drops in a straight line to zero; WDV at 20% falls sharply early and stays at 10.7 at year 10.\"><line x1=\"44\" y1=\"30.0\" x2=\"326\" y2=\"30.0\" stroke=\"#d6d1c7\" stroke-width=\"0.9\"/><line x1=\"44\" y1=\"100.0\" x2=\"326\" y2=\"100.0\" stroke=\"#d6d1c7\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/><path class=\"ax\" d=\"M44 30 L44 170 L326 170\"/><text x=\"38\" y=\"34.0\" class=\"s\" text-anchor=\"end\">100</text><text x=\"38\" y=\"104.0\" class=\"s\" text-anchor=\"end\">50</text><text x=\"38\" y=\"174.0\" class=\"s\" text-anchor=\"end\">0</text><text x=\"44.0\" y=\"186\" class=\"s\" text-anchor=\"middle\">0</text><text x=\"100.4\" y=\"186\" class=\"s\" text-anchor=\"middle\">2</text><text x=\"156.8\" y=\"186\" class=\"s\" text-anchor=\"middle\">4</text><text x=\"213.2\" y=\"186\" class=\"s\" text-anchor=\"middle\">6</text><text x=\"269.6\" y=\"186\" class=\"s\" text-anchor=\"middle\">8</text><text x=\"326.0\" y=\"186\" class=\"s\" text-anchor=\"middle\">10</text><text x=\"185.0\" y=\"204\" class=\"s\" text-anchor=\"middle\">Years of useful life (Cost = ₹100)</text><polyline points=\"44.0,30.0 72.2,44.0 100.4,58.0 128.6,72.0 156.8,86.0 185.0,100.0 213.2,114.0 241.4,128.0 269.6,142.0 297.8,156.0 326.0,170.0\" fill=\"none\" stroke=\"#1f3a5f\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"44.0,30.0 72.2,58.0 100.4,80.4 128.6,98.3 156.8,112.7 185.0,124.1 213.2,133.3 241.4,140.6 269.6,146.5 297.8,151.2 326.0,155.0\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"100.4\" cy=\"80.4\" r=\"3\" fill=\"#9a3412\"/><circle cx=\"326.0\" cy=\"155.0\" r=\"3.2\" fill=\"#9a3412\"/><circle cx=\"326.0\" cy=\"170.0\" r=\"3.2\" fill=\"#1f3a5f\"/><text x=\"107.4\" y=\"93.4\" style=\"fill:#9a3412;font-size:11px;font-weight:700;stroke:#fdfcf9;stroke-width:3px;paint-order:stroke\">64</text><text x=\"322.0\" y=\"143.0\" text-anchor=\"end\" style=\"fill:#9a3412;font-size:11px;font-weight:700;stroke:#fdfcf9;stroke-width:3px;paint-order:stroke\">WDV: 10.7</text><text x=\"320.0\" y=\"165.0\" text-anchor=\"end\" style=\"fill:#1f3a5f;font-size:11px;font-weight:700;stroke:#fdfcf9;stroke-width:3px;paint-order:stroke\">SLM: 0</text><line x1=\"48\" y1=\"14\" x2=\"70\" y2=\"14\" stroke=\"#1f3a5f\" stroke-width=\"2.6\"/><text x=\"76\" y=\"18\" class=\"s\" style=\"fill:#141414;font-weight:700\">SLM 10% (₹10/yr flat)</text><line x1=\"210\" y1=\"14\" x2=\"232\" y2=\"14\" stroke=\"#9a3412\" stroke-width=\"2.6\"/><text x=\"238\" y=\"18\" class=\"s\" style=\"fill:#141414;font-weight:700\">WDV 20% (falling)</text><text x=\"58\" y=\"138\" style=\"fill:#57534e;font-size:10.5px;stroke:none\">Steeper early</text><text x=\"58\" y=\"153\" style=\"fill:#57534e;font-size:10.5px;stroke:none\">→ lower profit</text></svg>",
+          "cap": "For a ₹100 asset, WDV at 20% charges ₹20 in year 1 (twice SLM’s ₹10) so early profits are lower. By year 5 WDV charges ₹8.2 (below SLM’s ₹10) and never reaches zero."
+        }
       ],
       "notes": [
         "Depreciation allocates the depreciable amount (cost − residual value) over useful life. It does not measure the fall in market value.",
@@ -1416,16 +1423,16 @@
           "was": 1
         },
         {
-          "q": "A machine costing ₹10,00,000 has a 10-year life, no residual value and SLM. At the start of year 5 the remaining life is revised to 4 years. What is the charge for year 5?",
+          "q": "A plant costs ₹12 lakh with a 10-year life and ₹2 lakh residual value under SLM. For a full year it runs on triple shift. What is the depreciation charge for that year under Schedule II?",
           "options": [
-            "₹1,66,667",
-            "₹1,00,000",
-            "₹1,50,000",
-            "₹1,20,000",
-            "₹2,50,000"
+            "₹1.5 lakh",
+            "₹1.2 lakh",
+            "₹2.0 lakh",
+            "₹2.4 lakh",
+            "₹1.0 lakh"
           ],
           "answer": 2,
-          "why": "Four years at ₹1,00,000 leave ₹6,00,000. Spread over 4 years that is ₹1,50,000. Earlier years are not restated.",
+          "why": "Normal SLM charge is (12 − 2) ÷ 10 = ₹1.0 lakh. Under Schedule II, triple-shift use raises depreciation by 100% for that period, giving ₹2.0 lakh (double shift adds 50%, ₹1.5 lakh).",
           "x": 1
         },
         {
@@ -1718,6 +1725,13 @@
         "A term loan is split: the part due in the next 12 months is current (shown under short-term borrowings), the rest is non-current.",
         "Losses do not appear as an asset. They are deducted from reserves, even if the total turns negative."
       ],
+      "figs": [
+        {
+          "title": "Covenant breach waived after year end (Ind AS 1, para 74)",
+          "svg": "<svg viewBox=\"0 0 360 202\" role=\"img\" aria-label=\"Ind AS 1 paragraph 74 covenant breach timeline: breach before 31 March with waiver received in April keeps the loan non-current up to FY 2025-26, but current from FY 2026-27 onwards.\"><line x1=\"28\" y1=\"54\" x2=\"332\" y2=\"54\" stroke=\"#1f3a5f\" stroke-width=\"2.5\"/><circle cx=\"54\" cy=\"54\" r=\"6\" fill=\"#9a3412\"/><circle cx=\"152\" cy=\"54\" r=\"6\" fill=\"#1f3a5f\"/><circle cx=\"242\" cy=\"54\" r=\"6\" fill=\"#1f3a5f\"/><circle cx=\"316\" cy=\"54\" r=\"6\" fill=\"#57534e\"/><text x=\"54\" y=\"21\" class=\"b\" text-anchor=\"middle\" style=\"fill:#9a3412\">25 Mar</text><text x=\"54\" y=\"40\" class=\"s\" text-anchor=\"middle\">Breach</text><text x=\"152\" y=\"21\" class=\"b\" text-anchor=\"middle\" style=\"fill:#1f3a5f\">31 Mar</text><text x=\"152\" y=\"40\" class=\"s\" text-anchor=\"middle\">Year end</text><text x=\"242\" y=\"21\" class=\"b\" text-anchor=\"middle\" style=\"fill:#1f3a5f\">15 Apr</text><text x=\"242\" y=\"40\" class=\"s\" text-anchor=\"middle\">Waiver</text><text x=\"316\" y=\"21\" class=\"b\" text-anchor=\"middle\" style=\"fill:#57534e\">20 May</text><text x=\"316\" y=\"40\" class=\"s\" text-anchor=\"middle\">Approved</text><line x1=\"152\" y1=\"60\" x2=\"152\" y2=\"76\" stroke=\"#8b857a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"152\" y1=\"124\" x2=\"152\" y2=\"136\" stroke=\"#8b857a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><rect class=\"bx b1\" x=\"14\" y=\"76\" width=\"332\" height=\"48\" rx=\"6\"/><text x=\"26\" y=\"96\" class=\"b\" style=\"fill:#1f3a5f\">Up to FY 2025–26 (old relief)</text><text x=\"26\" y=\"114\" class=\"s\" style=\"fill:#141414\">April waiver counts → loan stays NON-CURRENT</text><rect class=\"bx b2\" x=\"14\" y=\"136\" width=\"332\" height=\"48\" rx=\"6\"/><text x=\"26\" y=\"156\" class=\"b\" style=\"fill:#9a3412\">From FY 2026–27 (amended para 74)</text><text x=\"26\" y=\"174\" class=\"s\" style=\"fill:#141414\">No right to defer on 31 Mar → CURRENT liability</text></svg>",
+          "cap": "MCA’s 2025 amendment ends India’s carve-out from 1 April 2026. To stay non-current in FY 2026–27 and later, the waiver must be agreed on or before 31 March."
+        }
+      ],
       "notes": [
         "Schedule III has three divisions: I for companies on AS, II for Ind AS companies, III for NBFCs on Ind AS. The format is vertical.",
         "Division I starts with Equity and Liabilities. Division II starts with Assets. Division III uses financial and non-financial heads, not current and non-current.",
@@ -1827,11 +1841,11 @@
         {
           "q": "Which is INCORRECT about Schedule III?",
           "options": [
-            "Division II begins with assets",
-            "Division III requires a current and non-current split",
-            "The balance sheet format is vertical",
-            "Division I begins with equity and liabilities",
-            "Division III applies to NBFCs"
+            "Division II begins with Assets",
+            "Division III splits current/non-current",
+            "Balance sheet uses a vertical format",
+            "Division I begins with Equity & Liab.",
+            "Division III governs NBFC Ind AS books"
           ],
           "answer": 1,
           "why": "NBFCs under Division III present financial and non-financial items."
@@ -2017,7 +2031,7 @@
         ],
         [
           "Lease principal and interest (lessee)",
-          "Financing",
+          "Principal: financing; interest: financing (non-financial) or operating (financial)",
           "Ind AS 7, 116"
         ],
         [
@@ -2187,16 +2201,16 @@
           "was": 3
         },
         {
-          "q": "Profit before tax is ₹500, depreciation ₹80, profit on sale of land ₹60, interest expense ₹40, rise in receivables ₹30 and tax paid ₹100. What is operating cash flow for a manufacturer that shows interest as financing?",
+          "q": "Opening Provision for Tax is ₹40 lakh and closing is ₹55 lakh. Tax charged to profit and loss during the year is ₹70 lakh. How much income tax was paid (deducted under operating activities)?",
           "options": [
-            "₹430",
-            "₹390",
-            "₹530",
-            "₹550",
-            "₹490"
+            "₹55 lakh",
+            "₹70 lakh",
+            "₹85 lakh",
+            "₹15 lakh",
+            "₹40 lakh"
           ],
           "answer": 0,
-          "why": "500 + 80 − 60 + 40 − 30 − 100 = ₹430.",
+          "why": "Opening provision ₹40 lakh + charge ₹70 lakh − closing provision ₹55 lakh = ₹55 lakh cash paid. Only cash tax paid is deducted at the bottom of operating cash flows.",
           "x": 1
         },
         {
@@ -2416,16 +2430,16 @@
           "why": "A non-current liability falls and a current asset falls."
         },
         {
-          "q": "Net profit is ₹3,00,000 after depreciation of ₹50,000, goodwill written off of ₹20,000 and a ₹40,000 profit on sale of plant. Funds from operations are",
+          "q": "Machinery (at cost) rises from ₹4 lakh to ₹5.5 lakh. During the year a machine costing ₹1 lakh (accumulated depreciation ₹0.6 lakh) is sold for ₹0.5 lakh. What is the 'Purchase of machinery' use of funds in the fund flow statement?",
           "options": [
-            "₹4,10,000",
-            "₹3,70,000",
-            "₹2,70,000",
-            "₹3,30,000",
-            "₹3,50,000"
+            "₹1.5 lakh",
+            "₹2.0 lakh",
+            "₹1.9 lakh",
+            "₹2.5 lakh",
+            "₹2.1 lakh"
           ],
           "answer": 3,
-          "why": "Add back the non-fund charges and remove the capital profit: 3,00,000 + 50,000 + 20,000 − 40,000.",
+          "why": "In the cost account: opening 4.0 + purchases − cost sold 1.0 = closing 5.5, so purchases = ₹2.5 lakh. The ₹0.5 lakh sale proceeds appear separately as a source, and the ₹0.1 lakh gain is deducted from FFO.",
           "x": 1
         },
         {
@@ -2673,11 +2687,11 @@
         {
           "q": "The current ratio is 1.6. The company pays ₹10 lakh of creditors in cash. What happens to the current ratio and to working capital?",
           "options": [
-            "Both rise",
-            "Neither changes",
-            "Both fall",
-            "The ratio falls and working capital is unchanged",
-            "The ratio rises and working capital is unchanged"
+            "Ratio rises; working capital rises",
+            "Ratio unchanged; working capital unchanged",
+            "Ratio falls; working capital falls",
+            "Ratio falls; working capital unchanged",
+            "Ratio rises; working capital unchanged"
           ],
           "answer": 4,
           "why": "Equal cuts to both sides raise a ratio above 1. The difference stays the same.",
@@ -2729,6 +2743,13 @@
         "So a high ROE can come from good margins, fast sales or simply more debt. The third one is riskier.",
         "Per-share ratios: EPS = (net profit − preference dividend) ÷ number of equity shares. P/E = price ÷ EPS: how many rupees people pay for ₹1 of profit.",
         "Payout = dividend per share ÷ EPS. What is kept is the retention ratio, and growth ≈ retention × ROE."
+      ],
+      "figs": [
+        {
+          "title": "DuPont 3-factor ROE decomposition",
+          "svg": "<svg viewBox=\"0 0 360 198\" role=\"img\" aria-label=\"DuPont 3-factor decomposition: ROE equals ROA times Equity Multiplier, where ROA equals Net Profit Margin times Asset Turnover.\"><rect class=\"bx b1\" x=\"108\" y=\"8\" width=\"144\" height=\"40\" rx=\"6\"/><text x=\"180\" y=\"25\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\">ROE</text><text x=\"180\" y=\"40\" class=\"s\" text-anchor=\"middle\">PAT ÷ Equity</text><path class=\"ar\" d=\"M148 48 L108 72\"/><path class=\"ar\" d=\"M212 48 L272 72\"/><text x=\"184\" y=\"69\" class=\"b\" text-anchor=\"middle\" fill=\"#141414\">×</text><rect class=\"bx b3\" x=\"28\" y=\"72\" width=\"160\" height=\"40\" rx=\"6\"/><text x=\"108\" y=\"89\" class=\"b\" text-anchor=\"middle\" fill=\"#141414\">ROA (Operations)</text><text x=\"108\" y=\"104\" class=\"s\" text-anchor=\"middle\">PAT ÷ Total Assets</text><rect class=\"bx b2\" x=\"208\" y=\"72\" width=\"140\" height=\"40\" rx=\"6\"/><text x=\"278\" y=\"89\" class=\"b\" text-anchor=\"middle\" fill=\"#9a3412\">Equity Multiplier</text><text x=\"278\" y=\"104\" class=\"s\" text-anchor=\"middle\">Assets ÷ Equity</text><text x=\"278\" y=\"128\" class=\"s\" text-anchor=\"middle\" fill=\"#9a3412\">Financial leverage</text><path class=\"ar\" d=\"M78 112 L62 140\"/><path class=\"ar\" d=\"M138 112 L176 140\"/><text x=\"118\" y=\"135\" class=\"b\" text-anchor=\"middle\" fill=\"#141414\">×</text><rect class=\"bx b1\" x=\"10\" y=\"140\" width=\"108\" height=\"44\" rx=\"6\"/><text x=\"64\" y=\"158\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\">Net Margin</text><text x=\"64\" y=\"174\" class=\"s\" text-anchor=\"middle\">PAT ÷ Sales</text><rect class=\"bx b1\" x=\"130\" y=\"140\" width=\"114\" height=\"44\" rx=\"6\"/><text x=\"187\" y=\"158\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\">Asset Turnover</text><text x=\"187\" y=\"174\" class=\"s\" text-anchor=\"middle\">Sales ÷ Assets</text><rect class=\"bx\" x=\"256\" y=\"140\" width=\"94\" height=\"44\" rx=\"6\" stroke=\"#d6d1c7\"/><text x=\"303\" y=\"158\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\" font-weight=\"700\">High ROE?</text><text x=\"303\" y=\"174\" class=\"s\" text-anchor=\"middle\" fill=\"#57534e\">Check debt!</text></svg>",
+          "cap": "ROE = Net Margin × Asset Turnover × Equity Multiplier. Two firms with identical ROA can show very different ROEs purely because one carries more debt."
+        }
       ],
       "notes": [
         "DuPont: ROE = net margin × asset turnover × equity multiplier. ROE can rise purely from more leverage.",
@@ -2830,11 +2851,11 @@
         {
           "q": "Which statement about profitability and turnover ratios is INCORRECT?",
           "options": [
-            "P/E uses market price",
+            "P/E ratio uses the share's market price",
             "Asset turnover compares sales with assets",
             "Inventory turnover uses cost of goods sold",
-            "ROCE uses EBIT",
-            "Receivables turnover is calculated on cash sales"
+            "ROCE divides EBIT by capital employed",
+            "Receivables turnover uses cash sales only"
           ],
           "answer": 4,
           "why": "Cash sales create no receivables, so credit sales are used.",
@@ -2929,11 +2950,11 @@
         {
           "q": "Two firms have the same ROE of 18%. Firm A has a margin of 9% and a multiplier of 1; Firm B has a margin of 3% and a multiplier of 3. Which reading is right?",
           "options": [
-            "B's asset turnover is 6",
+            "B's asset turnover is 6 times",
             "A turns assets over faster than B",
-            "A has more debt than B",
-            "Both turn assets over 2 times, but B relies on debt",
-            "B is more profitable on sales"
+            "A relies more on debt than B",
+            "Same turnover (2x); B uses debt",
+            "B earns a higher net profit margin"
           ],
           "answer": 3,
           "why": "18 / (9 × 1) = 2 and 18 / (3 × 3) = 2. B reaches the same ROE through leverage.",
@@ -2973,6 +2994,13 @@
         "The split uses stand-alone prices. Phone 12,000 and plan 3,000 alone, sold together for 12,000: phone 12,000 × 12 ÷ 15 = 9,600, plan 2,400.",
         "Some promises are met over time, such as building on the customer's land. Then book a share of revenue as work progresses, often cost to date ÷ total expected cost.",
         "Principal or agent: if you control the goods before passing them on, book the full price. If you only arrange the sale, book just your commission."
+      ],
+      "figs": [
+        {
+          "title": "Ind AS 115: the five-step revenue model",
+          "svg": "<svg viewBox=\"0 0 360 314\" role=\"img\" aria-label=\"Ind AS 115 five-step revenue recognition model: identify contract, identify performance obligations, determine transaction price, allocate by stand-alone selling price, and recognise revenue when control passes.\"><rect class=\"bx b1\" x=\"12\" y=\"8\" width=\"336\" height=\"42\" rx=\"5\"/><circle cx=\"32\" cy=\"29\" r=\"11\" fill=\"#1f3a5f\"/><text x=\"32\" y=\"33\" text-anchor=\"middle\" style=\"fill:#fdfcf9;font-size:11.5px;font-weight:700;stroke:none\">1</text><text x=\"52\" y=\"24\" class=\"b\" style=\"fill:#141414;stroke:none\">Identify the contract</text><text x=\"52\" y=\"42\" class=\"s\" style=\"fill:#57534e;stroke:none\">Approved, enforceable, collection probable</text><path class=\"ar\" d=\"M180 50 L180 58\"/><path class=\"fh\" d=\"M180 60 L176 54 L184 54Z\"/><rect class=\"bx b1\" x=\"12\" y=\"60\" width=\"336\" height=\"42\" rx=\"5\"/><circle cx=\"32\" cy=\"81\" r=\"11\" fill=\"#1f3a5f\"/><text x=\"32\" y=\"85\" text-anchor=\"middle\" style=\"fill:#fdfcf9;font-size:11.5px;font-weight:700;stroke:none\">2</text><text x=\"52\" y=\"76\" class=\"b\" style=\"fill:#141414;stroke:none\">Identify performance obligations</text><text x=\"52\" y=\"94\" class=\"s\" style=\"fill:#57534e;stroke:none\">Each distinct good, service, or bundle</text><path class=\"ar\" d=\"M180 102 L180 110\"/><path class=\"fh\" d=\"M180 112 L176 106 L184 106Z\"/><rect class=\"bx b1\" x=\"12\" y=\"112\" width=\"336\" height=\"42\" rx=\"5\"/><circle cx=\"32\" cy=\"133\" r=\"11\" fill=\"#1f3a5f\"/><text x=\"32\" y=\"137\" text-anchor=\"middle\" style=\"fill:#fdfcf9;font-size:11.5px;font-weight:700;stroke:none\">3</text><text x=\"52\" y=\"128\" class=\"b\" style=\"fill:#141414;stroke:none\">Determine transaction price</text><text x=\"52\" y=\"146\" class=\"s\" style=\"fill:#57534e;stroke:none\">Variable constrained; exclude GST; financing</text><path class=\"ar\" d=\"M180 154 L180 162\"/><path class=\"fh\" d=\"M180 164 L176 158 L184 158Z\"/><rect class=\"bx b1\" x=\"12\" y=\"164\" width=\"336\" height=\"42\" rx=\"5\"/><circle cx=\"32\" cy=\"185\" r=\"11\" fill=\"#1f3a5f\"/><text x=\"32\" y=\"189\" text-anchor=\"middle\" style=\"fill:#fdfcf9;font-size:11.5px;font-weight:700;stroke:none\">4</text><text x=\"52\" y=\"180\" class=\"b\" style=\"fill:#141414;stroke:none\">Allocate transaction price</text><text x=\"52\" y=\"198\" class=\"s\" style=\"fill:#57534e;stroke:none\">In ratio of stand-alone selling prices (SSP)</text><path class=\"ar\" d=\"M180 206 L180 214\"/><path class=\"fh\" d=\"M180 216 L176 210 L184 210Z\"/><rect class=\"bx b2\" x=\"12\" y=\"216\" width=\"336\" height=\"42\" rx=\"5\"/><circle cx=\"32\" cy=\"237\" r=\"11\" fill=\"#9a3412\"/><text x=\"32\" y=\"241\" text-anchor=\"middle\" style=\"fill:#fdfcf9;font-size:11.5px;font-weight:700;stroke:none\">5</text><text x=\"52\" y=\"232\" class=\"b\" style=\"fill:#9a3412;stroke:none\">Recognise revenue</text><text x=\"52\" y=\"250\" class=\"s\" style=\"fill:#141414;stroke:none\">When CONTROL passes (point or over time)</text><rect class=\"bx\" x=\"12\" y=\"270\" width=\"336\" height=\"28\" rx=\"4\"/><text x=\"180\" y=\"288\" class=\"s\" text-anchor=\"middle\" style=\"fill:#141414;stroke:none\">AS 9: risks &amp; rewards  |  Ind AS 115: control</text></svg>",
+          "cap": "All five steps build to transfer of control—not cash receipt or legal risks and rewards (the AS 9 test). Principal reports gross price; agent reports only commission."
+        }
       ],
       "notes": [
         "Five steps: identify the contract; identify performance obligations; set the transaction price; allocate it; recognise revenue when CONTROL passes.",
@@ -3078,9 +3106,9 @@
           "q": "Which statement about the transaction price in Ind AS 115 is INCORRECT?",
           "options": [
             "Non-cash consideration is measured at fair value",
-            "Variable consideration is always recognised in full at the best estimate",
+            "Variable consideration is always booked in full",
             "A significant financing component is separated",
-            "Discounts and rebates affect the transaction price",
+            "Discounts and rebates reduce transaction price",
             "Taxes collected for the government are excluded"
           ],
           "answer": 1,
@@ -3138,9 +3166,9 @@
         {
           "q": "Which is INCORRECT about warranties?",
           "options": [
-            "A warranty that only assures agreed quality is a separate performance obligation",
+            "An assurance warranty is a separate performance obligation",
             "Revenue for a service warranty is spread over its term",
-            "An extended warranty sold separately is a performance obligation",
+            "An extended warranty sold separately is a separate obligation",
             "An assurance warranty is provided for under Ind AS 37",
             "A service warranty gives more than agreed quality"
           ],
@@ -3148,29 +3176,29 @@
           "why": "Assurance-type warranties are not separate obligations."
         },
         {
-          "q": "A phone with a 12-month service plan is sold for ₹24,000. Alone, the phone sells for ₹20,000 and the plan for ₹10,000. How much revenue is recognised when the phone is handed over?",
+          "q": "A contractor takes a ₹100 lakh fixed-fee job with a ₹20 lakh bonus for finishing on time, otherwise nil. It estimates a 90% chance of winning the bonus and concludes a significant reversal is not probable. Under Ind AS 115 (most likely amount method), what is the transaction price?",
           "options": [
-            "₹24,000",
-            "₹20,000",
-            "₹12,000",
-            "₹14,000",
-            "₹16,000"
+            "₹100 lakh",
+            "₹118 lakh",
+            "₹102 lakh",
+            "₹110 lakh",
+            "₹120 lakh"
           ],
           "answer": 4,
-          "why": "Allocate by stand-alone prices: 24,000 × 20,000 / 30,000 = ₹16,000. The rest is spread over 12 months.",
+          "why": "For a binary outcome (all or nothing), Ind AS 115 uses the most likely amount: ₹100 lakh + ₹20 lakh = ₹120 lakh (subject to the reversal constraint). ₹118 lakh uses expected value (100 + 0.9 × 20).",
           "x": 1
         },
         {
-          "q": "A travel site sells hotel rooms and keeps a 12% commission. The hotel sets the price and is responsible for the stay. On a ₹10,000 booking the site recognises",
+          "q": "To win a 3-year software contract, a firm pays ₹4 lakh legal bid fees (payable even if lost), ₹1 lakh client pitch travel, and ₹3 lakh sales commission payable only on signing. Under Ind AS 115, how much is capitalised as an incremental cost of obtaining the contract?",
           "options": [
-            "₹10,000, because it collects the full amount",
-            "₹8,800, the share due to the hotel",
-            "₹1,200, because it is an agent",
-            "Nothing until the hotel is paid",
-            "₹10,000 with ₹8,800 as expense, because it is a principal"
+            "₹8 lakh",
+            "₹4 lakh",
+            "₹3 lakh",
+            "₹7 lakh",
+            "₹1 lakh"
           ],
           "answer": 2,
-          "why": "The site does not control the room before it passes to the guest, so it reports only the commission.",
+          "why": "Only incremental costs that would not arise without winning the contract are capitalised: the ₹3 lakh commission. Legal bid fees and pitch travel are expensed as incurred.",
           "x": 1
         },
         {
@@ -3287,7 +3315,7 @@
         ],
         [
           "Bargain purchase gain goes to profit and loss",
-          "Under Ind AS 103 it goes to OCI and capital reserve, or directly to capital reserve. IFRS 3 takes it to profit."
+          "Under Ind AS 103 it goes to OCI and capital reserve (or directly to capital reserve if no clear evidence of reason). IFRS 3 takes it to profit."
         ],
         [
           "Transport costs are ignored in fair value",
@@ -3306,11 +3334,11 @@
         {
           "q": "Which statement about the Ind AS road map is INCORRECT?",
           "options": [
-            "SME-exchange companies are outside mandatory Ind AS",
-            "A company may return to AS once its net worth falls below ₹250 crore",
-            "Associates of a covered company are also covered",
-            "Phase I began on 1 April 2016",
-            "Main-board listed companies are covered whatever their net worth"
+            "SME-exchange firms are outside mandatory Ind AS",
+            "A firm may revert to AS if net worth dips",
+            "Associates of a covered firm are also covered",
+            "Phase I began mandatorily on 1 April 2016",
+            "Main-board listed firms apply it at any size"
           ],
           "answer": 1,
           "why": "Once Ind AS applies, it continues to apply."
@@ -3416,11 +3444,11 @@
         {
           "q": "An unlisted company with net worth of ₹300 crore is the parent of a company with net worth of ₹90 crore. Which statement on Ind AS is right?",
           "options": [
-            "Neither must, as both are unlisted",
-            "Only the parent must apply it",
-            "The subsidiary may apply it only after listing",
-            "Both must apply it, the second because of its parent",
-            "Only the subsidiary must apply it"
+            "Neither applies it; both are unlisted",
+            "Only the parent must apply Ind AS",
+            "Subsidiary applies it only after listing",
+            "Both must apply Ind AS (parent rule)",
+            "Only the subsidiary must apply Ind AS"
           ],
           "answer": 3,
           "why": "Unlisted companies at ₹250 crore or more are covered, and so are their holding, subsidiary, joint venture and associate companies.",
@@ -3473,6 +3501,18 @@
         "Amount = timing gap × tax rate. Gap ₹40 lakh at 25% = ₹10 lakh.",
         "Provision: a real obligation from a past event, a payment that is more likely than not, and an amount you can estimate. All three: book it.",
         "Only possible, or cannot be measured: contingent liability, just disclose. Remote: say nothing. A likely gain is only disclosed until it is virtually certain."
+      ],
+      "figs": [
+        {
+          "title": "Ind AS 116: why early-year expense exceeds cash rent",
+          "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Ind AS 116 front-loading chart for a 3-year lease of 1,00,000 per year at 10%: Year 1 total expense is 107.8k, Year 2 is 100.3k, Year 3 is 92.0k, compared with flat 100k rent.\"><rect x=\"14\" y=\"10\" width=\"11\" height=\"10\" rx=\"1\" style=\"fill:#1f3a5f;stroke:none\"/><text x=\"29\" y=\"19\" class=\"s\" style=\"fill:#141414;stroke:none\">ROU Dep (₹82.9k)</text><rect x=\"144\" y=\"10\" width=\"11\" height=\"10\" rx=\"1\" style=\"fill:#9a3412;stroke:none\"/><text x=\"159\" y=\"19\" class=\"s\" style=\"fill:#141414;stroke:none\">Interest</text><line x1=\"220\" y1=\"15\" x2=\"240\" y2=\"15\" stroke=\"#141414\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"245\" y=\"19\" class=\"s\" style=\"fill:#141414;stroke:none\">Rent ₹100k</text><path class=\"ax\" d=\"M46 40 L46 166 L336 166\"/><text x=\"41\" y=\"68.3\" class=\"s\" text-anchor=\"end\" style=\"stroke:none\">100k</text><text x=\"41\" y=\"119.2\" class=\"s\" text-anchor=\"end\" style=\"stroke:none\">50k</text><text x=\"41\" y=\"170\" class=\"s\" text-anchor=\"end\" style=\"stroke:none\">0</text><rect x=\"78\" y=\"81.7\" width=\"46\" height=\"84.3\" style=\"fill:#1f3a5f;fill-opacity:0.9;stroke:none\"/><rect x=\"78\" y=\"56.4\" width=\"46\" height=\"25.3\" style=\"fill:#9a3412;fill-opacity:0.9;stroke:none\"/><rect x=\"166\" y=\"81.7\" width=\"46\" height=\"84.3\" style=\"fill:#1f3a5f;fill-opacity:0.9;stroke:none\"/><rect x=\"166\" y=\"64.1\" width=\"46\" height=\"17.6\" style=\"fill:#9a3412;fill-opacity:0.9;stroke:none\"/><rect x=\"254\" y=\"81.7\" width=\"46\" height=\"84.3\" style=\"fill:#1f3a5f;fill-opacity:0.9;stroke:none\"/><rect x=\"254\" y=\"72.5\" width=\"46\" height=\"9.2\" style=\"fill:#9a3412;fill-opacity:0.9;stroke:none\"/><line x1=\"46\" y1=\"64.3\" x2=\"334\" y2=\"64.3\" stroke=\"#141414\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><text x=\"101.0\" y=\"50.4\" class=\"s\" text-anchor=\"middle\" style=\"fill:#141414;font-weight:700;stroke:#fdfcf9;stroke-width:3.5px;paint-order:stroke\">107.8k</text><text x=\"101.0\" y=\"181\" class=\"s\" text-anchor=\"middle\" style=\"stroke:none\">Year 1</text><text x=\"189.0\" y=\"58.1\" class=\"s\" text-anchor=\"middle\" style=\"fill:#141414;font-weight:700;stroke:#fdfcf9;stroke-width:3.5px;paint-order:stroke\">100.3k</text><text x=\"189.0\" y=\"181\" class=\"s\" text-anchor=\"middle\" style=\"stroke:none\">Year 2</text><text x=\"277.0\" y=\"66.5\" class=\"s\" text-anchor=\"middle\" style=\"fill:#141414;font-weight:700;stroke:#fdfcf9;stroke-width:3.5px;paint-order:stroke\">92.0k</text><text x=\"277.0\" y=\"181\" class=\"s\" text-anchor=\"middle\" style=\"stroke:none\">Year 3</text><text x=\"190\" y=\"197\" class=\"s\" text-anchor=\"middle\" style=\"stroke:none\">Total over 3 years = ₹300k either way (EBITDA +₹100k/yr)</text></svg>",
+          "cap": "3-year lease of ₹1,00,000/yr at 10% (initial liability & ROU asset = ₹2,48,685). Depreciation stays flat while interest falls with the unpaid balance, so total charge front-loads."
+        },
+        {
+          "title": "Ind AS 37: asymmetric prudence matrix",
+          "svg": "<svg viewBox=\"0 0 360 198\" role=\"img\" aria-label=\"Ind AS 37 probability decision matrix comparing outflows and inflows across Remote, Possible, Probable and Virtually certain.\"><rect class=\"bx b3\" x=\"8\" y=\"8\" width=\"104\" height=\"28\" rx=\"4\"/><text x=\"60\" y=\"26\" class=\"b\" text-anchor=\"middle\">Likelihood</text><rect class=\"bx b2\" x=\"116\" y=\"8\" width=\"118\" height=\"28\" rx=\"4\"/><text x=\"175\" y=\"26\" class=\"b\" text-anchor=\"middle\" fill=\"#9a3412\">Outflow (loss)</text><rect class=\"bx b1\" x=\"238\" y=\"8\" width=\"114\" height=\"28\" rx=\"4\"/><text x=\"295\" y=\"26\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\">Inflow (gain)</text><rect class=\"bx\" x=\"8\" y=\"42\" width=\"104\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"60\" y=\"62\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\" font-weight=\"700\">Remote</text><rect class=\"bx\" x=\"116\" y=\"42\" width=\"118\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"175\" y=\"62\" class=\"s\" text-anchor=\"middle\">Do nothing</text><rect class=\"bx\" x=\"238\" y=\"42\" width=\"114\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"295\" y=\"62\" class=\"s\" text-anchor=\"middle\">Do nothing</text><rect class=\"bx\" x=\"8\" y=\"80\" width=\"104\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"60\" y=\"100\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\" font-weight=\"700\">Possible</text><rect class=\"bx b3\" x=\"116\" y=\"80\" width=\"118\" height=\"32\" rx=\"3\"/><text x=\"175\" y=\"100\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\">Disclose (cont. liab.)</text><rect class=\"bx\" x=\"238\" y=\"80\" width=\"114\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"295\" y=\"100\" class=\"s\" text-anchor=\"middle\">Do nothing</text><rect class=\"bx\" x=\"8\" y=\"118\" width=\"104\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"60\" y=\"138\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\" font-weight=\"700\">Probable (&gt;50%)</text><rect class=\"bx b2\" x=\"116\" y=\"118\" width=\"118\" height=\"32\" rx=\"3\"/><text x=\"175\" y=\"138\" class=\"s\" text-anchor=\"middle\" fill=\"#9a3412\" font-weight=\"700\">Book PROVISION</text><rect class=\"bx b3\" x=\"238\" y=\"118\" width=\"114\" height=\"32\" rx=\"3\"/><text x=\"295\" y=\"138\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\">Disclose (cont. asset)</text><rect class=\"bx\" x=\"8\" y=\"156\" width=\"104\" height=\"32\" rx=\"3\" stroke=\"#d6d1c7\"/><text x=\"60\" y=\"176\" class=\"s\" text-anchor=\"middle\" fill=\"#141414\" font-weight=\"700\">Virtually certain</text><rect class=\"bx b2\" x=\"116\" y=\"156\" width=\"118\" height=\"32\" rx=\"3\"/><text x=\"175\" y=\"176\" class=\"s\" text-anchor=\"middle\" fill=\"#9a3412\" font-weight=\"700\">Liability / Provision</text><rect class=\"bx b1\" x=\"238\" y=\"156\" width=\"114\" height=\"32\" rx=\"3\"/><text x=\"295\" y=\"176\" class=\"s\" text-anchor=\"middle\" fill=\"#1f3a5f\" font-weight=\"700\">Book ASSET</text></svg>",
+          "cap": "Losses are booked once probable (with a present obligation and reliable estimate). Gains are recognised only when virtually certain—a classic asymmetry tested in exams."
+        }
       ],
       "notes": [
         "Ind AS 116: a LESSEE records a right-of-use asset and a lease liability for nearly all leases. A LESSOR still separates finance and operating leases.",

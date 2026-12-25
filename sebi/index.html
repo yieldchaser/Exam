@@ -190,14 +190,14 @@
   @media(max-width:640px) {
     .suite-bar { overflow-x: auto !important; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
     .suite-bar::-webkit-scrollbar { display: none; }
-    .suite-bar a { flex: 0 0 auto !important; padding: 11px 12px !important; }
+    .suite-bar a { flex: 0 0 auto !important; padding: 11px 12px !important; min-height: 44px; display: flex; align-items: center; }
     .wrap { padding: 12px 12px 48px; }
     .btn, .btn.sm, .tab-btn { min-height: 44px; }
     .tab-bar { display: grid; grid-template-columns: 1fr 1fr; }
     .tab-btn { padding: 8px; }
     .tab-btn:first-child { grid-column: 1 / -1; }
     .in, .sel-in, .arena-ta { font-size: 16px; max-width: 100%; }
-    .in, .sel-in { min-height: 44px; }
+    .in, .sel-in, .chk-pill { min-height: 44px; }
     table.num { font-size: 12px; }
     table.num th, table.num td { padding: 7px 8px; }
     table.num th { white-space: normal; vertical-align: bottom; }
@@ -303,7 +303,7 @@
   .mcq-o.sel { border-color: var(--primary); background: #eef3f9; font-weight: 700; }
   .dq-time { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
   .dq-time.low { color: var(--accent); }
-  .dq-chart { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin-bottom: 10px; }
+  .dq-chart { display: block; width: 100%; max-width: 520px; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin-bottom: 10px; }
   #p1Drills { scroll-margin-top: 70px; }
   .passage { font-family: Georgia, serif; font-size: 15px; line-height: 1.65; margin-top: 10px; }
   .passage p { margin-bottom: 10px; }
@@ -445,14 +445,14 @@
         </div>
         <div class="slider-box">
           <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;">
-            <span>Phase 2 P2 — 6 Pillars</span><span id="valP2">78.0 / 100</span>
+            <span>Phase 2 P2 — 6 Pillars</span><span id="valP2">78.50 / 100</span>
           </div>
           <input type="range" id="slP2" min="40" max="90" step="0.25" value="78.5" />
           <div class="sub">Top-10 UR median 78.50 (75.00–81.25) · overall max 81.75</div>
         </div>
         <div class="slider-box">
           <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;">
-            <span>Phase 3 — Interview</span><span id="valInt">11.5 / 15</span>
+            <span>Phase 3 — Interview</span><span id="valInt">11.50 / 15</span>
           </div>
           <input type="range" id="slInt" min="6" max="15" step="0.25" value="11.5" />
           <div class="sub">Top-10 UR median 11.50 (11.00–13.50)</div>
@@ -544,7 +544,7 @@
       <div class="filter-row" style="justify-content:space-between;">
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <select class="sel-in" id="fcPillar"><option value="ALL">All Pillars</option></select>
-          <label style="font-size:12px;display:flex;align-items:center;gap:5px;cursor:pointer;">
+          <label class="chk-pill" style="font-size:12px;display:flex;align-items:center;gap:5px;cursor:pointer;">
             <input type="checkbox" id="fcDueOnly" /> Due Only
           </label>
         </div>
@@ -588,10 +588,10 @@
       <div class="filter-row">
         <select class="sel-in" id="arPromptSel" aria-label="Question" style="flex:1 1 240px;min-width:0;"></select>
         <button class="btn" id="arNew">New question</button>
-        <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
+        <label class="chk-pill" style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
           <input type="checkbox" id="arBugMode" checked /> IBPS quirks
         </label>
-        <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
+        <label class="chk-pill" style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
           <input type="checkbox" id="arExamType" checked /> Exam typing (spellcheck off)
         </label>
       </div>
@@ -621,13 +621,13 @@
       <div id="arBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;">
         <strong>IBPS UI Bug Warning:</strong> Detected <code>Space + Enter</code> (or trailing space before newline). In the live IBPS console this can swallow words or jump cursor focus — avoid trailing spaces before pressing Enter!
       </div>
-      <textarea class="arena-ta" id="arTextarea" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (draft auto-saved locally)..."></textarea>
+      <textarea class="arena-ta" id="arTextarea" aria-label="Typed response" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (draft auto-saved locally)..."></textarea>
       <div id="arModel"></div>
     </div>
 
     <div class="card" id="p2Mock">
       <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 90 min &middot; &minus;0.25 neg)</div>
-      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. The screen works like the real test, with a question palette and mark for review. Every question has five options. As in the real test, an answer counts only after Save &amp; Next or Mark for Review &amp; Next. You can resume if the page closes, but the clock keeps running.</div>
+      <div class="card-sub">Draws from all 84 topics: Finance 25, Management 19, Companies Act 15, Commerce 14, Costing 14, Economics 13. Questions you have not met in an earlier mock come first. The screen works like the real test, with a question palette and mark for review. Every question has five options. As in the real test, an answer counts only after Save &amp; Next or Mark for Review &amp; Next. You can resume if the page closes, but the clock keeps running.</div>
       <div id="p2MockBody"></div>
     </div>
 
@@ -1411,6 +1411,7 @@
   function tickDrill() {
     if (!drill || !drill.running) return;
     const left = Math.max(0, Math.ceil((drill.end - Date.now()) / 1000)), el = document.getElementById('dqTime');
+    if (!el) return;
     el.textContent = clock(left);
     el.classList.toggle('low', left <= 60);
     if (!left) finishDrill(true);
@@ -1554,6 +1555,7 @@
   function tickMock() {
     if (!mock || !mock.running) return;
     const left = Math.max(0, Math.ceil((mock.end - Date.now()) / 1000)), el = document.getElementById('mkTime');
+    if (!el) return;
     el.textContent = clock(left);
     el.classList.toggle('low', left <= 300);
     if (!left) finishMock(true);
@@ -1597,7 +1599,7 @@
       document.getElementById('drBody').innerHTML = `
         <div id="mkResult" tabindex="-1"><h3>${h.timeUp ? 'Time is up. ' : ''}Score ${h.score}/100</h3><p style="font-size:14px;margin-bottom:12px;">${h.right} right, ${h.wrong} wrong, ${skipped} skipped. Wrong answers cost you ${h.wrong * 0.25} marks.</p></div>
         ${tbl(['Paper 2 bar', 'Marks', 'You'], [['Top-10 UR median', UR_MEDIAN, gapText(h.score, UR_MEDIAN)], ['Your target', P2_TARGET, gapText(h.score, P2_TARGET)]])}
-        <h3>Accuracy by pillar</h3>${tbl(['Pillar', 'Right', 'Accuracy'], Object.entries(MOCK_MIX).map(([k, [name]]) => { const [r, t, n] = h.p[k]; return [name, `${r}/${n}`, t ? `${Math.round(r * 100 / t)}% of ${t} tried` : 'None tried']; }))}
+        <h3>Accuracy by pillar</h3>${tbl(['Pillar', 'Right', 'Accuracy'], Object.entries(MOCK_MIX).map(([k, [name]]) => { const [r, t, n] = (h.p && h.p[k]) || [0, 0, 0]; return [name, `${r}/${n}`, t ? `${Math.round(r * 100 / t)}% of ${t} tried` : 'None tried']; }))}
         <h3>Topics to study (${missed.length})</h3>${missed.length ? missed.map(([t, n]) => `<button class="btn mk-topic" data-mstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${n} missed</span></button>`).join('') : '<p style="font-size:14px;">None. Every answer was right.</p>'}
         <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${x[2] === null ? 'Skipped.' : x[2] === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)} (${x[0]})</div>${saveBtn(x[0] + ':' + x[1])}</div>`; }).join('')}`;
       drawer.scrollTop = scroll || 0;
@@ -1695,6 +1697,7 @@
   function tickSim() {
     if (!sim || !sim.running) return;
     const left = Math.max(0, Math.ceil((sim.end - Date.now()) / 1000)), el = document.getElementById('simTime');
+    if (!el) return;
     el.textContent = clock(left);
     el.classList.toggle('low', left <= 300);
     if (!left) finishSim(true);
@@ -1839,6 +1842,7 @@
   function tickPaper() {
     if (!paper || !paper.running) return;
     const left = Math.max(0, Math.ceil((paper.end - Date.now()) / 1000)), el = document.getElementById('ppTime');
+    if (!el) return;
     el.textContent = clock(left);
     el.classList.toggle('low', left <= 120);
     if (!left) finishPaper(true);
@@ -1990,14 +1994,14 @@
     cbt = null;
     renderMistakes();
     if (redo) { redo = null; return; }
-    if (paper) { paper = null; renderPapers(); renderPyq(); document.querySelector('[data-paper]').focus({ preventScroll: true }); return; }
-    if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]').focus({ preventScroll: true }); return; }
+    if (paper) { paper = null; renderPapers(); renderPyq(); document.querySelector('[data-paper]')?.focus({ preventScroll: true }); return; }
+    if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]')?.focus({ preventScroll: true }); return; }
     if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
     if (mock) {
       clearInterval(mock.timer);
       mock = null;
       renderMockCard();
-      document.querySelector('[data-mock-open]').focus({ preventScroll: true });
+      document.querySelector('[data-mock-open]')?.focus({ preventScroll: true });
       return;
     }
     if (drill) {
@@ -2005,7 +2009,7 @@
       clearInterval(drill.timer);
       drill = null;
       renderDrillBtns();
-      document.querySelector(`[data-drill="${id}"]`).focus({ preventScroll: true });
+      document.querySelector(`[data-drill="${id}"]`)?.focus({ preventScroll: true });
       return;
     }
     const tid = drTid;
@@ -2106,8 +2110,8 @@
   function renderFsrs() {
     const now = Date.now();
     const all = PORTAL.fsrs_flashcards;
-    const dueCount = all.filter(c => !state.fsrs[c.id] || state.fsrs[c.id].due <= now).length;
-    const revCount = all.filter(c => state.fsrs[c.id]).length;
+    const dueCount = all.filter(c => !isObj(state.fsrs[c.id]) || (Number(state.fsrs[c.id].due) || 0) <= now).length;
+    const revCount = all.filter(c => isObj(state.fsrs[c.id])).length;
     document.getElementById('fcDue').textContent = dueCount;
     document.getElementById('fcRev').textContent = revCount;
     document.getElementById('fcTotal').textContent = all.length;
@@ -2116,7 +2120,7 @@
     const dueOnly = document.getElementById('fcDueOnly').checked;
     fcQueue = all.filter(c => {
       if (pil !== 'ALL' && c.pillar !== pil) return false;
-      if (dueOnly && state.fsrs[c.id] && state.fsrs[c.id].due > now) return false;
+      if (dueOnly && isObj(state.fsrs[c.id]) && (Number(state.fsrs[c.id].due) || 0) > now) return false;
       return true;
     });
     if (fcPos >= fcQueue.length) fcPos = 0;
@@ -2133,7 +2137,7 @@
       return;
     }
     const c = fcQueue[fcPos];
-    const sched = state.fsrs[c.id];
+    const sched = isObj(state.fsrs[c.id]) ? state.fsrs[c.id] : null;
     document.getElementById('fcIdxLbl').textContent = `Card ${fcPos + 1} / ${fcQueue.length}`;
     document.getElementById('fcMeta').textContent = `${c.id} · ${c.topic} · ${c.pillar}${sched ? ' · Last: ' + sched.interval + 'd' : ' · New'}`;
     document.getElementById('fcText').textContent = fcRevealed ? c.a : c.q;
@@ -2152,7 +2156,8 @@
   // A random question you have not written on; once all have text, the one left alone longest.
   function arPick(kind) {
     const l = PORTAL.arena_prompts.filter(p => p.kind === kind && p.id !== arIds[kind]), fresh = shuffle(l.filter(p => !arDraft(p.id)));
-    return (fresh[0] || l.sort((a, b) => (Number(arDraft(a.id).updatedAt) || 0) - (Number(arDraft(b.id).updatedAt) || 0))[0]).id;
+    const upd = id => { const d = arDraft(id); return d ? Number(d.updatedAt) || 0 : 0; };
+    return (fresh[0] || l.sort((a, b) => upd(a.id) - upd(b.id))[0]).id;
   }
   function initArena() {
     ['rc', 'precis', 'essay'].forEach(k => { arIds[k] = arPick(k); });
@@ -2160,7 +2165,8 @@
     const last = PORTAL.arena_prompts.filter(p => arDraft(p.id)).sort((a, b) => arDraft(b.id).updatedAt - arDraft(a.id).updatedAt)[0];
     if (last && Date.now() - arDraft(last.id).updatedAt < 3 * 3600000) {
       arIds[last.kind] = last.id;
-      arMode = String(protoStages().findIndex(s => s.kind === last.kind));
+      const mi = protoStages().findIndex(s => s.kind === last.kind);
+      if (mi >= 0) arMode = String(mi);
     }
     document.getElementById('arPromptSel').addEventListener('change', e => {
       const c = prompt(e.target.value);

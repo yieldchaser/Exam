@@ -234,7 +234,7 @@
         ],
         [
           "NPS corpus above ₹8 lakh, up to ₹12 lakh",
-          "Up to ₹6 lakh lump sum; balance by systematic unit redemption (SUR) over at least 6 years, or annuity",
+          "Up to ₹6 lakh lump sum + SUR (≥6 yrs) or annuity; alternatively 80% lump sum / 20% annuity",
           "PFRDA, Dec 2025"
         ],
         [
@@ -376,7 +376,7 @@
           "why": "The limit was 75 before the December 2025 amendment."
         },
         {
-          "q": "A non-government NPS subscriber exits normally with a corpus of ₹10 lakh. The highest lump sum allowed is",
+          "q": "A non-government NPS subscriber exits normally with a corpus of ₹10 lakh and opts for Systematic Unit Redemption (SUR) on the balance. The highest immediate lump sum allowed under that option is",
           "options": [
             "₹8 lakh",
             "₹4 lakh",
@@ -385,7 +385,7 @@
             "₹6 lakh"
           ],
           "answer": 4,
-          "why": "Between ₹8 lakh and ₹12 lakh the cap is ₹6 lakh. The 80% rule starts above ₹12 lakh.",
+          "why": "In the ₹8–12 lakh band, the SUR option caps immediate lump sum at ₹6 lakh (balance via SUR ≥6 yrs or annuity). The 80/20 split is a separate route.",
           "was": 1
         },
         {
@@ -457,10 +457,17 @@
         "steps": [
           "₹20 lakh is above ₹12 lakh: lump sum up to 80% = ₹16 lakh, annuity at least ₹4 lakh.",
           "Clearly tax-free: 60% = ₹12 lakh. Treat the other ₹4 lakh as taxable.",
-          "₹10 lakh is in the ₹8–12 lakh band: up to ₹6 lakh now."
+          "₹10 lakh is in the ₹8–12 lakh band: up to ₹6 lakh now with SUR/annuity (or 80/20 route)."
         ],
         "ans": "The first takes ₹16 lakh, the second ₹6 lakh with ₹4 lakh through staggered withdrawal or annuity."
-      }
+      },
+      "figs": [
+        {
+          "title": "India's financial regulators and SEBI appeal ladder",
+          "svg": "<svg viewBox=\"0 0 320 242\" role=\"img\" aria-label=\"FSDC coordinates India's five financial regulators: RBI, SEBI, IRDAI, PFRDA and IFSCA. SEBI orders appeal to SAT within 45 days and then to the Supreme Court within 60 days.\"><rect class=\"bx b3\" x=\"48\" y=\"8\" width=\"224\" height=\"40\" rx=\"5\"/><text x=\"160\" y=\"25\" class=\"b\" text-anchor=\"middle\">FSDC (non-statutory)</text><text x=\"160\" y=\"42\" class=\"s\" text-anchor=\"middle\">Chair: Finance Minister</text><path class=\"gd\" d=\"M160 48L160 60M34 60L286 60M34 60L34 70M97 60L97 70M160 60L160 70M223 60L223 70M286 60L286 70\"/><rect class=\"bx b1\" x=\"4\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"34\" y=\"89\" class=\"b\" text-anchor=\"middle\">RBI</text><text x=\"34\" y=\"106\" class=\"s\" text-anchor=\"middle\">Banks,</text><text x=\"34\" y=\"123\" class=\"s\" text-anchor=\"middle\">HFC/NBFC</text><rect class=\"bx b2\" x=\"67\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"97\" y=\"89\" class=\"b\" text-anchor=\"middle\">SEBI</text><text x=\"97\" y=\"106\" class=\"s\" text-anchor=\"middle\">Equity,</text><text x=\"97\" y=\"123\" class=\"s\" text-anchor=\"middle\">MF, Cmd</text><rect class=\"bx\" x=\"130\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"160\" y=\"89\" class=\"b\" text-anchor=\"middle\">IRDAI</text><text x=\"160\" y=\"106\" class=\"s\" text-anchor=\"middle\">Insur-</text><text x=\"160\" y=\"123\" class=\"s\" text-anchor=\"middle\">ance</text><rect class=\"bx\" x=\"193\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"223\" y=\"89\" class=\"b\" text-anchor=\"middle\">PFRDA</text><text x=\"223\" y=\"106\" class=\"s\" text-anchor=\"middle\">NPS only</text><text x=\"223\" y=\"123\" class=\"s\" text-anchor=\"middle\">(no EPF)</text><rect class=\"bx b1\" x=\"256\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"286\" y=\"89\" class=\"b\" text-anchor=\"middle\">IFSCA</text><text x=\"286\" y=\"106\" class=\"s\" text-anchor=\"middle\">GIFT</text><text x=\"286\" y=\"123\" class=\"s\" text-anchor=\"middle\">City</text><path class=\"gr\" d=\"M8 150L312 150\"/><text x=\"160\" y=\"168\" class=\"b\" text-anchor=\"middle\">Appeal ladder for a SEBI order</text><rect class=\"bx b2\" x=\"12\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"50\" y=\"200\" class=\"b\" text-anchor=\"middle\">SEBI</text><text x=\"50\" y=\"217\" class=\"s\" text-anchor=\"middle\">Order</text><path class=\"ax\" d=\"M88 203L118 203\"/><path class=\"fh\" d=\"M113 199L122 203L113 207Z\"/><text x=\"103\" y=\"195\" class=\"s\" text-anchor=\"middle\">45d</text><rect class=\"bx b1\" x=\"122\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"160\" y=\"200\" class=\"b\" text-anchor=\"middle\">SAT</text><text x=\"160\" y=\"217\" class=\"s\" text-anchor=\"middle\">Sec 15T</text><path class=\"ax\" d=\"M198 203L228 203\"/><path class=\"fh\" d=\"M223 199L232 203L223 207Z\"/><text x=\"213\" y=\"195\" class=\"s\" text-anchor=\"middle\">60d</text><rect class=\"bx b3\" x=\"232\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"270\" y=\"200\" class=\"b\" text-anchor=\"middle\">SC</text><text x=\"270\" y=\"217\" class=\"s\" text-anchor=\"middle\">Law only</text></svg>",
+          "cap": "RBI regulates HFCs (since Aug 2019), SEBI regulates commodity derivatives (since Sep 2015), and EPFO sits outside PFRDA. Appeals to SAT take 45 days; from SAT to the Supreme Court, 60 days on a question of law."
+        }
+      ]
     },
     "FIN-02": {
       "title": "RBI Functions, Monetary Policy Instruments (Repo, SDF, MSF, CRR, SLR, OMO, LTRO)",
@@ -476,7 +483,7 @@
       "figs": [
         {
           "title": "Policy corridor after the 4 December 2026 policy",
-          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Monetary policy corridor. MSF 6.25 per cent is the ceiling, repo 6.00 per cent is in the middle and SDF 5.75 per cent is the floor.\"><rect class=\"f1\" x=\"96\" y=\"34\" width=\"126\" height=\"132\" rx=\"4\"/><path class=\"c2\" d=\"M96 34L222 34\"/><text x=\"88\" y=\"33\" class=\"b\" text-anchor=\"end\">MSF</text><text x=\"88\" y=\"49\" text-anchor=\"end\">6.25%</text><path class=\"c1\" d=\"M96 100L222 100\"/><text x=\"88\" y=\"99\" class=\"b\" text-anchor=\"end\">Repo</text><text x=\"88\" y=\"115\" text-anchor=\"end\">6.00%</text><path class=\"c2\" d=\"M96 166L222 166\"/><text x=\"88\" y=\"165\" class=\"b\" text-anchor=\"end\">SDF</text><text x=\"88\" y=\"181\" text-anchor=\"end\">5.75%</text><text x=\"230\" y=\"33\" class=\"b\">Ceiling</text><text x=\"230\" y=\"49\" class=\"s\">banks borrow</text><text x=\"230\" y=\"64\" class=\"s\">overnight</text><text x=\"230\" y=\"99\" class=\"b\">Policy rate</text><text x=\"230\" y=\"115\" class=\"s\">set by the MPC</text><text x=\"230\" y=\"165\" class=\"b\">Floor</text><text x=\"230\" y=\"181\" class=\"s\">banks park</text><text x=\"230\" y=\"196\" class=\"s\">spare cash</text><path class=\"c1 da\" d=\"M104 112L122 92L140 118L158 84L176 108L194 90L214 104\"/><text x=\"159\" y=\"58\" class=\"s\" text-anchor=\"middle\">Call rate should</text><text x=\"159\" y=\"74\" class=\"s\" text-anchor=\"middle\">stay in this band</text><text x=\"159\" y=\"143\" class=\"s\" text-anchor=\"middle\">25 bps each side</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Monetary policy corridor. MSF 6.25 per cent is the ceiling, repo 6.00 per cent is in the middle and SDF 5.75 per cent is the floor.\"><rect class=\"f1\" x=\"80\" y=\"34\" width=\"126\" height=\"132\" rx=\"4\"/><path class=\"c2\" d=\"M80 34L206 34\"/><text x=\"72\" y=\"33\" class=\"b\" text-anchor=\"end\">MSF</text><text x=\"72\" y=\"49\" text-anchor=\"end\">6.25%</text><path class=\"c1\" d=\"M80 100L206 100\"/><text x=\"72\" y=\"99\" class=\"b\" text-anchor=\"end\">Repo</text><text x=\"72\" y=\"115\" text-anchor=\"end\">6.00%</text><path class=\"c2\" d=\"M80 166L206 166\"/><text x=\"72\" y=\"165\" class=\"b\" text-anchor=\"end\">SDF</text><text x=\"72\" y=\"181\" text-anchor=\"end\">5.75%</text><text x=\"214\" y=\"33\" class=\"b\">Ceiling</text><text x=\"214\" y=\"49\" class=\"s\">banks borrow</text><text x=\"214\" y=\"64\" class=\"s\">overnight</text><text x=\"214\" y=\"99\" class=\"b\">Policy rate</text><text x=\"214\" y=\"115\" class=\"s\">set by MPC</text><text x=\"214\" y=\"165\" class=\"b\">Floor</text><text x=\"214\" y=\"181\" class=\"s\">banks park</text><text x=\"214\" y=\"196\" class=\"s\">spare cash</text><path class=\"c1 da\" d=\"M88 112L106 92L124 118L142 84L160 108L178 90L198 104\"/><text x=\"143\" y=\"58\" class=\"s\" text-anchor=\"middle\">Call rate stays</text><text x=\"143\" y=\"74\" class=\"s\" text-anchor=\"middle\">in this band</text><text x=\"143\" y=\"143\" class=\"s\" text-anchor=\"middle\">25 bps each side</text></svg>",
           "cap": "The dashed line is an illustration, not data. Bank Rate equals MSF. The fixed reverse repo still exists, but SDF is the floor. Rates will need updating after the next policy."
         }
       ],
@@ -753,6 +760,11 @@
           "SCRR, Mar 2026"
         ],
         [
+          "₹1 lakh crore to ₹5 lakh crore",
+          "₹6,250 crore and at least 2.75% (15% in 5 yrs, 25% in 10 yrs)",
+          "SCRR, Mar 2026"
+        ],
+        [
           "Above ₹5 lakh crore",
           "₹15,000 crore and at least 1%, subject to a 2.5% floor",
           "SCRR, Mar 2026"
@@ -906,11 +918,11 @@
         {
           "q": "A promoter sells existing shares in an IPO and the company issues none. Which statement is right?",
           "options": [
-            "Existing holders have a right to subscribe first",
-            "The company's net worth rises",
-            "Earnings per share are diluted",
-            "The company receives nothing and its share capital does not change",
-            "It is a further public offer"
+            "Existing holders have a pre-emptive right to subscribe",
+            "The company's net worth rises by the offer proceeds",
+            "The company's share capital rises and EPS is diluted",
+            "The issuer gets no cash and share capital is unchanged",
+            "It counts as a further public offer of new equity"
           ],
           "answer": 3,
           "why": "An offer for sale moves shares between holders, so the money goes to the seller.",
@@ -1121,16 +1133,16 @@
           "was": 1
         },
         {
-          "q": "A 91-day T-bill with face value ₹100 is bought at ₹98.50. What is the annualised yield on a 365-day year?",
+          "q": "A 182-day T-bill (face value ₹100) is bought at ₹96.50. On a 365-day year, its annualised yield and discount rate are closest to",
           "options": [
-            "5.85%",
-            "6.11%",
-            "6.60%",
-            "6.02%",
-            "1.52%"
+            "7.02% and 7.27%",
+            "7.27% and 7.02%",
+            "7.02% and 7.02%",
+            "3.63% and 3.50%",
+            "7.52% and 7.27%"
           ],
           "answer": 1,
-          "why": "(1.50 / 98.50) × (365 / 91) = 6.11%. Dividing by 100 instead of the price gives 6.02%.",
+          "why": "Yield = (3.50 ÷ 96.50) × (365 ÷ 182) = 7.27%. Discount rate divides by face value 100 = 7.02%. Yield is always higher.",
           "x": 1
         },
         {
@@ -1186,6 +1198,11 @@
           "title": "Price against yield: 20-year, 10% bond, face ₹100",
           "svg": "<svg viewBox=\"0 0 320 244\" role=\"img\" aria-label=\"Price and yield of a 20-year 10 per cent bond. The curve is convex. The straight duration line touches it at a yield of 10 per cent and lies below it elsewhere.\"><path class=\"ax\" d=\"M42 28L42 208L306 208\"/><text x=\"306\" y=\"225\" class=\"s\" text-anchor=\"end\">Yield, %</text><text x=\"34\" y=\"21\" class=\"s\">Price, ₹</text><path class=\"c1\" d=\"M50.6 51.8L56.8 58.3L63.1 64.5L69.3 70.4L75.5 76L81.8 81.4L88 86.6L94.2 91.5L100.5 96.2L106.7 100.8L113 105.1L119.2 109.3L125.4 113.2L131.7 117L137.9 120.7L144.1 124.2L150.4 127.6L156.6 130.8L162.8 133.9L169.1 136.9L175.3 139.8L181.5 142.5L187.8 145.2L194 147.7L200.2 150.2L206.5 152.5L212.7 154.8L218.9 157L225.2 159.1L231.4 161.2L237.7 163.1L243.9 165L250.1 166.9L256.4 168.6L262.6 170.3L268.8 172L275.1 173.6L281.3 175.1L287.5 176.6L293.8 178L300 179.4\"/><path class=\"c2 da\" d=\"M63.5 88L291.4 193.6\"/><path class=\"gd\" d=\"M42 114.8L128 114.8\"/><path class=\"gd\" d=\"M128 114.8L128 208\"/><circle class=\"dot\" cx=\"128\" cy=\"114.8\" r=\"4\"/><text x=\"128\" y=\"224\" text-anchor=\"middle\">8</text><path class=\"gd\" d=\"M42 137.8L171 137.8\"/><path class=\"gd\" d=\"M171 137.8L171 208\"/><circle class=\"dot\" cx=\"171\" cy=\"137.8\" r=\"4\"/><text x=\"171\" y=\"224\" text-anchor=\"middle\">10</text><path class=\"gd\" d=\"M42 155.3L214 155.3\"/><path class=\"gd\" d=\"M214 155.3L214 208\"/><circle class=\"dot\" cx=\"214\" cy=\"155.3\" r=\"4\"/><text x=\"214\" y=\"224\" text-anchor=\"middle\">12</text><text x=\"38\" y=\"118.8\" text-anchor=\"end\">120</text><text x=\"38\" y=\"141.8\" text-anchor=\"end\">100</text><text x=\"38\" y=\"159.3\" text-anchor=\"end\">85</text><text x=\"89.3\" y=\"79.3\" class=\"b\">Actual price (convex)</text><text x=\"186\" y=\"119.1\" class=\"b\">Duration estimate</text><text x=\"186\" y=\"134.1\" class=\"s\">(straight line)</text></svg>",
           "cap": "Yield down 2 points: price up ₹19.6. Yield up 2 points: price down only ₹14.9. That gap is convexity. Modified duration of 8.5 predicts ₹17.0 both ways, so it always understates the true price."
+        },
+        {
+          "title": "Three yield curve shapes and what they signal",
+          "svg": "<svg viewBox=\"0 0 320 198\" role=\"img\" aria-label=\"Yield curve shapes plotted as yield versus maturity: normal curves slope upward, flat curves are horizontal and inverted curves slope downward.\"><path class=\"ax\" d=\"M38 22L38 162L304 162\"/><text x=\"32\" y=\"15\" class=\"s\">Yield %</text><text x=\"304\" y=\"180\" class=\"s\" text-anchor=\"end\">Maturity →</text><text x=\"48\" y=\"180\" class=\"s\">Short</text><text x=\"190\" y=\"180\" class=\"s\" text-anchor=\"middle\">Long</text><path class=\"c1\" d=\"M44 134Q120 74 282 46\"/><path class=\"gd\" d=\"M44 96L282 96\"/><path class=\"c2 da\" d=\"M44 50Q124 106 282 140\"/><text x=\"276\" y=\"38\" class=\"b\" text-anchor=\"end\">Normal (upward)</text><text x=\"276\" y=\"88\" class=\"s\" text-anchor=\"end\">Flat (transition)</text><text x=\"276\" y=\"154\" class=\"b\" text-anchor=\"end\">Inverted (downward)</text></svg>",
+          "cap": "Normal: long yields sit above short yields (liquidity premium + growth). Inverted: short yields exceed long yields, often signalling expected rate cuts or slowdown. Flat: transition between the two."
         }
       ],
       "notes": [
@@ -1351,16 +1368,16 @@
           "why": "Early redemption at the investor's choice is a puttable bond."
         },
         {
-          "q": "A bond has a Macaulay duration of 5.25 years and a yield of 5% paid annually. The yield rises by 40 bps. What is the approximate price change?",
+          "q": "A bond paying semi-annual coupons has a Macaulay duration of 6.3 years and an annual YTM of 10% (compounded half-yearly). If yield falls by 50 bps, the price change is about",
           "options": [
-            "A fall of 2.0%",
-            "A fall of 2.1%",
-            "A fall of 0.4%",
-            "A fall of 5.0%",
-            "A rise of 2.0%"
+            "A rise of 3.0%",
+            "A rise of 2.86%",
+            "A rise of 3.15%",
+            "A fall of 3.0%",
+            "A rise of 6.0%"
           ],
           "answer": 0,
-          "why": "Modified duration = 5.25 / 1.05 = 5. The price change is −5 × 0.40%.",
+          "why": "With k = 2, ModD = 6.3 ÷ (1 + 0.10/2) = 6.3 ÷ 1.05 = 6.0. A 0.50% drop gives about +6.0 × 0.50% = +3.0%.",
           "x": 1
         },
         {
@@ -1510,11 +1527,11 @@
         {
           "q": "Which statement about forwards, futures and options is INCORRECT?",
           "options": [
-            "An option buyer's loss is limited to the premium",
-            "A clearing corporation guarantees futures trades",
-            "Futures have standard lot sizes",
-            "Futures require margin",
-            "A forward contract is marked to market daily by the exchange"
+            "An option buyer's loss is capped at the premium paid",
+            "A clearing corporation guarantees all futures trades",
+            "Futures contracts have standardised exchange lot sizes",
+            "Futures positions require initial and variation margin",
+            "Forwards are marked to market daily by an exchange"
           ],
           "answer": 4,
           "why": "Forwards are private deals with no exchange.",
@@ -1817,16 +1834,16 @@
           "why": "BoP records FLOWS over a period. The stock is the International Investment Position."
         },
         {
-          "q": "Spot is ₹85 a dollar. One-year interest is 6% in India and 4% in the US. What is the forward rate under covered interest parity?",
+          "q": "In USD bn: goods trade −90, services +55, net primary income −15, remittances +35, net financial inflows (ex-reserves) +25, errors 0. What are the current account balance and change in forex reserves?",
           "options": [
-            "₹83.40",
-            "₹85.00",
-            "₹86.70",
-            "₹86.63",
-            "₹90.10"
+            "−50 bn; reserves rise 25 bn",
+            "−15 bn; reserves fall 10 bn",
+            "−35 bn; reserves fall 10 bn",
+            "−15 bn; reserves rise 10 bn",
+            "+20 bn; reserves rise 45 bn"
           ],
           "answer": 3,
-          "why": "85 × 1.06 / 1.04 = ₹86.63. The currency with higher interest trades at a forward discount.",
+          "why": "Current account = −90 + 55 − 15 + 35 = −15 bn (remittances are secondary income). Adding +25 bn financial inflow gives +10 bn reserve accretion.",
           "x": 1
         },
         {
@@ -1925,6 +1942,11 @@
           "Substandard, doubtful, loss",
           "NPA up to 12 months; beyond 12 months; identified as uncollectable",
           "RBI"
+        ],
+        [
+          "Doubtful provisions (incurred loss)",
+          "D1 (≤1 yr): 25% sec / 100% unsec; D2 (1–3 yrs): 40% / 100%; D3 (>3 yrs): 100% / 100%",
+          "RBI IRAC"
         ],
         [
           "ECL stages",
@@ -2057,11 +2079,11 @@
         {
           "q": "NSFR is designed to reduce",
           "options": [
-            "foreign exchange exposure on overseas borrowing",
-            "credit risk from lending too much to one large borrower",
-            "over-reliance on short-term funding over a one-year horizon",
-            "cyber risk",
-            "losses from fraud by bank staff"
+            "foreign exchange mismatch on overseas borrowings",
+            "credit risk from large single-borrower exposure",
+            "short-term funding reliance over a 1-year horizon",
+            "operational cyber risk on digital payment systems",
+            "fraud losses caused by internal bank employees"
           ],
           "answer": 2,
           "why": "LCR handles the 30-day horizon."
@@ -2069,27 +2091,27 @@
         {
           "q": "A bank has risk-weighted assets of ₹1,000 crore, CET1 of ₹75 crore, additional Tier 1 of ₹15 crore and Tier 2 of ₹25 crore. By RBI norms, which is right?",
           "options": [
-            "It fails the 7% Tier 1 norm",
-            "It meets CET1 of 5.5% but falls short of 8% with the conservation buffer",
-            "It fails the 9% total capital norm",
-            "It fails the 5.5% CET1 norm",
-            "It meets every requirement including the buffer"
+            "Fails the 7% Tier 1 capital minimum",
+            "Meets 5.5% CET1; fails 8% with buffer",
+            "Fails the 9% total CRAR minimum",
+            "Fails the 5.5% CET1 capital minimum",
+            "Meets every norm including the buffer"
           ],
           "answer": 1,
           "why": "CET1 is 7.5%, Tier 1 is 9% and total capital is 11.5%. The buffer of 2.5% must be held in CET1, making 8%.",
           "x": 1
         },
         {
-          "q": "A loan became overdue on 1 April 2025 and stayed unpaid. When does it become an NPA, and when does it move to doubtful?",
+          "q": "A non-farm loan instalment falls due on 1 April 2025 and stays unpaid. Counting >90 days from the due date, when does it first turn NPA, and 12 months later when does it become doubtful?",
           "options": [
-            "After 90 days overdue; after 24 months as substandard",
-            "At once; after 12 months",
-            "After 60 days overdue; after 12 months as substandard",
-            "After 90 days overdue; after 12 months as substandard",
-            "After 180 days overdue; after 90 days as substandard"
+            "1 June 2025; 1 June 2026",
+            "30 June 2025; 30 June 2027",
+            "1 July 2025; 1 October 2025",
+            "30 June 2025; 30 June 2026",
+            "28 September 2025; 28 September 2026"
           ],
           "answer": 3,
-          "why": "SMA-0, 1 and 2 cover the first 90 days. An account is doubtful once it has been substandard for 12 months.",
+          "why": "90 days after 1 April 2025 is 30 June 2025 (April has 30, May 31, June 29 left). After 12 months as substandard (30 June 2026), it moves to doubtful.",
           "x": 1
         },
         {
@@ -2114,7 +2136,19 @@
           "CET1 ratio = 110 ÷ 1,250 = 8.8%."
         ],
         "ans": "It clears 11.5% total and 8% CET1 (5.5% + 2.5% buffer)."
-      }
+      },
+      "figs": [
+        {
+          "title": "Basel III India minimum capital vs FIN-08 bank check",
+          "svg": "<svg viewBox=\"0 0 320 228\" role=\"img\" aria-label=\"Comparison of RBI Basel III India minimum capital stack (CET1 5.5%, CCB 2.5%, AT1 1.5%, Tier 2 2.0%, total 11.5%) against a bank with 7.5% CET1, 1.5% AT1 and 2.5% Tier 2 that meets 11.5% total but falls short of the 8% CET1 plus buffer requirement.\"><path class=\"ax\" d=\"M36 32L36 184L304 184\"/><text x=\"30\" y=\"188\" class=\"s\" text-anchor=\"end\">0</text><path class=\"gr\" d=\"M36 118L304 118\"/><text x=\"30\" y=\"122\" class=\"s\" text-anchor=\"end\">5.5</text><path class=\"gr\" d=\"M36 88L304 88\"/><text x=\"30\" y=\"92\" class=\"s\" text-anchor=\"end\">8.0</text><path class=\"gr\" d=\"M36 46L304 46\"/><text x=\"30\" y=\"50\" class=\"s\" text-anchor=\"end\">11.5</text><text x=\"36\" y=\"21\" class=\"s\">% of RWA</text><rect class=\"bx b1\" x=\"66\" y=\"118\" width=\"80\" height=\"66\"/><text x=\"106\" y=\"154\" class=\"b\" text-anchor=\"middle\">CET1 5.5%</text><rect class=\"bx nz b1\" x=\"66\" y=\"88\" width=\"80\" height=\"30\"/><text x=\"106\" y=\"107\" class=\"b\" text-anchor=\"middle\">CCB 2.5%</text><rect class=\"bx b3\" x=\"66\" y=\"70\" width=\"80\" height=\"18\"/><text x=\"106\" y=\"83\" class=\"s\" text-anchor=\"middle\">AT1 1.5%</text><rect class=\"bx b2\" x=\"66\" y=\"46\" width=\"80\" height=\"24\"/><text x=\"106\" y=\"62\" class=\"s\" text-anchor=\"middle\">T2 2.0%</text><text x=\"106\" y=\"201\" class=\"b\" text-anchor=\"middle\">RBI min.</text><text x=\"106\" y=\"216\" class=\"s\" text-anchor=\"middle\">incl. buffer</text><rect class=\"bx b1\" x=\"196\" y=\"94\" width=\"80\" height=\"90\"/><text x=\"236\" y=\"143\" class=\"b\" text-anchor=\"middle\">CET1 7.5%</text><rect class=\"bx b3\" x=\"196\" y=\"76\" width=\"80\" height=\"18\"/><text x=\"236\" y=\"89\" class=\"s\" text-anchor=\"middle\">AT1 1.5%</text><rect class=\"bx b2\" x=\"196\" y=\"46\" width=\"80\" height=\"30\"/><text x=\"236\" y=\"65\" class=\"s\" text-anchor=\"middle\">T2 2.5%</text><path class=\"c2\" d=\"M188 88L284 88\"/><text x=\"236\" y=\"38\" class=\"s\" text-anchor=\"middle\">Total 11.5% OK</text><text x=\"236\" y=\"201\" class=\"b\" text-anchor=\"middle\">Sample bank</text><text x=\"236\" y=\"216\" class=\"s\" text-anchor=\"middle\">CET1 gap 0.5%</text></svg>",
+          "cap": "Core minimums are 5.5% CET1, 7% Tier 1 and 9% total CRAR. Adding the 2.5% capital conservation buffer (must be CET1) lifts targets to 8% CET1 and 11.5% total. Tier 2 cannot fill the buffer."
+        },
+        {
+          "title": "Overdue loan ageing: SMA to Loss asset",
+          "svg": "<svg viewBox=\"0 0 320 156\" role=\"img\" aria-label=\"Timeline of loan overdue ageing: days 1 to 30 SMA-0, 31 to 60 SMA-1, 61 to 90 SMA-2, beyond 90 days to 12 months Substandard NPA, then Doubtful D1 25%, D2 40% and D3 100% secured provisioning.\"><text x=\"10\" y=\"18\" class=\"b\">Before NPA (days overdue)</text><rect class=\"bx b3\" x=\"10\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"46\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-0</text><text x=\"46\" y=\"58\" class=\"s\" text-anchor=\"middle\">1–30 d</text><rect class=\"bx b3\" x=\"86\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"122\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-1</text><text x=\"122\" y=\"58\" class=\"s\" text-anchor=\"middle\">31–60 d</text><rect class=\"bx b2\" x=\"162\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"198\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-2</text><text x=\"198\" y=\"58\" class=\"s\" text-anchor=\"middle\">61–90 d</text><rect class=\"bx b1\" x=\"238\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"274\" y=\"43\" class=\"b\" text-anchor=\"middle\">NPA</text><text x=\"274\" y=\"58\" class=\"s\" text-anchor=\"middle\">&gt;90 d</text><text x=\"10\" y=\"88\" class=\"b\">Inside NPA (secured provision %)</text><rect class=\"bx b1\" x=\"10\" y=\"96\" width=\"78\" height=\"46\" rx=\"3\"/><text x=\"49\" y=\"114\" class=\"b\" text-anchor=\"middle\">Substd</text><text x=\"49\" y=\"130\" class=\"s\" text-anchor=\"middle\">≤12m (15%)</text><rect class=\"bx b2\" x=\"92\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"127\" y=\"114\" class=\"b\" text-anchor=\"middle\">D1</text><text x=\"127\" y=\"130\" class=\"s\" text-anchor=\"middle\">≤1y (25%)</text><rect class=\"bx b2\" x=\"166\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"201\" y=\"114\" class=\"b\" text-anchor=\"middle\">D2</text><text x=\"201\" y=\"130\" class=\"s\" text-anchor=\"middle\">1–3y (40%)</text><rect class=\"bx b2\" x=\"240\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"275\" y=\"114\" class=\"b\" text-anchor=\"middle\">D3/Loss</text><text x=\"275\" y=\"130\" class=\"s\" text-anchor=\"middle\">&gt;3y (100%)</text></svg>",
+          "cap": "Unsecured portion of a Doubtful asset always carries a 100% provision (D1, D2, D3). Percentages above are for the secured portion under RBI's incurred-loss IRAC norms (before ECL starts on 1 April 2027)."
+        }
+      ]
     },
     "FIN-09": {
       "title": "Non-Banking Financial Companies (NBFCs — Scale-Based Regulation: Base/Middle/Upper/Top)",
@@ -2129,7 +2163,7 @@
       "figs": [
         {
           "title": "NBFC scale-based regulation",
-          "svg": "<svg viewBox=\"0 0 320 226\" role=\"img\" aria-label=\"Scale-based regulation of NBFCs in four layers: base, middle, upper and top.\"><rect class=\"bx\" x=\"94\" y=\"8\" width=\"132\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"27\" class=\"b\" text-anchor=\"middle\">Top Layer</text><text x=\"160\" y=\"44\" class=\"s\" text-anchor=\"middle\">kept empty</text><rect class=\"bx b2\" x=\"62\" y=\"58\" width=\"196\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"77\" class=\"b\" text-anchor=\"middle\">Upper Layer</text><text x=\"160\" y=\"94\" class=\"s\" text-anchor=\"middle\">assets ₹1 lakh crore or more</text><rect class=\"bx b3\" x=\"32\" y=\"108\" width=\"256\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"127\" class=\"b\" text-anchor=\"middle\">Middle Layer</text><text x=\"160\" y=\"144\" class=\"s\" text-anchor=\"middle\">all deposit-takers; others ₹1,000 crore+</text><rect class=\"bx b1\" x=\"4\" y=\"158\" width=\"312\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"177\" class=\"b\" text-anchor=\"middle\">Base Layer</text><text x=\"160\" y=\"194\" class=\"s\" text-anchor=\"middle\">non-deposit, below ₹1,000 crore</text><text x=\"160\" y=\"220\" class=\"s\" text-anchor=\"middle\">Higher layer = stricter rules</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 226\" role=\"img\" aria-label=\"Scale-based regulation of NBFCs in four layers: base, middle, upper and top.\"><rect class=\"bx\" x=\"94\" y=\"8\" width=\"132\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"27\" class=\"b\" text-anchor=\"middle\">Top Layer</text><text x=\"160\" y=\"44\" class=\"s\" text-anchor=\"middle\">kept empty</text><rect class=\"bx b2\" x=\"50\" y=\"58\" width=\"220\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"77\" class=\"b\" text-anchor=\"middle\">Upper Layer</text><text x=\"160\" y=\"94\" class=\"s\" text-anchor=\"middle\">assets ₹1 lakh cr or more</text><rect class=\"bx b3\" x=\"22\" y=\"108\" width=\"276\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"127\" class=\"b\" text-anchor=\"middle\">Middle Layer</text><text x=\"160\" y=\"144\" class=\"s\" text-anchor=\"middle\">deposit-takers; others ≥ ₹1,000 cr</text><rect class=\"bx b1\" x=\"4\" y=\"158\" width=\"312\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"177\" class=\"b\" text-anchor=\"middle\">Base Layer</text><text x=\"160\" y=\"194\" class=\"s\" text-anchor=\"middle\">non-deposit, below ₹1,000 cr</text><text x=\"160\" y=\"220\" class=\"s\" text-anchor=\"middle\">Higher layer = stricter rules</text></svg>",
           "cap": "The Upper Layer test has been asset size since 24 June 2026; the old scoring method has gone. HFCs, IFCs and CICs start in the Middle Layer. P2P platforms and account aggregators stay in the Base Layer."
         }
       ],
@@ -2326,11 +2360,11 @@
         {
           "q": "Which statement separates an NBFC from a bank correctly?",
           "options": [
-            "Its depositors are covered by DICGC",
-            "It cannot lend to the public",
-            "It cannot accept demand deposits or issue cheques drawn on itself",
-            "It cannot raise any deposit",
-            "It is not regulated by RBI"
+            "Its deposits carry full DICGC insurance cover",
+            "It cannot extend retail or corporate loans",
+            "It cannot take demand deposits or issue cheques",
+            "It cannot accept any form of term deposit",
+            "It operates outside RBI regulatory oversight"
           ],
           "answer": 2,
           "why": "Some NBFCs may take term deposits with RBI's permission, but no NBFC can take demand deposits.",
@@ -2577,16 +2611,16 @@
           "x": 1
         },
         {
-          "q": "A scheme has assets of ₹520 crore, liabilities of ₹20 crore and 10 crore units. It charges a 1% exit load. What does an investor get for redeeming 1,000 units?",
+          "q": "A real estate pool has ₹400 crore of assets and ₹30 crore of net distributable cash flow (NDCF). Which vehicle rules apply, and what is the minimum NDCF payout?",
           "options": [
-            "₹49,500",
-            "₹50,000",
-            "₹51,480",
-            "₹50,500",
-            "₹52,000"
+            "SM REIT (95% completed); at least ₹27 crore",
+            "Regular REIT (80% completed); at least ₹27 crore",
+            "SM REIT (80% completed); at least ₹24 crore",
+            "Regular REIT (95% completed); at least ₹27 crore",
+            "SM REIT (95% completed); at least ₹15 crore"
           ],
           "answer": 0,
-          "why": "NAV = 500 ÷ 10 = ₹50. Less 1% = ₹49.50 a unit.",
+          "why": "₹50 to below ₹500 crore is an SM REIT, which needs at least 95% completed assets. Both REITs and SM REITs distribute at least 90% of NDCF (₹27 crore).",
           "x": 1
         }
       ],
@@ -2639,7 +2673,7 @@
         ],
         [
           "First disclosure of holding",
-          "5%, then every 2% change, within 2 working days",
+          "5%, then change exceeding 2% from last disclosure, within 2 working days",
           "SAST Reg 29"
         ],
         [
@@ -3063,16 +3097,16 @@
           "x": 1
         },
         {
-          "q": "A lending app's default guarantee to its bank partner is capped at what share of the loan portfolio, and who may receive the borrower's repayments?",
+          "q": "A fintech partners with a bank on a ₹150 crore digital loan pool. Under RBI's digital lending rules, what is the maximum default loss guarantee (DLG) and where must repayments go?",
           "options": [
-            "20%, and the regulated lender's own account",
-            "There is no cap, and either account",
-            "5%, and the app's pool account",
-            "5%, and the regulated lender's own account",
-            "10%, and the app's pool account"
+            "₹15 crore; regulated lender's own account",
+            "₹7.5 crore; fintech's escrow account",
+            "₹30 crore; regulated lender's own account",
+            "₹7.5 crore; regulated lender's own account",
+            "₹15 crore; fintech's pool account"
           ],
           "answer": 3,
-          "why": "RBI's digital lending rules cap the default loss guarantee at 5% and need money to flow directly between borrower and lender.",
+          "why": "DLG is capped at 5% of the loan portfolio (5% of ₹150 crore = ₹7.5 crore). Repayments must flow directly into the regulated lender's own account.",
           "x": 1
         },
         {
@@ -3367,8 +3401,8 @@
           "Budget 2026"
         ],
         [
-          "STT on option premium",
-          "0.15%",
+          "STT on option premium / exercise",
+          "0.15% (raised from 0.1% / 0.125%)",
           "Budget 2026"
         ],
         [
@@ -3523,16 +3557,16 @@
           "why": "From October 2024 until this change they were treated as dividend."
         },
         {
-          "q": "Listed shares held for 14 months are sold at a gain of ₹3,25,000. Securities transaction tax was paid. There is no other gain. What is the capital gains tax before cess?",
+          "q": "In FY 2026–27 (new regime), a resident salaried taxpayer earns ₹12.75 lakh salary (before ₹75,000 standard deduction) plus ₹1,00,000 STCG on listed shares (STT paid). What is the total tax before cess?",
           "options": [
-            "₹25,000",
-            "₹65,000",
             "₹20,000",
-            "₹32,500",
-            "₹40,625"
+            "Nil",
+            "₹12,500",
+            "₹80,000",
+            "₹60,000"
           ],
           "answer": 0,
-          "why": "Long-term gain above ₹1.25 lakh is taxed at 12.5%: 2,00,000 × 12.5%.",
+          "why": "Normal taxable income after ₹75,000 standard deduction is ₹12 lakh, so rebate wipes out slab tax. The rebate does not cover special-rate STCG: ₹1,00,000 × 20% = ₹20,000.",
           "x": 1
         },
         {
@@ -3793,11 +3827,11 @@
         {
           "q": "Prices of imported oil jump, so CPI rises quickly while the GDP deflator barely moves. Why?",
           "options": [
-            "The deflator uses a fixed basket",
-            "CPI leaves out fuel",
-            "The deflator covers only goods produced at home",
-            "CPI uses current year weights",
-            "The deflator covers only services"
+            "The deflator uses a fixed basket of goods",
+            "CPI excludes retail fuel prices",
+            "The deflator covers only domestic output",
+            "CPI uses current-year expenditure weights",
+            "The deflator excludes manufactured goods"
           ],
           "answer": 2,
           "why": "Imports are in the consumer basket but not in GDP. The deflator's weights change each year, while CPI's basket is fixed.",
@@ -3819,11 +3853,11 @@
         {
           "q": "The price index was 100 two years ago, 112 last year and 114 now. Which description is right?",
           "options": [
-            "Inflation fell to about 1.8% because of a high base, though prices are 14% above two years ago",
-            "Prices fell by about 10%",
-            "Inflation is 14%, as prices rose by 14 points",
-            "Inflation fell to 2%, so prices are back near the start",
-            "This is deflation, as the index rose by less than last year"
+            "Inflation is ~1.8%; prices are 14% above 2 yrs ago",
+            "Prices actually fell by about 10% over the year",
+            "Inflation is 14%, matching the 14-point index jump",
+            "Inflation is ~2%; prices are back near start",
+            "This is deflation, as price growth slowed sharply"
           ],
           "answer": 0,
           "why": "2 ÷ 112 = 1.8%. A lower RATE means slower rise, not lower prices.",
@@ -3838,7 +3872,14 @@
           "Primary deficit = 16 − 10 = 6."
         ],
         "ans": "A bigger disinvestment would cut the fiscal deficit but leave the revenue deficit at 5."
-      }
+      },
+      "figs": [
+        {
+          "title": "Budget deficits from FIN-15 example (₹ lakh crore)",
+          "svg": "<svg viewBox=\"0 0 320 218\" role=\"img\" aria-label=\"Budget deficit bridge: total spending 47 (revenue 35, capital 12) minus non-debt receipts 31 (revenue 30, disinvestment and loan recoveries 1) equals fiscal deficit 16. Revenue deficit is 5, effective revenue deficit 2, primary deficit 6.\"><path class=\"ax\" d=\"M24 188L310 188\"/><rect class=\"bx b2\" x=\"30\" y=\"83\" width=\"76\" height=\"105\"/><text x=\"68\" y=\"132\" class=\"b\" text-anchor=\"middle\">Rev Exp</text><text x=\"68\" y=\"147\" class=\"s\" text-anchor=\"middle\">35</text><rect class=\"bx b3\" x=\"30\" y=\"47\" width=\"76\" height=\"36\"/><text x=\"68\" y=\"60\" class=\"b\" text-anchor=\"middle\">Cap Exp</text><text x=\"68\" y=\"78\" class=\"s\" text-anchor=\"middle\">12</text><text x=\"68\" y=\"38\" class=\"b\" text-anchor=\"middle\">Total 47</text><text x=\"68\" y=\"205\" class=\"s\" text-anchor=\"middle\">Spending</text><rect class=\"bx b1\" x=\"122\" y=\"98\" width=\"78\" height=\"90\"/><text x=\"161\" y=\"140\" class=\"b\" text-anchor=\"middle\">Rev Rec</text><text x=\"161\" y=\"155\" class=\"s\" text-anchor=\"middle\">30</text><rect class=\"bx b3\" x=\"122\" y=\"95\" width=\"78\" height=\"3\"/><rect class=\"bx nz b2\" x=\"122\" y=\"47\" width=\"78\" height=\"48\"/><text x=\"161\" y=\"68\" class=\"b\" text-anchor=\"middle\">Fiscal Def</text><text x=\"161\" y=\"83\" class=\"s\" text-anchor=\"middle\">16 (borrow)</text><text x=\"161\" y=\"38\" class=\"b\" text-anchor=\"middle\">31 + 16 = 47</text><text x=\"161\" y=\"205\" class=\"s\" text-anchor=\"middle\">Receipts + FD</text><rect class=\"bx b1\" x=\"218\" y=\"47\" width=\"84\" height=\"30\"/><text x=\"260\" y=\"66\" class=\"s\" text-anchor=\"middle\">Interest 10</text><rect class=\"bx b2\" x=\"218\" y=\"77\" width=\"84\" height=\"18\"/><text x=\"260\" y=\"90\" class=\"b\" text-anchor=\"middle\">PD 6</text><text x=\"260\" y=\"38\" class=\"b\" text-anchor=\"middle\">FD = 16</text><rect class=\"bx\" x=\"218\" y=\"114\" width=\"84\" height=\"60\" rx=\"4\"/><text x=\"260\" y=\"132\" class=\"b\" text-anchor=\"middle\">RD = 5</text><text x=\"260\" y=\"148\" class=\"s\" text-anchor=\"middle\">− grants 3</text><text x=\"260\" y=\"164\" class=\"b\" text-anchor=\"middle\">ERD = 2</text><text x=\"260\" y=\"205\" class=\"s\" text-anchor=\"middle\">Slices</text></svg>",
+          "cap": "Non-debt capital receipts (thin ₹1 lakh crore bar: disinvestment + loan recoveries) shrink the fiscal deficit but never touch the revenue deficit. Removing interest (10) from FD (16) isolates primary deficit (6)."
+        }
+      ]
     },
     "FIN-16": {
       "title": "Capital Budgeting (NPV, IRR, Payback, PI) & Cost of Capital (WACC, CAPM)",
@@ -3856,6 +3897,11 @@
           "title": "NPV falls as the discount rate rises",
           "svg": "<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"NPV profile: a project costing 1,000 and returning 500 a year for three years has an NPV of 243 at 10 percent and zero at an IRR of about 23.4 percent.\"><path class=\"ax\" d=\"M44 28L44 218\"/><path class=\"ax\" d=\"M44 158L310 158\"/><text x=\"36\" y=\"21\" class=\"s\">NPV (₹)</text><text x=\"310\" y=\"150\" class=\"s\" text-anchor=\"end\">Discount rate</text><path class=\"c1\" d=\"M44 33L50.6 40.4L57.2 47.5L63.8 54.4L70.4 61.1L77 67.6L83.6 73.9L90.2 80L96.8 85.9L103.4 91.6L110 97.1L116.6 102.5L123.2 107.8L129.8 112.9L136.4 117.8L143 122.6L149.6 127.3L156.2 131.8L162.8 136.2L169.4 140.5L176 144.7L182.6 148.8L189.2 152.7L195.8 156.6L202.4 160.3L209 164L215.6 167.6L222.2 171.1L228.8 174.4L235.4 177.8L242 181L248.6 184.1L255.2 187.2L261.8 190.2L268.4 193.2L275 196L281.6 198.8L288.2 201.5L294.8 204.2L301.4 206.8L308 209.4\"/><path class=\"gd\" d=\"M110 158L110 97.1\"/><circle class=\"dot\" cx=\"110\" cy=\"97.1\" r=\"4\"/><circle class=\"dot\" cx=\"198.4\" cy=\"158\" r=\"4\"/><text x=\"118\" y=\"91.1\" class=\"b\">243 at 10%</text><text x=\"110\" y=\"174\" text-anchor=\"middle\">10%</text><text x=\"194.4\" y=\"175\" class=\"b\" text-anchor=\"end\">IRR 23.4%</text><text x=\"74.4\" y=\"143\" class=\"s\" text-anchor=\"middle\">Accept</text><text x=\"288.2\" y=\"180\" class=\"s\" text-anchor=\"middle\">Reject</text></svg>",
           "cap": "IRR is where the curve crosses zero. Cost of capital below 23.4%: accept. For two rival projects the curves can cross, so IRR and NPV may rank them differently. Then trust NPV."
+        },
+        {
+          "title": "Security Market Line (CAPM): Rf 6%, Rm 13%",
+          "svg": "<svg viewBox=\"0 0 320 218\" role=\"img\" aria-label=\"CAPM Security Market Line starting at risk-free rate 6 per cent (beta 0), passing through market return 13 per cent (beta 1.0) and example stock 14.4 per cent (beta 1.2). Above the line is underpriced; below is overpriced.\"><path class=\"ax\" d=\"M44 22L44 184L304 184\"/><text x=\"38\" y=\"15\" class=\"s\">E(R) %</text><text x=\"304\" y=\"203\" class=\"s\" text-anchor=\"end\">Beta (β)</text><text x=\"38\" y=\"188\" class=\"s\" text-anchor=\"end\">0</text><text x=\"38\" y=\"134\" class=\"s\" text-anchor=\"end\">6</text><text x=\"38\" y=\"72\" class=\"s\" text-anchor=\"end\">13</text><text x=\"38\" y=\"56\" class=\"s\" text-anchor=\"end\">14.4</text><text x=\"44\" y=\"200\" class=\"s\" text-anchor=\"middle\">0</text><text x=\"194\" y=\"200\" class=\"s\" text-anchor=\"middle\">1.0</text><text x=\"224\" y=\"200\" class=\"s\" text-anchor=\"middle\">1.2</text><path class=\"gd\" d=\"M44 67L194 67L194 184\"/><path class=\"gd\" d=\"M44 54.4L224 54.4L224 184\"/><path class=\"c1\" d=\"M44 130L284 29.2\"/><circle class=\"dot\" cx=\"44\" cy=\"130\" r=\"3.5\"/><circle class=\"dot\" cx=\"194\" cy=\"67\" r=\"4\"/><circle class=\"dot\" cx=\"224\" cy=\"54.4\" r=\"4\"/><text x=\"52\" y=\"126\" class=\"s\">Rf = 6%</text><text x=\"188\" y=\"88\" class=\"b\" text-anchor=\"end\">Market (1, 13%)</text><text x=\"218\" y=\"45\" class=\"b\" text-anchor=\"end\">14.4%</text><text x=\"104\" y=\"38\" class=\"s\" text-anchor=\"middle\">Underpriced</text><text x=\"104\" y=\"54\" class=\"s\" text-anchor=\"middle\">(above SML)</text><text x=\"234\" y=\"138\" class=\"s\" text-anchor=\"middle\">Overpriced</text><text x=\"234\" y=\"154\" class=\"s\" text-anchor=\"middle\">(below SML)</text></svg>",
+          "cap": "Slope = market risk premium (Rm − Rf = 7%). At β = 1.2, required return = 6 + 1.2 × 7 = 14.4%. Assets above the line offer excess return (buy); below the line offer too little (sell)."
         }
       ],
       "notes": [
@@ -3965,16 +4011,16 @@
           "why": "6 + 1.2 × (12 − 6)."
         },
         {
-          "q": "Equity 60% at 15%, debt 40% at 10% before tax, tax rate 25%. WACC is",
+          "q": "Equity 50% at 14%, debt 50% at 8% before tax, tax rate 25%. WACC is",
           "options": [
-            "12.5%",
             "11%",
-            "13%",
-            "11.5%",
-            "12%"
+            "10.5%",
+            "12%",
+            "9.5%",
+            "10%"
           ],
           "answer": 4,
-          "why": "0.6 × 15 + 0.4 × 7.5.",
+          "why": "After-tax cost of debt = 8% × (1 − 0.25) = 6%. WACC = 0.5 × 14% + 0.5 × 6% = 10%.",
           "was": 3
         },
         {

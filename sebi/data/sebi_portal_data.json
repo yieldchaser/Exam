@@ -1702,7 +1702,7 @@
     },
     {
       "id": "FC-11",
-      "pillar": "Commerce & Accountancy",
+      "pillar": "Companies Act 2013",
       "q": "Sec 52: 5 permissible uses of Securities Premium Account?",
       "a": "(1) Fully paid bonus shares, (2) Write off preliminary expenses, (3) Write off issue expenses/commission/discount on shares/debentures, (4) Premium on redemption of pref shares/debentures, (5) Buyback u/s 68.",
       "topic": "ACT-03"
@@ -1753,7 +1753,7 @@
       "id": "FC-18",
       "pillar": "Finance",
       "q": "REITs vs InvITs vs AIFs minimum thresholds?",
-      "a": "REIT: >=80% completed rent-generating assets, distribute >=90% NDCF. AIF (Cat I/II/III): min investment ₹1 Cr (₹25L employees/directors).",
+      "a": "REIT: >=80% completed rent-generating assets, distribute >=90% NDCF. InvIT: >=80% completed revenue-generating projects, distribute >=90% NDCF. AIF (Cat I/II/III): min investment ₹1 Cr (₹25L employees/directors).",
       "topic": "FIN-10"
     },
     {

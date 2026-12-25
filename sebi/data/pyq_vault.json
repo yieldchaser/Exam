@@ -215,11 +215,11 @@
    "options": [
     "A corporate lawyer",
     "A company secretary",
-    "A chartered accountant",
+    "A chief financial officer",
     "A cost accountant",
-    "A chief financial officer"
+    "A chartered accountant"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Only a chartered accountant, or a firm where most partners practising in India are chartered accountants.",
    "src": "et2ACT",
    "cycle": "2022",
@@ -455,11 +455,11 @@
    "options": [
     "The Central Government",
     "A District Court",
-    "The Tribunal",
+    "The Registrar",
     "The CAG",
-    "The Registrar"
+    "The Tribunal"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Section 140(5) gives this power to the Tribunal. Ordinary early removal needs a special resolution and Central Government approval.",
    "src": "et2ACT",
    "cycle": "2024",
@@ -474,12 +474,12 @@
    "q": "A firm can be appointed auditor in its firm name if how many of its partners practising in India are qualified?",
    "options": [
     "All",
-    "A majority",
+    "Two",
     "Half",
     "Any one",
-    "Two"
+    "A majority"
    ],
-   "answer": 1,
+   "answer": 4,
    "why": "Section 141(1): the majority of partners practising in India.",
    "src": "et2ACT",
    "cycle": "2024",
@@ -653,13 +653,13 @@
    "topic": "ACT-03",
    "q": "Which use of securities premium does Section 52 allow?",
    "options": [
-    "Writing off trading losses",
     "Issuing fully paid bonus shares",
+    "Writing off trading losses",
     "Meeting routine operating costs",
     "Lending to directors",
     "Paying a cash dividend"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Section 52(2) also allows preliminary expenses, issue costs, premium on redemption and buyback.",
    "src": "et2ACT",
    "cycle": "2025–26",
@@ -954,12 +954,12 @@
    "q": "An auditor is to be removed before the term ends. Besides a special resolution, whose prior approval is needed?",
    "options": [
     "The CAG",
-    "The Central Government",
+    "The Registrar",
     "The Board",
     "The Tribunal",
-    "The Registrar"
+    "The Central Government"
    ],
-   "answer": 1,
+   "answer": 4,
    "why": "Section 140(1). Approval comes first, then the resolution.",
    "src": "et1ACT",
    "cycle": "2024",
@@ -973,14 +973,14 @@
    "topic": "ACT-03",
    "q": "When can a company issue shares at a discount?",
    "options": [
-    "With AGM approval",
-    "By a court-ordered meeting",
-    "Under an ESOP",
-    "In an IPO",
-    "To creditors when debt is converted under a statutory resolution plan or RBI-guided restructuring"
+    "With an ordinary resolution passed at the AGM",
+    "Under a court-ordered scheme of arrangement",
+    "As employee stock options (ESOPs) to staff",
+    "Through a book-built initial public offering",
+    "Debt conversion under RBI-guided restructuring"
    ],
    "answer": 4,
-   "why": "Section 53(2A). Sweat equity under Section 54 is the other exception.",
+   "why": "Section 53(2A) allows debt conversion under a statutory resolution plan or RBI-guided restructuring; sweat equity (Section 54) is the other exception (ESOPs are not).",
    "src": "et1ACT",
    "cycle": "2024",
    "style": "rule"
@@ -1453,13 +1453,13 @@
    "topic": "ACC-13",
    "q": "Under Ind AS 21, a non-monetary item held at historical cost in foreign currency is translated at which rate?",
    "options": [
-    "Settlement rate",
-    "Average rate",
     "Transaction-date rate",
+    "Average rate",
+    "Settlement rate",
     "Forward rate",
     "Closing rate"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Monetary items use the closing rate. Fair-valued non-monetary items use the rate when fair value was measured.",
    "src": "et2ACC",
    "cycle": "2024",
@@ -1514,12 +1514,12 @@
    "q": "A low cash conversion cycle means what?",
    "options": [
     "High inventory",
-    "Invested money turns back into cash quickly",
+    "A cash crunch",
     "High receivables",
     "Heavy short-term borrowing",
-    "A cash crunch"
+    "Invested money turns back into cash quickly"
    ],
-   "answer": 1,
+   "answer": 4,
    "why": "Cycle = inventory days + receivable days − payable days.",
    "src": "et2ACC",
    "cycle": "2024",
@@ -1633,13 +1633,13 @@
    "topic": "ACC-05",
    "q": "If one item of plant is revalued, what else must be revalued?",
    "options": [
-    "Nothing else",
-    "Other high-value assets",
     "The entire class it belongs to",
+    "Other high-value assets",
+    "Nothing else",
     "Only fully depreciated assets",
     "All fixed assets"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "This stops selective revaluation.",
    "src": "et2ACC",
    "cycle": "2025–26",
@@ -1735,11 +1735,11 @@
    "options": [
     "Paid for",
     "Insured",
-    "Available for use",
+    "Put to profitable use",
     "Purchased",
-    "Put to profitable use"
+    "Available for use"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Available for use, even if it is idle.",
    "src": "et1ACC",
    "cycle": "2025–26",
@@ -2093,13 +2093,13 @@
    "topic": "CST-05",
    "q": "Which costing method suits a bicycle maker that assembles many separate parts?",
    "options": [
-    "Process",
     "Multiple or composite",
+    "Process",
     "Batch",
     "Contract",
     "Job"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Each part may use its own method, so the final product needs composite costing.",
    "src": "et2CST",
    "cycle": "2024",
@@ -2135,11 +2135,11 @@
    "options": [
     "Net present value",
     "Gross margin",
-    "Overall Equipment Effectiveness",
+    "Customer satisfaction",
     "Return on investment",
-    "Customer satisfaction"
+    "Overall Equipment Effectiveness"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "OEE = availability × performance × quality.",
    "src": "et2CST",
    "cycle": "2024",
@@ -2233,13 +2233,13 @@
    "topic": "CST-11",
    "q": "A standard that assumes no waste, no idle time and top efficiency is called what?",
    "options": [
-    "Normal",
-    "Attainable",
     "Ideal",
+    "Attainable",
+    "Normal",
     "Basic",
     "Current"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "It is rarely met, so it can demotivate.",
    "src": "et2CST",
    "cycle": "2025–26",
@@ -2275,11 +2275,11 @@
    "options": [
     "Improve",
     "Define",
-    "Correct",
+    "Analyse",
     "Measure",
-    "Analyse"
+    "Correct"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "C is for Control.",
    "src": "et1CST",
    "cycle": "2022",
@@ -2333,13 +2333,13 @@
    "topic": "CST-02",
    "q": "Pareto analysis of inventory is another name for what?",
    "options": [
-    "FSN",
     "ABC",
+    "FSN",
     "HML",
     "VED",
     "Just-in-time"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "A few items hold most of the value.",
    "src": "et1CST",
    "cycle": "2025–26",
@@ -2355,11 +2355,11 @@
    "options": [
     "Sunk cost",
     "Out-of-pocket cost",
-    "Imputed cost",
+    "Committed cost",
     "Differential cost",
-    "Committed cost"
+    "Imputed cost"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "It is also called notional cost.",
    "src": "et1CST",
    "cycle": "2025–26",
@@ -2413,13 +2413,13 @@
    "topic": "FIN-06",
    "q": "What does open interest count?",
    "options": [
-    "Contracts settled",
-    "Contracts traded today",
     "Contracts still outstanding",
+    "Contracts traded today",
+    "Contracts settled",
     "Long positions only",
     "Short positions only"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Each open contract is counted once, not twice.",
    "src": "et2FIN",
    "cycle": "2020–21",
@@ -2454,12 +2454,12 @@
    "q": "Which instrument lets a foreign investor that is not registered with SEBI gain exposure to Indian shares?",
    "options": [
     "Commercial paper",
-    "Participatory notes",
+    "Indian depository receipts",
     "Masala bonds",
     "External commercial borrowing",
-    "Indian depository receipts"
+    "Participatory notes"
    ],
-   "answer": 1,
+   "answer": 4,
    "why": "Registered foreign portfolio investors issue them, and KYC rules still apply.",
    "src": "et2FIN",
    "cycle": "2020–21",
@@ -2473,13 +2473,13 @@
    "topic": "FIN-02",
    "q": "Which is NOT a quantitative tool of the RBI?",
    "options": [
-    "Repo",
     "Credit rationing",
+    "Repo",
     "Statutory liquidity ratio",
     "Open market operations",
     "Cash reserve ratio"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Rationing is selective, or qualitative.",
    "src": "et2FIN",
    "cycle": "2022",
@@ -2515,12 +2515,12 @@
    "options": [
     "Interest rates will converge",
     "The same goods cost the same everywhere",
-    "Interest rate gaps are offset by the gap between forward and spot rates",
+    "Exchange rates are fixed",
     "Inflation is equal across countries",
-    "Exchange rates are fixed"
+    "Interest rate gaps are offset by the gap between forward and spot rates"
    ],
-   "answer": 2,
-   "why": "The first option is purchasing power parity.",
+   "answer": 4,
+   "why": "\"The same goods cost the same everywhere\" is purchasing power parity.",
    "src": "et2FIN",
    "cycle": "2022",
    "style": "direct"
@@ -2573,13 +2573,13 @@
    "topic": "FIN-14",
    "q": "Which criterion had a 12.5% weight in the 15th Finance Commission's formula for sharing taxes?",
    "options": [
-    "Income distance",
     "Demographic performance",
+    "Income distance",
     "Area",
     "Forest cover",
     "Population"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Those were the 15th Commission's weights. The 16th Commission's apply from 2026-27.",
    "src": "et2FIN",
    "cycle": "2024",
@@ -2795,11 +2795,11 @@
    "options": [
     "Insurance Repository",
     "IndiaStack",
-    "Bima Sugam",
+    "Account Aggregator",
     "Bima Vahak",
-    "Account Aggregator"
+    "Bima Sugam"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Bima Vahak is the women-led field force and Bima Vistaar the bundled product.",
    "src": "et2FIN",
    "cycle": "2025–26",
@@ -3013,13 +3013,13 @@
    "topic": "FIN-11",
    "q": "SEBI's framework for gold exchanges trades gold in which form?",
    "options": [
-    "Gold ETFs",
     "Electronic Gold Receipts",
+    "Gold ETFs",
     "Exchange traded receipts",
     "Sovereign Gold Bonds",
     "Warehouse warrants"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Vault managers create the receipts against deposited gold.",
    "src": "et1FIN",
    "cycle": "2022",
@@ -3035,11 +3035,11 @@
    "options": [
     "Call",
     "Repo",
-    "Notice",
+    "Tri-party repo",
     "Term",
-    "Tri-party repo"
+    "Notice"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Call is overnight. Term runs from 15 days to a year.",
    "src": "et1FIN",
    "cycle": "2024",
@@ -3133,13 +3133,13 @@
    "topic": "FIN-05",
    "q": "Which measure gives the average time to recover a bond's price in present value terms?",
    "options": [
-    "Coupon",
-    "Yield",
     "Macaulay duration",
+    "Yield",
+    "Coupon",
     "Convexity",
     "Maturity"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "For a zero-coupon bond it equals maturity.",
    "src": "et1FIN",
    "cycle": "2025–26",
@@ -3195,11 +3195,11 @@
    "options": [
     "5th",
     "7th",
-    "10th",
+    "20th",
     "15th",
-    "20th"
+    "10th"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "10th, with return GSTR-7.",
    "src": "et1FIN",
    "cycle": "2025–26",
@@ -3293,11 +3293,11 @@
    "topic": "ECO-01",
    "q": "Demand is D = 18 − 3P. Which statement is correct?",
    "options": [
-    "The curve is non-linear",
-    "The maximum quantity is 6",
-    "Demand rises with price",
-    "Demand is zero at a price of 6, and quantity falls by 3 for each unit rise in price",
-    "Demand is zero at a price of 18"
+    "The curve slopes downward and is non-linear",
+    "The maximum quantity demanded is 6 units",
+    "Quantity demanded rises as the price rises",
+    "Quantity is zero at price 6; slope dD/dP is −3",
+    "Quantity demanded falls to zero at price 18"
    ],
    "answer": 3,
    "why": "Set D = 0 to get 6. With price on the vertical axis the drawn slope is −1/3.",
@@ -3333,11 +3333,11 @@
    "topic": "ECO-09",
    "q": "What makes up the monetary base?",
    "options": [
-    "Time deposits",
-    "Gold and foreign exchange",
-    "Currency with the public only",
-    "Currency plus demand deposits",
-    "Currency in circulation plus bankers' deposits with the RBI"
+    "Bank time deposits held by households",
+    "Gold reserves and foreign exchange assets",
+    "Currency held by the public alone",
+    "Currency in circulation plus demand deposits",
+    "Currency plus bankers' deposits with RBI"
    ],
    "answer": 4,
    "why": "Other deposits with the RBI are also part of M0.",
@@ -3353,13 +3353,13 @@
    "topic": "ECO-10",
    "q": "What does a negative supply shock do to the short-run Phillips curve?",
    "options": [
-    "Shifts it left",
-    "Shifts it right, with higher inflation and unemployment",
-    "Moves the economy along it",
-    "Makes it vertical",
-    "Makes it flatter"
+    "Shifts right: higher inflation and unemployment",
+    "Shifts left with lower inflation and unemployment",
+    "Causes a downward movement along the curve",
+    "Turns the short-run Phillips curve vertical",
+    "Flattens the curve without shifting its position"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "This is stagflation.",
    "src": "et2ECO",
    "cycle": "2024",
@@ -3533,11 +3533,11 @@
    "topic": "ECO-11",
    "q": "Which statement about indicators is INCORRECT?",
    "options": [
-    "Stock prices are a leading indicator",
-    "Lagging indicators move at the same time as the economy",
-    "Unemployment is usually lagging",
-    "Coincident indicators show the current state",
-    "Leading indicators move before the economy"
+    "Stock market prices act as a leading indicator",
+    "Lagging indicators move alongside the cycle",
+    "Unemployment is generally a lagging indicator",
+    "Coincident indicators track the current economy",
+    "Leading indicators turn ahead of the economy"
    ],
    "answer": 1,
    "why": "Lagging indicators confirm a change after it happens.",
@@ -3613,11 +3613,11 @@
    "topic": "ECO-07",
    "q": "Which statement about the LM curve is INCORRECT?",
    "options": [
-    "High interest elasticity of money demand makes it steep",
-    "It shows money market equilibrium",
-    "It is flat in a liquidity trap",
-    "More money demand shifts it left",
-    "More money supply shifts it right"
+    "High interest elasticity makes LM steep",
+    "LM plots equilibrium in the money market",
+    "LM turns flat inside a liquidity trap",
+    "Higher money demand shifts LM leftward",
+    "Higher money supply shifts LM rightward"
    ],
    "answer": 0,
    "why": "High elasticity makes it flat.",
@@ -3735,11 +3735,11 @@
    "options": [
     "Status difference",
     "Long distance",
-    "Premature evaluation",
     "Noise",
+    "Premature evaluation",
     "Technical jargon"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The listener judges before the message is complete.",
    "src": "et2MGT",
    "cycle": "2020–21",
@@ -3815,11 +3815,11 @@
    "options": [
     "Bureaucratic",
     "Authoritarian",
-    "Transformational",
+    "Transactional",
     "Delegative",
-    "Transactional"
+    "Transformational"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Bass lists idealised influence and inspirational motivation among its parts.",
    "src": "et2MGT",
    "cycle": "2022",
@@ -3873,13 +3873,13 @@
    "topic": "MGT-10",
    "q": "In which network does everyone communicate only through a central leader?",
    "options": [
-    "Grapevine",
-    "Chain",
     "Wheel",
+    "Chain",
+    "Grapevine",
     "Circle",
     "All-channel"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "The wheel is the most centralised.",
    "src": "et2MGT",
    "cycle": "2024",
@@ -4095,11 +4095,11 @@
    "options": [
     "Only with good relations",
     "Only in unfavourable situations",
-    "In very favourable and very unfavourable situations",
     "In moderate situations",
+    "In very favourable and very unfavourable situations",
     "Only with weak position power"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Relationship-oriented leaders do best in the middle range.",
    "src": "et2MGT",
    "cycle": "2025–26",
@@ -4215,11 +4215,11 @@
    "options": [
     "Telling",
     "Autocratic",
-    "Participating",
+    "Delegating",
     "Selling",
-    "Delegating"
+    "Participating"
    ],
-   "answer": 2,
+   "answer": 4,
    "why": "Able but unwilling is readiness level R3.",
    "src": "et1MGT",
    "cycle": "2025–26",

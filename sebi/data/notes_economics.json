@@ -208,16 +208,16 @@
           "was": 1
         },
         {
-          "q": "Price rises from ₹20 to ₹24 and quantity falls from 100 to 90. Using the initial values, what is elasticity and what happens to total revenue?",
+          "q": "Price rises from ₹20 to ₹22 and quantity falls from 100 to 80. Using the initial values, what is elasticity and what happens to total revenue?",
           "options": [
-            "2, and revenue rises",
             "0.5, and revenue rises",
-            "1, and revenue does not change",
             "2, and revenue falls",
+            "1, and revenue is unchanged",
+            "2, and revenue rises",
             "0.5, and revenue falls"
           ],
           "answer": 1,
-          "why": "10% / 20% = 0.5. Revenue goes from ₹2,000 to ₹2,160.",
+          "why": "20% ÷ 10% = 2 (elastic). Revenue drops from ₹2,000 to ₹1,760.",
           "x": 1
         },
         {
@@ -271,7 +271,7 @@
       "figs": [
         {
           "title": "Where the consumer settles",
-          "svg": "<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"Indifference curves and a budget line from 10 units of Y to 10 units of X. The line touches the middle curve at 5 and 5, the best choice. A higher curve cannot be reached.\"><path class=\"ax\" d=\"M36 22L36 206L310 206\"/><text x=\"310\" y=\"223\" class=\"s\" text-anchor=\"end\">Good X</text><text x=\"28\" y=\"15\" class=\"s\">Good Y</text><path class=\"c1 da\" d=\"M57.6 32L63.2 68.2L68.9 91.9L74.5 108.7L80.2 121.2L85.9 130.8L91.5 138.5L97.2 144.7L102.8 149.9L108.5 154.3L114.2 158L119.8 161.3L125.5 164.1L131.1 166.6L136.8 168.8L142.5 170.8L148.1 172.6L153.8 174.2L159.5 175.6L165.1 177L170.8 178.2L176.4 179.3L182.1 180.3L187.8 181.3L193.4 182.2L199.1 183L204.7 183.8L210.4 184.5L216.1 185.2L221.7 185.8L227.4 186.4L233 187L238.7 187.5L244.4 188L250 188.5L255.7 188.9L261.4 189.4L267 189.8L272.7 190.2L278.3 190.5L284 190.9\"/><text x=\"287\" y=\"194.9\" class=\"s\">IC1</text><path class=\"c1\" d=\"M79.1 32L84.2 50.5L89.3 65.4L94.5 77.7L99.6 88.1L104.7 96.9L109.8 104.4L115 111L120.1 116.8L125.2 121.9L130.3 126.5L135.4 130.6L140.6 134.3L145.7 137.6L150.8 140.7L155.9 143.5L161.1 146L166.2 148.4L171.3 150.6L176.4 152.6L181.6 154.5L186.7 156.2L191.8 157.9L196.9 159.4L202 160.8L207.2 162.2L212.3 163.5L217.4 164.7L222.5 165.8L227.7 166.9L232.8 167.9L237.9 168.9L243 169.8L248.1 170.6L253.3 171.5L258.4 172.3L263.5 173L268.6 173.8L273.8 174.5L278.9 175.1L284 175.8\"/><text x=\"287\" y=\"179.8\" class=\"s\">IC2</text><path class=\"c1 da\" d=\"M108.4 32L112.8 41.9L117.2 50.8L121.6 58.8L126 66L130.4 72.5L134.8 78.4L139.1 83.8L143.5 88.8L147.9 93.4L152.3 97.7L156.7 101.6L161.1 105.3L165.5 108.7L169.9 111.9L174.3 114.9L178.6 117.7L183 120.3L187.4 122.8L191.8 125.1L196.2 127.4L200.6 129.4L205 131.4L209.4 133.3L213.8 135.1L218.2 136.8L222.5 138.5L226.9 140L231.3 141.5L235.7 142.9L240.1 144.3L244.5 145.6L248.9 146.8L253.3 148L257.7 149.2L262.1 150.3L266.4 151.3L270.8 152.3L275.2 153.3L279.6 154.3L284 155.2\"/><text x=\"287\" y=\"159.2\" class=\"s\">IC3</text><path class=\"c2\" d=\"M36 56L236 206\"/><circle class=\"dot\" cx=\"136\" cy=\"131\" r=\"4\"/><text x=\"176\" y=\"53\" class=\"b\">Best choice</text><path class=\"ar\" d=\"M194 59L144.1 121.1\"/><path class=\"fh\" d=\"M141 125L142.9 116.3L149.1 121.3Z\"/><text x=\"85\" y=\"196\" class=\"s\">Budget line</text><path class=\"ar\" d=\"M151 192L209 188.1\"/><path class=\"fh\" d=\"M214 187.8L206.3 192.3L205.7 184.3Z\"/></svg>",
+          "svg": "<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"Indifference curves and a budget line from 10 units of Y to 10 units of X. The line touches the middle curve at 5 and 5, the best choice. A higher curve cannot be reached.\"><path class=\"ax\" d=\"M36 22L36 206L310 206\"/><text x=\"310\" y=\"223\" class=\"s\" text-anchor=\"end\">Good X</text><text x=\"28\" y=\"15\" class=\"s\">Good Y</text><path class=\"c1 da\" d=\"M57.6 32L63.2 68.2L68.9 91.9L74.5 108.7L80.2 121.2L85.9 130.8L91.5 138.5L97.2 144.7L102.8 149.9L108.5 154.3L114.2 158L119.8 161.3L125.5 164.1L131.1 166.6L136.8 168.8L142.5 170.8L148.1 172.6L153.8 174.2L159.5 175.6L165.1 177L170.8 178.2L176.4 179.3L182.1 180.3L187.8 181.3L193.4 182.2L199.1 183L204.7 183.8L210.4 184.5L216.1 185.2L221.7 185.8L227.4 186.4L233 187L238.7 187.5L244.4 188L250 188.5L255.7 188.9L261.4 189.4L267 189.8L272.7 190.2L278.3 190.5L284 190.9\"/><text x=\"287\" y=\"194.9\" class=\"s\">IC1</text><path class=\"c1\" d=\"M79.1 32L84.2 50.5L89.3 65.4L94.5 77.7L99.6 88.1L104.7 96.9L109.8 104.4L115 111L120.1 116.8L125.2 121.9L130.3 126.5L135.4 130.6L140.6 134.3L145.7 137.6L150.8 140.7L155.9 143.5L161.1 146L166.2 148.4L171.3 150.6L176.4 152.6L181.6 154.5L186.7 156.2L191.8 157.9L196.9 159.4L202 160.8L207.2 162.2L212.3 163.5L217.4 164.7L222.5 165.8L227.7 166.9L232.8 167.9L237.9 168.9L243 169.8L248.1 170.6L253.3 171.5L258.4 172.3L263.5 173L268.6 173.8L273.8 174.5L278.9 175.1L284 175.8\"/><text x=\"287\" y=\"179.8\" class=\"s\">IC2</text><path class=\"c1 da\" d=\"M108.4 32L112.8 41.9L117.2 50.8L121.6 58.8L126 66L130.4 72.5L134.8 78.4L139.1 83.8L143.5 88.8L147.9 93.4L152.3 97.7L156.7 101.6L161.1 105.3L165.5 108.7L169.9 111.9L174.3 114.9L178.6 117.7L183 120.3L187.4 122.8L191.8 125.1L196.2 127.4L200.6 129.4L205 131.4L209.4 133.3L213.8 135.1L218.2 136.8L222.5 138.5L226.9 140L231.3 141.5L235.7 142.9L240.1 144.3L244.5 145.6L248.9 146.8L253.3 148L257.7 149.2L262.1 150.3L266.4 151.3L270.8 152.3L275.2 153.3L279.6 154.3L284 155.2\"/><text x=\"287\" y=\"159.2\" class=\"s\">IC3</text><path class=\"c2\" d=\"M36 56L236 206\"/><circle class=\"dot\" cx=\"136\" cy=\"131\" r=\"4\"/><text x=\"176\" y=\"53\" class=\"b\">Best choice</text><path class=\"ar\" d=\"M194 59L144.1 121.1\"/><path class=\"fh\" d=\"M141 125L142.9 116.3L149.1 121.3Z\"/><text x=\"85\" y=\"196\" class=\"s\">Budget line</text><path class=\"ar\" d=\"M151 192L209 189.7\"/><path class=\"fh\" d=\"M214 189.5L206.2 193.8L205.9 185.8Z\"/></svg>",
           "cap": "The budget line touches IC2 at one point. There the slope of the curve equals the slope of the line: MRS = Px ÷ Py. IC1 wastes money; IC3 costs too much."
         }
       ],
@@ -442,7 +442,7 @@
           "options": [
             "Ordinal utility: Hicks and Allen",
             "Cardinal utility: Marshall",
-            "Engel curve: income and quantity",
+            "Engel curve: Ernst Engel",
             "Revealed preference: Marshall",
             "Law of diminishing marginal utility: Gossen"
           ],
@@ -512,7 +512,7 @@
       "figs": [
         {
           "title": "Short-run cost curves",
-          "svg": "<svg viewBox=\"0 0 320 246\" role=\"img\" aria-label=\"Short-run cost curves. Marginal cost cuts average variable cost and average total cost at their lowest points.\"><path class=\"ax\" d=\"M36 20L36 214L310 214\"/><text x=\"310\" y=\"231\" class=\"s\" text-anchor=\"end\">Output</text><text x=\"28\" y=\"13\" class=\"s\">Cost</text><path class=\"gd\" d=\"M193.1 214L193.1 130.7\"/><path class=\"gd\" d=\"M162 214L162 172\"/><path class=\"c1\" d=\"M75.9 -4.8L80.8 14.7L85.8 30.8L90.7 44.3L95.6 55.9L100.6 66L105.5 74.7L110.4 82.5L115.4 89.3L120.3 95.4L125.2 100.8L130.2 105.6L135.1 109.8L140.1 113.6L145 116.9L149.9 119.8L154.9 122.3L159.8 124.5L164.7 126.3L169.7 127.8L174.6 128.9L179.5 129.8L184.5 130.4L189.4 130.7L194.3 130.7L199.3 130.5L204.2 130L209.1 129.2L214.1 128.2L219 127L223.9 125.5L228.9 123.8L233.8 121.8L238.8 119.6L243.7 117.2L248.6 114.6L253.6 111.7L258.5 108.6L263.4 105.3L268.4 101.8L273.3 98.1\"/><path class=\"c1 da\" d=\"M48.6 121L54.6 126.2L60.6 131.2L66.6 135.9L72.5 140.2L78.5 144.3L84.5 148.2L90.5 151.7L96.5 155L102.5 157.9L108.5 160.6L114.4 163L120.4 165.1L126.4 167L132.4 168.5L138.4 169.8L144.4 170.8L150.3 171.5L156.3 171.9L162.3 172L168.3 171.8L174.3 171.4L180.3 170.7L186.3 169.7L192.2 168.4L198.2 166.8L204.2 164.9L210.2 162.8L216.2 160.4L222.2 157.6L228.2 154.6L234.1 151.4L240.1 147.8L246.1 143.9L252.1 139.8L258.1 135.4L264.1 130.7L270 125.7L276 120.4L282 114.8L288 109\"/><path class=\"c2\" d=\"M40.2 117.2L44.9 125.9L49.7 134.2L54.4 141.8L59.2 149L63.9 155.6L68.7 161.6L73.4 167.2L78.2 172.2L82.9 176.6L87.7 180.5L92.4 183.9L97.2 186.8L101.9 189.1L106.6 190.9L111.4 192.1L116.1 192.8L120.9 193L125.6 192.6L130.4 191.7L135.1 190.3L139.9 188.3L144.6 185.8L149.4 182.7L154.1 179.2L158.9 175L163.6 170.4L168.3 165.2L173.1 159.4L177.8 153.2L182.6 146.4L187.3 139L192.1 131.2L196.8 122.7L201.6 113.8L206.3 104.3L211.1 94.3L215.8 83.7L220.5 72.6L225.3 61L230 48.8\"/><circle class=\"dot\" cx=\"162\" cy=\"172\" r=\"4\"/><circle class=\"dot\" cx=\"193.1\" cy=\"130.7\" r=\"4\"/><text x=\"224\" y=\"54.8\" class=\"b\" text-anchor=\"end\">MC</text><text x=\"277.3\" y=\"100.1\" class=\"b\">ATC</text><text x=\"292\" y=\"115\" class=\"b\">AVC</text><text x=\"158\" y=\"229\" class=\"s\" text-anchor=\"end\">Shut-down</text><text x=\"187.1\" y=\"229\" class=\"s\">Break-even</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 246\" role=\"img\" aria-label=\"Short-run cost curves. Marginal cost cuts average variable cost and average total cost at their exact lowest points.\"><path class=\"ax\" d=\"M36 22L36 214L310 214\"/><text x=\"310\" y=\"241\" class=\"s\" text-anchor=\"end\">Output</text><text x=\"28\" y=\"15\" class=\"s\">Cost</text><path class=\"gd\" d=\"M159.7 214L159.7 176.8\"/><path class=\"gd\" d=\"M200.9 214L200.9 121.0\"/><path class=\"c1\" d=\"M99.9 35.8L103.9 45.1L108.0 53.4L112.0 60.9L116.0 67.6L120.1 73.7L124.1 79.3L128.1 84.4L132.1 88.9L136.2 93.1L140.2 96.9L144.2 100.3L148.3 103.5L152.3 106.3L156.3 108.8L160.3 111.0L164.4 113.0L168.4 114.7L172.4 116.3L176.5 117.5L180.5 118.6L184.5 119.5L188.6 120.1L192.6 120.6L196.6 120.9L200.6 121.0L204.7 120.9L208.7 120.7L212.7 120.3L216.8 119.7L220.8 118.9L224.8 118.0L228.8 116.9L232.9 115.7L236.9 114.3L240.9 112.8L245.0 111.1L249.0 109.3L253.0 107.3L257.1 105.2L261.1 103.0L265.1 100.6L269.1 98.0L273.2 95.3L277.2 92.5\"/><path class=\"c1 da\" d=\"M40.1 124.7L45.5 129.3L50.9 133.6L56.3 137.8L61.7 141.8L67.1 145.5L72.5 149.0L77.8 152.4L83.2 155.5L88.6 158.4L94.0 161.1L99.4 163.5L104.8 165.8L110.2 167.9L115.6 169.7L120.9 171.3L126.3 172.7L131.7 173.9L137.1 174.9L142.5 175.7L147.9 176.3L153.3 176.6L158.7 176.8L164.0 176.7L169.4 176.5L174.8 176.0L180.2 175.3L185.6 174.4L191.0 173.2L196.4 171.9L201.8 170.3L207.2 168.6L212.5 166.6L217.9 164.4L223.3 162.0L228.7 159.4L234.1 156.6L239.5 153.6L244.9 150.3L250.3 146.9L255.6 143.2L261.0 139.3L266.4 135.3L271.8 131.0L277.2 126.4\"/><path class=\"c2\" d=\"M40.1 128.3L44.6 135.8L49.2 142.9L53.7 149.5L58.2 155.7L62.7 161.4L67.3 166.7L71.8 171.5L76.3 175.9L80.8 179.9L85.3 183.4L89.9 186.4L94.4 189.1L98.9 191.2L103.4 192.9L107.9 194.2L112.5 195.0L117.0 195.4L121.5 195.3L126.0 194.8L130.5 193.8L135.1 192.4L139.6 190.5L144.1 188.2L148.6 185.4L153.2 182.2L157.7 178.6L162.2 174.5L166.7 169.9L171.2 164.9L175.8 159.5L180.3 153.6L184.8 147.2L189.3 140.5L193.8 133.2L198.4 125.5L202.9 117.4L207.4 108.8L211.9 99.8L216.5 90.3L221.0 80.4L225.5 70.0L230.0 59.2L234.5 48.0L239.1 36.3\"/><circle class=\"dot\" cx=\"159.7\" cy=\"176.8\" r=\"4\"/><circle class=\"dot\" cx=\"200.9\" cy=\"121.0\" r=\"4\"/><text x=\"233.1\" y=\"46.3\" class=\"b\" text-anchor=\"end\">MC</text><text x=\"282.2\" y=\"96.5\" class=\"b\">ATC</text><text x=\"282.2\" y=\"130.4\" class=\"b\">AVC</text><text x=\"159.7\" y=\"229\" class=\"s\" text-anchor=\"end\">Shut-down</text><text x=\"200.9\" y=\"229\" class=\"s\">Break-even</text></svg>",
           "cap": "MC passes through the lowest point of both averages. Below the lowest AVC the firm shuts down. Between the two points it runs at a loss to recover part of its fixed cost. Above the lowest ATC it makes a profit."
         }
       ],
@@ -744,6 +744,11 @@
           "title": "Monopoly: P = 100 − 2Q, MC = ₹20",
           "svg": "<svg viewBox=\"0 0 320 250\" role=\"img\" aria-label=\"Monopoly with demand P = 100 − 2Q and marginal cost 20. Marginal revenue equals marginal cost at 20 units, price is 60. The competitive output is 40 units. The triangle between is deadweight loss.\"><path class=\"f2\" d=\"M142 106.8L142 175.6L242 175.6Z\"/><path class=\"f1\" d=\"M42 106.8L142 106.8L142 175.6L42 175.6Z\"/><path class=\"ax\" d=\"M42 28L42 210L308 210\"/><text x=\"308\" y=\"227\" class=\"s\" text-anchor=\"end\">Quantity</text><text x=\"34\" y=\"21\" class=\"s\">Price</text><path class=\"c1\" d=\"M42 38L292 210\"/><path class=\"c1 da\" d=\"M42 38L167 210\"/><path class=\"c2\" d=\"M42 175.6L292 175.6\"/><path class=\"gd\" d=\"M42 106.8L142 106.8\"/><path class=\"gd\" d=\"M142 106.8L142 210\"/><path class=\"gd\" d=\"M242 175.6L242 210\"/><circle class=\"dot\" cx=\"142\" cy=\"106.8\" r=\"4\"/><circle class=\"dot\" cx=\"142\" cy=\"175.6\" r=\"4\"/><circle class=\"dot\" cx=\"242\" cy=\"175.6\" r=\"4\"/><text x=\"151\" y=\"103.8\" class=\"b\">Monopoly: Q 20, P ₹60</text><text x=\"192\" y=\"136\" class=\"b\">Demand</text><text x=\"294\" y=\"168.6\" class=\"b\" text-anchor=\"end\">MC ₹20</text><text x=\"84.5\" y=\"144.6\" text-anchor=\"middle\">Profit</text><text x=\"174.5\" y=\"165.3\" text-anchor=\"middle\">DWL</text><text x=\"99.5\" y=\"89.6\" class=\"b\" text-anchor=\"end\">MR</text><text x=\"142\" y=\"226\" text-anchor=\"middle\">20</text><text x=\"242\" y=\"226\" text-anchor=\"middle\">40</text><text x=\"34\" y=\"110.8\" text-anchor=\"middle\">60</text><text x=\"34\" y=\"179.6\" text-anchor=\"middle\">20</text><text x=\"242\" y=\"243\" class=\"s\" text-anchor=\"middle\">competitive output</text></svg>",
           "cap": "Output is set where MR = MC, then price is read off the demand curve. Profit is 20 × 40 = ₹800. The deadweight loss is ½ × 20 × 40 = ₹400."
+        },
+        {
+          "title": "Kinked demand curve and MR gap",
+          "svg": "<svg viewBox=\"0 0 320 250\" role=\"img\" aria-label=\"Kinked demand curve: elastic above price 60 and inelastic below. Marginal revenue has a vertical gap from 40 to minus 20, so MC1 and MC2 both cross inside it and price and output stay at 60 and 20.\"><path class=\"ax\" d=\"M42 24L42 214\"/><path class=\"ax\" d=\"M42 168L298 168\"/><text x=\"34\" y=\"17\" class=\"s\">Price, cost</text><text x=\"308\" y=\"196\" class=\"s\" text-anchor=\"end\">Quantity</text><path class=\"gd\" d=\"M42 72.0L168.0 72.0\"/><path class=\"gd\" d=\"M168.0 72.0L168.0 104.0\"/><path class=\"gd\" d=\"M168.0 104.0L168.0 200.0\"/><path class=\"c1\" d=\"M42.0 40.0L168.0 72.0L262.5 168.0\"/><path class=\"c1 da\" d=\"M42.0 40.0L168.0 104.0\"/><path class=\"c1 da\" d=\"M168.0 200.0L174.3 212.8\"/><path class=\"c2\" d=\"M79.8 166.1L231.0 120.0\"/><path class=\"c2 da\" d=\"M54.6 151.4L231.0 97.6\"/><circle class=\"dot\" cx=\"168.0\" cy=\"72.0\" r=\"4\"/><circle class=\"dot\" cx=\"168.0\" cy=\"139.2\" r=\"3.5\"/><circle class=\"dot\" cx=\"168.0\" cy=\"116.8\" r=\"3.5\"/><text x=\"176.0\" y=\"68.0\" class=\"b\">Kink (P 60, Q 20)</text><text x=\"105.0\" y=\"44.0\" class=\"s\" text-anchor=\"middle\">Elastic</text><text x=\"249\" y=\"147\" class=\"b\">Demand</text><text x=\"76\" y=\"96\" class=\"s\" text-anchor=\"end\">MR</text><text x=\"236.0\" y=\"101.6\" class=\"b\">MC2</text><text x=\"236.0\" y=\"124.0\" class=\"b\">MC1</text><text x=\"176.0\" y=\"186\" class=\"s\">MR gap</text><text x=\"36\" y=\"76.0\" text-anchor=\"end\">60</text><text x=\"36\" y=\"108.0\" text-anchor=\"end\">40</text><text x=\"36\" y=\"172.0\" text-anchor=\"end\">0</text><text x=\"36\" y=\"204.0\" text-anchor=\"end\">−20</text><text x=\"163.0\" y=\"182\" text-anchor=\"end\">20</text><text x=\"262.5\" y=\"182\" text-anchor=\"middle\">35</text><text x=\"170\" y=\"241\" class=\"s\" text-anchor=\"middle\">MC1 → MC2 inside the MR gap: P and Q unchanged</text></svg>",
+          "cap": "Demand is elastic above the kink (P = 80 − Q, MR = 80 − 2Q) and inelastic below (P = 140 − 4Q, MR = 140 − 8Q). At Q = 20, MR jumps vertically from 40 to −20. Any MC shift inside that gap leaves price (₹60) and output (20) unchanged."
         }
       ],
       "notes": [
@@ -818,11 +823,11 @@
         {
           "q": "In the kinked demand model, the demand curve above the current price is",
           "options": [
-            "unit elastic",
-            "upward sloping",
-            "less elastic, as rivals follow a rise",
-            "vertical",
-            "more elastic, as rivals do not follow a rise"
+            "unit elastic along the whole range",
+            "upward sloping due to status demand",
+            "less elastic, as rivals match a rise",
+            "perfectly inelastic at that price",
+            "more elastic, as rivals ignore a rise"
           ],
           "answer": 4,
           "why": "The firm loses many buyers if it alone raises price.",
@@ -895,7 +900,7 @@
             "Market power",
             "No resale between buyers",
             "Ability to separate buyers",
-            "Ability to tell groups of buyers apart"
+            "Knowledge of buyers' willingness to pay"
           ],
           "answer": 0,
           "why": "Elasticities must differ for it to pay."
@@ -939,16 +944,16 @@
           "x": 1
         },
         {
-          "q": "An oligopolist on a kinked demand curve sees marginal cost rise, but still within the gap in its MR curve. What happens?",
+          "q": "A monopolist has a constant marginal cost of ₹40 and faces demand with price elasticity −2. What is its profit-maximising price?",
           "options": [
-            "Price rises and output falls",
-            "The firm leaves the cartel",
-            "Price stays and output falls",
-            "Price and output both stay the same",
-            "Price falls to protect share"
+            "₹40",
+            "₹60",
+            "₹50",
+            "₹80",
+            "₹120"
           ],
           "answer": 3,
-          "why": "MR has a vertical gap at the kink. Any MC inside it gives the same profit-maximising point.",
+          "why": "MR = P × (1 − 1 ÷ 2) = 0.5P. Setting MR = MC gives 0.5P = 40, so P = ₹80 (Lerner index 0.5).",
           "x": 1
         },
         {
@@ -1162,16 +1167,16 @@
           "why": "2024 is the CPI base."
         },
         {
-          "q": "GDP at market price is 1,000, net factor income from abroad is −20, depreciation is 80, indirect taxes are 120 and subsidies are 30. What is national income?",
+          "q": "National income is 1,000, undistributed corporate profit 120, corporate tax 80, social security contributions 50, transfer payments 90 and personal direct taxes 140. What is personal disposable income?",
           "options": [
-            "810",
-            "900",
-            "780",
-            "830",
-            "870"
+            "700",
+            "840",
+            "610",
+            "750",
+            "860"
           ],
           "answer": 0,
-          "why": "1,000 − 20 − 80 − (120 − 30) = 810, which is NNP at factor cost.",
+          "why": "Personal income = 1,000 − 120 − 80 − 50 + 90 = 840. Subtract personal direct taxes of 140 to get 700.",
           "x": 1
         },
         {
@@ -1394,16 +1399,16 @@
           "why": "Effective demand is Keynes's central idea."
         },
         {
-          "q": "MPC is 0.8. The government raises spending by ₹100 and taxes by ₹100. By how much does output change in the simple Keynesian model?",
+          "q": "MPC is 0.8, the income tax rate is 25% and the marginal propensity to import is 0.10. Government spending rises by ₹150 crore. By how much does income rise?",
           "options": [
-            "₹900",
-            "₹0",
-            "₹400",
-            "₹100",
-            "₹500"
+            "₹750 crore",
+            "₹375 crore",
+            "₹150 crore",
+            "₹300 crore",
+            "₹600 crore"
           ],
           "answer": 3,
-          "why": "The spending multiplier is 5 and the tax multiplier is −4, so the net is 1.",
+          "why": "Multiplier = 1 ÷ [1 − 0.8 × (1 − 0.25) + 0.10] = 1 ÷ 0.50 = 2. Income rises 2 × ₹150 = ₹300 crore.",
           "x": 1
         },
         {
@@ -1457,7 +1462,7 @@
       "figs": [
         {
           "title": "Fiscal expansion: partial crowding out",
-          "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"IS-LM with IS: Y = 1,000 − 20r and LM: Y = 400 + 40r. Fiscal expansion shifts IS right by 120. Income rises from 800 to 880 and the interest rate from 10 to 12 per cent.\"><path class=\"ax\" d=\"M42 28L42 206L306 206\"/><text x=\"306\" y=\"223\" class=\"s\" text-anchor=\"end\">Income (Y)</text><text x=\"34\" y=\"21\" class=\"s\">Interest rate, %</text><path class=\"c1\" d=\"M79.2 34.4L233 198.1\"/><path class=\"c1 da\" d=\"M153.6 34.4L290 179.6\"/><path class=\"c2\" d=\"M54.4 186.2L290 60.8\"/><path class=\"gd\" d=\"M42 126.8L166 126.8\"/><path class=\"gd\" d=\"M166 126.8L166 206\"/><circle class=\"dot\" cx=\"166\" cy=\"126.8\" r=\"4\"/><path class=\"gd\" d=\"M42 100.4L215.6 100.4\"/><path class=\"gd\" d=\"M215.6 100.4L215.6 206\"/><circle class=\"dot\" cx=\"215.6\" cy=\"100.4\" r=\"4\"/><text x=\"288\" y=\"53.8\" class=\"b\" text-anchor=\"middle\">LM</text><text x=\"249.7\" y=\"194.1\" class=\"b\" text-anchor=\"middle\">IS</text><text x=\"306\" y=\"158.5\" class=\"b\" text-anchor=\"end\">IS after</text><text x=\"166\" y=\"222\" text-anchor=\"middle\">800</text><text x=\"215.6\" y=\"222\" text-anchor=\"middle\">880</text><text x=\"33\" y=\"130.8\" text-anchor=\"middle\">10</text><text x=\"33\" y=\"104.4\" text-anchor=\"middle\">12</text><path class=\"ar\" d=\"M107.1 64.8L170.3 64.8\"/><path class=\"fh\" d=\"M175.3 64.8L167.3 68.8L167.3 60.8Z\"/><text x=\"197\" y=\"39.7\" class=\"s\" text-anchor=\"middle\">IS shifts by 120</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"IS-LM with IS: Y = 1,000 − 20r and LM: Y = 400 + 40r. Fiscal expansion shifts IS right by 120. Income rises from 800 to 880 and the interest rate from 10 to 12 per cent.\"><path class=\"ax\" d=\"M42 28L42 206L306 206\"/><text x=\"306\" y=\"223\" class=\"s\" text-anchor=\"end\">Income (Y)</text><text x=\"34\" y=\"21\" class=\"s\">Interest rate, %</text><path class=\"c1\" d=\"M79.2 34.4L233 198.1\"/><path class=\"c1 da\" d=\"M153.6 34.4L290 179.6\"/><path class=\"c2\" d=\"M54.4 186.2L290 60.8\"/><path class=\"gd\" d=\"M42 126.8L166 126.8\"/><path class=\"gd\" d=\"M166 126.8L166 206\"/><circle class=\"dot\" cx=\"166\" cy=\"126.8\" r=\"4\"/><path class=\"gd\" d=\"M42 100.4L215.6 100.4\"/><path class=\"gd\" d=\"M215.6 100.4L215.6 206\"/><circle class=\"dot\" cx=\"215.6\" cy=\"100.4\" r=\"4\"/><text x=\"288\" y=\"53.8\" class=\"b\" text-anchor=\"middle\">LM</text><text x=\"249.7\" y=\"194.1\" class=\"b\" text-anchor=\"middle\">IS</text><text x=\"306\" y=\"158.5\" class=\"b\" text-anchor=\"end\">IS after</text><text x=\"166\" y=\"222\" text-anchor=\"middle\">800</text><text x=\"215.6\" y=\"222\" text-anchor=\"middle\">880</text><text x=\"33\" y=\"130.8\" text-anchor=\"middle\">10</text><text x=\"33\" y=\"104.4\" text-anchor=\"middle\">12</text><path class=\"ar\" d=\"M107.8 64.8L177.2 64.8\"/><path class=\"fh\" d=\"M182.2 64.8L174.2 68.8L174.2 60.8Z\"/><text x=\"197\" y=\"39.7\" class=\"s\" text-anchor=\"middle\">IS shifts by 120</text></svg>",
           "cap": "IS moves right by 120, yet income rises by only 80. The other 40 is crowded out, because the interest rate rises from 10% to 12% and private investment falls."
         },
         {
@@ -1664,16 +1669,16 @@
           "x": 1
         },
         {
-          "q": "The government raises spending and the central bank keeps the interest rate unchanged. In IS–LM terms the central bank must",
+          "q": "IS is Y = 900 − 25r and LM is Y = 300 + 25r. Monetary expansion shifts LM right by 100 to Y = 400 + 25r. What are the new equilibrium Y and r?",
           "options": [
-            "raise the reserve ratio",
-            "raise money supply, so LM shifts right and nothing is crowded out",
-            "shift the IS curve back",
-            "leave money supply alone",
-            "cut money supply, so LM shifts left"
+            "Y = 700, r = 8%",
+            "Y = 650, r = 10%",
+            "Y = 600, r = 12%",
+            "Y = 650, r = 14%",
+            "Y = 700, r = 10%"
           ],
           "answer": 1,
-          "why": "Without accommodation the rate would rise. Extra money keeps it level and output rises by the full multiplier.",
+          "why": "Initially 900 − 25r = 300 + 25r gives r = 12%, Y = 600. After the shift, 500 = 50r gives r = 10% and Y = 650.",
           "x": 1
         },
         {
@@ -1882,11 +1887,11 @@
         {
           "q": "A firm's shares and debt are worth ₹450 crore and its assets would cost ₹500 crore to replace. What does Tobin's q suggest?",
           "options": [
-            "q is 0.9, so buying existing capacity is cheaper than building",
-            "q is 1.11, so it is overvalued",
+            "q is 0.9, so buying capacity beats building",
+            "q is 1.11, so shares look overvalued",
             "q is 1.11, so the firm should expand",
-            "q cannot be used when there is debt",
-            "q is 0.9, so new investment adds value"
+            "q is undefined whenever debt exists",
+            "q is 0.9, so new building adds value"
           ],
           "answer": 0,
           "why": "Below 1, the market values capital at less than its replacement cost.",
@@ -2108,29 +2113,29 @@
           "why": "The Cambridge version came from Marshall and Pigou."
         },
         {
-          "q": "Currency to deposit ratio is 0.2 and reserve to deposit ratio is 0.1. The central bank adds ₹300 crore of high-powered money. By how much can money supply rise?",
+          "q": "Currency-deposit ratio is 0.5 and reserve-deposit ratio is 0.1. The central bank adds ₹400 crore of high-powered money. By how much can money supply rise?",
           "options": [
-            "₹1,500 crore",
-            "₹3,000 crore",
+            "₹4,000 crore",
+            "₹1,600 crore",
+            "₹2,000 crore",
             "₹1,000 crore",
-            "₹1,200 crore",
-            "₹900 crore"
+            "₹600 crore"
           ],
           "answer": 3,
-          "why": "(1 + 0.2) / (0.2 + 0.1) = 4. Using 1/r = 10 ignores the cash people hold.",
+          "why": "Multiplier = (1 + 0.5) ÷ (0.5 + 0.1) = 1.5 ÷ 0.6 = 2.5. So ₹400 × 2.5 = ₹1,000 crore.",
           "x": 1
         },
         {
-          "q": "A depositor moves ₹1 lakh from a savings account's demand portion into a fixed deposit. What happens at once?",
+          "q": "Currency with public is ₹200, demand deposits ₹100, other deposits with RBI ₹10, time deposits ₹500, post office savings ₹40, other post office deposits (excl. NSCs) ₹20, and interbank deposits ₹60. What are M1, M3 and M4?",
           "options": [
-            "M1 falls and M3 is unchanged",
-            "M1 is unchanged and M3 rises",
-            "Neither M1 nor M3 changes",
-            "M0 falls",
-            "M1 and M3 both fall"
+            "₹310, ₹810, ₹870",
+            "₹370, ₹870, ₹930",
+            "₹310, ₹850, ₹910",
+            "₹300, ₹800, ₹860",
+            "₹310, ₹870, ₹930"
           ],
           "answer": 0,
-          "why": "Demand deposits are in M1 and M3. Time deposits are in M3 only.",
+          "why": "M1 = 200 + 100 + 10 = 310. M3 = M1 + 500 = 810. M4 = M3 + 40 + 20 = 870. Interbank deposits are excluded.",
           "x": 1
         },
         {
@@ -2260,7 +2265,7 @@
           "q": "Which statement about the Phillips curve is INCORRECT?",
           "options": [
             "The original study used wage inflation",
-            "A rise in expected inflation moves the economy down a fixed short-run Phillips curve",
+            "Higher expected inflation moves along a fixed curve",
             "An oil shock can shift the short-run curve up",
             "At the natural rate, actual inflation equals expected inflation",
             "The natural rate includes frictional unemployment"
@@ -2354,39 +2359,39 @@
           "why": "That describes demand-pull inflation."
         },
         {
-          "q": "A government keeps unemployment below NAIRU through repeated stimulus. What does the expectations-augmented Phillips curve predict?",
+          "q": "A sharp oil-price jump shifts the short-run Phillips curve upward. If the central bank tightens aggressively to keep inflation unchanged, what happens in the short run?",
           "options": [
-            "Inflation settles at a higher but stable rate",
-            "Unemployment stays low with no cost",
-            "Inflation falls to its earlier level",
-            "The long-run curve becomes flat",
-            "Inflation keeps accelerating as expectations catch up"
+            "Unemployment falls below NAIRU",
+            "The long-run Phillips curve shifts right permanently",
+            "Both inflation and unemployment fall together",
+            "Output stays unchanged with no cost",
+            "Unemployment rises above NAIRU as output falls"
           ],
           "answer": 4,
-          "why": "The short-run curve shifts up each time expected inflation rises. In the long run there is no trade-off.",
+          "why": "Moving along the higher short-run curve to restore lower inflation pushes unemployment above NAIRU (disinflationary cost).",
           "x": 1
         },
         {
-          "q": "Disinflation from 9% to 5% costs 8 percentage points of a year's GDP. What is the sacrifice ratio?",
+          "q": "The nominal interest rate is 21% and inflation is 10%. Using the exact Fisher equation, what is the real interest rate?",
           "options": [
-            "8",
-            "0.5",
-            "2",
-            "32",
-            "4"
+            "11.0%",
+            "9.1%",
+            "10.0%",
+            "12.1%",
+            "2.1%"
           ],
           "answer": 2,
-          "why": "8 / 4 = 2 points of output for each point of inflation removed.",
+          "why": "(1 + r) = 1.21 ÷ 1.10 = 1.10, so r = 10%. Subtracting (21 − 10 = 11%) overstates it when inflation is high.",
           "x": 1
         },
         {
           "q": "Inflation = expected inflation − 0.5 × (u − NAIRU). Expected inflation is 6%, NAIRU 5% and unemployment 7%. What is inflation, and what happens next if expectations follow it?",
           "options": [
-            "5%; it then stays at 5%",
-            "7%; it keeps rising",
-            "6%; no change, as the long-run curve is vertical",
-            "5%; it keeps falling while unemployment stays at 7%",
-            "2.5%; it then returns to 6%"
+            "5%; it then stays steady at 5%",
+            "7%; it keeps rising each year",
+            "6%; unchanged on the vertical LRPC",
+            "5%; it keeps falling while u is 7%",
+            "2.5%; it then returns toward 6%"
           ],
           "answer": 3,
           "why": "6 − 0.5 × 2 = 5. Next year expected inflation is 5, so inflation is 4, and so on.",
@@ -2417,7 +2422,7 @@
       "figs": [
         {
           "title": "Phases of a business cycle",
-          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Business cycle: output rises and falls around a rising trend, through expansion, peak, contraction and trough.\"><path class=\"ax\" d=\"M30 20L30 192L312 192\"/><text x=\"22\" y=\"13\" class=\"s\">Output</text><text x=\"310\" y=\"207\" class=\"s\" text-anchor=\"end\">Time</text><path class=\"gd\" d=\"M30 178L306 73.1\"/><path class=\"c1\" d=\"M42 186.7L45 180.7L48 174.5L51 168.3L54 162.2L57 156.1L60 150.2L63 144.5L66 139.1L69 134.1L72 129.5L75 125.4L78 121.8L81 118.8L84 116.3L87 114.5L90 113.2L93 112.6L96 112.5L99 113.1L102 114.2L105 115.8L108 118L111 120.5L114 123.5L117 126.8L120 130.3L123 134.1L126 137.9L129 141.9L132 145.8L135 149.6L138 153.2L141 156.6L144 159.7L147 162.4L150 164.8L153 166.6L156 167.9L159 168.7L162 168.9L165 168.5L168 167.5L171 165.9L174 163.7L177 160.9L180 157.5L183 153.7L186 149.3L189 144.4L192 139.2L195 133.7L198 127.8L201 121.8L204 115.7L207 109.5L210 103.3L213 97.2L216 91.3L219 85.6L222 80.2L225 75.1L228 70.5L231 66.4L234 62.8L237 59.7L240 57.2L243 55.2L246 53.9L249 53.2L252 53.1L255 53.6L258 54.7L261 56.3L264 58.4L267 60.9L270 63.9L273 67.1L276 70.6L279 74.4L282 78.2L285 82.2L288 86.1L291 89.9L294 93.5L297 97L300 100.1L303 102.9\"/><circle class=\"dot\" cx=\"95\" cy=\"112.5\" r=\"4\"/><circle class=\"dot\" cx=\"162\" cy=\"168.9\" r=\"4\"/><text x=\"95\" y=\"102.5\" class=\"b\" text-anchor=\"middle\">Peak</text><text x=\"162\" y=\"188.9\" class=\"b\" text-anchor=\"middle\">Trough</text><text x=\"129\" y=\"126.5\" class=\"s\">Contraction</text><text x=\"206\" y=\"146.9\" class=\"s\">Expansion</text><text x=\"318\" y=\"65.1\" class=\"s\" text-anchor=\"end\">Trend</text></svg>",
+          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Business cycle: output rises and falls around a rising trend, through expansion, peak, contraction and trough.\"><path class=\"ax\" d=\"M30 20L30 192L312 192\"/><text x=\"22\" y=\"13\" class=\"s\">Output</text><text x=\"310\" y=\"207\" class=\"s\" text-anchor=\"end\">Time</text><path class=\"gd\" d=\"M30 178L306 73.1\"/><path class=\"c1\" d=\"M42 186.7L45 180.7L48 174.5L51 168.3L54 162.2L57 156.1L60 150.2L63 144.5L66 139.1L69 134.1L72 129.5L75 125.4L78 121.8L81 118.8L84 116.3L87 114.5L90 113.2L93 112.6L96 112.5L99 113.1L102 114.2L105 115.8L108 118L111 120.5L114 123.5L117 126.8L120 130.3L123 134.1L126 137.9L129 141.9L132 145.8L135 149.6L138 153.2L141 156.6L144 159.7L147 162.4L150 164.8L153 166.6L156 167.9L159 168.7L162 168.9L165 168.5L168 167.5L171 165.9L174 163.7L177 160.9L180 157.5L183 153.7L186 149.3L189 144.4L192 139.2L195 133.7L198 127.8L201 121.8L204 115.7L207 109.5L210 103.3L213 97.2L216 91.3L219 85.6L222 80.2L225 75.1L228 70.5L231 66.4L234 62.8L237 59.7L240 57.2L243 55.2L246 53.9L249 53.2L252 53.1L255 53.6L258 54.7L261 56.3L264 58.4L267 60.9L270 63.9L273 67.1L276 70.6L279 74.4L282 78.2L285 82.2L288 86.1L291 89.9L294 93.5L297 97L300 100.1L303 102.9\"/><circle class=\"dot\" cx=\"96\" cy=\"112.5\" r=\"4\"/><circle class=\"dot\" cx=\"162\" cy=\"168.9\" r=\"4\"/><text x=\"96\" y=\"102.5\" class=\"b\" text-anchor=\"middle\">Peak</text><text x=\"162\" y=\"188.9\" class=\"b\" text-anchor=\"middle\">Trough</text><text x=\"129\" y=\"126.5\" class=\"s\">Contraction</text><text x=\"206\" y=\"146.9\" class=\"s\">Expansion</text><text x=\"318\" y=\"65.1\" class=\"s\" text-anchor=\"end\">Trend</text></svg>",
           "cap": "Share prices and new orders turn before the peak or trough (leading). Output turns with it (coincident). Unemployment turns after it (lagging)."
         }
       ],
@@ -2820,7 +2825,7 @@
             "Purchasing power parity: Cassel",
             "Overshooting: Marshall and Lerner",
             "Impossible Trinity: Mundell and Fleming",
-            "J-curve: delayed response of trade volumes",
+            "J-curve: Stephen Magee",
             "Exchange rate target zones: Krugman"
           ],
           "answer": 1,
@@ -3054,7 +3059,7 @@
           "why": "For public goods, individual benefits are added."
         },
         {
-          "q": "Which type of good and feature pairing is INCORRECT?",
+          "q": "Which market failure or public economics pairing is INCORRECT?",
           "options": [
             "Tragedy of the commons: non-rival good",
             "Market for lemons: Akerlof",
@@ -3300,11 +3305,11 @@
         {
           "q": "A country draws on its reserve tranche at the IMF. Another takes money under an Extended Fund Facility. How do they differ?",
           "options": [
-            "Both are loans with conditions",
-            "The second is a grant",
-            "The first is its own reserve asset with no conditions; the second is a loan with structural conditions",
-            "The first is paid only in SDRs and never repaid",
-            "The first needs World Bank approval"
+            "Both are IMF loans with policy conditions",
+            "The first is a loan; the second is a grant",
+            "First is own reserve; second is conditional loan",
+            "First is paid in SDRs and never repaid",
+            "First needs World Bank board approval"
           ],
           "answer": 2,
           "why": "The reserve tranche is part of a member's reserves. The EFF is for longer balance of payments problems.",

@@ -159,8 +159,8 @@
         {
           "q": "A plant meets its output target but wastes a lot of material. It is",
           "options": [
-            "both",
-            "neither",
+            "both effective and efficient",
+            "neither effective nor efficient",
             "efficient but not effective",
             "economical but slow",
             "effective but not efficient"
@@ -211,9 +211,9 @@
           "q": "A sales officer needs urgent stock data from a production officer at the same level. Both bosses have allowed them to deal directly and only want to be told the outcome. Which Fayol idea is at work?",
           "options": [
             "Decentralisation of authority",
-            "Gang plank, an exception within the scalar chain",
-            "Esprit de corps",
-            "Unity of direction",
+            "Gang plank (direct peer link)",
+            "Esprit de corps among equals",
+            "Unity of direction across units",
             "Breach of unity of command"
           ],
           "answer": 1,
@@ -233,7 +233,22 @@
           "why": "One aim should have one head and one plan. Unity of command holds, as each person has one boss.",
           "x": 1
         }
-      ]
+      ],
+      "figs": [
+        {
+          "title": "Katz's managerial skills by level",
+          "svg": "<svg viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"Katz managerial skills across top, middle and first-line management: conceptual skill grows toward the top, technical skill toward the front line, and human skill matters at every level.\"><rect class=\"bx b1\" x=\"80\" y=\"26\" width=\"116\" height=\"36\" rx=\"3\"/><rect class=\"b3\" x=\"196\" y=\"26\" width=\"81\" height=\"36\" rx=\"3\"/><rect class=\"b2\" x=\"277\" y=\"26\" width=\"35\" height=\"36\" rx=\"3\"/><rect class=\"b1\" x=\"80\" y=\"72\" width=\"70\" height=\"36\" rx=\"3\"/><rect class=\"b3\" x=\"150\" y=\"72\" width=\"81\" height=\"36\" rx=\"3\"/><rect class=\"b2\" x=\"231\" y=\"72\" width=\"81\" height=\"36\" rx=\"3\"/><rect class=\"b1\" x=\"80\" y=\"118\" width=\"35\" height=\"36\" rx=\"3\"/><rect class=\"b3\" x=\"115\" y=\"118\" width=\"81\" height=\"36\" rx=\"3\"/><rect class=\"b2\" x=\"196\" y=\"118\" width=\"116\" height=\"36\" rx=\"3\"/><text x=\"72\" y=\"48\" class=\"b\" text-anchor=\"end\">Top</text><text x=\"72\" y=\"94\" class=\"b\" text-anchor=\"end\">Middle</text><text x=\"72\" y=\"140\" class=\"b\" text-anchor=\"end\">First-line</text><text x=\"138\" y=\"48\" text-anchor=\"middle\">50%</text><text x=\"236.5\" y=\"48\" text-anchor=\"middle\">35%</text><text x=\"294.5\" y=\"48\" class=\"s\" text-anchor=\"middle\">15%</text><text x=\"115\" y=\"94\" text-anchor=\"middle\">30%</text><text x=\"190.5\" y=\"94\" text-anchor=\"middle\">35%</text><text x=\"271.5\" y=\"94\" text-anchor=\"middle\">35%</text><text x=\"97.5\" y=\"140\" class=\"s\" text-anchor=\"middle\">15%</text><text x=\"155.5\" y=\"140\" text-anchor=\"middle\">35%</text><text x=\"254\" y=\"140\" text-anchor=\"middle\">50%</text><text x=\"196\" y=\"16\" class=\"s\" text-anchor=\"middle\">Relative share of skill needed (illustrative)</text><rect class=\"b1\" x=\"28\" y=\"166\" width=\"12\" height=\"12\" rx=\"2\"/><text x=\"45\" y=\"176\" class=\"s\">Conceptual</text><rect class=\"b3\" x=\"128\" y=\"166\" width=\"12\" height=\"12\" rx=\"2\"/><text x=\"145\" y=\"176\" class=\"s\">Human</text><rect class=\"b2\" x=\"208\" y=\"166\" width=\"12\" height=\"12\" rx=\"2\"/><text x=\"225\" y=\"176\" class=\"s\">Technical</text></svg>",
+          "cap": "Katz's model is conceptual, so shares above are illustrative. Conceptual skill peaks at the top, technical at the first line, and human skill stays vital at every level."
+        }
+      ],
+      "example": {
+        "q": "A bank MD opens a new branch, reads weekly NPA reports, briefs the board internally, and answers journalists outside. Later, two product heads run separate ads for the same deposit scheme.",
+        "steps": [
+          "Mintzberg roles: opening = figurehead (interpersonal); reading reports = monitor; briefing board = disseminator; press = spokesperson (informational).",
+          "Separate ads with two heads for one objective break unity of direction—even if each clerk still reports to only one boss (so unity of command holds)."
+        ],
+        "ans": "Four roles across two groups; Fayol's unity of direction is breached."
+      }
     },
     "MGT-02": {
       "title": "Management Processes: Planning, Organizing, Staffing, Directing, Controlling",
@@ -417,16 +432,16 @@
           "why": "It reduces uncertainty but cannot remove it."
         },
         {
-          "q": "A manager has 4 direct subordinates. By Graicunas' formula, how many relationships must the manager handle?",
+          "q": "A manager supervises 3 direct subordinates and adds a 4th. By Graicunas's formula, by how many does the total number of relationships increase?",
           "options": [
-            "100",
-            "24",
             "18",
+            "24",
             "44",
-            "28"
+            "26",
+            "100"
           ],
           "answer": 3,
-          "why": "n(2^n / 2 + n − 1) = 4 × (8 + 3) = 44. Three subordinates give 18 and five give 100.",
+          "why": "Using n(2ⁿ⁻¹ + n − 1): for 3 it is 3 × (4 + 2) = 18; for 4 it is 4 × (8 + 3) = 44. Adding the fourth subordinate creates 44 − 18 = 26 new relationships.",
           "x": 1
         },
         {
@@ -695,7 +710,15 @@
           "why": "Eight specialist foremen mean many bosses. Fayol said each person should have one.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "Standard output is 80 units/day at ₹10 per unit. Taylor's differential piece rate pays 80% below standard and 120% at or above. Worker A makes 75 units; Worker B makes 85.",
+        "steps": [
+          "Below-standard rate = 80% × ₹10 = ₹8; at/above rate = 120% × ₹10 = ₹12.",
+          "A earns 75 × ₹8 = ₹600. B earns 85 × ₹12 = ₹1,020."
+        ],
+        "ans": "B earns ₹420 more for just 10 extra units—a sharp incentive to cross the standard."
+      }
     },
     "MGT-04": {
       "title": "Motivation — Content Theories (Maslow, Herzberg, Alderfer ERG, McClelland)",
@@ -720,7 +743,7 @@
         "Maslow: physiological, safety, social, esteem, self-actualisation. A satisfied need no longer motivates.",
         "Alderfer's ERG: existence, relatedness, growth. Several needs can act together, and frustration at a higher level sends a person back to a lower one.",
         "Herzberg: hygiene factors (pay, policy, supervision, conditions) prevent dissatisfaction. Motivators (achievement, recognition, the work itself, growth) create satisfaction.",
-        "McClelland: achievement, affiliation and power, learned through experience.",
+        "McClelland: achievement (moderate risk, feedback), affiliation and power (institutional/socialised power marks effective senior managers, not personal dominance), learned through experience.",
         "McGregor: Theory X assumes people avoid work; Theory Y assumes they can direct themselves.",
         "Herzberg's opposite of satisfaction is NO satisfaction, not dissatisfaction. Better pay can stop complaints without motivating.",
         "Argyris's immaturity-maturity theory says strict controls keep adults behaving like children. Ouchi's Theory Z adds long-term employment, group decisions and concern for the whole person."
@@ -887,10 +910,10 @@
         {
           "q": "After a pay freeze and a harsh new policy were withdrawn, complaints stopped but effort did not rise. Which theory explains this best?",
           "options": [
-            "Herzberg: fixing hygiene factors removes dissatisfaction but does not motivate",
+            "Herzberg: hygiene factors prevent dissatisfaction",
             "McClelland: the need for power was unmet",
             "McGregor: Theory Y workers dislike policy",
-            "Alderfer: existence needs regress to growth needs",
+            "Alderfer: existence regresses to growth needs",
             "Maslow: safety needs were never activated"
           ],
           "answer": 0,
@@ -898,16 +921,16 @@
           "x": 1
         },
         {
-          "q": "An analyst twice denied a promotion stops seeking growth and puts more energy into friendships at work. Which statement fits?",
+          "q": "Two analysts are denied a promotion. One shifts focus to earning peer respect on a committee; the other stops building skills and invests only in team friendships. Which theory handles BOTH reactions best?",
           "options": [
-            "It contradicts every content theory",
-            "Herzberg's hygiene factors explain it",
-            "Maslow's satisfaction–progression explains it",
-            "McClelland's achievement motive explains it",
-            "Alderfer's frustration–regression principle explains it"
+            "Maslow: strictly bottom-up satisfaction only",
+            "Herzberg: hygiene factors explain both shifts",
+            "McGregor: Theory X predicts reduced effort",
+            "McClelland: high affiliation blocks achievement",
+            "Alderfer ERG: flexible order and frustration–regression"
           ],
           "answer": 4,
-          "why": "In ERG theory a blocked growth need can push a person back to relatedness needs. Maslow's basic model has no such regression.",
+          "why": "ERG drops Maslow’s rigid sequence (multiple needs can operate at once) and adds frustration–regression (blocked growth revives relatedness).",
           "x": 1
         },
         {
@@ -923,7 +946,15 @@
           "why": "Moderate risk, feedback and personal responsibility are the marks of high need for achievement. Power seekers want influence over others.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "A firm hikes pay and upgrades desks: complaints vanish, yet effort stays flat. Meanwhile, an analyst denied a promotion twice abandons skill courses and focuses on office friendships.",
+        "steps": [
+          "Pay and workspace are Herzberg hygiene factors—fixing them removes dissatisfaction ('no dissatisfaction') without adding drive.",
+          "Blocked growth reviving social/relatedness effort is Alderfer's frustration–regression (absent in basic Maslow)."
+        ],
+        "ans": "Herzberg explains the flat effort; Alderfer ERG explains the shift to friendships."
+      }
     },
     "MGT-05": {
       "title": "Motivation — Process Theories (Vroom Expectancy, Adams Equity, Locke Goal, Porter-Lawler)",
@@ -1127,16 +1158,16 @@
           "x": 1
         },
         {
-          "q": "Workers are sure they can hit the target and want the bonus. But last year the firm did not pay it even to those who succeeded. Which part of Vroom's model has dropped?",
+          "q": "A top analyst is sure she can meet the target (E = 0.9) and knows promotion will follow (I = 0.9), but she dreads relocating away from family (V = −0.5). In Vroom's model, what is her motivational force?",
           "options": [
-            "Expectancy",
-            "Valence",
-            "Instrumentality",
-            "Equity",
-            "Goal acceptance"
+            "+0.405; she works hard for the promotion",
+            "0; negative valence is treated as zero",
+            "−0.405; she avoids effort despite high E and I",
+            "−0.81; expectancy drops once valence turns negative",
+            "+1.30; E and I outweigh the negative valence"
           ],
           "answer": 2,
-          "why": "Instrumentality links performance to reward. Expectancy links effort to performance, and that is intact.",
+          "why": "Valence runs from −1 to +1. Force = 0.9 × 0.9 × (−0.5) = −0.405, so an unwanted outcome creates negative drive (avoidance) even when E and I are high.",
           "x": 1
         }
       ],
@@ -1144,10 +1175,10 @@
         "q": "Task A: expectancy 0.8, instrumentality 0.5, valence 1.0. Task B: 0.6, 0.9 and 0.8.",
         "steps": [
           "A = 0.8 × 0.5 × 1.0 = 0.40.",
-          "B = 0.6 × 0.9 × 0.8 = 0.43.",
+          "B = 0.6 × 0.9 × 0.8 = 0.432.",
           "If rewards for B stopped following performance, instrumentality would be 0 and so would motivation."
         ],
-        "ans": "The person chooses B, though A has the higher expectancy and valence."
+        "ans": "The person chooses B (0.432 vs 0.40), though A has the higher expectancy and valence."
       }
     },
     "MGT-06": {
@@ -1371,7 +1402,14 @@
           "Motivating potential = 5 × 6 × 4."
         ],
         "ans": "120. If autonomy or feedback were zero the score would be zero, however varied the job."
-      }
+      },
+      "figs": [
+        {
+          "title": "Hackman-Oldham job characteristics model",
+          "svg": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Hackman-Oldham model: skill variety, task identity and task significance lead to meaningfulness; autonomy leads to responsibility; feedback leads to knowledge of results; together they determine motivating potential, moderated by growth need strength.\"><rect class=\"bx b1\" x=\"6\" y=\"10\" width=\"108\" height=\"24\" rx=\"3\"/><rect class=\"bx b1\" x=\"6\" y=\"39\" width=\"108\" height=\"24\" rx=\"3\"/><rect class=\"bx b1\" x=\"6\" y=\"68\" width=\"108\" height=\"24\" rx=\"3\"/><rect class=\"bx b2\" x=\"6\" y=\"107\" width=\"108\" height=\"30\" rx=\"3\"/><rect class=\"bx b3\" x=\"6\" y=\"149\" width=\"108\" height=\"36\" rx=\"3\"/><rect class=\"bx b1\" x=\"134\" y=\"25\" width=\"118\" height=\"52\" rx=\"4\"/><rect class=\"bx b2\" x=\"134\" y=\"107\" width=\"118\" height=\"30\" rx=\"4\"/><rect class=\"bx b3\" x=\"134\" y=\"149\" width=\"118\" height=\"36\" rx=\"4\"/><rect class=\"bx\" x=\"272\" y=\"46\" width=\"62\" height=\"114\" rx=\"4\"/><text x=\"60\" y=\"26\" class=\"s\" text-anchor=\"middle\">Skill variety</text><text x=\"60\" y=\"55\" class=\"s\" text-anchor=\"middle\">Task identity</text><text x=\"60\" y=\"84\" class=\"s\" text-anchor=\"middle\">Task significance</text><text x=\"60\" y=\"126\" class=\"b\" text-anchor=\"middle\">Autonomy</text><text x=\"60\" y=\"171\" class=\"b\" text-anchor=\"middle\">Feedback</text><text x=\"193\" y=\"47\" class=\"b\" text-anchor=\"middle\">Meaningfulness</text><text x=\"193\" y=\"64\" class=\"s\" text-anchor=\"middle\">(average of 3)</text><text x=\"193\" y=\"126\" class=\"b\" text-anchor=\"middle\">Responsibility</text><text x=\"193\" y=\"164\" class=\"b\" text-anchor=\"middle\">Knowledge</text><text x=\"193\" y=\"179\" class=\"s\" text-anchor=\"middle\">of results</text><text x=\"303\" y=\"84\" class=\"b\" text-anchor=\"middle\">MPS</text><text x=\"303\" y=\"104\" class=\"s\" text-anchor=\"middle\">Drive &amp;</text><text x=\"303\" y=\"119\" class=\"s\" text-anchor=\"middle\">work</text><text x=\"303\" y=\"134\" class=\"s\" text-anchor=\"middle\">quality</text><path class=\"ar\" d=\"M114 22L124 22L124 51L129 51\"/><path class=\"ar\" d=\"M114 51L129 51\"/><path class=\"ar\" d=\"M114 80L124 80L124 51\"/><path class=\"fh\" d=\"M134 51L126 47L126 55Z\"/><path class=\"ar\" d=\"M114 122L129 122\"/><path class=\"fh\" d=\"M134 122L126 118L126 126Z\"/><path class=\"ar\" d=\"M114 167L129 167\"/><path class=\"fh\" d=\"M134 167L126 163L126 171Z\"/><path class=\"ar\" d=\"M252 51L262 51L262 103L267 103\"/><path class=\"ar\" d=\"M252 122L262 122L262 103\"/><path class=\"ar\" d=\"M252 167L262 167L262 103\"/><path class=\"fh\" d=\"M272 103L264 99L264 107Z\"/><text x=\"170\" y=\"204\" class=\"s\" text-anchor=\"middle\">Moderated by Growth Need Strength</text><text x=\"170\" y=\"220\" class=\"s\" text-anchor=\"middle\">Zero autonomy or feedback gives MPS = 0</text></svg>",
+          "cap": "Task significance feeds meaningfulness, not responsibility. Only autonomy drives felt responsibility, and both autonomy and feedback multiply the whole MPS."
+        }
+      ]
     },
     "MGT-07": {
       "title": "Leadership — Trait, Behavioral (Ohio, Michigan, Blake-Mouton Grid) & Styles",
@@ -1399,7 +1437,7 @@
         "Blake-Mouton grid: concern for production on the X axis, concern for people on the Y axis. The first number is PRODUCTION.",
         "Tannenbaum and Schmidt: a continuum from boss-centred to subordinate-centred leadership.",
         "Tasks of a leader: set direction, align people, motivate, build the team, represent the group and develop others.",
-        "Successful versus effective leader. In Hersey and Blanchard, a leader is successful if the job gets done, even through position power, and effective if people also do it willingly. In Luthans's study, successful managers (fast promotion) spent most time networking; effective ones (good, committed teams) on communication and human resource work."
+        "Successful versus effective leader. In Hersey and Blanchard, a leader is successful if the job gets done, even through position power, and effective if people also do it willingly. In Luthans's Real Managers study (1988), successful managers (fast promotion) spent most time networking (48%) and least on HRM (11%); effective ones (strong, committed teams) spent most on communication (44%) and HRM (26%) and least on networking (11%)."
       ],
       "numbers": [
         [
@@ -1605,7 +1643,7 @@
             "Traditional management; communication"
           ],
           "answer": 3,
-          "why": "Successful managers, those promoted fast, networked most. For effective managers networking contributed least; communication and human resource work contributed most.",
+          "why": "Networking accounted for 48% of successful managers’ activity (most) but only 11% of effective managers’ activity (least). Communication (44%) and HRM (26%) drove effectiveness.",
           "x": 1
         },
         {
@@ -1621,7 +1659,15 @@
           "why": "The team has a say but the manager keeps the decision. The impoverished style belongs to the managerial grid.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "Manager P pushes hard for quarterly targets while ignoring staff burnout. Manager Q skips tough feedback to keep everyone happy. Manager R spends most hours networking and gets promoted twice.",
+        "steps": [
+          "Blake–Mouton writes concern for production first: P ≈ 9,1 (authority-compliance); Q ≈ 1,9 (country club).",
+          "By Luthans's Real Managers study, networking drives fast promotion (successful manager), not team effectiveness."
+        ],
+        "ans": "P is 9,1, Q is 1,9, and R is a 'successful' (not necessarily effective) manager."
+      }
     },
     "MGT-08": {
       "title": "Leadership — Contingency & Modern Theories (Fiedler, Hersey-Blanchard, Path-Goal, Transformational)",
@@ -1629,22 +1675,27 @@
       "lesson": [
         "Contingency theories say the best style depends on the situation.",
         "Fiedler: your style is fixed, so match the leader to the situation. Task leaders do best when control is very high or very low; people-focused leaders do best in the middle.",
-        "Hersey and Blanchard: change your style as followers grow. New but keen: tell. Some skill, less confidence: sell. Able but unsure: participate. Able and willing: delegate.",
+        "Hersey and Blanchard: match style to follower readiness (R1–R4). Unable and unwilling/insecure (R1): tell. Unable but willing/confident (R2): sell. Able but unwilling/insecure (R3): participate. Able and willing/confident (R4): delegate.",
         "House (path-goal): clear the path to the goal. Four styles: directive, supportive, participative, achievement-oriented. Give what the work itself does not provide.",
         "Transactional leader: reward for work done. Transformational leader: changes people through vision, inspiration, new thinking and personal attention.",
         "Servant leader (Greenleaf): serves the team first. Leader-member exchange: leaders treat an in-group better than an out-group."
       ],
       "figs": [
         {
-          "title": "Hersey-Blanchard: change style as followers grow",
-          "svg": "<svg viewBox=\"0 0 320 252\" role=\"img\" aria-label=\"Situational leadership grid: telling, selling, participating and delegating, by how much direction and support the leader gives.\"><rect class=\"bx\" x=\"36\" y=\"24\" width=\"138\" height=\"86\" rx=\"4\"/><text x=\"105\" y=\"42\" class=\"b\" text-anchor=\"middle\">Participate</text><text x=\"105\" y=\"59\" text-anchor=\"middle\">Low direction,</text><text x=\"105\" y=\"76\" text-anchor=\"middle\">high support</text><text x=\"105\" y=\"93\" class=\"s\" text-anchor=\"middle\">Able but unsure</text><rect class=\"bx b1\" x=\"176\" y=\"24\" width=\"138\" height=\"86\" rx=\"4\"/><text x=\"245\" y=\"42\" class=\"b\" text-anchor=\"middle\">Sell</text><text x=\"245\" y=\"59\" text-anchor=\"middle\">High direction,</text><text x=\"245\" y=\"76\" text-anchor=\"middle\">high support</text><text x=\"245\" y=\"93\" class=\"s\" text-anchor=\"middle\">Some skill, losing heart</text><rect class=\"bx b3\" x=\"36\" y=\"120\" width=\"138\" height=\"86\" rx=\"4\"/><text x=\"105\" y=\"138\" class=\"b\" text-anchor=\"middle\">Delegate</text><text x=\"105\" y=\"155\" text-anchor=\"middle\">Low direction,</text><text x=\"105\" y=\"172\" text-anchor=\"middle\">low support</text><text x=\"105\" y=\"189\" class=\"s\" text-anchor=\"middle\">Able and willing</text><rect class=\"bx b2\" x=\"176\" y=\"120\" width=\"138\" height=\"86\" rx=\"4\"/><text x=\"245\" y=\"138\" class=\"b\" text-anchor=\"middle\">Tell</text><text x=\"245\" y=\"155\" text-anchor=\"middle\">High direction,</text><text x=\"245\" y=\"172\" text-anchor=\"middle\">low support</text><text x=\"245\" y=\"189\" class=\"s\" text-anchor=\"middle\">New to the task</text><path class=\"ar\" d=\"M40 226L305 226\"/><path class=\"fh\" d=\"M310 226L302 230L302 222Z\"/><text x=\"175\" y=\"243\" class=\"s\" text-anchor=\"middle\">More direction</text><path class=\"ar\" d=\"M20 204L20 33\"/><path class=\"fh\" d=\"M20 28L24 36L16 36Z\"/><text x=\"8\" y=\"14\" class=\"s\">More support</text></svg>",
-          "cap": "As a follower grows, the leader moves from Tell to Sell to Participate to Delegate. Fiedler disagrees: he says style is fixed, so change the situation or the leader."
+          "title": "Hersey-Blanchard situational leadership (S1–S4 / R1–R4)",
+          "svg": "<svg viewBox=\"0 0 344 260\" role=\"img\" aria-label=\"Hersey-Blanchard situational leadership grid showing S1 Tell (R1 unable and unwilling), S2 Sell (R2 unable and willing), S3 Participate (R3 able and unwilling) and S4 Delegate (R4 able and willing).\"><rect class=\"bx\" x=\"34\" y=\"22\" width=\"150\" height=\"88\" rx=\"4\"/><rect class=\"bx b1\" x=\"188\" y=\"22\" width=\"150\" height=\"88\" rx=\"4\"/><rect class=\"bx b3\" x=\"34\" y=\"120\" width=\"150\" height=\"88\" rx=\"4\"/><rect class=\"bx b2\" x=\"188\" y=\"120\" width=\"150\" height=\"88\" rx=\"4\"/><text x=\"109\" y=\"42\" class=\"b\" text-anchor=\"middle\">S3 · Participate</text><text x=\"109\" y=\"61\" text-anchor=\"middle\">Low dir., high support</text><text x=\"109\" y=\"80\" class=\"s\" text-anchor=\"middle\">R3: Able &amp; unwilling</text><text x=\"109\" y=\"96\" class=\"s\" text-anchor=\"middle\">(or insecure)</text><text x=\"263\" y=\"42\" class=\"b\" text-anchor=\"middle\">S2 · Sell</text><text x=\"263\" y=\"61\" text-anchor=\"middle\">High dir., high support</text><text x=\"263\" y=\"80\" class=\"s\" text-anchor=\"middle\">R2: Unable &amp; willing</text><text x=\"263\" y=\"96\" class=\"s\" text-anchor=\"middle\">(or confident)</text><text x=\"109\" y=\"140\" class=\"b\" text-anchor=\"middle\">S4 · Delegate</text><text x=\"109\" y=\"159\" text-anchor=\"middle\">Low dir., low support</text><text x=\"109\" y=\"178\" class=\"s\" text-anchor=\"middle\">R4: Able &amp; willing</text><text x=\"109\" y=\"194\" class=\"s\" text-anchor=\"middle\">(and confident)</text><text x=\"263\" y=\"140\" class=\"b\" text-anchor=\"middle\">S1 · Tell</text><text x=\"263\" y=\"159\" text-anchor=\"middle\">High dir., low support</text><text x=\"263\" y=\"178\" class=\"s\" text-anchor=\"middle\">R1: Unable &amp; unwilling</text><text x=\"263\" y=\"194\" class=\"s\" text-anchor=\"middle\">(or insecure)</text><path class=\"fh\" d=\"M263 111L268 119L258 119Z\"/><path class=\"fh\" d=\"M180 66L188 61L188 71Z\"/><path class=\"fh\" d=\"M109 119L104 111L114 111Z\"/><path class=\"ar\" d=\"M36 226L331 226\"/><path class=\"fh\" d=\"M338 226L330 230L330 222Z\"/><text x=\"186\" y=\"246\" class=\"s\" text-anchor=\"middle\">More direction (task behaviour)</text><path class=\"ar\" d=\"M18 206L18 30\"/><path class=\"fh\" d=\"M18 23L22 31L14 31Z\"/><text x=\"8\" y=\"13\" class=\"s\">More support (relationship)</text></svg>",
+          "cap": "Classic R1–R4 readiness model: as followers grow from R1 to R4, the leader moves S1 → S2 → S3 → S4. Blanchard's later SLII (D1–D4) swaps the beginner descriptions."
+        },
+        {
+          "title": "Fiedler's contingency curve (LPC vs situation)",
+          "svg": "<svg viewBox=\"0 0 336 232\" role=\"img\" aria-label=\"Fiedler contingency curve: low-LPC task-oriented leaders perform best in very favourable and very unfavourable situations; high-LPC relationship-oriented leaders perform best in moderately favourable situations.\"><rect class=\"bx\" x=\"42\" y=\"34\" width=\"104\" height=\"126\" stroke=\"#d6d1c7\"/><rect class=\"b1\" x=\"146\" y=\"34\" width=\"104\" height=\"126\" style=\"stroke:none;fill-opacity:.07\"/><rect class=\"bx\" x=\"250\" y=\"34\" width=\"70\" height=\"126\" stroke=\"#d6d1c7\"/><path class=\"ax\" d=\"M42 34L42 160L320 160\"/><path class=\"gr gd\" d=\"M146 34L146 160\"/><path class=\"gr gd\" d=\"M250 34L250 160\"/><path class=\"c1\" d=\"M48 52 C92 50, 122 60, 146 88 C168 114, 184 134, 198 134 C214 134, 232 108, 252 84 C272 60, 292 52, 314 52\"/><path class=\"c2 da\" d=\"M48 132 C84 134, 122 110, 146 84 C166 62, 184 52, 198 52 C214 52, 232 64, 252 88 C272 114, 292 134, 314 136\"/><path class=\"c1\" d=\"M42 16L62 16\"/><text x=\"67\" y=\"20\" class=\"s\">Low LPC (task)</text><path class=\"c2 da\" d=\"M172 16L192 16\"/><text x=\"197\" y=\"20\" class=\"s\">High LPC (people)</text><text x=\"36\" y=\"48\" class=\"s\" text-anchor=\"end\">High</text><text x=\"36\" y=\"156\" class=\"s\" text-anchor=\"end\">Low</text><text x=\"94\" y=\"176\" class=\"b\" text-anchor=\"middle\">I–III</text><text x=\"94\" y=\"195\" class=\"s\" text-anchor=\"middle\">Favourable</text><text x=\"198\" y=\"176\" class=\"b\" text-anchor=\"middle\">IV–VI</text><text x=\"198\" y=\"195\" class=\"s\" text-anchor=\"middle\">Moderate</text><text x=\"285\" y=\"176\" class=\"b\" text-anchor=\"middle\">VII–VIII</text><text x=\"285\" y=\"195\" class=\"s\" text-anchor=\"middle\">Unfavour.</text><text x=\"181\" y=\"219\" class=\"s\" text-anchor=\"middle\">Situational favourability (relations, task structure, power)</text></svg>",
+          "cap": "Low-LPC (task) leaders win at both extremes (I–III and VII–VIII). High-LPC (relationship) leaders win in the middle (IV–VI). Because style is fixed, change the match, not the leader."
         }
       ],
       "notes": [
         "Fiedler: style is FIXED, so change the situation. A low LPC score means task-oriented; a high score means relationship-oriented.",
         "Fiedler: task-oriented leaders do best when the situation is very favourable or very unfavourable. Relationship-oriented leaders do best in between.",
-        "Hersey-Blanchard: style changes with follower readiness. Telling, selling, participating, delegating as readiness goes from R1 to R4.",
+        "Hersey-Blanchard (classic R1–R4): S1 Telling (R1: unable, unwilling/insecure), S2 Selling (R2: unable, willing/confident), S3 Participating (R3: able, unwilling/insecure), S4 Delegating (R4: able, willing/confident). Note: Blanchard's later SLII model (D1–D4) labels D1 as low competence/high commitment and D2 as some competence/low commitment.",
         "House's path-goal: directive, supportive, participative, achievement-oriented. The SAME leader can use all four.",
         "Transactional leaders exchange rewards for work. Transformational leaders change values and goals. Bass's 4 I's: idealised influence, inspirational motivation, intellectual stimulation, individualised consideration.",
         "Vroom-Yetton-Jago: a decision tree for how far to involve subordinates (AI, AII, CI, CII, GII)."
@@ -1712,6 +1763,10 @@
         [
           "Management by exception is transformational",
           "It is transactional."
+        ],
+        [
+          "R1–R4 and SLII D1–D4 describe beginners the same way",
+          "Classic R1 is unable and unwilling/insecure (R2 is unable but willing). Blanchard’s later SLII labels D1 as enthusiastic beginner (low skill, high commitment) and D2 as disillusioned learner."
         ]
       ],
       "mcqs": [
@@ -1839,7 +1894,7 @@
           "x": 1
         },
         {
-          "q": "New trainees are keen but do not know the work. After three months their skill has grown a little and their confidence has dropped. By Hersey–Blanchard the style should move from",
+          "q": "New trainees cannot do the task yet and hesitate to try (R1). After two months they are still not fully able, but have gained confidence and eagerness to learn (R2). By Hersey–Blanchard, the style should move from",
           "options": [
             "selling to participating",
             "telling to selling",
@@ -1848,7 +1903,7 @@
             "participating to delegating"
           ],
           "answer": 1,
-          "why": "Low ability with willingness calls for S1. Some ability with falling commitment is the next stage in the common version of the model, which calls for S2: high task and high relationship.",
+          "why": "Classic Hersey–Blanchard pairs R1 (unable, unwilling/insecure) with S1 telling (high task, low relationship) and R2 (unable, willing/confident) with S2 selling (high task, high relationship).",
           "x": 1
         },
         {
@@ -1864,7 +1919,15 @@
           "why": "The task is already clear, so more direction is redundant. Support makes up for the boredom.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "A team trusts its high-LPC leader, follows a rigid SOP, and the leader has strong authority to reward or punish.",
+        "steps": [
+          "Good relations + structured task + strong power = very favourable setting (Fiedler Octant I).",
+          "Octant I favours a low-LPC (task-oriented) leader; Fiedler says style is fixed."
+        ],
+        "ans": "Poor fit: swap the leader or alter the situation (e.g., assign a less structured task where high LPC excels)."
+      }
     },
     "MGT-09": {
       "title": "Human Resource Development (HRD) Concept, Goals & TV Rao Framework",
@@ -1882,7 +1945,7 @@
         "Training is for the present job and is short term. Development is for future roles and is long term.",
         "T. V. Rao and Udai Pareek brought HRD to India, with the first separate HRD department at Larsen & Toubro in 1975.",
         "Rao's HRD parts: performance and potential appraisal, feedback and counselling, career planning, training, organisation development, rewards, employee welfare, quality of work life, and HR information.",
-        "OCTAPACE culture: openness, confrontation, trust, authenticity, proaction, autonomy, collaboration, experimentation.",
+        "OCTAPACE culture (originally 7 values, OCTAPAC; Pareek later added E): openness, confrontation, trust, authenticity, proaction, autonomy, collaboration, experimentation.",
         "Kirkpatrick's four levels: reaction, learning, behaviour, results. Phillips added return on investment as a fifth."
       ],
       "numbers": [
@@ -1972,7 +2035,7 @@
           "why": "That describes development. Training is for the present job."
         },
         {
-          "q": "In OCTAPACE, the letter C stands for",
+          "q": "In OCTAPACE, the first C (facing problems openly rather than avoiding them) stands for",
           "options": [
             "communication",
             "competition",
@@ -1981,7 +2044,7 @@
             "confrontation"
           ],
           "answer": 4,
-          "why": "The last C is collaboration.",
+          "why": "Confrontation is the first C (3rd letter); Collaboration is the second C (7th letter).",
           "was": 0
         },
         {
@@ -2058,7 +2121,7 @@
           "x": 1
         },
         {
-          "q": "An appraiser rates a punctual clerk high on every trait, and gives nearly everyone else 3 out of 5 to avoid arguments. The two errors are, in order",
+          "q": "An appraiser rates a fluent presenter high on quantitative accuracy too, and gives nearly every other analyst 3 out of 5 to avoid arguments. The two errors are, in order",
           "options": [
             "halo effect and central tendency",
             "contrast effect and similarity",
@@ -2067,7 +2130,7 @@
             "horn effect and leniency"
           ],
           "answer": 0,
-          "why": "One good trait colouring all ratings is halo. Bunching everyone at the middle is central tendency.",
+          "why": "One strong impression (fluency) colouring unrelated ratings is halo error. Bunching everyone around the middle rating (3/5) is central tendency.",
           "x": 1
         },
         {
@@ -2083,7 +2146,15 @@
           "why": "Performance appraisal looks at the present job. Potential appraisal asks whether the person can handle a different, higher one.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "After a compliance workshop, trainees score it 4.8/5, pass the post-test at 90%, apply the checklist on the floor, yet regulatory penalties do not fall.",
+        "steps": [
+          "4.8/5 rating = Level 1 (Reaction); 90% test = Level 2 (Learning).",
+          "Using the checklist on the job = Level 3 (Behaviour); penalties falling = Level 4 (Results)."
+        ],
+        "ans": "The workshop succeeded through Level 3 (Behaviour) but has not yet shown Level 4 (Results)."
+      }
     },
     "MGT-10": {
       "title": "Communication Process, Channels, Networks (Wheel/Chain/Y/Circle/All-Channel) & Grapevine",
@@ -2101,6 +2172,62 @@
           "title": "The communication loop",
           "svg": "<svg viewBox=\"0 0 320 222\" role=\"img\" aria-label=\"Communication loop: sender, encoding, channel, decoding, receiver and feedback, with noise possible at every stage.\"><rect class=\"bx b1\" x=\"4\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"51\" y=\"32\" class=\"b\" text-anchor=\"middle\">1 Sender</text><text x=\"51\" y=\"51\" class=\"s\" text-anchor=\"middle\">has an idea</text><rect class=\"bx b1\" x=\"113\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"160\" y=\"32\" class=\"b\" text-anchor=\"middle\">2 Encoding</text><text x=\"160\" y=\"51\" class=\"s\" text-anchor=\"middle\">words, signs</text><rect class=\"bx\" x=\"222\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"269\" y=\"32\" class=\"b\" text-anchor=\"middle\">3 Channel</text><text x=\"269\" y=\"51\" class=\"s\" text-anchor=\"middle\">carries it</text><rect class=\"bx b2\" x=\"222\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"269\" y=\"182\" class=\"b\" text-anchor=\"middle\">4 Decoding</text><text x=\"269\" y=\"201\" class=\"s\" text-anchor=\"middle\">reads meaning</text><rect class=\"bx b2\" x=\"113\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"160\" y=\"182\" class=\"b\" text-anchor=\"middle\">5 Receiver</text><text x=\"160\" y=\"201\" class=\"s\" text-anchor=\"middle\">understands</text><rect class=\"bx\" x=\"4\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"51\" y=\"182\" class=\"b\" text-anchor=\"middle\">6 Feedback</text><text x=\"51\" y=\"201\" class=\"s\" text-anchor=\"middle\">closes the loop</text><path class=\"ar\" d=\"M98 36L108 36\"/><path class=\"fh\" d=\"M113 36L105 40L105 32Z\"/><path class=\"ar\" d=\"M207 36L217 36\"/><path class=\"fh\" d=\"M222 36L214 40L214 32Z\"/><path class=\"ar\" d=\"M269 62L269 155\"/><path class=\"fh\" d=\"M269 160L265 152L273 152Z\"/><path class=\"ar\" d=\"M222 186L212 186\"/><path class=\"fh\" d=\"M207 186L215 182L215 190Z\"/><path class=\"ar\" d=\"M113 186L103 186\"/><path class=\"fh\" d=\"M98 186L106 182L106 190Z\"/><path class=\"ar\" d=\"M51 160L51 67\"/><path class=\"fh\" d=\"M51 62L55 70L47 70Z\"/><rect class=\"bx nz\" x=\"84\" y=\"84\" width=\"152\" height=\"54\" rx=\"4\"/><text x=\"160\" y=\"106\" class=\"b\" text-anchor=\"middle\">Noise</text><text x=\"160\" y=\"125\" class=\"s\" text-anchor=\"middle\">can enter at any stage</text></svg>",
           "cap": "Without step 6 it is one-way communication. Encoding is the sender’s job and decoding is the receiver’s, which is a common swap in questions."
+        },
+        {
+          "title": "Five formal communication networks",
+          "svg": "<svg viewBox=\"0 0 340 206\" role=\"img\" aria-label=\"Five communication network topologies: wheel, chain, Y, circle and all-channel, each shown with five members.\"><rect class=\"bx\" x=\"6\" y=\"6\" width=\"102\" height=\"90\" rx=\"5\" stroke=\"#d6d1c7\"/><rect class=\"bx\" x=\"119\" y=\"6\" width=\"102\" height=\"90\" rx=\"5\" stroke=\"#d6d1c7\"/><rect class=\"bx\" x=\"232\" y=\"6\" width=\"102\" height=\"90\" rx=\"5\" stroke=\"#d6d1c7\"/><rect class=\"bx\" x=\"36\" y=\"108\" width=\"126\" height=\"92\" rx=\"5\" stroke=\"#d6d1c7\"/><rect class=\"bx\" x=\"178\" y=\"108\" width=\"126\" height=\"92\" rx=\"5\" stroke=\"#d6d1c7\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M57 44L31 24\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M57 44L83 24\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M57 44L31 64\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M57 44L83 64\"/><circle cx=\"57\" cy=\"44\" r=\"5\" style=\"fill:#b4471b;stroke:#fdfcf9;stroke-width:1.4\"/><circle class=\"dot\" cx=\"31\" cy=\"24\" r=\"4.2\"/><circle class=\"dot\" cx=\"83\" cy=\"24\" r=\"4.2\"/><circle class=\"dot\" cx=\"31\" cy=\"64\" r=\"4.2\"/><circle class=\"dot\" cx=\"83\" cy=\"64\" r=\"4.2\"/><text x=\"57\" y=\"87\" class=\"b\" text-anchor=\"middle\">Wheel</text><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M132 44L151 44\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M151 44L170 44\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M170 44L189 44\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M189 44L208 44\"/><circle class=\"dot\" cx=\"132\" cy=\"44\" r=\"4.2\"/><circle class=\"dot\" cx=\"151\" cy=\"44\" r=\"4.2\"/><circle cx=\"170\" cy=\"44\" r=\"5\" style=\"fill:#b4471b;stroke:#fdfcf9;stroke-width:1.4\"/><circle class=\"dot\" cx=\"189\" cy=\"44\" r=\"4.2\"/><circle class=\"dot\" cx=\"208\" cy=\"44\" r=\"4.2\"/><text x=\"170\" y=\"87\" class=\"b\" text-anchor=\"middle\">Chain</text><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M261 21L283 36\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M305 21L283 36\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M283 36L283 53\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M283 53L283 69\"/><circle class=\"dot\" cx=\"261\" cy=\"21\" r=\"4.2\"/><circle class=\"dot\" cx=\"305\" cy=\"21\" r=\"4.2\"/><circle cx=\"283\" cy=\"36\" r=\"5\" style=\"fill:#b4471b;stroke:#fdfcf9;stroke-width:1.4\"/><circle class=\"dot\" cx=\"283\" cy=\"53\" r=\"4.2\"/><circle class=\"dot\" cx=\"283\" cy=\"69\" r=\"4.2\"/><text x=\"283\" y=\"87\" class=\"b\" text-anchor=\"middle\">Y</text><path class=\"c2\" style=\"stroke-width:1.6\" d=\"M99.0 120.0L123.7 138.0\"/><path class=\"c2\" style=\"stroke-width:1.6\" d=\"M123.7 138.0L114.3 167.0\"/><path class=\"c2\" style=\"stroke-width:1.6\" d=\"M114.3 167.0L83.7 167.0\"/><path class=\"c2\" style=\"stroke-width:1.6\" d=\"M83.7 167.0L74.3 138.0\"/><path class=\"c2\" style=\"stroke-width:1.6\" d=\"M74.3 138.0L99.0 120.0\"/><circle class=\"dot\" cx=\"99.0\" cy=\"120.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"123.7\" cy=\"138.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"114.3\" cy=\"167.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"83.7\" cy=\"167.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"74.3\" cy=\"138.0\" r=\"4.2\"/><text x=\"99\" y=\"191\" class=\"b\" text-anchor=\"middle\">Circle</text><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M241.0 120.0L265.7 138.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M241.0 120.0L256.3 167.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M241.0 120.0L225.7 167.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M241.0 120.0L216.3 138.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M265.7 138.0L256.3 167.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M265.7 138.0L225.7 167.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M265.7 138.0L216.3 138.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M256.3 167.0L225.7 167.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M256.3 167.0L216.3 138.0\"/><path class=\"c1\" style=\"stroke-width:1.6\" d=\"M225.7 167.0L216.3 138.0\"/><circle class=\"dot\" cx=\"241.0\" cy=\"120.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"265.7\" cy=\"138.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"256.3\" cy=\"167.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"225.7\" cy=\"167.0\" r=\"4.2\"/><circle class=\"dot\" cx=\"216.3\" cy=\"138.0\" r=\"4.2\"/><text x=\"241\" y=\"191\" class=\"b\" text-anchor=\"middle\">All-channel</text></svg>",
+          "cap": "Orange dot marks the central node (Wheel, Chain, Y). Decentralised shapes (Circle, All-channel) have no hub and raise member morale.",
+          "table": {
+            "cols": [
+              "Network",
+              "Centralisation",
+              "Simple speed",
+              "Morale",
+              "Best for"
+            ],
+            "rows": [
+              [
+                "Wheel",
+                "Highest",
+                "Fastest",
+                "Low",
+                "Simple, urgent tasks"
+              ],
+              [
+                "Y",
+                "High",
+                "Fast",
+                "Low–mod.",
+                "Split reporting lines"
+              ],
+              [
+                "Chain",
+                "Moderate",
+                "Moderate",
+                "Moderate",
+                "Formal hierarchy"
+              ],
+              [
+                "Circle",
+                "Low",
+                "Slow",
+                "High",
+                "Small peer groups"
+              ],
+              [
+                "All-channel",
+                "Lowest",
+                "Slowest",
+                "Highest",
+                "Complex, creative work"
+              ]
+            ]
+          }
+        },
+        {
+          "title": "The Johari window (Luft and Ingham)",
+          "svg": "<svg viewBox=\"0 0 330 236\" role=\"img\" aria-label=\"Johari window two-by-two grid showing Open, Blind, Hidden and Unknown areas based on what is known to self and to others. Feedback shrinks Blind; self-disclosure shrinks Hidden.\"><rect class=\"bx b1\" x=\"84\" y=\"38\" width=\"118\" height=\"80\" rx=\"4\"/><rect class=\"bx b2\" x=\"206\" y=\"38\" width=\"118\" height=\"80\" rx=\"4\"/><rect class=\"bx b3\" x=\"84\" y=\"122\" width=\"118\" height=\"80\" rx=\"4\"/><rect class=\"bx\" x=\"206\" y=\"122\" width=\"118\" height=\"80\" rx=\"4\"/><text x=\"143\" y=\"25\" class=\"b\" text-anchor=\"middle\">Known to self</text><text x=\"265\" y=\"25\" class=\"b\" text-anchor=\"middle\">Unknown to self</text><text x=\"41\" y=\"75\" class=\"b\" text-anchor=\"middle\">Known</text><text x=\"41\" y=\"91\" class=\"s\" text-anchor=\"middle\">to others</text><text x=\"41\" y=\"159\" class=\"b\" text-anchor=\"middle\">Unknown</text><text x=\"41\" y=\"175\" class=\"s\" text-anchor=\"middle\">to others</text><text x=\"143\" y=\"73\" class=\"b\" text-anchor=\"middle\">Open (Arena)</text><text x=\"143\" y=\"92\" class=\"s\" text-anchor=\"middle\">Shared ground</text><text x=\"265\" y=\"68\" class=\"b\" text-anchor=\"middle\">Blind</text><text x=\"265\" y=\"86\" class=\"s\" text-anchor=\"middle\">← Feedback</text><text x=\"265\" y=\"102\" class=\"s\" text-anchor=\"middle\">shrinks this</text><text x=\"143\" y=\"152\" class=\"b\" text-anchor=\"middle\">Hidden (Facade)</text><text x=\"143\" y=\"170\" class=\"s\" text-anchor=\"middle\">↑ Self-disclosure</text><text x=\"143\" y=\"186\" class=\"s\" text-anchor=\"middle\">shrinks this</text><text x=\"265\" y=\"158\" class=\"b\" text-anchor=\"middle\">Unknown</text><text x=\"265\" y=\"177\" class=\"s\" text-anchor=\"middle\">Unexplored</text><text x=\"165\" y=\"224\" class=\"s\" text-anchor=\"middle\">Both feedback and disclosure enlarge the Open area.</text></svg>",
+          "cap": "Feedback cuts the BLIND area (what others see but you miss). Self-disclosure cuts the HIDDEN area (what only you know)."
         }
       ],
       "notes": [
@@ -2291,16 +2418,16 @@
           "x": 1
         },
         {
-          "q": "A colleague tells you that you interrupt people, which you had not noticed. In the Johari Window this feedback",
+          "q": "You tell your team you feel anxious before client pitches, and a peer points out you speak too fast during slides. In the Johari Window, these two actions shrink, in order",
           "options": [
-            "shrinks the hidden area and enlarges the open area",
-            "moves the unknown area into the hidden area",
-            "shrinks the blind area and enlarges the open area",
-            "enlarges the blind area",
-            "leaves the open area unchanged"
+            "Blind area and hidden area",
+            "Unknown area and blind area",
+            "Hidden area and blind area",
+            "Open area and hidden area",
+            "Hidden area and unknown area"
           ],
           "answer": 2,
-          "why": "What others know and you do not is the blind area. Feedback shrinks it. Self-disclosure shrinks the hidden area.",
+          "why": "Self-disclosure (sharing what only you know) shrinks the hidden area. Feedback (hearing what others notice about you) shrinks the blind area. Both expand the open area.",
           "x": 1
         },
         {
@@ -2518,16 +2645,16 @@
           "was": 2
         },
         {
-          "q": "A foreman hides a machine fault from the manager and reports that everything is fine to avoid blame. This barrier is",
+          "q": "A branch head omits two complaints from her monthly report, and the regional director skips a warning line in the same report because it clashes with her view of the branch. These barriers are, in order",
           "options": [
-            "physical noise",
-            "semantic distortion",
-            "selective perception",
-            "filtering",
-            "information overload"
+            "Physical noise and semantic distortion",
+            "Selective perception and filtering",
+            "Information overload and emotional noise",
+            "Filtering and selective perception",
+            "Organisational barrier and proxemics"
           ],
           "answer": 3,
-          "why": "The sender shapes the message to please the receiver. In selective perception it is the receiver who distorts.",
+          "why": "The sender withholding bad news is filtering. The receiver ignoring information that contradicts existing beliefs is selective perception.",
           "x": 1
         },
         {
@@ -2546,17 +2673,25 @@
         {
           "q": "A manager says 'my door is always open' while checking the phone and looking away. Staff stop coming. What is the main barrier?",
           "options": [
-            "A semantic barrier from technical words",
-            "Filtering by the staff",
-            "Information overload",
-            "Mixed messages: non-verbal cues contradict the words",
-            "A physical barrier of distance"
+            "Semantic barrier caused by technical jargon",
+            "Upward filtering of bad news by the staff",
+            "Information overload from too many channels",
+            "Contradictory non-verbal cues (mixed messages)",
+            "Physical barrier of distance in the office"
           ],
           "answer": 3,
           "why": "When words and body language disagree, people believe the body language.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "A manager writes 'Please expedite KYC remediation' to a new clerk, drops a complaint from his own upward report, and says 'Speak freely' while checking his watch.",
+        "steps": [
+          "'KYC remediation' = semantic barrier (jargon); dropping a complaint = filtering (by the sender).",
+          "Checking the watch contradicts the words = mixed non-verbal cue (chronemics/kinesics)."
+        ],
+        "ans": "Three distinct barriers: semantic, filtering, and contradictory non-verbal cues."
+      }
     },
     "MGT-12": {
       "title": "Organizational Structure, Culture & Change Management (Lewin, Kotter)",
@@ -2786,7 +2921,22 @@
           "why": "Unrelated businesses suit divisions with their own profit responsibility. Each division then needs its own support staff.",
           "x": 1
         }
-      ]
+      ],
+      "figs": [
+        {
+          "title": "Lewin's 3 steps mapped to Kotter's 8 steps",
+          "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Lewin three-step change model (unfreeze, change, refreeze) mapped to Kotter eight steps starting with creating urgency and ending with anchoring change in culture.\"><rect class=\"bx b2\" x=\"6\" y=\"8\" width=\"328\" height=\"86\" rx=\"5\"/><rect class=\"bx b1\" x=\"6\" y=\"104\" width=\"328\" height=\"74\" rx=\"5\"/><rect class=\"bx b3\" x=\"6\" y=\"188\" width=\"328\" height=\"40\" rx=\"5\"/><rect class=\"bx\" x=\"86\" y=\"16\" width=\"118\" height=\"31\" rx=\"3\"/><rect class=\"bx\" x=\"210\" y=\"16\" width=\"116\" height=\"31\" rx=\"3\"/><rect class=\"bx\" x=\"86\" y=\"55\" width=\"118\" height=\"31\" rx=\"3\"/><rect class=\"bx\" x=\"210\" y=\"55\" width=\"116\" height=\"31\" rx=\"3\"/><rect class=\"bx\" x=\"86\" y=\"111\" width=\"118\" height=\"27\" rx=\"3\"/><rect class=\"bx\" x=\"210\" y=\"111\" width=\"116\" height=\"27\" rx=\"3\"/><rect class=\"bx\" x=\"86\" y=\"144\" width=\"240\" height=\"27\" rx=\"3\"/><rect class=\"bx\" x=\"86\" y=\"195\" width=\"240\" height=\"26\" rx=\"3\"/><text x=\"46\" y=\"48\" class=\"b\" text-anchor=\"middle\">Unfreeze</text><text x=\"46\" y=\"64\" class=\"s\" text-anchor=\"middle\">Steps 1–4</text><text x=\"46\" y=\"139\" class=\"b\" text-anchor=\"middle\">Change</text><text x=\"46\" y=\"155\" class=\"s\" text-anchor=\"middle\">Steps 5–7</text><text x=\"46\" y=\"212\" class=\"b\" text-anchor=\"middle\">Refreeze</text><text x=\"145\" y=\"36\" class=\"s\" text-anchor=\"middle\">1. Create urgency</text><text x=\"268\" y=\"36\" class=\"s\" text-anchor=\"middle\">2. Guiding coalition</text><text x=\"145\" y=\"75\" class=\"s\" text-anchor=\"middle\">3. Form vision</text><text x=\"268\" y=\"75\" class=\"s\" text-anchor=\"middle\">4. Share vision</text><text x=\"145\" y=\"129\" class=\"s\" text-anchor=\"middle\">5. Remove barriers</text><text x=\"268\" y=\"129\" class=\"s\" text-anchor=\"middle\">6. Short-term wins</text><text x=\"206\" y=\"162\" class=\"s\" text-anchor=\"middle\">7. Consolidate &amp; sustain gains</text><text x=\"206\" y=\"212\" class=\"s\" text-anchor=\"middle\">8. Anchor change in culture</text><path class=\"fh\" d=\"M46 104L41 96L51 96Z\"/><path class=\"fh\" d=\"M46 188L41 180L51 180Z\"/></svg>",
+          "cap": "Kotter starts with urgency (step 1), NOT vision (step 3). Culture comes last (step 8) to lock the change in place."
+        }
+      ],
+      "example": {
+        "q": "A conglomerate selling cement, apparel and NBFC services removes formal dress codes to 'become innovative', yet senior bosses still reject ideas that break old rules.",
+        "steps": [
+          "Dress code is a Schein artefact (surface). Unquestioned rule-following is a basic assumption (deepest level).",
+          "Unrelated businesses need a divisional structure for profit accountability—accepting duplicated support staff."
+        ],
+        "ans": "Surface artefact changed without shifting basic assumptions; divisional structure fits the product mix."
+      }
     },
     "MGT-13": {
       "title": "Group Dynamics, Conflict Resolution (Thomas-Kilmann) & Emotional Intelligence (Goleman)",
@@ -2803,6 +2953,11 @@
           "title": "Tuckman's stages of a group",
           "svg": "<svg viewBox=\"0 0 320 262\" role=\"img\" aria-label=\"Tuckman&#x27;s five stages: forming, storming, norming, performing and adjourning.\"><rect class=\"bx\" x=\"4\" y=\"8\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"14\" y=\"25\" class=\"b\">1 Forming</text><text x=\"14\" y=\"41\" class=\"s\">polite, unsure, looks to leader</text><path class=\"ar\" d=\"M24 48L24 53\"/><path class=\"fh\" d=\"M24 58L20 50L28 50Z\"/><rect class=\"bx b2\" x=\"23\" y=\"58\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"33\" y=\"75\" class=\"b\">2 Storming</text><text x=\"33\" y=\"91\" class=\"s\">conflict over roles and power</text><path class=\"ar\" d=\"M43 98L43 103\"/><path class=\"fh\" d=\"M43 108L39 100L47 100Z\"/><rect class=\"bx\" x=\"42\" y=\"108\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"52\" y=\"125\" class=\"b\">3 Norming</text><text x=\"52\" y=\"141\" class=\"s\">rules and trust settle</text><path class=\"ar\" d=\"M62 148L62 153\"/><path class=\"fh\" d=\"M62 158L58 150L66 150Z\"/><rect class=\"bx b1\" x=\"61\" y=\"158\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"71\" y=\"175\" class=\"b\">4 Performing</text><text x=\"71\" y=\"191\" class=\"s\">focus on results</text><path class=\"ar\" d=\"M81 198L81 203\"/><path class=\"fh\" d=\"M81 208L77 200L85 200Z\"/><rect class=\"bx\" x=\"80\" y=\"208\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"90\" y=\"225\" class=\"b\">5 Adjourning</text><text x=\"90\" y=\"241\" class=\"s\">task over, group ends</text></svg>",
           "cap": "Conflict peaks in storming. Adjourning was added in 1977; the 1965 model had four stages. A group can slip back a stage when members change."
+        },
+        {
+          "title": "Thomas-Kilmann five conflict-handling modes",
+          "svg": "<svg viewBox=\"0 0 340 258\" role=\"img\" aria-label=\"Thomas-Kilmann conflict modes plotted by assertiveness (vertical) and cooperativeness (horizontal): Competing (high A, low C), Collaborating (high A, high C), Compromising (middle on both), Avoiding (low A, low C) and Accommodating (low A, high C).\"><rect class=\"bx b2\" x=\"40\" y=\"30\" width=\"122\" height=\"64\" rx=\"4\"/><rect class=\"bx b1\" x=\"204\" y=\"30\" width=\"122\" height=\"64\" rx=\"4\"/><rect class=\"bx\" x=\"40\" y=\"152\" width=\"122\" height=\"64\" rx=\"4\"/><rect class=\"bx b3\" x=\"204\" y=\"152\" width=\"122\" height=\"64\" rx=\"4\"/><rect class=\"bx\" x=\"108\" y=\"101\" width=\"150\" height=\"44\" rx=\"4\" style=\"stroke:#1f3a5f;stroke-width:1.4\"/><text x=\"101\" y=\"50\" class=\"b\" text-anchor=\"middle\">Competing</text><text x=\"101\" y=\"68\" class=\"s\" text-anchor=\"middle\">Win–lose</text><text x=\"101\" y=\"84\" class=\"s\" text-anchor=\"middle\">High A · Low C</text><text x=\"265\" y=\"50\" class=\"b\" text-anchor=\"middle\">Collaborating</text><text x=\"265\" y=\"68\" class=\"s\" text-anchor=\"middle\">Win–win</text><text x=\"265\" y=\"84\" class=\"s\" text-anchor=\"middle\">High A · High C</text><text x=\"183\" y=\"120\" class=\"b\" text-anchor=\"middle\">Compromising</text><text x=\"183\" y=\"137\" class=\"s\" text-anchor=\"middle\">Give &amp; take · Mid A &amp; C</text><text x=\"101\" y=\"172\" class=\"b\" text-anchor=\"middle\">Avoiding</text><text x=\"101\" y=\"190\" class=\"s\" text-anchor=\"middle\">Lose–lose / delay</text><text x=\"101\" y=\"206\" class=\"s\" text-anchor=\"middle\">Low A · Low C</text><text x=\"265\" y=\"172\" class=\"b\" text-anchor=\"middle\">Accommodating</text><text x=\"265\" y=\"190\" class=\"s\" text-anchor=\"middle\">Lose–win</text><text x=\"265\" y=\"206\" class=\"s\" text-anchor=\"middle\">Low A · High C</text><path class=\"ar\" d=\"M22 214L22 32\"/><path class=\"fh\" d=\"M22 25L26 33L18 33Z\"/><text x=\"14\" y=\"15\" class=\"s\">Assertiveness (own concern, A)</text><path class=\"ar\" d=\"M40 229L319 229\"/><path class=\"fh\" d=\"M326 229L318 233L318 225Z\"/><text x=\"183\" y=\"248\" class=\"s\" text-anchor=\"middle\">Cooperativeness (other’s concern, C)</text></svg>",
+          "cap": "Compromising sits in the middle on both axes (each side gives something up). Only collaborating is truly win–win."
         }
       ],
       "notes": [
@@ -2975,9 +3130,9 @@
           "options": [
             "competing",
             "avoiding",
-            "accommodating the louder side",
+            "accommodating",
             "collaborating",
-            "calling a formal vote"
+            "compromising"
           ],
           "answer": 1,
           "why": "The issue is small and people need to cool down."
@@ -2999,10 +3154,10 @@
           "q": "A close-knit board never records dissent, dismisses outside warnings and assumes silence means agreement. Which remedy addresses the problem directly?",
           "options": [
             "Taking faster decisions with fewer meetings",
-            "Raising group cohesiveness",
-            "Letting the chair state a view first",
-            "Replacing storming with norming",
-            "Appointing a devil's advocate and inviting outside experts"
+            "Raising group cohesiveness before the vote",
+            "Letting the chair state a firm view first",
+            "Replacing storming quickly with norming",
+            "Using a devil's advocate and outside experts"
           ],
           "answer": 4,
           "why": "This is groupthink. More cohesion, or a leader speaking first, would make it worse.",
@@ -3021,7 +3176,15 @@
           "why": "Agreed rules and growing trust mark norming. Performing is when that turns into full output.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "Sales and Risk clash over approving a large loan before month-end. Both sides care deeply about the bank's long-term goal, though Risk fears default.",
+        "steps": [
+          "Avoid: delay until next week. Accommodate: Sales yields completely. Compete: one forces approval.",
+          "Compromise: halve the loan limit (both give up something). Collaborate: redesign collateral + covenant so both targets are met."
+        ],
+        "ans": "Only collaborating creates a win–win; compromising splits the difference."
+      }
     },
     "MGT-14": {
       "title": "Corporate Governance, Business Ethics & Role of Manager in an Organization",
@@ -3037,9 +3200,9 @@
       "notes": [
         "Governance rests on accountability, transparency, fairness and responsibility. Agency theory (Jensen and Meckling) studies managers acting against owners' interests.",
         "Indian committees: CII code (1998), Kumar Mangalam Birla (1999, led to Clause 49), Naresh Chandra (2002), Narayana Murthy (2003), J. J. Irani (2005), Uday Kotak (2017).",
-        "LODR: independent directors are at least one-third of the board if the chair is non-executive and not linked to promoters. Otherwise at least half.",
-        "Audit committee: at least 3 directors, two-thirds independent, with an independent chair.",
-        "CSR under Sec 135: 2% of average net profit of the last three years. Applies at net worth ₹500 crore, turnover ₹1,000 crore or net profit ₹5 crore.",
+        "SEBI LODR Reg 17(1)(b): independent directors are at least one-third of the board if the chair is non-executive and not a promoter (or related to promoters/senior management); otherwise at least one-half.",
+        "Audit committee (SEBI LODR Reg 18): at least 3 directors, at least two-thirds independent, with an independent chair. (Compare Companies Act Sec 177: majority independent.)",
+        "CSR under Sec 135: 2% of average net profit of the three immediately preceding financial years. Applies if net worth ≥ ₹500 crore, turnover ≥ ₹1,000 crore, or net profit ≥ ₹5 crore in the immediately preceding financial year.",
         "Ethics: utilitarian (results), deontological or Kantian (duty), virtue (character), justice as fairness (Rawls)."
       ],
       "numbers": [
@@ -3060,8 +3223,8 @@
         ],
         [
           "Uday Kotak (2017)",
-          "Minimum 6 directors, woman independent director, virtual AGM",
-          "Built into LODR"
+          "Min. 6 directors (top 2,000), woman independent director (top 1,000), virtual AGM",
+          "Built into LODR (2018)"
         ],
         [
           "Sarbanes-Oxley (US, 2002)",
@@ -3092,6 +3255,11 @@
           "John Elkington",
           "Triple bottom line: people, planet, profit",
           "1994"
+        ],
+        [
+          "Donaldson and Davis",
+          "Stewardship theory (managers act as loyal stewards)",
+          "Opposite of agency theory"
         ]
       ],
       "traps": [
@@ -3130,7 +3298,7 @@
           "options": [
             "Two-thirds",
             "One-fourth",
-            "Half",
+            "One-half",
             "One-third",
             "Three-fourths"
           ],
@@ -3198,7 +3366,7 @@
           "why": "Bentham and Mill are its main thinkers."
         },
         {
-          "q": "Which governance code and country pairing is INCORRECT?",
+          "q": "Which governance committee or law pairing is INCORRECT?",
           "options": [
             "Irani Committee: company law",
             "Cadbury report: UK",
@@ -3249,7 +3417,15 @@
           "why": "Cadbury 1992, Birla 1999, Murthy 2003, Kotak 2017.",
           "x": 1
         }
-      ]
+      ],
+      "example": {
+        "q": "A company's net profits are ₹30 cr, ₹50 cr and ₹70 cr over the three preceding years. It spends ₹60 lakh on CSR this year.",
+        "steps": [
+          "Average net profit = (30 + 50 + 70) ÷ 3 = ₹50 cr. Required CSR (2%) = ₹1 cr (₹100 lakh).",
+          "Unspent shortfall = ₹100 lakh − ₹60 lakh = ₹40 lakh."
+        ],
+        "ans": "No ongoing project: transfer ₹40 lakh to a Schedule VII fund within 6 months. Ongoing project: transfer to Unspent CSR Account within 30 days."
+      }
     }
   }
 }
