@@ -2456,7 +2456,9 @@
         "BPR (Hammer and Champy) is fundamental rethinking and RADICAL redesign for dramatic gains. It starts from a clean sheet, is top-down and is risky.",
         "Activity-based costing (Cooper and Kaplan): resources → activities → products. Cost pools are traced by cost drivers at unit, batch, product and facility level.",
         "Cellular manufacturing groups different machines into a cell for one family of parts. It cuts transport, waiting and WIP. Inside it, one-piece flow moves one unit at a time to the next step instead of a batch, so faults show up at once.",
-        "Related tools: poka-yoke (mistake-proofing) and SMED (set-up under 10 minutes), both Shigeo Shingo; jidoka (stop when a fault occurs); heijunka (level the load); value stream mapping."
+        "Related tools: poka-yoke (mistake-proofing) and SMED (set-up under 10 minutes), both Shigeo Shingo; jidoka (stop when a fault occurs); heijunka (level the load); value stream mapping.",
+        "Kaizen costing cuts cost in small steps DURING production, against a target set below last period's actual cost. Target costing works BEFORE production, at the design stage. Standard costing tries to hold cost at a fixed standard.",
+        "Process innovation brings in a new way of doing a whole process, often with new technology. Kaizen improves the process you already have."
       ],
       "numbers": [
         [
@@ -2498,6 +2500,11 @@
           "Number of kanbans",
           "Demand × lead time × (1 + safety) ÷ container size",
           "Round up"
+        ],
+        [
+          "Kaizen cost target",
+          "Last period's actual cost × (1 − reduction rate)",
+          "Lowered every period"
         ]
       ],
       "traps": [
@@ -2528,6 +2535,10 @@
         [
           "TPM is the maintenance team's job",
           "Everyone takes part, with operators doing daily care."
+        ],
+        [
+          "Target costing and Kaizen costing are the same",
+          "Target costing is for design; Kaizen costing is for the production stage."
         ]
       ],
       "mcqs": [
@@ -2676,6 +2687,19 @@
           ],
           "answer": 1,
           "why": "Poka-yoke prevents the error. Jidoka stops the process once a problem is detected.",
+          "x": 1
+        },
+        {
+          "q": "Last year a part cost ₹200 against a standard of ₹210. The firm sets a Kaizen reduction rate of 5% for this year. What is this year's Kaizen target, and at which stage does it apply?",
+          "options": [
+            "₹199.50, during production",
+            "₹190, at the design stage",
+            "₹199.50, at the design stage",
+            "₹210, during production",
+            "₹190, during production"
+          ],
+          "answer": 4,
+          "why": "Kaizen starts from last period's ACTUAL cost: 200 × 0.95. Design-stage cost planning is target costing.",
           "x": 1
         }
       ],

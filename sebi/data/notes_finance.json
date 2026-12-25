@@ -3302,7 +3302,9 @@
         "Headline inflation covers everything. Core leaves out food and fuel.",
         "Fiscal deficit is total borrowing need. Primary deficit removes interest, so it shows the effect of current policy.",
         "Effective revenue deficit removes grants to states for creating capital assets from the revenue deficit.",
-        "These are Budget 2026–27 estimates. The new Budget on 1 February 2027 will replace them before your exam."
+        "These are Budget 2026–27 estimates. The new Budget on 1 February 2027 will replace them before your exam.",
+        "Consequences of inflation: it erodes the real value of cash and fixed incomes, hurts lenders and helps borrowers if unexpected, makes exports less competitive and blurs price signals.",
+        "Remedies. Monetary: raise repo or CRR, sell bonds in the open market. Fiscal: cut spending, raise taxes. Supply side: release buffer stocks, cut import duty, curb hoarding. Tight money suits demand-pull inflation; for a supply shock it adds to the fall in output."
       ],
       "numbers": [
         [
@@ -3371,6 +3373,10 @@
         [
           "Zero primary deficit means no borrowing",
           "The government is still borrowing, just enough to pay interest."
+        ],
+        [
+          "Raising rates cures every kind of inflation",
+          "It works on demand. Food or fuel shocks need supply measures."
         ]
       ],
       "mcqs": [
@@ -3495,6 +3501,19 @@
           ],
           "answer": 2,
           "why": "Imports are in the consumer basket but not in GDP. The deflator's weights change each year, while CPI's basket is fixed.",
+          "x": 1
+        },
+        {
+          "q": "Prices rise because a poor monsoon has cut vegetable supply, while demand is weak. Which response deals with the cause at the least cost to output?",
+          "options": [
+            "Raise the repo rate sharply",
+            "Raise CRR",
+            "Cut import duty and release stocks",
+            "Raise income tax",
+            "Sell government bonds in the open market"
+          ],
+          "answer": 2,
+          "why": "This is a supply shock. The other four squeeze demand, which is already weak.",
           "x": 1
         }
       ],
