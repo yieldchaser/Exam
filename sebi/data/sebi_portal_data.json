@@ -1683,7 +1683,7 @@
       "id": "FC-08",
       "pillar": "Companies Act 2013",
       "q": "Sec 139 Auditor Rotation & Sec 143(12) Fraud Reporting threshold?",
-      "a": "Individual: 1 term of 5 yrs; Firm: 2 terms of 5 yrs; 5-yr cooling off. Fraud >= ₹1 Cr: report to Board within 2d, await reply 45d, report to Central Govt within 15d (max 60d).",
+      "a": "Individual: 1 term of 5 yrs; Firm: 2 terms of 5 yrs; 5-yr cooling off. Fraud >= ₹1 Cr: report to Board within 2d, await reply 45d, report to Central Govt within 15d of the reply (45 + 15 = 60d after the Board report).",
       "topic": "ACT-07"
     },
     {
@@ -2334,51 +2334,51 @@
   "arena_prompts": [
     {
       "id": "ENG-01",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2025-26 PYQ",
       "prompt": "Quick commerce in India: Sustainable retail revolution or unsustainable unit-economics trap?",
       "kind": "essay"
     },
     {
       "id": "ENG-02",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2025-26 PYQ",
       "prompt": "Role of social media in modern democratic elections: Democratizing voice or amplifying polarization?",
       "kind": "essay"
     },
     {
       "id": "ENG-03",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2024 PYQ",
       "prompt": "ESG compliance norms: Regulatory burden or long-term value catalyst for Indian corporates?",
       "kind": "essay"
     },
     {
       "id": "ENG-04",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2024 PYQ",
       "prompt": "Artificial Intelligence and human workers: Augmentation frontier or structural displacement?",
       "kind": "essay"
     },
     {
       "id": "ENG-05",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2026-27 Forecast",
       "prompt": "Finfluencers and retail investor protection: Balancing digital literacy with regulatory guardrails.",
       "kind": "essay"
     },
     {
       "id": "ENG-06",
-      "type": "Essay (250-300w, 30m)",
+      "type": "Essay (250-270w, 30m)",
       "year": "2026-27 Forecast",
       "prompt": "T+0 settlement and algorithmic trading: Are Indian capital markets outpacing retail risk literacy?",
       "kind": "essay"
     },
     {
       "id": "ENG-07",
-      "type": "Précis (1/3rd ±10% + Title, 30m)",
+      "type": "Précis (30-36% + Title, 30m)",
       "year": "2025-26 PYQ",
-      "prompt": "Write a précis of the 491-word passage below on the US–China tariff truce and supply chain realignment in 148–180 words (one-third ±10%), with a crisp title.",
+      "prompt": "Write a précis of the 491-word passage below on the US–China tariff truce and supply chain realignment in 148–176 words (30–36%), with a crisp title.",
       "source_words": 491,
       "kind": "precis",
       "passage": "When Washington and Beijing agreed to a tariff truce in late 2025, markets treated the news as the end of a quarrel. Boardrooms did not. A truce postpones a tariff; it does not abolish the possibility of one. For a firm deciding where to build a factory that must run for twenty years, a pause that lasts a few months at a time is not certainty but a reminder of its absence. The subsequent extension of the arrangement has not altered that calculation, because each extension also sets a new date on which the bargain may lapse.\n\nThis explains why supply chains have continued to move even while tariffs have stood still. Companies speak of a \"China plus one\" strategy, under which existing Chinese plants are retained but fresh capacity is placed elsewhere. Vietnam, Mexico and India have been the most visible beneficiaries. Yet the shift is easily exaggerated. Much of what is assembled in these countries still relies on Chinese components, machinery and processed minerals. The final label changes; the dependence often does not. Economists therefore describe the process as a lengthening of supply chains rather than their relocation.\n\nCritical minerals show the limits of diversification most clearly. China dominates the refining of rare earths, which are essential to electric motors, wind turbines and defence equipment. Mines can be opened in other countries, but refining demands capital, technical skill and a tolerance for pollution that few governments possess. Control over such a narrow passage gives Beijing a lever as potent as any tariff, and it was this leverage, as much as commercial goodwill, that brought both sides to the table.\n\nThe costs of this uncertainty are not borne equally. Large multinationals can duplicate suppliers, hold extra stock and hire advisers to track changing rules. Smaller exporters cannot. For them, duplication raises unit costs, while inventories tie up scarce working capital. Consumers eventually pay as well, since a system built for resilience is seldom as cheap as one built purely for efficiency. Central banks must then decide whether the resulting price pressure is a passing disturbance or a lasting feature of a divided trading order.\n\nFor India, the moment offers opportunity without any guarantee. A large domestic market, a young workforce and production-linked incentives have drawn electronics assembly to its shores. But investors compare countries on more prosaic grounds: the reliability of power, the speed of ports, the predictability of taxes and the ease of importing the parts from which exports are made. High duties on components may protect a few domestic producers while discouraging the very assemblers who could create jobs at scale. Trade agreements with major markets, stable rules and patient investment in component making would do more than slogans to convert diverted orders into permanent industry. A truce between two giants gives others time. Whether that time is used to build capability, or merely to celebrate a rival's difficulty, will decide who gains when the next deadline arrives.",
@@ -2388,9 +2388,9 @@
     },
     {
       "id": "ENG-08",
-      "type": "Précis (1/3rd ±10% + Title, 30m)",
+      "type": "Précis (30-36% + Title, 30m)",
       "year": "2024 PYQ",
-      "prompt": "Write a précis of the 488-word passage below on the regulation and taxation of online gaming in India in 147–178 words (one-third ±10%), with a crisp title.",
+      "prompt": "Write a précis of the 488-word passage below on the regulation and taxation of online gaming in India in 147–175 words (30–36%), with a crisp title.",
       "source_words": 488,
       "kind": "precis",
       "passage": "Few industries in India have grown as quickly, or unsettled policymakers as deeply, as online gaming. Cheap data, inexpensive smartphones and instant digital payments turned a niche pastime into a mass habit within a decade. The sector promised jobs for designers and programmers, attracted foreign capital and gave advertisers a young audience. It also brought complaints of addiction, ruined savings and, in the most distressing cases, suicide. The regulatory question was never whether games should exist, but what the State should do when entertainment begins to resemble a wager.\n\nFor years the answer turned on a legal distinction between games of skill and games of chance. Courts had long held that contests dominated by skill were not gambling, and platforms offering rummy or fantasy sports relied on that protection. The distinction was elegant in a courtroom but clumsy in practice. A player who loses a month's salary on a game of skill is no less poor than one who loses it on dice. States legislated in different directions, so that an application lawful in one could be banned in its neighbour, and operators, players and police were left equally confused.\n\nTaxation added a second layer of dispute. The industry argued that tax should fall on the platform's fee, which was its true revenue. The government chose instead to tax the full value of deposits at the highest rate, first at 28 per cent and later at 40 per cent. Supporters saw a legitimate charge on a harmful activity, akin to that on tobacco. Critics warned that taxing deposits rather than earnings would destroy compliant firms while leaving offshore websites, which pay nothing, untouched.\n\nIn 2025 Parliament cut through the debate. The Promotion and Regulation of Online Gaming Act prohibits online games played for money, whether they rest on skill or chance, along with their advertising and the processing of related payments. At the same time it recognises e-sports and online social games as activities to be encouraged. The law thus replaces a test based on the nature of the game with one based on the presence of a stake. It has been challenged in court by those who consider a complete ban disproportionate.\n\nThe law's success will depend less on its text than on its enforcement. Prohibition is simple to announce and difficult to police when servers sit abroad and payments can be disguised. If determined players merely migrate to unregulated sites, the State will have surrendered both revenue and oversight without reducing harm. Blocking illegal platforms, alerting banks to suspicious transfers and offering treatment for addiction are therefore as important as the ban itself. Equally, genuine game developers need clear and speedy classification, so that investment in harmless entertainment is not frightened away by association. A sound policy would protect the vulnerable without punishing the creative, and would measure its achievement not by the number of applications removed but by the number of households spared from ruin.",
@@ -2981,14 +2981,14 @@
         "label": "Précis",
         "mins": 18,
         "marks": 30,
-        "rule": "Strictly one-third of the passage, ±10% words, with a crisp title."
+        "rule": "30–36% of the passage, with a crisp title."
       },
       {
         "kind": "essay",
         "label": "Essay",
         "mins": 19,
         "marks": 30,
-        "rule": "250–300 words."
+        "rule": "250–270 words, never above 300."
       },
       {
         "kind": "proof",

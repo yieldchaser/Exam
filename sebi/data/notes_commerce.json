@@ -19,7 +19,209 @@
         ]
       }
     },
-    "basis": "Written from standard textbook treatment and general knowledge of AS, Ind AS and Schedule III, not copied from the official texts. The Ind AS 118 change was confirmed from published summaries. Every calculated answer was recomputed. FY 2026–27 rules are used throughout."
+    "basis": "Written from standard textbook treatment and general knowledge of AS, Ind AS and Schedule III, not copied from the official texts. The Ind AS 118 change was confirmed from published summaries. Every calculated answer was recomputed. FY 2026–27 rules are used throughout.",
+    "sheet": {
+      "as_map": [
+        [
+          "Presentation",
+          "Ind AS 1 (118 from FY 2027–28)",
+          "AS 1",
+          "Ind AS bars extraordinary items; AS 5 allows them"
+        ],
+        [
+          "Inventories",
+          "Ind AS 2",
+          "AS 2",
+          "Ind AS splits out interest on deferred payment"
+        ],
+        [
+          "Cash flows",
+          "Ind AS 7",
+          "AS 3",
+          "Ind AS can count a repayable-on-demand overdraft in cash equivalents"
+        ],
+        [
+          "Policies, estimates, errors",
+          "Ind AS 8",
+          "AS 5",
+          "Error: Ind AS restates comparatives; AS uses current-year profit"
+        ],
+        [
+          "Events after the period",
+          "Ind AS 10",
+          "AS 4",
+          "Declared dividend is not a liability in either"
+        ],
+        [
+          "Income taxes",
+          "Ind AS 12",
+          "AS 22",
+          "Temporary differences against timing differences"
+        ],
+        [
+          "Property, plant, equipment",
+          "Ind AS 16",
+          "AS 10",
+          "Revaluation surplus never passes through profit in either"
+        ],
+        [
+          "Leases",
+          "Ind AS 116",
+          "AS 19",
+          "Lessee: one model against finance/operating split"
+        ],
+        [
+          "Revenue",
+          "Ind AS 115",
+          "AS 9, AS 7",
+          "Control against risks and rewards"
+        ],
+        [
+          "Employee benefits",
+          "Ind AS 19",
+          "AS 15",
+          "Actuarial gains: OCI against profit and loss"
+        ],
+        [
+          "Government grants",
+          "Ind AS 20",
+          "AS 12",
+          "Ind AS takes promoter-type grants to income over time; AS may credit capital reserve"
+        ],
+        [
+          "Foreign exchange",
+          "Ind AS 21",
+          "AS 11",
+          "Ind AS uses functional currency"
+        ],
+        [
+          "Borrowing costs",
+          "Ind AS 23",
+          "AS 16",
+          "Both capitalise on qualifying assets"
+        ],
+        [
+          "Related parties",
+          "Ind AS 24",
+          "AS 18",
+          "Ind AS covers close family and more links"
+        ],
+        [
+          "Consolidation",
+          "Ind AS 110",
+          "AS 21",
+          "Control by power over returns against ownership or board control"
+        ],
+        [
+          "Associates, joint ventures",
+          "Ind AS 28, 111",
+          "AS 23, AS 27",
+          "Joint venture: equity method against proportionate consolidation"
+        ],
+        [
+          "EPS",
+          "Ind AS 33",
+          "AS 20",
+          "Both need basic and diluted"
+        ],
+        [
+          "Interim reports",
+          "Ind AS 34",
+          "AS 25",
+          "Minimum content only; not a duty to publish"
+        ],
+        [
+          "Impairment",
+          "Ind AS 36",
+          "AS 28",
+          "Goodwill: Ind AS never reverses"
+        ],
+        [
+          "Provisions",
+          "Ind AS 37",
+          "AS 29",
+          "Ind AS discounts and accepts constructive obligations"
+        ],
+        [
+          "Intangibles",
+          "Ind AS 38",
+          "AS 26",
+          "Indefinite life allowed against a presumed 10-year limit"
+        ],
+        [
+          "Investment property",
+          "Ind AS 40",
+          "AS 13",
+          "Cost model only; Ind AS discloses fair value"
+        ],
+        [
+          "Share-based payment",
+          "Ind AS 102",
+          "ICAI Guidance Note",
+          "Ind AS needs grant-date fair value"
+        ],
+        [
+          "Business combinations",
+          "Ind AS 103",
+          "AS 14",
+          "Goodwill: tested yearly against amortised"
+        ],
+        [
+          "Held for sale",
+          "Ind AS 105",
+          "AS 24",
+          "Ind AS stops depreciation"
+        ],
+        [
+          "Segments",
+          "Ind AS 108",
+          "AS 17",
+          "Management approach against risks and returns"
+        ],
+        [
+          "Financial instruments",
+          "Ind AS 109, 32, 107",
+          "AS 13 (investments)",
+          "Expected credit loss against incurred loss"
+        ],
+        [
+          "Fair value",
+          "Ind AS 113",
+          "None",
+          "Levels 1, 2, 3 by input"
+        ]
+      ],
+      "ind118": [
+        [
+          "Starts",
+          "Years beginning on or after 1 April 2027 (FY 2027–28); replaces Ind AS 1"
+        ],
+        [
+          "Income and expenses",
+          "Sorted into operating, investing, financing, income taxes and discontinued operations"
+        ],
+        [
+          "Two new required subtotals",
+          "Operating profit; profit before financing and income taxes"
+        ],
+        [
+          "Management-defined performance measures",
+          "Explained and reconciled in one audited note"
+        ],
+        [
+          "Net profit",
+          "Unchanged. Only presentation moves"
+        ],
+        [
+          "Cash flow link",
+          "The indirect method starts from operating profit"
+        ],
+        [
+          "Until then",
+          "Ind AS 1 governs FY 2026–27 accounts"
+        ]
+      ]
+    }
   },
   "topics": {
     "ACC-01": {
@@ -105,7 +307,7 @@
           "why": "Materiality guides the choice of policies; the three assumptions are going concern, consistency and accrual."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about accounting policies, estimates and errors is INCORRECT?",
           "options": [
             "A material prior-period error is corrected by restating comparatives",
             "A change in an accounting estimate is applied retrospectively",
@@ -182,7 +384,7 @@
           "why": "Prudence, or conservatism, anticipates losses but not unrealised profits."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which Ind AS number and topic pairing is INCORRECT?",
           "options": [
             "Ind AS 10: Inventories",
             "Ind AS 37: Provisions and contingencies",
@@ -192,7 +394,15 @@
           "answer": 0,
           "why": "Ind AS 10 covers events after the reporting period; inventories are Ind AS 2."
         }
-      ]
+      ],
+      "example": {
+        "q": "In FY 2026–27 a company finds that last year's depreciation was overstated by ₹2 lakh, a material error.",
+        "steps": [
+          "Ind AS 8: correct last year's comparatives and opening retained earnings.",
+          "AS 5: show ₹2 lakh separately in the current year's profit and loss."
+        ],
+        "ans": "Current-year profit is untouched under Ind AS, but higher by ₹2 lakh (before tax) under AS."
+      }
     },
     "ACC-02": {
       "title": "Accounting for Share Capital (Issue, Forfeiture, Reissue, Calls-in-Arrears)",
@@ -326,8 +536,8 @@
           "options": [
             "transferred to general reserve",
             "kept in Forfeited Shares and shown with share capital",
-            "credited to profit and loss",
-            "transferred to capital reserve"
+            "credited to profit and loss for the year",
+            "moved to capital reserve with the rest"
           ],
           "answer": 1,
           "why": "No gain is final until the shares are reissued."
@@ -346,15 +556,24 @@
         {
           "q": "Shares are oversubscribed and allotted pro rata. Excess application money is normally",
           "options": [
-            "treated as income of the company",
+            "treated as income of the company in the year of issue",
             "credited to capital reserve",
-            "adjusted towards allotment, with any surplus refunded or held for calls",
+            "adjusted towards allotment, any surplus being refunded",
             "credited to securities premium"
           ],
           "answer": 2,
           "why": "It belongs to applicants and is adjusted against later dues if the terms allow."
         }
-      ]
+      ],
+      "example": {
+        "q": "100 shares of ₹10, all called, are forfeited for non-payment of a ₹3 final call. 60 are reissued at ₹8, fully paid.",
+        "steps": [
+          "Forfeiture: Dr Share Capital 1,000; Cr Calls in Arrears 300; Cr Forfeited Shares 700.",
+          "Reissue: Dr Bank 480; Dr Forfeited Shares 120; Cr Share Capital 600.",
+          "Forfeited amount on the 60 reissued: 60 × 7 = 420."
+        ],
+        "ans": "Capital Reserve = 420 − 120 = ₹300. The ₹280 on the other 40 stays in Forfeited Shares."
+      }
     },
     "ACC-03": {
       "title": "Bonus Shares, Rights Issue, ESOP & Buyback of Shares",
@@ -531,7 +750,16 @@
           "answer": 3,
           "why": "Bonus shares bring in no money, so they are treated as always outstanding."
         }
-      ]
+      ],
+      "example": {
+        "q": "A 1-for-4 rights issue at ₹75. The share trades at ₹100 before the issue.",
+        "steps": [
+          "Ex-rights price = (4 × 100 + 1 × 75) ÷ 5.",
+          "= 475 ÷ 5 = ₹95.",
+          "Value of a right per old share = 100 − 95."
+        ],
+        "ans": "Ex-rights price ₹95; value of right ₹5."
+      }
     },
     "ACC-04": {
       "title": "Issue & Redemption of Debentures (DRR, DRI, Sinking Fund)",
@@ -606,7 +834,7 @@
           "why": "Discount ₹5,000 plus redemption premium ₹10,000."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about debentures is INCORRECT?",
           "options": [
             "Debentures can be issued at a discount",
             "Debenture interest is an appropriation of profit",
@@ -693,7 +921,16 @@
           "answer": 1,
           "why": "It is a capital profit on redemption, so textbooks transfer it to capital reserve."
         }
-      ]
+      ],
+      "example": {
+        "q": "1,000 debentures of ₹100, 9%, issued at 5% discount and repayable at 10% premium.",
+        "steps": [
+          "Dr Bank 95,000; Dr Loss on Issue 15,000 (discount 5,000 + premium 10,000).",
+          "Cr Debentures 1,00,000; Cr Premium on Redemption 10,000.",
+          "Interest is on face value: 9% of 1,00,000."
+        ],
+        "ans": "Loss on issue ₹15,000; yearly interest ₹9,000, not 9% of 95,000."
+      }
     },
     "ACC-05": {
       "title": "Accounting for Depreciation (SLM, WDV, Change in Method)",
@@ -778,7 +1015,7 @@
           "why": "Carrying amount ₹6 lakh ÷ 3 years. Past years are untouched."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about depreciation under Ind AS 16 is INCORRECT?",
           "options": [
             "Land with unlimited life is not depreciated",
             "Depreciation stops when the asset is held for sale",
@@ -865,7 +1102,15 @@
           "answer": 1,
           "why": "The charge itself is non-cash. Only its tax effect moves cash, and through tax rules at that."
         }
-      ]
+      ],
+      "example": {
+        "q": "A machine costs ₹1,00,000. After two years of 10% WDV, the company moves to SLM with 8 years left and ₹1,000 residual value.",
+        "steps": [
+          "Carrying amount: 1,00,000 × 0.9 × 0.9 = ₹81,000.",
+          "A change in method is a change in estimate, so go forward only."
+        ],
+        "ans": "(81,000 − 1,000) ÷ 8 = ₹10,000 a year, with no restatement."
+      }
     },
     "ACC-06": {
       "title": "Inventory Valuation (FIFO, LIFO, Weighted Avg, NRV — Ind AS 2)",
@@ -962,7 +1207,7 @@
           "why": "Freight inward brings the goods to their present location."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about inventory cost under Ind AS 2 is INCORRECT?",
           "options": [
             "FIFO is permitted",
             "Weighted average is permitted",
@@ -1027,7 +1272,16 @@
           "answer": 2,
           "why": "Ind AS 2 requires reversal when NRV recovers, up to the original write-down."
         }
-      ]
+      ],
+      "example": {
+        "q": "Opening 100 units at ₹10, bought 100 at ₹12, sold 150.",
+        "steps": [
+          "FIFO: cost of sales = 100 × 10 + 50 × 12 = 1,600; closing 50 × 12 = 600.",
+          "Weighted average ₹11: cost of sales 1,650; closing 550.",
+          "If the closing units sell for ₹13 with ₹2.50 of selling cost, NRV is 10.50 each."
+        ],
+        "ans": "FIFO stock is written down from ₹600 to ₹525 (50 × 10.50)."
+      }
     },
     "ACC-07": {
       "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
@@ -1079,6 +1333,21 @@
           "True and fair view; format",
           "Schedule III",
           "Sec 129"
+        ],
+        [
+          "Ratios to be disclosed (Division I and II)",
+          "11, including current, debt-equity, DSCR, ROE, turnover, net profit and ROCE",
+          "Schedule III, 2021"
+        ],
+        [
+          "Trade receivables and payables",
+          "Ageing schedule: under 6 months, 6–12 months, 1–2, 2–3 and over 3 years (receivables)",
+          "Schedule III, 2021"
+        ],
+        [
+          "Presentation from FY 2027–28",
+          "Ind AS 118 replaces Ind AS 1; Schedule III still prescribes the format",
+          "Ind AS 118"
         ]
       ],
       "traps": [
@@ -1199,7 +1468,16 @@
           "answer": 2,
           "why": "Finance costs cover interest and other borrowing costs."
         }
-      ]
+      ],
+      "example": {
+        "q": "A ₹50 lakh term loan is repaid at ₹10 lakh a year. Reserves are ₹20 lakh and the profit and loss balance is a ₹8 lakh debit.",
+        "steps": [
+          "Next year's instalment, ₹10 lakh: short-term borrowings.",
+          "The other ₹40 lakh: long-term borrowings.",
+          "The debit balance is deducted within reserves and surplus."
+        ],
+        "ans": "Long-term ₹40 lakh, short-term ₹10 lakh, reserves and surplus ₹12 lakh."
+      }
     },
     "ACC-08": {
       "title": "Cash Flow Statement (AS 3 / Ind AS 7 — Operating, Investing, Financing)",
@@ -1387,7 +1665,16 @@
           "answer": 3,
           "why": "Once control exists, a change in stake is an equity transaction, so it is financing."
         }
-      ]
+      ],
+      "example": {
+        "q": "Profit before tax 100, depreciation 20, interest expense 10, gain on sale of machine 5, receivables up 15, payables up 8, tax paid 25 (₹ lakh, non-financial company).",
+        "steps": [
+          "Add back: 100 + 20 + 10 − 5 = 125.",
+          "Working capital: 125 − 15 + 8 = 118.",
+          "Less tax paid: 118 − 25."
+        ],
+        "ans": "Operating cash flow ₹93 lakh. The interest paid sits in financing and the machine's sale proceeds in investing."
+      }
     },
     "ACC-09": {
       "title": "Fund Flow Statement & Working Capital Changes",
@@ -1396,7 +1683,9 @@
         "Both accounts current, or both non-current, means no flow of funds.",
         "Funds from operations = net profit + non-cash and non-operating charges − non-operating income.",
         "Sources: funds from operations, share or debenture issue for cash, sale of fixed assets. Uses: buying assets, redeeming debt, paying dividend, loss from operations.",
-        "The statement is an analysis tool. No standard or law requires it, and it cannot replace the cash flow statement."
+        "The statement is an analysis tool. No standard or law requires it, and it cannot replace the cash flow statement.",
+        "Tax and dividend can be treated two ways: as appropriations (added back to profit, shown as uses) or as current liabilities (shown in working capital). Follow the question.",
+        "Fund flow explains the change between two balance sheets. It is based on accrual profit, so a firm can show a rise in funds and still be short of cash."
       ],
       "numbers": [
         [
@@ -1423,6 +1712,21 @@
           "Status",
           "Voluntary; replaced in practice by the cash flow statement",
           "AS 3 / Ind AS 7"
+        ],
+        [
+          "Decrease in a current asset",
+          "Working capital falls",
+          "Schedule of changes"
+        ],
+        [
+          "Sale of a fixed asset",
+          "Source: full sale proceeds, not the profit",
+          "Funds statement"
+        ],
+        [
+          "Bonus issue or shares issued for machinery",
+          "No flow of funds; both sides are non-current",
+          "Funds statement"
         ]
       ],
       "traps": [
@@ -1467,7 +1771,7 @@
           "why": "200 + 40 + 10 − 30 = ₹220 thousand."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the fund flow statement is INCORRECT?",
           "options": [
             "Funds usually means working capital",
             "The fund flow statement is mandatory for listed companies",
@@ -1532,7 +1836,16 @@
           "answer": 1,
           "why": "A non-current liability falls and a current asset falls."
         }
-      ]
+      ],
+      "example": {
+        "q": "Net profit 60, depreciation 15, loss on sale of plant 3, gain on investments 8. Shares issued 40, plant sold for 12, new plant 75, dividend 20 (₹ lakh).",
+        "steps": [
+          "Funds from operations = 60 + 15 + 3 − 8 = 70.",
+          "Sources = 70 + 40 + 12 = 122.",
+          "Uses = 75 + 20 = 95."
+        ],
+        "ans": "Working capital rises by ₹27 lakh."
+      }
     },
     "ACC-10": {
       "title": "Ratio Analysis — Liquidity & Solvency Ratios",
@@ -1579,6 +1892,21 @@
           "Capital gearing",
           "Equity funds ÷ fixed-return funds (a low ratio means highly geared)",
           "Solvency"
+        ],
+        [
+          "Ratio disclosure with reasons for a change above 25%",
+          "Current, debt-equity, DSCR and eight others",
+          "Schedule III"
+        ],
+        [
+          "Debt-equity cap after a buyback",
+          "2:1",
+          "Sec 68(2)(d)"
+        ],
+        [
+          "Liquidity and maturity information",
+          "Expected timing of cash outflows on liabilities",
+          "Ind AS 107"
         ]
       ],
       "traps": [
@@ -1638,7 +1966,7 @@
           "why": "Below 1, an equal fall in both sides lowers the ratio."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about debt and coverage ratios is INCORRECT?",
           "options": [
             "Converting debentures into shares reduces debt-equity",
             "A buyback from cash raises debt-equity",
@@ -1693,7 +2021,7 @@
           "why": "Prepaid expenses cannot be turned into cash to pay creditors."
         },
         {
-          "q": "Which is INCORRECT?",
+          "q": "Which statement about solvency ratios is INCORRECT?",
           "options": [
             "DSCR covers principal as well as interest",
             "A current ratio can look high because stock is not moving",
@@ -1703,7 +2031,15 @@
           "answer": 3,
           "why": "A high proprietary ratio means owners fund more of the assets."
         }
-      ]
+      ],
+      "example": {
+        "q": "Current assets ₹200 lakh, including stock 60 and prepaid 10. Current liabilities ₹100 lakh. The firm pays creditors ₹50 lakh in cash.",
+        "steps": [
+          "Before: current 200 ÷ 100 = 2; quick 130 ÷ 100 = 1.3.",
+          "After: current 150 ÷ 50 = 3; quick 80 ÷ 50 = 1.6."
+        ],
+        "ans": "Both ratios rise because both were above 1. Working capital stays ₹100 lakh."
+      }
     },
     "ACC-11": {
       "title": "Ratio Analysis — Profitability, Turnover & Valuation Ratios",
@@ -1803,7 +2139,7 @@
           "why": "Cost 100, sales 125, profit 25: 25 ÷ 125."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about profitability and turnover ratios is INCORRECT?",
           "options": [
             "P/E uses market price",
             "Receivables turnover is calculated on cash sales",
@@ -1871,15 +2207,24 @@
         {
           "q": "More borrowing raises ROE only if",
           "options": [
-            "the P/E ratio is rising",
-            "the asset turnover is above 1",
+            "the price-earnings ratio is rising every year",
+            "the asset turnover ratio is above 1",
             "the current ratio exceeds 2",
             "return on capital employed exceeds the cost of debt"
           ],
           "answer": 3,
           "why": "Otherwise interest takes away more than the borrowed money earns."
         }
-      ]
+      ],
+      "example": {
+        "q": "Net margin 8%, asset turnover 1.5, equity multiplier 2. Stock 45 days, debtors 30 days, creditors 35 days.",
+        "steps": [
+          "ROE = 8% × 1.5 × 2 = 24%.",
+          "Return on assets = 8% × 1.5 = 12%, so half the ROE comes from borrowing.",
+          "Cash cycle = 45 + 30 − 35."
+        ],
+        "ans": "ROE 24%; cash conversion cycle 40 days."
+      }
     },
     "ACC-12": {
       "title": "Accounting for Revenue Recognition (Ind AS 115 5-Step Model)",
@@ -1962,8 +2307,8 @@
           "q": "Which is NOT one of the five steps in Ind AS 115?",
           "options": [
             "Identify performance obligations",
-            "Allocate the transaction price",
-            "Confirm that risks and rewards have been transferred",
+            "Allocate the price to the obligations",
+            "Confirm transfer of risks and rewards",
             "Identify the contract"
           ],
           "answer": 2,
@@ -1981,7 +2326,7 @@
           "why": "It is an agent, so it reports only the commission."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the transaction price in Ind AS 115 is INCORRECT?",
           "options": [
             "Non-cash consideration is measured at fair value",
             "Variable consideration is always recognised in full at the best estimate",
@@ -2046,7 +2391,16 @@
           "answer": 0,
           "why": "Assurance-type warranties are not separate obligations."
         }
-      ]
+      ],
+      "example": {
+        "q": "A phone with a 1-year service plan sells for ₹12,000. Sold alone, the phone is ₹12,000 and the plan ₹3,000.",
+        "steps": [
+          "Stand-alone total = ₹15,000.",
+          "Phone: 12,000 × 12 ÷ 15 = ₹9,600, booked on delivery.",
+          "Plan: 12,000 × 3 ÷ 15 = ₹2,400, spread over 12 months."
+        ],
+        "ans": "₹9,600 on day one, then ₹200 a month."
+      }
     },
     "ACC-13": {
       "title": "IFRS Convergence, Ind AS Road Map & Conceptual Framework",
@@ -2120,7 +2474,7 @@
       ],
       "mcqs": [
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the Ind AS road map is INCORRECT?",
           "options": [
             "SME-exchange companies are outside mandatory Ind AS",
             "A company may return to AS once its net worth falls below ₹250 crore",
@@ -2207,7 +2561,16 @@
           "answer": 1,
           "why": "Carve-outs and carve-ins mean Ind AS and IFRS statements can differ."
         }
-      ]
+      ],
+      "example": {
+        "q": "An unlisted company had a net worth of ₹260 crore on 31 March 2014, and it fell to ₹200 crore in 2020.",
+        "steps": [
+          "₹260 crore is in the ₹250 crore to below ₹500 crore band: Phase II.",
+          "Ind AS applied from 1 April 2017.",
+          "The later fall does not matter."
+        ],
+        "ans": "It stays on Ind AS. Ind AS 118 will apply from FY 2027–28, with FY 2026–27 comparatives restated."
+      }
     },
     "ACC-14": {
       "title": "Accounting for Leases, Taxes & Provisions (Ind AS 116, 12, 37)",
@@ -2379,7 +2742,15 @@
           "answer": 1,
           "why": "The rate is the one implicit in the lease, or the lessee's incremental borrowing rate."
         }
-      ]
+      ],
+      "example": {
+        "q": "A 3-year lease at ₹1,00,000 a year, paid at year end; rate 10%.",
+        "steps": [
+          "Liability = 90,909 + 82,645 + 75,131 = ₹2,48,685.",
+          "Depreciation = 2,48,685 ÷ 3 = ₹82,895. First-year interest = 10% = ₹24,869."
+        ],
+        "ans": "First-year charge ₹1,07,764, against ₹1,00,000 of rent. EBITDA rises by the full ₹1,00,000."
+      }
     }
   }
 }

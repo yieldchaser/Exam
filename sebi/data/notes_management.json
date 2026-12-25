@@ -122,7 +122,7 @@
           "why": "Information is passed outside the organisation."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about Fayol's principles is INCORRECT?",
           "options": [
             "Gang plank allows direct sideways contact",
             "Esprit de corps is about team spirit",
@@ -186,7 +186,10 @@
         "MBO (Drucker, 1954): superior and subordinate set goals together, then review results.",
         "Delegation passes authority to a subordinate. Responsibility is shared but ACCOUNTABILITY cannot be delegated. Decentralisation spreads authority through the whole organisation.",
         "Wide span means a flat structure; narrow span means a tall one.",
-        "Control types: feedforward (before), concurrent (during), feedback (after)."
+        "Control types: feedforward (before), concurrent (during), feedback (after).",
+        "Koontz lists the functions as planning, organising, staffing, directing and controlling. Coordination is the essence of managing, not a separate function.",
+        "Organising: group activities, assign duties, give authority, set reporting lines. Staffing fills the posts; directing covers supervision, motivation, leadership and communication.",
+        "Decision types: programmed (routine, by rule) and non-programmed (new, by judgement)."
       ],
       "numbers": [
         [
@@ -261,7 +264,7 @@
           "why": "3 × (2² + 3 − 1)."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about delegation and span of control is INCORRECT?",
           "options": [
             "Accountability can be fully delegated",
             "A wide span gives a flatter structure",
@@ -337,7 +340,16 @@
           "answer": 0,
           "why": "It reduces uncertainty but cannot remove it."
         }
-      ]
+      ],
+      "example": {
+        "q": "A manager has 4 subordinates and is given a fifth.",
+        "steps": [
+          "Graicunas: n(2ⁿ⁻¹ + n − 1).",
+          "For 4: 4 × (8 + 3) = 44.",
+          "For 5: 5 × (16 + 4) = 100."
+        ],
+        "ans": "One more subordinate more than doubles the relationships, which is his case for a narrow span."
+      }
     },
     "MGT-03": {
       "title": "Evolution of Management Thought (Taylor, Weber, Hawthorne/Mayo, Systems)",
@@ -347,7 +359,9 @@
         "Taylor's principles: science not rule of thumb, harmony not discord, cooperation not individualism, and maximum output with development of each worker.",
         "Weber's ideal bureaucracy: hierarchy, written rules, specialisation, impersonality, selection on merit.",
         "Hawthorne (Western Electric, 1924–32): social factors and group norms affect output more than lighting or pay alone.",
-        "Systems view: inputs, process, outputs, feedback. Contingency view: no one best way."
+        "Systems view: inputs, process, outputs, feedback. Contingency view: no one best way.",
+        "Taylor's tools: time study, standard tools, differential piece rate and mental revolution, a change of outlook in both workers and managers.",
+        "The Hawthorne studies ran in stages: illumination, relay assembly room, mass interviews and bank wiring room, where the group limited its own output."
       ],
       "numbers": [
         [
@@ -394,6 +408,11 @@
           "Lawrence and Lorsch",
           "Differentiation and integration",
           "Environment"
+        ],
+        [
+          "Chester Barnard",
+          "Cooperative system; acceptance theory; informal organisation",
+          "Functions of the Executive, 1938"
         ]
       ],
       "traps": [
@@ -420,14 +439,14 @@
           "options": [
             "resisting group norms",
             "preferring written rules",
-            "working differently because they are observed",
-            "working harder for higher pay"
+            "changing their work when observed",
+            "working harder because pay has gone up"
           ],
           "answer": 2,
           "why": "Attention itself changed behaviour."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which management thinker and idea pairing is INCORRECT?",
           "options": [
             "Organic structure: Burns and Stalker",
             "Functional foremanship: Taylor",
@@ -449,7 +468,7 @@
           "why": "Bank wiring showed groups limiting output."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the schools of management is INCORRECT?",
           "options": [
             "Contingency theory offers one best way for all firms",
             "Taylor stressed time study",
@@ -513,7 +532,9 @@
         "Alderfer's ERG: existence, relatedness, growth. Several needs can act together, and frustration at a higher level sends a person back to a lower one.",
         "Herzberg: hygiene factors (pay, policy, supervision, conditions) prevent dissatisfaction. Motivators (achievement, recognition, the work itself, growth) create satisfaction.",
         "McClelland: achievement, affiliation and power, learned through experience.",
-        "McGregor: Theory X assumes people avoid work; Theory Y assumes they can direct themselves."
+        "McGregor: Theory X assumes people avoid work; Theory Y assumes they can direct themselves.",
+        "Herzberg's opposite of satisfaction is NO satisfaction, not dissatisfaction. Better pay can stop complaints without motivating.",
+        "Argyris's immaturity-maturity theory says strict controls keep adults behaving like children. Ouchi's Theory Z adds long-term employment, group decisions and concern for the whole person."
       ],
       "numbers": [
         [
@@ -550,6 +571,11 @@
           "Chris Argyris",
           "Immaturity to maturity",
           "Rigid firms block growth"
+        ],
+        [
+          "Matching the theories",
+          "Maslow's lower needs ≈ hygiene ≈ existence and relatedness; higher needs ≈ motivators ≈ growth",
+          "Comparison"
         ]
       ],
       "traps": [
@@ -583,7 +609,7 @@
           "why": "Hygiene factors only prevent dissatisfaction."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about content theories of motivation is INCORRECT?",
           "options": [
             "In Herzberg's theory, recognition is a hygiene factor",
             "Maslow put self-actualisation at the top",
@@ -640,16 +666,16 @@
         {
           "q": "Which need does McClelland link most with effective senior managers?",
           "options": [
-            "Need for affiliation",
-            "Need for esteem",
-            "Need for power used for the organisation",
+            "Need for affiliation with the team",
+            "Need for esteem from other managers",
+            "Need for institutional power",
             "Need for safety"
           ],
           "answer": 2,
           "why": "He called it institutional or socialised power."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which motivation idea and theorist pairing is INCORRECT?",
           "options": [
             "ERG: Alderfer",
             "Immaturity-maturity: Ouchi",
@@ -669,7 +695,9 @@
         "Adams: people compare their outcome-input ratio with that of others. Both under- and over-reward create tension.",
         "Locke: specific and difficult goals, once accepted and with feedback, raise performance.",
         "Porter-Lawler: performance leads to satisfaction through rewards seen as fair. Ability and role clarity also matter.",
-        "Skinner: behaviour follows its consequences. Variable-ratio rewards give the strongest, most lasting response."
+        "Skinner: behaviour follows its consequences. Variable-ratio rewards give the strongest, most lasting response.",
+        "Reinforcement schedules: fixed interval (monthly pay), variable interval (surprise checks), fixed ratio (piece rate), variable ratio (lottery-type reward).",
+        "Cognitive evaluation: paying for work a person already enjoys can lower intrinsic motivation."
       ],
       "numbers": [
         [
@@ -750,7 +778,7 @@
           "why": "The link from performance to reward is broken."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about process theories of motivation is INCORRECT?",
           "options": [
             "Punishment aims to reduce a behaviour",
             "Extinction withdraws the reward",
@@ -805,7 +833,7 @@
           "why": "Reward depends on a changing number of responses."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which motivation concept and theorist pairing is INCORRECT?",
           "options": [
             "Self-efficacy: Vroom",
             "Reinforcement: Skinner",
@@ -815,7 +843,16 @@
           "answer": 0,
           "why": "Self-efficacy is Bandura's."
         }
-      ]
+      ],
+      "example": {
+        "q": "Task A: expectancy 0.8, instrumentality 0.5, valence 1.0. Task B: 0.6, 0.9 and 0.8.",
+        "steps": [
+          "A = 0.8 × 0.5 × 1.0 = 0.40.",
+          "B = 0.6 × 0.9 × 0.8 = 0.43.",
+          "If rewards for B stopped following performance, instrumentality would be 0 and so would motivation."
+        ],
+        "ans": "The person chooses B, though A has the higher expectancy and valence."
+      }
     },
     "MGT-06": {
       "title": "Morale, Incentives & Job Design (Hackman-Oldham Job Characteristics Model)",
@@ -895,7 +932,7 @@
           "why": "(15 ÷ 3) × 4 × 5."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the job characteristics model is INCORRECT?",
           "options": [
             "Task significance leads to a feeling of responsibility",
             "Skill variety adds to meaningfulness",
@@ -963,15 +1000,23 @@
         {
           "q": "Socio-technical systems theory says that work design must fit",
           "options": [
-            "only wage plans",
+            "only wage and incentive plans",
             "both social and technical needs",
             "only legal rules",
-            "only machine speed"
+            "only the speed of machines"
           ],
           "answer": 1,
           "why": "It came from the Tavistock coal mine studies."
         }
-      ]
+      ],
+      "example": {
+        "q": "Skill variety 6, task identity 5, task significance 4, autonomy 6, feedback 4.",
+        "steps": [
+          "Average of the first three = 15 ÷ 3 = 5.",
+          "Motivating potential = 5 × 6 × 4."
+        ],
+        "ans": "120. If autonomy or feedback were zero the score would be zero, however varied the job."
+      }
     },
     "MGT-07": {
       "title": "Leadership — Trait, Behavioral (Ohio, Michigan, Blake-Mouton Grid) & Styles",
@@ -1056,7 +1101,7 @@
           "why": "Production is written first."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which managerial grid pairing is INCORRECT?",
           "options": [
             "5,5: Middle of the road",
             "9,9: Team",
@@ -1078,7 +1123,7 @@
           "why": "Initiating structure is about tasks and roles."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about trait and behavioural theories is INCORRECT?",
           "options": [
             "Lewin's studies compared three styles",
             "Behavioural theories say leadership cannot be learned",
@@ -1103,8 +1148,8 @@
           "q": "Likert's linking pin idea says that a supervisor",
           "options": [
             "belongs to two groups and connects them",
-            "reports to two bosses",
-            "controls all budgets",
+            "reports to two bosses in a matrix",
+            "controls the budgets of all groups",
             "is elected by workers"
           ],
           "answer": 0,
@@ -1222,7 +1267,7 @@
           "why": "High task and high relationship behaviour."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about contingency theories of leadership is INCORRECT?",
           "options": [
             "Fiedler used three situational factors",
             "House believed one leader can use several styles",
@@ -1299,7 +1344,7 @@
           "why": "Readiness belongs to Hersey and Blanchard."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which leadership model and author pairing is INCORRECT?",
           "options": [
             "3-D theory: Reddin",
             "Leader-member exchange: Graen",
@@ -1394,7 +1439,7 @@
           "why": "Results would measure business outcomes."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about training, development and appraisal is INCORRECT?",
           "options": [
             "HRD includes career planning",
             "Training mainly prepares people for distant future roles",
@@ -1460,7 +1505,7 @@
           "why": "It takes place away from the work itself."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which HRD concept and author pairing is INCORRECT?",
           "options": [
             "Learning cycle: Kirkpatrick",
             "HRD framework in India: T. V. Rao",
@@ -1571,7 +1616,7 @@
           "why": "Selected people pass it to selected others."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about communication networks is INCORRECT?",
           "options": [
             "All-channel suits complex problems",
             "The circle has no central person",
@@ -1626,7 +1671,7 @@
           "why": "The receiver does the decoding."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which message and direction pairing is INCORRECT?",
           "options": [
             "Suggestion scheme: upward",
             "Policy circular: downward",
@@ -1636,7 +1681,16 @@
           "answer": 3,
           "why": "A report to a superior goes upward."
         }
-      ]
+      ],
+      "example": {
+        "q": "A team grows from 5 to 6 members, all talking to each other.",
+        "steps": [
+          "Two-way channels = n(n − 1) ÷ 2.",
+          "For 5: 10. For 6: 15.",
+          "A wheel of 6 needs only 5 channels."
+        ],
+        "ans": "One more member adds 5 channels in an all-channel network, which is why it is slower for simple tasks."
+      }
     },
     "MGT-11": {
       "title": "Barriers to Communication & Active Listening / Non-Verbal Cues",
@@ -1732,7 +1786,7 @@
           "why": "The problem lies in the meaning of words."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about non-verbal communication is INCORRECT?",
           "options": [
             "Paralanguage covers tone and pitch",
             "Chronemics is the use of time",
@@ -1791,8 +1845,8 @@
           "options": [
             "Summarising what was said",
             "Asking clarifying questions",
-            "Preparing your reply while the other person talks",
-            "Maintaining eye contact"
+            "Preparing your reply as they talk",
+            "Keeping comfortable eye contact"
           ],
           "answer": 2,
           "why": "It takes attention away from the speaker."
@@ -1807,7 +1861,9 @@
         "Lewin's change: unfreeze, change (move), refreeze. In force field analysis, reducing restraining forces works better than adding pressure.",
         "Kotter's 8 steps: urgency, coalition, vision, communicate, empower, short-term wins, consolidate, anchor in culture.",
         "Handy's four cultures: power (Zeus), role (Apollo), task (Athena), person (Dionysus).",
-        "Chandler: structure follows strategy."
+        "Chandler: structure follows strategy.",
+        "Mechanistic structures suit stable settings; organic ones suit change. Tall structures give close control; flat ones give speed.",
+        "Culture is held in place by founders' values, selection, socialisation, stories and rituals. Greiner says firms grow through a crisis at each stage."
       ],
       "numbers": [
         [
@@ -1854,6 +1910,11 @@
           "Kotter and Schlesinger",
           "6 ways to deal with resistance",
           "From education to coercion"
+        ],
+        [
+          "Bases of departmentation",
+          "Function, product, region, customer, process, time",
+          "Choose by strategy"
         ]
       ],
       "traps": [
@@ -1898,7 +1959,7 @@
           "why": "They are visible but hard to interpret."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about structure and change is INCORRECT?",
           "options": [
             "A functional structure groups similar skills",
             "In a matrix each employee has only one boss",
@@ -1953,7 +2014,7 @@
           "why": "He studied large American firms."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which culture or change model and symbol pairing is INCORRECT?",
           "options": [
             "Person culture: Dionysus",
             "Power culture: Zeus",
@@ -1973,7 +2034,8 @@
         "Thomas-Kilmann plots assertiveness against cooperativeness and gives five modes. No mode is best in every case.",
         "Collaborating is win-win. Compromising means each side gives something up.",
         "Functional conflict helps performance; dysfunctional conflict harms it. Moderate TASK conflict can help, while relationship conflict usually hurts.",
-        "Goleman's five parts (1995): self-awareness, self-regulation, motivation, empathy, social skills. The term emotional intelligence came from Salovey and Mayer in 1990."
+        "Goleman's five parts (1995): self-awareness, self-regulation, motivation, empathy, social skills. The term emotional intelligence came from Salovey and Mayer in 1990.",
+        "Negotiation: distributive bargaining splits a fixed pie, integrative bargaining enlarges it. BATNA is the best option if talks fail (Fisher and Ury)."
       ],
       "numbers": [
         [
@@ -2020,6 +2082,11 @@
           "Salovey and Mayer",
           "Emotional intelligence, ability model",
           "Goleman made it popular"
+        ],
+        [
+          "Johari window",
+          "Open, blind, hidden, unknown areas",
+          "Luft and Ingham"
         ]
       ],
       "traps": [
@@ -2053,11 +2120,11 @@
           "why": "Low assertiveness with high cooperation."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the Thomas-Kilmann modes is INCORRECT?",
           "options": [
             "Competing is high on assertiveness",
-            "Collaborating seeks a win-win result",
-            "Compromising is high on both assertiveness and cooperativeness",
+            "Collaborating seeks a win-win result for both",
+            "Compromising is high on both axes",
             "Avoiding is low on both"
           ],
           "answer": 2,
@@ -2235,7 +2302,7 @@
           "why": "One-third applies only with an unconnected non-executive chair."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about CSR and corporate governance is INCORRECT?",
           "options": [
             "Net worth of ₹500 crore can trigger CSR",
             "A net profit of ₹5 crore can trigger CSR",
@@ -2290,7 +2357,7 @@
           "why": "Bentham and Mill are its main thinkers."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which governance code and country pairing is INCORRECT?",
           "options": [
             "Irani Committee: company law",
             "Cadbury report: UK",

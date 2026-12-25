@@ -254,7 +254,7 @@
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
   .mk-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--border); font-size: 13px; }
-  @media (max-width: 380px) { .dr-head { gap: 8px; padding-left: 12px; padding-right: 12px; } .dr-head .btn { padding-left: 10px; padding-right: 10px; } }
+  @media (max-width: 380px) { .dr-head { gap: 8px; padding-left: 12px; padding-right: 12px; } .dr-head h2 { font-size: 13.5px; } .dr-head .btn { padding-left: 8px; padding-right: 8px; } }
   #p2Mock { scroll-margin-top: 70px; }
   .mcq { border: 1px solid var(--border); border-radius: 9px; padding: 12px; margin-bottom: 10px; }
   .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; }
@@ -279,6 +279,63 @@
   .model { border: 1px solid var(--border); border-radius: 8px; margin-top: 10px; background: #fff; }
   .model summary { padding: 12px 14px; min-height: 44px; font-size: 13px; font-weight: 700; cursor: pointer; }
   .model-in { padding: 0 14px 12px; font-size: 14px; } .model-in p { margin-bottom: 9px; }
+  .ex { border: 1px solid var(--primary); border-radius: 9px; background: #f5f8fc; padding: 12px 14px; font-size: 14px; }
+  .ex ol { padding-left: 20px; margin: 8px 0; } .ex li { margin-bottom: 5px; }
+  .mcq { counter-reset: o; }
+  .mcq-o::before { counter-increment: o; content: counter(o) ". "; color: var(--muted); font-weight: 700; }
+  .mcq.cur { box-shadow: 0 0 0 2px var(--primary); }
+  .mq-save { min-height: 44px; padding: 8px 4px; border: 0; background: none; color: var(--primary); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+  .mq-save[aria-pressed="true"] { color: var(--accent); }
+  .drawer[open] { display: flex; flex-direction: column; }
+  .drawer .dr-body { flex: 1 0 auto; width: 100%; }
+  .dr-bar {
+    position: sticky; bottom: 0; z-index: 2; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--border);
+  }
+  .dr-bar .btn { min-height: 48px; }
+  .drawer.wide { width: min(1180px, 100vw); }
+  .drawer.focus { width: 100vw; border: 0; }
+  .drawer.focus .dr-head { padding-top: calc(6px + env(safe-area-inset-top)); padding-bottom: 6px; align-items: center; }
+  .drawer.focus .kicker, .drawer.focus .dr-body > .sub { display: none; }
+  .drawer.focus:not(.wide) .dr-body { max-width: 860px; margin: 0 auto; }
+  .drawer.focus .mcq-q, .drawer.focus .mcq-o, .drawer.focus .dr-body ul { font-size: 15.5px; }
+  .cbt { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+  .cbt-q .mcq { border: 0; padding: 0; } .cbt-q .mcq-q { font-size: 16px; }
+  .cbt-pal { border: 1px solid var(--border); border-radius: 9px; padding: 12px; background: var(--surface); position: sticky; top: 74px; }
+  .pal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 6px; max-height: 46vh; overflow-y: auto; margin: 10px 0; padding: 3px; }
+  .pal-b { min-height: 44px; border: 1px solid #b9b3a6; border-radius: 6px; background: #fff; color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; position: relative; }
+  .pal-b.na { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+  .pal-b.an { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .pal-b.mk, .pal-b.am { background: #6d28d9; border-color: #6d28d9; color: #fff; border-radius: 50%; }
+  .pal-b.am::after { content: ""; position: absolute; right: 1px; bottom: 1px; width: 13px; height: 13px; border-radius: 50%; background: #22c55e; border: 2px solid #fff; }
+  .pal-b.on { outline: 3px solid var(--ink); outline-offset: 1px; }
+  .pal-key { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 12px; }
+  .pal-key span { display: flex; align-items: center; gap: 6px; } .pal-key i { flex: 0 0 auto; width: 26px; min-height: 26px; font-style: normal; display: grid; place-items: center; }
+  @media (max-width: 760px) {
+    .cbt { display: block; } .cbt-pal { display: none; position: static; }
+    .drawer.pal .cbt-pal { display: block; } .drawer.pal .cbt-q { display: none; }
+    .pal-grid { max-height: none; }
+    .dr-bar.four { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+  }
+  .sim { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; } .sim .passage { margin-top: 0; }
+  .sim .arena-ta { min-height: 52vh; }
+  @media (max-width: 760px) { .sim { display: block; } .sim .arena-ta { margin-top: 10px; min-height: 44vh; } }
+  .kill { border: 2px solid var(--accent); }
+  .sheet-sec h3 { font-family: Georgia, serif; font-size: 16px; margin: 18px 0 6px; }
+  .sh { width: 100%; font-size: 12px; line-height: 1.35; border: 1px solid var(--border); margin-bottom: 8px; table-layout: fixed; }
+  .sh td { padding: 4px 8px; overflow-wrap: break-word; } .sh td:first-child { width: 42%; } .sh td small { color: var(--muted); font-size: 11px; }
+  .sh th { padding: 0; } .sh th button { width: 100%; min-height: 44px; padding: 6px 8px; border: 0; background: none; color: #fff; font: inherit; text-align: left; cursor: pointer; white-space: normal; }
+  .sh tr.pen td:first-child { color: var(--accent); }
+  .sheet-cols { columns: 2; column-gap: 14px; } .sheet-cols > * { break-inside: avoid-column; }
+  @media (max-width: 760px) { .sheet-cols { columns: 1; } }
+  @media print {
+    @page { margin: 9mm; }
+    .suite-bar, .hero-card, .tab-bar, .no-print, .toast, .drawer { display: none !important; }
+    .wrap { max-width: none; padding: 0; } .card { border: 0; padding: 0; }
+    .sh { font-size: 7.5pt; } .sh td { padding: 1.5pt 4pt; } .sh th button { min-height: 0; padding: 2pt 4pt; } .sh td small { font-size: 6.5pt; }
+    .sheet-cols { columns: 2; } .sh tr { break-inside: avoid; } .sheet-cols > * { break-inside: auto; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
   .toast {
     position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
     background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px;
@@ -323,6 +380,8 @@
     <button class="tab-btn" data-tab="fsrs">3. 100-Card Recall Deck</button>
     <button class="tab-btn" data-tab="arena">4. Typing Arena &amp; Phase 1</button>
     <button class="tab-btn" data-tab="strategy">5. Sprint Roadmap &amp; Docs</button>
+    <button class="tab-btn" data-tab="pyq">6. PYQ Vault</button>
+    <button class="tab-btn" data-tab="sheet">7. Last-48h Cheat Sheet</button>
   </div>
 
   <!-- TAB 1: AUDIT & SIMULATOR -->
@@ -478,15 +537,28 @@
 
   <!-- TAB 4: DESCRIPTIVE ENGLISH ARENA -->
   <section class="tab-panel" id="tab-arena">
+    <div class="card kill" id="mistakeVault">
+      <div class="card-title">Mistake Vault (<span id="mvN">0</span> to kill)</div>
+      <div class="card-sub">Every wrong answer from the study drawers, Phase 1 drills, PYQ Vault and Paper 2 mocks lands here, plus anything you save. A question leaves after you get it right twice here, in separate rounds. A miss resets the count.</div>
+      <div id="mvBody"></div>
+    </div>
+    <div class="card" id="p1Sim">
+      <div class="card-title">Full 60-Min Paper 1 Sim</div>
+      <div class="card-sub">Reading comprehension, pr&eacute;cis and essay under one countdown. Move between them freely, as in the exam. Spellcheck and autocorrect stay off, and model answers open only after you submit.</div>
+      <div id="simBody"></div>
+    </div>
     <div class="card">
       <div class="card-title">Phase 2 Descriptive English Typing Arena (60 Min &middot; 28.33% Merit)</div>
-      <div class="card-sub">Spellcheck is disabled to replicate the real IBPS exam interface. Essay: 250–300 words. Pr&eacute;cis: strictly one-third of the passage, ±10%, with a crisp title. If the paper prints a tighter limit, follow the paper.</div>
+      <div class="card-sub">Practice one task, or the staged 60-minute protocol. Essay: aim for 250–270 words, never above 300. Pr&eacute;cis: 30–36% of the passage, with a crisp title. If the paper prints a tighter limit, follow the paper.</div>
       <div class="seg-row" id="arModes"></div>
       <div class="stage-grid" id="arStages"></div>
       <div class="filter-row">
         <select class="sel-in" id="arPromptSel" style="flex:1;min-width:0;width:100%;"></select>
         <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
           <input type="checkbox" id="arBugMode" checked /> IBPS UI Bug Mode
+        </label>
+        <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
+          <input type="checkbox" id="arExamType" checked /> Exam typing (spellcheck off)
         </label>
       </div>
       <div class="card soft" style="padding:12px 14px;margin-bottom:10px;">
@@ -512,13 +584,13 @@
       <div id="arBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;">
         <strong>IBPS UI Bug Warning:</strong> Detected <code>Space + Enter</code> (or trailing space before newline). In the live IBPS console this can swallow words or jump cursor focus — avoid trailing spaces before pressing Enter!
       </div>
-      <textarea class="arena-ta" id="arTextarea" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (spellcheck disabled, draft auto-saved locally)..."></textarea>
+      <textarea class="arena-ta" id="arTextarea" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (draft auto-saved locally)..."></textarea>
       <div id="arModel"></div>
     </div>
 
     <div class="card" id="p2Mock">
-      <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 40 min &middot; &minus;0.25 neg)</div>
-      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. Answers save as you go, so you can resume if the page closes, but the clock keeps running.</div>
+      <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 90 min &middot; &minus;0.25 neg)</div>
+      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. The screen works like the real test, with a question palette and mark for review. As in the real test, an answer counts only after Save &amp; Next or Mark for Review &amp; Next. You can resume if the page closes, but the clock keeps running.</div>
       <div id="p2MockBody"></div>
     </div>
 
@@ -616,6 +688,31 @@
       <div class="tbl-wrap"><table class="stack" id="tblCal"></table></div>
     </div>
   </section>
+
+  <!-- TAB 6: PYQ VAULT -->
+  <section class="tab-panel" id="tab-pyq">
+    <div class="card">
+      <div class="card-title">PYQ Vault</div>
+      <div class="card-sub" id="pyqBasis">Loading&hellip;</div>
+      <div class="filter-row" id="pyqFilters"></div>
+      <div class="sub" id="pyqCount" style="margin-bottom:10px;" aria-live="polite"></div>
+      <div id="pyqList"></div>
+    </div>
+  </section>
+
+  <!-- TAB 7: LAST-48H CHEAT SHEET -->
+  <section class="tab-panel" id="tab-sheet">
+    <div class="card">
+      <div class="card-title">Last-48h Master Cheat Sheet</div>
+      <div class="card-sub no-print">Built live from the six study files, so it always matches the notes. Tap a dark heading to open that topic.</div>
+      <div class="filter-row no-print">
+        <input class="in" id="shSearch" type="search" placeholder="Find a section, rate or formula..." aria-label="Search the cheat sheet" />
+        <button class="btn" id="shPrint">Print or save as PDF</button>
+      </div>
+      <div class="seg-row no-print" id="shJump"></div>
+      <div id="shBody">Loading&hellip;</div>
+    </div>
+  </section>
 </div>
 <dialog class="drawer" id="drawer" aria-labelledby="drTitle"></dialog>
 <div class="toast" id="toast"></div>
@@ -639,6 +736,7 @@
     return Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
       phase1: pick('phase1'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
+      mistakes: pick('mistakes'), pyq: pick('pyq'), sim: pick('sim'), focus: raw.focus === true,
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
@@ -672,6 +770,8 @@
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tab));
     if (updateHash !== false) history.replaceState(null, '', '#' + tab);
+    if (tab === 'pyq') openPyq();
+    if (tab === 'sheet') openSheet();
   }
   document.querySelectorAll('.tab-btn').forEach(b => {
     b.addEventListener('click', () => switchTab(b.dataset.tab));
@@ -895,7 +995,7 @@
   const drawer = document.getElementById('drawer');
   const NOTE_FILES = { ACT: 'notes_companies_act', ACC: 'notes_commerce', CST: 'notes_costing', FIN: 'notes_finance', ECO: 'notes_economics', MGT: 'notes_management' };
   const NOTES = {};
-  let drTid = null, drPicks = [];
+  let drTid = null, drPicks = [], drCur = -1;
   const pillarKey = tid => tid.split('-')[0];
   const hasNotes = tid => pillarKey(tid) in NOTE_FILES;
   const mcqBest = tid => { const b = state.mcq[tid]; return isObj(b) && Number(b.total) ? ` · Best ${Number(b.best) || 0}/${Number(b.total)}` : ''; };
@@ -904,14 +1004,218 @@
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .catch(err => { delete NOTES[key]; throw err; });
   }
-  function openStudy(tid) {
-    drill = mock = null;
-    drTid = tid; drPicks = [];
-    const t = PORTAL.micro_topics_84.find(x => x.id === tid);
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${esc(tid)}</div><h2 id="drTitle">${esc(t.title)}</h2></div><button class="btn" data-close autofocus>Close</button></div>${mockBack ? '<div style="padding:12px 16px 0;"><button class="btn" data-mback>&larr; Back to mock result</button></div>' : ''}<div class="dr-body" id="drBody">Loading notes…</div>`;
+  // Every drawer screen starts here. 'wide' is the exam layout.
+  function frame(kick, title, right, cls) {
+    clearInterval(frame.timer);
+    cbt = null;
+    drawer.className = 'drawer' + (cls ? ' ' + cls : '') + (state.focus ? ' focus' : '');
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${kick}</div><h2 id="drTitle">${title}</h2></div>${right || ''}<button class="btn" data-focus aria-pressed="${state.focus}">Focus</button><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading…</div>`;
     if (!drawer.open) drawer.showModal();
     document.body.style.overflow = 'hidden';
     drawer.scrollTop = 0;
+  }
+  function setBar(html, cls) {
+    drawer.querySelectorAll('.dr-bar').forEach(x => x.remove());
+    if (html) drawer.insertAdjacentHTML('beforeend', `<div class="dr-bar${cls ? ' ' + cls : ''}">${html}</div>`);
+  }
+  function setFocus(on) {
+    commit(s => { s.focus = on; });
+    drawer.classList.toggle('focus', on);
+    const b = drawer.querySelector('[data-focus]');
+    if (b) b.setAttribute('aria-pressed', on);
+  }
+  function resetModes() { drill = mock = redo = sim = null; drTid = null; }
+
+  // --- MISTAKES: one store for drawers, drills, PYQs and mocks ---
+  // Keys: FIN-01:3 (topic question), P1-2:7 (drill question), PYQ-012.
+  const keyKind = k => /^P1-\d/.test(k) ? 'drill' : /^PYQ/.test(k) ? 'pyq' : 'topic';
+  function logWrong(s, key, src) {
+    const o = isObj(s.mistakes[key]) ? s.mistakes[key] : {};
+    s.mistakes[key] = { n: (Number(o.n) || 0) + 1, ok: 0, src, at: Date.now() };
+  }
+  const saveBtn = key => { const on = key in state.mistakes; return `<button class="mq-save" data-save="${esc(key)}" aria-pressed="${on}">${on ? '★ In Mistake Vault' : '☆ Save to Mistake Vault'}</button>`; };
+  function refreshSaves() {
+    document.querySelectorAll('[data-save]').forEach(b => {
+      const on = b.dataset.save in state.mistakes;
+      b.setAttribute('aria-pressed', on);
+      b.textContent = on ? '★ In Mistake Vault' : '☆ Save to Mistake Vault';
+    });
+    renderMistakes();
+  }
+  function toggleSave(key) {
+    commit(s => { if (key in s.mistakes) delete s.mistakes[key]; else s.mistakes[key] = { n: 0, ok: 0, src: 'Saved by you', at: Date.now() }; });
+    refreshSaves();
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-save]'); if (b) toggleSave(b.dataset.save); });
+  function renderMistakes() {
+    const ks = Object.keys(state.mistakes), once = ks.filter(k => state.mistakes[k] && state.mistakes[k].ok === 1).length;
+    const n = t => ks.filter(k => keyKind(k) === t).length;
+    document.getElementById('mvN').textContent = ks.length;
+    document.getElementById('mvBody').innerHTML = ks.length
+      ? `<button class="btn accent" data-redo style="min-height:48px;font-size:14px;">Re-drill my ${ks.length} mistake${ks.length > 1 ? 's' : ''}</button><p class="sub" style="margin-top:8px;">${n('topic')} Paper 2, ${n('drill')} Phase 1, ${n('pyq')} PYQ. ${once} need one more right answer.</p>`
+      : '<p style="font-size:13.5px;">Empty. Nothing to kill yet.</p>';
+  }
+  document.getElementById('mvBody').addEventListener('click', e => { if (e.target.closest('[data-redo]')) openRedo(); });
+  async function findQ(key) {
+    if (keyKind(key) === 'pyq') {
+      const q = (await loadPyq()).items.find(x => x.id === key);
+      return q && { q, tag: `${q.label} · ${q.pillar}`, topic: q.topic === 'P1' ? '' : q.topic };
+    }
+    const [id, i] = key.split(':');
+    if (keyKind(key) === 'drill') {
+      const st = (await loadDrills()).sets.find(x => x.id === id);
+      return st && drillQs(st)[i] && { q: drillQs(st)[i], ctx: drillCtx(st, Number(i)), tag: `Phase 1 drill, set ${DRILL_SETS.indexOf(id) + 1}` };
+    }
+    if (!hasNotes(id)) return null;
+    const t = (await loadNotes(pillarKey(id))).topics[id];
+    return t && t.mcqs[i] && { q: t.mcqs[i], tag: id, topic: id };
+  }
+  function openRedo() {
+    resetModes();
+    const me = redo = { list: [], i: 0, right: 0, wrong: 0, picked: true };
+    frame('Mistake Vault', 'Re-drill');
+    const keys = shuffle(Object.keys(state.mistakes));
+    Promise.all(keys.map(findQ)).then(found => {
+      if (redo !== me) return;
+      const gone = keys.filter((_, i) => !found[i]);
+      if (gone.length) commit(s => gone.forEach(k => { delete s.mistakes[k]; }));
+      me.list = keys.map((key, i) => Object.assign({ key }, found[i])).filter(x => x.q);
+      showRedo();
+    }).catch(err => { if (redo === me) document.getElementById('drBody').innerHTML = `<p>Could not load your mistakes (${esc(err.message)}). Check your connection.</p><button class="btn" data-rretry style="margin-top:10px;">Try again</button>`; });
+  }
+  function showRedo() {
+    const { list, i } = redo, x = list[i], body = document.getElementById('drBody');
+    drawer.scrollTop = 0;
+    if (!x) {
+      setBar('');
+      const n = Object.keys(state.mistakes).length;
+      body.innerHTML = `<h3 id="rdDone">Round over</h3><p style="font-size:14px;margin-bottom:12px;">${redo.right} right, ${redo.wrong} wrong. ${n ? n + ' left to kill.' : 'The vault is empty.'}</p>${n ? '<button class="btn accent" data-rretry style="min-height:48px;">Go again</button>' : ''}`;
+      return;
+    }
+    const m = state.mistakes[x.key] || {};
+    redo.picked = false;
+    body.innerHTML = `<p style="font-size:13px;margin-bottom:10px;"><strong>${i + 1} of ${list.length}</strong> · ${esc(x.tag)} · ${esc(m.src || '')} · Right ${Number(m.ok) || 0} of 2</p>${x.ctx || ''}
+      <div class="mcq cur"><div class="mcq-q">${esc(x.q.q)}</div>${x.q.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div></div>
+      ${x.topic ? `<button class="btn" data-rnotes="${x.topic}" style="min-height:44px;">Open ${x.topic} notes</button>` : ''}`;
+    setBar(`<button class="btn" data-rdrop>Dismiss</button><button class="btn primary" data-rnext>Skip</button>`);
+  }
+  function redoPick(j) {
+    if (redo.picked) return;
+    const x = redo.list[redo.i], box = drawer.querySelector('.mcq'), right = j === x.q.answer;
+    if (!x || j >= x.q.options.length) return;
+    redo.picked = true;
+    redo[right ? 'right' : 'wrong']++;
+    let done = false;
+    commit(s => {
+      if (!right) { logWrong(s, x.key, isObj(s.mistakes[x.key]) ? s.mistakes[x.key].src : 'Re-drill'); return; }
+      const m = isObj(s.mistakes[x.key]) ? s.mistakes[x.key] : null;
+      if (!m) return;
+      if ((Number(m.ok) || 0) + 1 >= 2) { delete s.mistakes[x.key]; done = true; } else s.mistakes[x.key] = Object.assign({}, m, { ok: 1 });
+    });
+    paintAnswer(box, x.q, j);
+    box.querySelector('.mcq-why').insertAdjacentHTML('beforeend', ` <strong>${done ? 'Killed.' : right ? 'One more right answer clears it.' : 'Count reset to 0.'}</strong>`);
+    drawer.querySelector('[data-rnext]').textContent = 'Next →';
+    renderMistakes();
+  }
+  function redoNext() { redo.i++; showRedo(); }
+  function redoClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { drawer.close(); return; }
+    if (e.target.closest('[data-rretry]')) { openRedo(); return; }
+    if (e.target.closest('[data-rnext]')) { redoNext(); return; }
+    if (e.target.closest('[data-rdrop]')) {
+      commit(s => { delete s.mistakes[redo.list[redo.i].key]; });
+      renderMistakes(); showToast('Dismissed'); redoNext();
+      return;
+    }
+    const n = e.target.closest('[data-rnotes]'), o = e.target.closest('.mcq-o');
+    if (n) openStudy(n.dataset.rnotes);
+    else if (o) redoPick(Number(o.dataset.o));
+  }
+  // Mark the right and wrong options and show the reason.
+  function paintAnswer(box, q, pick) {
+    box.querySelectorAll('.mcq-o').forEach((b, j) => {
+      b.disabled = true;
+      if (j === q.answer) b.classList.add('right'); else if (j === pick) b.classList.add('wrong');
+    });
+    box.querySelector('.mcq-why').innerHTML = `<strong>${pick === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+  }
+
+  // --- EXAM SCREEN: one question at a time, shared by the mock and the drills ---
+  // c = { n, q(i), ctx(i), label(i), picks, marks, seen, cur, save(), submit() }
+  let cbt = null;
+  const cbtState = i => cbt.marks[i] ? (cbt.picks[i] === null ? 'mk' : 'am') : cbt.picks[i] !== null ? 'an' : cbt.seen[i] ? 'na' : 'nv';
+  function cbtRun(c) {
+    cbt = c;
+    c.saved = c.picks.slice();
+    document.getElementById('drBody').innerHTML = '<div class="cbt"><div class="cbt-q" id="cbtQ"></div><div class="cbt-pal" id="cbtPal"></div></div>';
+    setBar('<button class="btn" data-cpal id="cbtCount"></button><button class="btn" data-cclear>Clear Response</button><button class="btn" data-cmark>Mark for Review &amp; Next</button><button class="btn primary" data-cnext>Save &amp; Next</button>', 'four');
+    cbtShow(c.cur || 0);
+  }
+  function cbtShow(i) {
+    const q = cbt.q(i);
+    cbt.cur = i;
+    cbt.seen[i] = true;
+    drawer.classList.remove('pal');
+    document.getElementById('cbtQ').innerHTML = `<p class="sub" style="margin-bottom:10px;">${esc(cbt.label(i))}</p>${cbt.ctx(i)}
+      <div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}</div>
+      ${i === cbt.n - 1 ? '<button class="btn accent" data-csubmit style="width:100%;min-height:48px;margin-top:8px;">Submit test</button>' : ''}`;
+    drawer.scrollTop = 0;
+    cbtPaint();
+    cbt.save();
+  }
+  function cbtPaint() {
+    const c = { nv: 0, na: 0, an: 0, mk: 0, am: 0 };
+    const btns = cbt.picks.map((_, i) => { const s = cbtState(i); c[s]++; return `<button class="pal-b ${s}${i === cbt.cur ? ' on' : ''}" data-jump="${i}" aria-label="Question ${i + 1}, ${PAL[s]}">${i + 1}</button>`; }).join('');
+    const pal = document.getElementById('cbtPal'), old = pal.querySelector('.pal-grid'), top = old ? old.scrollTop : 0;
+    pal.innerHTML = `<div class="pal-key">${Object.entries(PAL).map(([k, l]) => `<span${k === 'am' ? ' style="grid-column:1/-1;"' : ''}><i class="pal-b ${k}">${c[k]}</i>${l}</span>`).join('')}</div><div class="pal-grid">${btns}</div><button class="btn accent" data-csubmit style="width:100%;min-height:48px;">Submit test</button><p class="sub" style="margin-top:8px;">An answer counts only after Save &amp; Next or Mark for Review &amp; Next. Keys: 1–5 answer, N or → save and next, P or ← back, M mark, Esc leaves Focus.</p>`;
+    pal.querySelector('.pal-grid').scrollTop = top;
+    document.getElementById('cbtCount').textContent = `Palette ${c.an + c.am}/${cbt.n}`;
+    drawer.querySelectorAll('.mcq-o').forEach((b, j) => { const on = cbt.picks[cbt.cur] === j; b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); });
+  }
+  const PAL = { an: 'Answered', na: 'Not answered', mk: 'Marked for review', nv: 'Not visited', am: 'Answered and marked (it will be scored)' };
+  // SEBI's handout: tapping the chosen option again clears it, and moving away without
+  // Save & Next or Mark for Review & Next does not save the answer.
+  function cbtPick(j) {
+    if (j !== null && j >= cbt.q(cbt.cur).options.length) return;
+    if (j !== null && cbt.picks[cbt.cur] === j) j = null;
+    cbt.picks[cbt.cur] = j;
+    if (j === null) cbt.saved[cbt.cur] = null;
+    cbtPaint();
+    cbt.save();
+  }
+  function cbtDrop() {
+    if (cbt.picks[cbt.cur] === cbt.saved[cbt.cur]) return;
+    cbt.picks[cbt.cur] = cbt.saved[cbt.cur];
+    showToast(`Question ${cbt.cur + 1} was not saved. Use Save & Next, as in the real test.`);
+  }
+  const cbtKeep = () => { cbt.saved[cbt.cur] = cbt.picks[cbt.cur]; };
+  const cbtGo = d => cbtShow((cbt.cur + d + cbt.n) % cbt.n);
+  function cbtMark() { cbtKeep(); cbt.marks[cbt.cur] = true; cbtGo(1); }
+  // Save & Next takes a question out of review, as in the real test.
+  function cbtNext() { cbtKeep(); cbt.marks[cbt.cur] = false; cbtGo(1); }
+  function cbtSubmit() {
+    cbtDrop();
+    cbtPaint();
+    const c = cbt, no = c.picks.filter(p => p === null).length, mk = c.marks.filter(Boolean).length;
+    if (confirm(`Submit now? ${c.n - no} answered, ${no} not answered, ${mk} marked for review.`) && cbt === c) c.submit();
+  }
+  function cbtClick(e) {
+    const o = e.target.closest('.mcq-o'), jump = e.target.closest('[data-jump]');
+    if (o) cbtPick(Number(o.dataset.o));
+    else if (jump) { cbtDrop(); cbtShow(Number(jump.dataset.jump)); }
+    else if (e.target.closest('[data-cnext]')) cbtNext();
+    else if (e.target.closest('[data-cmark]')) cbtMark();
+    else if (e.target.closest('[data-cclear]')) cbtPick(null);
+    else if (e.target.closest('[data-cpal]')) { drawer.classList.toggle('pal'); drawer.scrollTop = 0; }
+    else if (e.target.closest('[data-csubmit]')) cbtSubmit();
+  }
+
+  function openStudy(tid) {
+    resetModes();
+    drTid = tid; drPicks = []; drCur = -1;
+    const t = PORTAL.micro_topics_84.find(x => x.id === tid);
+    frame(esc(tid), esc(t.title));
+    if (mockBack) drawer.querySelector('.dr-head').insertAdjacentHTML('afterend', '<div style="padding:12px 16px 0;"><button class="btn" data-mback>&larr; Back to mock result</button></div>');
     loadNotes(pillarKey(tid)).then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
       const body = document.getElementById('drBody');
       if (body && drTid === tid) body.innerHTML = `<p>Could not load the notes (${esc(err.message)}). Check your connection.</p><button class="btn" data-retry style="margin-top:10px;">Try again</button>`;
@@ -919,7 +1223,8 @@
   }
   const ACT_TABLES = {
     numbers: { title: 'Numbers to memorise', cols: ['What', 'Limit', 'Section'] },
-    penalties: { title: 'Penalties', cols: ['Default', 'Consequence', 'Section'] }
+    penalties: { title: 'Penalties', cols: ['Default', 'Consequence', 'Section'] },
+    traps: { title: 'Trap box', cols: ['Trap', 'Right answer'] }
   };
   function renderStudy(d) {
     const n = d.topics[drTid];
@@ -927,18 +1232,31 @@
     document.getElementById('drBody').innerHTML = `
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
+      ${n.example ? `<h3>Worked example</h3><div class="ex"><strong>${esc(n.example.q)}</strong><ol>${n.example.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(n.example.ans)}</strong></div>` : ''}
       <h3>Trap MCQs</h3><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
       <h3>Mastery</h3><div class="m-row" id="drMastery"></div>
       <p class="sub" style="margin-top:20px;">${esc(d.meta.basis)} Checked on ${esc(d.meta.checked_on)}.</p>`;
     startMcqs(n);
     renderDrMastery();
+    setBar('<button class="btn" data-sgo="-1">Back</button><button class="btn" data-ssave>Save</button><button class="btn primary" data-sgo="1">Next question</button>');
   }
   function startMcqs(n) {
     drPicks = n.mcqs.map(() => null);
-    document.getElementById('drMcqs').innerHTML = n.mcqs.map((m, i) => `<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(m.q)}</div>${m.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div></div>`).join('');
+    document.getElementById('drMcqs').innerHTML = n.mcqs.map((m, i) => `<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(m.q)}</div>${m.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>${saveBtn(drTid + ':' + i)}</div>`).join('');
     document.getElementById('drScore').textContent = '';
+    drCur = -1;
   }
+  // Step through the questions of a study drawer; one step back from question 1 is the notes.
+  function studyGo(d) {
+    const qs = [...drawer.querySelectorAll('#drMcqs .mcq')];
+    if (!qs.length) return;
+    drCur = Math.min(qs.length - 1, Math.max(-1, drCur + d));
+    qs.forEach((b, i) => b.classList.toggle('cur', i === drCur));
+    if (drCur < 0) drawer.scrollTop = 0;
+    else drawer.scrollTop += qs[drCur].getBoundingClientRect().top - drawer.querySelector('.dr-head').getBoundingClientRect().bottom - 10;
+  }
+  const studySave = () => { if (drCur < 0) showToast('Go to a question first'); else { toggleSave(`${drTid}:${drCur}`); showToast(`${drTid}:${drCur}` in state.mistakes ? 'Saved to the Mistake Vault' : 'Removed from the Mistake Vault'); } };
   function renderDrMastery() {
     const lvl = Number(state.mastery[drTid]) || 0;
     document.getElementById('drMastery').innerHTML = [0,1,2,3,4,5].map(k => `<button class="m-btn${lvl === k ? ' active' + (k === 5 ? ' lvl5' : (k <= 2 ? ' lvl-low' : '')) : ''}" data-dlvl="${k}" aria-label="${esc(drTid)} mastery level ${k}">${k}</button>`).join('');
@@ -949,7 +1267,7 @@
   });
   // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
   const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
-  let DRILLS = null, drill = null, mock = null, mockBack = null;
+  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null;
   const PACES = { exam: { min: 15, label: '15 min (Exam Pace — 45s/Q)', best: 'best15' }, turbo: { min: 10, label: '10 min (Turbo — 30s/Q)', best: 'best' } };
   const pace = () => PACES[state.phase1.pace] ? state.phase1.pace : 'exam';
   const clock = sec => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
@@ -971,23 +1289,24 @@
     const b = e.target.closest('[data-drill]');
     if (b) openDrill(b.dataset.drill);
   });
+  const loadDrills = () => DRILLS = DRILLS || fetch('./data/phase1_drills.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(err => { DRILLS = null; throw err; });
+  const drillQs = st => [...st.arith, ...st.series, ...st.di.questions, ...st.puzzle.questions];
+  const drillCtx = (st, i) => i < 10 ? '' : i < 15
+    ? `<p style="font-size:14px;margin-bottom:10px;">${esc(st.di.intro)}</p>${st.di.chart ? lineChart(st.di.chart) : ''}`
+    : `<p style="font-size:14px;margin-bottom:8px;">${esc(st.puzzle.intro)}</p><ul style="margin-bottom:10px;">${st.puzzle.clues.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
+  const DRILL_SEC = ['Arithmetic and approximation', 'Wrong number series: find the number that breaks the pattern', 'Data interpretation', 'Puzzle'];
   function openDrill(id) {
+    resetModes();
     const me = drill = { id, pace: pace(), set: null, qs: [], picks: [], end: 0, timer: null, running: false };
-    drTid = null;
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Phase 1 speed drill</div><h2 id="drTitle">Set ${DRILL_SETS.indexOf(id) + 1}</h2></div><div class="dq-time" id="dqTime" role="timer">${clock(PACES[me.pace].min * 60)}</div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading drill…</div>`;
-    if (!drawer.open) drawer.showModal();
-    document.body.style.overflow = 'hidden';
-    drawer.scrollTop = 0;
-    DRILLS = DRILLS || fetch('./data/phase1_drills.json', { cache: 'no-cache' })
-      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
-    DRILLS.then(d => {
+    frame('Phase 1 speed drill', `Set ${DRILL_SETS.indexOf(id) + 1}`, `<div class="dq-time" id="dqTime" role="timer">${clock(PACES[me.pace].min * 60)}</div>`, 'wide');
+    loadDrills().then(d => {
       if (drill !== me) return;
       const st = me.set = d.sets.find(x => x.id === id);
-      me.qs = [...st.arith, ...st.series, ...st.di.questions, ...st.puzzle.questions];
+      me.qs = drillQs(st);
       me.picks = me.qs.map(() => null);
       document.getElementById('drBody').innerHTML = `<h3>20 questions, ${PACES[me.pace].min} minutes</h3><p>${esc(st.tip)}</p><button class="btn primary" data-dstart style="margin:14px 0;">Start the clock</button><p class="sub">${esc(d.meta.basis)}</p>`;
     }).catch(err => {
-      DRILLS = null;
       if (drill === me) document.getElementById('drBody').innerHTML = `<p>Could not load the drill (${esc(err.message)}). Check your connection.</p><button class="btn" data-dretry style="margin-top:10px;">Try again</button>`;
     });
   }
@@ -1006,24 +1325,18 @@
     return `<svg class="dq-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(names.map(k => k + ': ' + c.labels.map((l, i) => l + ' ' + c.series[k][i]).join(', ')).join('. '))}">${legend}${lines}${c.labels.map((l, i) => `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#555">${esc(l)}</text>`).join('')}</svg>`;
   }
   function startDrill() {
-    const st = drill.set;
-    let i = 0;
-    const block = qs => qs.map(q => {
-      const k = i++;
-      return `<div class="mcq" data-i="${k}"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div><div class="mcq-why"></div></div>`;
-    }).join('');
-    document.getElementById('drBody').innerHTML = `<div id="dqResult" tabindex="-1"></div>
-      <h3>Arithmetic and approximation</h3>${block(st.arith)}
-      <h3>Wrong number series</h3><p class="sub" style="margin-bottom:8px;">Find the number that breaks the pattern.</p>${block(st.series)}
-      <h3>Data interpretation</h3><p style="font-size:14px;margin-bottom:10px;">${esc(st.di.intro)}</p>${st.di.chart ? lineChart(st.di.chart) : ''}${block(st.di.questions)}
-      <h3>Puzzle</h3><p style="font-size:14px;margin-bottom:8px;">${esc(st.puzzle.intro)}</p><ul style="margin-bottom:10px;">${st.puzzle.clues.map(c => `<li>${esc(c)}</li>`).join('')}</ul>${block(st.puzzle.questions)}
-      <div id="dqSolution"></div>
-      <button class="btn primary" data-dfinish style="width:100%;min-height:48px;">Finish and see answers</button>`;
+    const st = drill.set, qs = drill.qs;
     drill.end = Date.now() + PACES[drill.pace].min * 60000;
     drill.running = true;
-    drill.timer = setInterval(tickDrill, 250);
-    drawer.scrollTop = 0;
+    frame.timer = drill.timer = setInterval(tickDrill, 250);
+    cbtRun({ n: 20, q: i => qs[i], ctx: i => drillCtx(st, i), label: i => DRILL_SEC[Math.floor(i / 5)], picks: drill.picks, marks: qs.map(() => false), seen: qs.map(() => false), save() {}, submit: () => finishDrill(false) });
     tickDrill();
+  }
+  // The answer key lists all 20 questions with the reasons.
+  function drillKey() {
+    const st = drill.set;
+    return `<div id="dqResult" tabindex="-1"></div>${drill.qs.map((q, i) => `${i % 5 ? '' : `<h3>${DRILL_SEC[i / 5]}</h3>${drillCtx(st, i)}`}<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}</div><div class="mcq-why"></div>${saveBtn(drill.id + ':' + i)}</div>`).join('')}
+      <div id="dqSolution"></div><button class="btn" data-dagain style="width:100%;min-height:48px;">Try this set again</button>`;
   }
   function tickDrill() {
     if (!drill || !drill.running) return;
@@ -1036,6 +1349,11 @@
     clearInterval(drill.timer);
     drill.running = false;
     const { qs, picks, set, id } = drill;
+    commit(s => qs.forEach((q, i) => { if (picks[i] !== null && picks[i] !== q.answer) logWrong(s, `${id}:${i}`, 'Phase 1 drill'); }));
+    cbt = null;
+    setBar('');
+    drawer.classList.remove('pal', 'wide');
+    document.getElementById('drBody').innerHTML = drillKey();
     let right = 0, wrong = 0;
     const sec = [0, 0, 0, 0];
     qs.forEach((q, i) => {
@@ -1043,7 +1361,6 @@
       if (p === q.answer) { right++; sec[Math.floor(i / 5)]++; } else if (p !== null) wrong++;
       box.querySelectorAll('.mcq-o').forEach((b, j) => {
         b.disabled = true;
-        b.classList.remove('sel');
         if (j === q.answer) b.classList.add('right'); else if (j === p) b.classList.add('wrong');
       });
       box.querySelector('.mcq-why').innerHTML = `<strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
@@ -1051,8 +1368,7 @@
     const score = right - wrong * 0.25;
     const so = set.puzzle.solution;
     document.getElementById('dqSolution').innerHTML = `<h3>Final arrangement</h3><table class="keep" style="margin-bottom:14px;"><thead><tr>${so.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${so.rows.map(w => `<tr>${w.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-    document.getElementById('dqResult').innerHTML = `<h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/20</h3><p style="font-size:14px;">${right} right, ${wrong} wrong, ${20 - right - wrong} skipped. Arithmetic and approximation ${sec[0]}/5, series ${sec[1]}/5, data ${sec[2]}/5, puzzle ${sec[3]}/5. Short tricks are under each question.</p>`;
-    drawer.querySelector('[data-dfinish]').outerHTML = `<button class="btn" data-dagain style="width:100%;min-height:48px;">Try this set again</button>`;
+    document.getElementById('dqResult').innerHTML = `<h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/20</h3><p style="font-size:14px;">${right} right, ${wrong} wrong, ${20 - right - wrong} skipped. ${wrong ? `Wrong answers went to your Mistake Vault. ` : ''}Arithmetic and approximation ${sec[0]}/5, series ${sec[1]}/5, data ${sec[2]}/5, puzzle ${sec[3]}/5. Short tricks are under each question.</p>`;
     commit(s => {
       const log = Object.assign({}, isObj(s.phase1.drills) ? s.phase1.drills : {});
       const key = PACES[drill.pace].best, old = isObj(log[id]) ? log[id] : {};
@@ -1067,19 +1383,11 @@
     if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveDrill()) drawer.close(); return; }
     if (e.target.closest('[data-dstart]')) { startDrill(); return; }
     if (e.target.closest('[data-dretry], [data-dagain]')) { openDrill(drill.id); return; }
-    if (e.target.closest('[data-dfinish]')) { finishDrill(false); return; }
-    const o = e.target.closest('.mcq-o');
-    if (!o || !drill.running) return;
-    const box = o.closest('.mcq'), i = Number(box.dataset.i), j = Number(o.dataset.o);
-    drill.picks[i] = drill.picks[i] === j ? null : j;
-    box.querySelectorAll('.mcq-o').forEach((b, k) => {
-      b.classList.toggle('sel', drill.picks[i] === k);
-      b.setAttribute('aria-pressed', drill.picks[i] === k);
-    });
+    if (drill.running) cbtClick(e);
   }
   // --- PAPER 2 FULL MOCK: 100 questions drawn from the six notes files ---
   const MOCK_MIX = { FIN: ['Finance', 25], ACC: ['Commerce', 18], ACT: ['Companies Act', 17], CST: ['Costing', 15], ECO: ['Economics', 13], MGT: ['Management', 12] };
-  const MOCK_MIN = 40, UR_MEDIAN = 78.5, P2_TARGET = 80;
+  const MOCK_PACES = { 90: '90 min (official)', 40: '40 min (turbo)' }, mockMin = a => MOCK_PACES[a && a.min] ? a.min : 40, UR_MEDIAN = 78.5, P2_TARGET = 80;
   const loadAllNotes = () => Promise.all(Object.keys(MOCK_MIX).map(k => loadNotes(k).then(d => [k, d.topics]))).then(Object.fromEntries);
   const mockHistory = () => (Array.isArray(state.mock.history) ? state.mock.history : []).filter(h => isObj(h) && Number.isFinite(h.score) && Number.isFinite(h.at));
   const mockActive = () => {
@@ -1094,11 +1402,11 @@
   }
   function renderMockCard() {
     const a = mockActive(), h = mockHistory();
-    const left = a ? Math.ceil((a.at + MOCK_MIN * 60000 - Date.now()) / 60000) : 0;
+    const left = a ? Math.ceil((a.at + mockMin(a) * 60000 - Date.now()) / 60000) : 0;
     document.getElementById('p2MockBody').innerHTML = `
       <button class="btn primary" data-mock-open style="min-height:44px;">${!a ? 'Start a full mock' : left > 0 ? `Resume mock (${left} min left)` : 'See the result of your last mock'}</button>
       ${h.length ? `<div style="margin-top:12px;"><strong style="font-size:13px;">Mock history · ${h.length} taken · Best ${Math.max(...h.map(x => x.score))}/100</strong>${h.slice(-5).reverse().map(x => `
-        <div class="mk-row"><span><strong>${x.score}/100</strong> on ${mockDate(x.at)}<br>${gapText(x.score, UR_MEDIAN)} vs Top-10 median</span>${Array.isArray(x.log) ? `<button class="btn" data-mock-review="${x.at}">Review</button>` : ''}</div>`).join('')}</div>` : ''}`;
+        <div class="mk-row"><span><strong>${x.score}/100</strong> on ${mockDate(x.at)} · ${mockMin(x)} min<br>${gapText(x.score, UR_MEDIAN)} vs Top-10 median</span>${Array.isArray(x.log) ? `<button class="btn" data-mock-review="${x.at}">Review</button>` : ''}</div>`).join('')}</div>` : ''}`;
   }
   document.getElementById('p2MockBody').addEventListener('click', e => {
     const v = e.target.closest('[data-mock-review]');
@@ -1127,42 +1435,37 @@
     });
     return { items: shuffle(items), used };
   }
-  function mockFrame(title, right) {
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Paper 2</div><h2 id="drTitle">${title}</h2></div>${right}<button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading questions…</div>`;
-    if (!drawer.open) drawer.showModal();
-    document.body.style.overflow = 'hidden';
-    drawer.scrollTop = 0;
-  }
+  const mockFrame = (title, right, cls) => frame('Paper 2', title, right, cls);
   function mockFail(me, err) {
     if (mock === me) document.getElementById('drBody').innerHTML = `<p>Could not load the questions (${esc(err.message)}). Check your connection.</p><button class="btn" data-mretry style="margin-top:10px;">Try again</button>`;
   }
   function openMock() {
-    drill = drTid = null;
+    resetModes();
     const me = mock = { running: false, open: openMock };
-    mockFrame('Mock', `<div class="dq-time" id="mkTime" role="timer">${clock(MOCK_MIN * 60)}</div>`);
+    mockFrame('Mock', `<div class="dq-time" id="mkTime" role="timer">${clock(5400)}</div>`, 'wide');
     loadAllNotes().then(N => {
       if (mock !== me) return;
       me.N = N;
       const a = mockActive();
       if (a && a.items.every(x => Array.isArray(x) && MOCK_MIX[pillarKey(String(x[0]))] && N[pillarKey(x[0])][x[0]] && N[pillarKey(x[0])][x[0]].mcqs[x[1]])) { runMock(a); return; }
-      document.getElementById('drBody').innerHTML = `<h3>100 questions, 40 minutes</h3><p style="font-size:14px;">+1 for a right answer, &minus;0.25 for a wrong one, 0 if skipped. That is 24 seconds a question. Top-10 UR median: ${UR_MEDIAN}. Your target: ${P2_TARGET}.</p><button class="btn primary" data-mstart style="margin:14px 0;min-height:44px;">Start the clock</button><p class="sub">These are the same questions as the study drawers, so a score on topics you have just drilled will run high. SEBI's own paper will be less familiar.</p>`;
+      document.getElementById('drBody').innerHTML = `<h3>100 questions, 90 minutes</h3><p style="font-size:14px;">+1 for a right answer, &minus;0.25 for a wrong one, 0 if skipped. SEBI’s February 2026 handout gave the General stream 90 minutes, which is 54 seconds a question. The pass bar was 40% in this paper and 50% across Phase 2. Top-10 UR median: ${UR_MEDIAN}. Your target: ${P2_TARGET}.</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;"><button class="btn primary" data-mstart="90" style="min-height:44px;">Start 90 min (official)</button><button class="btn" data-mstart="40" style="min-height:44px;">Start 40 min (turbo)</button></div><p class="sub">These are the same questions as the study drawers, so a score on topics you have just drilled will run high. SEBI's own paper will be less familiar.</p>`;
     }).catch(err => mockFail(me, err));
   }
   const mockQ = (N, x) => N[pillarKey(x[0])][x[0]].mcqs[x[1]];
   function runMock(a) {
-    Object.assign(mock, { at: a.at, items: a.items, picks: a.picks.slice(), end: a.at + MOCK_MIN * 60000, running: true });
-    document.getElementById('drBody').innerHTML = mock.items.map((x, k) => {
-      const q = mockQ(mock.N, x);
-      return `<div class="mcq" data-i="${k}"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${mock.picks[k] === j ? ' sel' : ''}" data-o="${j}" aria-pressed="${mock.picks[k] === j}">${esc(o)}</button>`).join('')}</div>`;
-    }).join('') + '<button class="btn primary" data-mfinish style="width:100%;min-height:48px;">Submit mock</button>';
-    drawer.querySelector('[data-close]').insertAdjacentHTML('beforebegin', '<button class="btn" data-mnext id="mkNext" aria-label="Go to the next unanswered question"></button>');
-    mockProgress();
-    drawer.scrollTop = 0;
-    mock.timer = setInterval(tickMock, 250);
+    Object.assign(mock, { at: a.at, min: mockMin(a), items: a.items, picks: a.picks.slice(), end: a.at + mockMin(a) * 60000, running: true });
+    const list = k => Array.isArray(a[k]) && a[k].length === 100 ? a[k].slice() : Array(100).fill(false);
+    const { at, items, picks, N } = mock, marks = list('marks'), seen = list('seen');
+    frame.timer = mock.timer = setInterval(tickMock, 250);
+    cbtRun({
+      n: 100, q: i => mockQ(N, items[i]), ctx: () => '', label: () => '+1 for a right answer, −0.25 for a wrong one', picks, marks, seen, cur: Number.isInteger(a.cur) && a.cur < 100 ? Math.max(0, a.cur) : 0,
+      save() {
+        const cur = this.cur;
+        commit(s => { if (isObj(s.mock.active) && s.mock.active.at === at) s.mock = Object.assign({}, s.mock, { active: Object.assign({}, s.mock.active, { picks: picks.slice(), marks: marks.slice(), seen: seen.slice(), cur }) }); });
+      },
+      submit: () => finishMock(false)
+    });
     tickMock();
-  }
-  function mockProgress() {
-    document.getElementById('mkNext').textContent = `${mock.picks.filter(p => p !== null).length}/100 · Next`;
   }
   function tickMock() {
     if (!mock || !mock.running) return;
@@ -1185,15 +1488,17 @@
       if (picks[i] === mockQ(N, x).answer) { right++; c[0]++; } else wrong++;
     });
     commit(s => {
+      items.forEach((x, i) => { if (picks[i] !== null && picks[i] !== mockQ(N, x).answer) logWrong(s, x.join(':'), 'Paper 2 mock'); });
       const h = (Array.isArray(s.mock.history) ? s.mock.history : []).filter(x => isObj(x) && x.at !== at);
-      h.push({ at, score: right - wrong * 0.25, right, wrong, timeUp, p, log: items.map((x, i) => [x[0], x[1], picks[i]]) });
+      h.push({ at, min: mock.min, score: right - wrong * 0.25, right, wrong, timeUp, p, log: items.map((x, i) => [x[0], x[1], picks[i]]) });
       // Full answers stay for the last 5 mocks; scores stay for the last 50.
       s.mock = Object.assign({}, s.mock, { active: null, history: h.slice(-50).map((x, i, all) => i < all.length - 5 ? Object.assign({}, x, { log: undefined }) : x) });
     });
     showMockResult(at);
   }
   function showMockResult(at, scroll) {
-    drill = drTid = mockBack = null;
+    resetModes();
+    mockBack = null;
     const me = mock = { running: false, at, open: () => showMockResult(at) }, h = mockHistory().find(x => x.at === at);
     if (!h || !Array.isArray(h.log)) { mock = null; renderMockCard(); return; }
     mockFrame('Mock result', '');
@@ -1210,7 +1515,7 @@
         ${tbl(['Paper 2 bar', 'Marks', 'You'], [['Top-10 UR median', UR_MEDIAN, gapText(h.score, UR_MEDIAN)], ['Your target', P2_TARGET, gapText(h.score, P2_TARGET)]])}
         <h3>Accuracy by pillar</h3>${tbl(['Pillar', 'Right', 'Accuracy'], Object.entries(MOCK_MIX).map(([k, [name]]) => { const [r, t, n] = h.p[k]; return [name, `${r}/${n}`, t ? `${Math.round(r * 100 / t)}% of ${t} tried` : 'None tried']; }))}
         <h3>Topics to study (${missed.length})</h3>${missed.length ? missed.map(([t, n]) => `<button class="btn mk-topic" data-mstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${n} missed</span></button>`).join('') : '<p style="font-size:14px;">None. Every answer was right.</p>'}
-        <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${x[2] === null ? 'Skipped.' : x[2] === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)} (${x[0]})</div></div>`; }).join('')}`;
+        <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${x[2] === null ? 'Skipped.' : x[2] === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)} (${x[0]})</div>${saveBtn(x[0] + ':' + x[1])}</div>`; }).join('')}`;
       drawer.scrollTop = scroll || 0;
       if (!scroll) document.getElementById('mkResult').focus({ preventScroll: true });
     }).catch(err => mockFail(me, err));
@@ -1220,7 +1525,7 @@
     if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveMock()) drawer.close(); return; }
     if (e.target.closest('[data-mretry]')) { mock.open(); return; }
     if (e.target.closest('[data-mstart]')) {
-      const a = Object.assign({ at: Date.now(), picks: Array(100).fill(null) }, drawMock(mock.N)), used = a.used;
+      const a = Object.assign({ at: Date.now(), min: Number(e.target.closest('[data-mstart]').dataset.mstart), picks: Array(100).fill(null) }, drawMock(mock.N)), used = a.used;
       delete a.used;
       commit(s => { s.mock = Object.assign({}, s.mock, { active: a, used }); });
       runMock(a);
@@ -1229,33 +1534,209 @@
     const st = e.target.closest('[data-mstudy]');
     if (st) { mockBack = { at: mock.at, top: drawer.scrollTop }; openStudy(st.dataset.mstudy); return; }
     if (!mock.running) return;
-    if (e.target.closest('[data-mfinish]')) {
-      const n = mock.picks.filter(p => p === null).length;
-      if (!n || confirm(`Submit now? ${n} question${n > 1 ? 's are' : ' is'} unanswered.`)) { if (mock.running) finishMock(false); }
+    cbtClick(e);
+  }
+
+  // --- FULL 60-MIN PAPER 1 SIM: three tasks, one clock ---
+  const SIM_MIN = 60, SIM_T = { rc: 'Reading comprehension', precis: 'Précis', essay: 'Essay' };
+  const wordsIn = t => (String(t || '').trim().match(/\S+/g) || []).length;
+  // Word zones shared by the sim and the practice arena.
+  function band(p, n) {
+    if (p.kind === 'essay') return { t: '250–270w', c: !n ? '' : n < 250 ? 'sel' : n <= 270 ? 'air1' : n <= 300 ? 'sel' : 'below', m: n < 250 ? `${250 - n} short` : n <= 270 ? 'in the zone' : n <= 300 ? `${n - 270} over, trim` : 'above 300, cut now' };
+    if (p.kind === 'precis') {
+      const w = p.source_words, lo = Math.ceil(w * 0.3), hi = Math.floor(w * 0.36);
+      return { t: `${lo}–${hi}w (30–36%)`, c: !n ? '' : n < lo ? 'sel' : n <= hi ? 'air1' : 'below', m: n < lo ? `${lo - n} short` : n <= hi ? 'in the zone' : `${n - hi} over` };
+    }
+    return { t: '5 × 35–55w', c: !n ? '' : n < 175 ? 'sel' : n <= 275 ? 'air1' : 'below', m: n < 175 ? `${175 - n} short` : n <= 275 ? 'in the zone' : `${n - 275} over` };
+  }
+  const prompt = id => PORTAL.arena_prompts.find(p => p.id === id);
+  const simActive = () => { const a = state.sim.active; return isObj(a) && Number.isFinite(a.at) && isObj(a.ids) && isObj(a.text) && Object.keys(SIM_T).every(k => prompt(a.ids[k])) ? a : null; };
+  const simPassage = c => `<strong style="font-size:15px;">${esc(c.prompt)}</strong>${c.passage ? `<div class="passage" style="margin-top:10px;">${c.passage.split('\n\n').map(x => `<p>${esc(x)}</p>`).join('')}${c.qa ? `<ol>${c.qa.map(x => `<li>${esc(x.q)}</li>`).join('')}</ol>` : ''}</div>` : ''}`;
+  function renderSim() {
+    const a = simActive(), h = Array.isArray(state.sim.history) ? state.sim.history : [], left = a ? Math.ceil((a.at + SIM_MIN * 60000 - Date.now()) / 60000) : 0;
+    document.getElementById('simBody').innerHTML = `<button class="btn primary" data-sim style="min-height:48px;">${!a ? 'Set up a 60-min sim' : left > 0 ? `Resume sim (${left} min left)` : 'See your last sim'}</button>${h.slice(-3).reverse().map(x => `<div class="mk-row"><span><strong>${mockDate(x.at)}</strong><br>${Object.keys(SIM_T).map(k => `${SIM_T[k]} ${x.words[k]}w`).join(' · ')}</span></div>`).join('')}`;
+  }
+  document.getElementById('simBody').addEventListener('click', e => { if (e.target.closest('[data-sim]')) openSim(); });
+  function openSim() {
+    resetModes();
+    sim = { running: false, task: 'rc' };
+    frame('Phase 2 Paper 1', 'Full sim', `<div class="dq-time" id="simTime" role="timer">${clock(SIM_MIN * 60)}</div>`, 'wide');
+    const a = simActive();
+    if (a) { runSim(a); return; }
+    const pickOne = k => { const l = PORTAL.arena_prompts.filter(p => p.kind === k); return `<label style="display:block;font-size:13px;font-weight:700;margin-bottom:10px;">${SIM_T[k]}<select class="sel-in" data-simsel="${k}" style="display:block;width:100%;margin-top:4px;">${shuffle(l.slice()).map(p => `<option value="${esc(p.id)}">${esc(p.prompt.slice(0, 90))}</option>`).join('')}</select></label>`; };
+    document.getElementById('drBody').innerHTML = `<h3>Three tasks, 60 minutes</h3><p style="font-size:14px;margin-bottom:12px;">A random set is chosen for you. Change any task below. A sound split is 18 minutes on reading, 18 on the précis, 19 on the essay and 5 to proofread.</p>${Object.keys(SIM_T).map(pickOne).join('')}<button class="btn primary" data-simstart style="min-height:48px;">Start the clock</button>`;
+  }
+  function runSim(a) {
+    Object.assign(sim, { a, running: true, end: a.at + SIM_MIN * 60000 });
+    if (sim.end <= Date.now()) { finishSim(true); return; }
+    setBar('<button class="btn" data-simgo="-1">Previous task</button><button class="btn accent" data-simend>Submit</button><button class="btn primary" data-simgo="1">Next task</button>');
+    showTask('rc');
+    frame.timer = setInterval(tickSim, 250);
+    tickSim();
+  }
+  function showTask(k) {
+    sim.task = k;
+    const c = prompt(sim.a.ids[k]);
+    document.getElementById('drBody').innerHTML = `<div class="seg-row" role="tablist">${Object.keys(SIM_T).map(x => `<button class="btn" data-simtab="${x}" aria-pressed="${x === k}">${SIM_T[x]}</button>`).join('')}</div>
+      <div class="sim"><div>${simPassage(c)}</div><div><div class="seg-row"><span class="badge" id="simWords"></span><span class="badge" id="simZone"></span></div>
+      <textarea class="arena-ta" id="simText" aria-label="${SIM_T[k]} answer" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false"></textarea></div></div>`;
+    const ta = document.getElementById('simText');
+    ta.value = sim.a.text[k] || '';
+    ta.addEventListener('input', () => {
+      sim.a.text[k] = ta.value;
+      const { at, text } = sim.a;
+      commit(s => { if (isObj(s.sim.active) && s.sim.active.at === at) s.sim = Object.assign({}, s.sim, { active: Object.assign({}, s.sim.active, { text: Object.assign({}, text) }) }); });
+      simWords();
+    });
+    simWords();
+    drawer.scrollTop = 0;
+  }
+  function simWords() {
+    const n = wordsIn(sim.a.text[sim.task]), b = band(prompt(sim.a.ids[sim.task]), n), w = document.getElementById('simWords');
+    w.className = 'badge ' + b.c;
+    w.textContent = `${n} words${n ? ' · ' + b.m : ''}`;
+    document.getElementById('simZone').textContent = 'Zone: ' + b.t;
+  }
+  function tickSim() {
+    if (!sim || !sim.running) return;
+    const left = Math.max(0, Math.ceil((sim.end - Date.now()) / 1000)), el = document.getElementById('simTime');
+    el.textContent = clock(left);
+    el.classList.toggle('low', left <= 300);
+    if (!left) finishSim(true);
+  }
+  function finishSim(timeUp) {
+    clearInterval(frame.timer);
+    sim.running = false;
+    setBar('');
+    const a = sim.a, words = {};
+    Object.keys(SIM_T).forEach(k => { words[k] = wordsIn(a.text[k]); });
+    commit(s => { s.sim = Object.assign({}, s.sim, { active: null, history: (Array.isArray(s.sim.history) ? s.sim.history : []).concat({ at: a.at, ids: a.ids, words }).slice(-20) }); });
+    const paras = x => x.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('');
+    document.getElementById('drBody').innerHTML = `<h3 id="simDone" tabindex="-1">${timeUp ? 'Time is up. ' : ''}Sim submitted</h3><p style="font-size:14px;margin-bottom:12px;">The word check is automatic. Quality is not scored: compare your answer with the model and copy out anything you want to keep, because only the word counts are stored.</p>` + Object.keys(SIM_T).map(k => {
+      const c = prompt(a.ids[k]), b = band(c, words[k]);
+      return `<h3>${SIM_T[k]}</h3><p style="margin-bottom:8px;"><span class="badge ${b.c}">${words[k]} words${words[k] ? ' · ' + b.m : ''}</span> <span class="badge">Zone: ${b.t}</span></p><details class="model"><summary>Your answer</summary><div class="model-in" style="white-space:pre-wrap;">${esc(a.text[k] || 'Nothing typed.')}</div></details>` +
+        (c.model ? `<details class="model"><summary>Model précis (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}</div></details>` : c.qa ? `<details class="model"><summary>Model answers</summary><div class="model-in">${c.qa.map(x => `<p><strong>${esc(x.q)}</strong><br>${esc(x.a)}</p>`).join('')}</div></details>` : '<p class="sub" style="margin-top:8px;">Check: a clear stand in the first paragraph, two sides argued with a fact each, a way forward, and no new point at the end.</p>');
+    }).join('');
+    drawer.scrollTop = 0;
+    document.getElementById('simDone').focus({ preventScroll: true });
+  }
+  const leaveSim = () => !sim || !sim.running || confirm('Close the sim? Your text is saved and you can resume, but the clock keeps running.');
+  function simClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveSim()) drawer.close(); return; }
+    if (e.target.closest('[data-simstart]')) {
+      const a = { at: Date.now(), ids: {}, text: {} };
+      drawer.querySelectorAll('[data-simsel]').forEach(x => { a.ids[x.dataset.simsel] = x.value; });
+      commit(s => { s.sim = Object.assign({}, s.sim, { active: a }); });
+      runSim(a);
       return;
     }
-    if (e.target.closest('[data-mnext]')) {
-      // Start below the sticky header and wrap round to the top.
-      const top = drawer.querySelector('.dr-head').getBoundingClientRect().bottom, open = [...drawer.querySelectorAll('.mcq')].filter((_, k) => mock.picks[k] === null);
-      const next = open.find(b => b.getBoundingClientRect().top > top + 20) || open[0] || drawer.querySelector('[data-mfinish]');
-      drawer.scrollTop += next.getBoundingClientRect().top - top - 10;
-      return;
-    }
+    const tab = e.target.closest('[data-simtab]'), go = e.target.closest('[data-simgo]'), ks = Object.keys(SIM_T);
+    if (tab) showTask(tab.dataset.simtab);
+    else if (go) showTask(ks[(ks.indexOf(sim.task) + Number(go.dataset.simgo) + 3) % 3]);
+    else if (e.target.closest('[data-simend]') && confirm('Submit all three tasks now?') && sim && sim.running) finishSim(false);
+  }
+
+  // --- PYQ VAULT ---
+  let PYQ = null, pyqReady = false;
+  const loadPyq = () => PYQ = PYQ || fetch('./data/pyq_vault.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(err => { PYQ = null; throw err; });
+  function openPyq() {
+    if (pyqReady) { renderPyq(); return; }
+    loadPyq().then(d => {
+      if (pyqReady) return;
+      pyqReady = true;
+      document.getElementById('pyqBasis').textContent = d.meta.basis;
+      const opts = (id, all, vals) => `<select class="sel-in" id="${id}" aria-label="${all}"><option value="ALL">${all}</option>${[...new Set(vals)].sort().map(v => `<option>${esc(v)}</option>`).join('')}</select>`;
+      document.getElementById('pyqFilters').innerHTML = opts('pqLabel', 'All years and sources', d.items.map(x => x.label)) + opts('pqPhase', 'Both phases', d.items.map(x => x.phase)) + opts('pqPillar', 'All pillars', d.items.map(x => x.pillar));
+      renderPyq();
+    }).catch(err => { document.getElementById('pyqBasis').textContent = `Could not load the PYQs (${err.message}). Open this tab again to retry.`; });
+  }
+  let pyqShown = 0;
+  function pyqTally(items, shown = pyqShown) {
+    pyqShown = shown;
+    document.getElementById('pyqCount').textContent = `${shown} of ${items.length} questions · ${items.filter(x => isObj(state.pyq[x.id])).length} attempted, ${items.filter(x => isObj(state.pyq[x.id]) && state.pyq[x.id].ok).length} right last time`;
+  }
+  function renderPyq() {
+    PYQ.then(d => {
+      const v = id => document.getElementById(id).value, hit = (id, x) => v(id) === 'ALL' || v(id) === x;
+      const l = d.items.filter(x => hit('pqLabel', x.label) && hit('pqPhase', x.phase) && hit('pqPillar', x.pillar));
+      pyqTally(d.items, l.length);
+      document.getElementById('pyqList').innerHTML = l.map(x => `<div class="mcq" data-pyq="${esc(x.id)}"><div class="seg-row"><span class="badge top10">${esc(x.label)}</span><span class="badge">${esc(x.phase)}</span><span class="badge">${esc(x.pillar)}</span></div><div class="mcq-q">${esc(x.q)}</div>${x.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;">${saveBtn(x.id)}<a class="mq-save" style="display:inline-flex;align-items:center;" href="${x.topic === 'P1' ? '#p1' : '#topic=' + esc(x.topic)}">${x.topic === 'P1' ? 'Open the speed drills' : 'Open ' + esc(x.topic) + ' notes'}</a><a class="mq-save" style="display:inline-flex;align-items:center;" href="${esc(d.meta.sources[x.src].url)}" target="_blank" rel="noopener">Source: ${esc(d.meta.sources[x.src].name)}</a></div></div>`).join('') || '<p>No questions match these filters.</p>';
+    });
+  }
+  document.getElementById('pyqFilters').addEventListener('change', renderPyq);
+  document.getElementById('pyqList').addEventListener('click', async e => {
     const o = e.target.closest('.mcq-o');
     if (!o) return;
-    const box = o.closest('.mcq'), i = Number(box.dataset.i), j = Number(o.dataset.o), { at, picks } = mock;
-    picks[i] = picks[i] === j ? null : j;
-    box.querySelectorAll('.mcq-o').forEach((b, k) => {
-      b.classList.toggle('sel', picks[i] === k);
-      b.setAttribute('aria-pressed', picks[i] === k);
-    });
-    mockProgress();
-    commit(s => { if (isObj(s.mock.active) && s.mock.active.at === at) s.mock = Object.assign({}, s.mock, { active: Object.assign({}, s.mock.active, { picks: picks.slice() }) }); });
+    const box = o.closest('.mcq'), q = (await loadPyq()).items.find(x => x.id === box.dataset.pyq), j = Number(o.dataset.o), ok = j === q.answer;
+    if (box.querySelector('.right')) return;
+    paintAnswer(box, q, j);
+    commit(s => { s.pyq[q.id] = { ok, at: Date.now() }; if (!ok) logWrong(s, q.id, 'PYQ Vault'); });
+    pyqTally((await loadPyq()).items);
+    refreshSaves();
+  });
+
+  // --- LAST-48H CHEAT SHEET: compiled from the six notes files ---
+  let sheetReady = false;
+  const isFormula = v => /[÷×√]|= [^\d₹]|^[A-Z(].* − /.test(v);
+  function openSheet() {
+    if (sheetReady) return;
+    Promise.all(Object.keys(NOTE_FILES).map(k => loadNotes(k).then(d => [k, d]))).then(all => {
+      if (sheetReady) return;
+      sheetReady = true;
+      const N = Object.fromEntries(all), name = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.title]));
+      const row = (w, pen) => `<tr${pen ? ' class="pen"' : ''}><td>${esc(w[0])}${w[2] ? ` <small>${esc(w[2])}</small>` : ''}</td><td><strong>${esc(w[1])}</strong></td></tr>`;
+      const box = (tid, rows) => rows.length ? `<table class="sh"><thead><tr><th colspan="2"><button data-shopen="${tid}">${tid} · ${esc(name[tid])}</button></th></tr></thead><tbody>${rows.join('')}</tbody></table>` : '';
+      const plain = rows => `<table class="sh"><tbody>${rows.join('')}</tbody></table>`;
+      const from = (k, f) => Object.entries(N[k].topics).map(([t, d]) => box(t, f(d, k))).join('');
+      const formulas = (d, k) => d.numbers.filter(w => k === 'CST' || isFormula(w[1])).map(w => row([w[0], w[1]]));
+      const secs = [
+        ['Companies Act: section to limit', from('ACT', d => d.numbers.map(w => row(w)).concat(d.penalties.map(w => row(w, true)))), 'Red rows are penalties.'],
+        ['Ind AS vs AS, and Ind AS 118', plain(N.ACC.meta.sheet.as_map.map(w => row([w[0], w[3], `${w[1]} / ${w[2]}`]))) + '<strong style="font-size:13px;">Ind AS 118</strong>' + plain(N.ACC.meta.sheet.ind118.map(w => row(w))), 'Numbers read Ind AS / AS.'],
+        ['Formulas: costing, finance, ratios, economics', ['CST', 'FIN', 'ACC', 'ECO', 'MGT'].map(k => from(k, formulas)).join(''), ''],
+        ['2026 thresholds: RBI, SEBI, PFRDA, tax', plain(N.FIN.meta.sheet.map(w => row(w))) + from('FIN', d => d.numbers.filter(w => !isFormula(w[1])).map(w => row(w))), 'The next RBI policy and the 1 February 2027 Budget will change some of these.']
+      ];
+      document.getElementById('shJump').innerHTML = secs.map((x, i) => `<button class="btn sm" data-shsec="${i}">${esc(x[0].split(':')[0])}</button>`).join('');
+      document.getElementById('shBody').innerHTML = secs.map((x, i) => `<div class="sheet-sec" id="shSec${i}" style="scroll-margin-top:60px;"><h3>${esc(x[0])}</h3>${x[2] ? `<p class="sub" style="margin-bottom:6px;">${esc(x[2])}</p>` : ''}<div class="sheet-cols">${x[1]}</div></div>`).join('');
+    }).catch(err => { document.getElementById('shBody').textContent = `Could not build the sheet (${err.message}). Open this tab again to retry.`; });
   }
-  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock()) e.preventDefault(); });
+  document.getElementById('shPrint').addEventListener('click', () => window.print());
+  document.getElementById('shJump').addEventListener('click', e => { const b = e.target.closest('[data-shsec]'); if (b) document.getElementById('shSec' + b.dataset.shsec).scrollIntoView({ block: 'start' }); });
+  document.getElementById('shBody').addEventListener('click', e => { const b = e.target.closest('[data-shopen]'); if (b) { mockBack = null; openStudy(b.dataset.shopen); } });
+  document.getElementById('shSearch').addEventListener('input', e => {
+    const q = e.target.value.trim().toLowerCase();
+    document.querySelectorAll('#shBody .sh').forEach(t => {
+      const head = t.querySelector('th'), whole = head && head.textContent.toLowerCase().includes(q);
+      let n = 0;
+      t.querySelectorAll('tbody tr').forEach(tr => { const on = whole || tr.textContent.toLowerCase().includes(q); tr.hidden = !on; if (on) n++; });
+      t.hidden = !n;
+    });
+  });
+
+  drawer.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === 'Escape' && state.focus) { e.preventDefault(); setFocus(false); return; }
+    if (e.target.closest('textarea, input, select')) return;
+    const k = e.key.toLowerCase(), n = /^[1-5]$/.test(k) ? Number(k) - 1 : -1, next = k === 'n' || k === 'arrowright', prev = k === 'p' || k === 'arrowleft';
+    if (n < 0 && !next && !prev && k !== 'm') return;
+    if (cbt) { if (n >= 0) cbtPick(n); else if (next) cbtNext(); else if (prev) cbtGo(-1); else cbtMark(); }
+    else if (redo && redo.list[redo.i]) { if (n >= 0) redoPick(n); else if (next) redoNext(); }
+    else if (drTid && drPicks.length) {
+      if (n >= 0) { const o = drCur < 0 ? null : drawer.querySelectorAll('#drMcqs .mcq')[drCur].querySelectorAll('.mcq-o')[n]; if (o) o.click(); }
+      else if (next || prev) studyGo(next ? 1 : -1); else studySave();
+    } else return;
+    e.preventDefault();
+  });
+  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
     mockBack = null;
+    clearInterval(frame.timer);
+    cbt = null;
+    renderMistakes();
+    if (redo) { redo = null; return; }
+    if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]').focus({ preventScroll: true }); return; }
     if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
     if (mock) {
       clearInterval(mock.timer);
@@ -1279,11 +1760,18 @@
     if (back) back.focus({ preventScroll: true });
   });
   drawer.addEventListener('click', async e => {
+    if (e.target.closest('[data-focus]')) { setFocus(!state.focus); return; }
+    if (e.target.closest('[data-save]')) return;
+    if (redo) { redoClick(e); return; }
+    if (sim) { simClick(e); return; }
     if (mock) { mockClick(e); return; }
     if (drill) { drillClick(e); return; }
     if (e.target.closest('[data-mback]')) { showMockResult(mockBack.at, mockBack.top); return; }
     if (e.target === drawer || e.target.closest('[data-close]')) { drawer.close(); return; }
     if (e.target.closest('[data-retry]')) { openStudy(drTid); return; }
+    const go = e.target.closest('[data-sgo]');
+    if (go) { studyGo(Number(go.dataset.sgo)); return; }
+    if (e.target.closest('[data-ssave]')) { studySave(); return; }
     const m = e.target.closest('[data-dlvl]');
     if (m) {
       commit(s => { s.mastery[drTid] = Number(m.dataset.dlvl); });
@@ -1298,11 +1786,10 @@
     const box = opt.closest('.mcq'), i = Number(box.dataset.i), q = qs.mcqs[i], pick = Number(opt.dataset.o);
     if (drPicks[i] !== null) return;
     drPicks[i] = pick;
-    box.querySelectorAll('.mcq-o').forEach((b, j) => {
-      b.disabled = true;
-      if (j === q.answer) b.classList.add('right'); else if (j === pick) b.classList.add('wrong');
-    });
-    box.querySelector('.mcq-why').innerHTML = `<strong>${pick === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+    paintAnswer(box, q, pick);
+    drCur = i;
+    drawer.querySelectorAll('#drMcqs .mcq').forEach((b, k) => b.classList.toggle('cur', k === i));
+    if (pick !== q.answer) { commit(s => logWrong(s, `${tid}:${i}`, 'Study drawer')); refreshSaves(); }
     const done = drPicks.filter(x => x !== null).length, right = drPicks.filter((x, k) => x === qs.mcqs[k].answer).length;
     const finished = done === qs.mcqs.length;
     document.getElementById('drScore').innerHTML = `Score ${right}/${done}${finished ? ' <button class="btn" data-again style="margin-left:8px;">Try again</button>' : ''}`;
@@ -1407,6 +1894,12 @@
     loadArenaPrompt();
 
     const ta = document.getElementById('arTextarea');
+    document.getElementById('arExamType').addEventListener('change', e => {
+      const v = e.target.checked ? 'off' : 'on';
+      ta.spellcheck = !e.target.checked;
+      ta.setAttribute('autocorrect', v);
+      ta.setAttribute('autocapitalize', e.target.checked ? 'off' : 'sentences');
+    });
     ta.addEventListener('input', () => {
       updateArenaWords();
       if (arCurrent) {
@@ -1428,7 +1921,7 @@
       }
     }, { passive: false });
 
-    document.getElementById('arModes').innerHTML = [['full', 'Full 60-min protocol']]
+    document.getElementById('arModes').innerHTML = [['full', 'Staged 60-min protocol']]
       .concat(protoStages().map((s, i) => [String(i), `${s.label} · ${s.mins}m`]).slice(0, 3))
       .map(([k, l]) => `<button class="btn sm" data-mode="${k}">${esc(l)}</button>`).join('');
     document.getElementById('arModes').addEventListener('click', e => {
@@ -1522,22 +2015,11 @@
     updateArenaWords();
   }
   function updateArenaWords() {
-    const txt = document.getElementById('arTextarea').value.trim();
-    const wc = txt ? txt.split(/\s+/).length : 0;
-    const wEl = document.getElementById('arWords');
-    const tEl = document.getElementById('arTarget');
-    wEl.textContent = `${wc} word${wc===1?'':'s'}`;
-    let lo = 175, hi = 275, label = 'Target: 5 × 35–55w';
-    if (arCurrent && arCurrent.kind === 'essay') { lo = 250; hi = 300; label = 'Target: 250–300w'; }
-    else if (arCurrent && arCurrent.kind === 'precis') {
-      const third = (arCurrent.source_words || 450) / 3;
-      lo = Math.ceil(third * 0.9); hi = Math.floor(third * 1.1); label = `Target: ${lo}–${hi}w`;
-    }
-    tEl.textContent = label;
-    wEl.className = 'badge';
-    if (wc >= lo && wc <= hi) wEl.classList.add('air1');
-    else if (wc > hi) wEl.classList.add('below');
-    else if (wc > 0) wEl.classList.add('sel');
+    if (!arCurrent) return;
+    const n = wordsIn(document.getElementById('arTextarea').value), b = band(arCurrent, n), w = document.getElementById('arWords');
+    w.className = 'badge ' + b.c;
+    w.textContent = `${n} word${n === 1 ? '' : 's'}${n ? ' · ' + b.m : ''}`;
+    document.getElementById('arTarget').textContent = 'Zone: ' + b.t;
   }
 
   // --- PHASE 1 SPEED TRACKER ---
@@ -1693,7 +2175,7 @@
       try {
         const parsed = JSON.parse(r.result);
         // A stray JSON file must not wipe saved progress.
-        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
+        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock','mistakes','pyq','sim'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
         const next = normState(parsed);
         commit(s => { Object.keys(s).forEach(k => delete s[k]); Object.assign(s, next); });
         renderFromState();
@@ -1713,6 +2195,9 @@
     renderFsrs();
     renderPhase1();
     renderMockCard();
+    renderMistakes();
+    renderSim();
+    if (pyqReady && !drawer.open) renderPyq();
     renderPlan();
     renderTraps();
   }
@@ -1735,7 +2220,7 @@
     // #topic=FIN-01 opens that topic's study drawer.
     if (raw.startsWith('topic=')) {
       const tid = decodeURIComponent(raw.slice(6));
-      if ((drill && drill.running) || (mock && mock.running)) { showToast('Finish or close the running test first'); return; }
+      if ((drill && drill.running) || (mock && mock.running) || (sim && sim.running)) { showToast('Finish or close the running test first'); return; }
       if (!PORTAL.micro_topics_84.some(t => t.id === tid)) { switchTab('vault', false); showToast('Topic not found'); return; }
       showTopicCard(tid, true); // no smooth scroll: it would keep moving behind the open drawer
       mockBack = null;
@@ -1743,13 +2228,13 @@
       return;
     }
     const [tabPart, qPart] = raw.split('?');
-    const card = { p1: 'p1Drills', p2: 'p2Mock' }[tabPart];
+    const card = { p1: 'p1Drills', p2: 'p2Mock', mistakes: 'mistakeVault', sim: 'p1Sim' }[tabPart];
     if (card) {
       switchTab('arena', false);
       setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
       return;
     }
-    if (['audit','vault','fsrs','arena','strategy'].includes(tabPart)) {
+    if (['audit','vault','fsrs','arena','strategy','pyq','sheet'].includes(tabPart)) {
       switchTab(tabPart, false);
     }
     if (qPart) {
@@ -1787,6 +2272,8 @@
       initArena();
       renderPhase1();
       renderMockCard();
+      renderMistakes();
+      renderSim();
       renderStrategy();
       labelTables();
       applyHash();

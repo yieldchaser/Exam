@@ -1,0 +1,4155 @@
+{
+ "meta": {
+  "basis": "SEBI does not publish its papers or answer keys. Questions tagged \"Memory-Based PYQ\" were recalled by candidates and published by coaching sites. They are reworded here, some options are rewritten, and every answer was checked again, so a few differ from the published keys. \"Official SEBI Handout\" marks sample questions printed by SEBI itself. The 2025–26 papers were held in January and February 2026.",
+  "sources": {
+   "handout26": {
+    "name": "SEBI Phase II information handout, Feb 2026",
+    "url": "https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770879184074.pdf"
+   },
+   "aj22": {
+    "name": "Anuj Jindal recalled paper, 2022",
+    "url": "https://anujjindal.in/wp-content/uploads/2024/04/SEBI-Question-Paper-Phase-II-paper-2-2022.pdf"
+   },
+   "et1ACT": {
+    "name": "EduTap recalled questions 2020–2025, Companies Act, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Company-Act-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2ACT": {
+    "name": "EduTap recalled questions 2020–2025, Companies Act, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Company-Act-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1ACC": {
+    "name": "EduTap recalled questions 2020–2025, Commerce & Accountancy, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Commerce-Accounts-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2ACC": {
+    "name": "EduTap recalled questions 2020–2025, Commerce & Accountancy, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Commerce-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1CST": {
+    "name": "EduTap recalled questions 2020–2025, Costing, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Costing-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2CST": {
+    "name": "EduTap recalled questions 2020–2025, Costing, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Costing-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1FIN": {
+    "name": "EduTap recalled questions 2020–2025, Finance, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Finance-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2FIN": {
+    "name": "EduTap recalled questions 2020–2025, Finance, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Finance-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1ECO": {
+    "name": "EduTap recalled questions 2020–2025, Economics, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Economy-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2ECO": {
+    "name": "EduTap recalled questions 2020–2025, Economics, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Economy-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1MGT": {
+    "name": "EduTap recalled questions 2020–2025, Management, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Management-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "et2MGT": {
+    "name": "EduTap recalled questions 2020–2025, Management, Phase 2",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Management-Previous-Year-Papers-Phase-2-Book.pdf"
+   },
+   "et1QNT": {
+    "name": "EduTap recalled questions 2020–2025, Quant, Phase 1",
+    "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Quant-Previous-Year-Papers-Phase-1-Book.pdf"
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "PYQ-001",
+   "label": "Official SEBI Handout",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-16",
+   "q": "What does the Q ratio measure?",
+   "options": [
+    "Overall earnings on average total assets",
+    "Profit available per equity share",
+    "Earnings on fixed assets and long-term liabilities",
+    "Market value of equity and debt against the replacement cost of all assets",
+    "Market value against book value per equity share"
+   ],
+   "answer": 3,
+   "why": "Tobin's q compares market value with replacement cost. Above 1, new investment pays. The last option is the price-to-book ratio, the planned trap.",
+   "src": "handout26"
+  },
+  {
+   "id": "PYQ-002",
+   "label": "Official SEBI Handout",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-01",
+   "q": "Under the NPS, a non-government subscriber stays in the system until what age, unless they exercise an exit option in the manner PFRDA specifies?",
+   "options": [
+    "90",
+    "85",
+    "80",
+    "75",
+    "70"
+   ],
+   "answer": 1,
+   "why": "85 since the December 2025 amendment. The old limit was 75.",
+   "src": "handout26"
+  },
+  {
+   "id": "PYQ-003",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-01",
+   "q": "Which section of the Companies Act, 2013 gives SEBI its powers over the issue and transfer of securities of listed companies?",
+   "options": [
+    "Section 8",
+    "Section 47",
+    "Section 144",
+    "Section 182",
+    "Section 24"
+   ],
+   "answer": 4,
+   "why": "Section 24 gives SEBI the issue, transfer and non-payment of dividend for listed and to-be-listed companies.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-004",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-04",
+   "q": "A company wants to reduce its share capital. Which member approval does it need?",
+   "options": [
+    "No approval",
+    "Unanimous consent",
+    "Board resolution only",
+    "Special resolution",
+    "Ordinary resolution"
+   ],
+   "answer": 3,
+   "why": "Section 66 needs a special resolution, and then confirmation by the Tribunal.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-005",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "The NCLT President and the NCLAT Chairperson are appointed after consulting whom?",
+   "options": [
+    "The SEBI Chairperson",
+    "The Law Minister",
+    "The Attorney General",
+    "The Chief Justice of India",
+    "The President of India"
+   ],
+   "answer": 3,
+   "why": "Section 412: appointment follows consultation with the Chief Justice of India.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-006",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-09",
+   "q": "How long can one term of an independent director last, before a special resolution is needed for reappointment?",
+   "options": [
+    "3 years",
+    "5 years",
+    "6 years",
+    "7 years",
+    "10 years"
+   ],
+   "answer": 1,
+   "why": "Section 149(10): up to 5 consecutive years, then one more term by special resolution.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-007",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "Shares move to the IEPF when dividend on them stays unpaid or unclaimed for how many consecutive years?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": 3,
+   "why": "Section 124(6): seven consecutive years or more.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-008",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-07",
+   "q": "Who can be appointed the statutory auditor of a company under Section 141?",
+   "options": [
+    "A corporate lawyer",
+    "A company secretary",
+    "A chartered accountant",
+    "A cost accountant",
+    "A chief financial officer"
+   ],
+   "answer": 2,
+   "why": "Only a chartered accountant, or a firm where most partners practising in India are chartered accountants.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-009",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-04",
+   "q": "The transferor alone applies to transfer partly paid shares. The transferee has how long after receiving the company's notice to object?",
+   "options": [
+    "1 week",
+    "2 weeks",
+    "3 weeks",
+    "4 weeks",
+    "30 days"
+   ],
+   "answer": 1,
+   "why": "Section 56(3): two weeks from receipt of notice.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-010",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-09",
+   "q": "How many directors can small shareholders elect to the board of a listed company?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "why": "Section 151 allows one. Notice must come from 1,000 small shareholders or one-tenth of them, whichever is lower.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-011",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-12",
+   "q": "What is the minimum written notice for a board meeting?",
+   "options": [
+    "3 days",
+    "5 days",
+    "7 days",
+    "15 days",
+    "21 days"
+   ],
+   "answer": 2,
+   "why": "Section 173(3): seven days. The 21-day figure is for a general meeting.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-012",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "What is the minimum number of directors on an Audit Committee?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "why": "Section 177(2): at least three, with independent directors in the majority.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-013",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-02",
+   "q": "Application money on a security must be at least what share of its nominal amount under the Companies Act?",
+   "options": [
+    "1%",
+    "2.5%",
+    "5%",
+    "10%",
+    "25%"
+   ],
+   "answer": 2,
+   "why": "Section 39(2): 5%, or another figure SEBI sets. ICDR asks for at least 25% of the issue price.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-014",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-09",
+   "q": "Who among these cannot be an independent director?",
+   "options": [
+    "A managing director",
+    "A whole-time director",
+    "A nominee director",
+    "All of these",
+    "None of these"
+   ],
+   "answer": 3,
+   "why": "Section 149(6) rules out all three.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-015",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-03",
+   "q": "What is the general maximum tenure of preference shares?",
+   "options": [
+    "10 years",
+    "15 years",
+    "20 years",
+    "25 years",
+    "30 years"
+   ],
+   "answer": 2,
+   "why": "Section 55: 20 years. Infrastructure projects can go up to 30.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-016",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-10",
+   "q": "A company must give the Registrar its directors' DINs within how many days of receiving them?",
+   "options": [
+    "7",
+    "10",
+    "15",
+    "30",
+    "45"
+   ],
+   "answer": 2,
+   "why": "Section 157(1): 15 days from the director's intimation.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-017",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "A committee is compulsory once a company has over 1,000 shareholders, debenture holders, deposit holders and other security holders. Which one?",
+   "options": [
+    "Risk Management Committee",
+    "CSR Committee",
+    "Resolution Committee",
+    "Stakeholders Relationship Committee",
+    "Audit Committee"
+   ],
+   "answer": 3,
+   "why": "Section 178(5). The test is more than 1,000 holders at any time in the financial year.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-018",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "An appeal from the NCLAT to the Supreme Court must be filed within how many days?",
+   "options": [
+    "30",
+    "45",
+    "60",
+    "90",
+    "120"
+   ],
+   "answer": 2,
+   "why": "Section 423: 60 days, on a question of law. NCLT to NCLAT is 45 days.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-019",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-04",
+   "q": "A signed and stamped securities transfer form must reach the company within how many days of execution?",
+   "options": [
+    "30",
+    "45",
+    "60",
+    "90",
+    "120"
+   ],
+   "answer": 2,
+   "why": "Section 56(1): 60 days.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-020",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-07",
+   "q": "An auditor has acted fraudulently. Which authority can order the company to change the auditor?",
+   "options": [
+    "The Central Government",
+    "A District Court",
+    "The Tribunal",
+    "The CAG",
+    "The Registrar"
+   ],
+   "answer": 2,
+   "why": "Section 140(5) gives this power to the Tribunal. Ordinary early removal needs a special resolution and Central Government approval.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-021",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-07",
+   "q": "A firm can be appointed auditor in its firm name if how many of its partners practising in India are qualified?",
+   "options": [
+    "All",
+    "A majority",
+    "Half",
+    "Any one",
+    "Two"
+   ],
+   "answer": 1,
+   "why": "Section 141(1): the majority of partners practising in India.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-022",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "Declared dividend must be deposited in a separate bank account within how many days?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "30"
+   ],
+   "answer": 1,
+   "why": "Section 123(4): 5 days. The 7 days is for moving unpaid dividend after the 30-day payment window.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-023",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-05",
+   "q": "Before offering debentures to more than 500 persons, whom must the company appoint?",
+   "options": [
+    "A financial adviser",
+    "A registered valuer",
+    "A cost auditor",
+    "A debenture trustee",
+    "A company secretary"
+   ],
+   "answer": 3,
+   "why": "Section 71(5).",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-024",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "Loans, guarantees and investments under Section 186 need a special resolution above which limit?",
+   "options": [
+    "50% of paid-up capital, free reserves and premium, or 75% of free reserves and premium, whichever is more",
+    "60% of paid-up capital, free reserves and premium, or 100% of free reserves and premium, whichever is more",
+    "60% and 100% as above, whichever is less",
+    "70% and 80% as above, whichever is more",
+    "40% and 90% as above, whichever is more"
+   ],
+   "answer": 1,
+   "why": "Section 186(2): 60% or 100%, whichever is more.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-025",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-11",
+   "q": "An alternate director can act for a director who will be away from India for at least how long?",
+   "options": [
+    "1 month",
+    "2 months",
+    "3 months",
+    "6 months",
+    "12 months"
+   ],
+   "answer": 2,
+   "why": "Section 161(2): not less than three months.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-026",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "The NCLT can correct a mistake apparent from the record within what time of its order?",
+   "options": [
+    "6 months",
+    "1 year",
+    "2 years",
+    "3 years",
+    "5 years"
+   ],
+   "answer": 2,
+   "why": "Section 420(2). No correction once an appeal has been filed.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-027",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "Which of these can the IEPF be used for? (1) Refunding unclaimed dividends and matured deposits (2) Investor education (3) Distributing disgorged amounts to identifiable investors (4) Reimbursing legal expenses in class action suits",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 4,
+   "why": "Section 125(3) lists all four. The published key says 1, 2 and 3, and misses clause (d) on class actions.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-028",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-08",
+   "q": "Which services is the statutory auditor barred from giving the company? (1) Bookkeeping (2) Internal audit (3) Investment advisory (4) Management services",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "2, 3 and 4 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 4,
+   "why": "Section 144 bars all four, for the holding and subsidiary company too.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-029",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "Dividend stays unpaid for (i) days after declaration. The company moves it within (ii) days to the (iii).",
+   "options": [
+    "15; 7; IEPF",
+    "30; 10; Dividend Reserve Account",
+    "30; 7; Unpaid Dividend Account",
+    "60; 7; IEPF",
+    "30; 7; Dividend Equalisation Reserve"
+   ],
+   "answer": 2,
+   "why": "Section 124(1). The IEPF comes only after seven years.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-030",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-03",
+   "q": "Which use of securities premium does Section 52 allow?",
+   "options": [
+    "Writing off trading losses",
+    "Issuing fully paid bonus shares",
+    "Meeting routine operating costs",
+    "Lending to directors",
+    "Paying a cash dividend"
+   ],
+   "answer": 1,
+   "why": "Section 52(2) also allows preliminary expenses, issue costs, premium on redemption and buyback.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-031",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-02",
+   "q": "A company raises ₹150 crore in an IPO. What minimum subscription must it receive?",
+   "options": [
+    "₹112.5 crore",
+    "₹120 crore",
+    "₹127.5 crore",
+    "₹135 crore",
+    "₹150 crore"
+   ],
+   "answer": 3,
+   "why": "90% of the issue. The original also asked for application money: the Act says 5% of nominal value, ICDR says 25% of the issue price. The published key used 5%.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-032",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-04",
+   "q": "A company fraudulently issues duplicate certificates for shares with a face value of ₹1 crore. What is its minimum fine?",
+   "options": [
+    "₹1 crore",
+    "₹2 crore",
+    "₹3 crore",
+    "₹5 crore",
+    "₹10 crore"
+   ],
+   "answer": 3,
+   "why": "Section 46(5): at least 5 times the face value, up to 10 times or ₹10 crore, whichever is higher.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-033",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-12",
+   "q": "A general meeting set for 19 September lacks a quorum after half an hour, and the Articles are silent. When is the adjourned meeting?",
+   "options": [
+    "20 September",
+    "24 September",
+    "26 September",
+    "3 October",
+    "19 October"
+   ],
+   "answer": 2,
+   "why": "Section 103(2): same day next week, same time and place. Board meetings follow the same rule under Section 174(4).",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-034",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "Who recommends appointments of directors and key managerial personnel, and who does so if that committee is not required?",
+   "options": [
+    "Audit Committee, then shareholders",
+    "Stakeholders Relationship Committee, then the company secretary",
+    "Risk Management Committee, then the managing director",
+    "Nomination and Remuneration Committee, then the Board",
+    "The Board, then the Audit Committee"
+   ],
+   "answer": 3,
+   "why": "Section 178, and Schedule IV where independent directors are concerned.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-035",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "Who appoints a registered valuer for a valuation needed under the Companies Act?",
+   "options": [
+    "The Audit Committee, or the Board if there is none",
+    "The Registrar",
+    "The Central Government",
+    "The company secretary",
+    "Shareholders only"
+   ],
+   "answer": 0,
+   "why": "Section 247(1). The published key says the Central Government, which does not match the Act.",
+   "src": "et2ACT"
+  },
+  {
+   "id": "PYQ-036",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-12",
+   "q": "What is the quorum for a board meeting?",
+   "options": [
+    "Two-thirds",
+    "One-fourth or 2, whichever is higher",
+    "One-third or 2 directors, whichever is higher",
+    "One-half or 2, whichever is higher",
+    "One-third or 3, whichever is higher"
+   ],
+   "answer": 2,
+   "why": "Section 174(1). A fraction is rounded up to one.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-037",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-07",
+   "q": "An auditor appointed at the first AGM holds office until the end of which AGM?",
+   "options": [
+    "Tenth",
+    "Fourth",
+    "Fifth",
+    "Third",
+    "Sixth"
+   ],
+   "answer": 4,
+   "why": "Section 139(1): five years, so the sixth AGM. Fifth is the trap.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-038",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "What is the minimum qualification for NCLT President?",
+   "options": [
+    "High Court judge for 5 years",
+    "District judge for 5 years",
+    "Advocate for 10 years",
+    "District judge for 10 years",
+    "High Court judge for 10 years"
+   ],
+   "answer": 0,
+   "why": "Section 409(2). It came up again in 2025–26.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-039",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-01",
+   "q": "How can a company vary the terms of a contract mentioned in its prospectus?",
+   "options": [
+    "Tribunal order",
+    "Board approval",
+    "Ordinary resolution in general meeting",
+    "SEBI approval only",
+    "Special resolution in general meeting"
+   ],
+   "answer": 4,
+   "why": "Section 27. Dissenting shareholders must get an exit offer.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-040",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-03",
+   "q": "A member's vote on a poll is in proportion to their share of which capital?",
+   "options": [
+    "Authorised",
+    "Called-up",
+    "Subscribed",
+    "Issued",
+    "Paid-up equity"
+   ],
+   "answer": 4,
+   "why": "Section 47(1)(b).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-041",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "A director knowingly lets a declared dividend go unpaid. What is the punishment?",
+   "options": [
+    "Up to 2 years and at least ₹1,000 a day",
+    "Up to 5 years and ₹1,000 a day",
+    "Up to 2 years and ₹2,000 a day",
+    "Up to 1 year and ₹500 a day",
+    "Up to 3 years and ₹1,000 a day"
+   ],
+   "answer": 0,
+   "why": "Section 127. The company also pays 18% simple interest.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-042",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-09",
+   "q": "A resident director must stay in India for at least how many days in the financial year?",
+   "options": [
+    "120",
+    "182",
+    "210",
+    "240",
+    "300"
+   ],
+   "answer": 1,
+   "why": "Section 149(3).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-043",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "An appeal from the NCLT to the NCLAT must be filed within how many days?",
+   "options": [
+    "30",
+    "45",
+    "60",
+    "90",
+    "120"
+   ],
+   "answer": 1,
+   "why": "Section 421(3): 45 days, plus up to 45 more for sufficient cause.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-044",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-03",
+   "q": "How long are sweat equity shares locked in?",
+   "options": [
+    "1 year",
+    "2 years",
+    "3 years",
+    "4 years",
+    "5 years"
+   ],
+   "answer": 2,
+   "why": "Rule 8: three years from allotment.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-045",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-07",
+   "q": "An auditor is to be removed before the term ends. Besides a special resolution, whose prior approval is needed?",
+   "options": [
+    "The CAG",
+    "The Central Government",
+    "The Board",
+    "The Tribunal",
+    "The Registrar"
+   ],
+   "answer": 1,
+   "why": "Section 140(1). Approval comes first, then the resolution.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-046",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-03",
+   "q": "When can a company issue shares at a discount?",
+   "options": [
+    "With AGM approval",
+    "By a court-ordered meeting",
+    "Under an ESOP",
+    "In an IPO",
+    "To creditors when debt is converted under a statutory resolution plan or RBI-guided restructuring"
+   ],
+   "answer": 4,
+   "why": "Section 53(2A). Sweat equity under Section 54 is the other exception.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-047",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-04",
+   "q": "How long must a rights offer stay open?",
+   "options": [
+    "5 to 15 days",
+    "15 to 45 days",
+    "7 to 30 days",
+    "10 to 20 days",
+    "30 to 45 days"
+   ],
+   "answer": 2,
+   "why": "The recalled answer was 15 to 30 days, from the text of Section 62. Rule 12A cut the minimum to 7 days in 2021, so 7 to 30 is right now.",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-048",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-09",
+   "q": "What is the minimum number of directors in a public, private and one person company, and the maximum without a special resolution?",
+   "options": [
+    "5, 3, 1 and 15",
+    "3, 3, 1 and 15",
+    "3, 2, 1 and 15",
+    "5, 3, 1 and 11",
+    "3, 2, 1 and 12"
+   ],
+   "answer": 2,
+   "why": "Section 149(1).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-049",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-12",
+   "q": "The first board meeting must be within (i) days of incorporation. After that, (ii) meetings a year with gaps of at most (iii) days.",
+   "options": [
+    "45; 5; 120",
+    "30; 4; 120",
+    "30; 4; 90",
+    "45; 4; 125",
+    "30; 5; 100"
+   ],
+   "answer": 1,
+   "why": "Section 173(1).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-050",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "Excess CSR spending can be set off against the obligation of how many following financial years?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "why": "Section 135(5) and Rule 7(3).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-051",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-01",
+   "q": "A red herring prospectus must be filed with the Registrar at least how many days before the offer opens?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "why": "Section 32(2).",
+   "src": "et1ACT"
+  },
+  {
+   "id": "PYQ-052",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "A machine costs ₹15 lakh. Cartage is ₹2,000, freight ₹25,000, installation ₹40,000 and testing ₹18,000. What is its total cost?",
+   "options": [
+    "₹15.27 lakh",
+    "₹15.45 lakh",
+    "₹15.67 lakh",
+    "₹15.85 lakh",
+    "₹15.00 lakh"
+   ],
+   "answer": 3,
+   "why": "All four costs bring the asset to working condition, so ₹85,000 is added.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-053",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-08",
+   "q": "Net profit is ₹30,000. Debtors fall by ₹2,500 and creditors fall by ₹7,500. What is cash flow from operations?",
+   "options": [
+    "₹20,000",
+    "₹25,000",
+    "₹27,500",
+    "₹32,500",
+    "₹40,000"
+   ],
+   "answer": 1,
+   "why": "30,000 + 2,500 − 7,500 = ₹25,000.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-054",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-11",
+   "q": "The net profit ratio is 5% and return on assets is 9%. What is the total assets turnover?",
+   "options": [
+    "0.45",
+    "1.4",
+    "1.7",
+    "1.8",
+    "2.3"
+   ],
+   "answer": 3,
+   "why": "Return on assets = margin × turnover, so 9 ÷ 5 = 1.8 times.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-055",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-02",
+   "q": "Profit left on forfeited shares after reissue goes to which account?",
+   "options": [
+    "Debenture redemption reserve",
+    "Securities premium",
+    "General reserve",
+    "Capital reserve",
+    "Profit and loss"
+   ],
+   "answer": 3,
+   "why": "It is a capital profit, so it goes to capital reserve.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-056",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-07",
+   "q": "Long-term borrowings that mature within the year appear under which head?",
+   "options": [
+    "Long-term provisions",
+    "Current assets",
+    "Long-term borrowings",
+    "Reserves and surplus",
+    "Current liabilities"
+   ],
+   "answer": 4,
+   "why": "Schedule III shows current maturities of long-term debt within short-term borrowings.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-057",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-14",
+   "q": "Which statement about provisions is INCORRECT?",
+   "options": [
+    "It needs a substantial degree of estimation",
+    "It is recognised as an expense",
+    "It can be current or non-current",
+    "A provision is a present obligation from past events",
+    "It is a sum set aside from profits for expected future losses"
+   ],
+   "answer": 4,
+   "why": "Future operating losses are not provided for under Ind AS 37. Setting profit aside describes a reserve.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-058",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-01",
+   "q": "On the cash basis for 2020-21: credit sales ₹90,000, salary paid ₹25,000, advance received for 2022-23 ₹40,000, and an airline ticket bought in March 2021 for October 2022 ₹6,500. What is the profit?",
+   "options": [
+    "−₹25,000",
+    "₹7,700",
+    "₹8,500",
+    "₹15,000",
+    "₹98,500"
+   ],
+   "answer": 2,
+   "why": "40,000 − 25,000 − 6,500 = ₹8,500. Credit sales are ignored and timing does not matter.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-059",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-10",
+   "q": "Profit after tax is ₹60,000, tax is 40%, and there is ₹10 lakh of 15% debt. What is interest cover?",
+   "options": [
+    "1.40",
+    "1.50",
+    "1.67",
+    "2.50",
+    "2.67"
+   ],
+   "answer": 2,
+   "why": "Profit before tax is 1,00,000 and interest 1,50,000, so 2,50,000 ÷ 1,50,000 = 1.67. EduTap's key says 1.5, which the figures do not support.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-060",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-11",
+   "q": "A company has 70,000 shares of ₹10, retained profit of ₹1,75,000 and a market price of ₹13. What is book value per share?",
+   "options": [
+    "₹9.5",
+    "₹10",
+    "₹11",
+    "₹12.5",
+    "₹13"
+   ],
+   "answer": 3,
+   "why": "(7,00,000 + 1,75,000) ÷ 70,000 = ₹12.5. Market price is a distractor.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-061",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-11",
+   "q": "Sales ₹1,00,000, purchases ₹75,000, purchase returns ₹2,000, carriage inward ₹2,000, wages ₹5,000, salary ₹15,000, and stock fell by ₹10,000. What is the gross profit ratio?",
+   "options": [
+    "5%",
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ],
+   "answer": 1,
+   "why": "Cost of goods sold = 75,000 − 2,000 + 2,000 + 5,000 + 10,000 = 90,000. Salary comes below gross profit.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-062",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-06",
+   "q": "1,000 units are bought at ₹1,200 less 5% trade discount. A 3% cash discount is offered for early payment. Customs duty is ₹50 a unit and delivery ₹6,000. What is inventory cost, treating the cash discount as finance income?",
+   "options": [
+    "₹10,90,000",
+    "₹11,40,000",
+    "₹11,61,800",
+    "₹11,96,000",
+    "₹12,56,000"
+   ],
+   "answer": 3,
+   "why": "11,40,000 + 50,000 + 6,000 = ₹11,96,000. Both published keys leave the cash discount out of cost.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-063",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "A ₹12 lakh machine has a 10-year life, straight line, no residual value. After 5 years it is revalued up by ₹1,20,000 and has 8 years left. What is depreciation in year 6?",
+   "options": [
+    "₹75,000",
+    "₹90,000",
+    "₹1,00,000",
+    "₹1,20,000",
+    "₹1,44,000"
+   ],
+   "answer": 1,
+   "why": "(6,00,000 + 1,20,000) ÷ 8 = ₹90,000.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-064",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-13",
+   "q": "A loan of ₹70 crore was taken at ₹70 a dollar. At year end the rate is ₹72.50 and nothing has been repaid. What is the exchange result?",
+   "options": [
+    "No effect",
+    "Gain of ₹1 crore",
+    "Loss of ₹1 crore",
+    "Loss of ₹2.5 crore",
+    "Gain of ₹2.5 crore"
+   ],
+   "answer": 3,
+   "why": "The loan is $1 crore. A weaker rupee raises the liability by ₹2.5 crore.",
+   "src": "aj22"
+  },
+  {
+   "id": "PYQ-065",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-13",
+   "q": "Which of these is NOT a qualitative characteristic of accounting information?",
+   "options": [
+    "Conformity",
+    "Reliability",
+    "Comparability",
+    "Understandability",
+    "Relevance"
+   ],
+   "answer": 0,
+   "why": "Conformity is not on the list in the framework.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-066",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-02",
+   "q": "1,00,000 shares of ₹10 are issued at a 10% premium. How much goes to securities premium?",
+   "options": [
+    "₹10,000",
+    "₹90,000",
+    "₹1,00,000",
+    "₹10,00,000",
+    "₹11,00,000"
+   ],
+   "answer": 2,
+   "why": "₹1 × 1,00,000 shares.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-067",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-03",
+   "q": "2,00,000 rights shares of ₹10 are issued at a 20% premium. What is credited to share capital and securities premium?",
+   "options": [
+    "₹20,00,000 and ₹4,00,000",
+    "₹24,00,000 and nil",
+    "₹16,00,000 and ₹4,00,000",
+    "₹18,00,000 and ₹4,00,000",
+    "₹20,00,000 and ₹2,00,000"
+   ],
+   "answer": 0,
+   "why": "Bank is debited ₹24,00,000. Only face value goes to share capital.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-068",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-09",
+   "q": "Which of these is an application of funds?",
+   "options": [
+    "A long-term loan taken",
+    "Issue of shares",
+    "Sale of fixed assets",
+    "A fall in working capital",
+    "A rise in working capital"
+   ],
+   "answer": 4,
+   "why": "More money tied up in working capital is a use of funds.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-069",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-08",
+   "q": "Cash flows from gaining or losing control of a subsidiary are classed as what?",
+   "options": [
+    "Investing",
+    "Operating and financing",
+    "Financing",
+    "A non-cash item",
+    "Operating"
+   ],
+   "answer": 0,
+   "why": "Ind AS 7 shows them separately under investing.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-070",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-13",
+   "q": "Under Ind AS 21, a non-monetary item held at historical cost in foreign currency is translated at which rate?",
+   "options": [
+    "Settlement rate",
+    "Average rate",
+    "Transaction-date rate",
+    "Forward rate",
+    "Closing rate"
+   ],
+   "answer": 2,
+   "why": "Monetary items use the closing rate. Fair-valued non-monetary items use the rate when fair value was measured.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-071",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-01",
+   "q": "Ind AS 105 deals with what?",
+   "options": [
+    "Leases",
+    "Fair value measurement",
+    "Revenue",
+    "Non-current assets held for sale and discontinued operations",
+    "Consolidated statements"
+   ],
+   "answer": 3,
+   "why": "Such assets are held at the lower of carrying amount and fair value less costs to sell, and depreciation stops.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-072",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-11",
+   "q": "Net working capital is ₹20 lakh and sales are ₹120 lakh. What is working capital turnover?",
+   "options": [
+    "4 times",
+    "5 times",
+    "6 times",
+    "7 times",
+    "8 times"
+   ],
+   "answer": 2,
+   "why": "120 ÷ 20.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-073",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-10",
+   "q": "A low cash conversion cycle means what?",
+   "options": [
+    "High inventory",
+    "Invested money turns back into cash quickly",
+    "High receivables",
+    "Heavy short-term borrowing",
+    "A cash crunch"
+   ],
+   "answer": 1,
+   "why": "Cycle = inventory days + receivable days − payable days.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-074",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-06",
+   "q": "Which of these does AS 2 treat as inventory? (1) Finished goods (2) Work in progress (3) Raw materials and supplies (4) Work in progress under construction contracts",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 2 and 4 only",
+    "2, 3 and 4 only",
+    "1 and 3 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 0,
+   "why": "Construction contract work is outside AS 2 and falls under AS 7.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-075",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Which cost is NOT part of property, plant and equipment under AS 10?",
+   "options": [
+    "Advertising a new product",
+    "Initial delivery",
+    "Professional fees",
+    "Installation",
+    "Site preparation"
+   ],
+   "answer": 0,
+   "why": "Costs of launching a product are expensed.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-076",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Which of these fall under AS 10? (1) Plant and machinery (2) Bearer plants (3) Mining rights (4) Produce on bearer plants",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": 1,
+   "why": "Bearer plants are included, but their produce and mineral rights are not.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-077",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-06",
+   "q": "Work in progress cost ₹15,000. It needs ₹10,000 more to finish, will sell for ₹25,000, and brokerage is 4%. At what value is it carried?",
+   "options": [
+    "₹10,000",
+    "₹14,000",
+    "₹15,000",
+    "₹24,000",
+    "₹25,000"
+   ],
+   "answer": 1,
+   "why": "Net realisable value = 25,000 − 10,000 − 1,000 = 14,000, below cost.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-078",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-12",
+   "q": "AS 9 recognises interest income on what basis?",
+   "options": [
+    "Year-end only",
+    "Completion",
+    "Receipt",
+    "Management approval",
+    "Time proportion"
+   ],
+   "answer": 4,
+   "why": "Time proportion, on the amount outstanding and the rate. Royalties accrue under the agreement and dividends when the right to receive arises.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-079",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "If one item of plant is revalued, what else must be revalued?",
+   "options": [
+    "Nothing else",
+    "Other high-value assets",
+    "The entire class it belongs to",
+    "Only fully depreciated assets",
+    "All fixed assets"
+   ],
+   "answer": 2,
+   "why": "This stops selective revaluation.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-080",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-03",
+   "q": "A shareholder has 5,000 shares and the company issues a 2-for-5 bonus. How many shares will they hold?",
+   "options": [
+    "6,000",
+    "6,500",
+    "7,000",
+    "7,500",
+    "12,500"
+   ],
+   "answer": 2,
+   "why": "5,000 × 2/5 = 2,000 extra shares.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-081",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-08",
+   "q": "Which cash flow method must insurers in India use?",
+   "options": [
+    "Direct",
+    "Indirect",
+    "Either one",
+    "Fund flow",
+    "Accrual"
+   ],
+   "answer": 0,
+   "why": "The insurance regulator asks for the direct method. Listed companies use the indirect method.",
+   "src": "et2ACC"
+  },
+  {
+   "id": "PYQ-082",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-07",
+   "q": "Which of these is shown as a commitment in the notes?",
+   "options": [
+    "A claim not acknowledged as debt",
+    "A guarantee given",
+    "Arrears of cumulative dividend",
+    "Dividend proposed after year end",
+    "Uncalled liability on partly paid shares held"
+   ],
+   "answer": 4,
+   "why": "Schedule III lists commitments separately from contingent liabilities such as guarantees and claims.",
+   "src": "et1ACC"
+  },
+  {
+   "id": "PYQ-083",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-10",
+   "q": "Current assets are ₹8,00,000, stock ₹2,00,000 and current liabilities ₹4,80,000. What is the quick ratio?",
+   "options": [
+    "0.75",
+    "1.00",
+    "1.25",
+    "1.50",
+    "1.67"
+   ],
+   "answer": 2,
+   "why": "(8,00,000 − 2,00,000) ÷ 4,80,000. 1.67 is the current ratio.",
+   "src": "et1ACC"
+  },
+  {
+   "id": "PYQ-084",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Depreciation starts when an asset is what?",
+   "options": [
+    "Paid for",
+    "Insured",
+    "Available for use",
+    "Purchased",
+    "Put to profitable use"
+   ],
+   "answer": 2,
+   "why": "Available for use, even if it is idle.",
+   "src": "et1ACC"
+  },
+  {
+   "id": "PYQ-085",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-06",
+   "q": "How does AS 2 treat abnormal waste?",
+   "options": [
+    "Expenses it in the period",
+    "Adds it to inventory cost",
+    "Adjusts it against reserves",
+    "Defers it",
+    "Capitalises it"
+   ],
+   "answer": 0,
+   "why": "Normal loss is absorbed by good units. Abnormal loss is expensed.",
+   "src": "et1ACC"
+  },
+  {
+   "id": "PYQ-086",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Plant cost ₹10,00,000, accumulated depreciation is ₹5,50,000 and fair value is ₹6,50,000. What is the revaluation surplus?",
+   "options": [
+    "₹1,00,000",
+    "₹1,50,000",
+    "₹2,00,000",
+    "₹4,50,000",
+    "₹5,50,000"
+   ],
+   "answer": 2,
+   "why": "Carrying amount is ₹4,50,000, so the surplus is ₹2,00,000.",
+   "src": "et1ACC"
+  },
+  {
+   "id": "PYQ-087",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-07",
+   "q": "8,000 units enter a process with 5% normal loss. 6,600 are transferred and 1,000 are in closing stock, 60% complete. What are the equivalent units?",
+   "options": [
+    "6,200",
+    "6,600",
+    "7,200",
+    "7,600",
+    "7,800"
+   ],
+   "answer": 2,
+   "why": "6,600 + 600. Normal loss earns no equivalent units.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-088",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Actual cost of 1,62,500 units is ₹3,00,000, which is ₹18,000 over budget. Fixed cost is ₹87,000, as budgeted. What was the budgeted variable cost per unit?",
+   "options": [
+    "₹1.10",
+    "₹1.20",
+    "₹1.31",
+    "₹1.42",
+    "₹1.74"
+   ],
+   "answer": 1,
+   "why": "(2,82,000 − 87,000) ÷ 1,62,500 = ₹1.20.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-089",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Price is ₹40, P/V ratio 40% and fixed cost ₹60,000. What is the break-even point in units?",
+   "options": [
+    "1,500",
+    "2,500",
+    "3,250",
+    "3,500",
+    "3,750"
+   ],
+   "answer": 4,
+   "why": "Contribution is ₹16 a unit. 60,000 ÷ 16 = 3,750.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-090",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-04",
+   "q": "Under- or over-absorbed overhead from normal causes, if large, is dealt with how?",
+   "options": [
+    "Shown as a reserve",
+    "Charged to financial profit and loss",
+    "Charged to costing profit and loss",
+    "Ignored",
+    "By a supplementary rate"
+   ],
+   "answer": 4,
+   "why": "Abnormal causes go to costing profit and loss instead.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-091",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "Direct material is ₹1,00,000, direct labour ₹68,000, fixed overhead ₹1,50,000 and variable overhead ₹24,000. What is prime cost?",
+   "options": [
+    "₹1,00,000",
+    "₹1,68,000",
+    "₹1,92,000",
+    "₹2,24,000",
+    "₹3,42,000"
+   ],
+   "answer": 1,
+   "why": "Prime cost holds direct costs only.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-092",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "List price is ₹30 with 10% trade discount. Material is ₹12, labour ₹6, variable expenses 50% of labour, and fixed cost ₹60,000. What is the break-even point in units?",
+   "options": [
+    "6,000",
+    "6,667",
+    "10,000",
+    "15,000",
+    "20,000"
+   ],
+   "answer": 2,
+   "why": "27 − 21 = ₹6 contribution. Forgetting the discount gives 6,667.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-093",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Which statement about marginal costing is INCORRECT?",
+   "options": [
+    "Fixed cost is treated as a period cost",
+    "Closing stock is valued at variable cost",
+    "Contribution is price less variable cost",
+    "It is a method of costing, like job costing",
+    "It helps in short-run decisions"
+   ],
+   "answer": 3,
+   "why": "It is a technique, usable with any method.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-094",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which is NOT a feature of cellular manufacturing?",
+   "options": [
+    "Short, focused flow",
+    "Machines grouped by product family",
+    "Smaller batches",
+    "More waste between processes",
+    "Easier quality control"
+   ],
+   "answer": 3,
+   "why": "Cells exist to cut movement and waiting.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-095",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "60,000 units are made and 50,000 sold. Material is ₹25, labour ₹20 and variable factory overhead ₹10 a unit. Variable administration is ₹5 a unit and fixed factory overhead ₹3,00,000. What is closing stock under absorption costing?",
+   "options": [
+    "₹5,00,000",
+    "₹5,50,000",
+    "₹6,00,000",
+    "₹6,50,000",
+    "₹7,00,000"
+   ],
+   "answer": 2,
+   "why": "10,000 × (25 + 20 + 10 + 5 fixed). Administration cost is left out.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-096",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-02",
+   "q": "100 units are bought at ₹20 and 200 at ₹22. Then 250 are issued. What is closing stock at the simple average price?",
+   "options": [
+    "₹1,000",
+    "₹1,050",
+    "₹1,067",
+    "₹1,100",
+    "₹1,150"
+   ],
+   "answer": 1,
+   "why": "50 × (20 + 22) ÷ 2. The weighted average would give ₹1,067.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-097",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "Material is ₹600, labour ₹150, set-up ₹200, factory overhead 20% of labour and selling overhead 10% of labour. What is the cost of production?",
+   "options": [
+    "₹780",
+    "₹950",
+    "₹980",
+    "₹995",
+    "₹1,010"
+   ],
+   "answer": 2,
+   "why": "600 + 150 + 200 + 30. Selling overhead comes after production.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-098",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "Cost is ₹30,000 at 70% capacity and ₹39,000 at 85%. What is the differential cost?",
+   "options": [
+    "₹7,500",
+    "₹8,000",
+    "₹9,000",
+    "₹10,000",
+    "₹6,000"
+   ],
+   "answer": 2,
+   "why": "Differential cost is the change in total cost.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-099",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-07",
+   "q": "Input is 300 units with 30% normal loss. Output is 190. What is the result?",
+   "options": [
+    "Abnormal gain of 20",
+    "Abnormal loss of 20",
+    "Neither",
+    "Abnormal gain of 30",
+    "Abnormal loss of 110"
+   ],
+   "answer": 1,
+   "why": "Expected output is 210, so 20 units are lost beyond normal.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-100",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Break-even sales are ₹20 lakh and fixed cost is ₹5 lakh. What is the P/V ratio?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%",
+    "40%"
+   ],
+   "answer": 2,
+   "why": "Fixed cost ÷ break-even sales.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-101",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Fixed cost is ₹1,50,000, target profit ₹20,000 and P/V ratio 50%. What sales are needed?",
+   "options": [
+    "₹3,00,000",
+    "₹3,20,000",
+    "₹3,40,000",
+    "₹3,60,000",
+    "₹2,60,000"
+   ],
+   "answer": 2,
+   "why": "(1,50,000 + 20,000) ÷ 0.5.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-102",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-05",
+   "q": "Which costing method suits a bicycle maker that assembles many separate parts?",
+   "options": [
+    "Process",
+    "Multiple or composite",
+    "Batch",
+    "Contract",
+    "Job"
+   ],
+   "answer": 1,
+   "why": "Each part may use its own method, so the final product needs composite costing.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-103",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-11",
+   "q": "Standard rate ₹2.50, actual rate ₹2.20, actual hours 500, standard hours 600. What is the labour rate variance?",
+   "options": [
+    "₹120 favourable",
+    "₹150 favourable",
+    "₹150 adverse",
+    "₹180 favourable",
+    "₹250 favourable"
+   ],
+   "answer": 1,
+   "why": "(2.50 − 2.20) × 500. Using standard hours gives the 180 trap.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-104",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "How is the success of Total Productive Maintenance measured?",
+   "options": [
+    "Net present value",
+    "Gross margin",
+    "Overall Equipment Effectiveness",
+    "Return on investment",
+    "Customer satisfaction"
+   ],
+   "answer": 2,
+   "why": "OEE = availability × performance × quality.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-105",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-11",
+   "q": "Standard hours 500, actual hours 475, actual rate ₹2, standard rate ₹2.20. What is the labour rate variance?",
+   "options": [
+    "₹50 favourable",
+    "₹55 favourable",
+    "₹95 adverse",
+    "₹95 favourable",
+    "₹100 favourable"
+   ],
+   "answer": 3,
+   "why": "(2.20 − 2.00) × 475.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-106",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Classic lean manufacturing names how many types of waste?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "why": "Seven in the Toyota list. Later authors add unused talent as the eighth.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-107",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which statement about Kaizen costing is INCORRECT?",
+   "options": [
+    "It reduces waste",
+    "It involves all employees",
+    "It works at the production stage",
+    "It seeks many small gains",
+    "It is only a short-term exercise"
+   ],
+   "answer": 4,
+   "why": "Kaizen is continuous. Target costing belongs to the design stage.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-108",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "What defect level does Six Sigma aim for?",
+   "options": [
+    "2.7 per million",
+    "3.4 per million",
+    "6 per million",
+    "233 per million",
+    "6,210 per million"
+   ],
+   "answer": 1,
+   "why": "3.4 defects per million opportunities. 233 is five sigma and 6,210 is four sigma.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-109",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-11",
+   "q": "A standard that assumes no waste, no idle time and top efficiency is called what?",
+   "options": [
+    "Normal",
+    "Attainable",
+    "Ideal",
+    "Basic",
+    "Current"
+   ],
+   "answer": 2,
+   "why": "It is rarely met, so it can demotivate.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-110",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which is NOT needed for just-in-time to work?",
+   "options": [
+    "Stable schedules",
+    "Few defects",
+    "Reliable suppliers",
+    "Large safety stock",
+    "Close supplier coordination"
+   ],
+   "answer": 3,
+   "why": "Holding large buffers is what just-in-time removes.",
+   "src": "et2CST"
+  },
+  {
+   "id": "PYQ-111",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which word does NOT belong in DMAIC?",
+   "options": [
+    "Improve",
+    "Define",
+    "Correct",
+    "Measure",
+    "Analyse"
+   ],
+   "answer": 2,
+   "why": "C is for Control.",
+   "src": "et1CST"
+  },
+  {
+   "id": "PYQ-112",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Activity-based costing assigns overhead on what basis?",
+   "options": [
+    "Cost drivers",
+    "Cost centres",
+    "Cost units",
+    "Direct labour hours only",
+    "Machine value"
+   ],
+   "answer": 0,
+   "why": "Costs go to activities first, then to products by driver use.",
+   "src": "et1CST"
+  },
+  {
+   "id": "PYQ-113",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "The P/V ratio is 0.3 and profit is ₹12,000. What is the margin of safety?",
+   "options": [
+    "₹3,600",
+    "₹8,400",
+    "₹36,000",
+    "₹40,000",
+    "₹48,000"
+   ],
+   "answer": 3,
+   "why": "Profit ÷ P/V ratio.",
+   "src": "et1CST"
+  },
+  {
+   "id": "PYQ-114",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-02",
+   "q": "Pareto analysis of inventory is another name for what?",
+   "options": [
+    "FSN",
+    "ABC",
+    "HML",
+    "VED",
+    "Just-in-time"
+   ],
+   "answer": 1,
+   "why": "A few items hold most of the value.",
+   "src": "et1CST"
+  },
+  {
+   "id": "PYQ-115",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "Interest on the owner's own funds, which is never paid, is an example of what?",
+   "options": [
+    "Sunk cost",
+    "Out-of-pocket cost",
+    "Imputed cost",
+    "Differential cost",
+    "Committed cost"
+   ],
+   "answer": 2,
+   "why": "It is also called notional cost.",
+   "src": "et1CST"
+  },
+  {
+   "id": "PYQ-116",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "A trader buys 10 lots of a Nifty call, 75 a lot, at a ₹50 premium. They exit at ₹80 and pay ₹225 in costs. What is the net profit?",
+   "options": [
+    "₹22,000",
+    "₹22,275",
+    "₹22,500",
+    "₹22,725",
+    "₹59,775"
+   ],
+   "answer": 1,
+   "why": "(80 − 50) × 750 − 225. Exams reuse this with the current lot size, so read the figure given.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-117",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "A hotel includes breakfast in the room price. What kind of GST supply is this?",
+   "options": [
+    "Exempt",
+    "Mixed",
+    "No supply",
+    "Nil-rated",
+    "Composite"
+   ],
+   "answer": 4,
+   "why": "The items are naturally bundled, and the room is the principal supply.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-118",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "What does open interest count?",
+   "options": [
+    "Contracts settled",
+    "Contracts traded today",
+    "Contracts still outstanding",
+    "Long positions only",
+    "Short positions only"
+   ],
+   "answer": 2,
+   "why": "Each open contract is counted once, not twice.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-119",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "A share is bought at ₹60 with 40% initial margin. Maintenance margin is 20%. At what price is the margin call?",
+   "options": [
+    "₹36",
+    "₹40",
+    "₹45",
+    "₹48",
+    "₹50"
+   ],
+   "answer": 2,
+   "why": "The loan is ₹36. (P − 36) ÷ P = 20% gives ₹45.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-120",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-07",
+   "q": "Which instrument lets a foreign investor that is not registered with SEBI gain exposure to Indian shares?",
+   "options": [
+    "Commercial paper",
+    "Participatory notes",
+    "Masala bonds",
+    "External commercial borrowing",
+    "Indian depository receipts"
+   ],
+   "answer": 1,
+   "why": "Registered foreign portfolio investors issue them, and KYC rules still apply.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-121",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-02",
+   "q": "Which is NOT a quantitative tool of the RBI?",
+   "options": [
+    "Repo",
+    "Credit rationing",
+    "Statutory liquidity ratio",
+    "Open market operations",
+    "Cash reserve ratio"
+   ],
+   "answer": 1,
+   "why": "Rationing is selective, or qualitative.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-122",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-13",
+   "q": "A TReDS platform must file assignment details with the Central Registry within how many days?",
+   "options": [
+    "7",
+    "10",
+    "15",
+    "20",
+    "30"
+   ],
+   "answer": 1,
+   "why": "10 days, under the amended Factoring Regulation Act.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-123",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-07",
+   "q": "What does interest rate parity say?",
+   "options": [
+    "Interest rates will converge",
+    "The same goods cost the same everywhere",
+    "Interest rate gaps are offset by the gap between forward and spot rates",
+    "Inflation is equal across countries",
+    "Exchange rates are fixed"
+   ],
+   "answer": 2,
+   "why": "The first option is purchasing power parity.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-124",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-16",
+   "q": "The Rule of 72 estimates the time an investment takes to do what?",
+   "options": [
+    "Triple",
+    "Break even",
+    "Halve",
+    "Earn 72%",
+    "Double"
+   ],
+   "answer": 4,
+   "why": "Years ≈ 72 ÷ annual rate.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-125",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-03",
+   "q": "What is the most a retail individual investor can apply for in an IPO?",
+   "options": [
+    "₹1 lakh",
+    "₹1.5 lakh",
+    "₹2 lakh",
+    "₹2.5 lakh",
+    "₹5 lakh"
+   ],
+   "answer": 2,
+   "why": "₹2 lakh under ICDR.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-126",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "Which criterion had a 12.5% weight in the 15th Finance Commission's formula for sharing taxes?",
+   "options": [
+    "Income distance",
+    "Demographic performance",
+    "Area",
+    "Forest cover",
+    "Population"
+   ],
+   "answer": 1,
+   "why": "Those were the 15th Commission's weights. The 16th Commission's apply from 2026-27.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-127",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-13",
+   "q": "A Key Facts Statement for a loan of 7 days or more must stay valid for at least how long?",
+   "options": [
+    "1 working day",
+    "2 working days",
+    "3 working days",
+    "5 working days",
+    "7 working days"
+   ],
+   "answer": 2,
+   "why": "For shorter loans it is one working day.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-128",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-07",
+   "q": "After a credit advice or nostro statement arrives, a bank must credit an exporter within how many working days?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "why": "Two working days under the rule asked in 2024.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-129",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-10",
+   "q": "Who manages the Fund of Funds for Startups?",
+   "options": [
+    "SIDBI",
+    "SEBI",
+    "NABARD",
+    "RBI",
+    "NIIF"
+   ],
+   "answer": 0,
+   "why": "SIDBI puts money into SEBI-registered AIFs, which invest in startups.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-130",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-07",
+   "q": "An Indian company owned or controlled by foreign investors invests in another Indian company. What is this called?",
+   "options": [
+    "Downstream investment",
+    "Round-tripping",
+    "Portfolio investment",
+    "Upstream investment",
+    "External commercial borrowing"
+   ],
+   "answer": 0,
+   "why": "It counts as indirect foreign investment.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-131",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-11",
+   "q": "What face value did SEBI allow for privately placed debt securities in 2024 to widen access?",
+   "options": [
+    "₹1,000",
+    "₹5,000",
+    "₹10,000",
+    "₹50,000",
+    "₹1,00,000"
+   ],
+   "answer": 2,
+   "why": "Cut from ₹1 lakh to ₹10,000, with a merchant banker required.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-132",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "Price rises and open interest rises too. What does it signal?",
+   "options": [
+    "Short covering",
+    "Falling volatility",
+    "Long unwinding",
+    "Short build-up",
+    "Long build-up"
+   ],
+   "answer": 4,
+   "why": "Price up with open interest down is short covering.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-133",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-12",
+   "q": "Aadhaar, e-KYC, e-Sign and UPI together are known as what?",
+   "options": [
+    "ONDC",
+    "BharatNet",
+    "Account Aggregator",
+    "DigiLocker",
+    "IndiaStack"
+   ],
+   "answer": 4,
+   "why": "IndiaStack is India's digital public infrastructure.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-134",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "A buyer must pay the supplier within how many days of the invoice to keep the input tax credit?",
+   "options": [
+    "90",
+    "120",
+    "150",
+    "180",
+    "365"
+   ],
+   "answer": 3,
+   "why": "Section 16 of the CGST Act. The credit returns once payment is made.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-135",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-10",
+   "q": "What is the most an angel fund can put into one investee company?",
+   "options": [
+    "₹10 crore",
+    "₹15 crore",
+    "₹20 crore",
+    "₹25 crore",
+    "₹50 crore"
+   ],
+   "answer": 3,
+   "why": "The 2025 change set the range at ₹10 lakh to ₹25 crore.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-136",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "Which statements are correct? (1) Forwards are customised and trade over the counter (2) Futures are standardised and marked to market daily (3) Basis, taken as spot less futures, is positive in contango",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "2 only"
+   ],
+   "answer": 0,
+   "why": "In contango futures are above spot, so spot less futures is negative. The published key accepts all three, which works only if basis means futures less spot.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-137",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-12",
+   "q": "Which platform is meant to let people compare, buy and service insurance from all insurers in one place?",
+   "options": [
+    "Insurance Repository",
+    "IndiaStack",
+    "Bima Sugam",
+    "Bima Vahak",
+    "Account Aggregator"
+   ],
+   "answer": 2,
+   "why": "Bima Vahak is the women-led field force and Bima Vistaar the bundled product.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-138",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-15",
+   "q": "The nominal rate is 10% and inflation is 6%. What is the real rate, roughly?",
+   "options": [
+    "2%",
+    "4%",
+    "6%",
+    "10%",
+    "16%"
+   ],
+   "answer": 1,
+   "why": "The exact Fisher figure is 3.77%.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-139",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-10",
+   "q": "What is the cap on the base expense ratio of an ETF under the recent mutual fund rules?",
+   "options": [
+    "0.50%",
+    "0.75%",
+    "0.90%",
+    "1.00%",
+    "1.50%"
+   ],
+   "answer": 2,
+   "why": "0.90%. Statutory levies are charged on top.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-140",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-05",
+   "q": "A Japanese agency raised India's sovereign rating in 2025. To what level?",
+   "options": [
+    "A−",
+    "BBB−",
+    "A",
+    "BBB+",
+    "BBB"
+   ],
+   "answer": 3,
+   "why": "Rating and Investment Information (R&I) raised it from BBB.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-141",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-02",
+   "q": "Which pairing is INCORRECT?",
+   "options": [
+    "Banks and the Banking Regulation Act, 1949",
+    "Foreign exchange and FEMA, 1999",
+    "NBFC regulation and the NBFC Act, 2002",
+    "Public debt and the Government Securities Act, 2006",
+    "Monetary policy and Section 45ZB of the RBI Act"
+   ],
+   "answer": 2,
+   "why": "There is no NBFC Act. The power sits in Chapter III-B of the RBI Act.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-142",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-01",
+   "q": "Which statements about FBIL are correct? (1) It publishes rates for T-bills and government securities (2) It publishes USD/INR reference rates (3) It sets policy rates (4) It publishes MIBOR",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 4 only",
+    "2 and 3 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 1,
+   "why": "Policy rates belong to the Monetary Policy Committee.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-143",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "Which statement about credit default swaps is INCORRECT?",
+   "options": [
+    "The seller pays on a credit event",
+    "They transfer credit risk",
+    "They need a reference entity",
+    "Only a holder of the bond can take part",
+    "The buyer pays a periodic premium"
+   ],
+   "answer": 3,
+   "why": "The recalled answer accepts swaps without the bond. In India, retail users may use them only to hedge.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-144",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "A six-month forward costs ₹432 and the borrowing rate is 9% simple. What is spot closest to?",
+   "options": [
+    "₹410",
+    "₹412",
+    "₹413",
+    "₹420",
+    "₹425"
+   ],
+   "answer": 2,
+   "why": "432 ÷ 1.045 = ₹413.4. The recalled options had ₹414 as the nearest.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-145",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-04",
+   "q": "Which practice breaks RBI rules on certificates of deposit?",
+   "options": [
+    "Issuing in multiples of ₹5 lakh",
+    "Issuing for 5 days",
+    "Issuing for 6 months",
+    "Allowing transfer",
+    "Refusing loans against them"
+   ],
+   "answer": 1,
+   "why": "The minimum maturity is 7 days. Banks cannot lend against them either.",
+   "src": "et2FIN"
+  },
+  {
+   "id": "PYQ-146",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "A call's strike price is above the market price. What is the option?",
+   "options": [
+    "In the money",
+    "Deep in the money",
+    "Expired",
+    "At the money",
+    "Out of the money"
+   ],
+   "answer": 4,
+   "why": "Nobody would pay more than the market price by exercising.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-147",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-02",
+   "q": "What interest does the RBI pay on CRR balances?",
+   "options": [
+    "Repo rate",
+    "Bank rate",
+    "2% below bank rate",
+    "SDF rate",
+    "None"
+   ],
+   "answer": 4,
+   "why": "It pays none, which makes CRR an implicit tax on banks.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-148",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-11",
+   "q": "SEBI's framework for gold exchanges trades gold in which form?",
+   "options": [
+    "Gold ETFs",
+    "Electronic Gold Receipts",
+    "Exchange traded receipts",
+    "Sovereign Gold Bonds",
+    "Warehouse warrants"
+   ],
+   "answer": 1,
+   "why": "Vault managers create the receipts against deposited gold.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-149",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-04",
+   "q": "Money lent for more than a day and up to 14 days belongs to which market?",
+   "options": [
+    "Call",
+    "Repo",
+    "Notice",
+    "Term",
+    "Tri-party repo"
+   ],
+   "answer": 2,
+   "why": "Call is overnight. Term runs from 15 days to a year.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-150",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-05",
+   "q": "A 10% bond of ₹100 face value trades at ₹80. What is its current yield?",
+   "options": [
+    "8%",
+    "10%",
+    "12.5%",
+    "15%",
+    "20%"
+   ],
+   "answer": 2,
+   "why": "10 ÷ 80.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-151",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "What is a forward rate agreement?",
+   "options": [
+    "A deal that locks an interest rate for a future period on a notional amount",
+    "A promise to buy shares later",
+    "A promise to buy a commodity later",
+    "A futures contract on bonds",
+    "A swap of fixed and floating interest"
+   ],
+   "answer": 0,
+   "why": "Only the interest difference is settled. EduTap's key marks a description of a swap.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-152",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-05",
+   "q": "Which day count do Indian dated government securities use?",
+   "options": [
+    "30/360",
+    "Actual/Actual",
+    "Actual/365",
+    "Actual/360",
+    "30/365"
+   ],
+   "answer": 0,
+   "why": "30/360 for dated securities. T-bills use actual/365.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-153",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-04",
+   "q": "What is the longest maturity of a treasury bill in India?",
+   "options": [
+    "91 days",
+    "182 days",
+    "364 days",
+    "365 days",
+    "366 days"
+   ],
+   "answer": 2,
+   "why": "The three regular tenors are 91, 182 and 364 days.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-154",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-05",
+   "q": "Which measure gives the average time to recover a bond's price in present value terms?",
+   "options": [
+    "Coupon",
+    "Yield",
+    "Macaulay duration",
+    "Convexity",
+    "Maturity"
+   ],
+   "answer": 2,
+   "why": "For a zero-coupon bond it equals maturity.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-155",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-09",
+   "q": "A deposit-taking NBFC can accept public deposits for what period?",
+   "options": [
+    "3 to 48 months",
+    "6 to 36 months",
+    "12 to 60 months",
+    "12 to 120 months",
+    "24 to 72 months"
+   ],
+   "answer": 2,
+   "why": "It also needs an investment-grade rating, and cannot take demand deposits.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-156",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-07",
+   "q": "Which statement about the balance of payments is INCORRECT?",
+   "options": [
+    "Remittances received are a credit",
+    "An inflow of foreign exchange is a credit",
+    "An outflow is a debit",
+    "Demand for foreign exchange is always a credit",
+    "Exports are a credit"
+   ],
+   "answer": 3,
+   "why": "Demand for foreign exchange comes from payments abroad, which are debits.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-157",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "A deductor must deposit TDS under GST by which day of the next month?",
+   "options": [
+    "5th",
+    "7th",
+    "10th",
+    "15th",
+    "20th"
+   ],
+   "answer": 2,
+   "why": "10th, with return GSTR-7.",
+   "src": "et1FIN"
+  },
+  {
+   "id": "PYQ-158",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-09",
+   "q": "What does M3 have that M1 does not?",
+   "options": [
+    "Time deposits with banks",
+    "Other deposits with the RBI",
+    "Post office savings",
+    "Currency with the public",
+    "Demand deposits"
+   ],
+   "answer": 0,
+   "why": "M3 = M1 + time deposits.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-159",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-05",
+   "q": "GNP at market price is 5,069, indirect taxes 495, subsidies 69 and depreciation 626 (₹ crore). What is NNP at factor cost?",
+   "options": [
+    "3,879",
+    "4,017",
+    "4,443",
+    "4,643",
+    "4,869"
+   ],
+   "answer": 1,
+   "why": "5,069 − 626 − 495 + 69.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-160",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-10",
+   "q": "Which statement about the Phillips curve is INCORRECT?",
+   "options": [
+    "It is horizontal at NAIRU in the long run",
+    "Stagflation challenged it",
+    "Friedman saw no long-run trade-off",
+    "It links inflation and unemployment inversely in the short run",
+    "Expectations shift the short-run curve"
+   ],
+   "answer": 0,
+   "why": "In the long run it is vertical at NAIRU.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-161",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-04",
+   "q": "Which statement about monopolistic competition is INCORRECT?",
+   "options": [
+    "There is no excess capacity in the long run",
+    "Firms bear selling costs",
+    "There are many sellers",
+    "Demand is less elastic than in perfect competition",
+    "Entry is free"
+   ],
+   "answer": 0,
+   "why": "Long-run profit is normal, yet output stays below minimum average cost, so excess capacity remains.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-162",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-01",
+   "q": "Demand is D = 18 − 3P. Which statement is correct?",
+   "options": [
+    "The curve is non-linear",
+    "The maximum quantity is 6",
+    "Demand rises with price",
+    "Demand is zero at a price of 6, and quantity falls by 3 for each unit rise in price",
+    "Demand is zero at a price of 18"
+   ],
+   "answer": 3,
+   "why": "Set D = 0 to get 6. With price on the vertical axis the drawn slope is −1/3.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-163",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-10",
+   "q": "Which is NOT a cause of demand-pull inflation?",
+   "options": [
+    "Rising exports",
+    "Money supply growth",
+    "Deficit financing",
+    "Population growth",
+    "Higher administered prices"
+   ],
+   "answer": 4,
+   "why": "Administered price rises push up costs.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-164",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-09",
+   "q": "What makes up the monetary base?",
+   "options": [
+    "Time deposits",
+    "Gold and foreign exchange",
+    "Currency with the public only",
+    "Currency plus demand deposits",
+    "Currency in circulation plus bankers' deposits with the RBI"
+   ],
+   "answer": 4,
+   "why": "Other deposits with the RBI are also part of M0.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-165",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-10",
+   "q": "What does a negative supply shock do to the short-run Phillips curve?",
+   "options": [
+    "Shifts it left",
+    "Shifts it right, with higher inflation and unemployment",
+    "Moves the economy along it",
+    "Makes it vertical",
+    "Makes it flatter"
+   ],
+   "answer": 1,
+   "why": "This is stagflation.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-166",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-08",
+   "q": "What mainly decides consumption in Keynes's function?",
+   "options": [
+    "Permanent income",
+    "Wealth",
+    "Interest rate",
+    "Current disposable income",
+    "Prices"
+   ],
+   "answer": 3,
+   "why": "C = a + bY. Permanent income is Friedman's idea.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-167",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-13",
+   "q": "Which is an automatic stabiliser?",
+   "options": [
+    "A one-time stimulus",
+    "Defence spending",
+    "New roads",
+    "A corporate tax holiday",
+    "Unemployment benefit"
+   ],
+   "answer": 4,
+   "why": "It rises in a slump without any new decision.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-168",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-06",
+   "q": "What does Say's law claim?",
+   "options": [
+    "Demand creates supply",
+    "Supply creates its own demand",
+    "Saving causes slumps",
+    "Prices are sticky",
+    "Money is not neutral"
+   ],
+   "answer": 1,
+   "why": "Keynes rejected it through effective demand.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-169",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-09",
+   "q": "Currency is ₹500 billion, demand deposits ₹1,100 billion, CRR 12% and excess reserves ₹2 billion. What is the money multiplier, roughly?",
+   "options": [
+    "1.95",
+    "2.20",
+    "2.52",
+    "3.10",
+    "8.33"
+   ],
+   "answer": 2,
+   "why": "1,600 ÷ (500 + 132 + 2). The recalled option was 2.54. 8.33 is the simple 1/CRR trap.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-170",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-01",
+   "q": "Which statement is INCORRECT?",
+   "options": [
+    "For inferior goods the income demand curve slopes up",
+    "For luxuries the income demand curve slopes up",
+    "Substitutes have positive cross elasticity",
+    "Complements have negative cross elasticity",
+    "A normal good's demand curve slopes down"
+   ],
+   "answer": 0,
+   "why": "Inferior goods have negative income elasticity, so the curve slopes down.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-171",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-09",
+   "q": "What is the opportunity cost of holding cash?",
+   "options": [
+    "Inflation",
+    "Interest given up",
+    "Wear and tear",
+    "Bank charges",
+    "Tax"
+   ],
+   "answer": 1,
+   "why": "This drives the interest-sensitive demand for money.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-172",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-07",
+   "q": "Which set is right? (1) Higher repo (2) Lower taxes with more money supply (3) Higher spending with more money supply (4) Lower discretionary spending",
+   "options": [
+    "Expansionary, contractionary, expansionary, contractionary",
+    "Contractionary, contractionary, expansionary, expansionary",
+    "Contractionary, expansionary, expansionary, contractionary",
+    "Expansionary, expansionary, contractionary, contractionary",
+    "Contractionary, expansionary, contractionary, expansionary"
+   ],
+   "answer": 2,
+   "why": "Cases 2 and 3 use both policies in the same direction.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-173",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-05",
+   "q": "NNP at market price is ₹1,000, indirect tax ₹120 and subsidy ₹50. What is national income?",
+   "options": [
+    "₹830",
+    "₹880",
+    "₹930",
+    "₹1,070",
+    "₹1,170"
+   ],
+   "answer": 2,
+   "why": "1,000 − 120 + 50. The original also asked for personal income, but its recalled data is unclear.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-174",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-11",
+   "q": "Which statement about indicators is INCORRECT?",
+   "options": [
+    "Stock prices are a leading indicator",
+    "Lagging indicators move at the same time as the economy",
+    "Unemployment is usually lagging",
+    "Coincident indicators show the current state",
+    "Leading indicators move before the economy"
+   ],
+   "answer": 1,
+   "why": "Lagging indicators confirm a change after it happens.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-175",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-02",
+   "q": "Which are direct instruments of monetary policy? (1) OMO (2) CRR (3) SLR (4) Repo (5) MSF",
+   "options": [
+    "1 and 4",
+    "2 and 3",
+    "2, 3 and 5",
+    "1, 4 and 5",
+    "All five"
+   ],
+   "answer": 1,
+   "why": "The RBI classes reserve requirements as direct, and the market-based tools as indirect.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-176",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-02",
+   "q": "Which statements are correct? (1) Bandwagon: demand rises because others buy (2) Snob: demand falls as more people buy (3) Veblen: demand falls as price rises because the good is a status symbol",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 3 only",
+    "3 only"
+   ],
+   "answer": 0,
+   "why": "For a Veblen good, demand rises with price.",
+   "src": "et2ECO"
+  },
+  {
+   "id": "PYQ-177",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-04",
+   "q": "What does each firm assume in Cournot's model?",
+   "options": [
+    "Rivals form a cartel",
+    "Rivals match price cuts",
+    "Rivals exit",
+    "Rivals hold price constant",
+    "Rivals hold output constant"
+   ],
+   "answer": 4,
+   "why": "Constant price is Bertrand. Matching cuts is the kinked demand model.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-178",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-07",
+   "q": "Which statement about the LM curve is INCORRECT?",
+   "options": [
+    "High interest elasticity of money demand makes it steep",
+    "It shows money market equilibrium",
+    "It is flat in a liquidity trap",
+    "More money demand shifts it left",
+    "More money supply shifts it right"
+   ],
+   "answer": 0,
+   "why": "High elasticity makes it flat.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-179",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-01",
+   "q": "D = 12 − P and S = −3 + 4P. What is the equilibrium?",
+   "options": [
+    "P = 3, Q = 12",
+    "P = 4, Q = 8",
+    "P = 3, Q = 9",
+    "P = 5, Q = 7",
+    "P = 2, Q = 10"
+   ],
+   "answer": 2,
+   "why": "12 − P = −3 + 4P gives P = 3.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-180",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-05",
+   "q": "GDP is $5,766 billion and GNP is $5,796 billion. What explains this?",
+   "options": [
+    "Negative net factor income from abroad",
+    "A trade surplus",
+    "Depreciation",
+    "Positive net factor income from abroad",
+    "Higher indirect taxes"
+   ],
+   "answer": 3,
+   "why": "GNP = GDP + net factor income from abroad.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-181",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-05",
+   "q": "Real GDP is 1,200 and the price index is 110. What is nominal GDP?",
+   "options": [
+    "1,091",
+    "1,200",
+    "1,310",
+    "1,320",
+    "1,400"
+   ],
+   "answer": 3,
+   "why": "1,200 × 1.10.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-182",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-09",
+   "q": "In ₹ crore: currency with the public 36,30,751, other deposits with the RBI 1,13,307, bankers' deposits with the RBI 9,91,488, demand deposits 28,40,023 and time deposits 2,07,02,508. What is M3?",
+   "options": [
+    "65,84,081",
+    "2,71,73,282",
+    "2,72,86,589",
+    "2,82,78,077",
+    "3,01,26,959"
+   ],
+   "answer": 2,
+   "why": "Leave out bankers' deposits, which belong to reserve money.",
+   "src": "et1ECO"
+  },
+  {
+   "id": "PYQ-183",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-01",
+   "q": "A manager represents the company at industry meetings. Which Mintzberg role is this?",
+   "options": [
+    "Negotiator",
+    "Spokesperson",
+    "Monitor",
+    "Figurehead",
+    "Disseminator"
+   ],
+   "answer": 1,
+   "why": "A spokesperson sends information outside. A disseminator sends it inside.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-184",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-11",
+   "q": "Which of these is a psychological barrier to communication?",
+   "options": [
+    "Status difference",
+    "Long distance",
+    "Premature evaluation",
+    "Noise",
+    "Technical jargon"
+   ],
+   "answer": 2,
+   "why": "The listener judges before the message is complete.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-185",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-06",
+   "q": "How does morale differ from motivation?",
+   "options": [
+    "Motivation is individual and morale is group",
+    "Morale is individual and motivation is group",
+    "Only motivation affects output",
+    "They are the same",
+    "Only morale can be measured"
+   ],
+   "answer": 0,
+   "why": "Morale is a shared group attitude.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-186",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-06",
+   "q": "What sets an incentive apart from a reward?",
+   "options": [
+    "It is forward-looking and stimulates future output",
+    "It is always cash",
+    "It is given to all",
+    "It recognises past work",
+    "It celebrates success"
+   ],
+   "answer": 0,
+   "why": "A reward looks back at what was done.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-187",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-01",
+   "q": "A manager seeks a wide range of information to understand the organisation and its environment. Which role is this?",
+   "options": [
+    "Resource allocator",
+    "Figurehead",
+    "Leader",
+    "Disseminator",
+    "Monitor"
+   ],
+   "answer": 4,
+   "why": "Monitor is the information-gathering role.",
+   "src": "aj22"
+  },
+  {
+   "id": "PYQ-188",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-08",
+   "q": "Which leadership style rests on inspiration and charisma?",
+   "options": [
+    "Bureaucratic",
+    "Authoritarian",
+    "Transformational",
+    "Delegative",
+    "Transactional"
+   ],
+   "answer": 2,
+   "why": "Bass lists idealised influence and inspirational motivation among its parts.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-189",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-03",
+   "q": "Who proposed Theory Z?",
+   "options": [
+    "Peter Drucker",
+    "Elton Mayo",
+    "Douglas McGregor",
+    "William Ouchi",
+    "Abraham Maslow"
+   ],
+   "answer": 3,
+   "why": "Ouchi blended Japanese and American practice. McGregor gave Theory X and Theory Y.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-190",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-05",
+   "q": "What is Vroom's formula for motivational force?",
+   "options": [
+    "V × I",
+    "V + E + I",
+    "E × I",
+    "V × E × I",
+    "V ÷ E ÷ I"
+   ],
+   "answer": 3,
+   "why": "If any term is zero, motivation is zero.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-191",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-10",
+   "q": "In which network does everyone communicate only through a central leader?",
+   "options": [
+    "Grapevine",
+    "Chain",
+    "Wheel",
+    "Circle",
+    "All-channel"
+   ],
+   "answer": 2,
+   "why": "The wheel is the most centralised.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-192",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "\"Doing the right things\" describes what?",
+   "options": [
+    "Effectiveness",
+    "Efficiency",
+    "Productivity",
+    "Economy",
+    "Planning"
+   ],
+   "answer": 0,
+   "why": "Efficiency is doing things right.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-193",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "A policy that everyone follows but nobody has written down is called what?",
+   "options": [
+    "Imposed",
+    "Implied",
+    "Appealed",
+    "Formal",
+    "Explicit"
+   ],
+   "answer": 1,
+   "why": "It is inferred from how managers act.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-194",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-13",
+   "q": "A team's result exceeds the sum of individual efforts. What is this called?",
+   "options": [
+    "Synergy",
+    "Cohesion",
+    "Integration",
+    "Cooperation",
+    "Coordination"
+   ],
+   "answer": 0,
+   "why": "The opposite, less effort in a group, is social loafing.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-195",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-07",
+   "q": "Manager 1 only instructs and ignores feedback. Manager 2 seeks views and then decides. What are their styles?",
+   "options": [
+    "Democratic and autocratic",
+    "Transformational and transactional",
+    "Laissez-faire and bureaucratic",
+    "Autocratic and democratic",
+    "Bureaucratic and laissez-faire"
+   ],
+   "answer": 3,
+   "why": "In the democratic style the leader still makes the final decision.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-196",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-04",
+   "q": "Match with Maslow's needs, in order: basic savings account, premium credit card, insurance cover, personal relationship manager.",
+   "options": [
+    "Safety, esteem, physiological, social",
+    "Physiological, esteem, safety, social",
+    "Esteem, physiological, social, safety",
+    "Physiological, social, safety, esteem",
+    "Social, safety, esteem, physiological"
+   ],
+   "answer": 1,
+   "why": "Exams often dress Maslow in a case like this.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-197",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-08",
+   "q": "A leader tells followers exactly what to do and how. Which Path–Goal style is this?",
+   "options": [
+    "Laissez-faire",
+    "Directive",
+    "Achievement-oriented",
+    "Participative",
+    "Supportive"
+   ],
+   "answer": 1,
+   "why": "EduTap's key says achievement-oriented, but clear instructions define the directive style.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-198",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "Which of these is NOT one of Nadler's components of HRD?",
+   "options": [
+    "Performance appraisal",
+    "Training",
+    "Education",
+    "Development",
+    "All of these are components"
+   ],
+   "answer": 0,
+   "why": "Nadler names training, education and development.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-199",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "What is the right order of planning? (1) Premises (2) Evaluate alternatives (3) Objectives (4) Select (5) Identify alternatives (6) Implement (7) Follow up (8) Derivative plans",
+   "options": [
+    "3-1-5-2-4-8-6-7",
+    "1-3-5-2-4-8-6-7",
+    "3-5-1-2-4-6-8-7",
+    "3-1-2-5-4-8-6-7",
+    "3-1-5-4-2-8-6-7"
+   ],
+   "answer": 0,
+   "why": "Objectives come first and premises second. Derivative plans come before implementation.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-200",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-04",
+   "q": "Which factor creates satisfaction in Herzberg's theory?",
+   "options": [
+    "Recognition",
+    "Salary",
+    "Company policy",
+    "Working conditions",
+    "Job security"
+   ],
+   "answer": 0,
+   "why": "The other four are hygiene factors.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-201",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-11",
+   "q": "\"You see things as you want to see them.\" What is this?",
+   "options": [
+    "Attribution error",
+    "Selective perception",
+    "Stereotyping",
+    "Projection",
+    "Halo effect"
+   ],
+   "answer": 1,
+   "why": "People filter messages through their needs and experience.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-202",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-08",
+   "q": "When does Fiedler say a task-oriented leader does best?",
+   "options": [
+    "Only with good relations",
+    "Only in unfavourable situations",
+    "In very favourable and very unfavourable situations",
+    "In moderate situations",
+    "Only with weak position power"
+   ],
+   "answer": 2,
+   "why": "Relationship-oriented leaders do best in the middle range.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-203",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-13",
+   "q": "Two stages have swapped phrases. Forming: \"We trust each other.\" Storming: \"Why are we arguing?\" Norming: \"Will I fit in?\" Adjourning: \"What next?\" Which two?",
+   "options": [
+    "Forming and storming",
+    "Storming and norming",
+    "Forming and adjourning",
+    "Forming and norming",
+    "Norming and adjourning"
+   ],
+   "answer": 3,
+   "why": "Doubt about fitting in belongs to forming. Trust and rules belong to norming.",
+   "src": "et2MGT"
+  },
+  {
+   "id": "PYQ-204",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-08",
+   "q": "A leader is genuine, open and transparent, and builds real relationships. Which theory is this?",
+   "options": [
+    "Participative",
+    "Authentic",
+    "Leader–member exchange",
+    "Servant",
+    "Transactional"
+   ],
+   "answer": 1,
+   "why": "Servant leadership puts serving followers first.",
+   "src": "et1MGT"
+  },
+  {
+   "id": "PYQ-205",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "Finding and developing people with the potential to be promoted is called what?",
+   "options": [
+    "Performance appraisal",
+    "Potential appraisal",
+    "Training",
+    "Career counselling",
+    "Job rotation"
+   ],
+   "answer": 1,
+   "why": "Performance appraisal looks back and potential appraisal looks ahead.",
+   "src": "et1MGT"
+  },
+  {
+   "id": "PYQ-206",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-05",
+   "q": "What is instrumentality in Vroom's theory?",
+   "options": [
+    "Value of the reward",
+    "Belief that performance leads to reward",
+    "Difficulty of the task",
+    "Belief that effort leads to performance",
+    "Level of effort"
+   ],
+   "answer": 1,
+   "why": "Effort to performance is expectancy. Value of the reward is valence.",
+   "src": "et1MGT"
+  },
+  {
+   "id": "PYQ-207",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "Which skill matters most for front-line managers in Katz's model?",
+   "options": [
+    "Conceptual",
+    "Strategic",
+    "Political",
+    "Technical",
+    "Human"
+   ],
+   "answer": 3,
+   "why": "Human skill matters equally at all levels, and conceptual skill matters most at the top.",
+   "src": "et1MGT"
+  },
+  {
+   "id": "PYQ-208",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-08",
+   "q": "Followers are able but unwilling. Which Hersey–Blanchard style fits?",
+   "options": [
+    "Telling",
+    "Autocratic",
+    "Participating",
+    "Selling",
+    "Delegating"
+   ],
+   "answer": 2,
+   "why": "Able but unwilling is readiness level R3.",
+   "src": "et1MGT"
+  },
+  {
+   "id": "PYQ-209",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "180 ml of a mixture is 40% water. How much water must be added to make it 60%?",
+   "options": [
+    "60 ml",
+    "70 ml",
+    "80 ml",
+    "90 ml",
+    "100 ml"
+   ],
+   "answer": 3,
+   "why": "Milk stays at 108 ml and becomes 40% of the total, so the total is 270 ml.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-210",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "After a 35% discount a shopkeeper still gains 30%. The marked price is what percent of cost?",
+   "options": [
+    "130%",
+    "165%",
+    "200%",
+    "225%",
+    "250%"
+   ],
+   "answer": 2,
+   "why": "0.65 × marked price = 1.30 × cost.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-211",
+   "label": "Memory-Based PYQ (2020)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "Find the wrong number: 7, 9, 21, 67, 274, 1371",
+   "options": [
+    "9",
+    "21",
+    "67",
+    "274",
+    "1371"
+   ],
+   "answer": 3,
+   "why": "Pattern: ×1+2, ×2+3, ×3+4, ×4+5, ×5+6. It should be 273.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-212",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "A, B and C together finish a job in 15 days. B is 4/3 as efficient as A, and C is 4/5 as efficient. How long does A take alone?",
+   "options": [
+    "38 days",
+    "42 days",
+    "45 days",
+    "47 days",
+    "52 days"
+   ],
+   "answer": 3,
+   "why": "Total efficiency is 47/15 of A's, so 15 × 47/15.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-213",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "There are 50% more men than women. Women rise 40% and men 80%. Women are now what percent of men?",
+   "options": [
+    "45.45%",
+    "48.65%",
+    "51.85%",
+    "55.83%",
+    "66.67%"
+   ],
+   "answer": 2,
+   "why": "140 ÷ 270.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-214",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "60 litres of milk and water at 3:2 is mixed with x litres at 6:5. The result is 15:11. What is x?",
+   "options": [
+    "33",
+    "44",
+    "55",
+    "66",
+    "77"
+   ],
+   "answer": 1,
+   "why": "(36 + 6x/11) ÷ (24 + 5x/11) = 15/11.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-215",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "What comes next? 15, 16, 20, 29, 45, ?",
+   "options": [
+    "61",
+    "65",
+    "70",
+    "74",
+    "81"
+   ],
+   "answer": 2,
+   "why": "Add 1, 4, 9, 16, then 25.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-216",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "An article is marked 80% above cost and sold at 25% off for ₹1,620. What is the price at 15% off?",
+   "options": [
+    "₹1,800",
+    "₹1,820",
+    "₹1,836",
+    "₹1,848",
+    "₹1,944"
+   ],
+   "answer": 2,
+   "why": "Cost is ₹1,200 and marked price ₹2,160.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-217",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "154 litres has milk and water at 3:4. 220 litres has 44 litres more water than milk. What is the ratio after mixing?",
+   "options": [
+    "2:3",
+    "4:7",
+    "5:8",
+    "7:10",
+    "7:11"
+   ],
+   "answer": 3,
+   "why": "Milk 66 + 88, water 88 + 132.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-218",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "From ₹2,500, a person invests part at 20% compound interest for 2 years and gets back ₹2,160. How much was not invested?",
+   "options": [
+    "₹900",
+    "₹1,000",
+    "₹1,100",
+    "₹1,200",
+    "₹1,500"
+   ],
+   "answer": 1,
+   "why": "2,160 ÷ 1.44 = ₹1,500 was invested.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-219",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "Find the wrong number: 18, 109, 547, 2190, 6577, 13159",
+   "options": [
+    "109",
+    "547",
+    "2190",
+    "6577",
+    "13159"
+   ],
+   "answer": 2,
+   "why": "Pattern: ×6+1, ×5+2, ×4+3, ×3+4, ×2+5. It should be 2191.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-220",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "I. 8x² − 22x + 15 = 0. II. 3y² − 13y + 14 = 0. What is the relation?",
+   "options": [
+    "x > y",
+    "x ≥ y",
+    "x < y",
+    "x ≤ y",
+    "x = y, or none"
+   ],
+   "answer": 2,
+   "why": "x is 1.25 or 1.5. y is 2 or 2.33.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-221",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "39.83% of 800.11 − 19.98% of 299.73 = ?% of 1299.88 (approximate)",
+   "options": [
+    "12",
+    "20",
+    "32",
+    "44",
+    "70"
+   ],
+   "answer": 1,
+   "why": "320 − 60 = 260, which is 20% of 1,300.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-222",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "19.93% of 249.98 + (149.82 × 3) ÷ 6.11 = ?³ (approximate)",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "why": "50 + 75 = 125.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-223",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "₹10,000 is invested at 15% compound interest for 2 years. What is the interest?",
+   "options": [
+    "₹3,000",
+    "₹3,225",
+    "₹3,250",
+    "₹3,350",
+    "₹3,450"
+   ],
+   "answer": 1,
+   "why": "10,000 × (1.3225 − 1).",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-224",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "120 men are 25% more than the women. 30% of men and 50% of women play cricket. How many play?",
+   "options": [
+    "72",
+    "78",
+    "84",
+    "88",
+    "96"
+   ],
+   "answer": 2,
+   "why": "There are 96 women, so 36 + 48.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-225",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "₹1,800 grows to ₹2,880 in 4 years at simple interest. The rate rises by 10 percentage points. What is the amount after 5 years?",
+   "options": [
+    "₹3,150",
+    "₹3,600",
+    "₹3,780",
+    "₹4,050",
+    "₹4,500"
+   ],
+   "answer": 3,
+   "why": "The rate was 15% and becomes 25%, so interest is ₹2,250.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-226",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "A mixture is 35% water. After adding 12 litres of water, milk is 30% more than water. How much water was there at first?",
+   "options": [
+    "21 litres",
+    "24 litres",
+    "28 litres",
+    "35 litres",
+    "42 litres"
+   ],
+   "answer": 2,
+   "why": "0.65x = 1.3(0.35x + 12) gives x = 80.",
+   "src": "et1QNT"
+  },
+  {
+   "id": "PYQ-227",
+   "label": "Memory-Based PYQ (2025–26)",
+   "phase": "Phase 1",
+   "pillar": "Quant (Phase 1)",
+   "topic": "P1",
+   "q": "Find the wrong number: 600, 604, 577, 593, 468, 502, 161",
+   "options": [
+    "604",
+    "577",
+    "593",
+    "468",
+    "502"
+   ],
+   "answer": 4,
+   "why": "Add 2², take 3³, add 4², take 5³, add 6², take 7³. It should be 504.",
+   "src": "et1QNT"
+  }
+ ]
+}

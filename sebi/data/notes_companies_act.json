@@ -102,10 +102,10 @@
         {
           "q": "A listed company wants to change the objects stated in its prospectus. It needs:",
           "options": [
-            "Tribunal confirmation",
+            "A special resolution and Tribunal confirmation",
             "An ordinary resolution only",
             "A special resolution and an exit offer to dissenters",
-            "A Board resolution and SEBI consent"
+            "A Board resolution and prior consent of SEBI"
           ],
           "answer": 2,
           "why": "Sec 27 requires a special resolution, and dissenters get an exit from promoters or controlling shareholders."
@@ -125,8 +125,8 @@
           "q": "For a breach of Sec 26, which consequence applies today?",
           "options": [
             "A fine of ₹50,000 to ₹3 lakh, without imprisonment",
-            "A fine of ₹5 lakh to ₹50 lakh",
-            "Imprisonment up to 3 years",
+            "A fine of ₹5 lakh to ₹50 lakh, without imprisonment",
+            "Imprisonment up to 3 years, or a fine, or both",
             "A penalty of ₹1,000 a day"
           ],
           "answer": 0,
@@ -143,7 +143,33 @@
           "answer": 3,
           "why": "Sec 24 names issue, transfer and non-payment of dividend. The Explanation leaves return of allotment and preference redemption with others."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "A prospectus can wait on the shelf after filing",
+          "It must be issued within 90 days of delivery to the RoC (Sec 26(8))."
+        ],
+        [
+          "A red herring prospectus and a shelf prospectus are the same",
+          "The first lacks full price or quantum (Sec 32). The second covers several offers in one year (Sec 31)."
+        ],
+        [
+          "Dissenters must stay if the objects change",
+          "Promoters or controlling shareholders must give them an exit offer (Sec 27)."
+        ],
+        [
+          "SEBI administers every company's share issues",
+          "Only listed companies and those that intend to list (Sec 24)."
+        ]
+      ],
+      "example": {
+        "q": "A prospectus reaches the RoC on 1 April 2026. A shelf prospectus's first offer opens on 10 May 2026.",
+        "steps": [
+          "Last day to issue the prospectus: 90 days from 1 April.",
+          "Shelf validity: 1 year from the OPENING of the first offer, not from filing."
+        ],
+        "ans": "Issue by 30 June 2026; the shelf prospectus runs out in May 2027."
+      }
     },
     "ACT-02": {
       "title": "Ch III (Sec 33–42): Civil/Criminal Liability, Minimum Subscription (90%), Private Placement (Sec 42)",
@@ -269,9 +295,9 @@
           "q": "Gains disgorged for applying in fictitious names under Sec 38 are credited to:",
           "options": [
             "Investor Education and Protection Fund",
-            "Consolidated Fund of India",
+            "The Consolidated Fund of India directly",
             "The issuing company",
-            "SEBI's general fund"
+            "SEBI's general fund for enforcement costs"
           ],
           "answer": 0,
           "why": "Sec 38(4) sends disgorged amounts to the IEPF."
@@ -298,7 +324,34 @@
           "answer": 2,
           "why": "With intent to defraud, Sec 35(3) makes liability personal and unlimited."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Sec 39 fixes the minimum subscription at 90%",
+          "Sec 39 only refers to the amount STATED in the prospectus. The 90% is from SEBI's ICDR Regulations."
+        ],
+        [
+          "The 200-person limit counts every offeree",
+          "Qualified institutional buyers and employees under an ESOP are left out, and the limit is per kind of security."
+        ],
+        [
+          "Money from a private placement can be used on allotment",
+          "Not until the return of allotment (PAS-3) is filed (Sec 42(4))."
+        ],
+        [
+          "Sec 34 and Sec 35 carry the same liability",
+          "Sec 34 is criminal (Sec 447). Sec 35 is civil: compensation to those who lost money."
+        ]
+      ],
+      "example": {
+        "q": "A company takes private placement money on 1 May 2026 and fails to allot.",
+        "steps": [
+          "Allotment was due within 60 days: 30 June.",
+          "Refund is due within the next 15 days: 15 July.",
+          "After that, interest at 12% a year runs from the 60th day."
+        ],
+        "ans": "Refund by 15 July 2026. A later refund carries interest counted from 30 June, not from 15 July."
+      }
     },
     "ACT-03": {
       "title": "Ch IV (Sec 43–55): Kinds of Share Capital, DVR, Sweat Equity (Sec 54), Preference Shares (Sec 55)",
@@ -448,7 +501,34 @@
           "answer": 1,
           "why": "Rule 4 was relaxed in 2019 from 26% to 74%, and the base is voting power."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Preference holders never vote on ordinary business",
+          "They vote on everything once their dividend is unpaid for 2 years or more (Sec 47)."
+        ],
+        [
+          "Redeem preference shares out of securities premium",
+          "Only distributable profits or a fresh issue of shares pay the nominal value (Sec 55)."
+        ],
+        [
+          "Sweat equity limit is 15% of paid-up capital, full stop",
+          "It is 15% or ₹5 crore of issue value, whichever is HIGHER, within a 25% overall ceiling."
+        ],
+        [
+          "A discounted issue is allowed with a special resolution",
+          "It is void (Sec 53), except for sweat equity and debt conversion under a statutory plan."
+        ]
+      ],
+      "example": {
+        "q": "Paid-up equity is ₹20 crore, with no sweat equity so far. What is the most it can issue this year?",
+        "steps": [
+          "15% of ₹20 crore = ₹3 crore.",
+          "Compare with ₹5 crore and take the higher: ₹5 crore.",
+          "Overall ceiling: 25% of ₹20 crore = ₹5 crore."
+        ],
+        "ans": "₹5 crore, which also uses up the overall ceiling."
+      }
     },
     "ACT-04": {
       "title": "Ch IV (Sec 56–66): Transfer/Transmission, Further Issue/Rights (Sec 62), Bonus (Sec 63), Reduction (Sec 66)",
@@ -596,7 +676,7 @@
           "why": "Sec 58(4). Ninety days applies when no intimation is received; 30 days applies to private companies."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about transfer and transmission of securities is INCORRECT?",
           "options": [
             "A legal representative may transfer a deceased member's shares",
             "Transmission arises by operation of law",
@@ -628,7 +708,33 @@
           "answer": 3,
           "why": "Sec 66 does not apply to a buyback under Sec 68."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "The rights offer window is still at least 15 days",
+          "Rule 12A cut the minimum to 7 days. The maximum stays 30."
+        ],
+        [
+          "Transmission needs an SH-4 instrument",
+          "Only a transfer does. Transmission is by operation of law (Sec 56)."
+        ],
+        [
+          "Bonus shares can replace a dividend",
+          "Sec 63(3) bars it."
+        ],
+        [
+          "Buyback needs the Tribunal like a capital reduction",
+          "Sec 66 (Tribunal) does not apply to a Sec 68 buyback."
+        ]
+      ],
+      "example": {
+        "q": "A transfer instrument reaches a private company on 1 March 2026. The company refuses but sends no notice.",
+        "steps": [
+          "Notice of refusal was due in 30 days: 31 March.",
+          "With no notice, the appeal period is 60 days from delivery (Sec 58(3))."
+        ],
+        "ans": "Appeal to the Tribunal by 30 April 2026."
+      }
     },
     "ACT-05": {
       "title": "Ch IV (Sec 67–72): Buyback of Securities (Sec 68) & Debentures (Sec 71)",
@@ -758,10 +864,10 @@
         {
           "q": "A company cured its default on a term loan last year. When may it buy back shares?",
           "options": [
-            "After 1 year",
+            "After 1 year from the default ceasing",
             "Immediately",
-            "After 3 years from the default ceasing",
-            "After 5 years"
+            "After 3 years from its ceasing",
+            "After 5 years from the default ceasing"
           ],
           "answer": 2,
           "why": "Proviso to Sec 70(1): remedied, and 3 years must have passed."
@@ -810,7 +916,34 @@
           "answer": 1,
           "why": "Sec 68(2)(d) counts secured and unsecured debt."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Buyback can be paid for by a fresh issue of the same shares",
+          "The proceeds must come from a DIFFERENT kind of security (Sec 68(1))."
+        ],
+        [
+          "The 6-month and 1-year gaps are the same",
+          "6 months bars a new issue of the same kind. 1 year is the gap between two buyback offers."
+        ],
+        [
+          "Every company with debentures needs a redemption reserve",
+          "Listed companies, NBFCs and HFCs need none. Other unlisted companies need 10%."
+        ],
+        [
+          "The 10% Board route counts total capital",
+          "It is 10% of paid-up EQUITY capital plus free reserves."
+        ]
+      ],
+      "example": {
+        "q": "Paid-up equity ₹40 crore (₹10 shares), free reserves ₹60 crore, debt ₹120 crore. It offers to buy back at ₹50.",
+        "steps": [
+          "Board route: 10% of 100 = ₹10 crore. Special resolution: 25% of 100 = ₹25 crore.",
+          "₹25 crore ÷ ₹50 = 50 lakh shares, within 25% of the 4 crore shares.",
+          "Equity left: capital 35 + free reserves (60 − 20 premium − 5 to CRR) = ₹70 crore."
+        ],
+        "ans": "Debt-equity = 120 ÷ 70 = 1.71, under the 2:1 cap, so ₹25 crore is allowed."
+      }
     },
     "ACT-06": {
       "title": "Ch VIII (Sec 123–127): Declaration & Payment of Dividend, Unpaid Account & IEPF",
@@ -905,7 +1038,7 @@
           "why": "Sec 127. The 12% rate in Sec 124(3) is for late transfer to the Unpaid Dividend Account."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about declaring dividend is INCORRECT?",
           "options": [
             "Revaluation gains are excluded from profit",
             "A company defaulting on deposits cannot declare equity dividend",
@@ -963,14 +1096,41 @@
           "q": "Failure to pay dividend is NOT an offence under Sec 127 when:",
           "options": [
             "There is a dispute about the right to receive it",
-            "The company has a cash shortage",
-            "The Board changed its mind",
+            "The company has a temporary cash shortage",
+            "The Board later withdrew its recommendation",
             "The AGM was adjourned"
           ],
           "answer": 0,
           "why": "Sec 127 proviso (c). Lack of cash is not a listed excuse."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "The 30 days for payment run from the bank deposit",
+          "They run from DECLARATION. So do the 5 days for the deposit."
+        ],
+        [
+          "10% of profit must go to reserves first",
+          "That rule went with the 1956 Act. Transfer is voluntary now."
+        ],
+        [
+          "12% and 18% are interchangeable",
+          "12% is for a late transfer to the Unpaid Dividend Account (Sec 124). 18% is for not paying in 30 days (Sec 127)."
+        ],
+        [
+          "Shares go to the IEPF after any one unclaimed dividend",
+          "The dividend must be unclaimed for 7 CONSECUTIVE years."
+        ]
+      ],
+      "example": {
+        "q": "A dividend is declared on 1 September 2026.",
+        "steps": [
+          "Deposit in a separate account within 5 days: 6 September.",
+          "Pay within 30 days: 1 October.",
+          "Move the unpaid amount within the next 7 days: 8 October."
+        ],
+        "ans": "Money still unclaimed 7 years after that transfer goes to the IEPF: October 2033."
+      }
     },
     "ACT-07": {
       "title": "Ch X (Sec 139–142): Appointment, Rotation & Removal of Auditors",
@@ -1093,8 +1253,8 @@
         {
           "q": "An auditor resigned mid-year in a non-government company. Which is correct?",
           "options": [
-            "Board fills it and no approval is needed",
-            "Members alone fill it in 60 days",
+            "Board fills it in 30 days and no approval is needed",
+            "Members alone fill it in an EGM within 60 days",
             "Board fills it in 30 days and members approve within 3 months",
             "CAG fills it in 30 days"
           ],
@@ -1113,7 +1273,7 @@
           "why": "Rule 10 allows a relative up to ₹1 lakh face value."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about auditor appointment and rotation is INCORRECT?",
           "options": [
             "ADT-1 is filed within 15 days",
             "The Board can fix the first auditor's pay",
@@ -1145,7 +1305,34 @@
           "answer": 2,
           "why": "Sec 139(5). Sixty days is for the FIRST auditor."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Members ratify the auditor every year",
+          "That proviso was dropped in 2018."
+        ],
+        [
+          "An ordinary resolution removes an auditor before term",
+          "It takes a special resolution AND prior Central Government approval (Sec 140(1))."
+        ],
+        [
+          "A firm may serve three terms",
+          "Two terms of 5 years, then a 5-year gap. An individual gets one term."
+        ],
+        [
+          "The Board alone fills a vacancy caused by resignation",
+          "Members must also approve within 3 months (Sec 139(8))."
+        ]
+      ],
+      "example": {
+        "q": "A listed company appoints an individual auditor at its September 2021 AGM.",
+        "steps": [
+          "That AGM counts as the first; the term ends at the sixth: the 2026 AGM.",
+          "An individual gets only one 5-year term.",
+          "A 5-year gap then applies (Sec 139(2))."
+        ],
+        "ans": "A new auditor is needed at the 2026 AGM, and the old one can return only from the 2031 AGM."
+      }
     },
     "ACT-08": {
       "title": "Ch X (Sec 143–148): Powers/Duties, Fraud Reporting (≥₹1 Cr), Prohibited Services (Sec 144) & Cost Audit",
@@ -1262,7 +1449,7 @@
           "why": "Sec 143(15): ₹5 lakh applies only to listed companies."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about an auditor's powers and duties is INCORRECT?",
           "options": [
             "The auditor may offer internal audit services to the holding company",
             "The auditor can access books at all times",
@@ -1305,7 +1492,34 @@
           "answer": 1,
           "why": "Sec 143(6)."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Every fraud goes to the Central Government",
+          "Only ₹1 crore or more. Smaller fraud goes to the Board or Audit Committee."
+        ],
+        [
+          "The auditor may do internal audit for the parent company",
+          "The Sec 144 ban covers the holding and subsidiary companies too."
+        ],
+        [
+          "Tax advice is banned by Sec 144",
+          "It is not among the eight named services."
+        ],
+        [
+          "The statutory auditor can also be the cost auditor",
+          "Sec 148 forbids it, and the cost auditor must be a cost accountant."
+        ]
+      ],
+      "example": {
+        "q": "An auditor learns of a ₹3 crore fraud on 1 June 2026. The Board replies on the last day allowed.",
+        "steps": [
+          "Report to the Board or Audit Committee within 2 days: 3 June.",
+          "Wait 45 days for the reply: 18 July.",
+          "Forward the report within 15 days of the reply."
+        ],
+        "ans": "Form ADT-4 reaches the Central Government by 2 August 2026."
+      }
     },
     "ACT-09": {
       "title": "Ch XI (Sec 149–151): Board Composition, Women Director, Independent Director & Small Shareholders' Director",
@@ -1362,6 +1576,16 @@
           "Small shareholders' director term",
           "Up to 3 years, no reappointment, no rotation, at most 2 companies",
           "Rule 7"
+        ],
+        [
+          "Woman director vacancy",
+          "Fill by the next Board meeting or within 3 months, whichever is later",
+          "Rule 3"
+        ],
+        [
+          "Separate meeting of independent directors",
+          "At least 1 in a financial year",
+          "Schedule IV"
         ]
       ],
       "penalties": [
@@ -1460,7 +1684,33 @@
           "answer": 3,
           "why": "Sec 149(10)."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "One-third independent directors applies to every public company",
+          "Only LISTED public companies. Large unlisted ones need at least two."
+        ],
+        [
+          "The resident director rule counts the calendar year",
+          "182 days in the FINANCIAL year (Sec 149(3))."
+        ],
+        [
+          "An independent director may get stock options",
+          "Never. Sitting fees and profit commission are allowed (Sec 149(9))."
+        ],
+        [
+          "The second term needs an ordinary resolution",
+          "It needs a special resolution (Sec 149(10))."
+        ]
+      ],
+      "example": {
+        "q": "A listed company has 10 directors. How many must be independent?",
+        "steps": [
+          "One-third of 10 = 3.33.",
+          "Any fraction is rounded up to one (Sec 149(4))."
+        ],
+        "ans": "At least 4 independent directors."
+      }
     },
     "ACT-10": {
       "title": "Ch XI (Sec 152–160): DIN (Sec 153–159), Rotational Directors (2/3rd & 1/3rd) & Casual Vacancy",
@@ -1567,7 +1817,7 @@
           "why": "Sec 160(1)."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about DIN and rotation of directors is INCORRECT?",
           "options": [
             "The longest-serving directors retire first",
             "A retiring director may be reappointed at the AGM",
@@ -1582,8 +1832,8 @@
           "options": [
             "Once every third financial year",
             "Every financial year",
-            "Only on appointment",
-            "Once in five years"
+            "Only once, on first appointment",
+            "Once every fifth financial year"
           ],
           "answer": 0,
           "why": "The 2025 amendment took effect on 31 March 2026."
@@ -1610,7 +1860,34 @@
           "answer": 2,
           "why": "The proviso to Sec 160(1) exempts independent directors."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "One-third of ALL directors retire each year",
+          "One-third of those LIABLE to rotation retire, and independent directors are left out of the count."
+        ],
+        [
+          "DIR-3 KYC is an annual filing",
+          "Since 31 March 2026 it is once in three financial years."
+        ],
+        [
+          "The candidate deposit is always refunded",
+          "Only if elected or with more than 25% of valid votes (Sec 160)."
+        ],
+        [
+          "A vacancy at the AGM stays open",
+          "If the adjourned meeting also fails to fill it, the retiring director is deemed reappointed, subject to exceptions."
+        ]
+      ],
+      "example": {
+        "q": "A public company has 12 directors, 3 of them independent.",
+        "steps": [
+          "Leave out independent directors: 12 − 3 = 9.",
+          "At least two-thirds must be liable to rotation: 6.",
+          "One-third of those retire at each AGM: 2."
+        ],
+        "ans": "At least 6 are rotational and 2 retire this year."
+      }
     },
     "ACT-11": {
       "title": "Ch XI (Sec 161–172): Additional/Alternate/Nominee Director, Disqualifications (Sec 164), Max Directorships (Sec 165)",
@@ -1747,8 +2024,8 @@
           "options": [
             "Tribunal approval",
             "An ordinary resolution with special notice",
-            "A special resolution",
-            "A Board resolution"
+            "A special resolution without special notice",
+            "A Board resolution with special notice"
           ],
           "answer": 1,
           "why": "Sec 169(1) and (2). A special resolution is needed only for a second-term independent director."
@@ -1797,7 +2074,33 @@
           "answer": 1,
           "why": "Sec 168(2): the later of receipt and the date stated."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "Leave of absence saves the seat",
+          "Missing ALL Board meetings for 12 months vacates office, with or without leave (Sec 167)."
+        ],
+        [
+          "A director barred for non-filing loses the seat in the defaulting company",
+          "The seat is lost in all OTHER companies (Sec 167(1)(a) proviso)."
+        ],
+        [
+          "Removal always takes an ordinary resolution",
+          "An independent director in a second term needs a special resolution (Sec 169)."
+        ],
+        [
+          "20 directorships means 20 public companies",
+          "At most 10 may be public. Private holding or subsidiary companies of a public company count as public."
+        ]
+      ],
+      "example": {
+        "q": "A person sits on 8 public companies and 12 private ones. Two of the private ones are subsidiaries of public companies.",
+        "steps": [
+          "Total: 8 + 12 = 20, exactly the limit.",
+          "Public count: 8 + 2 = 10, also at the limit."
+        ],
+        "ans": "Both limits are met, but the person cannot join another board of either kind."
+      }
     },
     "ACT-12": {
       "title": "Ch XII (Sec 173–176): Board Meetings (4/yr, 120d gap, 7d notice) & Quorum (Sec 174)",
@@ -1850,6 +2153,11 @@
           "Small company limits",
           "Paid-up capital up to ₹10 crore AND turnover up to ₹100 crore (from December 2025)",
           "2(85)"
+        ],
+        [
+          "Leave to skip Board meetings",
+          "None; missing all for 12 months vacates office",
+          "167(1)(b)"
         ]
       ],
       "penalties": [
@@ -1883,7 +2191,7 @@
           "why": "One-third is 1.33, rounded to 2, and the floor is also 2."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about quorum and notice of Board meetings is INCORRECT?",
           "options": [
             "Four Board meetings a year are needed",
             "Notice may be sent by email",
@@ -1909,8 +2217,8 @@
           "options": [
             "All 3 non-interested directors",
             "Non-interested directors present, at least 2",
-            "Any 3 directors",
-            "All 9 directors"
+            "Any 3 directors, interested or not",
+            "All 9 directors, with interest disclosed"
           ],
           "answer": 1,
           "why": "Sec 174(3) applies when interested directors reach two-thirds."
@@ -1930,9 +2238,9 @@
           "q": "An urgent Board meeting was called at 2 days' notice and no independent director attended. The decisions are:",
           "options": [
             "Final only once an independent director ratifies them",
-            "Final after 7 days",
+            "Final after 7 days if no director objects",
             "Void",
-            "Final immediately"
+            "Final at once, because the business was urgent"
           ],
           "answer": 0,
           "why": "Second proviso to Sec 173(3)."
@@ -1948,7 +2256,34 @@
           "answer": 3,
           "why": "Both limits must be met together. ₹4 crore and ₹40 crore were the 2022 limits."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "The 120-day gap is an average",
+          "It is the maximum between any two CONSECUTIVE meetings."
+        ],
+        [
+          "Vacant seats count towards total strength",
+          "They do not (Sec 174)."
+        ],
+        [
+          "Directors on video cannot be counted",
+          "They count towards the quorum (Sec 174(1))."
+        ],
+        [
+          "A small company also needs four meetings a year",
+          "It needs one in each half of the calendar year, at least 90 days apart (Sec 173(5))."
+        ]
+      ],
+      "example": {
+        "q": "The articles provide for 11 directors; 3 seats are vacant. Two of those present are on video.",
+        "steps": [
+          "Total strength = 11 − 3 = 8.",
+          "One-third of 8 = 2.67, rounded up to 3.",
+          "Compare with 2 and take the higher."
+        ],
+        "ans": "Quorum is 3, and the two directors on video count towards it."
+      }
     },
     "ACT-13": {
       "title": "Ch XII (Sec 177–195): Audit Committee, NRC, SRC, CSR, Loans (Sec 185/186) & RPT (Sec 188)",
@@ -2091,9 +2426,9 @@
         {
           "q": "A company's CSR obligation is ₹40 lakh. It must:",
           "options": [
-            "Spend it, with the Board acting as the committee",
+            "Spend it, with no CSR Committee",
             "Form a CSR Committee of three",
-            "Spend nothing",
+            "Carry it forward to next year",
             "Transfer it to the PM's fund"
           ],
           "answer": 0,
@@ -2176,7 +2511,34 @@
           "answer": 0,
           "why": "Services limit is 10% of turnover (₹50 crore). Property limit is 10% of net worth (₹20 crore)."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "The company chairperson may chair the NRC",
+          "The chairperson may be a member but not its chair (Sec 178(1))."
+        ],
+        [
+          "CSR looks at any of the last three years",
+          "Only the immediately PRECEDING financial year decides whether it applies. Three years are used for the 2% average."
+        ],
+        [
+          "Every related party deal needs shareholders",
+          "Ordinary-course, arm's-length deals are exempt, and the rest only above Rule 15 limits."
+        ],
+        [
+          "The Sec 186 limit is 60%, always",
+          "It is the HIGHER of 60% of capital plus reserves or 100% of free reserves plus premium."
+        ]
+      ],
+      "example": {
+        "q": "Paid-up capital ₹20 crore, free reserves ₹50 crore, securities premium ₹10 crore. Net profits of ₹6, 8 and 10 crore in three years.",
+        "steps": [
+          "Sec 186: 60% of 80 = ₹48 crore; 100% of (50 + 10) = ₹60 crore. Take the higher.",
+          "CSR: average profit ₹8 crore × 2% = ₹16 lakh.",
+          "₹16 lakh is under ₹50 lakh."
+        ],
+        "ans": "Loans and investments up to ₹60 crore without a special resolution. CSR spend ₹16 lakh, with no committee needed."
+      }
     },
     "ACT-14": {
       "title": "Ch XXVII (Sec 407–434): NCLT, NCLAT, Appeals, Rectification (2 yrs) & Supreme Court Appeal (60+60d)",
@@ -2219,6 +2581,11 @@
           "Quorum mix at NCLAT",
           "At least 1 Judicial and 1 Technical Member",
           "418A"
+        ],
+        [
+          "Appeal by",
+          "Any person aggrieved by an NCLT order, except one made by consent",
+          "421(1), 421(2)"
         ]
       ],
       "penalties": [
@@ -2252,7 +2619,7 @@
           "why": "Sec 423."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about NCLT powers and appeals is INCORRECT?",
           "options": [
             "NCLT may rectify its order even while it is under appeal",
             "Only mistakes apparent from the record can be rectified",
@@ -2328,7 +2695,33 @@
           "answer": 1,
           "why": "Sec 425 is contempt. The Supreme Court appeal is Sec 423."
         }
-      ]
+      ],
+      "traps": [
+        [
+          "NCLAT can admit an appeal at any time for good cause",
+          "At most 45 extra days after the first 45 (Sec 421)."
+        ],
+        [
+          "The Supreme Court hears facts again",
+          "Only a question of LAW (Sec 423)."
+        ],
+        [
+          "NCLT can correct its order after an appeal is filed",
+          "Not once the order is under appeal (Sec 420(2))."
+        ],
+        [
+          "Civil courts can grant a stay on NCLT matters",
+          "Sec 430 bars both their jurisdiction and injunctions."
+        ]
+      ],
+      "example": {
+        "q": "An NCLT order is received on 1 January 2027.",
+        "steps": [
+          "Normal appeal period: 45 days, to 15 February.",
+          "NCLAT may allow up to 45 more days for sufficient cause."
+        ],
+        "ans": "Last possible date is 1 April 2027. After that NCLAT cannot condone the delay."
+      }
     }
   }
 }

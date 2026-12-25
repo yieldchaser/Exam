@@ -100,12 +100,12 @@
           "why": "10% ÷ 20%."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about a straight-line demand curve is INCORRECT?",
           "options": [
-            "Its slope is constant",
+            "Its slope is the same at every point",
             "Elasticity is 1 at its midpoint",
             "Total revenue is highest at the midpoint",
-            "A linear demand curve has the same elasticity at every point"
+            "Its elasticity is the same throughout"
           ],
           "answer": 3,
           "why": "Elasticity falls as you move down the line."
@@ -176,7 +176,16 @@
           "answer": 1,
           "why": "A change in own price is a movement along the curve."
         }
-      ]
+      ],
+      "example": {
+        "q": "Price rises from ₹10 to ₹12 and quantity falls from 100 to 70.",
+        "steps": [
+          "Change in quantity −30%; change in price +20%.",
+          "Elasticity = 30 ÷ 20 = 1.5 (elastic).",
+          "Revenue: 1,000 before, 840 after."
+        ],
+        "ans": "Demand is elastic, so the price rise cut revenue by ₹160."
+      }
     },
     "ECO-02": {
       "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
@@ -186,7 +195,9 @@
         "Indifference curves slope down, never cross, and are convex because MRS diminishes. Higher curves are better.",
         "Price effect = substitution effect + income effect. The substitution effect always moves against the price change.",
         "Hicks keeps the consumer on the same UTILITY. Slutsky keeps the original BUNDLE affordable, so it slightly over-compensates.",
-        "Revealed preference (Samuelson) infers preference from actual choices."
+        "Revealed preference (Samuelson) infers preference from actual choices.",
+        "Marginal rate of substitution is how much of Y a person gives up for one more X at the same satisfaction. It equals MUx ÷ MUy.",
+        "For a normal good both effects raise demand when price falls. For an inferior good the income effect works against substitution, and for a Giffen good it wins."
       ],
       "numbers": [
         [
@@ -228,6 +239,11 @@
           "Total utility at its peak",
           "Marginal utility is zero",
           "Point of satiety"
+        ],
+        [
+          "Kinds of price-fall response",
+          "Normal: both effects add. Inferior: partly offset. Giffen: income effect dominates",
+          "Slutsky and Hicks"
         ]
       ],
       "traps": [
@@ -261,7 +277,7 @@
           "why": "X is worth more to them than its market price in terms of Y."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about indifference curves is INCORRECT?",
           "options": [
             "Two indifference curves can cross at one point",
             "A higher curve shows more satisfaction",
@@ -327,7 +343,7 @@
           "why": "Real income and relative prices are unchanged."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which consumer theory and economist pairing is INCORRECT?",
           "options": [
             "Ordinal utility: Hicks and Allen",
             "Cardinal utility: Marshall",
@@ -337,7 +353,15 @@
           "answer": 3,
           "why": "Revealed preference is Samuelson's idea."
         }
-      ]
+      ],
+      "example": {
+        "q": "Utility = X × Y, income ₹120, price of X ₹2, price of Y ₹4.",
+        "steps": [
+          "MRS = Y ÷ X, and it must equal 2 ÷ 4 = 0.5, so X = 2Y.",
+          "Budget: 2X + 4Y = 120, so 8Y = 120."
+        ],
+        "ans": "Y = 15, X = 30. Half the income goes on each good."
+      }
     },
     "ECO-03": {
       "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
@@ -412,7 +436,7 @@
           "why": "Price covers variable cost and part of fixed cost."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about short-run cost curves is INCORRECT?",
           "options": [
             "MC is unaffected by fixed cost",
             "MC cuts AC at its minimum",
@@ -458,8 +482,8 @@
         {
           "q": "The long-run average cost curve is called an envelope because it",
           "options": [
-            "is always horizontal",
-            "lies above them",
+            "is always horizontal in the long run",
+            "lies above every short-run average cost curve",
             "touches the short-run average cost curves from below",
             "joins all their minimum points"
           ],
@@ -488,7 +512,16 @@
           "answer": 0,
           "why": "Including opportunity cost is what makes it different."
         }
-      ]
+      ],
+      "example": {
+        "q": "Total cost = 100 + 10Q + Q².",
+        "steps": [
+          "Average cost = 100 ÷ Q + 10 + Q; marginal cost = 10 + 2Q.",
+          "Set them equal: Q² = 100, so Q = 10.",
+          "At Q = 10, average cost = marginal cost = ₹30."
+        ],
+        "ans": "Break-even price ₹30. Average variable cost is 10 + Q, so the firm keeps running at any price above ₹10."
+      }
     },
     "ECO-04": {
       "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
@@ -576,15 +609,15 @@
           "q": "Under kinked demand, marginal cost rises slightly but stays within the gap in MR. The firm will",
           "options": [
             "keep price and output unchanged",
-            "raise price",
-            "cut output only",
-            "cut price"
+            "raise price and cut output",
+            "cut output at the same price",
+            "cut price and raise output"
           ],
           "answer": 0,
           "why": "MR still equals MC at the same output."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about monopoly and other markets is INCORRECT?",
           "options": [
             "A monopolist charges more than MC",
             "A monopolist may earn a loss in the short run",
@@ -660,7 +693,16 @@
           "answer": 1,
           "why": "It is a prisoner's dilemma."
         }
-      ]
+      ],
+      "example": {
+        "q": "A monopolist faces P = 100 − 2Q with a constant marginal cost of ₹20.",
+        "steps": [
+          "MR = 100 − 4Q = 20, so Q = 20 and P = ₹60.",
+          "Lerner index = (60 − 20) ÷ 60 = 0.67, so elasticity = 1.5.",
+          "Under competition P = 20 and Q = 40."
+        ],
+        "ans": "Deadweight loss = ½ × 40 × 20 = ₹400."
+      }
     },
     "ECO-05": {
       "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
@@ -669,7 +711,9 @@
         "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
         "National income = NNP at factor cost.",
         "Left out: intermediate goods, second-hand sales, transfer payments, share trading and unpaid housework. Broker commission IS counted.",
-        "India's new GDP series uses base 2022–23, released on 27 February 2026. India's headline growth uses GDP at market prices; GVA is at basic prices."
+        "India's new GDP series uses base 2022–23, released on 27 February 2026. India's headline growth uses GDP at market prices; GVA is at basic prices.",
+        "Three methods give one GDP: production (value added), income (wages, rent, interest, profit, mixed income) and expenditure.",
+        "Use value ADDED, not value of output, to avoid counting intermediate goods twice."
       ],
       "numbers": [
         [
@@ -701,6 +745,16 @@
           "Real growth",
           "About nominal growth − inflation",
           "Approximation"
+        ],
+        [
+          "Personal income",
+          "National income − undistributed profit − corporate tax − social contributions + transfers",
+          "Received by households"
+        ],
+        [
+          "GDP deflator",
+          "Nominal ÷ real × 100",
+          "Covers all domestic output"
         ]
       ],
       "traps": [
@@ -756,7 +810,7 @@
           "why": "The agent's service is new output this year."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about national income aggregates is INCORRECT?",
           "options": [
             "GNP must exceed GDP for every country",
             "NNP leaves out depreciation",
@@ -810,7 +864,16 @@
           "answer": 0,
           "why": "2024 is the CPI base."
         }
-      ]
+      ],
+      "example": {
+        "q": "GDP at market price 300, depreciation 30, net factor income from abroad −5, indirect taxes 35, subsidies 10. The deflator is 120.",
+        "steps": [
+          "Net indirect taxes = 35 − 10 = 25.",
+          "NNP at factor cost = 300 − 30 − 5 − 25 = 240.",
+          "Real GDP = 300 ÷ 120 × 100 = 250."
+        ],
+        "ans": "National income 240; real GDP 250."
+      }
     },
     "ECO-06": {
       "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
@@ -820,7 +883,9 @@
         "Multiplier = 1 ÷ (1 − MPC). A tax or import leakage makes it smaller.",
         "Government spending has a bigger multiplier than an equal tax cut, because part of the tax cut is saved.",
         "Paradox of thrift: if everyone tries to save more, income falls and total saving may not rise.",
-        "Inflationary gap: demand exceeds full-employment output. Deflationary gap: demand falls short."
+        "Inflationary gap: demand exceeds full-employment output. Deflationary gap: demand falls short.",
+        "Consumption function: C = a + bY. 'a' is spending at zero income and 'b' is MPC, between 0 and 1.",
+        "At equilibrium, planned spending equals output, and saving plus taxes plus imports equals investment plus government spending plus exports."
       ],
       "numbers": [
         [
@@ -901,12 +966,12 @@
           "why": "−0.75 ÷ 0.25 = −3."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about classical and Keynesian views is INCORRECT?",
           "options": [
             "Classical aggregate supply is vertical",
-            "Keynes held that wages adjust quickly to clear the labour market",
+            "Keynes held that wages adjust quickly",
             "Classical economists relied on Say's law",
-            "Keynes stressed effective demand"
+            "Keynes put effective demand first"
           ],
           "answer": 1,
           "why": "Sticky wages are central to Keynes's case for unemployment."
@@ -956,7 +1021,7 @@
           "why": "C = 450; 450 ÷ 500."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which macro idea and economist pairing is INCORRECT?",
           "options": [
             "Animal spirits: Keynes",
             "Paradox of thrift: linked with Keynes",
@@ -966,7 +1031,16 @@
           "answer": 2,
           "why": "Effective demand is Keynes's central idea."
         }
-      ]
+      ],
+      "example": {
+        "q": "MPC is 0.8. Government spending rises by ₹100 crore.",
+        "steps": [
+          "Multiplier = 1 ÷ 0.2 = 5, so income rises ₹500 crore.",
+          "An equal tax cut: 0.8 ÷ 0.2 = 4, so ₹400 crore.",
+          "Spending and tax both up by 100: 500 − 400 = ₹100 crore."
+        ],
+        "ans": "With a 25% income tax the multiplier drops to 1 ÷ (1 − 0.6) = 2.5."
+      }
     },
     "ECO-07": {
       "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
@@ -1056,7 +1130,7 @@
           "why": "LM is flat, so the interest rate does not rise."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the liquidity trap and the classical range is INCORRECT?",
           "options": [
             "In the liquidity trap the LM curve is vertical",
             "In the classical range fiscal policy cannot raise income",
@@ -1081,8 +1155,8 @@
           "q": "Government spending rises and the central bank adds enough money to hold the interest rate constant. Then",
           "options": [
             "crowding out is avoided and income rises more",
-            "income does not change",
-            "the interest rate falls",
+            "income does not change at all in the short run",
+            "the interest rate falls and investment rises",
             "investment falls"
           ],
           "answer": 0,
@@ -1126,8 +1200,8 @@
           "options": [
             "money demand ignores the interest rate",
             "investment is very sensitive to the interest rate",
-            "money demand is very sensitive to the interest rate and investment is not",
-            "LM is vertical"
+            "money demand is rate-sensitive but investment is not",
+            "LM is vertical and IS is flat"
           ],
           "answer": 2,
           "why": "A flat LM and a steep IS both blunt it."
@@ -1143,7 +1217,16 @@
           "answer": 1,
           "why": "LM covers the money market."
         }
-      ]
+      ],
+      "example": {
+        "q": "IS: Y = 1,000 − 20r. LM: Y = 400 + 40r. Fiscal expansion moves IS right by 120.",
+        "steps": [
+          "Before: 600 = 60r, so r = 10 and Y = 800.",
+          "After: 1,120 − 20r = 400 + 40r, so r = 12 and Y = 880.",
+          "Without a rise in r, income would reach 920."
+        ],
+        "ans": "Income rises by 80, not 120: crowding out costs 40."
+      }
     },
     "ECO-08": {
       "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
@@ -1153,7 +1236,8 @@
         "Friedman (permanent income): people spend from long-run expected income. Windfalls are mostly saved.",
         "Modigliani (life cycle): borrow when young, save while working, dissave in retirement.",
         "Keynes on investment: invest while the marginal efficiency of capital exceeds the interest rate.",
-        "Tobin's q = market value of installed capital ÷ replacement cost. Above 1, invest. In theory it is MARGINAL q that matters; what we observe is average q."
+        "Tobin's q = market value of installed capital ÷ replacement cost. Above 1, invest. In theory it is MARGINAL q that matters; what we observe is average q.",
+        "Permanent income and life cycle theories both explain Kuznets's finding: the average propensity to consume is stable in the long run though it falls across households at a point in time."
       ],
       "numbers": [
         [
@@ -1190,6 +1274,11 @@
           "Random walk of consumption",
           "Only surprises change consumption",
           "Robert Hall"
+        ],
+        [
+          "Life cycle consumption",
+          "(Wealth + years to retirement × income) ÷ years of life left",
+          "Modigliani"
         ]
       ],
       "traps": [
@@ -1223,7 +1312,7 @@
           "why": "900 ÷ 750 is above 1."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which consumption theory and economist pairing is INCORRECT?",
           "options": [
             "Permanent income: Duesenberry",
             "Relative income: Duesenberry",
@@ -1299,7 +1388,16 @@
           "answer": 3,
           "why": "Expected return is above the cost of funds."
         }
-      ]
+      ],
+      "example": {
+        "q": "A firm's accelerator is 2.5. Output rises by 40, then by 30. Its market value is ₹240 crore and replacement cost ₹200 crore.",
+        "steps": [
+          "Net investment: 2.5 × 40 = 100, then 2.5 × 30 = 75.",
+          "Output is still growing, yet investment FELL by 25.",
+          "Tobin's q = 240 ÷ 200."
+        ],
+        "ans": "q = 1.2, above 1, so new investment adds value."
+      }
     },
     "ECO-09": {
       "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
@@ -1384,7 +1482,7 @@
           "why": "1.2 ÷ 0.3."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about India's money supply measures is INCORRECT?",
           "options": [
             "Interbank deposits are part of M3",
             "M0 includes banks' balances with RBI",
@@ -1450,7 +1548,7 @@
           "why": "At low rates people expect bond prices to fall, so they hold cash."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which monetary theory and economist pairing is INCORRECT?",
           "options": [
             "Cambridge cash-balance equation: Fisher",
             "Square-root rule for cash: Baumol",
@@ -1460,7 +1558,16 @@
           "answer": 0,
           "why": "The Cambridge version came from Marshall and Pigou."
         }
-      ]
+      ],
+      "example": {
+        "q": "Currency-deposit ratio 0.2, reserve-deposit ratio 0.1, reserve money ₹100. Money then grows 10% while real output grows 6%, with steady velocity.",
+        "steps": [
+          "Multiplier = (1 + 0.2) ÷ (0.2 + 0.1) = 4.",
+          "Money supply = ₹400.",
+          "%M + %V = %P + %Y, so 10 + 0 = %P + 6."
+        ],
+        "ans": "Money supply ₹400; inflation about 4%."
+      }
     },
     "ECO-10": {
       "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
@@ -1537,15 +1644,15 @@
           "q": "In the long run the Phillips curve is",
           "options": [
             "upward sloping",
-            "horizontal at the target rate",
-            "downward sloping",
+            "horizontal at the target rate of inflation",
+            "downward sloping, as in the short run",
             "vertical at the natural rate of unemployment"
           ],
           "answer": 3,
           "why": "Expectations catch up, so the trade-off disappears."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the Phillips curve is INCORRECT?",
           "options": [
             "The original study used wage inflation",
             "A rise in expected inflation moves the economy down a fixed short-run Phillips curve",
@@ -1591,10 +1698,10 @@
         {
           "q": "Under rational expectations with flexible prices, a fully announced and believed cut in money growth will",
           "options": [
-            "cause a deep recession",
-            "have no effect on inflation",
+            "cause a deep and lasting recession",
+            "have no effect on inflation for years",
             "lower inflation with little loss of output",
-            "raise unemployment for good"
+            "raise the natural rate for good"
           ],
           "answer": 2,
           "why": "People adjust their wage and price plans at once."
@@ -1632,7 +1739,16 @@
           "answer": 0,
           "why": "That describes demand-pull inflation."
         }
-      ]
+      ],
+      "example": {
+        "q": "Inflation = expected inflation − 0.5 × (u − 6). Expected inflation is 5% and policy holds u at 4%.",
+        "steps": [
+          "Year 1: 5 − 0.5 × (−2) = 6%.",
+          "Next year people expect 6%: 6 + 1 = 7%.",
+          "At u = 6, inflation would have stayed at 5%."
+        ],
+        "ans": "Holding unemployment below the natural rate adds 1 point of inflation every year."
+      }
     },
     "ECO-11": {
       "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
@@ -1717,11 +1833,11 @@
           "why": "Firms change their staff only after conditions change."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about reading the PMI is INCORRECT?",
           "options": [
             "PMI is based on a survey",
-            "A PMI fall from 56 to 53 means output is shrinking",
-            "The 50 mark means no change",
+            "A fall from 56 to 53 is a contraction",
+            "The 50 mark means no change over the month",
             "A PMI below 50 signals contraction"
           ],
           "answer": 1,
@@ -1763,10 +1879,10 @@
         {
           "q": "Samuelson and Hicks explained cycles through",
           "options": [
-            "money supply alone",
+            "changes in the money supply alone",
             "interaction of the multiplier and the accelerator",
-            "technology shocks alone",
-            "sunspots"
+            "random technology shocks alone",
+            "sunspots and their effect on harvests"
           ],
           "answer": 1,
           "why": "Income raises investment, which in turn raises income."
@@ -1783,7 +1899,7 @@
           "why": "Purchases of durables can be put off."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which business cycle theory and economist pairing is INCORRECT?",
           "options": [
             "Schumpeter: innovation",
             "Hawtrey: monetary theory",
@@ -1793,7 +1909,16 @@
           "answer": 2,
           "why": "Hayek's is a monetary over-investment theory. Pigou stressed psychology."
         }
-      ]
+      ],
+      "example": {
+        "q": "Seasonally adjusted real GDP moves 100, 99, 98.5, 99.2 over four quarters. PMI reads 47, 48, 51.",
+        "steps": [
+          "Two falls in a row: 100 to 99 to 98.5, a technical recession.",
+          "The low at 98.5 is the trough.",
+          "PMI at 48 is still contraction, only slower. At 51 activity is expanding."
+        ],
+        "ans": "Recovery starts in the fourth quarter, when output is still below its peak."
+      }
     },
     "ECO-12": {
       "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
@@ -1889,11 +2014,11 @@
           "why": "Lower net exports cancel the extra spending."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the Mundell-Fleming model is INCORRECT?",
           "options": [
             "A central bank must trade reserves to defend a peg",
-            "Under a fixed rate, fiscal policy is effective",
-            "Under a fixed rate with perfect capital mobility, monetary policy is very effective",
+            "Under a fixed rate, fiscal policy is highly effective",
+            "Under a fixed rate, monetary policy is very effective",
             "Under a floating rate, monetary policy is effective"
           ],
           "answer": 2,
@@ -1944,7 +2069,7 @@
           "why": "The implied PPP rate is ₹40 a dollar."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which exchange rate idea and economist pairing is INCORRECT?",
           "options": [
             "Purchasing power parity: Cassel",
             "Overshooting: Marshall and Lerner",
@@ -1954,7 +2079,16 @@
           "answer": 1,
           "why": "Overshooting is Dornbusch's."
         }
-      ]
+      ],
+      "example": {
+        "q": "The rate is ₹84 per dollar. Inflation is 6% in India and 2% in the US. Export and import demand elasticities are 0.7 and 0.5.",
+        "steps": [
+          "Relative PPP: 84 × 1.06 ÷ 1.02 = ₹87.29.",
+          "The rupee loses about 4%, the inflation gap.",
+          "Marshall-Lerner: 0.7 + 0.5 = 1.2, above 1."
+        ],
+        "ans": "The weaker rupee improves the trade balance in time, after a J-curve dip."
+      }
     },
     "ECO-13": {
       "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
@@ -2044,7 +2178,7 @@
           "why": "Such goods are called club goods."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about externalities and public goods is INCORRECT?",
           "options": [
             "Free riding leads to under-supply of public goods",
             "Education has positive externalities",
@@ -2110,7 +2244,7 @@
           "why": "For public goods, individual benefits are added."
         },
         {
-          "q": "Which pairing is INCORRECT?",
+          "q": "Which type of good and feature pairing is INCORRECT?",
           "options": [
             "Tragedy of the commons: non-rival good",
             "Market for lemons: Akerlof",
@@ -2120,7 +2254,16 @@
           "answer": 0,
           "why": "Commons are rival, which is why they get exhausted."
         }
-      ]
+      ],
+      "example": {
+        "q": "Two users value a park at 10 − Q and 8 − Q. Its marginal cost is 6. Separately, tax revenue grows 12% when GDP grows 10%.",
+        "steps": [
+          "Add benefits VERTICALLY: 18 − 2Q.",
+          "18 − 2Q = 6, so Q = 6.",
+          "Buoyancy = 12 ÷ 10 = 1.2."
+        ],
+        "ans": "Efficient supply is 6 units, where the users value the last unit at 4 and 2, together 6."
+      }
     },
     "ECO-14": {
       "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
@@ -2210,11 +2353,11 @@
           "why": "The five are dollar, euro, renminbi, yen and pound."
         },
         {
-          "q": "Which statement is INCORRECT?",
+          "q": "Which statement about the World Bank Group is INCORRECT?",
           "options": [
-            "MIGA gives political risk insurance",
+            "MIGA insures against political risk",
             "IDA gives soft loans to poor countries",
-            "India is a member of all five World Bank Group institutions",
+            "India is a member of all five arms",
             "IFC lends to the private sector"
           ],
           "answer": 2,
@@ -2286,7 +2429,16 @@
           "answer": 3,
           "why": "IDA belongs to the World Bank."
         }
-      ]
+      ],
+      "example": {
+        "q": "Reserves are USD 700 billion, yearly imports USD 840 billion, and debt falling due within a year USD 300 billion.",
+        "steps": [
+          "Monthly imports = 840 ÷ 12 = 70.",
+          "Import cover = 700 ÷ 70 = 10 months.",
+          "Greenspan-Guidotti: 700 ÷ 300 = 2.3 times."
+        ],
+        "ans": "Both tests are met: the usual floors are 3 months and 1 time. (Figures are illustrative.)"
+      }
     }
   }
 }
