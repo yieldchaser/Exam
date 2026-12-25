@@ -1,8 +1,8 @@
 {
   "id": "sebi-root",
   "title": "SEBI Grade A Hybrid Knowledge Brain",
-  "subtitle": "Collapsible Syllabus Tree + Cross-Exam UPSC Synapse Arcs · Click nodes to expand, inspect, or jump",
-  "target_badge": "Target 78–82+ Paper 2 / 74.5–78.5 Final (Top-10 / AIR-1 Zone)",
+  "subtitle": "ACTIVE PRIMARY SPRINT 2026–27 · 125 General seats (~52 UR) · Collapsible Syllabus Tree + Cross-Exam UPSC Synapse Arcs · Click nodes to expand, inspect, or jump",
+  "target_badge": "Active Sprint 2026–27 · Target 80–82+ Paper 2 / 76.0–79.5+ Final (Top-10 UR)",
   "total_nodes": 91,
   "high_roi_count": 63,
   "storage_key": "sebi_quant_os_v1",
@@ -10,7 +10,7 @@
     {
       "id": "sebi-acc",
       "label": "Commerce & Accountancy (14)",
-      "meta": "12–17% P2 | 56h Net-New",
+      "meta": "12–17% P2 | Days 9–16 · 60h",
       "color": "#1E3A8A",
       "children": [
         {
@@ -24,7 +24,7 @@
           "q_type": "Conceptual",
           "key_hook": "Matching, Going Concern, Accrual, Conservatism, Materiality; Ind AS 1, 2, 7, 16, 115",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-01"
+          "vault_jump": "../sebi/#vault?topic=ACC-01"
         },
         {
           "id": "ACC-02",
@@ -37,7 +37,7 @@
           "q_type": "Hybrid",
           "key_hook": "Capital Reserve = Forfeited amt on reissued shares - Discount on reissue; Sec 52 Securities Premium",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-02"
+          "vault_jump": "../sebi/#vault?topic=ACC-02"
         },
         {
           "id": "ACC-03",
@@ -50,7 +50,7 @@
           "q_type": "Conceptual",
           "key_hook": "Sec 63 Bonus (no revaluation reserve); Sec 68 Buyback max 25% paid-up+free reserves, post D/E <= 2:1",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-03"
+          "vault_jump": "../sebi/#vault?topic=ACC-03"
         },
         {
           "id": "ACC-04",
@@ -63,7 +63,7 @@
           "q_type": "Hybrid",
           "key_hook": "Sec 71; DRR 10% for unlisted NBFC/HFC/others as applicable; DRI 15% by April 30",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-04"
+          "vault_jump": "../sebi/#vault?topic=ACC-04"
         },
         {
           "id": "ACC-05",
@@ -76,7 +76,7 @@
           "q_type": "Hybrid",
           "key_hook": "Ind AS 16 / AS 10; Prospective change in estimate; Depreciable amt = Cost - Residual Value",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-05"
+          "vault_jump": "../sebi/#vault?topic=ACC-05"
         },
         {
           "id": "ACC-06",
@@ -89,7 +89,7 @@
           "q_type": "Conceptual",
           "key_hook": "Lower of Cost or NRV; LIFO prohibited under Ind AS 2 / AS 2",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-06"
+          "vault_jump": "../sebi/#vault?topic=ACC-06"
         },
         {
           "id": "ACC-07",
@@ -102,7 +102,7 @@
           "q_type": "Conceptual",
           "key_hook": "Current vs Non-Current operating cycle (12m default); Contingent liabilities in Notes",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-07"
+          "vault_jump": "../sebi/#vault?topic=ACC-07"
         },
         {
           "id": "ACC-08",
@@ -115,7 +115,7 @@
           "q_type": "Hybrid",
           "key_hook": "Indirect method: NPBT + Non-cash (Dep/Amort) - WC increase; Interest paid = Financing (Ind AS 7)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-08"
+          "vault_jump": "../sebi/#vault?topic=ACC-08"
         },
         {
           "id": "ACC-09",
@@ -128,7 +128,7 @@
           "q_type": "Conceptual",
           "key_hook": "Funds from Operations; Current Asset up = Working Capital up; Non-current vs Current",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-09"
+          "vault_jump": "../sebi/#vault?topic=ACC-09"
         },
         {
           "id": "ACC-10",
@@ -141,7 +141,7 @@
           "q_type": "Hybrid",
           "key_hook": "Current Ratio (CA/CL), Quick Ratio ((CA-Inv-Prepaid)/CL), Debt-Equity, Interest Coverage (EBIT/Int)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-10"
+          "vault_jump": "../sebi/#vault?topic=ACC-10"
         },
         {
           "id": "ACC-11",
@@ -154,7 +154,7 @@
           "q_type": "Hybrid",
           "key_hook": "ROE = Net Margin × Asset Turnover × Equity Multiplier (DuPont); EPS, P/E, Inventory Turnover",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-11"
+          "vault_jump": "../sebi/#vault?topic=ACC-11"
         },
         {
           "id": "ACC-12",
@@ -167,7 +167,7 @@
           "q_type": "Conceptual",
           "key_hook": "Identify contract -> Performance obligations -> Transaction price -> Allocate -> Recognize",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-12"
+          "vault_jump": "../sebi/#vault?topic=ACC-12"
         },
         {
           "id": "ACC-13",
@@ -180,7 +180,7 @@
           "q_type": "Conceptual",
           "key_hook": "NFRA, NACAS, MCA Phase I/II (>500 Cr / >250 Cr net worth); Fair value hierarchy Level 1-3",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-13"
+          "vault_jump": "../sebi/#vault?topic=ACC-13"
         },
         {
           "id": "ACC-14",
@@ -193,14 +193,14 @@
           "q_type": "Conceptual",
           "key_hook": "ROU Asset + Lease Liability; Deferred Tax Asset/Liability (temporary differences); Contingent vs Provision",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACC-14"
+          "vault_jump": "../sebi/#vault?topic=ACC-14"
         }
       ]
     },
     {
       "id": "sebi-mgt",
       "label": "Management (14)",
-      "meta": "18–20% P2 | 22h Psych Synergy",
+      "meta": "18–20% P2 | Days 33–35 · 25h Psych Synergy",
       "color": "#0D9488",
       "children": [
         {
@@ -214,7 +214,7 @@
           "q_type": "Conceptual",
           "key_hook": "Fayol (Unity of Command vs Direction, Scalar Chain, Gang Plank); Mintzberg (Interpersonal/Informational/Decisional)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-01"
+          "vault_jump": "../sebi/#vault?topic=MGT-01"
         },
         {
           "id": "MGT-02",
@@ -227,7 +227,7 @@
           "q_type": "Conceptual",
           "key_hook": "MBO (Peter Drucker), Span of Control (Graicunas formula), Delegation vs Decentralization",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-02"
+          "vault_jump": "../sebi/#vault?topic=MGT-02"
         },
         {
           "id": "MGT-03",
@@ -240,7 +240,7 @@
           "q_type": "Conceptual",
           "key_hook": "Scientific Mgmt (Time/Motion study, Differential piece rate), Elton Mayo Hawthorne Effect",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-03"
+          "vault_jump": "../sebi/#vault?topic=MGT-03"
         },
         {
           "id": "MGT-04",
@@ -253,7 +253,7 @@
           "q_type": "Conceptual",
           "key_hook": "Herzberg Hygiene vs Motivators; Alderfer Frustration-Regression; McClelland nAch/nAff/nPow",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-04"
+          "vault_jump": "../sebi/#vault?topic=MGT-04"
         },
         {
           "id": "MGT-05",
@@ -266,7 +266,7 @@
           "q_type": "Conceptual",
           "key_hook": "Vroom: Motivation = Valence × Expectancy × Instrumentality; Adams: O/I ratio; Skinner Reinforcement",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-05"
+          "vault_jump": "../sebi/#vault?topic=MGT-05"
         },
         {
           "id": "MGT-06",
@@ -279,7 +279,7 @@
           "q_type": "Conceptual",
           "key_hook": "MPS = [(Skill + Identity + Significance)/3] × Autonomy × Feedback; Job Enrichment vs Enlargement",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-06"
+          "vault_jump": "../sebi/#vault?topic=MGT-06"
         },
         {
           "id": "MGT-07",
@@ -292,7 +292,7 @@
           "q_type": "Conceptual",
           "key_hook": "Blake-Mouton (1,1 Impoverished; 9,9 Team; 1,9 Country Club; 9,1 Authority-Compliance)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-07"
+          "vault_jump": "../sebi/#vault?topic=MGT-07"
         },
         {
           "id": "MGT-08",
@@ -305,7 +305,7 @@
           "q_type": "Conceptual",
           "key_hook": "Fiedler LPC score; Hersey-Blanchard S1-S4 (Telling/Selling/Participating/Delegating); Bass 4 I's",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-08"
+          "vault_jump": "../sebi/#vault?topic=MGT-08"
         },
         {
           "id": "MGT-09",
@@ -318,7 +318,7 @@
           "q_type": "Conceptual",
           "key_hook": "Training vs Development; Kirkpatrick 4-level evaluation; 360-degree feedback, BARS, MBO appraisal",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-09"
+          "vault_jump": "../sebi/#vault?topic=MGT-09"
         },
         {
           "id": "MGT-10",
@@ -331,7 +331,7 @@
           "q_type": "Conceptual",
           "key_hook": "Keith Davis Grapevine (Single strand, Gossip, Probability, Cluster); Johari Window (4 panes)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-10"
+          "vault_jump": "../sebi/#vault?topic=MGT-10"
         },
         {
           "id": "MGT-11",
@@ -344,7 +344,7 @@
           "q_type": "Conceptual",
           "key_hook": "Semantic, Psychological, Organizational, Personal barriers; Shannon-Weaver Noise model",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-11"
+          "vault_jump": "../sebi/#vault?topic=MGT-11"
         },
         {
           "id": "MGT-12",
@@ -357,7 +357,7 @@
           "q_type": "Conceptual",
           "key_hook": "Lewin (Unfreeze-Change-Refreeze); Kotter 8-step; Schein 3 levels of culture; Matrix vs Functional",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-12"
+          "vault_jump": "../sebi/#vault?topic=MGT-12"
         },
         {
           "id": "MGT-13",
@@ -370,7 +370,7 @@
           "q_type": "Conceptual",
           "key_hook": "Tuckman (Forming-Storming-Norming-Performing-Adjourning); Groupthink (Janis); EI 5 components",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-13"
+          "vault_jump": "../sebi/#vault?topic=MGT-13"
         },
         {
           "id": "MGT-14",
@@ -383,14 +383,14 @@
           "q_type": "Conceptual",
           "key_hook": "Kotak Committee, SEBI LODR Independent Directors, CSR Sec 135 (2% of 3-yr avg NP)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=MGT-14"
+          "vault_jump": "../sebi/#vault?topic=MGT-14"
         }
       ]
     },
     {
       "id": "sebi-fin",
       "label": "Finance (16)",
-      "meta": "18–31% P2 (Surge!) | 62h",
+      "meta": "18–31% P2 (Surge!) | Days 23–27 · 40h",
       "color": "#2563EB",
       "children": [
         {
@@ -402,9 +402,9 @@
           "is_high_roi": true,
           "upsc_overlap": "UPSC-Econ",
           "q_type": "Conceptual",
-          "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996",
+          "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996; PFRDA wildcard: NPS upper age 85, annuity floor 20% (non-govt)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-01"
+          "vault_jump": "../sebi/#vault?topic=FIN-01"
         },
         {
           "id": "FIN-02",
@@ -417,7 +417,7 @@
           "q_type": "Conceptual",
           "key_hook": "MPC 6 members (3 RBI + 3 Govt, 4% +/-2% CPI); SDF has no collateral; MSF = Repo + 25 bps",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-02"
+          "vault_jump": "../sebi/#vault?topic=FIN-02"
         },
         {
           "id": "FIN-03",
@@ -430,7 +430,7 @@
           "q_type": "Conceptual",
           "key_hook": "Book building vs Fixed price; Anchor investor lock-in; T+0 optional beta settlement; Demat NSDL/CDSL",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-03"
+          "vault_jump": "../sebi/#vault?topic=FIN-03"
         },
         {
           "id": "FIN-04",
@@ -443,7 +443,7 @@
           "q_type": "Conceptual",
           "key_hook": "T-Bills (91/182/364d, zero coupon); CP min ₹5L (7d–1y); CD min ₹5L (7d–1y banks, 1–3y AIFIs)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-04"
+          "vault_jump": "../sebi/#vault?topic=FIN-04"
         },
         {
           "id": "FIN-05",
@@ -456,7 +456,7 @@
           "q_type": "Hybrid",
           "key_hook": "Current Yield = Coupon/Price; YTM inverse to Price; Modified Duration = Macaulay / (1 + y/k)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-05"
+          "vault_jump": "../sebi/#vault?topic=FIN-05"
         },
         {
           "id": "FIN-06",
@@ -469,7 +469,7 @@
           "q_type": "Hybrid",
           "key_hook": "Long Call payoff = max(S-K, 0) - Premium; Put-Call Parity: C + PV(K) = P + S; Contango vs Backwardation",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-06"
+          "vault_jump": "../sebi/#vault?topic=FIN-06"
         },
         {
           "id": "FIN-07",
@@ -482,7 +482,7 @@
           "q_type": "Conceptual",
           "key_hook": "LRS $250,000/FY; Spot (T+2) vs Forward; Interest Rate Parity; Current vs Capital Account",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-07"
+          "vault_jump": "../sebi/#vault?topic=FIN-07"
         },
         {
           "id": "FIN-08",
@@ -495,7 +495,7 @@
           "q_type": "Conceptual",
           "key_hook": "CRAR 9% + CCB 2.5% = 11.5% (India); LCR >= 100%, NSFR >= 100%; Substandard <=12m, Doubtful, Loss",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-08"
+          "vault_jump": "../sebi/#vault?topic=FIN-08"
         },
         {
           "id": "FIN-09",
@@ -508,7 +508,7 @@
           "q_type": "Conceptual",
           "key_hook": "RBI 4-layer SBR; Principal Business Criteria (50-50 test: >50% fin assets & >50% fin income)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-09"
+          "vault_jump": "../sebi/#vault?topic=FIN-09"
         },
         {
           "id": "FIN-10",
@@ -521,7 +521,7 @@
           "q_type": "Conceptual",
           "key_hook": "AIF min ticket ₹1 Cr; REIT min 80% completed rent-generating assets, 90% NDCF distribution",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-10"
+          "vault_jump": "../sebi/#vault?topic=FIN-10"
         },
         {
           "id": "FIN-11",
@@ -532,9 +532,9 @@
           "is_high_roi": true,
           "upsc_overlap": "None",
           "q_type": "Conceptual",
-          "key_hook": "2025-26 31% Finance surge driver: SEBI circulars, SCORES 2.0, SMART ODR, UPI block ASBA, T+0",
+          "key_hook": "2025-26 31% Finance surge driver: last 6-9 mo SEBI circulars on LODR, ICDR, PIT, SAST, SM-REITs, T+0, Finfluencers, Algo/F&O; plus SCORES 2.0, SMART ODR, UPI block ASBA",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-11"
+          "vault_jump": "../sebi/#vault?topic=FIN-11"
         },
         {
           "id": "FIN-12",
@@ -547,7 +547,7 @@
           "q_type": "Conceptual",
           "key_hook": "NPCI, PIDF, UPI Lite/123Pay, RBI Regulatory Sandbox, Digital Lending Guidelines",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-12"
+          "vault_jump": "../sebi/#vault?topic=FIN-12"
         },
         {
           "id": "FIN-13",
@@ -560,7 +560,7 @@
           "q_type": "Conceptual",
           "key_hook": "PSL 40% ANBC (Agri 18%, Weaker 12%, Micro 7.5%); SFBs 75% (revised 60% per 2025 RBI circular)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-13"
+          "vault_jump": "../sebi/#vault?topic=FIN-13"
         },
         {
           "id": "FIN-14",
@@ -573,7 +573,7 @@
           "q_type": "Conceptual",
           "key_hook": "16th Finance Commission (Arvind Panagariya); LTCG 12.5% (>₹1.25L), STCG 20%; Art 279A GST Council",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-14"
+          "vault_jump": "../sebi/#vault?topic=FIN-14"
         },
         {
           "id": "FIN-15",
@@ -586,7 +586,7 @@
           "q_type": "Conceptual",
           "key_hook": "Fiscal Deficit, Revenue Deficit, Effective Revenue Deficit, Primary Deficit (FD - Interest); FRBM",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-15"
+          "vault_jump": "../sebi/#vault?topic=FIN-15"
         },
         {
           "id": "FIN-16",
@@ -599,14 +599,14 @@
           "q_type": "Hybrid",
           "key_hook": "CAPM: Ke = Rf + Beta*(Rm - Rf); WACC = We*Ke + Wd*Kd*(1-t); Accept if NPV > 0 or IRR > WACC",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=FIN-16"
+          "vault_jump": "../sebi/#vault?topic=FIN-16"
         }
       ]
     },
     {
       "id": "sebi-eco",
       "label": "Economics (14)",
-      "meta": "10–16% P2 | 22h UPSC Synergy",
+      "meta": "10–16% P2 | Days 28–32 · 35h UPSC Synergy",
       "color": "#D97706",
       "children": [
         {
@@ -620,7 +620,7 @@
           "q_type": "Hybrid",
           "key_hook": "Ed = (%dQ/%dP); Giffen vs Veblen goods; Engel curve; Cross elasticity >0 substitutes, <0 complements",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-01"
+          "vault_jump": "../sebi/#vault?topic=ECO-01"
         },
         {
           "id": "ECO-02",
@@ -633,7 +633,7 @@
           "q_type": "Conceptual",
           "key_hook": "Equilibrium: MRSxy = Px/Py; Convex to origin; Income + Substitution effect (Hicks vs Slutsky)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-02"
+          "vault_jump": "../sebi/#vault?topic=ECO-02"
         },
         {
           "id": "ECO-03",
@@ -646,7 +646,7 @@
           "q_type": "Conceptual",
           "key_hook": "MC cuts AC & AVC at minimum; Shut-down point P < AVC; Economies of scale (LRAC envelope)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-03"
+          "vault_jump": "../sebi/#vault?topic=ECO-03"
         },
         {
           "id": "ECO-04",
@@ -659,7 +659,7 @@
           "q_type": "Conceptual",
           "key_hook": "MR = MC; Monopoly Lerner Index (P-MC)/P = 1/|Ed|; Sweezy Kinked Demand (price rigidity); Cournot/Bertrand",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-04"
+          "vault_jump": "../sebi/#vault?topic=ECO-04"
         },
         {
           "id": "ECO-05",
@@ -672,7 +672,7 @@
           "q_type": "Hybrid",
           "key_hook": "GDP = C + I + G + (X - M); GNP = GDP + NFIA; NNP at FC = National Income; GDP Deflator = Nom/Real × 100",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-05"
+          "vault_jump": "../sebi/#vault?topic=ECO-05"
         },
         {
           "id": "ECO-06",
@@ -685,7 +685,7 @@
           "q_type": "Hybrid",
           "key_hook": "k = 1 / (1 - MPC) = 1 / MPS; Tax multiplier = -MPC / (1 - MPC); Balanced budget multiplier = 1",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-06"
+          "vault_jump": "../sebi/#vault?topic=ECO-06"
         },
         {
           "id": "ECO-07",
@@ -696,9 +696,9 @@
           "is_high_roi": true,
           "upsc_overlap": "None",
           "q_type": "Conceptual",
-          "key_hook": "IS downward sloping (goods market), LM upward (money market); Liquidity trap -> vertical/flat LM -> fiscal works",
+          "key_hook": "IS downward sloping (goods market), LM upward (money market); Liquidity trap -> horizontal LM -> fiscal works, monetary fails; Classical range -> vertical LM -> full crowding out",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-07"
+          "vault_jump": "../sebi/#vault?topic=ECO-07"
         },
         {
           "id": "ECO-08",
@@ -711,7 +711,7 @@
           "q_type": "Conceptual",
           "key_hook": "Tobin's q = Market Value / Replacement Cost (>1 invest); Accelerator principle",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-08"
+          "vault_jump": "../sebi/#vault?topic=ECO-08"
         },
         {
           "id": "ECO-09",
@@ -724,7 +724,7 @@
           "q_type": "Hybrid",
           "key_hook": "MV = PT (Fisher); M3 = M1 + Time Deposits; Money Multiplier = (1+c)/(c+r)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-09"
+          "vault_jump": "../sebi/#vault?topic=ECO-09"
         },
         {
           "id": "ECO-10",
@@ -737,7 +737,7 @@
           "q_type": "Conceptual",
           "key_hook": "SRPC inverse trade-off; LRPC vertical at NAIRU (Friedman-Phelps); Sacrifice ratio; Okun's Law",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-10"
+          "vault_jump": "../sebi/#vault?topic=ECO-10"
         },
         {
           "id": "ECO-11",
@@ -750,7 +750,7 @@
           "q_type": "Conceptual",
           "key_hook": "Expansion -> Peak -> Contraction -> Trough; Yield curve inversion as leading indicator",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-11"
+          "vault_jump": "../sebi/#vault?topic=ECO-11"
         },
         {
           "id": "ECO-12",
@@ -763,7 +763,7 @@
           "q_type": "Conceptual",
           "key_hook": "Impossible Trinity: Fixed FX + Free Capital + Independent Monetary Policy (pick 2); Marshall-Lerner",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-12"
+          "vault_jump": "../sebi/#vault?topic=ECO-12"
         },
         {
           "id": "ECO-13",
@@ -776,7 +776,7 @@
           "q_type": "Conceptual",
           "key_hook": "Non-rival + Non-excludable; Pigouvian tax for negative externalities; Coase theorem; Moral hazard",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-13"
+          "vault_jump": "../sebi/#vault?topic=ECO-13"
         },
         {
           "id": "ECO-14",
@@ -789,14 +789,14 @@
           "q_type": "Conceptual",
           "key_hook": "SDR basket (USD, EUR, CNY, JPY, GBP); IMF Quota & EFF; WTO Amber/Blue/Green box",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ECO-14"
+          "vault_jump": "../sebi/#vault?topic=ECO-14"
         }
       ]
     },
     {
       "id": "sebi-cst",
       "label": "Costing (12)",
-      "meta": "12–16% P2 | 28h Mech Synergy",
+      "meta": "12–16% P2 | Days 17–22 · 45h Mech Synergy",
       "color": "#7C3AED",
       "children": [
         {
@@ -810,7 +810,7 @@
           "q_type": "Hybrid",
           "key_hook": "Prime Cost = DM + DL + DE; Factory Cost = Prime + FOH; COGS = COP + Op FG - Cl FG",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-01"
+          "vault_jump": "../sebi/#vault?topic=CST-01"
         },
         {
           "id": "CST-02",
@@ -823,7 +823,7 @@
           "q_type": "Hybrid",
           "key_hook": "EOQ = sqrt(2*A*O / C); Reorder Level = Max Usage × Max Lead Time; Min = ROL - (Avg U × Avg LT)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-02"
+          "vault_jump": "../sebi/#vault?topic=CST-02"
         },
         {
           "id": "CST-03",
@@ -836,7 +836,7 @@
           "q_type": "Hybrid",
           "key_hook": "Halsey: T*R + 50%*(S-T)*R; Rowan: T*R + (T/S)*(S-T)*R; Separation/Replacement/Flux methods",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-03"
+          "vault_jump": "../sebi/#vault?topic=CST-03"
         },
         {
           "id": "CST-04",
@@ -849,7 +849,7 @@
           "q_type": "Conceptual",
           "key_hook": "Primary vs Secondary distribution (Direct, Step-ladder, Simultaneous eqn); Machine Hour Rate",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-04"
+          "vault_jump": "../sebi/#vault?topic=CST-04"
         },
         {
           "id": "CST-05",
@@ -862,7 +862,7 @@
           "q_type": "Hybrid",
           "key_hook": "EBQ = sqrt(2*D*S / C); Job cost sheet for customized non-repetitive orders",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-05"
+          "vault_jump": "../sebi/#vault?topic=CST-05"
         },
         {
           "id": "CST-06",
@@ -875,7 +875,7 @@
           "q_type": "Conceptual",
           "key_hook": "Retention money; Profit recognition based on % completion (<25% nil, 25-50% 1/3, >=50% 2/3)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-06"
+          "vault_jump": "../sebi/#vault?topic=CST-06"
         },
         {
           "id": "CST-07",
@@ -888,7 +888,7 @@
           "q_type": "Hybrid",
           "key_hook": "Normal loss absorbed by good units (scrap deducted from cost); Abnormal loss valued at normal cost/unit",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-07"
+          "vault_jump": "../sebi/#vault?topic=CST-07"
         },
         {
           "id": "CST-08",
@@ -901,7 +901,7 @@
           "q_type": "Conceptual",
           "key_hook": "Joint costs allocated up to split-off point; Further processing decision: Incremental Rev > Incremental Cost",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-08"
+          "vault_jump": "../sebi/#vault?topic=CST-08"
         },
         {
           "id": "CST-09",
@@ -914,7 +914,7 @@
           "q_type": "Conceptual",
           "key_hook": "Passenger-km, Tonne-km (Absolute vs Commercial), Patient-days, kWh",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-09"
+          "vault_jump": "../sebi/#vault?topic=CST-09"
         },
         {
           "id": "CST-10",
@@ -927,7 +927,7 @@
           "q_type": "Hybrid",
           "key_hook": "Contribution = S - VC; P/V = C/S; BEP(₹) = FC / (P/V); MoS = Actual Sales - BEP Sales = Profit / (P/V)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-10"
+          "vault_jump": "../sebi/#vault?topic=CST-10"
         },
         {
           "id": "CST-11",
@@ -940,7 +940,7 @@
           "q_type": "Hybrid",
           "key_hook": "MCV = (SQ*SP) - (AQ*AP); MPV = AQ*(SP-AP); MUV = SP*(SQ-AQ); Idle time variance always Adverse",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-11"
+          "vault_jump": "../sebi/#vault?topic=CST-11"
         },
         {
           "id": "CST-12",
@@ -953,14 +953,14 @@
           "q_type": "Conceptual",
           "key_hook": "High PYQ favorite! 5S (Seiri/Seiton/Seiso/Seiketsu/Shitsuke); 7+1 Wastes (TIMWOOD); Six Sigma 3.4 DPMO; DMAIC",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=CST-12"
+          "vault_jump": "../sebi/#vault?topic=CST-12"
         }
       ]
     },
     {
       "id": "sebi-act",
       "label": "Companies Act 2013 (14)",
-      "meta": "11–19% P2 | 46h 7-Ch Bounded",
+      "meta": "11–19% P2 | Days 1–8 · 60h, 7 Chapters",
       "color": "#DC2626",
       "children": [
         {
@@ -974,7 +974,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 24 SEBI powers for listed cos; Sec 26 prospectus filing with RoC; Sec 31 Shelf max 1 yr; Sec 32 RHP 3 days prior",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-01"
+          "vault_jump": "../sebi/#vault?topic=ACT-01"
         },
         {
           "id": "ACT-02",
@@ -987,7 +987,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 39 min sub 90%, refund 15d; Sec 42 max 200 persons/FY (excl QIB/ESOP), allot within 60d else refund 15d @ 12%",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-02"
+          "vault_jump": "../sebi/#vault?topic=ACT-02"
         },
         {
           "id": "ACT-03",
@@ -1000,7 +1000,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 52 Securities Premium 5 uses; Sec 53 prohibition of discount (except Sweat Equity); Sec 55 max 20 yrs (30 yrs infra)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-03"
+          "vault_jump": "../sebi/#vault?topic=ACT-03"
         },
         {
           "id": "ACT-04",
@@ -1011,9 +1011,9 @@
           "is_high_roi": true,
           "upsc_overlap": "None",
           "q_type": "Statutory",
-          "key_hook": "Sec 56 SH-4 60d transfer, 1m certificate; Sec 62 Rights 15-30d offer; Sec 66 NCLT confirmation",
+          "key_hook": "Sec 56 SH-4 60d transfer, 1m certificate; Sec 62 Rights offer 15-30d in the Act, floor cut to 7d by Rule 12A; Sec 66 NCLT confirmation",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-04"
+          "vault_jump": "../sebi/#vault?topic=ACT-04"
         },
         {
           "id": "ACT-05",
@@ -1026,7 +1026,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 68: <=10% Board res, <=25% Special res; 1-yr cooling off; extinguish within 7d; post D/E <= 2:1; 12m completion",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-05"
+          "vault_jump": "../sebi/#vault?topic=ACT-05"
         },
         {
           "id": "ACT-06",
@@ -1039,7 +1039,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 123 deposit in separate scheduled bank within 5 days; Sec 124 pay within 30d, unpaid a/c within 7d, IEPF after 7 yrs; Sec 127 18% p.a. penalty",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-06"
+          "vault_jump": "../sebi/#vault?topic=ACT-06"
         },
         {
           "id": "ACT-07",
@@ -1052,7 +1052,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 139: 1st auditor 30d Board/90d EGM; 5-yr term; Rotation: Ind 1×5y, Firm 2×5y + 5y cooling off; Sec 140 removal SR + CG approval",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-07"
+          "vault_jump": "../sebi/#vault?topic=ACT-07"
         },
         {
           "id": "ACT-08",
@@ -1065,7 +1065,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144 9 prohibited services; Sec 148 Cost Audit",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-08"
+          "vault_jump": "../sebi/#vault?topic=ACT-08"
         },
         {
           "id": "ACT-09",
@@ -1078,7 +1078,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 149: Min 3 Public/2 Pvt/1 OPC, Max 15 (SR for >15); Resident 182d; ID 1/3rd listed, 2×5y + 3y cool-off; Sec 151 SSD 1000 or 1/10th, max 3y non-rotational",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-09"
+          "vault_jump": "../sebi/#vault?topic=ACT-09"
         },
         {
           "id": "ACT-10",
@@ -1091,7 +1091,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 152: 2/3rd rotational, 1/3rd retire at AGM; Sec 156 intimate DIN to Co within 1m; Sec 157 Co to RoC within 15d",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-10"
+          "vault_jump": "../sebi/#vault?topic=ACT-10"
         },
         {
           "id": "ACT-11",
@@ -1104,7 +1104,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 161 Alternate if absent >=3m from India; Sec 165 max 20 cos (max 10 public); Sec 167 vacation if absent all BM for 12m",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-11"
+          "vault_jump": "../sebi/#vault?topic=ACT-11"
         },
         {
           "id": "ACT-12",
@@ -1117,7 +1117,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 173: 1st BM within 30d, min 4/yr, max 120d gap, 7d notice; Sec 174 quorum 1/3rd or 2 whichever higher (Section 8: 25% or 8)",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-12"
+          "vault_jump": "../sebi/#vault?topic=ACT-12"
         },
         {
           "id": "ACT-13",
@@ -1130,7 +1130,7 @@
           "q_type": "Statutory",
           "key_hook": "Sec 177 Audit Comm min 3 dir (majority ID); Sec 178 NRC min 3 NED (>=1/2 ID); Sec 186 max 60% PUC+FR+SP or 100% FR+SP; Sec 196 MD age 21–70",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-13"
+          "vault_jump": "../sebi/#vault?topic=ACT-13"
         },
         {
           "id": "ACT-14",
@@ -1143,19 +1143,19 @@
           "q_type": "Statutory",
           "key_hook": "Sec 408 NCLT, Sec 410 NCLAT; Sec 420 rectify order within 2 yrs; Sec 421 NCLAT appeal 45+45d; Sec 423 SC appeal 60+60d",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#vault?topic=ACT-14"
+          "vault_jump": "../sebi/#vault?topic=ACT-14"
         }
       ]
     },
     {
       "id": "sebi-eng",
       "label": "Phase 2 English (28.33% Merit)",
-      "meta": "30m Essay + 30m Précis + 40m RC | 60 min Typed",
+      "meta": "18m RC + 18m Précis + 19m Essay + 5m Proofread | 60 min Typed",
       "color": "#0F766E",
       "children": [
         {
           "id": "ENG-RC",
-          "label": "ENG-RC Reading Comprehension (40m, 20 min FIRST)",
+          "label": "ENG-RC Reading Comprehension (40m, 18 min FIRST)",
           "short_label": "RC 40m Engine",
           "pillar": "Descriptive English",
           "tier": "S",
@@ -1164,24 +1164,24 @@
           "q_type": "Typed",
           "key_hook": "Do FIRST. 5 Qs × 35–55w: 1-sentence claim + 1-sentence paraphrased evidence.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#arena"
+          "vault_jump": "../sebi/#arena"
         },
         {
           "id": "ENG-ES",
-          "label": "ENG-ES Essay 4-Block PESTLE Engine (30m, 19 min, 250–270w)",
+          "label": "ENG-ES Essay 4-Block PESTLE Engine (30m, 19 min, 250–300w)",
           "short_label": "Essay 30m Engine",
           "pillar": "Descriptive English",
           "tier": "S",
           "is_high_roi": true,
           "upsc_overlap": "UPSC-Essay",
           "q_type": "Typed",
-          "key_hook": "Hook+Thesis (45w) -> Drivers (75w) -> Risks/Regulator (75w) -> Way Forward (60w).",
+          "key_hook": "Hook+Thesis (45–55w) -> Drivers (75–85w) -> Risks/Regulator (75–85w) -> Way Forward (55–75w).",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#arena"
+          "vault_jump": "../sebi/#arena"
         },
         {
           "id": "ENG-PR",
-          "label": "ENG-PR Précis 1/3rd Compression + Title (30m, 17 min, 140–160w)",
+          "label": "ENG-PR Précis 1/3rd Compression + Title (30m, 18 min, 1/3rd ±10%w)",
           "short_label": "Précis 30m Engine",
           "pillar": "Descriptive English",
           "tier": "S",
@@ -1190,7 +1190,7 @@
           "q_type": "Typed",
           "key_hook": "4–7w Title first (3–5m). Single paragraph, 3rd person, zero opinion.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#arena"
+          "vault_jump": "../sebi/#arena"
         },
         {
           "id": "ENG-UI",
@@ -1201,16 +1201,16 @@
           "is_high_roi": true,
           "upsc_overlap": "None",
           "q_type": "Execution",
-          "key_hook": "Never hit Space before Enter; use arrow keys/PgDn; 4-min final count audit.",
+          "key_hook": "Never hit Space before Enter; use arrow keys/PgDn; 5-min final proofread and count audit.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#arena"
+          "vault_jump": "../sebi/#arena"
         }
       ]
     },
     {
       "id": "sebi-int",
       "label": "Phase 3 Interview & Psychometric (15%)",
-      "meta": "1 Int Mark = 1.76 P2 Marks | UR Med 11.25/15",
+      "meta": "1 Int Mark = 1.76 P2 Marks | Top-10 UR Median 11.50/15 (11.00–13.50)",
       "color": "#475569",
       "children": [
         {
@@ -1224,7 +1224,7 @@
           "q_type": "Interview",
           "key_hook": "Psychometric sheet sits in front of 3–5 panel; maintain ethical & leadership consistency.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#audit"
+          "vault_jump": "../sebi/#strategy"
         },
         {
           "id": "INT-NAR",
@@ -1237,7 +1237,7 @@
           "q_type": "Interview",
           "key_hook": "Frame Mech as quantitative systems thinking + Lean/Costing + retail investor protection passion.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#audit"
+          "vault_jump": "../sebi/#strategy"
         },
         {
           "id": "INT-REG",
@@ -1250,7 +1250,7 @@
           "q_type": "Interview",
           "key_hook": "Know 5 live SEBI circulars + basic Balance Sheet/P&L/Cash Flow linkages.",
           "mastery_level": 0,
-          "vault_jump": "/Exam/sebi/#audit"
+          "vault_jump": "../sebi/#strategy"
         }
       ]
     }
@@ -1319,7 +1319,7 @@
     {
       "from": "ENG-ES",
       "to": "UPSC:Essay-Playbook",
-      "label": "250–270w PESTLE-Micro Engine <-> UPSC Essay 4 Syntax Engines",
+      "label": "250–300w PESTLE-Micro Engine <-> UPSC Essay 4 Syntax Engines",
       "type": "cross-exam"
     },
     {

@@ -1,13 +1,11 @@
 {
   "meta": {
     "exam": "SEBI Grade A (General Stream) — Quantitative Conquest OS",
-    "version": "v5.2-with-brain-and-forensics",
+    "version": "v6.0-active-primary-sprint",
     "generated_date": "2026-12-25",
     "target_cycles": [
-      "2027 Practice / Early Shot",
-      "2028 Primary Backup alongside UPSC CSE 2028"
+      "2026-27 ACTIVE PRIMARY SPRINT (starts 26 Dec 2026; target Top-10 UR rank)"
     ],
-    "critical_eligibility_alert": "23 Dec 2026 Advance Intimation replaced standalone B.Tech clause with Graduation in any discipline >= 60% marks (6.75 CGPA if university formula undefined) OR 2-yr PG / CA / CFA / CS / CMA. Max age 30 yrs.",
     "official_pattern_2024_onwards": {
       "phase1_p1": {
         "qs": 80,
@@ -44,8 +42,16 @@
       "phase3_interview": {
         "marks": 15,
         "merit_weight": 15.0
+      },
+      "phase1_aggregate": {
+        "marks": 200,
+        "min_pct": 40,
+        "min_marks": 80,
+        "merit_weight": 0
       }
-    }
+    },
+    "eligibility_status": "VERIFIED CLEARED",
+    "eligibility_note": "23 Dec 2026 Advance Intimation: Graduation in any discipline ≥60% (6.75 CGPA where the university formula is undefined), age ≤30 as on 31 Dec 2026. Both conditions checked and cleared."
   },
   "quant_audit": {
     "pyq_counts": {
@@ -636,7 +642,66 @@
         "total": 43,
         "note": "0/72 verbatim repeats, 97.3% Shannon entropy; conquered via Syntax Engines"
       }
-    ]
+    ],
+    "official_marksheet_2025_26": {
+      "source": "SEBI official marksheet, July 2026 (1783939906384.pdf) — all 77 selected General candidates",
+      "rows": [
+        {
+          "label": "AIR 1 (UR)",
+          "p1": 65.0,
+          "p2": 79.25,
+          "tws": 74.5,
+          "iv": 13.5,
+          "final": 76.83
+        },
+        {
+          "label": "AIR 2 (UR)",
+          "p1": 68.0,
+          "p2": 81.25,
+          "tws": 76.84,
+          "iv": 11.0,
+          "final": 76.31
+        },
+        {
+          "label": "AIR 10 (UR)",
+          "p1": 58.0,
+          "p2": 78.0,
+          "tws": 71.33,
+          "iv": 12.5,
+          "final": 73.13
+        },
+        {
+          "label": "Last UR Selected (Rank 30)",
+          "p1": 64.0,
+          "p2": 71.75,
+          "tws": 69.16,
+          "iv": 11.5,
+          "final": 70.29
+        }
+      ],
+      "top10_ur": {
+        "p1": {
+          "median": 66.0,
+          "range": "58–69",
+          "overall_max": 80
+        },
+        "p2": {
+          "median": 78.5,
+          "range": "75.00–81.25",
+          "overall_max": 81.75
+        },
+        "iv": {
+          "median": 11.5,
+          "range": "11.00–13.50"
+        }
+      },
+      "target_zone": {
+        "p2": "80–82+",
+        "p1": "70–74+",
+        "iv": "11.5–13.0",
+        "final": "76.0–79.5+"
+      }
+    }
   },
   "micro_topics_84": [
     {
@@ -954,7 +1019,7 @@
       "upsc_overlap": "UPSC-Econ",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996",
+      "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996; PFRDA wildcard: NPS upper age 85, annuity floor 20% (non-govt)",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1064,7 +1129,7 @@
       "upsc_overlap": "None",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "2025-26 31% Finance surge driver: SEBI circulars, SCORES 2.0, SMART ODR, UPI block ASBA, T+0",
+      "key_hook": "2025-26 31% Finance surge driver: last 6-9 mo SEBI circulars on LODR, ICDR, PIT, SAST, SM-REITs, T+0, Finfluencers, Algo/F&O; plus SCORES 2.0, SMART ODR, UPI block ASBA",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1196,7 +1261,7 @@
       "upsc_overlap": "None",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "IS downward sloping (goods market), LM upward (money market); Liquidity trap -> vertical/flat LM -> fiscal works",
+      "key_hook": "IS downward sloping (goods market), LM upward (money market); Liquidity trap -> horizontal LM -> fiscal works, monetary fails; Classical range -> vertical LM -> full crowding out",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1449,7 +1514,7 @@
       "upsc_overlap": "None",
       "type": "Statutory",
       "tier": "S",
-      "key_hook": "Sec 56 SH-4 60d transfer, 1m certificate; Sec 62 Rights 15-30d offer; Sec 66 NCLT confirmation",
+      "key_hook": "Sec 56 SH-4 60d transfer, 1m certificate; Sec 62 Rights offer 15-30d in the Act, floor cut to 7d by Rule 12A; Sec 66 NCLT confirmation",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1713,63 +1778,75 @@
   "arena_prompts": [
     {
       "id": "ENG-01",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250-300w, 30m)",
       "year": "2025-26 PYQ",
-      "prompt": "Quick commerce in India: Sustainable retail revolution or unsustainable unit-economics trap?"
+      "prompt": "Quick commerce in India: Sustainable retail revolution or unsustainable unit-economics trap?",
+      "kind": "essay"
     },
     {
       "id": "ENG-02",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250-300w, 30m)",
       "year": "2025-26 PYQ",
-      "prompt": "Role of social media in modern democratic elections: Democratizing voice or amplifying polarization?"
+      "prompt": "Role of social media in modern democratic elections: Democratizing voice or amplifying polarization?",
+      "kind": "essay"
     },
     {
       "id": "ENG-03",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250-300w, 30m)",
       "year": "2024 PYQ",
-      "prompt": "ESG compliance norms: Regulatory burden or long-term value catalyst for Indian corporates?"
+      "prompt": "ESG compliance norms: Regulatory burden or long-term value catalyst for Indian corporates?",
+      "kind": "essay"
     },
     {
       "id": "ENG-04",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250-300w, 30m)",
       "year": "2024 PYQ",
-      "prompt": "Artificial Intelligence and human workers: Augmentation frontier or structural displacement?"
+      "prompt": "Artificial Intelligence and human workers: Augmentation frontier or structural displacement?",
+      "kind": "essay"
     },
     {
       "id": "ENG-05",
-      "type": "Essay (250-270w, 30m)",
-      "year": "2027-28 Forecast",
-      "prompt": "Finfluencers and retail investor protection: Balancing digital literacy with regulatory guardrails."
+      "type": "Essay (250-300w, 30m)",
+      "year": "2026-27 Forecast",
+      "prompt": "Finfluencers and retail investor protection: Balancing digital literacy with regulatory guardrails.",
+      "kind": "essay"
     },
     {
       "id": "ENG-06",
-      "type": "Essay (250-270w, 30m)",
-      "year": "2027-28 Forecast",
-      "prompt": "T+0 settlement and algorithmic trading: Are Indian capital markets outpacing retail risk literacy?"
+      "type": "Essay (250-300w, 30m)",
+      "year": "2026-27 Forecast",
+      "prompt": "T+0 settlement and algorithmic trading: Are Indian capital markets outpacing retail risk literacy?",
+      "kind": "essay"
     },
     {
       "id": "ENG-07",
-      "type": "Précis (140-160w + Title, 30m)",
+      "type": "Précis (1/3rd ±10% + Title, 30m)",
       "year": "2025-26 PYQ",
-      "prompt": "Summarize a 450-word macroeconomic passage on US–China tariff truces and global supply chain realignment in 140–160 words with a crisp title."
+      "prompt": "Summarize a 450-word macroeconomic passage on US–China tariff truces and global supply chain realignment in 135–165 words (one-third ±10%) with a crisp title.",
+      "source_words": 450,
+      "kind": "precis"
     },
     {
       "id": "ENG-08",
-      "type": "Précis (140-160w + Title, 30m)",
+      "type": "Précis (1/3rd ±10% + Title, 30m)",
       "year": "2024 PYQ",
-      "prompt": "Summarize a 450-word passage on India's online gaming industry regulation and taxation in 140–160 words with a crisp title."
+      "prompt": "Summarize a 450-word passage on India's online gaming industry regulation and taxation in 135–165 words (one-third ±10%) with a crisp title.",
+      "source_words": 450,
+      "kind": "precis"
     },
     {
       "id": "ENG-09",
       "type": "RC (5 Qs, 40m)",
       "year": "2025-26 PYQ",
-      "prompt": "AI data center expansion and freshwater stress: Extract 5 direct, evidence-anchored typed answers in 2–3 sentences each."
+      "prompt": "AI data center expansion and freshwater stress: Extract 5 direct, evidence-anchored typed answers in 2–3 sentences each.",
+      "kind": "rc"
     },
     {
       "id": "ENG-10",
       "type": "RC (5 Qs, 40m)",
       "year": "2024 PYQ",
-      "prompt": "Influencer marketing regulation and consumer trust: Answer 5 comprehension questions concisely without lifting verbatim paragraphs."
+      "prompt": "Influencer marketing regulation and consumer trust: Answer 5 comprehension questions concisely without lifting verbatim paragraphs.",
+      "kind": "rc"
     }
   ],
   "vacancy_formula_and_forecast": {
@@ -1818,9 +1895,9 @@
     "forecast_2027_2030": [
       {
         "year": "2027 (Active)",
-        "general_forecast": "125 (LOCKED)",
+        "general_forecast": "125 (LOCKED; ~52 UR projected)",
         "total_forecast": "184",
-        "note": "Detailed ad 29 Jan 2027; record General batch"
+        "note": "Detailed ad Fri 29 Jan 2027 (tentative); +62% vs 77 in 2025. UR projection uses the 2025 split (32/77 = 41.6%)."
       },
       {
         "year": "2028 (Late)",
@@ -1864,6 +1941,630 @@
     "reg_54_2_negotiation_disclosure": "Must disclose all future employment negotiations within 1 month from the end of that month.",
     "reg_64_1_direct_equity_ban": "Employee AND dependent family members strictly barred from fresh investment in direct stocks or derivatives while serving. Only regulated Mutual Funds, REITs, InvITs permitted (25% single-AMC cap).",
     "realistic_amc_roles": "CCO, Head/VP Compliance, Regulatory Affairs, Legal, Risk, Operations/Trustee Oversight, Product Structuring, MII Regulatory ED — NOT direct Front-Office Equity Research/Fund Manager without CFA/Tier-1 MBA.",
-    "optimal_exit_timing": "Grade C/D (7-10+ yrs) commands ₹30-60L+ CCO/Director exits; 3-5 yr exits often flat vs SEBI's ₹23-29L all-in package."
+    "optimal_exit_timing": "Grade C/D (7-10+ yrs) commands ₹30-60L+ CCO/Director exits; 3-5 yr exits often flat vs SEBI's ~₹29-32L CTC."
+  },
+  "sprint_2026_27": {
+    "status": "ACTIVE PRIMARY SPRINT",
+    "start": "2026-12-26",
+    "target": "Top-10 UR rank",
+    "seats": {
+      "total": 184,
+      "general": 125,
+      "general_2025": 77,
+      "growth_pct": 62,
+      "ur_projected": 52,
+      "ur_basis": "2025 official split 32/77 = 41.6%"
+    },
+    "notification": "2027-01-29",
+    "anchors": [
+      {
+        "label": "Fastest hard anchor — plan for this",
+        "odds": "~30%",
+        "p1": "Sat 20 Mar 2027 (or Sat 27 Mar)",
+        "p2": "Sat 24 Apr 2027 (or Sat 1 May)",
+        "note": "84 and 119 days from 26 Dec"
+      },
+      {
+        "label": "Most realistic window — bonus buffer",
+        "odds": "~65%",
+        "p1": "Sat 3 Apr or 10 Apr 2027",
+        "p2": "Sat 8 May or 15 May 2027",
+        "note": "UPSC Prelims sits on Sun 23 May 2027"
+      }
+    ],
+    "countdowns": [
+      {
+        "label": "Phase 1 · fastest anchor",
+        "date": "2027-03-20",
+        "text": "Sat 20 Mar 2027"
+      },
+      {
+        "label": "Phase 2 · fastest anchor",
+        "date": "2027-04-24",
+        "text": "Sat 24 Apr 2027"
+      }
+    ],
+    "plans": {
+      "standard": {
+        "name": "35-Day Sustainable",
+        "load": "8–9 hrs/day",
+        "first_pass_day": 35,
+        "first_pass_text": "Fri 29 Jan 2027",
+        "blocks": [
+          {
+            "id": "ACT",
+            "label": "Companies Act 2013",
+            "day_from": 1,
+            "day_to": 8,
+            "hours": 60,
+            "topics": [
+              "ACT-01",
+              "ACT-02",
+              "ACT-03",
+              "ACT-04",
+              "ACT-05",
+              "ACT-06",
+              "ACT-07",
+              "ACT-08",
+              "ACT-09",
+              "ACT-10",
+              "ACT-11",
+              "ACT-12",
+              "ACT-13",
+              "ACT-14"
+            ]
+          },
+          {
+            "id": "ACC",
+            "label": "Commerce & Accountancy",
+            "day_from": 9,
+            "day_to": 16,
+            "hours": 60,
+            "topics": [
+              "ACC-01",
+              "ACC-02",
+              "ACC-03",
+              "ACC-04",
+              "ACC-05",
+              "ACC-06",
+              "ACC-07",
+              "ACC-08",
+              "ACC-09",
+              "ACC-10",
+              "ACC-11",
+              "ACC-12",
+              "ACC-13",
+              "ACC-14"
+            ]
+          },
+          {
+            "id": "CST",
+            "label": "Costing",
+            "day_from": 17,
+            "day_to": 22,
+            "hours": 45,
+            "topics": [
+              "CST-01",
+              "CST-02",
+              "CST-03",
+              "CST-04",
+              "CST-05",
+              "CST-06",
+              "CST-07",
+              "CST-08",
+              "CST-09",
+              "CST-10",
+              "CST-11",
+              "CST-12"
+            ]
+          },
+          {
+            "id": "FIN",
+            "label": "Finance",
+            "day_from": 23,
+            "day_to": 27,
+            "hours": 40,
+            "topics": [
+              "FIN-01",
+              "FIN-02",
+              "FIN-03",
+              "FIN-04",
+              "FIN-05",
+              "FIN-06",
+              "FIN-07",
+              "FIN-08",
+              "FIN-09",
+              "FIN-10",
+              "FIN-11",
+              "FIN-12",
+              "FIN-13",
+              "FIN-14",
+              "FIN-15",
+              "FIN-16"
+            ]
+          },
+          {
+            "id": "ECO",
+            "label": "Economics",
+            "day_from": 28,
+            "day_to": 32,
+            "hours": 35,
+            "topics": [
+              "ECO-01",
+              "ECO-02",
+              "ECO-03",
+              "ECO-04",
+              "ECO-05",
+              "ECO-06",
+              "ECO-07",
+              "ECO-08",
+              "ECO-09",
+              "ECO-10",
+              "ECO-11",
+              "ECO-12",
+              "ECO-13",
+              "ECO-14"
+            ]
+          },
+          {
+            "id": "MGT",
+            "label": "Management",
+            "day_from": 33,
+            "day_to": 35,
+            "hours": 25,
+            "topics": [
+              "MGT-01",
+              "MGT-02",
+              "MGT-03",
+              "MGT-04",
+              "MGT-05",
+              "MGT-06",
+              "MGT-07",
+              "MGT-08",
+              "MGT-09",
+              "MGT-10",
+              "MGT-11",
+              "MGT-12",
+              "MGT-13",
+              "MGT-14"
+            ]
+          }
+        ],
+        "tail": {
+          "label": "Revision Pass 2 + Union Budget (1 Feb) + 10 Phase 2 & 5 Phase 1 mocks",
+          "day_from": 36,
+          "day_to": 45
+        }
+      },
+      "turbo": {
+        "name": "28-Day Turbo",
+        "load": "10.5–11 hrs/day",
+        "first_pass_day": 28,
+        "first_pass_text": "Fri 22 Jan 2027",
+        "blocks": [
+          {
+            "id": "ACT",
+            "label": "Companies Act 2013",
+            "day_from": 1,
+            "day_to": 6,
+            "hours": 60,
+            "topics": [
+              "ACT-01",
+              "ACT-02",
+              "ACT-03",
+              "ACT-04",
+              "ACT-05",
+              "ACT-06",
+              "ACT-07",
+              "ACT-08",
+              "ACT-09",
+              "ACT-10",
+              "ACT-11",
+              "ACT-12",
+              "ACT-13",
+              "ACT-14"
+            ]
+          },
+          {
+            "id": "ACC",
+            "label": "Commerce & Accountancy (S+A)",
+            "day_from": 7,
+            "day_to": 11,
+            "hours": 47,
+            "topics": [
+              "ACC-01",
+              "ACC-02",
+              "ACC-03",
+              "ACC-04",
+              "ACC-05",
+              "ACC-06",
+              "ACC-07",
+              "ACC-08",
+              "ACC-10",
+              "ACC-11",
+              "ACC-12"
+            ]
+          },
+          {
+            "id": "CST",
+            "label": "Costing (S+A)",
+            "day_from": 12,
+            "day_to": 15,
+            "hours": 34,
+            "topics": [
+              "CST-01",
+              "CST-02",
+              "CST-03",
+              "CST-04",
+              "CST-05",
+              "CST-07",
+              "CST-10",
+              "CST-11",
+              "CST-12"
+            ]
+          },
+          {
+            "id": "FIN",
+            "label": "Finance",
+            "day_from": 16,
+            "day_to": 19,
+            "hours": 40,
+            "topics": [
+              "FIN-01",
+              "FIN-02",
+              "FIN-03",
+              "FIN-04",
+              "FIN-05",
+              "FIN-06",
+              "FIN-07",
+              "FIN-08",
+              "FIN-09",
+              "FIN-10",
+              "FIN-11",
+              "FIN-12",
+              "FIN-13",
+              "FIN-14",
+              "FIN-15",
+              "FIN-16"
+            ]
+          },
+          {
+            "id": "ECO",
+            "label": "Economics (S+A)",
+            "day_from": 20,
+            "day_to": 22,
+            "hours": 30,
+            "topics": [
+              "ECO-01",
+              "ECO-02",
+              "ECO-03",
+              "ECO-04",
+              "ECO-05",
+              "ECO-06",
+              "ECO-07",
+              "ECO-08",
+              "ECO-09",
+              "ECO-10",
+              "ECO-12",
+              "ECO-13"
+            ]
+          },
+          {
+            "id": "MGT",
+            "label": "Management",
+            "day_from": 23,
+            "day_to": 25,
+            "hours": 25,
+            "topics": [
+              "MGT-01",
+              "MGT-02",
+              "MGT-03",
+              "MGT-04",
+              "MGT-05",
+              "MGT-06",
+              "MGT-07",
+              "MGT-08",
+              "MGT-09",
+              "MGT-10",
+              "MGT-11",
+              "MGT-12",
+              "MGT-13",
+              "MGT-14"
+            ]
+          },
+          {
+            "id": "TIERB",
+            "label": "Tier B sweep (all pillars)",
+            "day_from": 26,
+            "day_to": 28,
+            "hours": 29,
+            "topics": [
+              "ACC-09",
+              "ACC-13",
+              "ACC-14",
+              "ECO-11",
+              "ECO-14",
+              "CST-06",
+              "CST-08",
+              "CST-09"
+            ]
+          }
+        ],
+        "tail": {
+          "label": "Revision Pass 2 + Union Budget (1 Feb) + 10 Phase 2 & 5 Phase 1 mocks",
+          "day_from": 29,
+          "day_to": 45
+        }
+      }
+    },
+    "mock_lock_text": "Mon 8 Feb 2027 (Day 45)",
+    "phase1_modules": [
+      {
+        "group": "Quant",
+        "items": [
+          [
+            "Q1",
+            "Quadratics & Approximation"
+          ],
+          [
+            "Q2",
+            "Wrong Number Series"
+          ],
+          [
+            "Q3",
+            "Line & Caselet DI"
+          ],
+          [
+            "Q4",
+            "Arithmetic"
+          ]
+        ]
+      },
+      {
+        "group": "Reasoning",
+        "items": [
+          [
+            "R1",
+            "2-Variable Puzzles"
+          ],
+          [
+            "R2",
+            "Blood Relations"
+          ],
+          [
+            "R3",
+            "Syllogisms & Inequalities"
+          ]
+        ]
+      },
+      {
+        "group": "English",
+        "items": [
+          [
+            "E1",
+            "English (RC, cloze, error spotting)"
+          ]
+        ]
+      },
+      {
+        "group": "General Awareness",
+        "items": [
+          [
+            "G1",
+            "Financial GA — last 4–5 months"
+          ]
+        ]
+      }
+    ],
+    "english_protocol": [
+      {
+        "kind": "rc",
+        "label": "Reading Comprehension",
+        "mins": 18,
+        "marks": 40,
+        "rule": "5 answers, 35–55 words each. Read the questions first."
+      },
+      {
+        "kind": "precis",
+        "label": "Précis",
+        "mins": 18,
+        "marks": 30,
+        "rule": "Strictly one-third of the passage, ±10% words, with a crisp title."
+      },
+      {
+        "kind": "essay",
+        "label": "Essay",
+        "mins": 19,
+        "marks": 30,
+        "rule": "250–300 words."
+      },
+      {
+        "kind": "proof",
+        "label": "Proofread",
+        "mins": 5,
+        "marks": 0,
+        "rule": "Typos, articles, word counts, no trailing spaces."
+      }
+    ],
+    "hidden_traps": [
+      {
+        "group": "Cross-regulator & valuation wildcards",
+        "items": [
+          [
+            "T01",
+            "Tobin's q = market value of firm ÷ replacement cost of assets. q > 1 means invest. (ECO-08)"
+          ],
+          [
+            "T02",
+            "PFRDA NPS exit age: this surfaced in SEBI's official Feb 2026 handout. Current rule: stay invested up to 85. Mandatory annuity is 20% for non-government subscribers and 40% for government (Dec 2025 amendment)."
+          ],
+          [
+            "T03",
+            "One-page map of who regulates what: RBI, SEBI, IRDAI, PFRDA, IFSCA, IBBI, NFRA"
+          ]
+        ]
+      },
+      {
+        "group": "SEBI circulars, last 6–9 months",
+        "items": [
+          [
+            "T04",
+            "LODR amendments"
+          ],
+          [
+            "T05",
+            "ICDR amendments"
+          ],
+          [
+            "T06",
+            "PIT (insider trading) amendments"
+          ],
+          [
+            "T07",
+            "SAST (takeover) amendments"
+          ],
+          [
+            "T08",
+            "SM-REITs"
+          ],
+          [
+            "T09",
+            "T+0 settlement"
+          ],
+          [
+            "T10",
+            "Finfluencer rules"
+          ],
+          [
+            "T11",
+            "Algo trading and F&O measures"
+          ]
+        ]
+      },
+      {
+        "group": "Exact Companies Act thresholds & penalties",
+        "items": [
+          [
+            "T12",
+            "Sec 42 private placement: 200 persons/FY, allot in 60d, refund in 15d, then 12% interest. Penalty: amount raised or ₹2 Cr, whichever is lower."
+          ],
+          [
+            "T13",
+            "Sec 123–127 dividend: 5d → 30d → 7d → 7 yrs to IEPF. Default: 18% interest, up to 2 yrs imprisonment, fine from ₹1,000/day."
+          ],
+          [
+            "T14",
+            "Sec 135 CSR triggers: net worth ₹500 Cr, turnover ₹1,000 Cr or net profit ₹5 Cr. Spend 2% of 3-yr average profit."
+          ],
+          [
+            "T15",
+            "Sec 68, 139, 143(12), 149, 165, 173, 177 and 186: write every number from memory"
+          ]
+        ]
+      },
+      {
+        "group": "Pending law — check status before the exam",
+        "items": [
+          [
+            "T16",
+            "Securities Markets Code, 2025 (would replace SEBI Act, SCRA and Depositories Act): Standing Committee reported 23 Jul 2026. Confirm whether it has been enacted."
+          ],
+          [
+            "T17",
+            "Corporate Laws (Amendment) Bill, 2026 (would raise CSR profit trigger to ₹10 Cr and allow two buybacks a year for some companies): JPC reported 3 Aug 2026. Until enacted, answer with the current Act."
+          ]
+        ]
+      },
+      {
+        "group": "Union Budget, 1 Feb 2027",
+        "items": [
+          [
+            "T18",
+            "Fiscal, revenue and primary deficit (% of GDP); debt-to-GDP target"
+          ],
+          [
+            "T19",
+            "Capex, gross and net market borrowing"
+          ],
+          [
+            "T20",
+            "Direct tax, capital gains and STT changes"
+          ],
+          [
+            "T21",
+            "Financial-sector and capital-market announcements"
+          ]
+        ]
+      }
+    ],
+    "pay": {
+      "rows": [
+        [
+          "Basic pay",
+          "₹62,500/mo",
+          "Grade A starting basic"
+        ],
+        [
+          "Mumbai gross, without quarters",
+          "~₹1.93L/mo",
+          "House allowance paid"
+        ],
+        [
+          "Mumbai gross, with quarters (actual)",
+          "~₹1.51L/mo",
+          "After the historical ₹41,700/mo house-allowance cut. The Dec 2026 short notice printed ₹1.78L."
+        ],
+        [
+          "Net in hand, without quarters",
+          "~₹1.35L–1.45L/mo",
+          "After tax, NPS and deductions"
+        ],
+        [
+          "CTC",
+          "~₹29L–32L/yr",
+          "Including perks and benefits"
+        ]
+      ],
+      "quarters": "Quarters: Malad East (SEBI AWAS), Oshiwara, Powai and Vashi, with triple-sharing as the overflow arrangement.",
+      "rbi_note": "After SEBI: RBI Grade B 2027 (Jun–Aug) is a clean bonus option. It reuses the Finance, Economics and Management prep and does not clash with UPSC CSE 2028."
+    },
+    "calendar": [
+      [
+        "26 Dec 2026 – 8 Feb 2027",
+        "SEBI first pass, Revision Pass 2, Union Budget, 15 mocks",
+        "All-in (8–9 h/day, or 10.5–11 h Turbo)",
+        "Paused"
+      ],
+      [
+        "9 Feb – 20 Mar 2027",
+        "Mocks, error log, Phase 1 speed. Runs to 10 Apr if the realistic window holds.",
+        "All-in",
+        "Paused"
+      ],
+      [
+        "21 Mar – 24 Apr 2027",
+        "Phase 2 lock: Paper 2 recall + daily typed English. Runs to 15 May if the realistic window holds.",
+        "All-in",
+        "Paused"
+      ],
+      [
+        "May – Aug 2027",
+        "SEBI interview and psychometric prep. Optional RBI Grade B (Jun–Aug).",
+        "Interview dossier",
+        "Restart core"
+      ],
+      [
+        "Sep 2027 – Feb 2028",
+        "UPSC Optional, GS4, Essay, Prelims base",
+        "24-card deck only if not yet selected",
+        "Primary"
+      ],
+      [
+        "Mar – Aug 2028",
+        "UPSC CSE 2028 Prelims & Mains lock",
+        "Full pause (0 h)",
+        "100%"
+      ]
+    ]
   }
 }

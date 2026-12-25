@@ -68,6 +68,7 @@
     background: #ffffff; overflow: hidden; user-select: none;
   }
   @media(max-width:640px) { .canvas-box { height: 460px; } }
+  @media(max-width:640px) { body.sebi-mode .btn, body.sebi-mode .pill, body.sebi-mode .m-btn { min-height: 40px; min-width: 40px; } body.sebi-mode .search-in { font-size: 16px; } }
   .canvas-tools {
     position: absolute; top: 10px; left: 10px; z-index: 10; display: flex; gap: 4px; background: #fdfcf9; border: 1px solid #d6d1c7; border-radius: 8px; padding: 4px;
   }
@@ -241,7 +242,7 @@
           anchors,
           summary: ch.label || '',
           blueprint: isEng
-            ? '30m Essay (250–270w PESTLE-Micro) + 30m Précis (140–160w) + 40m RC · Keep spellcheck off and avoid Space+Enter.'
+            ? '18 min RC (40m) → 18 min Précis (30m, 1/3rd ±10% words + title) → 19 min Essay (30m, 250–300w) → 5 min Proofread · Keep spellcheck off and avoid Space+Enter.'
             : (isInt
               ? '15% Final Merit · Psychometric + SEBI board defense grounded in Finance, Companies Act, and Indian capital markets.'
               : 'Bounded 6-Pillar MCQ (100 Qs, -0.25 neg) · Lock Tier S concepts + numerical formulas + Companies Act day/penalty traps.'),
@@ -267,7 +268,7 @@
       paper: 'SEBI',
       core: true,
       yield: 100,
-      quota: raw.target_badge || 'Target 78–82+ Paper 2 / 74.5–78.5 Final',
+      quota: raw.target_badge || 'Target 80–82+ Paper 2 / 76.0–79.5+ Final',
       children: branches
     });
 
@@ -317,6 +318,11 @@
   function setMastery(nd, lvl) {
     if (!nd || !nd.storeKey || !nd.storeId) return;
     try {
+      if (nd.storeKey === 'sebi_quant_os_v1') {
+        // Re-read first so recall, draft and mastery saves made in /sebi/ are kept.
+        const fresh = JSON.parse(localStorage.getItem(nd.storeKey) || '{}');
+        storeCache[nd.storeKey] = (fresh && typeof fresh === 'object' && !Array.isArray(fresh)) ? fresh : {};
+      }
       const raw = storeCache[nd.storeKey] || (storeCache[nd.storeKey] = {});
       if (nd.storeKey === 'sebi_quant_os_v1') {
         raw.mastery = raw.mastery || {};
@@ -805,7 +811,7 @@
           'UPSC:Psych-P1-U09': 'PSYCH:P1',
           'UPSC:Psych-P2-Org': 'PSYCH:P2',
           'UPSC:Psych-P1-U13': 'PSYCH:P1',
-          'UPSC:GS4-Ethics': 'GS:GS4',
+          'UPSC:GS4-Ethics': 'BRANCH:GS4',
           'UPSC:GS3-Econ': 'GS:GS3',
           'UPSC:Essay-Playbook': 'BRANCH:ESSAY'
         };
@@ -918,11 +924,14 @@
     rebuildGraphIndexes();
     refreshStoreCache();
 
+    document.body.classList.toggle('sebi-mode', mode === 'sebi');
+    svg.style.touchAction = mode === 'sebi' ? 'none' : '';
+    document.querySelector('a[href="../vault/?filter=prelims-pyqs"]').style.display = mode === 'sebi' ? 'none' : '';
     document.getElementById('flipUpsc').classList.toggle('active', mode === 'upsc');
     document.getElementById('flipSebi').classList.toggle('active', mode === 'sebi');
     document.getElementById('brainTitle').textContent = mode === 'sebi' ? 'SEBI Grade A Hybrid Knowledge Brain' : 'UPSC CSE 2028 Hybrid Knowledge Brain';
     document.getElementById('brainSub').textContent = mode === 'sebi'
-      ? '8 Branches · 91 Bounded Nodes · Cross-Exam UPSC/Psych/Mech Synapse Arcs'
+      ? 'ACTIVE PRIMARY SPRINT 2026–27 · Eligibility cleared · 125 General seats (~52 UR) · 8 branches, 91 nodes'
       : 'Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs · Click nodes to expand, inspect, or jump';
     document.getElementById('bSearch').placeholder = mode === 'sebi'
       ? 'Press / to search 91 SEBI nodes, sections (Sec 68, Sec 123), formulas (DuPont, EOQ), thinkers...'
@@ -943,6 +952,42 @@
     renderInspector('ROOT');
   }
 
+  // SEBI mode only: pick up saves made in /sebi/ while this page was open or cached.
+  function syncSebi() {
+    if (activeExam !== 'sebi') return;
+    const before = JSON.stringify(storeCache['sebi_quant_os_v1']);
+    refreshStoreCache();
+    if (JSON.stringify(storeCache['sebi_quant_os_v1']) === before) return;
+    updateGlobalMastery();
+    renderTree();
+    renderInspector(selectedId);
+  }
+  window.addEventListener('storage', e => { if (e.key === 'sebi_quant_os_v1' || e.key === null) syncSebi(); });
+  window.addEventListener('pageshow', syncSebi);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) syncSebi(); });
+
+  // SEBI mode only: drag to pan and pinch to zoom on touch screens.
+  let touches = [];
+  const readTouches = e => {
+    const r = svg.getBoundingClientRect();
+    return Array.from(e.touches).slice(0, 2).map(t => ({ x: t.clientX - r.left, y: t.clientY - r.top }));
+  };
+  svg.addEventListener('touchstart', e => { if (activeExam === 'sebi') touches = readTouches(e); }, { passive: true });
+  svg.addEventListener('touchend', e => { if (activeExam === 'sebi') touches = readTouches(e); }, { passive: true });
+  svg.addEventListener('touchmove', e => {
+    if (activeExam !== 'sebi') return;
+    e.preventDefault();
+    const now = readTouches(e);
+    if (now.length === touches.length && now.length) {
+      const mid = p => p.length > 1 ? { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 } : p[0];
+      const a = mid(touches), b = mid(now);
+      tx += b.x - a.x; ty += b.y - a.y;
+      const gap = p => Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
+      zoomAt(now.length > 1 ? gap(now) / Math.max(1, gap(touches)) : 1, b.x, b.y);
+    }
+    touches = now;
+  }, { passive: false });
+
   document.getElementById('flipUpsc').onclick = () => setExam('upsc');
   document.getElementById('flipSebi').onclick = () => setExam('sebi').catch(err => alert(err.message));
 
@@ -952,7 +997,7 @@
   renderInspector('ROOT');
 
   if (new URLSearchParams(window.location.search).get('exam') === 'sebi') {
-    setExam('sebi').catch(() => {});
+    setExam('sebi').catch(err => alert(err.message));
   }
 })();
 </script>
