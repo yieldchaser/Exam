@@ -1,0 +1,1214 @@
+{
+  "meta": {
+    "title": "SEBI Grade A Phase 2 Paper 1 — Descriptive English Forensic Core",
+    "basis": "Official exam dates and format verified via SEBI notifications/results (2018–2026) and repo notes_finance.json (checked 25–26 Dec 2026). SEBI does not release Descriptive English question booklets; individual PYQ topic titles are memory-based recalls and flagged honestly wherever logs differ or remain unverified.",
+    "targetScore": "70–74 / 100",
+    "weightFinal": "28.33% (one-third of 85%)",
+    "timing": "60 min (RC 20m → Précis 18m → Essay 20m → Sweep 2m)",
+    "updated": "2026-12-26"
+  },
+  "pyqMatrix": {
+    "cycles": [
+      {
+        "cycle": "2018",
+        "examWindow": "16 Dec 2018 (official Phase 2 General date)",
+        "marksSplit": "Essay 30m (~200–250w, historical format) | Précis 30m (~150w) | RC 40m (5 Qs × 8m) — memory-based split",
+        "slots": {
+          "financeCorp": "Memory-based / recalled theme: capital markets & financial inclusion (exact verbatim title unverified; SEBI does not publish booklets)",
+          "techDigital": "Memory-based / recalled theme: digital payments / fintech adoption in finance (exact verbatim title unverified)",
+          "orgWorkplace": "Memory-based / recalled theme: corporate governance & workplace ethics (exact verbatim title unverified)",
+          "socioEcoInfra": "Memory-based / recalled theme: macroeconomic reform & sustainable development (exact verbatim title unverified)"
+        },
+        "precisTopic": "Memory-based / unverified exact passage (analytical economic or market-structure editorial; exact title not preserved in reliable recall logs)",
+        "rcTopic": "Memory-based / unverified exact passage (financial/banking comprehension; exact title not preserved in reliable recall logs)",
+        "rcArchetypes": [
+          "Central / Main Idea",
+          "Factual Detail / Data",
+          "Cause–Effect / Mechanism",
+          "Inference / Implication",
+          "Tone / Recommendation / Title"
+        ]
+      },
+      {
+        "cycle": "2020",
+        "examWindow": "27 Feb 2021 (official Phase 2 General date; 2020 cycle delayed by COVID-19)",
+        "marksSplit": "Essay 30m (~250w) | Précis 30m (≤170w reported, memory-based) | RC 40m (5 Qs × 8m)",
+        "slots": {
+          "financeCorp": "Memory-based / recalled theme: Pros and cons of mergers and acquisitions (M&A)",
+          "techDigital": "Memory-based / recalled theme: Use of technology in detecting and preventing financial crimes / fraud",
+          "orgWorkplace": "Memory-based / recalled theme: Importance of teamwork in an organization",
+          "socioEcoInfra": "Memory-based / recalled theme: Fake news — definition and how to identify it"
+        },
+        "precisTopic": "Behavioral Finance vs Efficient Market Hypothesis (memory-based; ≤170w reported)",
+        "rcTopic": "Money — intangible nature, transition from barter to digital/cryptocurrency transfers (memory-based)",
+        "rcArchetypes": [
+          "Central / Main Idea",
+          "Factual Detail / Data",
+          "Cause–Effect / Mechanism",
+          "Inference / Implication",
+          "Tone / Recommendation / Title"
+        ]
+      },
+      {
+        "cycle": "2022",
+        "examWindow": "20 Mar 2022 (official Phase 2 General date)",
+        "marksSplit": "Essay 30m (~250w) | Précis 30m (≤150w reported, memory-based) | RC 40m (5 Qs × 8m)",
+        "slots": {
+          "financeCorp": "Memory-based / recalled theme: Asset Reconstruction Companies (ARCs) / bad-loan resolution (recalled across coaching logs; verbatim wording unverified)",
+          "techDigital": "Memory-based / recalled theme: Techno-stress & digital overload (recalled theme; verbatim wording unverified)",
+          "orgWorkplace": "Memory-based / recalled theme: Mental health & employee well-being (recalled theme; verbatim wording unverified)",
+          "socioEcoInfra": "Memory-based / recalled theme: Role of banks in financial literacy & inclusion (recalled theme; verbatim wording unverified)"
+        },
+        "precisTopic": "Agri & Weather Forecasting (memory-based; note: some recall logs place weather shocks & agriculture in RC and 'Globalization & Quality' in Précis)",
+        "rcTopic": "E-governance & digitization of public services / weather-agriculture shocks (memory-based; recall logs conflict on exact Précis vs RC assignment)",
+        "rcArchetypes": [
+          "Central / Main Idea",
+          "Factual Detail / Data",
+          "Cause–Effect / Mechanism",
+          "Inference / Implication",
+          "Tone / Recommendation / Title"
+        ]
+      },
+      {
+        "cycle": "2024",
+        "examWindow": "31 Aug 2024 (official Phase 2 General date)",
+        "marksSplit": "Essay 30m (250–270w) | Précis 30m (140–160w + Title) | RC 40m (5 Qs × 8m)",
+        "slots": {
+          "financeCorp": "Memory-based / recalled theme: How Environmental, Social & Governance (ESG) norms help global business prospects",
+          "techDigital": "Memory-based / recalled theme: AI/Machines vs humans ('one machine replaces 5 average humans, 5 machines cannot replace 1 smart human')",
+          "orgWorkplace": "Memory-based / recalled theme: How organizations and management can nurture organizational culture",
+          "socioEcoInfra": "Memory-based / recalled theme: Role of banks in pushing social healthcare expenditure"
+        },
+        "precisTopic": "Evolution of the Gaming Industry since 2000 (memory-based; note: some recall logs swap this with 'Dawn of Social Influence' as RC)",
+        "rcTopic": "Dawn of Social Influence / creator economy and consumer trust (memory-based; note: some recall logs swap this with 'Evolution of the Gaming Industry since 2000' as Précis)",
+        "rcArchetypes": [
+          "Central / Main Idea",
+          "Factual Detail / Data",
+          "Cause–Effect / Mechanism",
+          "Inference / Implication",
+          "Tone / Recommendation / Title"
+        ]
+      },
+      {
+        "cycle": "2026",
+        "examWindow": "21 Feb 2026 (official Phase 2 General date; 2025–26 recruitment cycle)",
+        "marksSplit": "Essay 30m (250–270w) | Précis 30m (140–160w + Title) | RC 40m (5 Qs × 8m)",
+        "slots": {
+          "financeCorp": "Memory-based / recalled theme: Quick commerce in India — sustainability vs unit-economics trap",
+          "techDigital": "Memory-based / recalled theme: Social media in modern democratic elections — voice vs polarization",
+          "orgWorkplace": "Memory-based / recalled theme: Indians in global leadership positions (recalled theme; verbatim wording unverified)",
+          "socioEcoInfra": "Memory-based / recalled theme: High-speed rail vs airways in India (recalled theme; verbatim wording unverified)"
+        },
+        "precisTopic": "Trade & Tariffs — US–China tariff truce & supply-chain shifts (memory-based; 140–160w + Title)",
+        "rcTopic": "Data Centre – Water Management / AI data centres and freshwater stress (memory-based; 5 Qs × 8m)",
+        "rcArchetypes": [
+          "Central / Main Idea",
+          "Factual Detail / Data",
+          "Cause–Effect / Mechanism",
+          "Inference / Implication",
+          "Tone / Recommendation / Title"
+        ]
+      }
+    ],
+    "slotSummary": [
+      {
+        "bucket": "Finance & Corporate",
+        "slotKey": "financeCorp",
+        "historicalSignal": "M&A (2020), ARCs (2022), ESG norms (2024), Quick-commerce unit economics (2026)",
+        "whyOneFrameWorks": "Every cycle offers one market-structure, regulation, or business-economics prompt. One reusable frame — capital efficiency + retail investor protection + disclosure guardrails — fits almost any variant cleanly."
+      },
+      {
+        "bucket": "Tech & Digital",
+        "slotKey": "techDigital",
+        "historicalSignal": "Tech in financial crime (2020), Techno-stress (2022), AI vs humans (2024), Social media & elections (2026)",
+        "whyOneFrameWorks": "Every paper includes one tech-tradeoff prompt. One balanced frame — productivity/scale gains vs algorithmic risk, privacy, and cyber-resilience — covers fintech, AI, platforms, and digital media."
+      },
+      {
+        "bucket": "Org & Workplace",
+        "slotKey": "orgWorkplace",
+        "historicalSignal": "Teamwork (2020), Mental health (2022), Org culture (2024), Global leadership talent (2026)",
+        "whyOneFrameWorks": "SEBI regularly tests management maturity (also linked to Phase 3 psychometric probes). One frame — human capital + psychological safety + ethical accountability — turns any workplace prompt into high-scoring regulator prose."
+      },
+      {
+        "bucket": "Socio-Eco & Infra",
+        "slotKey": "socioEcoInfra",
+        "historicalSignal": "Fake news / public trust (2020), Financial literacy (2022), Banks & healthcare (2024), High-speed rail vs air (2026)",
+        "whyOneFrameWorks": "The fourth slot bridges public policy, household resilience, and physical/social infrastructure. One frame — growth multiplier + equity/last-mile access + fiscal/environmental sustainability — guarantees safe selection."
+      }
+    ],
+    "scoreMath": {
+      "targetTotal": "70–74 / 100 (stretch ceiling 76)",
+      "finalMarkValue": "Each 1 English mark = 0.2833 final merit marks (100 English marks = 28.33% of final score; 1 English mark ≈ 0.50 Paper 2 mark).",
+      "benchmark2025_26": "2025–26 UR selected candidates clustered at 61.5–68.0 (median 66.0, max 73.0 per repo audit).",
+      "components": [
+        {
+          "section": "Reading Comprehension",
+          "maxMarks": 40,
+          "targetBand": "29–31 / 40",
+          "pctTarget": "72.5%–77.5%",
+          "finalMarks": "8.22–8.78",
+          "lever": "Do FIRST (20m). Highest marks per minute (2.0 marks/min). Direct passage-grounded answers eliminate guesswork and yield the safest +4 to +6 edge over median."
+        },
+        {
+          "section": "Précis + Title",
+          "maxMarks": 30,
+          "targetBand": "20–22 / 30",
+          "pctTarget": "66.7%–73.3%",
+          "finalMarks": "5.67–6.23",
+          "lever": "Do SECOND (18m). Strict 140–160w single paragraph + 3–6w noun-phrase title. Zero copying of 6+ consecutive words and zero personal opinion protects full structure marks."
+        },
+        {
+          "section": "Essay (1 of 4)",
+          "maxMarks": 30,
+          "targetBand": "21–23 / 30",
+          "pctTarget": "70.0%–76.7%",
+          "finalMarks": "5.95–6.52",
+          "lever": "Do THIRD (20m). Choose the highest-data bucket you prepared; 4 balanced paragraphs strictly 250–270w anchored with 2 verified India 2025–26 facts beat generic prose."
+        }
+      ],
+      "sumRange": "29+20+21 = 70 to 31+22+23 = 76 (realistic target: 70–74 / 100)",
+      "finalContributionRange": "19.83–20.96 / 28.33 final merit marks (+1.13 to +2.27 final marks above 66.0 UR median)"
+    }
+  },
+  "blueprints": {
+    "essay": {
+      "targetWords": "250–270 words (strict window — never <245 or >275)",
+      "marks": 30,
+      "timeBudget": "20 min (2m outline + 16m type + 2m trim/check)",
+      "paragraphs": [
+        {
+          "para": "P1 — Hook + Thesis",
+          "words": "45–50w",
+          "sentences": "2–3 sentences",
+          "job": "Open with a sharp tension or contemporary India anchor (no dictionary definitions). End with an explicit, balanced thesis naming both upside and core risk."
+        },
+        {
+          "para": "P2 — Drivers / Benefits",
+          "words": "75–80w",
+          "sentences": "3–4 sentences",
+          "job": "Give 2–3 structural mechanisms or economic/social gains. Weave in 1–2 verified India 2025–26 metrics or institutional anchors (no stat dumps)."
+        },
+        {
+          "para": "P3 — Counter / Risks",
+          "words": "75–80w",
+          "sentences": "3–4 sentences",
+          "job": "Pivot sharply ('Yet…', 'However…') to 2–3 concrete failure modes: market failure, governance gap, distribution inequality, cyber/environmental risk, or behavioral bias."
+        },
+        {
+          "para": "P4 — Way Forward + Close",
+          "words": "50–55w",
+          "sentences": "2–3 sentences",
+          "job": "Propose 2–3 specific, implementable regulatory or institutional reforms (not vague 'awareness is needed'). Close with a single crisp forward-looking regulator sentence."
+        }
+      ],
+      "dos": [
+        "Pick the prompt from the bucket where you hold at least 2 verified India 2025–26 facts — even if another topic sounds easier.",
+        "Use short, active sentences (16–22 words average) with formal third-person tone.",
+        "Keep P2 and P3 roughly symmetric (~75–80w each) so the essay looks visibly balanced.",
+        "Check live word counter at P2 end (~125–130w) and trim immediately if over 270w during the 2m sweep."
+      ],
+      "donts": [
+        "Do not open with clichés ('Since time immemorial…', 'In today's fast-paced world…', dictionary quotes).",
+        "Do not write bullets, subheadings, or markdown symbols inside the Essay box.",
+        "Do not take an extreme one-sided stance; SEBI favours calibrated proportionality ('discipline, not prohibition').",
+        "Do not exceed 270w or fall under 250w — automated/rubric penalties erase 2–4 easy marks."
+      ],
+      "ibpsTypingRules": [
+        "Space+Enter Bug (verified Feb 2026 reports): Never press Spacebar right before Enter — Enter may fail to create a newline. Always press Enter immediately after the final period/punctuation mark.",
+        "Cursor-Jump & Scroll Lock: Mid-paragraph Enter edits can jump the cursor to the bottom, and mouse-wheel scrolling may be disabled. Navigate with Arrow keys + PageUp/PageDown and avoid splitting paragraphs retroactively.",
+        "Zero Spellcheck & Autocorrect: Proofread visually during the final 2-minute sweep; watch missing articles, doubled words, and punctuation spacing.",
+        "Word-Count Hygiene: Multiple spaces collapse as one, but hyphenated words and slashes can tokenize unpredictably across IBPS builds — aim for 258–264w right inside the 250–270w safety zone."
+      ]
+    },
+    "precis": {
+      "targetWords": "140–160 words (30–36% of a ~450w passage; exclude title from body count)",
+      "marks": 30,
+      "timeBudget": "18 min (4m read & tag 4 pillars + 12m draft + 2m trim/anti-copy check)",
+      "titleRule": "3–6 word Noun-Phrase Title placed on top (e.g., 'Credible Transitions in Green Finance'). No verb-heavy slogans, no question marks, not counted inside the 140–160w body limit.",
+      "structure": "Single cohesive paragraph — no line breaks, no bullet points, no subheadings.",
+      "flow": [
+        {
+          "block": "Thesis Sentence",
+          "words": "~25w",
+          "job": "Capture the passage's overarching claim in one original third-person sentence."
+        },
+        {
+          "block": "4 Compressed Pillar Sentences",
+          "words": "~95w (~22–25w each)",
+          "job": "Condense the passage's 4 core arguments/shifts in logical sequence using abstract nouns instead of anecdotes or case lists."
+        },
+        {
+          "block": "Closing Synthesis",
+          "words": "~25w",
+          "job": "Restate the author's concluding takeaway, warning, or policy implication neutrally without adding outside commentary."
+        }
+      ],
+      "hardRules": [
+        "ZERO examples, anecdotes, brand names, or illustrative lists unless essential to the central thesis.",
+        "ZERO personal opinion, 'I believe', moralizing, or outside facts not present in the passage.",
+        "ZERO 6+ consecutive word verbatim copying from the passage — paraphrase clauses, verbs, and sentence order.",
+        "Strict third-person neutral register matching the author's tone (descriptive, analytical, or cautionary)."
+      ],
+      "dos": [
+        "Read the passage once quickly, then mark the 4 structural paragraph turns (context → driver → friction → conclusion).",
+        "Swap concrete lists ('smartphones, tablets, and consoles') for category nouns ('connected consumer devices').",
+        "Stay squarely at 148–154w so slight tokenizer variance cannot breach 140 or 160."
+      ],
+      "donts": [
+        "Do not write 'The author says…' or 'The passage discusses…' repeatedly — state the condensed ideas directly.",
+        "Do not omit the Title (worth ~3–5 rubric marks and easy to miss under clock pressure).",
+        "Do not split into two paragraphs; a single paragraph is the safest IBPS convention."
+      ]
+    },
+    "rc": {
+      "format": "5 Qs × 8 marks = 40 marks",
+      "targetWords": "55–70 words per question (strictly crisp; 3–4 tight sentences)",
+      "timeBudget": "20 min (2m skim Qs + 4m read passage + 14m write 5 answers ≈ 2.8m/Q)",
+      "answerFormula": "Direct answer S1 + 2 paraphrased passage points + 1 passage figure/mechanism; zero outside knowledge",
+      "archetypes": [
+        {
+          "name": "Central / Main Idea",
+          "cue": "What is the central argument / primary thesis / core purpose of the passage?",
+          "strategy": "Name the overarching tension and the author's resolution in S1. Summarize the 2–3 major pillars spanning beginning-to-end (never summarize only paragraph 1)."
+        },
+        {
+          "name": "Factual Detail / Data",
+          "cue": "According to the passage, what / how much / which factors explain X?",
+          "strategy": "Answer directly with the exact passage figure, ratio, or named factor, then paraphrase its context in 1–2 concise sentences — never invent adjacent stats."
+        },
+        {
+          "name": "Cause–Effect / Mechanism",
+          "cue": "How does X lead to Y? Explain the mechanism driving Z as described in the text.",
+          "strategy": "Trace the explicit causal chain from the passage (Trigger → Intermediate mechanism → Outcome) using clear linkers ('because', 'consequently', 'amplifies')."
+        },
+        {
+          "name": "Inference / Implication",
+          "cue": "What can be inferred about X? What consequence follows if Y continues?",
+          "strategy": "Stay one logical step inside the passage's evidence. State the implied conclusion clearly, then anchor it to the 2 textual clues that force that inference."
+        },
+        {
+          "name": "Tone / Recommendation / Title",
+          "cue": "Describe the author's tone / Suggest a suitable title / What course of action does the author favour?",
+          "strategy": "Label tone precisely (e.g., 'analytically cautious', 'pragmatically reformist' — avoid 'neutral' alone). Back it with 2 textual markers (concessions, caveats, or verbs) and paraphrase the closing recommendation."
+        }
+      ],
+      "dos": [
+        "Read all 5 questions BEFORE reading the passage so you tag exact evidence paragraphs on the first pass.",
+        "Paraphrase every clause in your own words — ZERO 6+ consecutive word copy-paste blocks from the passage.",
+        "Leave one clean blank line (Enter right after the period) or clear label ('1.', '2.') between answers if inside one box."
+      ],
+      "donts": [
+        "Do not bring outside India/SEBI knowledge into RC answers — even if it is factually true, graders penalize unsupported claims.",
+        "Do not write 120-word mini-essays for one 8m RC question and starve Précis or Essay.",
+        "Do not skip citing the single relevant figure/mechanism when the passage explicitly provides one."
+      ]
+    }
+  },
+  "evidencePacks": [
+    {
+      "id": "EVP-01",
+      "bucket": "Finance & Corporate",
+      "tagline": "Investor protection, market structure, ESG assurance & disclosure discipline",
+      "revisionMins": 15,
+      "facts": [
+        "F&O retail losses (SEBI FY25 study): 91% of individual traders incurred net losses in equity derivatives, totalling ₹1,05,603 crore in FY25 (up 41% YoY); earlier FY22–FY24 benchmark study reported ~93%.",
+        "SEBI F&O safeguards (2024–25): Minimum index derivative contract size raised to ₹15 lakh at introduction; weekly expiries limited to 1 benchmark index per exchange; upfront option premium collection; +2% expiry-day ELM on short index options.",
+        "Finfluencer ban (SEBI Regulation 16A): Regulated entities barred from direct/indirect association with unregistered advisers making return/advice claims; educational security price-data lag rule updated to 30 days (SEBI, 2026; changed from 3 months).",
+        "BRSR Core (SEBI): Streamlined 9 quantifiable ESG attributes with phased mandatory reasonable assurance for top listed entities and progressive value-chain disclosures.",
+        "SCORES 2.0 & SmartODR (SEBI): Centralized investor grievance redressal capped at 21 calendar days with auto-routing and auto-escalation; unresolved monetary claims transition to online conciliation/arbitration via SmartODR.",
+        "T+0 & Closing Auction (equity markets): Optional T+0 beta settlement launched 28 March 2024 for 25 scrips alongside T+1; closing auction session (3:30–3:40 pm) introduced for F&O stocks (7 Dec 2026).",
+        "Retail Algo & Corporate Thresholds: Retail API orders above 10 orders/second require exchange registration (SEBI); Companies Act 'Small Company' ceiling raised to ₹10 crore paid-up capital AND ₹100 crore turnover (Dec 2025)."
+      ],
+      "phrases": [
+        "Calibrated proportionality: discipline, not prohibition.",
+        "Market efficiency gains must be paired with verifiable disclosure guardrails.",
+        "Retail participation widens depth, yet behavioural asymmetry concentrates losses.",
+        "Shift oversight from post-facto enforcement to ex-ante structural friction.",
+        "Trust is the binding capital asset of any regulated marketplace."
+      ],
+      "traps": [
+        "Confusing FY25 F&O loss rate (91%, ₹1.05 lakh crore) with the older FY22–FY24 multi-year figure (93%).",
+        "Claiming SEBI banned all financial education — pure education is exempt under lagged price-data rules.",
+        "Writing generic 'SEBI should create awareness' instead of naming structural tools (BRSR Core, SCORES 2.0, Reg 16A)."
+      ]
+    },
+    {
+      "id": "EVP-02",
+      "bucket": "Tech & Digital",
+      "tagline": "DPI scale, consent architecture, AI risk, cyber-resilience & physical footprints",
+      "revisionMins": 15,
+      "facts": [
+        "UPI FY26 scale (NPCI/PIB): 24,161.69 crore (241.61 billion) transactions worth ₹314.23 lakh crore (~30% volume growth, ~21% value growth YoY), crossing 55.49 crore onboarded users by mid-2026.",
+        "DPDP Rules 2025 (MeitY, notified Nov 2025): Rule 4 Consent Manager framework effective 13 Nov 2026; broader data fiduciary duties and data principal rights effective 13 May 2027.",
+        "Account Aggregator & DEPA convergence: Consent Managers under Section 6(7) of the DPDP Act align with RBI-regulated Account Aggregators (Sahamati / ReBIT API standards) for interoperable, revocable consent-led financial data sharing.",
+        "IndiaAI Mission & automated processing: AI model training and automated decisions using digital personal data fall within DPDP consent boundaries; Significant Data Fiduciaries (SDFs) face heightened algorithmic risk accountability.",
+        "Retail API & market integrity: Exchanges require algorithmic registration for retail API order flows above 10 orders per second, limiting unmonitored automated bursts.",
+        "Data centres & resource stress: Hyperscale AI infrastructure drives acute freshwater cooling and continuous grid-power demand, making water recycling, green power, and siting economics central regulatory issues.",
+        "Synthetic media & authentication risk: Instant real-time payment rails combined with AI voice cloning/deepfakes escalate phishing and impersonation losses, forcing layered device-binding and behavioural fraud checks."
+      ],
+      "phrases": [
+        "Digital speed without consent architecture compounds systemic fragility.",
+        "Move from passive terms-of-service notices to auditable, revocable consent.",
+        "Innovation scales sustainably only when cyber-resilience keeps pace with throughput.",
+        "Digital public infrastructure is a force multiplier—provided market power stays open and interoperable.",
+        "Treat physical resources (water and grid load) as first-order constraints on digital growth."
+      ],
+      "traps": [
+        "Confusing DPDP Rules notification date (Nov 2025) with Consent Manager commencement (Nov 2026) and full fiduciary compliance (May 2027).",
+        "Treating AI/DPI as purely frictionless without noting energy/water demand, exclusion risks, or deepfake fraud.",
+        "Fabricating unverified data-centre litre counts or cyber-fraud totals — cite structural mechanisms instead."
+      ]
+    },
+    {
+      "id": "EVP-03",
+      "bucket": "Org & Workplace",
+      "tagline": "Social security for gig work, boardroom accountability, whistleblowing & human-AI judgment",
+      "revisionMins": 15,
+      "facts": [
+        "Code on Social Security, 2020 (platform/gig workers): Formally defines 'gig workers', 'platform workers', and 'aggregators'; mandates aggregator contributions capped at 1%–2% of annual turnover toward a dedicated Social Security Fund.",
+        "e-Shram & portability: Platform workers integrated through e-Shram's One-Stop-Solution framework for Universal Account Numbers (UAN) and linkage to health protection such as Ayushman Bharat.",
+        "National Social Security Board: Operationalized to advise on and monitor welfare schemes covering unorganised, gig, and platform workers.",
+        "SEBI LODR Regulation 17 (Board diversity): Requires top listed entities to appoint at least one independent woman director, broadening oversight perspectives and curbing boardroom groupthink.",
+        "SEBI LODR Regulation 22 (Whistleblower / Vigil Mechanism): Mandates listed entities to operate a protected vigil mechanism providing direct access to the Audit Committee Chairperson without fear of victimization.",
+        "SEBI LODR Regulation 30 (Disclosure discipline): Strict tiered material-event reporting windows — 30 minutes (board meeting outcomes), 12 hours (internal events), and 24 hours (third-party events).",
+        "Psychometric & ethics governance: Mandatory pre-interview psychometric profiling in SEBI recruitment reflects institutional focus on integrity, dissent-handling, teamwork, and calm judgment under regulatory pressure."
+      ],
+      "phrases": [
+        "Culture is not a slogan poster; it is what incentives reward when targets tighten.",
+        "Automation absorbs routine computation, leaving judgment, ethics, and accountability squarely human.",
+        "Psychological safety and protected speak-up channels detect risk long before audits do.",
+        "Flexibility for workers must never become an excuse for zero social-security floor.",
+        "Strong boards substitute constructive challenge for ceremonial consensus."
+      ],
+      "traps": [
+        "Turning Org/Workplace essays into vague HR pep talks instead of anchoring governance mechanisms (LODR Reg 17/22/30, Social Security Code).",
+        "Blaming employees for burnout without identifying incentive design, algorithmic pacing, or leadership accountability.",
+        "Presenting AI copilots as a binary 'replace vs ban' rather than human-in-the-loop oversight."
+      ]
+    },
+    {
+      "id": "EVP-04",
+      "bucket": "Socio-Eco & Infra",
+      "tagline": "Macro stability, public capex, logistics efficiency & household financialisation",
+      "revisionMins": 15,
+      "facts": [
+        "Growth & RBI policy (FY26 / Dec 2026): FY26 real GDP growth ~7.6% (RBI data); Repo / SDF / MSF at 6.00% / 5.75% / 6.25% (4 Dec 2026), CRR 3%, SLR 18%; CPI inflation target 4% ± 2% through 31 March 2031.",
+        "Fiscal & tax benchmarks (FY 2026–27): Fiscal deficit 4.3% and revenue deficit 1.5% of GDP (BE 2026–27); States' share 41% of divisible tax pool (16th FC, 2026–31); new tax regime zero-tax up to ₹12 lakh (₹12.75 lakh salaried); GST slabs 5%, 18%, 40% (Sep 2025).",
+        "Public capex & transport push: Union Budget public capital expenditure reached ~₹12.20 lakh crore, including nearly ₹6 lakh crore directed toward transport infrastructure (multi-modal connectivity, rail, and ports).",
+        "Logistics cost re-benchmarking (NCAER/DPIIT): Reforms such as GST, FASTag, e-way bills, and PM Gati Shakti reduced estimated logistics costs from legacy 13–14% cites toward ~8–10.7% of GDP; road still handles ~60–65% of freight.",
+        "Mutual fund deepening (AMFI, FY26): Industry AUM expanded from ₹65.74 lakh crore (Mar 2025) to ₹73.73 lakh crore (end-FY26); unique investors grew to 6.14 crore; monthly SIP inflows climbed ~24% to ₹32,087 crore.",
+        "Demat expansion (CDSL/NSDL, late 2026): Cumulative demat accounts reached ~24.4–24.6 crore (approaching 25 crore), with CDSL crossing 20 crore accounts (~80% share).",
+        "Market taxation & external capital (2026): Listed equity LTCG 12.5% above ₹1.25 lakh, STCG 20%; STT futures 0.05%, option premium 0.15% (Budget 2026); ECB automatic route set at higher of USD 1 billion or 300% of net worth (FEMA, Feb 2026)."
+      ],
+      "phrases": [
+        "Domestic savings provide a resilient shock absorber when global capital turns volatile.",
+        "Headline inclusion succeeds only when households convert access into long-term financial resilience.",
+        "Public capex crowds in private investment only if modal balance and last-mile execution align.",
+        "Tariff fragmentation rewards diversified, multimodal supply chains over single-point efficiency.",
+        "Macro stability creates the runway; productivity and governance sustain the climb."
+      ],
+      "traps": [
+        "Quoting outdated legacy 13–14% logistics cost figures as current without noting the newer ~8–10.7% re-benchmarking.",
+        "Forgetting that Budget/RBI figures in BE 2026–27 (4.3% FD, 6.00% Repo) shift post-1 Feb 2027 Budget/policy updates.",
+        "Confusing account counts (demat accounts ~24.5 crore) with unique individual investors (much smaller due to multi-account holding)."
+      ]
+    }
+  ],
+  "predictor2027": [
+    {
+      "id": "ENG27-01",
+      "bucket": "Finance & Corporate",
+      "title": "Finfluencers & Retail Investor Protection",
+      "prompt": "Financial influencers have democratised market literacy but also exposed retail investors to unregistered advice. Evaluate how regulation should balance investor education with market protection.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-11",
+      "paper2Label": "SEBI Developments: Finfluencers & Algo",
+      "paraSkeleton": [
+        "P1 (45–50w): Frame India's digital investing boom alongside the rise of unregulated social-media advice and state the balanced regulatory thesis.",
+        "P2 (75–80w): Analyse the harm mechanisms—assured returns, hidden brokerage referrals, F&O hype—and why retail investors face acute information asymmetry.",
+        "P3 (75–80w): Evaluate SEBI's association ban (Regulation 16A), education-versus-advice boundary, enforcement actions, and remaining cross-platform gaps.",
+        "P4 (50–55w): Conclude with a forward path combining intermediary accountability, platform flagging, and verified vernacular investor education."
+      ],
+      "dataAnchors": [
+        "SEBI Regulation 16A (Intermediaries Regulations, 2024): prohibits regulated entities from direct or indirect association with unregistered entities giving advice or return claims.",
+        "Education-only carve-out: unregistered educators cannot discuss specific securities by name or use recent price data (3-month lag in Jan 2025 circular, eased to 30-day lag in 2026).",
+        "SEBI equity derivatives study (FY22–FY24): 93% of individual F&O traders incurred net losses exceeding Rs 1.8 lakh crore.",
+        "SCORES 2.0 (2024): mandates regulated entities to resolve investor complaints within 21 days."
+      ],
+      "modelEssay": "India's expanding retail investor base has transformed social media into a primary gateway for financial awareness. Yet the same digital reach enables unregulated financial influencers to blur neutral education with covert solicitation. Protecting household savings therefore requires drawing a firm, enforceable boundary between open literacy and unauthorised investment advice.\n\nUnlike registered advisers bound by fiduciary suitability norms and fee transparency, many online creators monetise attention through sensational claims, selective profit screenshots, and hidden referral commissions from trading platforms. First-time investors entering volatile products often lack the statistical literacy to separate persuasive marketing from downside risk. SEBI's study showing that 93 percent of individual equity derivatives traders incurred net losses between FY22 and FY24 illustrates how speculative hype compounds household wealth erosion when behavioural nudges replace disciplined, long-term asset allocation.\n\nSEBI responded decisively by prohibiting regulated intermediaries from associating directly or indirectly with unregistered entities making advice or return claims under Regulation 16A. Pure investor education remains permissible, provided creators avoid recommending specific securities or exploiting recent price movements to imply forecasts. Cutting off institutional revenue pipelines has weakened commercial incentives for reckless tips. Still, cross-border messaging groups, opaque affiliate links, and rapid account recreation demand continuous surveillance alongside enforcement actions targeting unlawful gains and deceptive marketing.\n\nRegulation must not suppress genuine financial literacy in a country where formal market participation remains uneven across regions. Pairing intermediary accountability with transparent registration badges, platform-level reporting tools, and plain-language vernacular education from exchanges can preserve open knowledge sharing while keeping retail capital anchored in verified, accountable advice.",
+      "modelWords": 254
+    },
+    {
+      "id": "ENG27-02",
+      "bucket": "Finance & Corporate",
+      "title": "Algorithmic Trading & F&O Retail Risk",
+      "prompt": "Retail participation in algorithmic and derivatives trading has surged across India. Discuss the systemic and household risks involved and assess whether recent regulatory guardrails are sufficient.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-06",
+      "paper2Label": "Derivatives: Futures, Options & Swaps",
+      "paraSkeleton": [
+        "P1 (45–50w): Highlight the shift from manual investing to API-driven retail algorithms and high-frequency derivatives bets, stating the central balance thesis.",
+        "P2 (75–80w): Explain retail risk drivers—leverage, weekly expiry speculation, black-box vendor opacity, and sudden execution errors.",
+        "P3 (75–80w): Assess SEBI's Feb 2025 retail algo framework (mandatory April 2026) and F&O contract/expiry curbs; note residual behavioural limits.",
+        "P4 (50–55w): Propose a pragmatic way forward: audit trails, broker accountability, and investor suitability disclosures without stifling innovation."
+      ],
+      "dataAnchors": [
+        "SEBI circular (Feb 4, 2025; extended Sep 30, 2025): full mandatory retail algorithmic trading framework effective April 1, 2026.",
+        "Core algo rules: brokers act as principals, unique exchange Algo-ID tagging, static IP whitelisting for API orders, and white-box vs black-box registration norms.",
+        "SEBI F&O guardrails: higher minimum contract sizes, rationalised weekly index expiries, and mandatory broker risk disclosures.",
+        "Registration threshold: retail API algos exceeding 10 orders per second require formal strategy registration."
+      ],
+      "modelEssay": "Application programming interfaces and discount brokerages have placed institutional-style execution tools directly in the hands of individual traders. While automation promises discipline and speed, it also magnifies leveraged speculation in equity derivatives. Sound market governance must therefore distinguish legitimate hedging efficiency from fragile, retail-driven intraday volatility.\n\nThe core vulnerability lies in compounding execution speed with strategic opacity. Many individual participants buy pre-packaged strategies from unregulated vendors without understanding drawdown behaviour, slippage, or tail-risk exposure during sudden market swings or liquidity droughts. Concentrated retail buying in short-dated index options turns minor intraday shocks into outsized capital losses. Earlier assumptions that risk warnings alone would curb excess proved optimistic, because gamified trading interfaces and social proof systematically tilt retail decisions toward frequent, high-leverage speculative bets.\n\nSEBI's retail algorithmic trading framework, fully mandatory from April 2026, addresses the plumbing directly. By designating brokers as principals responsible for third-party vendors, requiring static IP whitelisting, and mandating exchange-tracked Algo-IDs, regulators restored accountability and auditability. Distinctions between transparent white-box logic and registered black-box providers further curb misleading strategy sales. Complemented by larger derivatives contract sizes and fewer weekly expiries, these guardrails temper speculative intensity. However, technical rules cannot eliminate flawed human risk appetite or correlated herd strategies.\n\nEffective oversight should therefore pair strict market infrastructure controls with periodic stress-testing of retail algorithms and plain-English maximum-loss alerts before order activation. India's capital markets benefit from technological inclusion, but sustainable depth requires retail participants to trade risks they genuinely understand rather than renting automated bets they cannot monitor.",
+      "modelWords": 250
+    },
+    {
+      "id": "ENG27-03",
+      "bucket": "Finance & Corporate",
+      "title": "ESG Disclosures & Green Bonds in India",
+      "prompt": "Credible ESG disclosures and green debt instruments are essential to finance India's energy transition. Examine the progress made and the challenges of greenwashing and compliance cost.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-05",
+      "paper2Label": "Bond Valuation, Yield Curve & Ratings",
+      "paraSkeleton": [
+        "P1 (45–50w): Connect India's net-zero financing need to capital-market credibility through standardised sustainability disclosures and labelled debt.",
+        "P2 (75–80w): Outline progress via BRSR Core phased assurance and growth in corporate and municipal green bonds funding clean civic projects.",
+        "P3 (75–80w): Analyse key tensions—greenwashing risk, fragmented value-chain data, and compliance burdens for mid-sized suppliers and urban local bodies.",
+        "P4 (50–55w): Conclude with proportional taxonomy alignment, credible third-party verification, and capacity building for municipal and MSME issuers."
+      ],
+      "dataAnchors": [
+        "SEBI BRSR Core assurance/assessment glide path: Top 150 (FY24), Top 250 (FY25), Top 500 (FY26), and Top 1,000 listed entities (FY27).",
+        "BRSR Core tracks 9 key ESG attributes including GHG, water, energy footprints, and gender diversity.",
+        "Value-chain ESG disclosures for top 250 listed entities eased to a voluntary basis to balance ease of doing business.",
+        "Municipal green bonds issued by ULBs such as Ghaziabad, Indore, and Nashik rely on escrow tracking and post-issuance impact reporting."
+      ],
+      "modelEssay": "Achieving India's low-carbon transition requires far more capital than public budgets can supply alone. Domestic and global investors increasingly condition long-term funding on verifiable sustainability metrics rather than broad intent. Credible ESG reporting and disciplined green bond markets have therefore become vital instruments for lowering India's green cost of capital.\n\nRegulatory foundations have strengthened steadily. SEBI's BRSR Core narrows reporting to nine auditable attributes, including emissions, water use, and workforce diversity, under a phased verification glide path expanding from the top 250 listed companies in FY25 to the top 500 in FY26 and top 1,000 in FY27. Simultaneously, corporate green debt and pioneering municipal green bonds in cities such as Ghaziabad, Indore, and Nashik demonstrate how escrow-monitored proceeds can finance clean water, solar, and waste infrastructure.\n\nNevertheless, credibility gaps persist. Selective storytelling, inconsistent carbon accounting, and vague project labels create greenwashing risks that erode investor trust and distort pricing. Extending strict verification downstream also burdens smaller suppliers lacking automated measurement systems. Recognising this friction, SEBI retained voluntary status for top-250 value-chain disclosures and offered flexible assessment standards to curb disproportionate compliance costs. Yet excessive leniency risks stalling comparability with global sustainable-finance benchmarks, leaving Indian exporters exposed to border carbon scrutiny.\n\nThe durable path combines clear national taxonomy definitions with proportionate, risk-based assurance. Shared digital emissions templates for MSME suppliers, mandatory post-issuance impact reporting for green debt, and credit enhancement for municipal issuers can widen participation. When sustainability data earns the same trust as audited financials, green capital flows at scale.",
+      "modelWords": 250
+    },
+    {
+      "id": "ENG27-04",
+      "bucket": "Finance & Corporate",
+      "title": "Corporate Governance & Board Accountability",
+      "prompt": "Independent directors and audit committees are the linchpins of corporate governance in India. Why do governance failures still recur, and how can board accountability be made substantive?",
+      "probabilityTag": "High",
+      "paper2Overlap": "ACT-13",
+      "paper2Label": "Audit Committee, CSR & RPT (Sec 177-195)",
+      "paraSkeleton": [
+        "P1 (45–50w): State why India's promoter-led corporate structure places exceptional responsibility on boards and minority-shareholder protections.",
+        "P2 (75–80w): Diagnose recurring failures—information asymmetry, indirect related-party value leakage, passive oversight, and group-subsidiary blind spots.",
+        "P3 (75–80w): Review statutory and SEBI LODR tools: Sec 177 vigil mechanisms, expanded RPT scrutiny, turnover-based materiality thresholds, and proportional disclosures.",
+        "P4 (50–55w): Conclude that rules must be reinforced by independent mindset, direct audit access, and institutional investor stewardship."
+      ],
+      "dataAnchors": [
+        "Companies Act 2013 Sec 177: mandates Audit Committee oversight and vigil mechanism protecting whistleblowers against victimisation.",
+        "SEBI LODR (2025 updates): material RPT thresholds linked to consolidated turnover (scaled up to Rs 5,000 crore) with Industry Standards Forum proportional disclosure norms.",
+        "SEBI LODR Reg 30: board-meeting outcomes within 30 minutes (3 hours post-market), internal events 12 hours, external events 24 hours.",
+        "SEBI LODR Reg 17: requires at least one woman independent director on boards of top 1,000 listed entities."
+      ],
+      "modelEssay": "India's listed markets combine high growth ambition with concentrated promoter ownership. While promoters provide decisive strategic vision, minority shareholders depend on boards to prevent self-dealing and unexamined risk. Strong corporate governance therefore hinges less on exhaustive checklists than on whether boards exercise genuinely independent, inquisitive judgment.\n\nGovernance lapses rarely stem from an absence of statutes; they arise from structural asymmetry inside boardrooms. Non-executive directors depend on management for timely data, making it difficult to detect complex fund diversion or aggressive revenue recognition until distress surfaces. Value leakage frequently occurs through layered subsidiaries or seemingly unrelated counterparties that benefit insiders indirectly. Where board nomination processes remain socially deferential to controlling shareholders, legitimate dissent gets softened into polite consensus during critical capital-allocation and related-party decisions.\n\nIndia's regulatory framework has tightened key gates in response. Section 177 of the Companies Act empowers audit committees to oversee vigil mechanisms and related-party dealings. Recent SEBI LODR reforms broadened scrutiny of transactions conferring indirect benefits to related parties, aligned materiality thresholds to consolidated turnover, and streamlined proportionate disclosures via Industry Standards Forum norms. Faster event-disclosure timelines under Regulation 30 also narrow information gaps. Yet statutory rules cannot manufacture moral courage when audit committees merely ratify management-prepared memos.\n\nSubstantive accountability requires empowering boards as active fiduciaries. Independent committees need direct access to internal auditors, whistleblower dashboards, and external forensic advisers without executive filtering. Equally vital is active voting by domestic mutual funds and institutional investors. Governance becomes resilient only when independent challenge is rewarded as protection of long-term enterprise value.",
+      "modelWords": 253
+    },
+    {
+      "id": "ENG27-05",
+      "bucket": "Tech & Digital",
+      "title": "AI Fraud, Deepfakes & Financial Cyber-Resilience",
+      "prompt": "Generative AI and deepfakes are reshaping financial fraud even as India scales real-time digital payments. How can financial institutions and regulators build proactive cyber-resilience?",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-01",
+      "paper2Label": "Financial System Architecture & Regulators",
+      "paraSkeleton": [
+        "P1 (45–50w): Contrast India's world-leading digital payment scale with escalating AI-enabled impersonation and social-engineering fraud.",
+        "P2 (75–80w): Quantify the threat vectors—investment scams, deepfake voices/videos, mule accounts—and why static verification fails.",
+        "P3 (75–80w): Evaluate defensive architecture: RBI FREE-AI (Aug 2025), DPDP Rules 2025 breach reporting, two-factor payment norms, and MHA I4C real-time interception.",
+        "P4 (50–55w): Conclude with shared intelligence across banks, telecoms, and regulators, paired with customer friction design and swift redress."
+      ],
+      "dataAnchors": [
+        "MHA/I4C & NCRP data: cybercrime complaints rose from 22.68 lakh (2024) to 28.15 lakh (2025), with reported financial losses around Rs 22,495 crore in 2025.",
+        "Investment and trading scams accounted for roughly 76%–77% of reported cyber-fraud losses in India.",
+        "RBI FREE-AI Committee Report (August 2025): 7 Sutras and 6 pillars guiding responsible, resilient AI adoption in finance.",
+        "RBI digital payment authentication (effective April 1, 2026): requires two distinct factors with at least one dynamic factor; OTP alone insufficient."
+      ],
+      "modelEssay": "India's real-time payments infrastructure has turned mobile banking into a reliable daily public habit. Simultaneously, generative AI has slashed the cost of cloning voices, forging documents, and staging convincing impersonation schemes. Sustaining trust in digital finance now requires shifting decisively from reactive post-loss tracing to proactive cyber-resilience.\n\nThe threat landscape is already acute. Official portal data recorded over 28 lakh cybercrime complaints in 2025, with reported financial losses exceeding Rs 22,000 crore and investment scams driving roughly three-quarters of those losses. Deepfakes erode conventional human verification, allowing fraudsters to masquerade as executives, regulators, or trusted family members. Once funds enter layered mule accounts over instant rails, recovery becomes race-against-the-clock triage. Relying purely on customer vigilance shifts unreasonable responsibility onto ordinary savers facing industrialised deception.\n\nPolicy responses are converging around layered defence. The RBI's FREE-AI report of August 2025 anchors financial AI governance in accountability, safety, and model audits, while stricter authentication norms effective April 2026 mandate dynamic two-factor verification beyond static passwords. Concurrently, the DPDP Rules notified in November 2025 tighten breach reporting and data-fiduciary obligations. Operational agencies like I4C complement regulation through suspect registries, telecom risk indicators, and the 1930 helpline, halting suspicious transfers before money exits the banking network.\n\nResilience cannot stop at individual institutional perimeters. Banks, fintechs, telecom operators, and exchanges must share real-time anomaly signals while embedding calibrated friction, such as cooling-off holds for unusual high-value transfers. Technology that accelerates fraud must be matched by transparent AI governance and rapid redress, ensuring payment convenience never outruns security.",
+      "modelWords": 251
+    },
+    {
+      "id": "ENG27-06",
+      "bucket": "Tech & Digital",
+      "title": "Data Centres, Water Stress & Power Grid Demands",
+      "prompt": "India's rapid expansion of cloud and AI data centres strengthens digital sovereignty but strains power grids and urban water supplies. Discuss how infrastructure policy should manage these trade-offs.",
+      "probabilityTag": "High",
+      "paper2Overlap": "ECO-13",
+      "paper2Label": "Public Finance & Market Failures",
+      "paraSkeleton": [
+        "P1 (45–50w): Highlight India's surge toward 2 GW data-centre capacity for cloud and AI workloads alongside local resource externalities.",
+        "P2 (75–80w): Analyse concentrated grid load and cooling-water demand in hubs like Mumbai, Chennai, Hyderabad, and Noida.",
+        "P3 (75–80w): Discuss mitigation options—CEA load planning, round-the-clock renewables, closed-loop cooling, recycled wastewater, and energy/water efficiency disclosures.",
+        "P4 (50–55w): Conclude that digital growth is durable only when priced and sited with full regard for community power and water security."
+      ],
+      "dataAnchors": [
+        "India operational data-centre capacity approaching 1.8–2 GW, clustered in Mumbai/Navi Mumbai, Chennai, Bengaluru, Noida, and Hyderabad.",
+        "Ministry of Power / CEA projections estimate AI data centres alone could add over 26 GW of additional grid load by 2031–32.",
+        "High-density liquid-cooled and AI clusters raise acute transmission upgrades and municipal water-allocation questions.",
+        "Policy shifts encourage round-the-clock renewable PPAs, treated wastewater reuse, and evaluation of captive nuclear/SMR pathways."
+      ],
+      "modelEssay": "Data centres form the silent industrial backbone of India's digital economy, powering banking rails, sovereign cloud storage, and artificial intelligence. Yet every instant query consumes steady electricity and cooling water. Balancing digital competitiveness with resource security requires confronting physical externalities before rapid urban clustering locks in structural stress.\n\nIndia's operational capacity is approaching two gigawatts, heavily concentrated around Mumbai, Chennai, Bengaluru, Hyderabad, and Noida where fibre connectivity and skilled talent cluster. Central Electricity Authority projections suggest AI workloads alone could add over 26 gigawatts of incremental grid demand by 2031–32. Evaporative cooling systems simultaneously draw large municipal water volumes in regions already facing seasonal scarcity. When commercial power and water tariffs ignore local peak strain, private hyperscale growth imposes hidden fiscal and ecological costs on surrounding households and agriculture.\n\nSmart infrastructure planning can decouple compute growth from resource depletion. Regulators and states should tie land incentives to verifiable Power Usage Effectiveness and Water Usage Effectiveness standards, rewarding closed-loop dry cooling and mandatory use of treated sewage water. On energy supply, long-term round-the-clock renewable power-purchase agreements paired with grid-scale storage can green baseload demand, while exploring small modular reactors offers firm zero-carbon capacity over the medium term. Dispersing edge facilities beyond saturated metros eases local transmission bottlenecks.\n\nDigital sovereignty cannot rest on fragile local utilities. Integrating data-centre siting into national power and water master plans ensures investors receive predictable infrastructure while citizens keep equitable access to essential resources. Transparent disclosure of energy and water footprints turns sustainability from a post-build apology into a core design discipline.",
+      "modelWords": 255
+    },
+    {
+      "id": "ENG27-07",
+      "bucket": "Tech & Digital",
+      "title": "Quick Commerce & Gig Worker Sustainability",
+      "prompt": "Quick commerce has created jobs and urban convenience, yet concerns remain over worker safety, income volatility, and social protection. Examine how India can build a sustainable gig economy.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "MGT-06",
+      "paper2Label": "Morale, Incentives & Job Design",
+      "paraSkeleton": [
+        "P1 (45–50w): Acknowledge quick commerce as a major urban employment engine while posing the sustainability question around dignity and risk transfer.",
+        "P2 (75–80w): Examine algorithmic management pressures—ultra-fast delivery timers, fuel/heat exposure, opaque rating deductions, and income unpredictability.",
+        "P3 (75–80w): Assess India's Code on Social Security (enforced Nov 21, 2025), 1–2% aggregator contribution, e-Shram UAN registration, and PMJAY linkages.",
+        "P4 (50–55w): Conclude with portable benefits, fair incentive design, and worker safety norms so convenience never relies on precarious labour."
+      ],
+      "dataAnchors": [
+        "Code on Social Security, 2020 enforced from November 21, 2025: first nationwide statutory framework defining gig and platform workers.",
+        "Funding model: aggregators required to contribute 1%–2% of annual turnover (capped) toward a dedicated Social Security Fund.",
+        "e-Shram portal provides Universal Account Numbers (UANs) linking registered platform workers to health schemes such as Ayushman Bharat-PMJAY.",
+        "NITI Aayog projections place India's gig workforce on a trajectory toward 23.5 million workers by 2030."
+      ],
+      "modelEssay": "Ten-minute grocery deliveries and app-based mobility have redefined urban convenience across India while absorbing millions of young migrants into flexible livelihoods. Yet speed at the doorstep often masks risk shifted down to individual riders. Building a durable gig economy demands pairing consumer efficiency with basic worker dignity and social protection.\n\nPlatform work offers low entry barriers and schedule autonomy, but algorithmic job design creates hidden strain. Dynamic surge pricing, penalty algorithms, and tight delivery timers encourage speeding through congested traffic and extreme summer heat. Because workers are classified as independent partners, they bear vehicle maintenance, fuel spikes, and accident downtime privately. Over time, falling per-order payouts and opaque account deactivation heighten burnout and churn, converting what could be a stepping-stone livelihood into precarious informal toil.\n\nIndia took a landmark legislative step by bringing the Code on Social Security into force in November 2025. Establishing legal definitions for gig and platform workers, it mandates aggregator contributions of one to two percent of turnover into a dedicated welfare fund covering accident, health, and old-age security. Linking e-Shram Universal Account Numbers with public health schemes such as Ayushman Bharat creates portability across multiple apps. Implementation now hinges on clear eligibility tracking, grievance redress, and timely benefit disbursement rather than fragmented state rules.\n\nRegulation alone cannot substitute for responsible platform design. Eliminating unsafe countdown incentives, disclosing algorithmic pay formulas transparently, and providing shaded rest points during heatwaves protect both workers and road safety. Genuine innovation lowers friction through smarter logistics and dark-store placement, never by pricing convenience below the human cost of delivering it.",
+      "modelWords": 260
+    },
+    {
+      "id": "ENG27-08",
+      "bucket": "Tech & Digital",
+      "title": "DPI 2.0: Turning Digital Payments into Credit Access",
+      "prompt": "Having revolutionised payments through UPI, India now aims to democratise formal credit through digital public infrastructure. Analyse the potential and risks of scaling DPI-led lending.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-12",
+      "paper2Label": "FinTech, UPI, CBDC & Account Aggregator",
+      "paraSkeleton": [
+        "P1 (45–50w): Frame the transition from UPI payment ubiquity (DPI 1.0) to consent-based credit rails (DPI 2.0) targeting India's collateral-constrained MSMEs.",
+        "P2 (75–80w): Explain how Account Aggregators and the Unified Lending Interface enable cash-flow underwriting using GST, banking, and land-record data.",
+        "P3 (75–80w): Identify execution and protection risks—over-indebtedness, algorithmic bias, opaque recovery, and consent fatigue—alongside RBI digital-lending safeguards.",
+        "P4 (50–55w): Conclude that credit expansion must prioritise repayment sustainability, transparent pricing, and human grievance redress over disbursement speed alone."
+      ],
+      "dataAnchors": [
+        "UPI FY 2025–26: over 24,161 crore transactions worth more than Rs 314 lakh crore, establishing India as the global real-time payments leader.",
+        "RBI Unified Lending Interface (ULI): scaled beyond 110 lenders and 130+ standardised data services integrating AA, GST, and land-record rails.",
+        "RBI Digital Lending Directions: direct lender-to-borrower fund flow, mandatory Key Fact Statement (KFS), cooling-off period, and 5% cap on default loss guarantee.",
+        "Account Aggregators operate as RBI-regulated NBFCs that transfer encrypted financial data strictly on consent without storing or selling it."
+      ],
+      "modelEssay": "India's first wave of digital public infrastructure transformed payments, turning real-time transfers into a near-universal utility. Yet millions of small enterprises still rely on expensive informal loans because they lack property collateral. The next frontier, DPI 2.0, seeks to convert verified digital footprints into affordable, formal credit without sacrificing borrower protection.\n\nUPI alone handled over 24,000 crore transactions worth more than Rs 314 lakh crore in FY 2025–26, generating verifiable cash-flow histories. Building on this base, the Account Aggregator network and the RBI's Unified Lending Interface link consent-based banking data, tax filings, and land records through standardised pipes. With over a hundred lenders connected, banks and NBFCs can evaluate micro-entrepreneurs on real cash flows rather than physical assets. Lower origination costs and shorter turnaround times promise to narrow India's persistent MSME credit gap meaningfully.\n\nCredit, however, is fundamentally riskier than payments. Frictionless borrowing can accelerate household over-indebtedness when multiple apps lend to the same cash-flow stream without unified exposure visibility. Automated models trained on narrow histories may exclude rural borrowers or price risk opaquely, while consent fatigue undermines genuine user choice under the DPDP framework. RBI safeguards requiring direct bank-to-borrower disbursal, clear Key Fact Statements, cooling-off periods, and capped default-loss guarantees remain indispensable to prevent predatory lending cycles.\n\nDPI 2.0 will succeed only if regulators measure inclusion by sustainable repayment and enterprise growth, not disbursement volume. Integrating interoperable credit-bureau reporting, vernacular disclosures, and swift ombudsman redress ensures digital rails empower borrowers rather than trap them. Trust earned in instant payments must now be safeguarded in responsible credit.",
+      "modelWords": 257
+    },
+    {
+      "id": "ENG27-09",
+      "bucket": "Org & Workplace",
+      "title": "AI Copilots vs Human Judgment in Regulated Organizations",
+      "prompt": "Artificial intelligence copilots are increasingly used in regulatory compliance, underwriting, and audits. Where should regulated organisations draw the line between automation and human accountability?",
+      "probabilityTag": "High",
+      "paper2Overlap": "MGT-12",
+      "paper2Label": "Org Structure, Culture & Change Mgmt",
+      "paraSkeleton": [
+        "P1 (45–50w): Frame AI copilots as productivity multipliers in compliance-heavy institutions while stating accountability cannot be outsourced to software.",
+        "P2 (75–80w): Examine strengths (pattern spotting, triage, draft synthesis) versus failure modes (hallucinations, opaque drift, automation bias).",
+        "P3 (75–80w): Apply RBI FREE-AI governance principles and organisational change controls: human-in-the-loop sign-off, model inventories, and skills redesign.",
+        "P4 (50–55w): Conclude that durable adoption pairs machine speed with trained professional skepticism and clear board-level ownership."
+      ],
+      "dataAnchors": [
+        "RBI FREE-AI Report (August 2025): highlights 'Understandable by Design', 'Accountability', and 'People First' among 7 foundational Sutras.",
+        "Key FREE-AI governance measures: AI model inventories, board-approved AI policies, risk-based audits, and third-party vendor oversight.",
+        "SEBI regulatory ecosystem emphasises principal-entity accountability for automated outputs affecting market integrity or client advice.",
+        "Emerging compliance risk: automation bias and skill erosion among junior staff over-relying on AI-generated summaries."
+      ],
+      "modelEssay": "Regulated institutions such as banks, insurers, and capital-market intermediaries manage immense volumes of rules, disclosures, and transaction logs. Generative AI copilots promise faster drafting, sharper anomaly triage, and lower operational overhead. Yet in high-trust sectors where errors harm savers and systemic stability, automation can assist judgment but never replace accountable decision-makers.\n\nAI excels at scanning vast regulatory corpora, flagging inconsistent filings, and accelerating routine compliance research. However, probabilistic systems remain vulnerable to plausible-sounding hallucinations, unrepresentative training data, and silent drift when market regimes shift suddenly. Equally subtle is automation bias: overwhelmed officers gradually rubber-stamp machine outputs without verifying underlying evidence. If junior analysts outsource foundational reading to copilots, organisations also risk hollowing out the professional intuition required to challenge flawed recommendations during future market crises.\n\nDrawing a disciplined boundary requires treating AI deployment as organisational change management, not merely software procurement. The RBI's FREE-AI framework underscores accountability, explainability, and keeping people first through board-approved policies, model inventories, and independent audits. Practically, institutions should tier workflows by consequence: low-risk summarisation may run with spot checks, whereas credit denials, suspicious-transaction rulings, and enforcement notices demand documented human-in-the-loop review, contestability, and clear override authority. Training staff to interrogate outputs becomes as vital as deploying models.\n\nUltimately, law and public trust attach responsibility to boards and officers, never algorithms. Regulated organisations gain lasting advantage when AI clears routine clerical clutter so skilled professionals spend more time weighing context, ethics, and grey-area risk. Speed creates operational efficiency, but accountable human judgment alone preserves enduring institutional legitimacy.",
+      "modelWords": 251
+    },
+    {
+      "id": "ENG27-10",
+      "bucket": "Org & Workplace",
+      "title": "Hybrid Work Culture, Productivity & Institutional Trust",
+      "prompt": "As organisations debate strict return-to-office mandates versus flexible models, what determines whether hybrid work strengthens or weakens productivity and institutional trust?",
+      "probabilityTag": "Watchlist",
+      "paper2Overlap": "MGT-10",
+      "paper2Label": "Communication Process & Networks",
+      "paraSkeleton": [
+        "P1 (45–50w): Move beyond binary office-versus-home debates to argue that institutional design and trust determine hybrid work success.",
+        "P2 (75–80w): Contrast gains (focus, commute savings, broader talent pools) with frictions (lost informal mentoring, proximity bias, fragmented grapevine communication).",
+        "P3 (75–80w): Explain management shifts needed—outcome-based appraisal, deliberate in-person collaboration days, and equitable communication norms.",
+        "P4 (50–55w): Conclude that presence should serve purpose, reinforcing culture and fairness without reviving unproductive presenteeism."
+      ],
+      "dataAnchors": [
+        "India IT/BFSI hybrid workplace debate (2025–26): sharp divergence between strict 3-to-5-day return-to-office mandates and flexible hub models.",
+        "Management theory link: formal downward/horizontal channels weaken without informal mentoring and all-channel communication norms.",
+        "Proximity bias risk: remote employees face lower informal visibility during appraisal and promotion decisions unless outputs are standardised.",
+        "Tier-2/Tier-3 talent and women workforce participation gain measurable retention benefits under structured flexibility."
+      ],
+      "modelEssay": "The post-pandemic workplace debate has hardened into two slogans: mandate full office presence or embrace unrestricted remote freedom. Both extremes misdiagnose the real organisational challenge. Whether hybrid work strengthens productivity and trust depends far less on badge swipes than on how clearly managers design communication, fairness, and accountability.\n\nWell-structured flexibility delivers real gains. Eliminating exhausting urban commutes restores focus for analytical work while expanding hiring access to women professionals and talent in smaller cities. Yet poorly managed hybrid models erode institutional fabric. Informal mentoring fades when junior staff rarely observe experienced colleagues solving live problems. Fragmented digital channels also distort information flow, leaving remote employees outside spontaneous decisions and exposed to proximity bias during appraisals. When visibility substitutes for results, trust frays on both sides.\n\nEffective organisations therefore anchor hybrid policies in purpose rather than uniformity. Deep individual execution thrives on uninterrupted flexibility, while onboarding, complex brainstorming, and cross-team alignment merit deliberate, scheduled office days. Communication networks must shift toward written documentation so decisions stay transparent to everyone regardless of location. Equally essential is outcome-based evaluation: managers need training to track deliverable quality and team reliability rather than hours spent online or seated at desks, countering silent surveillance fatigue and cynical compliance.\n\nInstitutional trust grows when workplace policies align with actual operational needs instead of nostalgia or distrust. Organisations that pair structured in-person apprenticeship with equitable flexibility retain scarce skills and build resilient cultures. The future office works best as a hub for collaboration and belonging, not an attendance checkpoint.",
+      "modelWords": 250
+    },
+    {
+      "id": "ENG27-11",
+      "bucket": "Org & Workplace",
+      "title": "Workplace Burnout, Attrition & Employee Well-Being",
+      "prompt": "High workplace burnout coexists with growing demands for extreme work hours in India's competitive sectors. Evaluate the economic and organisational costs of neglecting employee well-being.",
+      "probabilityTag": "High",
+      "paper2Overlap": "MGT-09",
+      "paper2Label": "HRD Concept, Goals & TV Rao Framework",
+      "paraSkeleton": [
+        "P1 (45–50w): Highlight the tension between extreme work-hour rhetoric and chronic fatigue across India's knowledge sectors, framing well-being as economic strategy.",
+        "P2 (75–80w): Cite burnout and productivity-loss evidence—presenteeism, mental-health costs, early-career anxiety, and specialised talent attrition.",
+        "P3 (75–80w): Distinguish superficial wellness perks from structural HRD interventions: workload design, middle-manager empathy, psychological safety, and boundary norms.",
+        "P4 (50–55w): Conclude that sustainable national competitiveness rests on high-productivity work systems rather than exhausted endurance."
+      ],
+      "dataAnchors": [
+        "Deloitte India estimates poor workplace mental health costs Indian employers roughly $14 billion annually via absenteeism, presenteeism, and turnover.",
+        "Multi-sector surveys (2025–26): moderate-to-severe burnout reported highest in IT/Tech (61%–68%) and BFSI (~54%).",
+        "India corporate attrition normalised near 16%–17.6%, though specialised AI/tech talent churn remains elevated at 18%–25%.",
+        "Employee Assistance Program (EAP) utilisation historically stays under 5%, exposing a persistent stigma and psychological-safety gap."
+      ],
+      "modelEssay": "Public debates glorifying seventy-hour workweeks reflect genuine ambition to accelerate India's economic rise. Yet conflating endurance with output ignores how cognitive fatigue degrades judgment, creativity, and ethics. Treating employee well-being as a soft perk rather than a core productivity driver carries mounting organisational and macroeconomic costs.\n\nEmpirical trends reveal deep strain beneath headline growth. Surveys across India's corporate workforce place moderate-to-severe burnout above sixty percent in technology roles and over fifty percent in banking and financial services. Deloitte India estimates poor workplace mental health drains roughly $14 billion annually from Indian employers through absenteeism, turnover, and silent presenteeism, where exhausted employees remain physically logged in without delivering quality work. Though overall corporate attrition has moderated near seventeen percent, high-performer exits in specialised domains continue eroding institutional memory.\n\nAddressing burnout requires shifting from symbolic wellness apps to structural human resource development. Many firms offer counselling helplines whose usage stays below five percent because employees fear stigma or stalled promotions. Sustainable remedies demand redesigning unrealistic deadlines, enforcing meeting-free focus blocks, and holding middle managers accountable for humane workload distribution. Psychological safety allows staff to flag overload before errors occur, while clear rest norms protect recovery in always-on global delivery cycles. Under Herzberg's framework, fair working conditions prevent dissatisfaction so intrinsic motivation can flourish.\n\nA young economy aiming for global leadership cannot exhaust its sharpest human capital for short-term quarters. Higher output per hour flows from focused systems, continuous upskilling, and healthy, motivated teams. Organisations that measure sustainable human capacity alongside quarterly revenue protect both employee dignity and enduring competitive strength.",
+      "modelWords": 258
+    },
+    {
+      "id": "ENG27-12",
+      "bucket": "Org & Workplace",
+      "title": "Ethical Leadership & Speak-Up Culture in Institutions",
+      "prompt": "Technical compliance alone cannot prevent institutional misconduct. Discuss the role of ethical leadership and a robust speak-up culture in safeguarding trust in public and financial institutions.",
+      "probabilityTag": "High",
+      "paper2Overlap": "MGT-14",
+      "paper2Label": "Corporate Governance & Business Ethics",
+      "paraSkeleton": [
+        "P1 (45–50w): Argue that formal rules set the floor of behaviour, while ethical leadership and psychological safety determine institutional integrity.",
+        "P2 (75–80w): Explain why employees stay silent—retaliation fears, flawed incentive targets, deference to hierarchy, and normalisation of small shortcuts.",
+        "P3 (75–80w): Detail practical mechanisms: tone at the top, balanced KPIs, confidential vigil channels, Audit Committee review, and non-retaliation enforcement.",
+        "P4 (50–55w): Conclude that institutions earn public legitimacy when raising uncomfortable truths is treated as loyalty rather than disloyalty."
+      ],
+      "dataAnchors": [
+        "Companies Act 2013 Sec 177(9): statutory vigil mechanism safeguarding directors and employees from victimisation when reporting genuine concerns.",
+        "SEBI LODR framework: Audit Committee oversight of whistleblower dashboards, tracking complaints opened, investigated, and escalated quarterly.",
+        "SCORES 2.0 & regulatory escalation pathways serve as external safety valves when internal institutional redress stalls.",
+        "Organisational ethics link: aggressive sales/growth KPIs without conduct weightings frequently drive mis-selling and compliance blind spots."
+      ],
+      "modelEssay": "No statute book can anticipate every ethical grey area inside modern financial and public institutions. Formal policies define minimum legality, but daily conduct reflects what leaders visibly reward, overlook, or punish. Preserving institutional trust therefore depends equally on ethical leadership and an internal culture where employees feel safe speaking up.\n\nInstitutional failures rarely erupt overnight; they incubate in silence. When aggressive growth or disbursement targets overshadow compliance, junior staff quickly recognise which shortcuts attract praise and which doubts slow promotions. Hierarchical deference and fear of subtle retaliation deter timely escalation, even when early red flags like mis-selling or irregular overrides are widely known internally. Once silence becomes rational self-protection, oversight bodies learn of misconduct only after public harm has hardened into reputational crisis.\n\nBuilding a genuine speak-up culture requires aligning words, structures, and incentives. Statutory vigil mechanisms under Section 177 of the Companies Act and quarterly audit-committee reviews establish formal channels, yet procedures succeed only when reporters trust confidentiality and visible follow-through. Independent third-party intake lines, strict anti-retaliation enforcement, and periodic anonymised disclosures of substantiated actions reassure staff that ethics applies to senior performers too. Equally decisive is balancing performance appraisals so risk control and fair customer treatment carry real compensation weight.\n\nUltimately, leaders shape ethics most powerfully in routine trade-offs rather than annual values statements. Thanking a dissenter who pauses a flawed transaction signals institutional maturity more clearly than any poster. When surfacing uncomfortable truth is rewarded as stewardship, integrity becomes a resilient collective habit rather than a solitary burden.",
+      "modelWords": 251
+    },
+    {
+      "id": "ENG27-13",
+      "bucket": "Socio-Eco & Infra",
+      "title": "Global Trade Tariffs & Resilient Supply Chains",
+      "prompt": "Rising tariff uncertainty and geopolitical fragmentation are reshaping global commerce. How should India strengthen supply-chain resilience without sliding into inefficient protectionism?",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "ECO-14",
+      "paper2Label": "FX Reserves & International Institutions (WTO)",
+      "paraSkeleton": [
+        "P1 (45–50w): Frame global tariff volatility and weakening multilateral dispute settlement as defining tests for India's export and manufacturing strategy.",
+        "P2 (75–80w): Analyse opportunities (China+1 diversification) alongside vulnerabilities (input import dependence, tariff shocks, subsidy scrutiny).",
+        "P3 (75–80w): Outline India's balanced toolkit: calibrated PLI deepening, bilateral trade agreements (e.g., Dec 2026 India-US interim deal), logistics cuts, and market diversification.",
+        "P4 (50–55w): Conclude that true resilience comes from competitive domestic depth and open multi-market partnerships, not defensive tariff walls."
+      ],
+      "dataAnchors": [
+        "Global trade shifts (2025–26): heightened US Section 301/reciprocal tariff pressures amid weakened WTO Appellate Body dispute resolution.",
+        "India-US Interim Bilateral Trade Agreement (announced Dec 15, 2026): baseline 17% tariff structure with sectoral exemptions while safeguarding sensitive agriculture.",
+        "Production-Linked Incentive (PLI) schemes targeting electronics, pharmaceuticals, specialty steel, and clean-tech components.",
+        "Strategic risk: deep reliance on intermediate imports means high domestic input tariffs erode finished-goods export competitiveness."
+      ],
+      "modelEssay": "For three decades, global trade prioritised minimum cost over geographic risk. Rising tariff friction, geopolitical rivalries, and gridlock inside multilateral dispute forums have inverted that calculus toward supply-chain security. For India, the strategic task is converting diversification tailwinds into durable manufacturing competitiveness without retreating into costly protectionism.\n\nVolatility cuts both ways. As multinational firms reduce over-dependence on single manufacturing hubs, India gains a historic opening in electronics, pharmaceuticals, and engineering goods. Yet domestic assembly still relies heavily on imported components, machinery, and critical minerals. Sudden reciprocal tariff threats expose concentrated export destinations, while blunt domestic import duties raise input prices for Indian exporters and weaken integration into global value chains. Defensive walls protect legacy inefficiency more reliably than they build world-class scale.\n\nA pragmatic resilience strategy rests on three pillars. First, bilateral and regional trade agreements secure predictable market access while shielding sensitive livelihoods, exemplified by India's December 2026 interim trade understanding with the United States. Second, industrial incentives such as Production-Linked Incentive schemes should pivot from mere assembly toward deeper component ecosystems, research, and quality standards capable of meeting international scrutiny. Third, diversifying export partners across Europe, Asia, and the Global South softens any single-country shock while lowering port, customs, and logistics friction at home.\n\nResilience cannot mean autarky for an economy aspiring to rapid industrial employment. India strengthens its hand most effectively when competitive infrastructure, skilled labour, and predictable trade rules make domestic production attractive on merit. Strategic openness anchored in diversified inputs and markets offers stronger protection than defensive tariffs ever can.",
+      "modelWords": 255
+    },
+    {
+      "id": "ENG27-14",
+      "bucket": "Socio-Eco & Infra",
+      "title": "Domestic Capital Surge, Retail SIPs & HNI Wealth Boom",
+      "prompt": "Steady retail SIP inflows and growing high-net-worth wealth have buffered Indian equities against foreign outflows. Discuss the macroeconomic benefits and emerging regulatory risks of financialising household savings.",
+      "probabilityTag": "Very High",
+      "paper2Overlap": "FIN-10",
+      "paper2Label": "Mutual Funds, ETFs, REITs & AIFs",
+      "paraSkeleton": [
+        "P1 (45–50w): Frame the structural migration of Indian household savings from gold and deposits into mutual funds, SIPs, and managed wealth vehicles.",
+        "P2 (75–80w): Detail macro benefits—reduced foreign-flow volatility, patient long-term equity capital, and deeper capital formation for Indian firms.",
+        "P3 (75–80w): Assess emerging risks—valuation exuberance in small/mid-caps, liquidity mismatches, complex AIF/PMS mis-selling, and untested downturn behaviour.",
+        "P4 (50–55w): Conclude with stress testing, clear product suitability, and calm investor expectation-setting to preserve long-term trust."
+      ],
+      "dataAnchors": [
+        "AMFI trend (2025–26): mutual fund AUM scaled past Rs 65.7 lakh crore (Mar 2025) toward Rs 80+ lakh crore; monthly SIP inflows rose from ~Rs 26,000 crore toward Rs 31,000+ crore.",
+        "Industry folios expanded rapidly across flexi-cap, mid-cap, small-cap, and hybrid funds alongside rising HNI demand for PMS and AIFs.",
+        "DII and retail flows repeatedly offset episodes of foreign portfolio investor (FPI) selling, dampening index drawdowns.",
+        "SEBI regulatory focus: liquidity stress-testing for mid/small-cap funds, transparent riskometers, and governance clarity across AIF categories."
+      ],
+      "modelEssay": "A quiet transformation is reshaping India's financial architecture. Household savings historically parked in physical gold and bank deposits are steadily flowing into equities through mutual funds, systematic investment plans, and wealth platforms serving emerging affluent families. This domestic capital surge cushions external shocks, though rapid financialisation also demands vigilant stewardship.\n\nThe macroeconomic dividend is substantial and increasingly structural. Mutual fund assets expanded beyond Rs 65 lakh crore in early 2025 and moved higher through 2026, anchored by monthly SIP inflows crossing Rs 31,000 crore. Predictable domestic institutional buying repeatedly steadied Indian equity markets during bouts of foreign portfolio outflows, moderating currency pressure and sharp valuation swings. Crucially, deeper pools of patient rupee capital lower financing hurdles for primary equity offerings, infrastructure trusts, and growing domestic enterprises.\n\nStill, capital abundance breeds unfamiliar risks. Steady inflows concentrated in narrow mid-cap and small-cap segments can stretch valuations beyond earnings fundamentals, creating severe liquidity mismatches if sentiment reverses abruptly. Among high-net-worth investors, surging appetite for private credit, alternative investment funds, and complex structured products intensifies valuation-opacity and mis-selling risks. Moreover, millions of newer participants have experienced largely buoyant markets; whether disciplined SIP habits endure through a prolonged downturn remains insufficiently tested across cycles.\n\nSustaining this virtuous shift requires guarding product integrity before stress arrives. Regular liquidity stress tests, transparent expense and riskometer disclosures, and strict suitability standards across wealth advisers prevent return-chasing from undermining trust. When households understand that equity wealth rewards patience rather than guaranteed linearity, domestic capital becomes a permanent stabilising anchor for India's growth.",
+      "modelWords": 253
+    },
+    {
+      "id": "ENG27-15",
+      "bucket": "Socio-Eco & Infra",
+      "title": "Financial Inclusion 2.0: Beyond Bank Accounts to Resilience",
+      "prompt": "India has made historic strides in expanding bank-account ownership. Why must financial inclusion now move beyond access toward usage, insurance protection, and household resilience?",
+      "probabilityTag": "High",
+      "paper2Overlap": "FIN-13",
+      "paper2Label": "Financial Inclusion, PSL & Literacy",
+      "paraSkeleton": [
+        "P1 (45–50w): Credit India's historic access victory while asserting that empty accounts do not equal financial security; define Inclusion 2.0.",
+        "P2 (75–80w): Use RBI FI-Index trajectory (67.0 in Mar 2025) to show shifting emphasis from Access (35%) to Usage (45%) and Quality (20%).",
+        "P3 (75–80w): Examine persistent gaps—dormancy, micro-insurance/pension coverage, rural credit costs, digital fraud vulnerability, and gender disparities.",
+        "P4 (50–55w): Conclude that true inclusion delivers shock absorption through affordable protection, trustworthy literacy, and resilient last-mile delivery."
+      ],
+      "dataAnchors": [
+        "RBI Financial Inclusion Index (FI-Index): rose to 67.0 in March 2025 from 64.2 in March 2024; weights Access (35%), Usage (45%), Quality (20%).",
+        "Micro-insurance and pension architecture: PMJJBY (Rs 436/yr life cover), PMSBY (Rs 20/yr accident cover), and Atal Pension Yojana (Rs 1,000–5,000/month post-60).",
+        "RBI Priority Sector Lending (2025 Directions): 40% ANBC target for commercial banks (agriculture 18%, micro enterprises 7.5%, weaker sections 12%); SFBs revised to 60%.",
+        "Microfinance safeguard: collateral-free loans capped by household repayment obligations within 50% of income."
+      ],
+      "modelEssay": "Over the past decade, India expanded basic banking access at historic speed through Jan Dhan accounts, Aadhaar identity, and mobile payments. Yet account ownership is only the doorway, not the destination. Financial Inclusion 2.0 must measure whether households can absorb health, climate, and income shocks without falling back into debt.\n\nThe RBI's Financial Inclusion Index reflects this maturing agenda. Reaching 67.0 in March 2025, the index assigns greater weight to Usage at 45 percent and Quality at 20 percent than to Access at 35 percent. Recent gains increasingly stem from active digital transactions and credit reach rather than new account openings alone. Instruments such as Priority Sector Lending, SHG linkages, and low-cost schemes including PMJJBY, PMSBY, and Atal Pension Yojana provide crucial building blocks for mass savings and protection.\n\nEven so, resilience gaps persist across rural and informal households. Dormant or single-use subsidy accounts, thin insurance claim awareness, and uneven pension adoption leave families exposed to single medical emergencies. Meanwhile, over-borrowing in pockets of microfinance and rising digital payment scams threaten fragile trust among first-time users. Expanding inclusion solely through quantitative targets risks encouraging mis-selling or pushing credit ahead of genuine repayment capacity, savings buffers, and household financial literacy.\n\nNext-generation inclusion demands outcomes centered on household well-being. Simplified vernacular insurance claims, automated micro-savings nudges, strengthened local banking correspondents, and consumer-centric digital literacy turn passive accounts into genuine safety nets. True financial inclusion succeeds only when ordinary citizens move from surviving monthly cash crunches to planning securely for shocks and old age.",
+      "modelWords": 251
+    },
+    {
+      "id": "ENG27-16",
+      "bucket": "Socio-Eco & Infra",
+      "title": "Multimodal Logistics, Urban Mobility & Green Infrastructure",
+      "prompt": "High-capacity logistics and low-carbon urban mobility are central to India's manufacturing and livability goals. Assess the progress of multimodal reforms and the challenges ahead.",
+      "probabilityTag": "Watchlist",
+      "paper2Overlap": "FIN-15",
+      "paper2Label": "Union Budget & Fiscal Indicators",
+      "paraSkeleton": [
+        "P1 (45–50w): Connect logistics efficiency and clean urban transit directly to manufacturing competitiveness, fiscal discipline, and livable cities.",
+        "P2 (75–80w): Highlight structural progress—PM GatiShakti GIS coordination, Dedicated Freight Corridors, ULIP digitisation, and DPIIT-NCAER 7.97% GDP logistics baseline.",
+        "P3 (75–80w): Identify remaining bottlenecks—road-heavy freight mix (>60%), MSME last-mile costs, land acquisition delays, and metro-bus feeder gaps.",
+        "P4 (50–55w): Conclude that financing green, multimodal assets needs coordinated state capacity, freight modal shifts, and outcome-driven public capex."
+      ],
+      "dataAnchors": [
+        "DPIIT-NCAER benchmark study: scientifically estimates India's logistics cost at 7.97% of GDP (9.09% of non-services output), replacing older 13%–14% informal estimates.",
+        "PM GatiShakti National Master Plan & ULIP: GIS-led inter-ministerial coordination and unified digital logistics documentation across modes.",
+        "Dedicated Freight Corridors (DFCs): boost average freight-train speeds from ~25 km/h on mixed tracks toward ~60 km/h on exclusive corridors.",
+        "Structural modal imbalance: road still carries over 60% of freight versus ~27%–28% by rail and a small share on coastal/inland waterways."
+      ],
+      "modelEssay": "Efficient physical networks underpin both industrial competitiveness and daily urban quality of life. Delayed freight inflates manufacturing inventories, while congested cities drain worker productivity and air quality. Sustained public capital expenditure on multimodal logistics and green mobility therefore represents an investment in long-run growth capacity rather than routine infrastructure spending.\n\nIndia has materially upgraded both planning hardware and digital coordination. PM GatiShakti overlays ministry data on unified geospatial maps to prevent siloed clearances, while the National Logistics Policy's Unified Logistics Interface Platform digitises fragmented transit paperwork. Dedicated Freight Corridors have sharply raised average freight speeds relative to mixed passenger tracks. Notably, the DPIIT-NCAER benchmark study pegged India's logistics cost at 7.97 percent of GDP, replacing older informal estimates of 13 to 14 percent and confirming tangible structural gains.\n\nSignificant asymmetries remain, however. Over sixty percent of Indian freight still travels by road, which carries higher emissions and per-tonne-kilometre costs than rail or coastal shipping. Smaller enterprises and agricultural producers disproportionately suffer from fragmented warehousing, empty return hauls, and weak last-mile cold chains. Inside rapidly expanding cities, gleaming metro corridors often underperform their potential because walkable footpaths, electric feeder buses, and integrated ticketing lag behind. Fiscal sustainability also requires crowding in private and green-bond capital rather than exhausting sovereign balance sheets.\n\nThe next phase must prioritise modal shift and seamless integration over isolated mega-projects. Incentivising rail-water freight hubs, modernising municipal transport authorities, and pairing land-value capture with green financing will amplify every rupee of public capex. Infrastructure delivers lasting prosperity only when goods and citizens move faster with a smaller carbon footprint.",
+      "modelWords": 261
+    }
+  ],
+  "fullMocks": [
+    {
+      "id": "ENGM1",
+      "title": "Full Mock 1",
+      "theme": "Capital Markets & Digital Integrity",
+      "minutes": 60,
+      "marksTotal": 100,
+      "rc": {
+        "title": "Retail Options Participation, Gamification & Behavioral Safeguards",
+        "sourceWords": 459,
+        "passage": "India's equity derivatives boom has reshaped household market participation, drawing millions of first-time retail accounts into short-dated options contracts. According to a comprehensive regulatory study released in September 2024 covering FY22 to FY24, more than 1.13 crore unique individual traders entered the futures and options segment at least once. Over those three years, 93 percent of individual traders incurred net losses, aggregating Rs 1,81,383 crore inclusive of transaction charges. The average net loss stood near Rs 2 lakh per trader, while the worst-affected 3.5 percent, roughly 4 lakh individuals, lost an average of Rs 28 lakh each. Only around 7 percent managed positive net outcomes across the full window, and even fewer earned returns surpassing passive index benchmarks. Such dispersion indicates that leveraged options trading transfers wealth steadily from small, unhedged participants toward sophisticated institutional and proprietary desks operating with faster execution and disciplined hedging.\n\nThe rapid inflow cannot be explained solely by macroeconomic optimism or rising disposable incomes; platform architecture plays a decisive causal role. Smartphone brokerages routinely embed behavioural design cues borrowed from gaming applications, including one-tap order execution, instant profit-and-loss tickers, streak notifications, celebratory animations on winning trades, and zero-commission marketing banners. These features compress reflection time and amplify dopamine-driven feedback loops, encouraging overtrading even when cumulative returns deteriorate. Because option buyers face asymmetric downside capped at the premium paid per ticket, many newcomers misinterpret low upfront outlay as low overall risk, overlooking rapid time decay, implied volatility crush, and recurring statutory charges that silently erode trading capital.\n\nStructural incentives reinforce this behavioural trap. Transaction taxes, brokerage levies, exchange turnover fees, and goods and services tax turn a zero-sum contest between buyers and sellers into a decisively negative-sum arena for high-turnover individuals. When trading apps display gross intraday gains more prominently than net post-cost equity curves, retail users underestimate cumulative drag. Social media commentary showcasing selective windfalls further skews probability judgments, anchoring expectations around rare outlier jackpots rather than median outcomes observed across millions of accounts. Peer groups and unverified tips frequently substitute for disciplined risk budgeting, reinforcing herd positioning near expiry sessions when intraday swings peak.\n\nYet heavy-handed bans risk driving speculative demand into unregulated offshore venues or informal betting channels. A balanced supervisory response combines friction by design with transparent disclosure. Practical safeguards include cooling-off prompts before high-frequency re-entries, mandatory display of realised net losses net of all charges on login screens, higher minimum contract sizes, elimination of gamified rewards, and suitability checks tied to declared income and derivatives literacy. Ultimately, market integrity depends on preserving informed risk-taking without monetising cognitive vulnerabilities. When digital interfaces reward prudence and clarity rather than speed and spectacle, retail capital is more likely to compound steadily within diversified long-term investment instruments that strengthen household wealth and capital formation.",
+        "questions": [
+          {
+            "id": "ENGM1-RC-1",
+            "archetype": "Main Idea",
+            "marks": 8,
+            "q": "What is the central argument of the passage regarding retail participation in India's equity derivatives segment?",
+            "modelAnswer": "The author argues that widespread retail losses in short-dated derivatives stem not only from market volatility but also from gamified mobile interfaces and negative-sum transaction costs. Rather than imposing outright prohibitions that push speculation offshore, regulators should introduce interface frictions, clear post-cost loss disclosures, and suitability filters so retail participation shifts toward informed, diversified long-term investing.",
+            "modelWords": 56
+          },
+          {
+            "id": "ENGM1-RC-2",
+            "archetype": "Factual Data",
+            "marks": 8,
+            "q": "Summarise the key quantitative findings cited from the September 2024 regulatory study covering FY22 to FY24.",
+            "modelAnswer": "The three-year assessment tracked above 1.13 crore unique retail traders entering equity derivatives. About 93 percent finished with net deficits, collectively amounting to INR 1,81,383 crore after factoring in transaction charges, while barely 7 percent stayed profitable. On average, losing participants forfeited roughly INR 2 lakh apiece, whereas the hardest-hit 3.5 percent, numbering approximately 4 lakh individuals, endured average shortfalls reaching INR 28 lakh each.",
+            "modelWords": 65
+          },
+          {
+            "id": "ENGM1-RC-3",
+            "archetype": "Cause-Effect Mechanism",
+            "marks": 8,
+            "q": "Explain how digital platform design and cost structures interact to worsen outcomes for individual options traders.",
+            "modelAnswer": "App-based features such as rapid one-tap execution, streak prompts, animated celebrations, and zero-commission promotions shorten deliberation and stimulate habitual overtrading. Simultaneously, newcomers equate small upfront premiums with modest risk, ignoring option time decay. Recurring statutory levies, brokerage, and turnover fees erode capital continuously, making high-turnover participation strongly negative-sum, especially when screens highlight gross intraday gains over net equity curves.",
+            "modelWords": 59
+          },
+          {
+            "id": "ENGM1-RC-4",
+            "archetype": "Inference",
+            "marks": 8,
+            "q": "What can be inferred from the passage about why outright bans on retail derivatives trading may backfire?",
+            "modelAnswer": "It can be inferred that retail speculative appetite is persistent and cannot be extinguished simply by domestic prohibition. Eliminating regulated access entirely would likely redirect impatient traders toward unmonitored foreign platforms, removing local oversight, investor-protection disclosures, and fair-conduct safeguards. Consequently, supervisory policy achieves stronger protection by moderating excess within transparent, regulated domestic exchanges instead of driving activity underground.",
+            "modelWords": 58
+          },
+          {
+            "id": "ENGM1-RC-5",
+            "archetype": "Recommendation / Tone",
+            "marks": 8,
+            "q": "Describe the author's tone and identify the specific supervisory measures proposed to protect retail investors.",
+            "modelAnswer": "The author maintains a measured, analytical, and reform-oriented tone, advocating calibrated intervention rather than moralising prohibition. Recommended safeguards include mandatory cooling-off pauses prior to repeated entries, prominent login displays of cumulative post-charge losses, larger minimum contract thresholds, removal of gamified incentives, and income-linked suitability assessments. Together, these measures aim to align interface incentives with prudence while preserving legitimate risk-taking.",
+            "modelWords": 59
+          }
+        ]
+      },
+      "precis": {
+        "title": "Sovereign Green Finance & Transition Credibility in Emerging Economies",
+        "sourceWords": 449,
+        "passage": "Mobilising private and public capital for decarbonisation has become a defining macroeconomic challenge for emerging economies seeking to balance rapid industrialisation with climate commitments. Global issuance of labeled sustainable debt, encompassing green, social, sustainability, and sustainability-linked bonds, recently surpassed the $1 trillion milestone despite tight monetary conditions. Within this expanding market, emerging economies account for roughly 14 percent of cumulative global labeled volume, with green bonds representing approximately 65 to 68 percent of total sustainable issuance. Public-sector borrowers play a notably smaller role in developing nations, contributing about 26 percent of labeled issuance compared with roughly 42 percent in advanced economies. Excluding China, emerging markets have nonetheless raised labeled debt to record shares exceeding 5 percent of their conventional bond offerings, underscoring rising institutional demand for climate-aligned instruments even amid higher global benchmark yields and currency volatility.\n\nHistorically, issuers entered the green bond market expecting a measurable pricing advantage known as the greenium, meaning slightly lower yields relative to comparable conventional securities. That expectation has largely evaporated. Global pricing spreads between green and vanilla bonds have compressed below 1 basis point, down from earlier averages of 2 to 4 basis points. Within emerging markets, empirical tracking indicates that the greenium can no longer be statistically distinguished from zero. Elevated verification, reporting, and assurance expenses can sometimes offset any marginal spread benefit altogether. Consequently, sovereign finance ministries cannot rely on labeled issuance as an automatic shortcut to cheaper funding.\n\nThe strategic rationale for sovereign green bonds has therefore shifted from immediate cost reduction toward structural credibility. By publishing verifiable use-of-proceeds frameworks, establishing national green taxonomies, and commissioning independent post-issuance audits, emerging governments anchor domestic yield curves for climate finance and lower informational barriers for private corporates. Even where global premiums disappear, dedicated domestic institutional appetite backed by clear regulatory oversight can occasionally generate modest local pricing advantages. Labeled issuance also broadens the investor base by attracting long-horizon environmental mandates and lowers refinancing friction as early-generation sustainable bonds approach maturity walls, sustaining continuous market depth across credit cycles.\n\nNevertheless, labeling alone cannot guarantee climate impact or insulate sovereigns from transition risks. Weak project selection, delayed impact reporting, and inconsistent taxonomies expose borrowers to greenwashing accusations, reversing reputational gains and raising future risk premiums. Global investors also demand interoperable definitions so capital flows are not fragmented across incompatible national standards. Emerging economies must integrate sovereign green frameworks into coherent fiscal and energy-transition strategies, aligning debt proceeds with grid modernisation, renewable integration, storage deployment, and measurable emissions reductions, supported by transparent annual parliamentary reporting. Where institutional transparency matches macroeconomic discipline, sovereign green finance evolves from a branding exercise into a durable instrument for attracting resilient long-term development capital across volatile global funding cycles.",
+        "modelTitle": "Emerging Sovereign Green Finance Credibility",
+        "modelPrecis": "Labeled sustainable debt now exceeds $1 trillion globally, with emerging markets supplying nearly 14 percent of cumulative volume, led predominantly by green bonds despite smaller public-sector participation than advanced peers. Outside China, sustainable offerings have achieved record shares relative to developing-nation conventional issuance amid tighter global conditions. However, the expected pricing discount, or greenium, has virtually disappeared worldwide and lacks statistical significance in emerging economies, alongside notable assurance costs that erode any automatic borrowing savings. Consequently, sovereign issuers now emphasise institutional credibility: verifiable allocation frameworks, clear interoperable taxonomies, and independent audits anchor domestic curves, widen dedicated investor pools, smooth upcoming refinancing waves, and occasionally deliver localised pricing gains where domestic demand runs strong. Yet labels alone neither guarantee climate outcomes nor insulate against transition risk; weak execution invites greenwashing penalties and higher spreads. Durable developmental value demands embedding green finance inside disciplined fiscal strategies driving measurable decarbonisation.",
+        "modelWords": 147,
+        "pctOfSource": 32.7
+      },
+      "essayOptions": [
+        {
+          "predictorId": "ENG27-01",
+          "bucket": "Finance & Corporate",
+          "prompt": "Finfluencers have democratised market literacy but amplified speculative risk. Critically examine how regulation can safeguard retail investors without stifling legitimate financial education."
+        },
+        {
+          "predictorId": "ENG27-05",
+          "bucket": "Tech & Digital",
+          "prompt": "Artificial intelligence and deepfake technologies pose escalating threats to financial cyber-resilience. Discuss the institutional and regulatory safeguards required to preserve public trust."
+        },
+        {
+          "predictorId": "ENG27-09",
+          "bucket": "Org & Workplace",
+          "prompt": "As AI copilots enter regulated organizations, how should institutions balance algorithmic efficiency with accountable human judgment?"
+        },
+        {
+          "predictorId": "ENG27-13",
+          "bucket": "Socio-Eco & Infra",
+          "prompt": "Rising global trade tariffs are reshaping production networks. Evaluate how emerging economies can build resilient supply chains while avoiding inefficient protectionism."
+        }
+      ]
+    },
+    {
+      "id": "ENGM2",
+      "title": "Full Mock 2",
+      "theme": "Climate Infra, Supply Chains & Trust",
+      "minutes": 60,
+      "marksTotal": 100,
+      "rc": {
+        "title": "Industrial Water Stewardship & Cooling Economics of Hyperscale Data Centres",
+        "sourceWords": 447,
+        "passage": "Artificial intelligence training clusters and cloud workloads have turned hyperscale data centres into major consumers of both grid electricity and municipal water. Estimates from the International Energy Agency place global data centre electricity consumption near 460 TWh in 2024, followed by roughly 17 percent demand growth in 2025, far outpacing total global electricity growth of about 3 percent. Current projections suggest total data centre power use could double by 2030, while AI-specific demand may triple. Beneath headline megawatt figures lies a less visible hydrological constraint: global data centres withdraw and consume approximately 560 billion litres of water annually across direct on-site cooling, upstream power generation, and hardware manufacturing. As regional cloud clusters concentrate near metropolitan hubs with aging drainage and stressed aquifers, local utility boards increasingly view compute campuses as competing industrial claimants rather than benign digital real estate.\n\nThermodynamics drives the tight link between computing density and cooling architecture. In conventional facilities, IT hardware absorbs around 60 percent of electricity while cooling and environmental controls can account for up to 40 percent. Industry efficiency is tracked through Power Usage Effectiveness (PUE), where 1.0 represents ideal efficiency. Older enterprise sites often operate at PUE ratios between 1.5 and 2.0 or higher, whereas modern hyperscale campuses typically target 1.1 to 1.2, with leading operators reporting fleet averages as low as 1.09. However, dense racks packed with advanced graphics accelerators overwhelm traditional air cooling, forcing operators toward direct-to-chip liquid cooling, cold plates, and immersion systems.\n\nCrucially, cutting power waste does not automatically conserve water. Evaporative cooling towers achieve low electricity overhead by rejecting heat into the atmosphere through water evaporation, shifting stress onto local aquifers during summer peaks. Moreover, indirect water consumption at thermal power plants supplying the grid frequently exceeds direct on-site usage. Scrutiny in water-stressed regions has prompted hyperscalers to publish Water Use Effectiveness (WUE), measuring annual site water in litres per kilowatt-hour of IT energy. Between 2020 and recent reporting cycles, major cloud operators lowered WUE intensity by roughly 43 to 52 percent through closed-loop chillers, dry cooling designs, and non-potable recycled water. Yet dry cooling carries an economic trade-off, modestly raising electricity draw, condenser sizing, and upfront capital expenditure.\n\nIndustrial water stewardship therefore requires integrated regional planning rather than isolated corporate metrics. Regulators and utilities should mandate granular disclosure separating direct potable withdrawals, reclaimed water, and indirect grid-linked water footprints. Siting incentives must steer water-intensive campuses away from arid basins unless zero-potable-water cooling commitments are independently verified alongside seasonal load caps. When power procurement shifts toward renewable sources requiring minimal thermal cooling water, digital expansion can coexist responsibly with community water security, agricultural allocations, sustainable watershed budgets, and stable municipal tariffs over multi-decade infrastructure horizons.",
+        "questions": [
+          {
+            "id": "ENGM2-RC-1",
+            "archetype": "Main Idea",
+            "marks": 8,
+            "q": "What is the primary thesis of the passage concerning the rapid growth of hyperscale data centres?",
+            "modelAnswer": "The passage contends that soaring AI and cloud expansion imposes intertwined electricity and hydrological pressures that energy-efficiency scores alone fail to resolve. Because thermal cooling creates sharp trade-offs between power draw and local water depletion, sustainable digital growth demands comprehensive reporting of direct and indirect water footprints, disciplined siting outside arid zones, and cleaner low-water electricity sourcing.",
+            "modelWords": 57
+          },
+          {
+            "id": "ENGM2-RC-2",
+            "archetype": "Factual Data",
+            "marks": 8,
+            "q": "List the key energy, efficiency, and water metrics presented in the passage.",
+            "modelAnswer": "Electricity use approached 460 TWh globally in 2024 before climbing nearly 17 percent in 2025, dwarfing 3 percent overall grid growth. Demand may double by 2030, with AI tripling. Annual water footprints total roughly 560 billion litres. Legacy facilities show PUE of 1.5 to 2.0+, whereas hyperscalers reach roughly 1.1 or 1.2 (leaders 1.09), and major operators trimmed WUE by 43 to 52 percent.",
+            "modelWords": 64
+          },
+          {
+            "id": "ENGM2-RC-3",
+            "archetype": "Cause-Effect Mechanism",
+            "marks": 8,
+            "q": "Why does improving energy efficiency in cooling sometimes fail to lower overall water stress?",
+            "modelAnswer": "Conventional evaporative towers minimise electricity demand precisely by dissipating waste heat through water evaporation, straining nearby aquifers when temperatures peak. Additionally, electricity generated at thermal stations consumes substantial upstream water, often surpassing direct campus withdrawals. Conversely, water-saving dry coolers and closed-loop systems reduce hydrological impact but raise capital outlays and slightly increase power consumption, illustrating unavoidable operational trade-offs.",
+            "modelWords": 58
+          },
+          {
+            "id": "ENGM2-RC-4",
+            "archetype": "Inference",
+            "marks": 8,
+            "q": "What can be inferred about the adequacy of current corporate metrics like PUE and WUE for regional policymakers?",
+            "modelAnswer": "The text implies that standalone facility metrics such as PUE and WUE remain incomplete guides for local governance. Because indirect grid-linked water consumption and potable versus recycled sourcing vary markedly across basins, optimising a single ratio may conceal acute community stress during dry seasons. Policymakers therefore need disaggregated, basin-aware disclosures connecting energy procurement, cooling technology, and local water availability.",
+            "modelWords": 59
+          },
+          {
+            "id": "ENGM2-RC-5",
+            "archetype": "Recommendation / Tone",
+            "marks": 8,
+            "q": "Evaluate the tone of the passage and outline the policy steps advised for balancing digital growth with water security.",
+            "modelAnswer": "The author adopts a pragmatic, technical, and solutions-oriented tone, acknowledging engineering constraints without opposing digital expansion. Authorities are urged to require separate reporting for potable withdrawals, reclaimed supplies, and upstream grid-related water use. Siting incentives should deter campuses from dry regions lacking verified zero-potable cooling pledges, while pairing growth with renewable electricity protects both neighbourhood water supplies and utility tariffs.",
+            "modelWords": 60
+          }
+        ]
+      },
+      "precis": {
+        "title": "Global Trade Fragmentation, Tariff Escalation & Friend-Shoring Resilience",
+        "sourceWords": 446,
+        "passage": "For three decades following the Cold War, global merchandise commerce expanded largely along lines of cost efficiency, deep specialisation, and multilateral tariff discipline. That equilibrium is steadily eroding as governments subordinate pure economic optimisation to national security, supply resilience, and geopolitical alignment. Monitoring by multilateral institutions shows a pronounced surge in trade-restrictive interventions, spanning tariff hikes, import quotas, export controls, and targeted industrial subsidies. The monetary value of commerce affected by newly imposed barriers has outstripped trade-facilitating reforms by a wide margin across recent reporting cycles. Consequently, the proportion of global goods trade conducted under non-discriminatory Most-Favoured-Nation rules has retreated from historical levels near 80 percent toward roughly 72 percent, signalling a systemic drift away from predictable rules-based openness.\n\nA defining feature of this realignment is friend-shoring, whereby multinational enterprises relocate production and procurement away from strategic rivals toward politically aligned partners. Cross-border foreign direct investment now tracks geopolitical proximity far more closely than in previous decades, particularly inside sensitive ecosystems such as semiconductors, critical minerals, and clean-energy hardware. Although diversification reduces single-country concentration exposure, duplicating industrial capacity across parallel blocs lowers economies of scale, elevates compliance burdens, raises inventory buffers, complicates customs verification, and sustains persistent cost inflation for downstream manufacturers, exporters, and households alike.\n\nEconomic simulations conducted by the International Monetary Fund and the World Trade Organization underscore the steep macroeconomic penalty of prolonged fragmentation. Dividing global commerce into rigid geopolitical blocs could permanently reduce world gross domestic product by approximately 5 to 7 percent over the long term, while severe technological decoupling may push localised output losses as high as 12 percent. Under acute fragmentation scenarios, global export volumes risk contracting by 18 to 27 percent. Even intermittent tariff escalations magnify policy uncertainty, prompting firms to defer capital expenditure, shorten investment horizons, and weaken global productivity growth. Empirical evidence further warns that sudden retaliatory duties rarely revive legacy factory employment cleanly, because automated production and higher input expenses weigh heavily on domestic competitiveness. Emerging and developing economies face disproportionately harsh structural consequences because fragmented capital flows restrict access to external financing, technology transfers, and cross-border knowledge diffusion.\n\nPure nostalgia for frictionless globalisation is unrealistic given genuine vulnerabilities exposed by pandemics, maritime chokepoints, and geopolitical shocks. Nevertheless, reflexive protectionism mistakes isolation for security. Durable resilience rests on targeted risk hedging rather than sweeping tariff walls: maintaining diversified supplier portfolios across neutral economies, investing in domestic logistics and skilled manufacturing capacity, strengthening transparent dispute-settlement forums, and preserving open multilateral rules for non-strategic goods. Policymakers who distinguish carefully between legitimate security safeguards and indiscriminate industrial nationalism stand the best chance of sustaining strategic autonomy, fiscal stability, predictable trade governance, and broad-based economic prosperity for open economies.",
+        "modelTitle": "Costs of Global Trade Fragmentation",
+        "modelPrecis": "Global commerce is retreating from cost-driven multilateral openness toward geopolitically motivated restrictions, pushing rules-based, equal-tariff trade coverage down from nearly four-fifths to about 72 percent as new barriers outpace reforms. Through friend-shoring, firms reorient investment and sourcing toward aligned partners in sensitive industries like semiconductors, critical minerals, and green technology; yet parallel manufacturing duplicates capacity, weakens scale economies, expands inventories, and elevates structural costs. Multilateral modelling warns that rigid bloc fragmentation could permanently cut global output by 5 to 7 percent, reach 12 percent under acute technological decoupling, and compress export volumes roughly 18 to 27 percent. Intermittent tariff shocks also chill investment and undermine domestic competitiveness, hitting developing nations hardest by curbing technology diffusion and capital access. Since frictionless globalisation cannot safely return amid real vulnerabilities, lasting resilience requires calibrated hedging rather than sweeping protectionism: diversified neutral suppliers, stronger domestic logistics and skills, credible dispute resolution, and open norms governing non-strategic goods.",
+        "modelWords": 153,
+        "pctOfSource": 34.3
+      },
+      "essayOptions": [
+        {
+          "predictorId": "ENG27-02",
+          "bucket": "Finance & Corporate",
+          "prompt": "The expansion of algorithmic trading is transforming price discovery and market liquidity while intensifying retail risk in derivatives. Assess the regulatory balance required."
+        },
+        {
+          "predictorId": "ENG27-06",
+          "bucket": "Tech & Digital",
+          "prompt": "India's digital infrastructure boom relies on hyperscale data centres that strain local water and power grids. Discuss pathways for sustainable growth in this sector."
+        },
+        {
+          "predictorId": "ENG27-10",
+          "bucket": "Org & Workplace",
+          "prompt": "Hybrid work models promise flexibility and talent retention but test institutional culture and accountability. Examine how modern organizations can preserve productivity and trust."
+        },
+        {
+          "predictorId": "ENG27-14",
+          "bucket": "Socio-Eco & Infra",
+          "prompt": "Surging domestic retail SIPs and expanding HNI wealth are reshaping India's capital markets. Analyse the opportunities and systemic vulnerabilities of this structural shift."
+        }
+      ]
+    },
+    {
+      "id": "ENGM3",
+      "title": "English Full Mock 3",
+      "theme": "DPI Credit, Gig Work & Institutional Governance",
+      "minutes": 60,
+      "marksTotal": 100,
+      "rc": {
+        "title": "Cash-Flow Credit, Account Aggregators, and MSME Formalisation",
+        "sourceWords": 458,
+        "passage": "For decades, formal credit allocation in India's micro, small, and medium enterprise (MSME) sector has been constrained by a structural paradox. Smaller firms generate steady daily revenues, pay suppliers, and settle utility bills, yet remain excluded from bank balance sheets because they lack immovable property to pledge as collateral. Traditional underwriting relies heavily on historical audited statements and tangible asset pledges, mechanisms that naturally favour established corporations while pricing out nascent, asset-light businesses. Consequently, millions of otherwise viable enterprises either forego expansion or turn to informal moneylenders charging punitive rates that erode working capital and stifle formal growth. Over time, this credit rationing distorts sectoral productivity, locking capable workshops inside suboptimal scale and discouraging investments in machinery, inventory planning, or skilled hiring.\n\nThe Account Aggregator (AA) framework, operated as part of India's Digital Public Infrastructure and coordinated by entities such as Sahamati, seeks to invert this logic by treating verified financial footprints as collateral substitutes. Rather than asking a borrower to assemble bundles of physical bank statements, GST filings, and invoice ledgers, the architecture lets enterprises grant explicit, time-bound, and revocable consent for regulated financial information providers to transmit encrypted data directly to lenders. Crucially, aggregators act purely as blind conduits: they neither read nor store the underlying records, which preserves privacy while shrinking manual verification errors, document tampering, and turnaround times from weeks to minutes.\n\nThis shift toward cash-flow-based lending changes far more than loan origination speed. When lenders evaluate real-time receivables alongside recurring GST invoices and electronic payment trails, creditworthiness becomes a function of operational discipline rather than inherited land ownership. Combined with platforms such as the Trade Receivables Discounting System (TReDS) and Udyam registration, reliable data flows create strong incentives for smaller firms to bring cash transactions onto digital rails. Formalisation ceases to be purely a tax-compliance burden imposed from above and begins operating as a tangible gateway to cheaper, shorter-tenor working capital calibrated precisely to seasonal business cycles.\n\nYet observers caution that data plumbing alone cannot resolve every fragility in small-business finance. Thin-file borrowers operating in cash-dominant rural clusters still generate sparse digital trails, risking a new divide where digitally legible firms crowd out informal micro-units. Moreover, granular real-time monitoring can tempt lenders to tighten credit lines abruptly during temporary demand shocks, amplifying distress rather than absorbing it. Without disciplined underwriting, transparent consent dashboards, fair dispute-resolution channels, and proportionate prudential safeguards, automated scoring models could replicate historic exclusion in faster, algorithmic form. The promise of consent-based credit therefore depends on pairing seamless digital pipes with human judgment and borrower-centric regulation that sustains trust across full economic cycles. Where lenders supplement transaction analytics with field insights, flexible restructuring norms, and local-language disclosures, cash-flow finance can broaden formal opportunity rather than merely shifting legacy exclusion online.",
+        "questions": [
+          {
+            "id": "ENGM3-RC1",
+            "archetype": "Central/Main Idea",
+            "marks": 8,
+            "q": "What central thesis does the author advance regarding the Account Aggregator framework and MSME lending in India?",
+            "modelAnswer": "The passage argues that consent-based cash-flow lending can widen credit access for asset-light small enterprises by substituting verified transaction trails for physical collateral, thereby encouraging formalisation. However, the author stresses that digital pipes alone are insufficient; lasting inclusion requires protecting cash-reliant micro-firms, avoiding abrupt algorithmic retrenchment during downturns, and combining automated scoring with sound judgment, clear consent tools, and balanced regulation.",
+            "modelWords": 61
+          },
+          {
+            "id": "ENGM3-RC2",
+            "archetype": "Factual Detail/Data",
+            "marks": 8,
+            "q": "According to the passage, how do Account Aggregators safeguard borrower privacy and integrity during data transmission?",
+            "modelAnswer": "They transmit encrypted financial information straight from regulated providers to lenders only after borrowers approve specific, limited-duration, cancellable permissions. Because aggregators function strictly as neutral pipelines without inspecting or retaining the underlying records, sensitive information remains shielded from intermediary exposure. This structured routing simultaneously curtails manual checking mistakes, cuts down forged paperwork, and accelerates credit appraisal cycles dramatically from multi-week delays to minutes.",
+            "modelWords": 63
+          },
+          {
+            "id": "ENGM3-RC3",
+            "archetype": "Cause-Effect/Mechanism",
+            "marks": 8,
+            "q": "Explain the mechanism by which cash-flow-based underwriting alters incentives for MSME formalisation.",
+            "modelAnswer": "By assessing active payment histories, tax invoices, and incoming dues, financiers reward consistent commercial behaviour instead of property holdings. Alongside invoice-discounting exchanges and official enterprise registries, trustworthy digital histories motivate owners to migrate offline dealings onto traceable electronic channels. As a result, entering the formal economy shifts from feeling like an onerous fiscal obligation toward becoming a practical route to lower-cost, cycle-aligned liquidity.",
+            "modelWords": 63
+          },
+          {
+            "id": "ENGM3-RC4",
+            "archetype": "Inference/Implication",
+            "marks": 8,
+            "q": "What unintended risks can be inferred if automated cash-flow lending expands without prudent oversight?",
+            "modelAnswer": "One clear implication is dual exclusion: businesses in cash-heavy rural pockets lack electronic records and could lose out to digitally visible peers, entrenching inequality through technology. Another risk is pro-cyclical instability, since continuous surveillance might prompt automated systems to yank funding instantly whenever sales dip briefly. Instead of cushioning short-lived slowdowns, unrestrained algorithms would worsen enterprise distress and undermine borrower confidence.",
+            "modelWords": 61
+          },
+          {
+            "id": "ENGM3-RC5",
+            "archetype": "Tone/Recommendation/Title",
+            "marks": 8,
+            "q": "How would you characterise the author's tone, and what core safeguards are recommended for sustainable adoption?",
+            "modelAnswer": "The author adopts a balanced, analytical, and cautiously constructive tone, praising structural progress while flagging implementation pitfalls. To keep consent-driven finance resilient through varied macroeconomic conditions, the passage recommends responsible credit assessment, easily understood permission interfaces, accessible grievance mechanisms, and calibrated supervisory rules. Blending efficient technological rails with accountable human oversight is presented as essential to prevent faster exclusion and preserve durable trust.",
+            "modelWords": 63
+          }
+        ]
+      },
+      "precis": {
+        "title": "Quick Commerce, Platform Incentives, and Sustainable Last-Mile Labour",
+        "sourceWords": 446,
+        "passage": "Over the past few years, quick commerce has reshaped urban retail by compressing delivery windows from days to roughly ten minutes. Powered by dense networks of micro-warehouses, predictive inventory algorithms, and vast fleets of app-based riders, these platforms have turned convenience into an everyday expectation for metropolitan households. Investors have poured capital into customer acquisition, betting that high order frequency and expanding basket sizes will eventually convert thin grocery margins into durable profits. Yet beneath the seamless interface of instant fulfilment lies a sharper economic and social tension over who absorbs the true cost of ultra-fast logistics. While shoppers celebrate lower friction, neighbourhoods, delivery personnel, and traditional kirana merchants quietly navigate the spillover effects of relentlessly compressed retail clocks.\n\nPlatform economics rely heavily on keeping fleet utilisation high while minimising idle minutes between trips. Dynamic algorithmic dispatch assigns orders continuously, links rider payouts to peak-hour incentives and drop-count targets, and penalises rejected assignments or delayed arrivals. Because speed functions as the primary differentiator among competing apps, marketing promises rarely acknowledge traffic congestion, extreme heat, monsoon waterlogging, or elevator queues. When real-world friction slows a trip, the time deficit cascades down to gig workers, who often face pressure to skip rest breaks or take hazardous shortcuts on crowded roads just to preserve daily earnings and ratings.\n\nThis incentive design also creates hidden externalities for cities and platforms themselves. High rider attrition raises recurring onboarding costs, while erratic driving patterns heighten road-safety risks and fuel public backlash against hyper-local congestion around residential dark stores. Meanwhile, persistent discounting and rising store rentals mean many platforms struggle to cover full fulfilment costs once promotional subsidies fade. Treating labour exclusively as a flexible variable cost may yield short-term balance-sheet agility, but it risks eroding service reliability, brand legitimacy, and long-term workforce availability.\n\nA growing consensus among labour economists and urban planners therefore calls for recalibrating instant-delivery models around sustainable pacing rather than absolute speed. Separating guaranteed base compensation from volatile surge bonuses, factoring weather and traffic buffers into delivery estimates, and providing portable social-security benefits aligned with frameworks such as India's Code on Social Security would distribute risk far more equitably. Platforms that compete on predictable reliability, transparent algorithmic rules, and fair rider welfare need not abandon rapid convenience; they can convert a fragile race against the clock into an enduring, economically viable urban service. Regulators can reinforce this transition through minimum transparency standards on automated ratings, mandatory accident insurance, and urban zoning norms for dark stores that balance neighbourhood calm with logistical efficiency. Meaningful dialogue among municipal bodies, consumer advocates, platforms, and worker representatives will determine whether hyper-local convenience matures into responsible infrastructure rather than remaining an unsustainable subsidy-fuelled sprint.",
+        "modelTitle": "Balancing Speed and Gig Welfare",
+        "modelPrecis": "Quick commerce has normalised ten-minute urban deliveries through localised micro-warehouses, forecasting software, and flexible app-based fleets seeking habitual demand and eventual profitability. However, platform unit economics depend on relentless utilisation, automated dispatch, and target-linked incentives that penalise delays or refusals. Because marketing guarantees ignore real-world disruptions like congestion, harsh weather, or building access, schedule pressures fall squarely on couriers, prompting unsafe riding, fatigue, and lost earnings. Such models impose wider burdens too: elevated worker turnover increases recruitment expenses, reckless road behaviour erodes public goodwill, residential hubs trigger local friction, and fading subsidies expose fragile operating margins. Experts therefore urge replacing pure speed competition with resilient service design. Introducing predictable base pay, weather-adjusted timelines, portable social protection, accident coverage, clearer algorithmic accountability, and sensible zoning rules would share risk fairly, protecting workers and neighbourhoods while building a durable, trustworthy delivery sector supported by civic cooperation.",
+        "modelWords": 144,
+        "pctOfSource": 32.3
+      },
+      "essayOptions": [
+        {
+          "predictorId": "ENG27-03",
+          "bucket": "Finance & Corporate",
+          "prompt": "Mandatory sustainability disclosures and sovereign green bonds are reshaping capital allocation in India. Evaluate whether these instruments genuinely curb greenwashing or merely add compliance costs."
+        },
+        {
+          "predictorId": "ENG27-07",
+          "bucket": "Tech & Digital",
+          "prompt": "Ten-minute delivery platforms have transformed urban convenience but raised serious questions about algorithmic control and worker welfare. Assess how quick commerce can become socially sustainable."
+        },
+        {
+          "predictorId": "ENG27-11",
+          "bucket": "Org & Workplace",
+          "prompt": "Persistent burnout and elevated attrition in high-performance organisations reflect structural flaws rather than individual fragility. Examine how management practices can protect both productivity and well-being."
+        },
+        {
+          "predictorId": "ENG27-15",
+          "bucket": "Socio-Eco & Infra",
+          "prompt": "Universal bank-account ownership has achieved access, yet millions remain exposed to income shocks and predatory debt. Explain what financial inclusion must accomplish to build lasting household resilience."
+        }
+      ]
+    },
+    {
+      "id": "ENGM4",
+      "title": "English Full Mock 4",
+      "theme": "Cyber Resilience, Boards & Urban Mobility",
+      "minutes": 60,
+      "marksTotal": 100,
+      "rc": {
+        "title": "Synthetic Media, Voice Cloning, and Retail Banking Authentication",
+        "sourceWords": 457,
+        "passage": "For years, retail banks defended customer accounts primarily by verifying static secrets: passwords, dates of birth, mother's maiden names, or short one-time codes routed over telecom networks. Those defences rested on an implicit assumption that impersonating an authorised customer across voice or video channels was prohibitively expensive and technically slow. Rapid advances in generative artificial intelligence have dismantled that assumption. With only a few seconds of publicly harvested speech from social media or a recorded inquiry, fraudsters can now synthesise remarkably convincing voice clones capable of imitating cadence, regional accent, and emotional urgency. Paired with rapidly improving video manipulation tools, these capabilities undermine remote onboarding and telephone-based servicing across every consumer segment.\n\nThis collapse in impersonation costs directly threatens legacy authentication architecture, particularly inside high-volume call centres and remote onboarding desks. Knowledge-based authentication is fragile because personal facts leak routinely through data breaches and online footprints, while SMS-based verification remains exposed to phishing pages and SIM-swap attacks. Even biometric voiceprints, once marketed as a silver bullet against scripted fraud, face growing vulnerability when synthetic audio is tuned to bypass spectral checks. Worse still, social-engineering scams increasingly blend cloned voices with fabricated caller IDs and urgent narratives about frozen accounts, nudging stressed customers and time-pressed agents to override standard procedural checks.\n\nIn response, cybersecurity architects argue that banking resilience must pivot away from trusting isolated signals toward layered, phishing-resistant verification. Hardware-bound passkeys and cryptographic device signatures tie login approval directly to a customer's physical handset rather than a reusable secret. Behavioural telemetry adds another quiet line of defence by comparing typing rhythms, navigation habits, and unusual transfer destinations against established baselines. Crucially, high-value instructions should trigger out-of-band confirmation through an independent channel, paired with cooling-off windows for newly added payees so fraudsters cannot drain life savings within seconds of gaining access.\n\nYet every additional verification hurdle carries a tangible commercial and inclusion trade-off. If genuine account holders encounter repeated lockouts, confusing prompts, or lengthy delays during routine transfers, banks risk driving frustration and pushing elderly or first-time digital users back toward informal cash channels. Moreover, overly rigid automated freezes can interrupt legitimate emergencies just as severely as they block attackers. Consequently, modern authentication design cannot rely solely on defensive friction; it must deploy risk-adaptive controls that remain seamless for ordinary low-value payments while reserving intensive scrutiny for anomalous requests. Clear customer education, rapid fraud-reporting hotlines, and shared threat intelligence across financial institutions and telecom operators complete the architecture. Ultimately, synthetic media turns identity verification from a static perimeter into a continuous, collaborative contest where adaptability matters far more than any single technological lock. Banks that treat security as a shared ecosystem responsibility, updating liability norms and detection pipelines rapidly, will preserve digital trust as generative threats grow sharper.",
+        "questions": [
+          {
+            "id": "ENGM4-RC1",
+            "archetype": "Central/Main Idea",
+            "marks": 8,
+            "q": "What is the central argument of the passage regarding generative AI and retail banking security?",
+            "modelAnswer": "The author contends that cheap, realistic voice cloning undermines traditional static authentication methods in consumer banking, exposing call centres and remote channels to sophisticated impersonation. Defending accounts now demands multi-layered, adaptable controls such as cryptographic device checks, behavioural monitoring, and independent transaction confirmation, balanced carefully against customer usability, inclusion, and inter-institution cooperation rather than relying on any solitary security barrier.",
+            "modelWords": 60
+          },
+          {
+            "id": "ENGM4-RC2",
+            "archetype": "Factual Detail/Data",
+            "marks": 8,
+            "q": "Which specific security weaknesses in legacy verification methods are highlighted by the author?",
+            "modelAnswer": "Three weaknesses stand out in the passage. First, knowledge-based checks rely on biographical details frequently exposed online or through earlier leaks. Second, text-message passcodes are susceptible to deceptive phishing portals and unauthorised SIM replacements. Third, conventional voice biometrics risk deception from finely engineered artificial recordings. Combined with spoofed numbers and panic-inducing scripts, these flaws pressure both clients and staff into bypassing safeguards.",
+            "modelWords": 62
+          },
+          {
+            "id": "ENGM4-RC3",
+            "archetype": "Cause-Effect/Mechanism",
+            "marks": 8,
+            "q": "How do the proposed layered defences reduce the likelihood of rapid, unauthorised fund transfers?",
+            "modelAnswer": "They remove single points of failure by replacing reusable credentials with device-linked cryptographic approvals that resist interception. Silent behavioural profiling flags abnormal navigation, input patterns, or unfamiliar recipients before funds move. For sizable requests, secondary verification via a separate channel plus brief waiting periods for freshly registered beneficiaries interrupt instant theft, giving genuine owners and banks vital time to halt suspicious activity.",
+            "modelWords": 62
+          },
+          {
+            "id": "ENGM4-RC4",
+            "archetype": "Inference/Implication",
+            "marks": 8,
+            "q": "Why might indiscriminately tightening verification rules backfire for retail banks?",
+            "modelAnswer": "Excessive security barriers penalise legitimate users alongside criminals. Clunky authentication flows and mistaken account locks frustrate ordinary customers, disrupt urgent genuine transactions, and disproportionately alienate older or novice banking participants, potentially driving them back toward cash. Because defensive overload harms accessibility and trust, banks must match scrutiny precisely to observed transaction risk instead of applying blunt, uniform delays across everyday payments.",
+            "modelWords": 61
+          },
+          {
+            "id": "ENGM4-RC5",
+            "archetype": "Tone/Recommendation/Title",
+            "marks": 8,
+            "q": "What is the author's tone, and what complementary non-technical measures are urged alongside layered authentication?",
+            "modelAnswer": "The passage strikes a pragmatic, measured, and forward-looking tone, combining threat realism with practical operational insight. Beyond technical layers, it advocates proactive public awareness about impersonation tactics, swift incident-reporting channels, and coordinated intelligence sharing linking banks with telecom carriers. Viewing identity defence as an ongoing collective process, the author underscores adaptability and institutional teamwork over faith in one permanent technical fix.",
+            "modelWords": 61
+          }
+        ]
+      },
+      "precis": {
+        "title": "Independent Directors, Whistle-Blower Protection, and Boardroom Groupthink",
+        "sourceWords": 453,
+        "passage": "Modern corporate governance frameworks rest heavily on the figure of the independent director. In theory, outsiders who carry no executive duties or material financial ties to a company serve as vital fiduciaries for minority shareholders, tempering promoter dominance and testing optimistic management forecasts. Statutory milestones in India, including board-composition mandates under the Companies Act, 2013 and listing obligations supervised by SEBI, reflect this institutional faith. Yet recurring corporate collapses across listed firms reveal an uncomfortable gap between formal independence on paper and genuine critical oversight inside the boardroom. Minority investors, creditors, and employees repeatedly discover too late that compliance checklists and polished annual disclosures can coexist quietly alongside severe governance blind spots, unchecked executive ambition, and deteriorating asset quality.\n\nPart of that failure stems from asymmetric access to timely, unfiltered information. Independent directors meet periodically, depend largely on executive teams to curate board agendas and briefing decks, and rarely inspect underlying operational data firsthand. Even more subtle are the social dynamics of elite corporate governance. Selection processes often favour familiar peers whose professional networks overlap with promoters, nurturing a culture of collegial harmony in which pointed scepticism feels impolite or disruptive. Over time, consensus morphs into groupthink: dissenters fear appearing uncooperative, management projections pass unchallenged, and red flags embedded in complex related-party transactions or aggressive revenue recognition go unexamined until liquidity dries up.\n\nWhistle-blower frameworks offer a crucial corrective by letting employees, vendors, and auditors surface misconduct before balance-sheet damage becomes irreversible. Section 177 of the Companies Act mandates vigil mechanisms for prescribed classes of companies, allowing direct escalation to the audit committee chairperson. Nevertheless, procedural existence alone rarely guarantees candid reporting. When complainants doubt anonymity, fear subtle career retaliation, or observe prior disclosures quietly dismissed without investigation, internal channels go silent and stakeholders turn instead to regulators or investigative journalists after losses mount.\n\nClosing this oversight deficit demands structural reforms that convert statutory rituals into active governance discipline. First, audit committees should command direct reporting lines to internal auditors and retain independent external advisors whenever accounting judgments appear unusually aggressive. Second, periodic board evaluations must assess the quality of probing debate and recorded dissent rather than mere meeting attendance. Third, whistle-blower policies require ironclad confidentiality, strict anti-retaliation enforcement, and transparent summaries of complaint resolution presented to non-executive directors. Finally, staggered succession and broader nomination searches can widen expertise beyond insular peer circles, lowering the personal cost of asking inconvenient questions. Governance ultimately protects public markets not when boards achieve frictionless unanimity, but when credible safeguards empower informed outsiders to challenge dominant narratives before small lapses escalate into systemic failures. Active institutional-investor stewardship and vigilant enforcement reinforce that culture from the outside, ensuring independent voices carry practical weight when strategic stakes run highest.",
+        "modelTitle": "Strengthening Independent Oversight Against Groupthink",
+        "modelPrecis": "Although corporate statutes rely on independent directors to protect minority investors and restrain controlling insiders, repeated failures expose a gulf between nominal compliance and effective scrutiny. Non-executive members frequently face curated briefings, limited operational visibility, and insular recruitment circles that prize politeness over challenge, gradually hardening collegiality into uncritical groupthink where questionable disclosures evade interrogation. Vigil mechanisms under governance rules aim to counter this blind spot by routing internal warnings directly to audit chairs, yet distrust of confidentiality, retaliation risks, and ignored complaints routinely silence employees until crises erupt publicly. Closing these gaps requires stronger institutional independence: giving audit committees autonomous advisers and internal-audit access, judging boards on substantive questioning rather than attendance, enforcing rigorous anti-retaliation and disclosure-tracking standards, and diversifying nominations beyond familiar networks. Resilient market governance ultimately hinges on empowering informed dissent early, backed by investor stewardship, preventing routine lapses from snowballing into widespread failures.",
+        "modelWords": 147,
+        "pctOfSource": 32.5
+      },
+      "essayOptions": [
+        {
+          "predictorId": "ENG27-04",
+          "bucket": "Finance & Corporate",
+          "prompt": "Effective corporate governance depends less on statutory box-ticking than on independent judgment inside the boardroom. Discuss with reference to board accountability in India."
+        },
+        {
+          "predictorId": "ENG27-08",
+          "bucket": "Tech & Digital",
+          "prompt": "Building on India's digital payments revolution, the next phase of Digital Public Infrastructure aims to democratise credit. Discuss the promise and risks of cash-flow lending for underserved enterprises."
+        },
+        {
+          "predictorId": "ENG27-12",
+          "bucket": "Org & Workplace",
+          "prompt": "Institutions fail less from a shortage of rules than from a culture that silences early dissent. Discuss the role of ethical leadership in building resilient speak-up mechanisms."
+        },
+        {
+          "predictorId": "ENG27-16",
+          "bucket": "Socio-Eco & Infra",
+          "prompt": "High logistics costs and congested cities erode both export competitiveness and urban livability. Evaluate how multimodal freight and green public mobility can drive sustainable growth."
+        }
+      ]
+    },
+    {
+      "id": "ENGM5",
+      "title": "English Full Mock 5",
+      "theme": "Household Capital, Burnout & Logistics",
+      "minutes": 60,
+      "marksTotal": 100,
+      "rc": {
+        "title": "Financialisation of Household Savings and Domestic Institutional Absorption",
+        "sourceWords": 448,
+        "passage": "One of the most consequential structural shifts in India's capital markets over the past decade has been the quiet migration of household wealth away from purely physical holdings toward financial assets. Traditionally, savers prioritised bank fixed deposits, gold, and real estate because they offered familiarity, perceived stability, and tangible reassurance. Yet persistently low real yields after inflation, seamless digital onboarding, lower transaction friction, and growing awareness of compounding returns have gradually redirected monthly surpluses into mutual funds, systematic investment plans (SIPs), pension schemes, and life-insurance products. Expanding brokerage reach across smaller towns and cities, combined with shifting tax incentives between deposit-like holdings and market instruments, has accelerated this generational reallocation of savings well beyond metropolitan salaried households.\n\nThis domestic financialisation has transformed market stability during episodes of global turbulence. Previously, sharp foreign portfolio outflows triggered by higher overseas interest rates or geopolitical shocks routinely sent Indian equity indices tumbling and tightened funding conditions for local borrowers. Today, steady recurring inflows channelled through domestic institutional investors act as a resilient counterweight, absorbing external selling pressure and anchoring long-term capital formation. Consistent domestic participation lowers reliance on fickle short-term foreign money and broadens funding channels for infrastructure issuers, corporate expansions, and newly listed enterprises alike.\n\nNevertheless, rising retail participation introduces fresh macroeconomic and behavioural vulnerabilities that regulators cannot afford to overlook. Automated monthly inflows can foster complacency, persuading novice investors that equity returns rise smoothly regardless of entry valuation. When abundant domestic liquidity chases a relatively narrow pool of mid-cap and small-cap stocks, prices can detach from underlying earnings growth, inflating fragile pockets of exuberance. Equally concerning is the untested behavioural response during a prolonged market drawdown: savers who entered solely during buoyant rallies may halt SIPs or redeem units simultaneously at the bottom, converting temporary volatility into permanent wealth destruction.\n\nPolicymakers and market intermediaries therefore face a delicate stewardship test. Broadening household participation is desirable only when savings flow into suitably diversified products aligned with investor horizons, risk capacity, and genuine liquidity needs. Strengthening fiduciary standards among distributors, curbing speculative retail frenzy in high-risk derivatives, expanding clear risk disclosures, and widening the supply of high-quality equity and corporate-bond issuances all help absorb domestic capital productively without forcing valuations to perilous extremes. Sustained investor literacy must emphasise cycles, asset allocation, and realistic return expectations rather than celebrating past index gains alone. Ultimately, the financialisation of household savings represents an extraordinary opportunity to fund India's development internally; preserving that promise requires pairing robust institutional absorption with disciplined valuation norms, transparent intermediation, and investor patience capable of enduring inevitable market winters. When households treat capital markets as patient partners rather than lottery tickets, domestic wealth becomes an anchor of enduring national resilience.",
+        "questions": [
+          {
+            "id": "ENGM5-RC1",
+            "archetype": "Central/Main Idea",
+            "marks": 8,
+            "q": "Summarise the main thesis advanced by the passage regarding the shift in Indian household savings.",
+            "modelAnswer": "The passage explains that Indian households are steadily shifting savings into financial instruments such as mutual funds, pensions, and insurance, strengthening domestic institutions' ability to buffer foreign capital exits and fund local growth. Yet this structural gain carries fresh risks from stretched valuations and panicked selling during downturns. Realising its long-term benefit requires disciplined product alignment, deeper asset supply, trustworthy distribution, and investor education.",
+            "modelWords": 64
+          },
+          {
+            "id": "ENGM5-RC2",
+            "archetype": "Factual Detail/Data",
+            "marks": 8,
+            "q": "According to the passage, what factors have encouraged households to move beyond traditional stores of wealth?",
+            "modelAnswer": "Earlier preferences centred on deposits, gold, and property due to familiarity and reassuring physicality. Migration toward financial instruments accelerated because of four stated drivers: muted inflation-adjusted yields on conventional choices, effortless digital account access, reduced dealing costs, and heightened public recognition of compounding over time. Together, these elements have redirected recurring family savings toward diversified investment vehicles, retirement plans, and insurance policies.",
+            "modelWords": 62
+          },
+          {
+            "id": "ENGM5-RC3",
+            "archetype": "Cause-Effect/Mechanism",
+            "marks": 8,
+            "q": "How does steady domestic institutional absorption alter market behaviour during global shocks?",
+            "modelAnswer": "In earlier cycles, external rate spikes or international crises spurred abrupt overseas selling that hammered equity benchmarks and constrained domestic credit. Now, predictable household contributions pooled inside local institutions provide dependable buying capacity whenever foreign funds exit. By offsetting sudden withdrawals, this steady local bid dampens volatility, curbs dependence on volatile external flows, and supplies steadier funding for businesses, new listings, and infrastructure.",
+            "modelWords": 63
+          },
+          {
+            "id": "ENGM5-RC4",
+            "archetype": "Inference/Implication",
+            "marks": 8,
+            "q": "What vulnerabilities could emerge if rising SIP flows coincide with an extended market downturn?",
+            "modelAnswer": "Two interconnected dangers follow from the passage. First, steady liquidity targeting smaller, lightly supplied segments inflates prices far beyond earnings, amplifying downside risk once sentiment turns. Second, newcomers accustomed solely to rising markets may panic during lengthy slumps, stopping regular contributions or cashing out near trough prices. Such synchronised exits would crystallise avoidable losses and erase confidence built carefully over many years.",
+            "modelWords": 62
+          },
+          {
+            "id": "ENGM5-RC5",
+            "archetype": "Tone/Recommendation/Title",
+            "marks": 8,
+            "q": "Evaluate the author's tone and list the core stewardship measures proposed to protect retail capital.",
+            "modelAnswer": "The tone is constructive, analytical, and appropriately cautionary, acknowledging macro stability benefits while warning against euphoria. Recommended safeguards include matching investments to individual timeframes and risk tolerance, elevating distributor fiduciary duties, moderating leveraged speculative activity, issuing candid disclosures, and broadening quality equity and bond supply. Investor education must stress diversification, market cycles, and modest expectations so patient capital withstands prolonged periods of weak performance.",
+            "modelWords": 64
+          }
+        ]
+      },
+      "precis": {
+        "title": "Multimodal Freight Corridors and Reducing Economy-Wide Logistics Costs",
+        "sourceWords": 459,
+        "passage": "For an economy aspiring to become a globally competitive manufacturing hub, the cost of moving goods from factory floor to port or retail shelf matters almost as much as factory wages or tax incentives. In India, logistics expenses have historically exceeded global benchmarks because freight movement remains disproportionately skewed toward road transport. Trucks offer unmatched door-to-door flexibility for short hauls and fragmented markets, yet over-reliance on congested highways inflates fuel consumption, extends transit uncertainty, accelerates wear on vehicles, and forces businesses to hoard extra buffer inventory. Every rupee lost in delays, spoilage, or extra warehousing acts as an invisible tax on exporters and domestic consumers alike. For labour-intensive sectors competing against agile regional peers, slow inland transit erodes hard-won factory efficiencies before shipments even reach the quay, weakening export orders and tightening working capital for smaller suppliers.\n\nRebalancing this modal mix requires restoring long-distance bulk freight to rail and inland waterways, which consume significantly less energy per tonne-kilometre and deliver superior economies of scale. Flagship investments such as Dedicated Freight Corridors separate heavy cargo trains from slower passenger traffic, raising average speeds, tightening arrival predictability, and freeing older tracks for commuter services. Alongside physical corridors, integrated planning frameworks such as PM Gati Shakti attempt to dismantle bureaucratic silos across ministries so highways, railway sidings, ports, power links, and industrial parks converge cleanly rather than arriving years apart as disconnected islands.\n\nEven so, steel tracks and expressways do not automatically generate seamless multimodal logistics. High transfer charges, clumsy documentation, inconsistent containerisation, and missing cold-chain links often penalise shippers each time cargo changes hands between truck, train, and vessel. Historically, passenger-fare cross-subsidies also pushed railway freight tariffs upward, nudging cost-sensitive enterprises straight back onto highways despite higher systemic emissions and congestion. Add prolonged land-acquisition disputes, delayed environmental clearances, and uneven municipal access roads around ports, and theoretical efficiency gains quickly shrink in everyday practice.\n\nLowering economy-wide logistics costs sustainably therefore calls for aligning software, pricing, and last-mile infrastructure alongside mega-corridor construction. Standardised digital bills of lading, interoperable tracking platforms, and unified customs procedures can slash dwell times at terminals without demanding fresh concrete. Rationalising rail freight pricing, expanding automated multimodal logistics parks, incentivising private container terminals, and building reliable refrigerated chains for perishables would make switching modes genuinely attractive for smaller manufacturers, not just giant commodity producers. Finally, embedding emissions accounting and clean-fuel transitions into corridor design ensures that faster trade does not lock in decades of carbon-intensive transport. Ultimately, genuine logistics competitiveness emerges not when a country pours maximum asphalt, but when goods glide effortlessly across complementary modes with minimal friction, predictable schedules, and transparent costs from farm gate or workshop to distant markets. Consistent coastal-shipping links and faster port turnarounds can amplify those gains further for export-oriented industrial clusters.",
+        "modelTitle": "Integrating Multimodal Freight for Competitiveness",
+        "modelPrecis": "Elevated logistics outlays hinder manufacturing competitiveness largely because freight leans too heavily on crowded roads, raising fuel burn, delays, spoilage, and precautionary stockholding. Shifting long-haul bulk cargo onto energy-efficient rail and waterways through separated freight corridors and coordinated cross-ministry planning promises faster speeds, predictable schedules, and unified infrastructure networks. Yet physical assets alone falter when intermodal handoffs impose steep transfer fees, fragmented paperwork, poor container standards, missing cold storage, land bottlenecks, and distorted rail tariffs driven by passenger subsidies that push shippers back onto highways. Sustainable cost reduction therefore requires coupling mega-projects with operational reform: digitised unified documentation, interoperable tracking, competitive freight pricing, modern logistics parks, private terminal participation, refrigerated chains, and cleaner propulsion. True efficiency arrives not from endless highway expansion, but from frictionless cargo movement across complementary modes, coastal links, and swift ports delivering dependable timings and transparent end-to-end costs.",
+        "modelWords": 142,
+        "pctOfSource": 30.9
+      },
+      "essayOptions": [
+        {
+          "predictorId": "ENG27-01",
+          "bucket": "Finance & Corporate",
+          "prompt": "The rise of unregulated financial influencers has blurred the line between investor education and unlicensed advisory. Examine how securities regulators can safeguard retail participants without stifling financial literacy."
+        },
+        {
+          "predictorId": "ENG27-06",
+          "bucket": "Tech & Digital",
+          "prompt": "India's rapid expansion of hyperscale data centres collides with acute regional water stress and grid-stability challenges. Analyse how policy can balance digital ambition with resource sustainability."
+        },
+        {
+          "predictorId": "ENG27-12",
+          "bucket": "Org & Workplace",
+          "prompt": "Institutions fail less from a shortage of rules than from a culture that silences early dissent. Discuss the role of ethical leadership in building resilient speak-up mechanisms."
+        },
+        {
+          "predictorId": "ENG27-14",
+          "bucket": "Socio-Eco & Infra",
+          "prompt": "Surging domestic retail SIPs and institutional wealth flows are insulating Indian equities from volatile foreign capital. Analyse the structural benefits and latent vulnerabilities of this shift."
+        }
+      ]
+    }
+  ]
+}

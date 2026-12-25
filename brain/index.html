@@ -222,9 +222,11 @@
       const kids = (br.children || []).map(ch => {
         const isEng = String(ch.id || '').startsWith('ENG');
         const isInt = String(ch.id || '').startsWith('INT');
-        const dUrl = ch.vault_jump
-          ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
-          : (isEng ? '../sebi/#arena' : (isInt ? '../sebi/#strategy' : `../sebi/#topic=${encodeURIComponent(ch.id)}`));
+        const dUrl = isEng
+          ? '../sebi/#english'
+          : (ch.vault_jump
+            ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
+            : (isInt ? '../sebi/#interview' : `../sebi/#topic=${encodeURIComponent(ch.id)}`));
         const anchors = [];
         if (ch.key_hook) anchors.push(ch.key_hook);
         if (ch.upsc_overlap && ch.upsc_overlap !== 'None') anchors.push(`Cross-Exam Overlap: ${ch.upsc_overlap}`);
@@ -712,6 +714,132 @@
     return `<div class="sec-box"><div class="sec-lbl">WHAT DECIDES YOUR FINAL RANK</div>${TREE.children.filter(c => c.merit).map(c => `<div style="display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:2px 0;"><span>${c.label.split(' · ')[0].replace(/ \(\d+\)$/, '')}</span><strong>${c.merit.share.replace('about ', '~')}</strong></div>`).join('')}<div style="font-size:12px;color:#57534e;margin-top:6px;">Phase 1 is qualifying only and adds nothing. Paper 2 is fixed at 56.67% in all; its split by pillar is the average of the last two papers.</div></div>`;
   }
 
+  // SEBI mode only: live read-only readiness rollup synced from localStorage['sebi_quant_os_v1'].
+  function getSebiReadiness() {
+    const raw = (storeCache['sebi_quant_os_v1'] && typeof storeCache['sebi_quant_os_v1'] === 'object' && !Array.isArray(storeCache['sebi_quant_os_v1']))
+      ? storeCache['sebi_quant_os_v1']
+      : {};
+    const fmtNum = v => {
+      const r = Math.round(v * 10000) / 10000;
+      return Number.isInteger(r) ? String(r) : String(r).replace(/\.?0+$/, '');
+    };
+
+    const p1Hist = (raw.p1Full && Array.isArray(raw.p1Full.history))
+      ? raw.p1Full.history.filter(h => h && typeof h === 'object' && h.score !== null && h.score !== undefined && h.score !== '' && Number.isFinite(Number(h.score)))
+      : [];
+    const p1Best = p1Hist.length ? Math.max(...p1Hist.map(h => Number(h.score))) : null;
+    let p1Badge = 'Not attempted';
+    let p1Color = '#57534e';
+    if (p1Best !== null) {
+      if (p1Best >= 45) { p1Badge = 'Safe (≥45)'; p1Color = '#15803d'; }
+      else if (p1Best >= 30) { p1Badge = 'Pass (≥30)'; p1Color = '#1f3a5f'; }
+      else { p1Badge = 'Below (<30)'; p1Color = '#9a3412'; }
+    }
+
+    const p2Branches = ['sebi-acc', 'sebi-mgt', 'sebi-fin', 'sebi-eco', 'sebi-cst', 'sebi-act'];
+    let p2Total = 0, p2Mastered = 0;
+    p2Branches.forEach(bid => {
+      const br = BY_ID[bid];
+      if (!br || !Array.isArray(br.children)) return;
+      br.children.forEach(ch => {
+        p2Total++;
+        if (getMastery(ch) >= 4) p2Mastered++;
+      });
+    });
+
+    const ef = (raw.engForensics && typeof raw.engForensics === 'object' && !Array.isArray(raw.engForensics))
+      ? raw.engForensics
+      : {};
+    const engPracticed = (ef.practiced && typeof ef.practiced === 'object' && !Array.isArray(ef.practiced))
+      ? Object.keys(ef.practiced).filter(k => Boolean(ef.practiced[k])).length
+      : 0;
+    const engHist = Array.isArray(ef.mockHistory)
+      ? ef.mockHistory.filter(h => h && typeof h === 'object')
+      : [];
+    const engMockIds = new Set(engHist.map(h => typeof h.mockId === 'string' ? h.mockId.trim() : '').filter(Boolean));
+    const engTotals = engHist
+      .filter(h => h.scored !== false && h.total !== null && h.total !== undefined && h.total !== '' && Number.isFinite(Number(h.total)))
+      .map(h => Number(h.total));
+    const engBest = engTotals.length ? Math.max(...engTotals) : null;
+
+    return {
+      p1Best, p1BestText: p1Best !== null ? `${fmtNum(p1Best)}/100` : '—/100', p1Badge, p1Color,
+      p2Mastered, p2Total: p2Total || 84,
+      engPracticed,
+      engMocks: engMockIds.size,
+      engBest, engBestText: engBest !== null ? `${fmtNum(engBest)}/100` : '—/100'
+    };
+  }
+
+  function sebiReadinessHtml(nd) {
+    if (activeExam !== 'sebi' || !nd) return '';
+    const isRoot = nd.id === 'ROOT';
+    const isEng = nd.id === 'sebi-eng' || String(nd.id || '').startsWith('ENG-');
+    if (!isRoot && !isEng) return '';
+    const r = getSebiReadiness();
+    const chipStyle = 'display:inline-block;padding:1px 6px;border:1px solid #d6d1c7;border-radius:999px;font-size:10.5px;font-weight:700;background:#fff;white-space:nowrap;';
+    const rowBoxStyle = 'padding:7px 8px;border:1px solid #d6d1c7;border-radius:6px;background:#fff;margin-top:6px;min-width:0;';
+    const linkStyle = 'display:inline-block;margin-top:5px;padding:4px 8px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#1f3a5f;text-decoration:none;font-size:11px;font-weight:700;';
+
+    if (isRoot) {
+      return `<div class="sec-box" style="border:1px solid #d6d1c7;background:#fdfcf9;">
+        <div class="sec-lbl">LIVE EXAM READINESS (SYNCED)</div>
+        <div style="${rowBoxStyle}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">P1 Paper 1 (Qualifying)</span>
+            <span style="${chipStyle}color:${r.p1Color};">${r.p1Badge}</span>
+          </div>
+          <div style="font-size:12px;color:#3f3d38;margin-top:2px;">Best Mock: <strong>${r.p1BestText}</strong></div>
+          <a href="../sebi/#p1" style="${linkStyle}">Open Paper 1 Mocks &rarr;</a>
+        </div>
+        <div style="${rowBoxStyle}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">Paper 2 (6 Pillars)</span>
+            <span style="${chipStyle}color:#1f3a5f;">${r.p2Mastered}/${r.p2Total} Mastered</span>
+          </div>
+          <div style="font-size:12px;color:#3f3d38;margin-top:2px;">Topics at Lv 4&ndash;5 across ACC&ndash;ACT</div>
+          <a href="../sebi/#vault" style="${linkStyle}">Open 6-Pillar Vault &rarr;</a>
+        </div>
+        <div style="${rowBoxStyle}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">P2 English (28.33%)</span>
+            <span style="${chipStyle}color:#9a3412;">Target 70&ndash;74</span>
+          </div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;font-size:12px;color:#3f3d38;margin-top:2px;">
+            <span>Predictor: <strong>${r.engPracticed}/16</strong></span>
+            <span>&middot;</span>
+            <span>Mocks: <strong>${r.engMocks}/5</strong></span>
+            <span>&middot;</span>
+            <span>Best: <strong>${r.engBestText}</strong></span>
+          </div>
+          <a href="../sebi/#english" style="${linkStyle}">Open English Forensics &rarr;</a>
+        </div>
+      </div>`;
+    }
+
+    return `<div class="sec-box" style="border:1px solid #d6d1c7;background:#fdfcf9;">
+      <div class="sec-lbl">LIVE EXAM READINESS (SYNCED)</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(72px,1fr));gap:5px;margin-top:6px;">
+        <div style="padding:6px 5px;border:1px solid #d6d1c7;border-radius:6px;background:#fff;text-align:center;min-width:0;">
+          <div style="font-size:9.5px;color:#57534e;font-weight:700;">PREDICTOR</div>
+          <div style="font-size:13.5px;font-weight:800;color:#1f3a5f;">${r.engPracticed}/16</div>
+        </div>
+        <div style="padding:6px 5px;border:1px solid #d6d1c7;border-radius:6px;background:#fff;text-align:center;min-width:0;">
+          <div style="font-size:9.5px;color:#57534e;font-weight:700;">FULL MOCKS</div>
+          <div style="font-size:13.5px;font-weight:800;color:#1f3a5f;">${r.engMocks}/5</div>
+        </div>
+        <div style="padding:6px 5px;border:1px solid #d6d1c7;border-radius:6px;background:#fff;text-align:center;min-width:0;">
+          <div style="font-size:9.5px;color:#57534e;font-weight:700;">BEST AUDIT</div>
+          <div style="font-size:13.5px;font-weight:800;color:#9a3412;">${r.engBestText}</div>
+        </div>
+      </div>
+      <div style="font-size:11.5px;color:#57534e;margin-top:6px;">Target self-audit: <strong>70&ndash;74/100</strong> (RC 40 &middot; Pr&eacute;cis 30 &middot; Essay 30).</div>
+      <div style="margin-top:8px;">
+        <a class="act-link primary" style="padding:8px 10px;font-size:12px;" href="../sebi/#english">Open English Forensics &amp; Mocks &rarr;</a>
+      </div>
+    </div>`;
+  }
+
   function renderInspector(id) {
     const nd = BY_ID[id];
     if (!nd) return;
@@ -764,7 +892,7 @@
         <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
         <div class="ins-title">${nd.label}</div>
         ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
-        ${meritHtml(nd)}${rollupHtml}
+        ${meritHtml(nd)}${sebiReadinessHtml(nd)}${rollupHtml}
         ${tbHtml}
         <div class="act-row">
           <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
@@ -780,7 +908,8 @@
       ? nd.anchors.map(a => `<div style="margin-bottom:4px;">&bull; ${String(a).replace(/</g,'&lt;')}</div>`).join('')
       : '<div>Topic framework ready.</div>';
 
-    const stickyActions = nd.dossierUrl ? (activeExam === 'sebi' ? `
+    const isSebiEngNode = activeExam === 'sebi' && String(nd.id || '').startsWith('ENG-');
+    const stickyActions = (nd.dossierUrl && !isSebiEngNode) ? (activeExam === 'sebi' ? `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
         <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">${nd.dossierUrl.includes('#topic=') ? 'Open Study Notes &amp; MCQs' : 'Open in SEBI Hub'} &rarr;</a>
       </div>` : `
@@ -812,6 +941,7 @@
       <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
       <div class="ins-title">${nd.label}</div>
       ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
+      ${sebiReadinessHtml(nd)}
       ${stickyActions}
       <div style="margin-bottom:10px;">
         <button class="btn" id="btnBlind">${blindRecall ? 'Reveal Anchors' : 'Hide Answers to Test Recall'}</button>

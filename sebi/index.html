@@ -278,7 +278,7 @@
   .plain { border-left: 3px solid var(--primary); background: var(--surface); padding: 10px 12px; font-size: 14px; line-height: 1.55; border-radius: 0 6px 6px 0; }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
-  #radar, #pyqPapers, #interviewPrep, #mistakeVault, #p1Sim { scroll-margin-top: 64px; }
+  #radar, #pyqPapers, #interviewPrep, #mistakeVault, #p1Sim, #englishArena { scroll-margin-top: 64px; }
   .rad-h { font-size: 15px; margin: 18px 0 6px; }
   .rad-h:first-child { margin-top: 0; }
   .rad-y { font-size: 12.5px; font-weight: 400; color: var(--muted); }
@@ -424,6 +424,96 @@
     background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px;
     font-size: 12px; font-weight: 600; z-index: 90; display: none; max-width: calc(100vw - 24px); text-align: center;
   }
+  /* Unified 4-Paper Readiness Cockpit */
+  .rd-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 900px) { .rd-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 480px) { .rd-grid { grid-template-columns: 1fr; } }
+  .rd-tile {
+    border: 1px solid var(--border); border-radius: 9px; background: var(--surface);
+    padding: 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0;
+  }
+  .rd-tile-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; flex-wrap: wrap; }
+  .rd-lbl { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+  .rd-val { font-family: Georgia, serif; font-size: 19px; font-weight: 700; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .rd-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+  .rd-link { margin-top: auto; min-height: 44px; width: 100%; }
+  .rd-compact .rd-tile { padding: 10px; }
+  .rd-compact .rd-val { font-size: 16px; }
+  /* Phase 2 Paper 1 Descriptive English Forensics & Live Coach */
+  .eng-subtabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .eng-subtabs .btn { min-height: 44px; }
+  .eng-subtabs .btn[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .eng-bp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .eng-bp-box { border: 1px solid var(--border); border-radius: 9px; background: var(--surface); padding: 12px; font-size: 12.5px; line-height: 1.5; min-width: 0; }
+  .eng-bp-box h4 { font-family: Georgia, serif; font-size: 14.5px; margin-bottom: 6px; color: var(--primary); }
+  .eng-bp-box ul { padding-left: 18px; margin: 6px 0; }
+  .eng-bp-box li { margin-bottom: 4px; overflow-wrap: anywhere; }
+  .eng-math { border: 1px solid var(--primary); border-radius: 9px; background: #f5f8fc; padding: 12px; margin-bottom: 12px; font-size: 12.5px; line-height: 1.5; }
+  .eng-pred-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }
+  @media (max-width: 640px) { .eng-pred-grid { grid-template-columns: 1fr; } }
+  .eng-pcard { border: 1px solid var(--border); border-radius: 9px; background: #fff; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .eng-pcard.done { background: #f0fdf4; border-color: #86efac; }
+  .eng-pcard-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; flex-wrap: wrap; }
+  .eng-pcard h4 { font-family: Georgia, serif; font-size: 14.5px; line-height: 1.3; margin: 0; }
+  .eng-pcard-prompt { font-size: 12.5px; color: #2b2926; line-height: 1.45; }
+  .eng-pcard-acts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; }
+  .eng-pcard-acts .btn { flex: 1 1 120px; min-height: 44px; }
+  .eng-ev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }
+  @media (max-width: 640px) { .eng-ev-grid { grid-template-columns: 1fr; } }
+  .eng-ev-card { border: 1px solid var(--border); border-radius: 9px; background: var(--surface); padding: 12px; font-size: 12.5px; line-height: 1.45; min-width: 0; }
+  .eng-ev-card h4 { font-family: Georgia, serif; font-size: 15px; color: var(--primary); margin-bottom: 2px; }
+  .eng-ev-card ul { padding-left: 18px; margin: 6px 0 8px; }
+  .eng-ev-card li { margin-bottom: 4px; overflow-wrap: anywhere; }
+  .eng-phrases { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0 8px; }
+  .eng-phrase { display: inline-block; padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px; background: #fff; font-size: 11.5px; color: var(--primary); }
+  .eng-pacer { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+  @media (max-width: 640px) { .eng-pacer { grid-template-columns: 1fr 1fr; } }
+  .eng-stage-btn {
+    border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink);
+    padding: 8px 10px; text-align: left; font: inherit; font-size: 11.5px; cursor: pointer; min-height: 44px;
+  }
+  .eng-stage-btn strong { display: block; font-size: 12px; }
+  .eng-stage-btn.on { border-color: var(--primary); background: #eef3f9; box-shadow: inset 0 0 0 1px var(--primary); }
+  .eng-stage-btn.past { opacity: 0.65; }
+  .eng-wc-wrap { margin: 8px 0 10px; }
+  .eng-wc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 5px; font-size: 12px; }
+  .eng-wc-track { position: relative; height: 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); overflow: hidden; }
+  .eng-wc-fill { height: 100%; transition: width 0.12s ease; }
+  .eng-wc-fill.ok { background: var(--ok); }
+  .eng-wc-fill.amber { background: #d97706; }
+  .eng-wc-fill.red { background: #b91c1c; }
+  .eng-wc-fill.idle { background: #a8a29e; }
+  .badge.amber { background: #d97706; border-color: #d97706; color: #fff; }
+  .badge.red { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+  .eng-cp-warn {
+    border: 1px solid #b91c1c; border-radius: 8px; background: #fef2f2; color: var(--ink);
+    padding: 9px 12px; margin: 8px 0; font-size: 12.5px; line-height: 1.45;
+  }
+  .eng-cp-warn ul { padding-left: 18px; margin-top: 4px; }
+  .eng-cp-warn li { overflow-wrap: anywhere; font-family: monospace; font-size: 11.5px; }
+  .eng-ta-sm { min-height: 125px; }
+  .eng-q-box { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 10px 12px; margin-bottom: 10px; }
+  .eng-q-box p { font-size: 13.5px; font-weight: 600; margin-bottom: 6px; }
+  .eng-audit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin: 10px 0; }
+  .eng-audit-in { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700; }
+  .eng-audit-in input { width: 100%; min-height: 44px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 7px; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .eng-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  @media (max-width: 760px) { .eng-compare { grid-template-columns: 1fr; } }
+  .eng-col { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 10px 12px; font-size: 13px; line-height: 1.55; min-width: 0; overflow-wrap: anywhere; }
+  .eng-col h5 { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--primary); margin-bottom: 6px; }
+  .eng-col p { margin-bottom: 7px; } .eng-col p:last-child { margin-bottom: 0; }
+  .eng-legacy { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); margin-bottom: 14px; }
+  .eng-legacy > summary { padding: 12px 14px; min-height: 44px; font-family: Georgia, serif; font-size: 14.5px; font-weight: 700; cursor: pointer; }
+  .eng-legacy-in { padding: 0 10px 10px; }
+  .eng-legacy-in .card:last-child { margin-bottom: 0; }
+  .eng-slot-tbl th, .eng-slot-tbl td { font-size: 12px; padding: 7px 8px; }
+  .eng-slot-tbl { min-width: 620px; }
+  .eng-sh-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 8px 0; }
+  @media (max-width: 760px) { .eng-sh-grid { grid-template-columns: 1fr; } }
+  .eng-sh-box { border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px; font-size: 12px; background: #fff; break-inside: avoid; }
+  .eng-sh-box strong { color: var(--primary); }
+  @media print { .eng-slot-tbl { min-width: 0 !important; font-size: 7pt !important; } .eng-slot-tbl th, .eng-slot-tbl td { padding: 2pt 4pt !important; font-size: 7pt !important; } .eng-sh-grid { grid-template-columns: 1fr 1fr !important; } .eng-sh-box { font-size: 7.5pt; padding: 4pt 6pt; } }
+  #engForensicBody .btn { min-height: 44px; }
 </style>
 <script src="./data/p1_quant_gen.js" defer></script>
 </head>
@@ -476,6 +566,12 @@
     </div>
 
     <div class="kpi-grid" id="sprintKpis"></div>
+
+    <div class="card" id="readinessBar">
+      <div class="card-title">Unified 4-Paper Readiness Cockpit</div>
+      <div class="card-sub">Live status synced across Phase 1 Paper 1, Paper 2 Six Pillars, Phase 2 English Forensics, and Interview prep.</div>
+      <div class="rd-grid" id="readinessGrid"></div>
+    </div>
 
     <div class="card">
       <div class="card-title">2026&ndash;27 Seats &amp; Exam Dates</div>
@@ -626,13 +722,28 @@
       <div class="card-sub">Every wrong answer from the study drawers, Phase 1 drills, PYQ Vault and Paper 2 mocks lands here, plus anything you save. A question leaves after you get it right twice here, in separate rounds. A miss resets the count.</div>
       <div id="mvBody"></div>
     </div>
+    <div class="card" id="englishArena">
+      <div class="card-title">Phase 2 Paper 1 (Descriptive English) Forensic &amp; Live Coach</div>
+      <div class="card-sub">28.33% of final merit &middot; 60 min (RC 20m &rarr; Pr&eacute;cis 18m &rarr; Essay 20m &rarr; Sweep 2m) &middot; Target 70&ndash;74 / 100. Live word-count zone bar, 6+ word verbatim copy-paste detector, and autosaved 60-min CBT mocks.</div>
+      <div class="eng-subtabs" id="engSubTabs" role="tablist">
+        <button class="btn sm" data-engtab="blueprint" aria-pressed="true">1. Forensic Blueprint &amp; PYQs</button>
+        <button class="btn sm" data-engtab="predictor" aria-pressed="false">2. 2027 Predictor (16)</button>
+        <button class="btn sm" data-engtab="mocks" aria-pressed="false">3. Full 60-Min CBT Mocks (5)</button>
+        <button class="btn sm" data-engtab="evidence" aria-pressed="false">4. Modular Evidence Packs</button>
+      </div>
+      <div id="engForensicBody">Loading Phase 2 English forensics&hellip;</div>
+    </div>
+
+    <details class="eng-legacy" id="legacyEngWrap">
+      <summary>Legacy Quick Practice: Original Typing Arena &amp; 2-Passage Sim</summary>
+      <div class="eng-legacy-in">
     <div class="card" id="p1Sim">
-      <div class="card-title">Full 60-Min Paper 1 Sim</div>
+      <div class="card-title">Full 60-Min Paper 1 Sim (Legacy)</div>
       <div class="card-sub">Reading comprehension, pr&eacute;cis and essay under one countdown. Move between them freely, as in the exam. Spellcheck and autocorrect stay off, and model answers open only after you submit.</div>
       <div id="simBody"></div>
     </div>
     <div class="card">
-      <div class="card-title">Phase 2 Descriptive English Typing Arena (60 Min &middot; 28.33% Merit)</div>
+      <div class="card-title">Phase 2 Descriptive English Typing Arena (Legacy)</div>
       <div class="card-sub">Pick one task, or all three in stages. Each visit opens a random question you have not written on yet, unless you typed something in the last 3 hours. Essay: aim for 250–270 words, never above 300. Pr&eacute;cis: 30–36% of the passage, with a crisp title. If the paper prints a tighter limit, follow the paper.</div>
       <div class="seg-row" id="arModes"></div>
       <div class="stage-grid" id="arStages"></div>
@@ -676,6 +787,8 @@
       <textarea class="arena-ta" id="arTextarea" aria-label="Typed response" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (draft auto-saved locally)..."></textarea>
       <div id="arModel"></div>
     </div>
+      </div>
+    </details>
 
     <div class="card" id="p2Mock">
       <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 90 min &middot; &minus;0.25 neg)</div>
@@ -725,6 +838,10 @@
 
   <!-- TAB 5: STRATEGY, VACANCY, FUNNEL & DOCS -->
   <section class="tab-panel" id="tab-strategy">
+    <div class="card rd-compact" id="readinessMirror">
+      <div class="card-title">4-Paper Readiness Snapshot</div>
+      <div class="rd-grid" id="readinessMirrorGrid"></div>
+    </div>
     <div class="card">
       <div class="card-title">All-In Sprint Roadmap</div>
       <div class="card-sub" id="planSub"></div>
@@ -863,10 +980,18 @@
       if (Number.isFinite(n)) mastery[k] = Math.min(5, Math.max(0, n));
     });
     const pick = k => isObj(raw[k]) ? raw[k] : {};
+    const ef = pick('engForensics');
+    const engForensics = {
+      practiced: isObj(ef.practiced) ? Object.assign({}, ef.practiced) : {},
+      drafts: isObj(ef.drafts) ? Object.assign({}, ef.drafts) : {},
+      mockActive: isObj(ef.mockActive) && ef.mockActive.mockId ? ef.mockActive : null,
+      mockHistory: Array.isArray(ef.mockHistory) ? ef.mockHistory : [],
+      editorPromptId: typeof ef.editorPromptId === 'string' && ef.editorPromptId ? ef.editorPromptId : null
+    };
     const out = Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
       phase1: pick('phase1'), p1Full: pick('p1Full'), p1GenSnap: pick('p1GenSnap'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
-      mistakes: pick('mistakes'), pyq: pick('pyq'), pyqPaper: pick('pyqPaper'), sim: pick('sim'), focus: raw.focus === true,
+      mistakes: pick('mistakes'), pyq: pick('pyq'), pyqPaper: pick('pyqPaper'), sim: pick('sim'), engForensics, focus: raw.focus === true,
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
@@ -1003,6 +1128,7 @@
 
   function renderAudit() {
     renderSprintHeader();
+    renderReadiness();
     renderBenchmarks();
     calcSim();
 
@@ -1165,7 +1291,7 @@
     const b = drawer.querySelector('[data-focus]');
     if (b) b.setAttribute('aria-pressed', on);
   }
-  function resetModes() { drill = mock = redo = sim = paper = p1f = p1g = null; drTid = null; }
+  function resetModes() { drill = mock = redo = sim = paper = p1f = p1g = eng = null; drTid = null; }
 
   // --- MISTAKES: one store for drawers, drills, PYQs and mocks ---
   // Keys: FIN-01:3 (topic question), P1-2:7 (drill question), P1M1:12 (P1 full mock), P1GEN:id (procedural quant), PYQ-012.
@@ -1472,7 +1598,7 @@
   });
   // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
   const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
-  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null, paper = null, p1f = null, p1g = null, P1FULL = null;
+  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null, paper = null, p1f = null, p1g = null, eng = null, P1FULL = null;
   const fmtScore = v => {
     const r = Math.round(v * 10000) / 10000;
     return Number.isInteger(r) ? String(r) : String(r).replace(/\.?0+$/, '');
@@ -2087,6 +2213,715 @@
     cbtClick(e);
   }
 
+  // --- UNIFIED 4-PAPER READINESS COCKPIT ---
+  function renderReadiness() {
+    const grids = [document.getElementById('readinessGrid'), document.getElementById('readinessMirrorGrid')].filter(Boolean);
+    if (!grids.length || !PORTAL) return;
+    // P1 Paper 1 (Qualifying)
+    const p1h = Array.isArray(state.p1Full.history) ? state.p1Full.history : [];
+    const p1Best = p1h.length ? Math.max(...p1h.map(x => Number(x.score) || 0)) : null;
+    const p1Bdg = p1Best === null ? { cls: '', label: 'Not attempted' } : p1Best >= 45 ? { cls: 'top10', label: 'Safe (≥45)' } : p1Best >= 30 ? { cls: 'ok', label: 'Pass (≥30)' } : { cls: 'below', label: 'Below (<30)' };
+    // P1/P2 Paper 2 (56.67%)
+    const topics = PORTAL.micro_topics_84;
+    const mastered = topics.filter(t => (Number(state.mastery[t.id]) || 0) >= 4).length;
+    const started = topics.filter(t => (Number(state.mastery[t.id]) || 0) >= 1).length;
+    const p2h = Array.isArray(state.mock.history) ? state.mock.history : [];
+    const p2Last = p2h.length ? p2h[p2h.length - 1] : null;
+    const p2Sub = p2Last
+      ? `Latest mock: ${fmtScore(Number(p2Last.score) || 0)}/100${Number(p2Last.right) + Number(p2Last.wrong) > 0 ? ` · ${Math.round(Number(p2Last.right) / (Number(p2Last.right) + Number(p2Last.wrong)) * 100)}% acc` : ''}`
+      : `${started}/${topics.length} started (Lv ≥1) · No P2 mock yet`;
+    // P2 Paper 1 English (28.33%)
+    const ef = state.engForensics || {};
+    const predDone = Object.keys(ef.practiced || {}).filter(k => ef.practiced[k]).length;
+    const emh = Array.isArray(ef.mockHistory) ? ef.mockHistory : [];
+    const uniqMocks = new Set(emh.map(x => x.mockId)).size;
+    const scoredMocks = emh.filter(x => Number.isFinite(Number(x.total)) && Number(x.total) >= 0 && x.scored !== false);
+    const engBest = scoredMocks.length ? Math.max(...scoredMocks.map(x => Number(x.total))) : null;
+    const engBdg = engBest === null ? { cls: '', label: 'Target 70–74' } : engBest >= 70 ? { cls: 'air1', label: 'In Target Zone' } : engBest >= 60 ? { cls: 'sel', label: 'Building' } : { cls: 'below', label: 'Needs Work' };
+    // P3 Interview (15%)
+    const intQs = Array.isArray(PORTAL.interview_prep) ? PORTAL.interview_prep.length : 0;
+    const html = `
+      <div class="rd-tile">
+        <div class="rd-tile-top"><span class="rd-lbl">P1 Paper 1 &middot; Qualifying</span><span class="badge ${p1Bdg.cls}">${esc(p1Bdg.label)}</span></div>
+        <div class="rd-val">${p1Best === null ? '-- / 100' : `${fmtScore(p1Best)} / 100`}</div>
+        <div class="rd-sub">${p1h.length ? `${p1h.length} full mock${p1h.length === 1 ? '' : 's'} logged · Pass 30 / Safe 45` : 'Qualifying only (0% final weight)'}</div>
+        <a class="btn sm rd-link" href="#p1">Open Phase 1 Mocks &rarr;</a>
+      </div>
+      <div class="rd-tile">
+        <div class="rd-tile-top"><span class="rd-lbl">Paper 2 &middot; 56.67% Merit</span><span class="badge ${mastered >= 60 ? 'air1' : mastered >= 30 ? 'top10' : ''}">${started}/${topics.length} started</span></div>
+        <div class="rd-val">${mastered} / ${topics.length} Mastered</div>
+        <div class="rd-sub">${esc(p2Sub)}</div>
+        <a class="btn sm rd-link" href="#vault">Open 84-Topic Vault &rarr;</a>
+      </div>
+      <div class="rd-tile">
+        <div class="rd-tile-top"><span class="rd-lbl">P2 English &middot; 28.33% Merit</span><span class="badge ${engBdg.cls}">${esc(engBdg.label)}</span></div>
+        <div class="rd-val">${engBest === null ? `${predDone}/16 Prompts` : `${fmtScore(engBest)} / 100`}</div>
+        <div class="rd-sub">Predictor ${predDone}/16 practiced · Full mocks ${uniqMocks}/5</div>
+        <a class="btn sm primary rd-link" href="#english">Open English Forensics &rarr;</a>
+      </div>
+      <div class="rd-tile">
+        <div class="rd-tile-top"><span class="rd-lbl">P3 Interview &middot; 15% Merit</span><span class="badge">Target 11.5/15</span></div>
+        <div class="rd-val">11.5 / 15</div>
+        <div class="rd-sub">1 mark = 1.76 Paper 2 marks · ${intQs} practice prompts</div>
+        <a class="btn sm rd-link" href="#interview">Open Interview Prep &rarr;</a>
+      </div>`;
+    grids.forEach(g => { g.innerHTML = html; });
+  }
+
+  // --- PHASE 2 PAPER 1 (DESCRIPTIVE ENGLISH) FORENSIC & LIVE COACH ---
+  const ENG_STAGES = [
+    { key: 'rc', label: 'RC', mins: 20, desc: '5 Qs × 8m' },
+    { key: 'precis', label: 'Précis', mins: 18, desc: '140–160w' },
+    { key: 'essay', label: 'Essay', mins: 20, desc: '250–270w' },
+    { key: 'sweep', label: 'Final Sweep', mins: 2, desc: 'Title & Flags' }
+  ];
+  const ENG_BUCKETS = ['Finance & Corporate', 'Tech & Digital', 'Org & Workplace', 'Socio-Eco & Infra'];
+  let ENGF = null, engTab = 'blueprint', engBucket = 'ALL', engTimer = null;
+  const loadEngForensics = () => ENGF = ENGF || fetch('./data/p2_english_forensics.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .catch(err => { ENGF = null; throw err; });
+
+  function engNormTokens(t) {
+    return String(t || '').toLowerCase().replace(/[^a-z0-9\s]+/g, ' ').trim().split(/\s+/).filter(Boolean);
+  }
+  function findVerbatim6Grams(srcText, usrText, n = 6) {
+    const src = engNormTokens(srcText), usr = engNormTokens(usrText);
+    if (src.length < n || usr.length < n) return [];
+    const set = new Set();
+    for (let i = 0; i <= src.length - n; i++) set.add(src.slice(i, i + n).join(' '));
+    const spans = [];
+    for (let j = 0; j <= usr.length - n; j++) {
+      if (set.has(usr.slice(j, j + n).join(' '))) {
+        if (spans.length && j <= spans[spans.length - 1][1]) spans[spans.length - 1][1] = j + n;
+        else spans.push([j, j + n]);
+      }
+    }
+    const seen = new Set(), out = [];
+    for (const [a, b] of spans) {
+      const ph = usr.slice(a, b).join(' ');
+      if (!seen.has(ph)) { seen.add(ph); out.push(ph); }
+    }
+    return out;
+  }
+  function engWcZone(kind, n) {
+    const spec = kind === 'essay' ? { lo: 250, hi: 270, m: 15, lbl: '250–270w' }
+      : kind === 'precis' ? { lo: 140, hi: 160, m: 15, lbl: '140–160w' }
+      : { lo: 50, hi: 75, m: 8, lbl: '50–75w/Q' };
+    const pct = Math.min(100, Math.round(n / (spec.hi + spec.m) * 100));
+    if (!n) return { cls: 'idle', bdg: '', msg: 'Target ' + spec.lbl, pct: 0, lbl: spec.lbl };
+    if (n >= spec.lo && n <= spec.hi) return { cls: 'ok', bdg: 'air1', msg: 'In target zone', pct, lbl: spec.lbl };
+    if (n >= spec.lo - spec.m && n <= spec.hi + spec.m) {
+      return { cls: 'amber', bdg: 'amber', msg: n < spec.lo ? `${spec.lo - n} short (near)` : `${n - spec.hi} over (near)`, pct, lbl: spec.lbl };
+    }
+    return { cls: 'red', bdg: 'red', msg: n < spec.lo ? `${spec.lo - n} short` : `${n - spec.hi} over`, pct, lbl: spec.lbl };
+  }
+  function engWcBarHtml(kind, n, prefix) {
+    const z = engWcZone(kind, n);
+    return `<div class="eng-wc-wrap" id="${prefix}Wrap">
+      <div class="eng-wc-top">
+        <span class="badge ${z.bdg}" id="${prefix}Badge">${n} word${n === 1 ? '' : 's'} &middot; ${esc(z.msg)}</span>
+        <span class="sub">Green: ${z.lbl} &middot; Amber: &plusmn;${kind === 'rc' ? 8 : 15}w</span>
+      </div>
+      <div class="eng-wc-track"><div class="eng-wc-fill ${z.cls}" id="${prefix}Fill" style="width:${z.pct}%;"></div></div>
+    </div>`;
+  }
+  function updateEngWcBar(kind, n, prefix) {
+    const z = engWcZone(kind, n);
+    const b = document.getElementById(prefix + 'Badge'), f = document.getElementById(prefix + 'Fill');
+    if (b) { b.className = 'badge ' + z.bdg; b.textContent = `${n} word${n === 1 ? '' : 's'} · ${z.msg}`; }
+    if (f) { f.className = 'eng-wc-fill ' + z.cls; f.style.width = z.pct + '%'; }
+  }
+  function engCpWarnHtml(phrases) {
+    if (!phrases.length) return '';
+    return `<div class="eng-cp-warn"><strong>Copy-Paste Alert (${phrases.length} match${phrases.length === 1 ? '' : 'es'} &ge; 6 consecutive words):</strong> Paraphrase to avoid losing marks.<ul>${phrases.map(p => `<li>&ldquo;${esc(p)}&rdquo;</li>`).join('')}</ul></div>`;
+  }
+  function engParasHtml(text) {
+    return String(text || '').split(/\n\n+/).map(p => p.trim()).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+  }
+  function initEngForensics() {
+    const tabs = document.getElementById('engSubTabs');
+    if (tabs) tabs.addEventListener('click', e => {
+      const b = e.target.closest('[data-engtab]');
+      if (!b) return;
+      engTab = b.dataset.engtab;
+      tabs.querySelectorAll('[data-engtab]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.engtab === engTab)));
+      renderEngArena();
+    });
+    const body = document.getElementById('engForensicBody');
+    if (body) body.addEventListener('click', e => {
+      const fb = e.target.closest('[data-engbucket]');
+      if (fb) { engBucket = fb.dataset.engbucket; renderEngArena(); return; }
+      const mp = e.target.closest('[data-engprac]');
+      if (mp) {
+        const pid = mp.dataset.engprac;
+        commit(s => {
+          const pr = Object.assign({}, s.engForensics.practiced);
+          if (pr[pid]) delete pr[pid]; else pr[pid] = true;
+          s.engForensics = Object.assign({}, s.engForensics, { practiced: pr });
+        });
+        renderEngArena(); renderReadiness();
+        return;
+      }
+      const ed = e.target.closest('[data-engedit]');
+      if (ed) { openEngEssayEditor(ed.dataset.engedit); return; }
+      const mk = e.target.closest('[data-engmock]');
+      if (mk) { openEngMock(mk.dataset.engmock); return; }
+      const rev = e.target.closest('[data-engrev]');
+      if (rev) {
+        const idx = Number(rev.dataset.engrev);
+        const h = state.engForensics.mockHistory[idx];
+        if (h) openEngMockResult(h);
+        return;
+      }
+      if (e.target.closest('[data-engretry]')) { renderEngArena(); }
+    });
+    renderEngArena();
+  }
+  function renderEngArena() {
+    const body = document.getElementById('engForensicBody');
+    if (!body) return;
+    document.querySelectorAll('#engSubTabs [data-engtab]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.engtab === engTab)));
+    loadEngForensics().then(d => {
+      if (engTab === 'blueprint') body.innerHTML = renderEngBlueprint(d);
+      else if (engTab === 'predictor') body.innerHTML = renderEngPredictor(d);
+      else if (engTab === 'mocks') body.innerHTML = renderEngMocks(d);
+      else body.innerHTML = renderEngEvidence(d);
+    }).catch(err => {
+      body.innerHTML = `<div class="alert-box">Could not load Phase 2 English forensics (${esc(err.message)}). <button class="btn sm" data-engretry>Retry</button></div>`;
+    });
+  }
+  function renderEngBlueprint(d) {
+    const pm = d.pyqMatrix || {}, cycles = Array.isArray(pm.cycles) ? pm.cycles : [], bp = d.blueprints || {};
+    const slotRow = c => {
+      const sl = c.slots || {};
+      return `<tr><td><strong>${esc(c.cycle)}</strong><div class="sub">${esc(c.examWindow || '')}</div></td>
+        <td>${esc(sl.financeCorp || '—')}</td><td>${esc(sl.techDigital || '—')}</td>
+        <td>${esc(sl.orgWorkplace || '—')}</td><td>${esc(sl.socioEcoInfra || '—')}</td>
+        <td>${esc(c.precisTopic || '—')}</td><td>${esc(c.rcTopic || '—')}</td></tr>`;
+    };
+    const renderList = arr => Array.isArray(arr) && arr.length ? `<ul>${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    const renderPlaybook = (title, obj) => {
+      if (!obj) return '';
+      const meta = [];
+      ['format', 'targetWords', 'marks', 'timeBudget', 'titleRule', 'structure', 'answerFormula'].forEach(k => {
+        if (obj[k] !== undefined && obj[k] !== null && obj[k] !== '') {
+          meta.push(`<div><strong>${esc(k.replace(/([A-Z])/g, ' $1').replace(/^./, s => s.toUpperCase()))}:</strong> ${esc(obj[k])}</div>`);
+        }
+      });
+      const paras = Array.isArray(obj.paragraphs) ? `<div style="margin-top:6px;"><strong>Paragraph Budget</strong><ul>${obj.paragraphs.map(p => `<li><strong>${esc(p.para || '')}</strong> (${esc(p.words || '')}${p.sentences ? ', ' + esc(p.sentences) : ''}): ${esc(p.job || p.goal || '')}</li>`).join('')}</ul></div>` : '';
+      const flow = Array.isArray(obj.flow) ? `<div style="margin-top:6px;"><strong>Single-Paragraph Flow</strong><ul>${obj.flow.map(p => `<li><strong>${esc(p.block || '')}</strong> (${esc(p.words || '')}): ${esc(p.job || '')}</li>`).join('')}</ul></div>` : '';
+      const arch = Array.isArray(obj.archetypes) ? `<div style="margin-top:6px;"><strong>5 Recurring Archetypes</strong><ul>${obj.archetypes.map(a => `<li><strong>${esc(a.name || '')}:</strong> <em>${esc(a.cue || '')}</em> — ${esc(a.strategy || '')}</li>`).join('')}</ul></div>` : '';
+      const hard = Array.isArray(obj.hardRules) ? `<div style="margin-top:6px;"><strong>Hard Rules</strong>${renderList(obj.hardRules)}</div>` : '';
+      const ibps = Array.isArray(obj.ibpsTypingRules) ? `<div style="margin-top:6px;"><strong>IBPS Console Rules</strong>${renderList(obj.ibpsTypingRules)}</div>` : '';
+      const dos = Array.isArray(obj.dos) ? `<div style="margin-top:6px;"><strong>Do</strong>${renderList(obj.dos)}</div>` : '';
+      const donts = Array.isArray(obj.donts) ? `<div style="margin-top:6px;"><strong>Avoid</strong>${renderList(obj.donts)}</div>` : '';
+      return `<div class="eng-bp-box"><h4>${esc(title)}</h4>${meta.join('')}${paras}${flow}${arch}${hard}${dos}${donts}${ibps}</div>`;
+    };
+    const sm = pm.scoreMath;
+    const smHtml = sm ? `<div class="eng-math">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+        <strong>Score-Math Blueprint: ${esc(sm.targetTotal || (d.meta && d.meta.targetScore) || '70–74 / 100')}</strong>
+        ${sm.sumRange ? `<span class="badge top10">${esc(sm.sumRange)}</span>` : ''}
+      </div>
+      <div>${esc(sm.finalMarkValue || '')}</div>
+      ${sm.benchmark2025_26 ? `<div class="sub" style="margin-top:2px;">${esc(sm.benchmark2025_26)}</div>` : ''}
+      ${Array.isArray(sm.components) ? `<div class="tbl-wrap" style="margin-top:8px;"><table class="eng-slot-tbl"><thead><tr><th>Section</th><th>Max</th><th>Target Band</th><th>Final Marks</th><th>Execution Lever</th></tr></thead><tbody>${sm.components.map(c => `<tr><td><strong>${esc(c.section)}</strong></td><td>${c.maxMarks}</td><td><strong>${esc(c.targetBand)}</strong> <span class="sub">(${esc(c.pctTarget || '')})</span></td><td>${esc(c.finalMarks || '')}</td><td>${esc(c.lever || '')}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      ${sm.finalContributionRange ? `<div class="sub" style="margin-top:6px;"><strong>Final Merit Contribution:</strong> ${esc(sm.finalContributionRange)}</div>` : ''}
+    </div>` : '';
+    const slotSum = Array.isArray(pm.slotSummary) ? `<div class="eng-bp-grid" style="margin-bottom:12px;">${pm.slotSummary.map(s => `<div class="eng-bp-box"><h4>${esc(s.bucket || '')}</h4><div class="sub" style="margin-bottom:4px;"><strong>Past:</strong> ${esc(s.historicalSignal || '')}</div><div>${esc(s.whyOneFrameWorks || '')}</div></div>`).join('')}</div>` : '';
+    return `${smHtml}
+      <div class="sub" style="margin-bottom:6px;"><strong>2018–2026 4-Slot PYQ Matrix</strong> &middot; ${esc((d.meta && d.meta.basis) || 'Memory-based recalled themes clearly labeled.')}</div>
+      <div class="tbl-wrap" style="margin-bottom:12px;"><table class="eng-slot-tbl"><thead><tr><th>Cycle</th><th>Finance &amp; Corp</th><th>Tech &amp; Digital</th><th>Org &amp; Workplace</th><th>Socio-Eco &amp; Infra</th><th>Pr&eacute;cis</th><th>RC</th></tr></thead><tbody>${cycles.map(slotRow).join('')}</tbody></table></div>
+      ${slotSum}
+      <div class="eng-bp-grid">
+        ${renderPlaybook('Essay Playbook (30m · 250–270w)', bp.essay)}
+        ${renderPlaybook('Précis Playbook (30m · 140–160w)', bp.precis)}
+        ${renderPlaybook('RC Playbook (40m · 5 Qs × 8m)', bp.rc)}
+      </div>`;
+  }
+  function renderEngPredictor(d) {
+    const items = Array.isArray(d.predictor2027) ? d.predictor2027 : [];
+    const prac = state.engForensics.practiced || {};
+    const doneCnt = items.filter(x => prac[x.id]).length;
+    const filtered = engBucket === 'ALL' ? items : items.filter(x => x.bucket === engBucket);
+    const pills = ['ALL'].concat(ENG_BUCKETS).map(b => `<button class="btn sm" data-engbucket="${esc(b)}" aria-pressed="${engBucket === b}">${b === 'ALL' ? `All (${items.length})` : `${esc(b)} (${items.filter(x => x.bucket === b).length})`}</button>`).join('');
+    const probCls = t => /very/i.test(t) ? 'air1' : /high/i.test(t) ? 'top10' : '';
+    const cards = filtered.map(p => {
+      const isDone = !!prac[p.id];
+      const hasDraft = !!(state.engForensics.drafts && state.engForensics.drafts[p.id] && String(state.engForensics.drafts[p.id].text || '').trim());
+      return `<div class="eng-pcard${isDone ? ' done' : ''}">
+        <div class="eng-pcard-head">
+          <span class="badge ${probCls(p.probabilityTag)}">${esc(p.probabilityTag || 'Watchlist')}</span>
+          <span class="badge">${esc(p.bucket)}</span>
+        </div>
+        <h4>${esc(p.id)} &middot; ${esc(p.title)}</h4>
+        <div class="eng-pcard-prompt">${esc(p.prompt)}</div>
+        ${p.paper2Overlap ? `<div><a class="btn sm" href="#topic=${encodeURIComponent(p.paper2Overlap)}">Paper 2 Link: ${esc(p.paper2Overlap)}${p.paper2Label ? ' · ' + esc(p.paper2Label) : ''} &rarr;</a></div>` : ''}
+        <details class="model" style="margin-top:2px;">
+          <summary>Skeleton, Anchors &amp; Model Essay (${Number(p.modelWords) || wordsIn(p.modelEssay)}w)</summary>
+          <div class="model-in">
+            ${Array.isArray(p.paraSkeleton) ? `<p><strong>4-Paragraph Skeleton</strong></p><ol style="padding-left:18px;font-size:12.5px;margin-bottom:8px;">${p.paraSkeleton.map(s => `<li style="margin-bottom:4px;">${esc(s)}</li>`).join('')}</ol>` : ''}
+            ${Array.isArray(p.dataAnchors) ? `<p><strong>India 2025–26 Data Anchors</strong></p><ul style="padding-left:18px;font-size:12.5px;margin-bottom:8px;">${p.dataAnchors.map(a => `<li style="margin-bottom:4px;">${esc(a)}</li>`).join('')}</ul>` : ''}
+            <p><strong>Model Essay (${Number(p.modelWords) || wordsIn(p.modelEssay)} words)</strong></p>
+            <div style="font-size:13px;line-height:1.55;">${engParasHtml(p.modelEssay)}</div>
+          </div>
+        </details>
+        <div class="eng-pcard-acts">
+          <button class="btn sm primary" data-engedit="${esc(p.id)}">${hasDraft ? 'Resume Essay Draft' : 'Practice This Prompt'}</button>
+          <button class="btn sm${isDone ? ' accent' : ''}" data-engprac="${esc(p.id)}">${isDone ? '✓ Practiced' : 'Mark Practiced'}</button>
+        </div>
+      </div>`;
+    }).join('');
+    return `<div class="sub" style="margin-bottom:8px;"><strong>${doneCnt} / ${items.length}</strong> prompts marked practiced. 4 prompts per orthogonal bucket — mastering 1 frame per bucket covers virtually every exam paper.</div>
+      <div class="seg-row">${pills}</div>
+      <div class="eng-pred-grid">${cards}</div>`;
+  }
+  function renderEngMocks(d) {
+    const mocks = Array.isArray(d.fullMocks) ? d.fullMocks : [];
+    const act = state.engForensics.mockActive;
+    const hist = Array.isArray(state.engForensics.mockHistory) ? state.engForensics.mockHistory : [];
+    const cards = mocks.map(m => {
+      const runs = hist.filter(x => x.mockId === m.id && x.scored !== false && Number.isFinite(Number(x.total)));
+      const best = runs.length ? Math.max(...runs.map(x => Number(x.total))) : null;
+      const isAct = act && act.mockId === m.id;
+      const bCls = best === null ? '' : best >= 70 ? 'air1' : best >= 60 ? 'sel' : 'below';
+      return `<div class="p1-mock-card">
+        <strong>${esc(m.id)} &middot; ${esc(m.title)}</strong>
+        <span class="sub">${esc(m.theme || '')} &middot; ${m.minutes || 60} min &middot; ${m.marksTotal || 100} marks</span>
+        <div class="p1-mock-meta">${best !== null ? `Best <strong>${fmtScore(best)}/100</strong> <span class="badge ${bCls}">${best >= 70 ? 'Target Hit' : 'Target 70–74'}</span>` : 'Not scored yet'} ${isAct ? '<span class="badge sel">In progress</span>' : ''}</div>
+        <button class="btn${isAct ? ' accent' : ' primary'}" data-engmock="${esc(m.id)}">${isAct ? `Resume ${esc(m.id)}` : `Start ${esc(m.id)}`}</button>
+      </div>`;
+    }).join('');
+    const hHtml = hist.length ? `<div style="margin-top:14px;"><strong style="font-size:13px;">Completed English Mock Runs (${hist.length})</strong>${hist.map((x, i) => ({ x, i })).slice(-6).reverse().map(({ x, i }) => `<div class="mk-row"><span><strong>${esc(x.mockId)} · ${x.scored === false ? 'Unscored draft' : `${fmtScore(Number(x.total) || 0)}/100`}</strong><br>${mockDate(x.at)} · RC ${x.words?.rcTotal || 0}w · Précis ${x.words?.precis || 0}w · Essay ${x.words?.essay || 0}w · ${Number(x.cpFlags) || 0} copy-paste flag${x.cpFlags === 1 ? '' : 's'}</span><button class="btn sm" data-engrev="${i}">Review / Score</button></div>`).join('')}</div>` : '';
+    return `<div class="p1-mock-grid">${cards}</div>${hHtml}`;
+  }
+  function renderEngEvidence(d) {
+    const packs = Array.isArray(d.evidencePacks) ? d.evidencePacks : [];
+    return `<div class="eng-ev-grid">${packs.map(pk => `<div class="eng-ev-card">
+      <div class="eng-pcard-head"><h4>${esc(pk.bucket)}</h4><span class="badge">${Number(pk.revisionMins) || 15} min</span></div>
+      <div class="sub" style="margin-bottom:6px;">${esc(pk.tagline || '')}</div>
+      <strong>Verified India 2025–26 Anchors</strong>
+      <ul>${(pk.facts || []).map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+      <strong>Regulator-Grade Framing Phrases</strong>
+      <div class="eng-phrases">${(pk.phrases || []).map(ph => `<span class="eng-phrase">${esc(ph)}</span>`).join('')}</div>
+      <strong>Common Traps</strong>
+      <ul>${(pk.traps || []).map(tr => `<li>${esc(tr)}</li>`).join('')}</ul>
+    </div>`).join('')}</div>`;
+  }
+
+  // --- LIVE CBT WRITING EDITOR (PREDICTOR ESSAY + FULL 60-MIN MOCKS) ---
+  function stopEngTimer() { clearInterval(engTimer); engTimer = null; }
+  function engAttachQuirks(el, warnEl) {
+    el.addEventListener('keydown', e => {
+      if (!eng || !eng.quirks || e.key !== 'Enter') return;
+      const pos = el.selectionStart || 0;
+      if (pos > 0 && el.value[pos - 1] === ' ' && warnEl) warnEl.style.display = 'block';
+    });
+    el.addEventListener('wheel', e => {
+      if (eng && eng.quirks) e.preventDefault();
+    }, { passive: false });
+  }
+  function engStagePacerHtml(activeKey, secLeft, running, isEssayOnly) {
+    const stBtns = ENG_STAGES.map((st, idx) => {
+      const aIdx = ENG_STAGES.findIndex(x => x.key === activeKey);
+      const cls = st.key === activeKey ? ' on' : (idx < aIdx && !isEssayOnly ? ' past' : '');
+      return `<button type="button" class="eng-stage-btn${cls}" ${isEssayOnly ? 'disabled' : `data-engstage="${st.key}"`}><strong>${idx + 1}. ${esc(st.label)} (${st.mins}m)</strong><span>${esc(st.desc)}</span></button>`;
+    }).join('');
+    return `<div class="eng-pacer">${stBtns}</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
+        <span class="badge" id="engPacerTime" style="font-size:13px;padding:6px 11px;font-variant-numeric:tabular-nums;">${clock(secLeft)}</span>
+        <button type="button" class="btn sm primary" data-engclk="start" ${running ? 'disabled' : ''}>${running ? 'Running' : 'Start'}</button>
+        <button type="button" class="btn sm" data-engclk="pause" ${!running ? 'disabled' : ''}>Pause</button>
+        <button type="button" class="btn sm" data-engclk="reset">Reset</button>
+        <label class="chk-pill" style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);min-height:44px;">
+          <input type="checkbox" id="engQuirks" ${eng.quirks ? 'checked' : ''} /> IBPS quirks
+        </label>
+      </div>`;
+  }
+  function openEngEssayEditor(promptId) {
+    resetModes();
+    stopEngTimer();
+    frame('2027 Predictor · Essay Editor', promptId, '<div class="dq-time" id="engHeadTime" role="timer">20:00</div>', 'wide');
+    loadEngForensics().then(d => {
+      const p = (d.predictor2027 || []).find(x => x.id === promptId);
+      if (!p) { document.getElementById('drBody').innerHTML = '<p>Prompt not found.</p>'; return; }
+      const saved = (state.engForensics.drafts && state.engForensics.drafts[promptId]) ? String(state.engForensics.drafts[promptId].text || '') : '';
+      eng = { mode: 'essay', running: false, data: d, prompt: p, text: saved, stage: 'essay', secLeft: 20 * 60, end: 0, quirks: true };
+      commit(s => { s.engForensics = Object.assign({}, s.engForensics, { editorPromptId: promptId }); });
+      renderEngEssayEditor();
+    }).catch(err => { document.getElementById('drBody').innerHTML = `<p>Could not load prompt (${esc(err.message)}).</p>`; });
+  }
+  function renderEngEssayEditor() {
+    const p = eng.prompt, n = wordsIn(eng.text), isDone = !!state.engForensics.practiced[p.id];
+    const hdr = document.getElementById('drTitle'); if (hdr) hdr.textContent = `${p.id}: ${p.title}`;
+    setBar(`<button class="btn" data-engprac-ed>${isDone ? '✓ Practiced' : 'Mark Practiced'}</button><button class="btn accent" data-engsub-ed>Compare vs Model</button>`);
+    document.getElementById('drBody').innerHTML = `${engStagePacerHtml('essay', eng.secLeft, eng.running, true)}
+      <div class="card soft" style="padding:12px;margin-bottom:10px;">
+        <div class="seg-row" style="margin-bottom:6px;"><span class="badge">${esc(p.bucket)}</span><span class="badge">${esc(p.probabilityTag)}</span>${p.paper2Overlap ? `<a class="btn sm" href="#topic=${encodeURIComponent(p.paper2Overlap)}">${esc(p.paper2Overlap)} &rarr;</a>` : ''}</div>
+        <div style="font-family:Georgia,serif;font-size:15.5px;font-weight:700;">${esc(p.prompt)}</div>
+        <details class="model" style="margin-top:8px;"><summary>Show 4-Para Skeleton &amp; Data Anchors</summary><div class="model-in">
+          <ol style="padding-left:18px;font-size:12.5px;margin-bottom:6px;">${(p.paraSkeleton || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+          <ul style="padding-left:18px;font-size:12.5px;">${(p.dataAnchors || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        </div></details>
+      </div>
+      ${engWcBarHtml('essay', n, 'engEdWc')}
+      <div id="engBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;"><strong>IBPS Quirks Warning:</strong> Trailing space before Enter detected. Avoid Space + Enter in the live console.</div>
+      <textarea class="arena-ta" id="engEdTa" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false" placeholder="Write your 250–270 word SEBI Grade A essay here (autosaved locally)..."></textarea>
+      <div id="engEdCompare"></div>`;
+    const ta = document.getElementById('engEdTa');
+    ta.value = eng.text;
+    engAttachQuirks(ta, document.getElementById('engBugWarn'));
+    ta.addEventListener('input', () => {
+      eng.text = ta.value;
+      updateEngWcBar('essay', wordsIn(ta.value), 'engEdWc');
+      if (!/ \n/.test(ta.value)) document.getElementById('engBugWarn').style.display = 'none';
+      const pid = eng.prompt.id;
+      commit(s => {
+        const dr = Object.assign({}, s.engForensics.drafts);
+        if (ta.value) dr[pid] = { text: ta.value, updatedAt: Date.now() }; else delete dr[pid];
+        s.engForensics = Object.assign({}, s.engForensics, { drafts: dr });
+      });
+    });
+    const qk = document.getElementById('engQuirks');
+    if (qk) qk.addEventListener('change', () => { eng.quirks = qk.checked; if (!eng.quirks) document.getElementById('engBugWarn').style.display = 'none'; });
+  }
+  function openEngMock(mockId) {
+    resetModes();
+    stopEngTimer();
+    frame('Phase 2 Paper 1 · CBT Mock', mockId, '<div class="dq-time" id="engHeadTime" role="timer">60:00</div>', 'wide');
+    loadEngForensics().then(d => {
+      const m = (d.fullMocks || []).find(x => x.id === mockId);
+      if (!m) { document.getElementById('drBody').innerHTML = '<p>Mock not found.</p>'; return; }
+      const act = state.engForensics.mockActive;
+      if (act && act.mockId === mockId) {
+        const draft = {
+          mockId,
+          at: Number(act.at) || Date.now(),
+          stage: act.stage || 'rc',
+          rc: isObj(act.rc) ? Object.assign({}, act.rc) : {},
+          precisTitle: String(act.precisTitle || ''),
+          precis: String(act.precis || ''),
+          essayId: act.essayId || (m.essayOptions && m.essayOptions[0] && m.essayOptions[0].predictorId) || '',
+          essay: String(act.essay || ''),
+          secLeft: Number.isFinite(Number(act.secLeft)) ? Math.max(0, Number(act.secLeft)) : (m.minutes || 60) * 60
+        };
+        eng = { mode: 'mock', running: false, data: d, mock: m, draft, stage: draft.stage, secLeft: draft.secLeft, end: 0, quirks: true };
+        renderEngMockStage();
+        return;
+      }
+      eng = { mode: 'mock-intro', running: false, data: d, mock: m, quirks: true };
+      const opts = (m.essayOptions || []).map((o, i) => `<label style="display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);margin-bottom:6px;cursor:pointer;">
+        <input type="radio" name="engMockEssay" value="${esc(o.predictorId)}" ${i === 0 ? 'checked' : ''} style="margin-top:3px;min-width:18px;min-height:18px;" />
+        <span><strong>${esc(o.bucket)}</strong> (${esc(o.predictorId)})<br><span class="sub" style="font-size:12.5px;color:var(--ink);">${esc(o.prompt)}</span></span></label>`).join('');
+      const otherNote = act ? `<div class="alert-box">Starting ${esc(m.id)} will replace your in-progress ${esc(act.mockId)} draft.</div>` : '';
+      document.getElementById('drBody').innerHTML = `${otherNote}
+        <h3>${esc(m.id)}: ${esc(m.title)}</h3>
+        <p class="sub" style="margin-bottom:10px;">${esc(m.theme || '')} &middot; 60 min (RC 20m &rarr; Pr&eacute;cis 18m &rarr; Essay 20m &rarr; Final Sweep 2m) &middot; 100 marks. Spellcheck, autocomplete and autocorrect stay off.</p>
+        <p style="font-size:13px;font-weight:700;margin-bottom:6px;">Choose 1 of the 4 Essay options (you can switch during the mock):</p>
+        ${opts}
+        <button class="btn primary" data-engmock-start style="min-height:48px;margin-top:8px;">Start 60-Min CBT Mock</button>`;
+    }).catch(err => { document.getElementById('drBody').innerHTML = `<p>Could not load mock (${esc(err.message)}).</p>`; });
+  }
+  function saveEngMockDraft() {
+    if (!eng || eng.mode !== 'mock') return;
+    eng.draft.stage = eng.stage;
+    eng.draft.secLeft = eng.secLeft;
+    const snap = JSON.parse(JSON.stringify(eng.draft));
+    commit(s => { s.engForensics = Object.assign({}, s.engForensics, { mockActive: snap }); });
+  }
+  function engComputeAudit(m, draft) {
+    const rcQs = (m.rc && m.rc.questions) || [];
+    const rcWords = rcQs.map(q => wordsIn(draft.rc[q.id] || ''));
+    const rcTotal = rcWords.reduce((a, b) => a + b, 0);
+    const prWords = wordsIn(draft.precis || '');
+    const esWords = wordsIn(draft.essay || '');
+    const rcCp = rcQs.map(q => ({ id: q.id, phrases: findVerbatim6Grams(m.rc.passage || '', draft.rc[q.id] || '') }));
+    const prCp = findVerbatim6Grams(m.precis.passage || '', draft.precis || '');
+    const cpFlags = prCp.length + rcCp.reduce((a, x) => a + x.phrases.length, 0);
+    const missingTitle = !String(draft.precisTitle || '').trim();
+    return { rcWords, rcTotal, prWords, esWords, rcCp, prCp, cpFlags, missingTitle };
+  }
+  function renderEngMockStage() {
+    const m = eng.mock, dr = eng.draft, st = eng.stage;
+    const hdr = document.getElementById('drTitle'); if (hdr) hdr.textContent = `${m.id}: ${m.title}`;
+    const order = ENG_STAGES.map(x => x.key), idx = order.indexOf(st);
+    setBar(`<button class="btn" data-engstage="${order[(idx + order.length - 1) % order.length]}">Prev Stage</button><button class="btn accent" data-engmock-sub>Submit Mock</button><button class="btn primary" data-engstage="${order[(idx + 1) % order.length]}">Next Stage</button>`);
+    let main = '';
+    if (st === 'rc') {
+      const qs = (m.rc && m.rc.questions) || [];
+      main = `<div class="sim">
+        <div><strong style="font-size:15px;">RC: ${esc(m.rc.title || '')}</strong> <span class="badge">${m.rc.sourceWords || wordsIn(m.rc.passage)}w</span><div class="passage" style="margin-top:8px;">${engParasHtml(m.rc.passage)}</div></div>
+        <div><div id="engBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;"><strong>IBPS Quirks Warning:</strong> Trailing space before Enter detected.</div>
+        ${qs.map((q, i) => {
+          const val = dr.rc[q.id] || '', cp = findVerbatim6Grams(m.rc.passage, val);
+          return `<div class="eng-q-box"><p>Q${i + 1} (${esc(q.archetype || '8m')}): ${esc(q.q)}</p>
+            ${engWcBarHtml('rc', wordsIn(val), 'engRcWc' + i)}
+            <div id="engRcCp${i}">${engCpWarnHtml(cp)}</div>
+            <textarea class="arena-ta eng-ta-sm" data-engrcq="${esc(q.id)}" data-engidx="${i}" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false" placeholder="Write 50–75 paraphrased words (no 6+ word copying)..."></textarea></div>`;
+        }).join('')}</div></div>`;
+    } else if (st === 'precis') {
+      const cp = findVerbatim6Grams(m.precis.passage, dr.precis);
+      main = `<div class="sim">
+        <div><strong style="font-size:15px;">Pr&eacute;cis: ${esc(m.precis.title || '')}</strong> <span class="badge">${m.precis.sourceWords || wordsIn(m.precis.passage)}w</span><div class="passage" style="margin-top:8px;">${engParasHtml(m.precis.passage)}</div></div>
+        <div>
+          <label style="display:block;font-size:12.5px;font-weight:700;margin-bottom:6px;">Pr&eacute;cis Title (3–6 words, noun phrase)
+            <input class="in" id="engPrTitle" type="text" style="display:block;width:100%;margin-top:4px;min-height:44px;" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" value="${esc(dr.precisTitle)}" placeholder="Enter a crisp 3–6 word title..." />
+          </label>
+          <div id="engPrTitleWarn" class="sub" style="color:var(--accent);margin-bottom:6px;">${dr.precisTitle.trim() ? '' : 'Missing title — remember to add one before submitting.'}</div>
+          ${engWcBarHtml('precis', wordsIn(dr.precis), 'engPrWc')}
+          <div id="engPrCp">${engCpWarnHtml(cp)}</div>
+          <div id="engBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;"><strong>IBPS Quirks Warning:</strong> Trailing space before Enter detected.</div>
+          <textarea class="arena-ta" id="engPrTa" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false" placeholder="Write a single-paragraph 140–160 word précis in your own words..."></textarea>
+        </div></div>`;
+    } else if (st === 'essay') {
+      const opt = (m.essayOptions || []).find(o => o.predictorId === dr.essayId) || (m.essayOptions || [])[0] || {};
+      main = `<div class="card soft" style="padding:12px;margin-bottom:10px;">
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;">Selected Essay Prompt
+          <select class="sel-in" id="engEsSel" style="display:block;width:100%;margin-top:4px;min-height:44px;">${(m.essayOptions || []).map(o => `<option value="${esc(o.predictorId)}" ${o.predictorId === opt.predictorId ? 'selected' : ''}>${esc(o.bucket)} (${esc(o.predictorId)}) — ${esc(o.prompt.slice(0, 72))}${o.prompt.length > 72 ? '…' : ''}</option>`).join('')}</select>
+        </label>
+        <div style="font-family:Georgia,serif;font-size:15.5px;font-weight:700;">${esc(opt.prompt || '')}</div>
+      </div>
+      ${engWcBarHtml('essay', wordsIn(dr.essay), 'engEsWc')}
+      <div id="engBugWarn" class="alert-box" style="display:none;padding:8px 12px;margin-bottom:8px;"><strong>IBPS Quirks Warning:</strong> Trailing space before Enter detected.</div>
+      <textarea class="arena-ta" id="engEsTa" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false" placeholder="Write 250–270 words across 4 clean paragraphs..."></textarea>`;
+    } else {
+      const au = engComputeAudit(m, dr);
+      main = `<div class="card soft" style="padding:14px;">
+        <h3 style="margin-top:0;">Final 2-Minute Sweep</h3>
+        ${au.missingTitle ? '<div class="alert-box"><strong>Missing Pr&eacute;cis Title!</strong> Jump back to Pr&eacute;cis and enter a 3–6 word title.</div>' : '<div class="ok-box">Pr&eacute;cis title entered: <strong>' + esc(dr.precisTitle) + '</strong></div>'}
+        ${au.cpFlags ? `<div class="eng-cp-warn"><strong>${au.cpFlags} verbatim 6+ word match${au.cpFlags === 1 ? '' : 'es'} detected!</strong> Review flagged lines in RC or Pr&eacute;cis before submitting.</div>` : '<div class="ok-box">Zero 6+ word verbatim copy-paste flags detected.</div>'}
+        <div class="kpi-grid" style="margin-top:10px;">
+          <div class="kpi"><div class="kpi-lbl">RC Total</div><div class="kpi-val">${au.rcTotal}w</div><div class="kpi-sub">${au.rcWords.map((w, i) => `Q${i + 1}:${w}`).join(' · ')}</div></div>
+          <div class="kpi"><div class="kpi-lbl">Pr&eacute;cis</div><div class="kpi-val">${au.prWords}w</div><div class="kpi-sub">Target 140–160w</div></div>
+          <div class="kpi"><div class="kpi-lbl">Essay</div><div class="kpi-val">${au.esWords}w</div><div class="kpi-sub">Target 250–270w</div></div>
+        </div>
+        <div class="seg-row"><button class="btn sm" data-engstage="rc">Edit RC</button><button class="btn sm" data-engstage="precis">Edit Pr&eacute;cis</button><button class="btn sm" data-engstage="essay">Edit Essay</button><button class="btn primary" data-engmock-sub>Submit &amp; Open Self-Audit</button></div>
+      </div>`;
+    }
+    document.getElementById('drBody').innerHTML = `${engStagePacerHtml(st, eng.secLeft, eng.running, false)}${main}`;
+    const qk = document.getElementById('engQuirks');
+    if (qk) qk.addEventListener('change', () => { eng.quirks = qk.checked; });
+    const warn = document.getElementById('engBugWarn');
+    if (st === 'rc') {
+      drawer.querySelectorAll('[data-engrcq]').forEach(ta => {
+        const qid = ta.dataset.engrcq, i = ta.dataset.engidx;
+        ta.value = dr.rc[qid] || '';
+        engAttachQuirks(ta, warn);
+        ta.addEventListener('input', () => {
+          dr.rc[qid] = ta.value;
+          updateEngWcBar('rc', wordsIn(ta.value), 'engRcWc' + i);
+          const cpEl = document.getElementById('engRcCp' + i);
+          if (cpEl) cpEl.innerHTML = engCpWarnHtml(findVerbatim6Grams(m.rc.passage, ta.value));
+          saveEngMockDraft();
+        });
+      });
+    } else if (st === 'precis') {
+      const ti = document.getElementById('engPrTitle'), ta = document.getElementById('engPrTa');
+      if (ti) ti.addEventListener('input', () => {
+        dr.precisTitle = ti.value;
+        const tw = document.getElementById('engPrTitleWarn');
+        if (tw) tw.textContent = ti.value.trim() ? '' : 'Missing title — remember to add one before submitting.';
+        saveEngMockDraft();
+      });
+      if (ta) {
+        ta.value = dr.precis;
+        engAttachQuirks(ta, warn);
+        ta.addEventListener('input', () => {
+          dr.precis = ta.value;
+          updateEngWcBar('precis', wordsIn(ta.value), 'engPrWc');
+          const cpEl = document.getElementById('engPrCp');
+          if (cpEl) cpEl.innerHTML = engCpWarnHtml(findVerbatim6Grams(m.precis.passage, ta.value));
+          if (!/ \n/.test(ta.value) && warn) warn.style.display = 'none';
+          saveEngMockDraft();
+        });
+      }
+    } else if (st === 'essay') {
+      const sel = document.getElementById('engEsSel'), ta = document.getElementById('engEsTa');
+      if (sel) sel.addEventListener('change', () => { dr.essayId = sel.value; saveEngMockDraft(); renderEngMockStage(); });
+      if (ta) {
+        ta.value = dr.essay;
+        engAttachQuirks(ta, warn);
+        ta.addEventListener('input', () => {
+          dr.essay = ta.value;
+          updateEngWcBar('essay', wordsIn(ta.value), 'engEsWc');
+          if (!/ \n/.test(ta.value) && warn) warn.style.display = 'none';
+          saveEngMockDraft();
+        });
+      }
+    }
+    const ht = document.getElementById('engHeadTime'); if (ht) ht.textContent = clock(eng.secLeft);
+  }
+  function submitEngMock() {
+    stopEngTimer();
+    const m = eng.mock, dr = eng.draft, au = engComputeAudit(m, dr);
+    const rec = {
+      at: Date.now(), mockId: m.id, scored: false,
+      rcScore: 0, precisScore: 0, essayScore: 0, total: 0,
+      words: { rc: au.rcWords, rcTotal: au.rcTotal, precis: au.prWords, essay: au.esWords },
+      cpFlags: au.cpFlags, missingTitle: au.missingTitle,
+      draft: JSON.parse(JSON.stringify(dr))
+    };
+    commit(s => {
+      const hist = Array.isArray(s.engForensics.mockHistory) ? s.engForensics.mockHistory.slice() : [];
+      hist.push(rec);
+      s.engForensics = Object.assign({}, s.engForensics, { mockActive: null, mockHistory: hist.slice(-30) });
+    });
+    renderEngArena(); renderReadiness();
+    openEngMockResult(rec);
+  }
+  function openEngMockResult(rec) {
+    resetModes();
+    stopEngTimer();
+    frame('Phase 2 Paper 1 · Self-Audit', `${rec.mockId} Scorecard`, '', 'wide');
+    loadEngForensics().then(d => {
+      const m = (d.fullMocks || []).find(x => x.id === rec.mockId);
+      if (!m) { document.getElementById('drBody').innerHTML = '<p>Mock data missing.</p>'; return; }
+      const dr = rec.draft || { rc: {}, precisTitle: '', precis: '', essayId: '', essay: '' };
+      const au = engComputeAudit(m, dr);
+      const pred = (d.predictor2027 || []).find(p => p.id === dr.essayId) || null;
+      const essOpt = (m.essayOptions || []).find(o => o.predictorId === dr.essayId) || (m.essayOptions || [])[0] || {};
+      eng = { mode: 'result', running: false, data: d, mock: m, rec };
+      setBar('<button class="btn primary" data-engaudit-save>Save Self-Audit (/100)</button>');
+      document.getElementById('drBody').innerHTML = `<h3 style="margin-top:0;">${esc(m.id)} Self-Audit Scorecard</h3>
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi-lbl">RC Total</div><div class="kpi-val">${au.rcTotal}w</div><div class="kpi-sub">5 × 50–75w</div></div>
+          <div class="kpi"><div class="kpi-lbl">Pr&eacute;cis</div><div class="kpi-val">${au.prWords}w</div><div class="kpi-sub">Target 140–160w</div></div>
+          <div class="kpi"><div class="kpi-lbl">Essay</div><div class="kpi-val">${au.esWords}w</div><div class="kpi-sub">Target 250–270w</div></div>
+          <div class="kpi"><div class="kpi-lbl">Copy-Paste Flags</div><div class="kpi-val" style="color:${au.cpFlags ? 'var(--accent)' : 'var(--ok)'};">${au.cpFlags}</div><div class="kpi-sub">6+ verbatim words</div></div>
+        </div>
+        ${au.missingTitle ? '<div class="alert-box"><strong>Missing Pr&eacute;cis Title Flag:</strong> No title was entered. Deduct 2–3 marks in self-audit.</div>' : `<div class="ok-box"><strong>Pr&eacute;cis Title:</strong> ${esc(dr.precisTitle)}</div>`}
+        ${au.cpFlags ? `<div class="eng-cp-warn"><strong>All Flagged Verbatim Phrases (${au.cpFlags}):</strong><ul>${au.prCp.map(p => `<li>[Précis] &ldquo;${esc(p)}&rdquo;</li>`).join('')}${au.rcCp.flatMap((x, i) => x.phrases.map(p => `<li>[RC Q${i + 1}] &ldquo;${esc(p)}&rdquo;</li>`)).join('')}</ul></div>` : ''}
+        <div class="card soft" style="padding:12px;margin-bottom:12px;">
+          <strong>100-Mark Self-Audit Score</strong> <span class="sub">(Target 70–74 / 100 · each mark = 0.2833 final mark)</span>
+          <div class="eng-audit-grid">
+            <label class="eng-audit-in">RC Score (/40)<input type="number" id="engScRc" min="0" max="40" step="0.5" value="${Number(rec.rcScore) || 0}" /></label>
+            <label class="eng-audit-in">Pr&eacute;cis Score (/30)<input type="number" id="engScPr" min="0" max="30" step="0.5" value="${Number(rec.precisScore) || 0}" /></label>
+            <label class="eng-audit-in">Essay Score (/30)<input type="number" id="engScEs" min="0" max="30" step="0.5" value="${Number(rec.essayScore) || 0}" /></label>
+            <div class="kpi" style="padding:8px 10px;"><div class="kpi-lbl">Total (/100)</div><div class="kpi-val" id="engScTot">${fmtScore((Number(rec.rcScore) || 0) + (Number(rec.precisScore) || 0) + (Number(rec.essayScore) || 0))}</div></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button class="btn primary" data-engaudit-save>Save Self-Audit Score</button>
+            ${dr.essayId ? `<button class="btn" data-engmark-es="${esc(dr.essayId)}">${state.engForensics.practiced[dr.essayId] ? `✓ ${esc(dr.essayId)} Practiced` : `Mark ${esc(dr.essayId)} Practiced`}</button>` : ''}
+          </div>
+        </div>
+        <h3>Essay Comparison (${esc(dr.essayId || essOpt.predictorId || '')})</h3>
+        <div class="eng-compare">
+          <div class="eng-col"><h5>Your Essay (${au.esWords}w)</h5>${engParasHtml(dr.essay || 'Nothing written.')}</div>
+          <div class="eng-col"><h5>Model Essay (${pred ? (pred.modelWords || wordsIn(pred.modelEssay)) + 'w' : '—'})</h5>${pred ? engParasHtml(pred.modelEssay) : '<p>Model unavailable.</p>'}</div>
+        </div>
+        <h3>Pr&eacute;cis Comparison</h3>
+        <div class="eng-compare">
+          <div class="eng-col"><h5>Your Pr&eacute;cis (${au.prWords}w)</h5><p><strong>${esc(dr.precisTitle || '[No title]')}</strong></p>${engParasHtml(dr.precis || 'Nothing written.')}</div>
+          <div class="eng-col"><h5>Model Pr&eacute;cis (${m.precis.modelWords || wordsIn(m.precis.modelPrecis)}w)</h5><p><strong>${esc(m.precis.modelTitle || '')}</strong></p>${engParasHtml(m.precis.modelPrecis)}</div>
+        </div>
+        <h3>Reading Comprehension (5 Qs &times; 8m)</h3>
+        ${(m.rc.questions || []).map((q, i) => `<details class="model" open><summary>Q${i + 1} (${esc(q.archetype || '8m')}) · Your ${au.rcWords[i]}w vs Model ${q.modelWords || wordsIn(q.modelAnswer)}w</summary><div class="model-in"><p><strong>${esc(q.q)}</strong></p><div class="eng-compare"><div class="eng-col"><h5>Your Answer</h5><p>${esc(dr.rc[q.id] || 'Nothing written.')}</p></div><div class="eng-col"><h5>Model Answer</h5><p>${esc(q.modelAnswer)}</p></div></div></div></details>`).join('')}`;
+      const updTot = () => {
+        const rc = Math.min(40, Math.max(0, Number(document.getElementById('engScRc').value) || 0));
+        const pr = Math.min(30, Math.max(0, Number(document.getElementById('engScPr').value) || 0));
+        const es = Math.min(30, Math.max(0, Number(document.getElementById('engScEs').value) || 0));
+        document.getElementById('engScTot').textContent = fmtScore(rc + pr + es);
+      };
+      ['engScRc', 'engScPr', 'engScEs'].forEach(id => document.getElementById(id).addEventListener('input', updTot));
+    });
+  }
+  function tickEngTimer() {
+    if (!eng || !eng.running) return;
+    const left = Math.max(0, Math.ceil((eng.end - Date.now()) / 1000));
+    eng.secLeft = left;
+    const el = document.getElementById('engPacerTime'), hd = document.getElementById('engHeadTime');
+    if (el) el.textContent = clock(left);
+    if (hd) { hd.textContent = clock(left); hd.classList.toggle('low', left <= 300); }
+    if (left <= 0) { stopEngTimer(); showToast('Time is up! Review and submit your response.'); if (eng.mode === 'mock') renderEngMockStage(); else renderEngEssayEditor(); }
+  }
+  const leaveEng = () => !eng || eng.mode !== 'mock' || !eng.running || confirm('Close the mock? Your draft is autosaved locally.');
+  function engClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveEng()) drawer.close(); return; }
+    if (!eng) return;
+    const clk = e.target.closest('[data-engclk]');
+    if (clk) {
+      const act = clk.dataset.engclk;
+      if (act === 'start' && !eng.running) {
+        if (eng.secLeft <= 0) eng.secLeft = (eng.mode === 'mock' ? 60 : 20) * 60;
+        eng.running = true; eng.end = Date.now() + eng.secLeft * 1000;
+        engTimer = setInterval(tickEngTimer, 250);
+      } else if (act === 'pause' && eng.running) {
+        tickEngTimer(); stopEngTimer(); eng.running = false;
+      } else if (act === 'reset') {
+        stopEngTimer(); eng.running = false; eng.secLeft = (eng.mode === 'mock' ? 60 : 20) * 60;
+      }
+      if (eng.mode === 'mock') { saveEngMockDraft(); renderEngMockStage(); } else renderEngEssayEditor();
+      return;
+    }
+    const stBtn = e.target.closest('[data-engstage]');
+    if (stBtn && eng.mode === 'mock') {
+      eng.stage = stBtn.dataset.engstage;
+      saveEngMockDraft();
+      renderEngMockStage();
+      return;
+    }
+    if (e.target.closest('[data-engmock-start]') && eng.mode === 'mock-intro') {
+      const chosen = drawer.querySelector('input[name="engMockEssay"]:checked');
+      const m = eng.mock;
+      const draft = { mockId: m.id, at: Date.now(), stage: 'rc', rc: {}, precisTitle: '', precis: '', essayId: chosen ? chosen.value : ((m.essayOptions && m.essayOptions[0] && m.essayOptions[0].predictorId) || ''), essay: '', secLeft: (m.minutes || 60) * 60 };
+      eng = { mode: 'mock', running: true, data: eng.data, mock: m, draft, stage: 'rc', secLeft: draft.secLeft, end: Date.now() + draft.secLeft * 1000, quirks: true };
+      saveEngMockDraft();
+      engTimer = setInterval(tickEngTimer, 250);
+      renderEngMockStage();
+      return;
+    }
+    if (e.target.closest('[data-engmock-sub]') && eng.mode === 'mock') {
+      if (confirm('Submit this mock and open the self-audit scorecard?')) submitEngMock();
+      return;
+    }
+    if (e.target.closest('[data-engprac-ed]') && eng.mode === 'essay') {
+      const pid = eng.prompt.id;
+      commit(s => {
+        const pr = Object.assign({}, s.engForensics.practiced);
+        if (pr[pid]) delete pr[pid]; else pr[pid] = true;
+        s.engForensics = Object.assign({}, s.engForensics, { practiced: pr });
+      });
+      renderEngEssayEditor(); renderEngArena(); renderReadiness();
+      return;
+    }
+    if (e.target.closest('[data-engsub-ed]') && eng.mode === 'essay') {
+      const p = eng.prompt, n = wordsIn(eng.text), mw = p.modelWords || wordsIn(p.modelEssay);
+      const box = document.getElementById('engEdCompare');
+      if (box) box.innerHTML = `<div class="eng-compare" style="margin-top:12px;"><div class="eng-col"><h5>Your Draft (${n}w)</h5>${engParasHtml(eng.text || 'Nothing written.')}</div><div class="eng-col"><h5>Model Essay (${mw}w)</h5>${engParasHtml(p.modelEssay)}</div></div>`;
+      box && box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return;
+    }
+    if (e.target.closest('[data-engaudit-save]') && eng.mode === 'result') {
+      const rc = Math.min(40, Math.max(0, Number(document.getElementById('engScRc').value) || 0));
+      const pr = Math.min(30, Math.max(0, Number(document.getElementById('engScPr').value) || 0));
+      const es = Math.min(30, Math.max(0, Number(document.getElementById('engScEs').value) || 0));
+      const tot = Math.round((rc + pr + es) * 100) / 100;
+      const at = eng.rec.at;
+      commit(s => {
+        const hist = (Array.isArray(s.engForensics.mockHistory) ? s.engForensics.mockHistory : []).map(x =>
+          x.at === at ? Object.assign({}, x, { scored: true, rcScore: rc, precisScore: pr, essayScore: es, total: tot }) : x
+        );
+        s.engForensics = Object.assign({}, s.engForensics, { mockHistory: hist });
+      });
+      eng.rec = Object.assign({}, eng.rec, { scored: true, rcScore: rc, precisScore: pr, essayScore: es, total: tot });
+      renderEngArena(); renderReadiness();
+      showToast(`Saved English self-audit: ${fmtScore(tot)}/100`);
+      return;
+    }
+    const me = e.target.closest('[data-engmark-es]');
+    if (me) {
+      const pid = me.dataset.engmarkEs;
+      commit(s => {
+        const pr = Object.assign({}, s.engForensics.practiced);
+        pr[pid] = true;
+        s.engForensics = Object.assign({}, s.engForensics, { practiced: pr });
+      });
+      me.textContent = `✓ ${pid} Practiced`;
+      renderEngArena(); renderReadiness();
+      return;
+    }
+  }
+
   // --- FULL 60-MIN PAPER 1 SIM: three tasks, one clock ---
   const SIM_MIN = 60, SIM_T = { rc: 'Reading comprehension', precis: 'Précis', essay: 'Essay' };
   const wordsIn = t => (String(t || '').trim().match(/\S+/g) || []).length;
@@ -2419,8 +3254,20 @@
         ['Formulas: costing, finance, ratios, economics', ['CST', 'FIN', 'ACC', 'ECO', 'MGT'].map(k => from(k, formulas)).join(''), ''],
         ['2026 thresholds: RBI, SEBI, PFRDA, tax', plain(N.FIN.meta.sheet.map(w => row(w))) + from('FIN', d => d.numbers.filter(w => !isFormula(w[1])).map(w => row(w))), 'The next RBI policy and the 1 February 2027 Budget will change some of these.']
       ];
-      document.getElementById('shJump').innerHTML = secs.map((x, i) => `<button class="btn sm" data-shsec="${i}">${esc(x[0].split(':')[0])}</button>`).join('');
-      document.getElementById('shBody').innerHTML = secs.map((x, i) => `<div class="sheet-sec" id="shSec${i}" style="scroll-margin-top:60px;"><h3>${esc(x[0])}</h3>${x[2] ? `<p class="sub" style="margin-bottom:6px;">${esc(x[2])}</p>` : ''}<div class="sheet-cols">${x[1]}</div></div>`).join('');
+      document.getElementById('shJump').innerHTML = secs.map((x, i) => `<button class="btn sm" data-shsec="${i}">${esc(x[0].split(':')[0])}</button>`).join('') + '<button class="btn sm" data-shsec="4">English (P2 P1)</button>';
+      document.getElementById('shBody').innerHTML = secs.map((x, i) => `<div class="sheet-sec" id="shSec${i}" style="scroll-margin-top:60px;"><h3>${esc(x[0])}</h3>${x[2] ? `<p class="sub" style="margin-bottom:6px;">${esc(x[2])}</p>` : ''}<div class="sheet-cols">${x[1]}</div></div>`).join('') + '<div class="sheet-sec" id="shSec4" style="scroll-margin-top:60px;"><h3>Phase 2 Paper 1 (English): 1-Page Blueprint</h3><div id="shEngSlot" class="sub">Loading English blueprint&hellip;</div></div>';
+      loadEngForensics().then(ed => {
+        const el = document.getElementById('shEngSlot'); if (!el) return;
+        const cy = (ed.pyqMatrix && ed.pyqMatrix.cycles) || [];
+        const tbl = `<div class="tbl-wrap" style="margin-bottom:8px;"><table class="eng-slot-tbl sh"><thead><tr><th>Cycle</th><th>Finance &amp; Corp</th><th>Tech &amp; Digital</th><th>Org &amp; Workplace</th><th>Socio-Eco &amp; Infra</th><th>Pr&eacute;cis</th><th>RC</th></tr></thead><tbody>${cy.map(c => `<tr><td><strong>${esc(c.cycle)}</strong></td><td>${esc(c.slots?.financeCorp || '—')}</td><td>${esc(c.slots?.techDigital || '—')}</td><td>${esc(c.slots?.orgWorkplace || '—')}</td><td>${esc(c.slots?.socioEcoInfra || '—')}</td><td>${esc(c.precisTopic || '—')}</td><td>${esc(c.rcTopic || '—')}</td></tr>`).join('')}</tbody></table></div>`;
+        el.className = '';
+        el.innerHTML = `<p class="sub" style="margin-bottom:6px;">Weight: <strong>${esc(ed.meta?.weightFinal || '28.33%')}</strong> &middot; Target: <strong>${esc(ed.meta?.targetScore || '70–74 / 100')}</strong> &middot; Split: <strong>${esc(ed.meta?.timing || 'RC 20m → Précis 18m → Essay 20m → Sweep 2m')}</strong></p>${tbl}<div class="eng-sh-grid">
+          <div class="eng-sh-box"><strong>Essay (30m &middot; 250–270w &middot; 4 Paras)</strong><br>P1 Hook + Thesis (45–50w, 2–3s) &middot; P2 Drivers / Benefits (75–80w, 3–4s) &middot; P3 Risks / Counter (75–80w, 3–4s) &middot; P4 Way Forward + Close (50–55w, 2–3s). Never exceed 300w.</div>
+          <div class="eng-sh-box"><strong>Pr&eacute;cis (30m &middot; 140–160w &middot; 1 Para)</strong><br>30–36% of ~450w source. Add a 3–6w noun-phrase title (not counted). Thesis ~25w + 4 pillar sentences ~95w + Synthesis ~25w. Zero examples, opinion, or 6+ word copying.</div>
+          <div class="eng-sh-box"><strong>RC (40m &middot; 5 Qs &times; 8m &middot; 50–75w/Q)</strong><br>Direct answer S1 + 2 paraphrased passage points + 1 passage figure/mechanism. Zero outside knowledge. 5 archetypes: Main Idea, Data/Fact, Cause-Effect, Inference, Tone/Title.</div>
+          <div class="eng-sh-box"><strong>60-Min Execution &amp; Score Math</strong><br>RC 20m &rarr; Pr&eacute;cis 18m &rarr; Essay 20m &rarr; Final Sweep 2m (check Pr&eacute;cis title, word zones, Space+Enter). Target: RC 29–31/40 + Pr&eacute;cis 20–22/30 + Essay 21–23/30 = 70–74/100.</div>
+        </div>`;
+      }).catch(() => { const el = document.getElementById('shEngSlot'); if (el) el.textContent = 'Could not load p2_english_forensics.json.'; });
     }).catch(err => { document.getElementById('shBody').textContent = `Could not build the sheet (${err.message}). Open this tab again to retry.`; });
   }
   document.getElementById('shPrint').addEventListener('click', () => window.print());
@@ -2450,14 +3297,16 @@
     } else return;
     e.preventDefault();
   });
-  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim() || !leavePaper() || !leaveP1Full() || !leaveP1Gen()) e.preventDefault(); });
+  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim() || !leavePaper() || !leaveP1Full() || !leaveP1Gen() || !leaveEng()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
     mockBack = null;
     clearInterval(frame.timer);
+    stopEngTimer();
     cbt = null;
     renderMistakes();
     if (redo) { redo = null; return; }
+    if (eng) { eng = null; renderEngArena(); renderReadiness(); return; }
     if (paper) { paper = null; renderPapers(); renderPyq(); document.querySelector('[data-paper]')?.focus({ preventScroll: true }); return; }
     if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]')?.focus({ preventScroll: true }); return; }
     if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
@@ -2537,6 +3386,7 @@
     if (e.target.closest('[data-focus]')) { setFocus(!state.focus); return; }
     if (e.target.closest('[data-save]')) return;
     if (redo) { redoClick(e); return; }
+    if (eng) { engClick(e); return; }
     if (sim) { simClick(e); return; }
     if (mock) { mockClick(e); return; }
     if (p1f) { p1FullClick(e); return; }
@@ -2991,7 +3841,7 @@
       try {
         const parsed = JSON.parse(r.result);
         // A stray JSON file must not wipe saved progress.
-        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock','mistakes','pyq','pyqPaper','sim'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
+        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','p1Full','traps','mcq','mock','mistakes','pyq','pyqPaper','sim','engForensics'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
         const next = normState(parsed);
         commit(s => { Object.keys(s).forEach(k => delete s[k]); Object.assign(s, next); });
         renderFromState();
@@ -3007,6 +3857,7 @@
 
   function renderFromState() {
     updateHeaderMastery();
+    renderReadiness();
     renderVault();
     renderFsrs();
     renderPhase1();
@@ -3014,6 +3865,7 @@
     renderMockCard();
     renderMistakes();
     renderSim();
+    renderEngArena();
     if (pyqReady && !drawer.open) { renderPyq(); renderPapers(); }
     applyDrawerW(state.drawerW);
     renderPlan();
@@ -3046,9 +3898,10 @@
       return;
     }
     const [tabPart, qPart] = raw.split('?');
-    const card = { p1: 'p1FullMocks', p1drills: 'p1Drills', p2: 'p2Mock', mistakes: 'mistakeVault', sim: 'p1Sim' }[tabPart];
+    const card = { p1: 'p1FullMocks', p1drills: 'p1Drills', p2: 'p2Mock', mistakes: 'mistakeVault', sim: 'p1Sim', english: 'englishArena' }[tabPart];
     if (card) {
       switchTab('arena', false);
+      if (tabPart === 'sim') { const lg = document.getElementById('legacyEngWrap'); if (lg) lg.open = true; }
       setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
       return;
     }
@@ -3098,12 +3951,14 @@
       initFsrs();
       renderFsrs();
       initArena();
+      initEngForensics();
       renderPhase1();
       renderP1FullCard();
       renderMockCard();
       renderMistakes();
       renderSim();
       renderStrategy();
+      renderReadiness();
       labelTables();
       applyHash();
       window.addEventListener('hashchange', applyHash);
