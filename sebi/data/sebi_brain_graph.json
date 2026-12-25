@@ -178,7 +178,7 @@
           "is_high_roi": false,
           "upsc_overlap": "None",
           "q_type": "Conceptual",
-          "key_hook": "NFRA, NACAS, MCA Phase I/II (>500 Cr / >250 Cr net worth); Fair value hierarchy Level 1-3",
+          "key_hook": "NFRA, NACAS, MCA Phase I/II (≥500 Cr / ≥250 Cr net worth); Fair value hierarchy Level 1-3",
           "mastery_level": 0,
           "vault_jump": "../sebi/#vault?topic=ACC-13"
         },

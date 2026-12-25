@@ -240,7 +240,8 @@
   .dr-body li { margin-bottom: 7px; }
   .dr-body table { font-size: 13px; table-layout: fixed; border: 1px solid var(--border); }
   .dr-body th, .dr-body td { white-space: normal; overflow-wrap: anywhere; }
-  .dr-body th:nth-child(1) { width: 38%; } .dr-body th:nth-child(3) { width: 21%; }
+  .dr-body th:nth-child(1) { width: 33%; } .dr-body th:nth-child(3) { width: 29%; }
+  @media (max-width: 480px) { .dr-body th, .dr-body td { padding: 8px 6px; hyphens: auto; } .dr-body td { font-size: 12.5px; } }
   .mcq { border: 1px solid var(--border); border-radius: 9px; padding: 12px; margin-bottom: 10px; }
   .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; }
   .mcq-o {
@@ -857,8 +858,11 @@
 
   // --- STUDY DRAWER: notes load on first open, never with the page ---
   const drawer = document.getElementById('drawer');
-  let NOTES = null, drTid = null, drPicks = [];
-  const hasNotes = tid => tid.startsWith('ACT-');
+  const NOTE_FILES = { ACT: 'notes_companies_act', ACC: 'notes_commerce', CST: 'notes_costing' };
+  const NOTES = {};
+  let drTid = null, drPicks = [];
+  const pillarKey = tid => tid.split('-')[0];
+  const hasNotes = tid => pillarKey(tid) in NOTE_FILES;
   const mcqBest = tid => { const b = state.mcq[tid]; return isObj(b) && Number(b.total) ? ` · Best ${Number(b.best) || 0}/${Number(b.total)}` : ''; };
   function openStudy(tid) {
     drTid = tid; drPicks = [];
@@ -867,21 +871,25 @@
     if (!drawer.open) drawer.showModal();
     document.body.style.overflow = 'hidden';
     drawer.scrollTop = 0;
-    NOTES = NOTES || fetch('./data/notes_companies_act.json', { cache: 'no-cache' })
+    const key = pillarKey(tid);
+    NOTES[key] = NOTES[key] || fetch(`./data/${NOTE_FILES[key]}.json`, { cache: 'no-cache' })
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
-    NOTES.then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
-      NOTES = null;
+    NOTES[key].then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
+      delete NOTES[key];
       const body = document.getElementById('drBody');
       if (body && drTid === tid) body.innerHTML = `<p>Could not load the notes (${esc(err.message)}). Check your connection.</p><button class="btn" data-retry style="margin-top:10px;">Try again</button>`;
     });
   }
+  const ACT_TABLES = {
+    numbers: { title: 'Numbers to memorise', cols: ['What', 'Limit', 'Section'] },
+    penalties: { title: 'Penalties', cols: ['Default', 'Consequence', 'Section'] }
+  };
   function renderStudy(d) {
     const n = d.topics[drTid];
-    const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table>`;
+    const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => r.length > 2 ? `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>` : `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>`;
     document.getElementById('drBody').innerHTML = `
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-      <h3>Numbers to memorise</h3>${tbl(['What', 'Limit', 'Section'], n.numbers)}
-      <h3>Penalties</h3>${tbl(['Default', 'Consequence', 'Section'], n.penalties)}
+      ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
       <h3>Trap MCQs</h3><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
       <h3>Mastery</h3><div class="m-row" id="drMastery"></div>
@@ -921,7 +929,7 @@
     }
     const opt = e.target.closest('.mcq-o'), again = e.target.closest('[data-again]');
     if (!opt && !again) return;
-    const tid = drTid, qs = (await NOTES).topics[tid];
+    const tid = drTid, qs = (await NOTES[pillarKey(tid)]).topics[tid];
     if (drTid !== tid) return;
     if (again) { startMcqs(qs); document.getElementById('drMcqs').scrollIntoView({ block: 'start' }); return; }
     const box = opt.closest('.mcq'), i = Number(box.dataset.i), q = qs.mcqs[i], pick = Number(opt.dataset.o);

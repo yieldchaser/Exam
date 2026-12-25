@@ -1,0 +1,2027 @@
+{
+  "meta": {
+    "pillar": "Costing",
+    "checked_on": "2026-12-25",
+    "tables": {
+      "numbers": {
+        "title": "Formulas to memorise",
+        "cols": [
+          "Measure",
+          "Formula",
+          "Watch for"
+        ]
+      },
+      "traps": {
+        "title": "Trap box",
+        "cols": [
+          "Trap",
+          "What is right"
+        ]
+      }
+    },
+    "basis": "Written from standard textbook treatment. Every calculated answer was recomputed. Books differ on some definitions, such as the flux method, so read the question wording first."
+  },
+  "topics": {
+    "CST-01": {
+      "title": "Overview of Cost & Management Accounting, Cost Classification & Cost Sheet",
+      "notes": [
+        "Prime cost = direct material + direct labour + direct expenses. Add factory overhead for works cost, then production-related administration for cost of production.",
+        "Cost of goods sold = cost of production + opening finished goods − closing finished goods. Add selling and distribution for cost of sales.",
+        "Fixed cost is constant in TOTAL and falls per unit. Variable cost is constant PER UNIT and rises in total.",
+        "Relevant costs are future costs that differ between options. Sunk cost is never relevant; opportunity cost is relevant though never recorded.",
+        "Pure finance items stay out of a cost sheet: interest, dividend, income tax, donations, and profit or loss on asset sales.",
+        "Cost control keeps cost within a set standard. Cost reduction challenges the standard itself and is permanent."
+      ],
+      "numbers": [
+        [
+          "Prime cost",
+          "Material + labour + expenses (all direct)",
+          "No overheads"
+        ],
+        [
+          "Conversion cost",
+          "Direct labour + direct expenses + factory overhead",
+          "Excludes material"
+        ],
+        [
+          "Works cost",
+          "Prime cost + factory overhead ± WIP change",
+          "Net of scrap"
+        ],
+        [
+          "Material consumed",
+          "Opening stock + purchases + carriage inward − closing stock",
+          "Raw material only"
+        ],
+        [
+          "Variable cost per unit (high-low)",
+          "Change in cost ÷ change in units",
+          "Use activity extremes"
+        ],
+        [
+          "Cost records",
+          "Turnover of ₹35 crore or more in listed industries",
+          "Sec 148 Rules"
+        ]
+      ],
+      "traps": [
+        [
+          "Carriage inward and outward are the same",
+          "Inward is part of material cost. Outward is distribution overhead."
+        ],
+        [
+          "Committed fixed cost can be cut this month",
+          "Discretionary cost can. Committed cost, such as plant rent, cannot be cut quickly."
+        ],
+        [
+          "Cost unit equals cost centre",
+          "A cost unit is what is measured (a tonne). A cost centre is where cost is collected (a department)."
+        ],
+        [
+          "Profit of 25% on cost equals 25% on sales",
+          "25% on cost is 20% on sales."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Direct material ₹50, direct labour ₹30, direct expenses ₹5, factory overhead ₹25, selling overhead ₹10. Works cost is",
+          "options": [
+            "₹110",
+            "₹120",
+            "₹85",
+            "₹80"
+          ],
+          "answer": 0,
+          "why": "50 + 30 + 5 + 25. Selling overhead comes later."
+        },
+        {
+          "q": "Which item is EXCLUDED from a cost sheet?",
+          "options": [
+            "Works manager's salary",
+            "Factory rent",
+            "Depreciation on plant",
+            "Interest on bank loan"
+          ],
+          "answer": 3,
+          "why": "It is a financing charge, not a cost of production."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Total fixed cost is constant within the relevant range",
+            "Total variable cost rises with output",
+            "Fixed cost per unit stays constant as output rises",
+            "Semi-variable cost has a fixed and a variable part"
+          ],
+          "answer": 2,
+          "why": "Fixed cost per unit falls as output rises."
+        },
+        {
+          "q": "Cost is ₹50,000 at 1,000 units and ₹65,000 at 1,500 units. Fixed cost is",
+          "options": [
+            "₹35,000",
+            "₹20,000",
+            "₹15,000",
+            "₹30,000"
+          ],
+          "answer": 1,
+          "why": "Variable cost is 15,000 ÷ 500 = ₹30; fixed is 50,000 − 30,000."
+        },
+        {
+          "q": "Consider, for a decision to replace a machine:\n1. Book value of the old machine is relevant.\n2. Resale value of the old machine is relevant.\n3. Future running costs are relevant.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Book value comes from a past outlay, so it is a sunk cost."
+        },
+        {
+          "q": "Rent the owner could have earned on a building used in the business is",
+          "options": [
+            "an opportunity cost",
+            "a committed cost",
+            "a sunk cost",
+            "an out-of-pocket cost"
+          ],
+          "answer": 0,
+          "why": "It is income given up by using the building."
+        },
+        {
+          "q": "Which statement on cost reduction is INCORRECT?",
+          "options": [
+            "It assumes savings are always possible",
+            "It aims only to keep cost within the set standard",
+            "It is a continuous process",
+            "It should not harm quality"
+          ],
+          "answer": 1,
+          "why": "Keeping within the standard is cost control."
+        },
+        {
+          "q": "Conversion cost is the cost of",
+          "options": [
+            "selling finished goods",
+            "buying raw material",
+            "converting debt to equity",
+            "turning raw material into finished goods"
+          ],
+          "answer": 3,
+          "why": "It covers direct labour, direct expenses and factory overhead."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Bus service: passenger-km",
+            "Power plant: kWh",
+            "Hospital: tonne-km",
+            "Hotel: room-day"
+          ],
+          "answer": 2,
+          "why": "A hospital uses patient-day. Tonne-km is for goods transport."
+        }
+      ]
+    },
+    "CST-02": {
+      "title": "Material Costing (EOQ, Reorder/Min/Max Stock Levels, ABC Analysis, VED)",
+      "notes": [
+        "EOQ balances ordering cost and carrying cost. At EOQ the two annual totals are equal and their sum is lowest.",
+        "EOQ assumes steady known demand, constant price, constant costs per order and per unit, and no stock-outs. Purchase price itself is not in the formula.",
+        "Demand up 4 times means EOQ only doubles, because of the square root.",
+        "ABC ranks by annual consumption VALUE. VED ranks by how critical an item is. FSN ranks by movement and HML by unit price.",
+        "A bin card records quantity only and is kept by the storekeeper. The stores ledger records quantity and value and is kept in the costing office.",
+        "Normal material loss is absorbed by good units. Abnormal loss goes to the costing profit and loss account."
+      ],
+      "numbers": [
+        [
+          "EOQ",
+          "√(2 × annual demand × cost per order ÷ annual carrying cost per unit)",
+          "Use the same period"
+        ],
+        [
+          "Total cost at EOQ",
+          "√(2 × demand × order cost × carrying cost)",
+          "Excludes price"
+        ],
+        [
+          "Reorder level",
+          "Maximum usage × maximum lead time",
+          "Max × max"
+        ],
+        [
+          "Minimum level",
+          "Reorder level − (average usage × average lead time)",
+          "Average × average"
+        ],
+        [
+          "Maximum level",
+          "Reorder level + reorder quantity − (minimum usage × minimum lead time)",
+          "Min × min"
+        ],
+        [
+          "Average level",
+          "Minimum level + ½ reorder quantity",
+          "Or (max + min) ÷ 2"
+        ],
+        [
+          "Danger level",
+          "Average usage × emergency lead time",
+          "Below minimum"
+        ],
+        [
+          "Inventory turnover",
+          "Material consumed ÷ average stock",
+          "Low = slow moving"
+        ],
+        [
+          "ABC classes",
+          "A: about 10% of items, 70% of value; C: about 70% of items, 10% of value",
+          "Rough guide"
+        ]
+      ],
+      "traps": [
+        [
+          "ABC analysis is about price per unit",
+          "It is about annual usage value. A cheap item used heavily can be class A."
+        ],
+        [
+          "ABC analysis and activity-based costing are the same",
+          "One controls stock. The other allocates overhead."
+        ],
+        [
+          "Carrying cost given as a percentage",
+          "Multiply it by the unit price first."
+        ],
+        [
+          "Perpetual inventory is the same as continuous stocktaking",
+          "The first is a record system. The second is physical checking through the year that supports it."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Annual demand 10,000 units, ₹100 per order, carrying cost ₹2 per unit a year. EOQ is",
+          "options": [
+            "1,000 units",
+            "500 units",
+            "1,414 units",
+            "707 units"
+          ],
+          "answer": 0,
+          "why": "√(2 × 10,000 × 100 ÷ 2) = √10,00,000."
+        },
+        {
+          "q": "Weekly usage: maximum 120, average 100, minimum 80. Lead time: maximum 6 weeks, average 5, minimum 4. Reorder level is",
+          "options": [
+            "600",
+            "720",
+            "500",
+            "320"
+          ],
+          "answer": 1,
+          "why": "120 × 6."
+        },
+        {
+          "q": "With reorder level 720, average usage 100 a week and average lead time 5 weeks, the minimum level is",
+          "options": [
+            "1,220",
+            "500",
+            "720",
+            "220"
+          ],
+          "answer": 3,
+          "why": "720 − (100 × 5)."
+        },
+        {
+          "q": "Reorder level 720, reorder quantity 600, minimum usage 80 a week, minimum lead time 4 weeks. Maximum level is",
+          "options": [
+            "680",
+            "1,100",
+            "1,320",
+            "1,000"
+          ],
+          "answer": 3,
+          "why": "720 + 600 − (80 × 4)."
+        },
+        {
+          "q": "Which statement about EOQ is INCORRECT?",
+          "options": [
+            "Doubling annual demand doubles EOQ",
+            "At EOQ, ordering and carrying costs are equal",
+            "A rise in carrying cost lowers EOQ",
+            "A rise in order cost raises EOQ"
+          ],
+          "answer": 0,
+          "why": "EOQ varies with the square root of demand, so it rises about 41%."
+        },
+        {
+          "q": "Consider:\n1. ABC analysis classifies items by annual consumption value.\n2. VED analysis is used mainly for spare parts and medicines.\n3. FSN analysis classifies items by unit price.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "FSN uses movement: fast, slow, non-moving. HML uses unit price."
+        },
+        {
+          "q": "Which is INCORRECT about a bin card?",
+          "options": [
+            "It is updated at each movement",
+            "It shows the value of each issue",
+            "It shows quantity received and issued",
+            "It is kept by the storekeeper"
+          ],
+          "answer": 1,
+          "why": "Value appears in the stores ledger, not on the bin card."
+        },
+        {
+          "q": "Which of these is a carrying cost?",
+          "options": [
+            "Insurance of stock",
+            "Preparing purchase orders",
+            "Freight on each order",
+            "Inspection of each delivery"
+          ],
+          "answer": 0,
+          "why": "The others arise per order, so they are ordering costs."
+        },
+        {
+          "q": "Loss of material by fire is",
+          "options": [
+            "charged to factory overhead",
+            "added to material price",
+            "added to the cost of good units",
+            "charged to costing profit and loss"
+          ],
+          "answer": 3,
+          "why": "It is abnormal, so it must not distort product cost."
+        }
+      ]
+    },
+    "CST-03": {
+      "title": "Labour Costing (Halsey, Rowan, Taylor Differential Piece Rate, Labour Turnover)",
+      "notes": [
+        "Halsey pays 50% of time saved. Rowan pays time wages × (time saved ÷ standard time).",
+        "Halsey and Rowan bonuses are EQUAL when time taken is 50% of standard. Rowan pays more when less than half the time is saved; Halsey pays more beyond that.",
+        "Taylor uses two piece rates and no guaranteed wage: 80% of the normal rate below standard and 120% at or above. Halsey and Rowan guarantee time wages.",
+        "Time keeping records attendance for wages. Time booking records time on each job for costing.",
+        "Normal idle time is part of labour cost or overhead. Abnormal idle time (strike, power failure) goes to costing profit and loss.",
+        "Overtime premium is charged to the job if the customer asked for speed; to factory overhead if it is due to general pressure; to costing profit and loss if the cause is abnormal."
+      ],
+      "numbers": [
+        [
+          "Halsey",
+          "T × R + 50% × (S − T) × R",
+          "S standard, T taken"
+        ],
+        [
+          "Rowan",
+          "T × R + (S − T) ÷ S × T × R",
+          "Bonus peaks at 50% saved"
+        ],
+        [
+          "Halsey-Weir",
+          "Bonus is 33⅓% of time saved",
+          "Not 50%"
+        ],
+        [
+          "Merrick",
+          "Up to 83%: normal rate; to 100%: 110%; above: 120%",
+          "Three rates"
+        ],
+        [
+          "Gantt task",
+          "Below standard: time wage; at or above: high rate or bonus",
+          "Time wage safe"
+        ],
+        [
+          "Emerson",
+          "Bonus starts at 66⅔% efficiency, 20% at 100%",
+          "Time wage safe"
+        ],
+        [
+          "Turnover, separation method",
+          "Separations ÷ average workers × 100",
+          "Leavers only"
+        ],
+        [
+          "Turnover, replacement method",
+          "Replacements ÷ average workers × 100",
+          "Not expansion hires"
+        ],
+        [
+          "Turnover, flux method",
+          "(Separations + replacements) ÷ average workers",
+          "Some add all joiners"
+        ]
+      ],
+      "traps": [
+        [
+          "Workers hired for expansion count as replacements",
+          "They do not. They enter only the wider flux measure."
+        ],
+        [
+          "Training new workers is a preventive cost of turnover",
+          "It is a replacement cost. Welfare and good pay are preventive."
+        ],
+        [
+          "Rowan bonus always rises with speed",
+          "It falls once more than half the time is saved."
+        ],
+        [
+          "Higher wages mean higher labour cost per unit",
+          "Not if output rises faster than wages."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Standard time 10 hours, time taken 8 hours, rate ₹50. Earnings under Rowan are",
+          "options": [
+            "₹450",
+            "₹480",
+            "₹500",
+            "₹400"
+          ],
+          "answer": 1,
+          "why": "400 + (2 ÷ 10) × 400."
+        },
+        {
+          "q": "Standard time 10 hours, time taken 8 hours, rate ₹50. Earnings under Halsey (50%) are",
+          "options": [
+            "₹480",
+            "₹425",
+            "₹450",
+            "₹500"
+          ],
+          "answer": 2,
+          "why": "400 + 50% × 2 × 50."
+        },
+        {
+          "q": "Halsey and Rowan give the same earnings when time taken is",
+          "options": [
+            "50% of standard time",
+            "two-thirds of standard time",
+            "75% of standard time",
+            "25% of standard time"
+          ],
+          "answer": 0,
+          "why": "Then (S − T) ÷ S × T equals half of (S − T)."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Rowan's plan guarantees time wages",
+            "Taylor's plan guarantees a minimum time wage",
+            "Taylor's plan uses two piece rates",
+            "Merrick's plan uses three piece rates"
+          ],
+          "answer": 1,
+          "why": "Taylor's plan penalises slow workers and guarantees nothing."
+        },
+        {
+          "q": "Average workforce 200. 10 left, 6 were hired to replace them and 14 were hired for expansion. Turnover by the replacement method is",
+          "options": [
+            "10%",
+            "8%",
+            "5%",
+            "3%"
+          ],
+          "answer": 3,
+          "why": "6 ÷ 200. Expansion hires are not replacements."
+        },
+        {
+          "q": "Consider:\n1. Idle time due to a strike goes to costing profit and loss.\n2. Normal tea-break time is part of product cost.\n3. Time booking is used mainly for attendance.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Time keeping covers attendance. Time booking links hours to jobs."
+        },
+        {
+          "q": "A customer asks for early delivery, so overtime is worked. The overtime premium is",
+          "options": [
+            "charged to that job",
+            "ignored",
+            "charged to factory overhead",
+            "charged to costing profit and loss"
+          ],
+          "answer": 0,
+          "why": "The customer's request caused the extra cost."
+        },
+        {
+          "q": "Which is INCORRECT about labour turnover?",
+          "options": [
+            "Flux method counts both leaving and joining",
+            "Recruitment of new workers is a replacement cost",
+            "Medical and welfare spending is a replacement cost",
+            "High turnover raises scrap and accidents"
+          ],
+          "answer": 2,
+          "why": "Welfare is a preventive cost, spent to stop people leaving."
+        }
+      ]
+    },
+    "CST-04": {
+      "title": "Overheads Allocation, Apportionment & Absorption (Under/Over Absorption)",
+      "notes": [
+        "Allocation charges a WHOLE overhead to one department. Apportionment splits a shared one. Absorption charges it to products.",
+        "Primary distribution spreads overhead over all departments. Secondary distribution moves service department cost to production departments.",
+        "Step-ladder method ignores services flowing back. Repeated distribution and simultaneous equations handle reciprocal service and give the same answer.",
+        "Rate = budgeted overhead ÷ budgeted base. Using actual figures would delay costing until the year ends.",
+        "Over- or under-absorption: use a supplementary rate if large and from wrong estimates, costing profit and loss if abnormal, and carry forward if seasonal."
+      ],
+      "numbers": [
+        [
+          "Predetermined rate",
+          "Budgeted overhead ÷ budgeted base",
+          "Set in advance"
+        ],
+        [
+          "Absorbed overhead",
+          "ACTUAL base × predetermined rate",
+          "Not budgeted base"
+        ],
+        [
+          "Under-absorption",
+          "Actual overhead − absorbed overhead, if positive",
+          "Cost understated"
+        ],
+        [
+          "Machine hour rate",
+          "Machine running costs ÷ effective machine hours",
+          "Capital-intensive"
+        ],
+        [
+          "Rent, lighting, building depreciation",
+          "Floor area",
+          "Basis"
+        ],
+        [
+          "Power",
+          "Horsepower × hours, or kWh",
+          "Basis"
+        ],
+        [
+          "Canteen, welfare, supervision",
+          "Number of employees",
+          "Basis"
+        ],
+        [
+          "Stores service",
+          "Value or number of requisitions",
+          "Basis"
+        ],
+        [
+          "Machine insurance, depreciation",
+          "Value of machines",
+          "Basis"
+        ]
+      ],
+      "traps": [
+        [
+          "Overhead is absorbed on budgeted hours",
+          "The rate uses budget. Absorption uses actual hours."
+        ],
+        [
+          "Idle capacity cost is added to good output",
+          "Cost of abnormal idle capacity goes to costing profit and loss."
+        ],
+        [
+          "Percentage of material cost is a good base",
+          "Weak base: overhead relates to time, while material prices move for other reasons."
+        ],
+        [
+          "Selling overhead is absorbed in works cost",
+          "It is added after cost of goods sold."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Budget: overhead ₹2,00,000 for 10,000 hours. Actual: ₹2,05,000 for 9,500 hours. Overhead is",
+          "options": [
+            "under-absorbed by ₹10,000",
+            "under-absorbed by ₹15,000",
+            "over-absorbed by ₹15,000",
+            "under-absorbed by ₹5,000"
+          ],
+          "answer": 1,
+          "why": "Absorbed 9,500 × ₹20 = ₹1,90,000 against ₹2,05,000."
+        },
+        {
+          "q": "Charging the salary of a foreman who works only in Department A to Department A is",
+          "options": [
+            "apportionment",
+            "absorption",
+            "secondary distribution",
+            "allocation"
+          ],
+          "answer": 3,
+          "why": "The whole cost belongs to one department."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "The direct method ignores services between service departments",
+            "Repeated distribution handles reciprocal services",
+            "The step-ladder method fully reflects reciprocal services",
+            "Simultaneous equations handle reciprocal services"
+          ],
+          "answer": 2,
+          "why": "Step-ladder works in one direction only."
+        },
+        {
+          "q": "Which basis suits apportioning factory rent?",
+          "options": [
+            "Machine value",
+            "Floor area",
+            "Number of employees",
+            "Direct wages"
+          ],
+          "answer": 1,
+          "why": "Rent depends on the space occupied."
+        },
+        {
+          "q": "Consider:\n1. Over-absorption means product costs were overstated.\n2. An actual overhead rate allows prompt price quotations.\n3. Seasonal under-absorption can be carried forward within the year.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Actual rates are known only after the period ends."
+        },
+        {
+          "q": "A machine shop with heavy automation should absorb overhead using",
+          "options": [
+            "machine hour rate",
+            "direct labour hour rate",
+            "percentage of prime cost",
+            "percentage of direct material"
+          ],
+          "answer": 0,
+          "why": "Overhead arises from running machines."
+        },
+        {
+          "q": "Under-absorbed overhead caused by a long strike should be",
+          "options": [
+            "recovered through a supplementary rate",
+            "written off to costing profit and loss",
+            "added to next year's rate",
+            "added to closing stock only"
+          ],
+          "answer": 1,
+          "why": "The cause is abnormal."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Building insurance: floor area",
+            "Supervision: number of employees",
+            "Canteen cost: floor area",
+            "Power: horsepower × hours"
+          ],
+          "answer": 2,
+          "why": "Canteen cost follows the number of employees."
+        }
+      ]
+    },
+    "CST-05": {
+      "title": "Single/Output, Job & Batch Costing (EBQ)",
+      "notes": [
+        "Job costing suits work done to a customer's order. Each job is a cost unit with its own cost sheet.",
+        "Batch costing is job costing for a group of identical items. Cost per unit = batch cost ÷ good units.",
+        "Economic batch quantity (EBQ) balances set-up cost against carrying cost. It is EOQ with set-up cost in place of order cost.",
+        "Single or output costing suits one uniform product, such as cement, bricks or coal.",
+        "Defective units can be corrected at extra cost. Spoiled units cannot. Scrap has a small sale value and waste has none."
+      ],
+      "numbers": [
+        [
+          "EBQ",
+          "√(2 × annual demand × set-up cost ÷ annual carrying cost per unit)",
+          "Not order cost"
+        ],
+        [
+          "Number of batches",
+          "Annual demand ÷ batch size",
+          "Round up"
+        ],
+        [
+          "Cost per unit in a batch",
+          "Total batch cost ÷ good units",
+          "After normal rejects"
+        ],
+        [
+          "Selling price, profit on sales",
+          "Cost ÷ (1 − profit rate on sales)",
+          "Not cost × (1 + rate)"
+        ],
+        [
+          "Output costing unit cost",
+          "Total cost ÷ units produced",
+          "One product"
+        ]
+      ],
+      "traps": [
+        [
+          "Bigger batches always lower total cost",
+          "Set-up cost per unit falls but carrying cost rises."
+        ],
+        [
+          "Job costing suits mass production",
+          "Continuous uniform output needs process or output costing."
+        ],
+        [
+          "Rectification cost always goes to the job",
+          "Only if the defect is specific to that job. Normal, general defects go to factory overhead."
+        ],
+        [
+          "Batch size is only a production question",
+          "Demand, storage and spoilage also matter, as in medicines."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Annual demand 8,000 units, set-up cost ₹90, carrying cost ₹1 per unit a year. EBQ is",
+          "options": [
+            "1,200",
+            "2,400",
+            "600",
+            "849"
+          ],
+          "answer": 0,
+          "why": "√(2 × 8,000 × 90 ÷ 1) = √14,40,000."
+        },
+        {
+          "q": "Job cost is ₹8,000 and profit is 20% on selling price. The price to quote is",
+          "options": [
+            "₹9,000",
+            "₹12,000",
+            "₹9,600",
+            "₹10,000"
+          ],
+          "answer": 3,
+          "why": "8,000 ÷ 0.8."
+        },
+        {
+          "q": "Which industry is LEAST suited to job costing?",
+          "options": [
+            "Oil refining",
+            "Interior decoration",
+            "Printing to order",
+            "Ship repair"
+          ],
+          "answer": 0,
+          "why": "Oil refining is continuous, so it uses process costing."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Batch costing is a form of job costing",
+            "Job costing keeps a separate cost record per order",
+            "In batch costing each unit in a batch is costed separately",
+            "EBQ rises when set-up cost rises"
+          ],
+          "answer": 2,
+          "why": "The batch is the cost unit. Unit cost is an average."
+        },
+        {
+          "q": "Consider:\n1. Larger batches reduce set-up cost per unit.\n2. Larger batches reduce carrying cost.\n3. At EBQ total set-up cost equals total carrying cost.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Bigger batches raise average stock and so carrying cost."
+        },
+        {
+          "q": "Units that cannot be repaired economically and are sold as seconds or scrapped are",
+          "options": [
+            "waste with no value",
+            "spoilage",
+            "defectives",
+            "by-products"
+          ],
+          "answer": 1,
+          "why": "Defectives can be brought up to standard with more work."
+        },
+        {
+          "q": "A medicine maker producing tablets in identical lots of 50,000 should use",
+          "options": [
+            "operating costing",
+            "service costing",
+            "batch costing",
+            "contract costing"
+          ],
+          "answer": 2,
+          "why": "Each lot is a batch of identical units."
+        },
+        {
+          "q": "Which is INCORRECT about output costing?",
+          "options": [
+            "It suits brick making",
+            "It needs a separate cost sheet for every customer",
+            "It suits a single standard product",
+            "Cost per unit is an average"
+          ],
+          "answer": 1,
+          "why": "Separate sheets per customer order belong to job costing."
+        }
+      ]
+    },
+    "CST-06": {
+      "title": "Contract Costing (Notional Profit, Escalation Clause, Work Certified)",
+      "notes": [
+        "Contract costing is job costing on a large scale. Work is done at the customer's site, so most costs are DIRECT.",
+        "Notional profit = value of work certified + cost of work uncertified − total cost to date.",
+        "Retention money is the part of certified work held back by the customer until defects are cleared.",
+        "Traditional rule: below 25% complete, no profit; 25% to below 50%, one-third; 50% to below 90%, two-thirds. The last two are multiplied by cash received ÷ work certified.",
+        "Expected loss is provided in FULL at once, whatever the stage of completion.",
+        "An escalation clause raises the price if input costs rise. A cost-plus contract pays cost plus an agreed profit."
+      ],
+      "numbers": [
+        [
+          "Notional profit",
+          "Work certified + uncertified − cost to date",
+          "Uncertified at cost"
+        ],
+        [
+          "Profit, 25% to below 50%",
+          "⅓ × notional profit × cash ÷ certified",
+          "Textbook rule"
+        ],
+        [
+          "Profit, 50% to below 90%",
+          "⅔ × notional profit × cash ÷ certified",
+          "Textbook rule"
+        ],
+        [
+          "Stage of completion",
+          "Work certified ÷ contract price",
+          "Not cash ÷ price"
+        ],
+        [
+          "Near completion",
+          "Estimated total profit × certified ÷ contract price",
+          "Several variants"
+        ],
+        [
+          "Accounting standard position",
+          "Percentage of completion; full expected loss",
+          "AS 7 / Ind AS 115"
+        ]
+      ],
+      "traps": [
+        [
+          "Financial statements follow the one-third and two-thirds rules",
+          "Those are cost-accounting conventions. AS 7 and Ind AS 115 recognise revenue by progress."
+        ],
+        [
+          "Work uncertified is valued at contract price",
+          "It is valued at cost."
+        ],
+        [
+          "Escalation clause protects only the contractor",
+          "A de-escalation clause can pass price falls to the customer."
+        ],
+        [
+          "Cost-plus contracts push the contractor to save",
+          "They weaken the incentive to control cost."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Work certified ₹60 lakh, uncertified ₹3 lakh, cost to date ₹48 lakh. Notional profit is",
+          "options": [
+            "₹15 lakh",
+            "₹18 lakh",
+            "₹12 lakh",
+            "₹9 lakh"
+          ],
+          "answer": 0,
+          "why": "60 + 3 − 48."
+        },
+        {
+          "q": "Contract price ₹100 lakh, certified ₹60 lakh, notional profit ₹15 lakh, cash received 80% of certified work. Profit credited by the traditional rule is",
+          "options": [
+            "₹10 lakh",
+            "₹12 lakh",
+            "₹4 lakh",
+            "₹8 lakh"
+          ],
+          "answer": 3,
+          "why": "60% complete: ⅔ × 15 × 80%."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Profit is credited in full when a contract is 20% complete",
+            "Most contract costs are direct",
+            "Expected loss is provided in full",
+            "Retention money is part of work certified"
+          ],
+          "answer": 0,
+          "why": "Below 25% completion the traditional rule credits no profit."
+        },
+        {
+          "q": "Work certified is ₹40 lakh and retention is 10%. Cash received should be",
+          "options": [
+            "₹30 lakh",
+            "₹44 lakh",
+            "₹40 lakh",
+            "₹36 lakh"
+          ],
+          "answer": 3,
+          "why": "The customer holds back 10% of the certified value."
+        },
+        {
+          "q": "Consider:\n1. Uncertified work is valued at cost.\n2. A contract expected to make a loss of ₹5 lakh and 40% complete provides ₹2 lakh.\n3. Plant returned to store is credited to the contract at its depreciated value.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 and 3 only"
+          ],
+          "answer": 2,
+          "why": "The whole ₹5 lakh loss must be provided at once."
+        },
+        {
+          "q": "An escalation clause is used to",
+          "options": [
+            "penalise delay",
+            "adjust the price for changes in input costs",
+            "raise the retention percentage",
+            "transfer the contract to another firm"
+          ],
+          "answer": 1,
+          "why": "It protects against rises in the price of materials or labour."
+        },
+        {
+          "q": "Cost-plus contracts are best suited when",
+          "options": [
+            "the contractor needs strong cost discipline",
+            "cost cannot be estimated reliably in advance",
+            "prices are stable and the design is fixed",
+            "many similar units are made"
+          ],
+          "answer": 1,
+          "why": "Examples are new designs and emergency work."
+        },
+        {
+          "q": "Which is INCORRECT about contract costing?",
+          "options": [
+            "Work is certified by an architect or engineer",
+            "Sub-contract cost is a direct cost of the contract",
+            "The contractee is the one who does the work",
+            "Each contract is a separate cost unit"
+          ],
+          "answer": 2,
+          "why": "The contractee is the customer; the contractor does the work."
+        }
+      ]
+    },
+    "CST-07": {
+      "title": "Process Costing (Normal Loss, Abnormal Loss/Gain, Equivalent Production — FIFO/Avg)",
+      "notes": [
+        "Process costing averages cost over identical units in continuous flow. Output of one process is input to the next.",
+        "Normal loss is expected. Good units absorb its cost, and only its scrap value is credited to the process.",
+        "Abnormal loss is valued at the same rate as GOOD output, then moved to costing profit and loss after deducting scrap value.",
+        "Abnormal gain arises when actual loss is below normal. It is debited to the process account at the good-unit rate.",
+        "Equivalent units turn part-finished units into whole units, element by element.",
+        "FIFO keeps opening WIP cost separate and measures only this period's work. Weighted average merges opening cost with current cost."
+      ],
+      "numbers": [
+        [
+          "Cost per good unit",
+          "(Total cost − scrap value of normal loss) ÷ (input − normal loss units)",
+          "Key formula"
+        ],
+        [
+          "Abnormal loss units",
+          "Expected output − actual output",
+          "If positive"
+        ],
+        [
+          "Net abnormal loss",
+          "Units × (cost per unit − scrap value per unit)",
+          "To costing P&L"
+        ],
+        [
+          "Net abnormal gain",
+          "Units × (cost per unit − scrap value per unit)",
+          "Lost scrap is netted"
+        ],
+        [
+          "Equivalent units, average",
+          "Completed + closing WIP × % complete",
+          "Ignore opening %"
+        ],
+        [
+          "Equivalent units, FIFO",
+          "Average figure − opening WIP × % done last period",
+          "Current work only"
+        ]
+      ],
+      "traps": [
+        [
+          "Normal loss is given a share of cost",
+          "It carries no cost beyond its scrap value."
+        ],
+        [
+          "Abnormal gain is pure profit at full value",
+          "Deduct the scrap income lost on the units that were not wasted."
+        ],
+        [
+          "FIFO and average always differ",
+          "They match when there is no opening WIP."
+        ],
+        [
+          "Transferred-in cost depends on stage of completion",
+          "Material from the previous process is always 100% complete."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Input 1,000 units, total cost ₹18,500, normal loss 10%, scrap ₹5 a unit. Cost per good unit is",
+          "options": [
+            "₹19.50",
+            "₹18.50",
+            "₹20.56",
+            "₹20"
+          ],
+          "answer": 3,
+          "why": "(18,500 − 500) ÷ 900."
+        },
+        {
+          "q": "Input 1,000 units, normal loss 10%, good-unit cost ₹20, scrap ₹5 a unit, actual output 910. Net abnormal gain is",
+          "options": [
+            "₹150",
+            "₹50",
+            "₹200",
+            "₹250"
+          ],
+          "answer": 0,
+          "why": "10 units × (20 − 5)."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Abnormal gain is debited to the process account",
+            "Abnormal loss is absorbed by good units",
+            "Normal loss is absorbed by good units",
+            "Abnormal loss is valued at the good-unit rate"
+          ],
+          "answer": 1,
+          "why": "Abnormal loss is taken out to costing profit and loss so it does not raise unit cost."
+        },
+        {
+          "q": "Opening WIP 200 units (40% done), completed 900, closing WIP 100 units (50% done). FIFO equivalent units are",
+          "options": [
+            "950",
+            "1,000",
+            "830",
+            "870"
+          ],
+          "answer": 3,
+          "why": "900 + 50 − 80."
+        },
+        {
+          "q": "Using the same data (completed 900, closing WIP 100 units at 50%), weighted average equivalent units are",
+          "options": [
+            "950",
+            "1,000",
+            "870",
+            "900"
+          ],
+          "answer": 0,
+          "why": "Opening WIP percentage is ignored."
+        },
+        {
+          "q": "Consider:\n1. With no opening WIP, FIFO and average give the same unit cost.\n2. FIFO mixes last period's cost with this period's.\n3. FIFO is better for judging current efficiency.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 and 3 only"
+          ],
+          "answer": 2,
+          "why": "It is weighted average that mixes the two periods."
+        },
+        {
+          "q": "Which industry would NOT normally use process costing?",
+          "options": [
+            "Chemicals",
+            "Aircraft repair",
+            "Paint",
+            "Sugar"
+          ],
+          "answer": 1,
+          "why": "Repairs differ from job to job."
+        },
+        {
+          "q": "Which is INCORRECT about normal loss?",
+          "options": [
+            "Its scrap value reduces process cost",
+            "It raises the cost of each good unit",
+            "It is transferred to costing profit and loss",
+            "It cannot be avoided"
+          ],
+          "answer": 2,
+          "why": "Only abnormal loss goes to costing profit and loss."
+        },
+        {
+          "q": "Inter-process profit is charged so that",
+          "options": [
+            "each process can be compared with market price",
+            "tax is reduced",
+            "closing stock can include the profit in final accounts",
+            "normal loss is eliminated"
+          ],
+          "answer": 0,
+          "why": "Unrealised profit in stock must be removed for the balance sheet."
+        }
+      ]
+    },
+    "CST-08": {
+      "title": "Joint Products & By-Products (Split-off Point, NRV, Physical Units Method)",
+      "notes": [
+        "Joint products have comparable, significant value. A by-product has minor value and comes out incidentally.",
+        "Joint cost is incurred up to the split-off point. Its allocation is for stock valuation, NOT for decisions.",
+        "Process further only if extra revenue exceeds extra cost after split-off. Joint cost is irrelevant.",
+        "The NRV method suits products with no market price at split-off.",
+        "A by-product is usually measured at NRV, which is deducted from the joint cost of the main product (Ind AS 2 allows this if immaterial)."
+      ],
+      "numbers": [
+        [
+          "Physical units method",
+          "Joint cost × product's quantity ÷ total quantity",
+          "Same measure needed"
+        ],
+        [
+          "Sales value at split-off",
+          "Joint cost × product's sales value ÷ total",
+          "Market price at split-off"
+        ],
+        [
+          "NRV at split-off",
+          "Final sales value − further processing cost",
+          "Then use as ratio"
+        ],
+        [
+          "Further processing gain",
+          "Extra revenue − extra cost",
+          "Ignore joint cost"
+        ],
+        [
+          "Constant gross margin method",
+          "Every product shows the same overall margin",
+          "Works backwards"
+        ]
+      ],
+      "traps": [
+        [
+          "A product shows a loss after allocation, so stop it",
+          "The joint cost would remain. Check extra revenue against avoidable cost."
+        ],
+        [
+          "Joint products and co-products are the same",
+          "Co-products need not come from the same material or process."
+        ],
+        [
+          "Physical units method reflects earning power",
+          "It ignores price, so low-value heavy products can look unprofitable."
+        ],
+        [
+          "By-product status never changes",
+          "Rising value can turn a by-product into a joint product."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Joint cost ₹1,20,000. Output: A 3,000 kg and B 2,000 kg. By physical units, A gets",
+          "options": [
+            "₹48,000",
+            "₹60,000",
+            "₹80,000",
+            "₹72,000"
+          ],
+          "answer": 3,
+          "why": "1,20,000 × 3,000 ÷ 5,000."
+        },
+        {
+          "q": "Joint cost ₹1,20,000. A sells for ₹1,00,000 after ₹20,000 further processing. B sells at split-off for ₹1,20,000. By NRV, A gets",
+          "options": [
+            "₹60,000",
+            "₹48,000",
+            "₹72,000",
+            "₹54,545"
+          ],
+          "answer": 1,
+          "why": "NRV is 80,000 to 1,20,000, or 40:60."
+        },
+        {
+          "q": "A product sells for ₹50 at split-off, or ₹65 after ₹12 of further cost. Its share of joint cost is ₹40. The firm should",
+          "options": [
+            "sell at split-off, gaining ₹10",
+            "sell at split-off, as processing loses ₹37",
+            "process further, gaining ₹3",
+            "stop making it"
+          ],
+          "answer": 2,
+          "why": "Extra revenue ₹15 less extra cost ₹12."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Joint cost allocation should guide the further processing decision",
+            "Allocation is needed for stock valuation",
+            "By-products have relatively small value",
+            "Joint cost arises before split-off"
+          ],
+          "answer": 0,
+          "why": "Joint cost is the same either way, so it is irrelevant."
+        },
+        {
+          "q": "Consider:\n1. Molasses in sugar making is a common by-product example.\n2. Petrol and diesel are joint products.\n3. NRV at split-off adds further processing cost to final sales value.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "Further processing cost is deducted, not added."
+        },
+        {
+          "q": "Physical units allocation is LEAST suitable when products",
+          "options": [
+            "have similar prices",
+            "are measured in the same unit",
+            "are sold at split-off",
+            "differ widely in selling price"
+          ],
+          "answer": 3,
+          "why": "Heavy but cheap products would carry too much cost."
+        },
+        {
+          "q": "The normal treatment of an immaterial by-product under Ind AS 2 is to",
+          "options": [
+            "allocate joint cost by quantity",
+            "charge its full cost to profit and loss",
+            "deduct its NRV from the cost of the main product",
+            "carry it at selling price as revenue"
+          ],
+          "answer": 2,
+          "why": "This keeps the main product's cost close to its true cost."
+        },
+        {
+          "q": "Which is INCORRECT about the split-off point?",
+          "options": [
+            "Some products can be sold there",
+            "All costs after it are joint costs",
+            "Products become separately identifiable there",
+            "Costs before it are common to the products"
+          ],
+          "answer": 1,
+          "why": "Costs after split-off belong to specific products."
+        }
+      ]
+    },
+    "CST-09": {
+      "title": "Service / Operating Costing (Transport, Hospital, Hotel, Power — Composite Units)",
+      "notes": [
+        "Service costing finds the cost of a service unit. Most units are COMPOSITE, combining two measures, such as tonne-km.",
+        "Absolute tonne-km adds load × distance for each leg. Commercial tonne-km = average load × total distance.",
+        "Standing charges (insurance, licence, garage rent, driver's fixed salary) do not vary with distance. Running charges (fuel, oil, tyres) do.",
+        "Repairs and maintenance are semi-variable and are usually shown separately.",
+        "Services cannot be stored, so there is normally no finished stock."
+      ],
+      "numbers": [
+        [
+          "Goods transport",
+          "Tonne-km",
+          "Composite"
+        ],
+        [
+          "Passenger transport",
+          "Passenger-km = seats × occupancy × distance × trips",
+          "Count return trips"
+        ],
+        [
+          "Hospital",
+          "Patient-day or bed-day",
+          "Composite"
+        ],
+        [
+          "Hotel",
+          "Room-day or guest-night",
+          "Composite"
+        ],
+        [
+          "Power and boiler house",
+          "kWh; kg of steam",
+          "Output"
+        ],
+        [
+          "Canteen",
+          "Meals or cups served",
+          "Simple"
+        ],
+        [
+          "Toll road",
+          "Vehicle or vehicle-km",
+          "Build, operate, transfer"
+        ]
+      ],
+      "traps": [
+        [
+          "Absolute and commercial tonne-km are equal",
+          "They are equal only if load or distance is the same on every leg."
+        ],
+        [
+          "Forgetting the return trip",
+          "A round trip doubles the distance."
+        ],
+        [
+          "Depreciation is always a standing charge",
+          "By time it is standing. By km run it is a running cost."
+        ],
+        [
+          "Use seat capacity for passenger-km",
+          "Use seats actually occupied."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "A truck carries 10 tonnes for 50 km, then 6 tonnes for 30 km. Absolute tonne-km:",
+          "options": [
+            "680",
+            "800",
+            "1,280",
+            "640"
+          ],
+          "answer": 0,
+          "why": "(10 × 50) + (6 × 30)."
+        },
+        {
+          "q": "For the same trips (10 tonnes for 50 km, 6 tonnes for 30 km), commercial tonne-km is",
+          "options": [
+            "640",
+            "320",
+            "1,280",
+            "680"
+          ],
+          "answer": 0,
+          "why": "Average load 8 tonnes × 80 km."
+        },
+        {
+          "q": "A 50-seat bus runs 80% full between towns 100 km apart, one round trip a day for 20 days. Passenger-km:",
+          "options": [
+            "80,000",
+            "1,00,000",
+            "1,60,000",
+            "2,00,000"
+          ],
+          "answer": 2,
+          "why": "50 × 80% × 200 km × 20."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Tyre cost is a running charge",
+            "Fuel is a standing charge in transport costing",
+            "Insurance is a standing charge",
+            "Licence fee is a standing charge"
+          ],
+          "answer": 1,
+          "why": "Fuel varies with distance, so it is a running charge."
+        },
+        {
+          "q": "Consider:\n1. Service costing normally has no finished goods stock.\n2. Patient-day is a composite unit.\n3. Commercial tonne-km uses the average load.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 3,
+          "why": "All three are standard features of operating costing."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Hotel: room-day",
+            "Canteen: meals served",
+            "Electricity: kWh",
+            "Boiler house: passenger-km"
+          ],
+          "answer": 3,
+          "why": "A boiler house uses kg of steam."
+        },
+        {
+          "q": "If a bus fills more seats while the route and trips are unchanged, cost per passenger-km",
+          "options": [
+            "becomes zero",
+            "falls",
+            "rises",
+            "stays the same"
+          ],
+          "answer": 1,
+          "why": "Most trip costs stay the same and are spread over more passengers."
+        },
+        {
+          "q": "Which is INCORRECT about cost per tonne-km?",
+          "options": [
+            "It rises when trucks return full instead of empty",
+            "It combines weight and distance",
+            "It is affected by idle days",
+            "It helps in setting freight rates"
+          ],
+          "answer": 0,
+          "why": "Return loads add tonne-km at little extra cost, so cost per unit falls."
+        }
+      ]
+    },
+    "CST-10": {
+      "title": "Marginal Costing & CVP Analysis (Contribution, P/V Ratio, BEP, Margin of Safety)",
+      "notes": [
+        "Contribution = sales − variable cost = fixed cost + profit. P/V ratio = contribution ÷ sales, and it does not change with fixed cost or volume.",
+        "Break-even is where contribution equals fixed cost. Margin of safety = actual sales − break-even sales = profit ÷ P/V ratio.",
+        "Marginal costing treats fixed production overhead as a period cost. Absorption costing puts it into stock.",
+        "If production exceeds sales, absorption profit is HIGHER. If sales exceed production, marginal profit is higher. If equal, profits match (with unchanged unit fixed cost).",
+        "With one scarce resource, rank products by contribution PER UNIT OF THE LIMITING FACTOR.",
+        "In a short-run shutdown or special-order decision, only avoidable costs and extra revenue count."
+      ],
+      "numbers": [
+        [
+          "P/V ratio",
+          "Contribution ÷ sales, or change in profit ÷ change in sales",
+          "Same prices"
+        ],
+        [
+          "Break-even units",
+          "Fixed cost ÷ contribution per unit",
+          "Units"
+        ],
+        [
+          "Break-even sales",
+          "Fixed cost ÷ P/V ratio",
+          "₹"
+        ],
+        [
+          "Sales for target profit",
+          "(Fixed cost + target profit) ÷ P/V ratio",
+          "Use pre-tax profit"
+        ],
+        [
+          "Margin of safety",
+          "Profit ÷ P/V ratio",
+          "₹"
+        ],
+        [
+          "Margin of safety ratio",
+          "Margin of safety ÷ actual sales",
+          "%"
+        ],
+        [
+          "Operating leverage",
+          "Contribution ÷ EBIT = 1 ÷ margin of safety ratio",
+          "High = risky"
+        ],
+        [
+          "Shutdown point",
+          "Avoidable fixed cost ÷ contribution per unit",
+          "Below it, close"
+        ],
+        [
+          "Indifference point",
+          "Difference in fixed cost ÷ difference in variable cost per unit",
+          "Two options"
+        ]
+      ],
+      "traps": [
+        [
+          "Higher fixed cost lowers the P/V ratio",
+          "It raises break-even but leaves P/V unchanged."
+        ],
+        [
+          "Target profit is given after tax",
+          "Convert to profit before tax first."
+        ],
+        [
+          "Pick the product with the highest P/V ratio",
+          "When a resource is scarce, use contribution per unit of that resource."
+        ],
+        [
+          "Profit under both methods differs because of selling cost",
+          "It differs because of fixed PRODUCTION overhead in stock."
+        ],
+        [
+          "P/V and gross profit ratio are the same",
+          "Gross profit is after fixed factory costs. Contribution is not."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Price ₹100, variable cost ₹60, fixed cost ₹2,00,000. Break-even sales are",
+          "options": [
+            "₹8,00,000",
+            "₹2,00,000",
+            "₹5,00,000",
+            "₹3,33,333"
+          ],
+          "answer": 2,
+          "why": "P/V 40%: 2,00,000 ÷ 0.4."
+        },
+        {
+          "q": "Price ₹100, variable cost ₹60, fixed cost ₹2,00,000, sales 8,000 units. Margin of safety ratio is",
+          "options": [
+            "37.5%",
+            "40%",
+            "15%",
+            "62.5%"
+          ],
+          "answer": 0,
+          "why": "Break-even is 5,000 units: 3,000 ÷ 8,000."
+        },
+        {
+          "q": "Sales rise from ₹10 lakh to ₹12 lakh and profit from ₹1 lakh to ₹1.6 lakh. P/V ratio is",
+          "options": [
+            "33.3%",
+            "10%",
+            "30%",
+            "13.3%"
+          ],
+          "answer": 2,
+          "why": "0.6 ÷ 2."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "A rise in selling price raises the P/V ratio",
+            "A rise in fixed cost reduces the P/V ratio",
+            "A rise in variable cost lowers the P/V ratio",
+            "A rise in fixed cost raises break-even"
+          ],
+          "answer": 1,
+          "why": "P/V depends only on price and variable cost."
+        },
+        {
+          "q": "Production 10,000 units, sales 8,000 units, no opening stock. Compared with marginal costing, absorption costing shows",
+          "options": [
+            "the same profit",
+            "lower profit",
+            "a loss",
+            "higher profit"
+          ],
+          "answer": 3,
+          "why": "Some fixed overhead is carried forward in closing stock."
+        },
+        {
+          "q": "Consider:\n1. At break-even, contribution equals fixed cost.\n2. Margin of safety can be raised by cutting fixed cost.\n3. A price cut raises the P/V ratio.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "2 and 3 only"
+          ],
+          "answer": 0,
+          "why": "A lower price with the same variable cost lowers the P/V ratio."
+        },
+        {
+          "q": "Product X gives ₹40 contribution and uses 4 machine hours. Y gives ₹30 and uses 2 hours. Machine hours are scarce. Make",
+          "options": [
+            "X first, at ₹40 per unit",
+            "Y first, at ₹15 per hour",
+            "both equally",
+            "X first, at ₹10 per hour"
+          ],
+          "answer": 1,
+          "why": "X earns 40 ÷ 4 = ₹10 an hour; Y earns ₹15."
+        },
+        {
+          "q": "Which is INCORRECT about CVP analysis?",
+          "options": [
+            "It assumes a constant sales mix",
+            "It assumes costs can be split into fixed and variable",
+            "It assumes production roughly equals sales",
+            "It assumes selling price falls as volume rises"
+          ],
+          "answer": 3,
+          "why": "Simple CVP assumes a constant selling price per unit."
+        },
+        {
+          "q": "A factory with spare capacity gets a one-off order at ₹70. Full cost is ₹85 and variable cost ₹60. If regular sales are unaffected, it should",
+          "options": [
+            "reject, losing ₹15 a unit",
+            "accept only above ₹85",
+            "accept, gaining ₹10 a unit",
+            "reject, as price is below normal"
+          ],
+          "answer": 2,
+          "why": "Fixed cost does not change, so contribution decides."
+        },
+        {
+          "q": "Contribution is ₹3,20,000 and EBIT is ₹1,20,000. If sales rise 6%, EBIT rises by",
+          "options": [
+            "22.5%",
+            "6%",
+            "2.25%",
+            "16%"
+          ],
+          "answer": 3,
+          "why": "Operating leverage is 2.67; 2.67 × 6%."
+        }
+      ]
+    },
+    "CST-11": {
+      "title": "Standard Costing & Variance Analysis (Material, Labour, Overhead, Sales Variances)",
+      "notes": [
+        "A variance is favourable if it raises profit. Always compare the STANDARD COST OF ACTUAL OUTPUT with actual cost.",
+        "Material cost variance = price variance + usage variance. Usage variance = mix variance + yield variance.",
+        "Labour cost variance = rate + efficiency + idle time. Idle time variance is always adverse.",
+        "Fixed overhead variance = expenditure + volume. Volume = capacity + efficiency (plus calendar, if days differ).",
+        "Marginal costing has no fixed overhead VOLUME variance, because fixed cost is not absorbed.",
+        "Look at linked variances together. Cheap material can give a favourable price variance and an adverse usage variance."
+      ],
+      "numbers": [
+        [
+          "Material price",
+          "(SP − AP) × actual quantity",
+          "Purchased or used"
+        ],
+        [
+          "Material usage",
+          "(SQ for actual output − AQ) × SP",
+          "Standard price"
+        ],
+        [
+          "Labour rate",
+          "(SR − AR) × hours PAID",
+          "Paid"
+        ],
+        [
+          "Labour efficiency",
+          "(SH for actual output − hours WORKED) × SR",
+          "Worked"
+        ],
+        [
+          "Idle time",
+          "Idle hours × SR",
+          "Always adverse"
+        ],
+        [
+          "Fixed overhead expenditure",
+          "Budgeted − actual fixed overhead",
+          "Rupees"
+        ],
+        [
+          "Fixed overhead volume",
+          "Absorbed − budgeted fixed overhead",
+          "Output driven"
+        ],
+        [
+          "Sales price",
+          "(Actual price − budgeted price) × actual quantity",
+          "Reverse of cost"
+        ],
+        [
+          "Sales volume (profit)",
+          "(Actual − budgeted quantity) × standard profit",
+          "Contribution if marginal"
+        ]
+      ],
+      "traps": [
+        [
+          "Standard quantity is for budgeted output",
+          "It is for ACTUAL output (flexed)."
+        ],
+        [
+          "Purchase manager always owns the price variance",
+          "A rush order caused by poor planning belongs to production."
+        ],
+        [
+          "Ideal standards motivate best",
+          "They allow no normal loss and can discourage. Attainable standards work better."
+        ],
+        [
+          "Standard costing equals budgetary control",
+          "Standards are per unit and technical. Budgets are totals for a department or firm."
+        ],
+        [
+          "Actual output above budget gives an adverse volume variance",
+          "It is favourable, since more fixed cost is absorbed."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Standard: 5 kg at ₹10 per unit. Actual: 100 units used 520 kg at ₹9.50. Material usage variance is",
+          "options": [
+            "₹190 adverse",
+            "₹200 adverse",
+            "₹60 favourable",
+            "₹260 favourable"
+          ],
+          "answer": 1,
+          "why": "(500 − 520) × ₹10."
+        },
+        {
+          "q": "Standard: 5 kg at ₹10 per unit. Actual: 100 units used 520 kg at ₹9.50. Material price variance is",
+          "options": [
+            "₹260 favourable",
+            "₹260 adverse",
+            "₹250 favourable",
+            "₹60 favourable"
+          ],
+          "answer": 0,
+          "why": "(10 − 9.50) × 520."
+        },
+        {
+          "q": "Workers were paid for 420 hours but worked 400, because of a power cut. Standard rate ₹50. Idle time variance is",
+          "options": [
+            "₹20,000 adverse",
+            "₹1,000 favourable",
+            "₹1,000 adverse",
+            "nil"
+          ],
+          "answer": 2,
+          "why": "20 hours × ₹50. It is always adverse."
+        },
+        {
+          "q": "Budgeted fixed overhead ₹1,00,000 for 1,000 units. Actual overhead ₹1,08,000 for 1,050 units. Volume variance is",
+          "options": [
+            "₹5,000 favourable",
+            "₹8,000 adverse",
+            "₹3,000 adverse",
+            "₹5,000 adverse"
+          ],
+          "answer": 0,
+          "why": "Absorbed 1,050 × ₹100 less budget ₹1,00,000."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Efficiency variance uses the standard rate",
+            "Price variance is measured on actual quantity",
+            "Usage variance is measured at actual price",
+            "Mix and yield variances add up to usage variance"
+          ],
+          "answer": 2,
+          "why": "Quantity variances use standard price, so price effects stay out."
+        },
+        {
+          "q": "Consider:\n1. Idle time variance can be favourable.\n2. Labour rate variance uses hours paid.\n3. Marginal costing has no fixed overhead volume variance.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 1,
+          "why": "Idle time is wasted paid time, so it can only be adverse."
+        },
+        {
+          "q": "Low-grade material was bought cheaply and caused more waste. The likely pattern is",
+          "options": [
+            "price adverse, usage favourable",
+            "both adverse",
+            "both favourable",
+            "price favourable, usage adverse"
+          ],
+          "answer": 3,
+          "why": "Variances interact, so judge the total."
+        },
+        {
+          "q": "Reporting only significant deviations from standard to managers is called",
+          "options": [
+            "management by exception",
+            "responsibility centring",
+            "management by objectives",
+            "zero-based review"
+          ],
+          "answer": 0,
+          "why": "Attention goes where results differ most from plan."
+        },
+        {
+          "q": "Which is INCORRECT about standards?",
+          "options": [
+            "Basic standards stay unchanged for long periods",
+            "Current standards reflect present conditions",
+            "Ideal standards include an allowance for normal idle time",
+            "Attainable standards allow for normal losses"
+          ],
+          "answer": 2,
+          "why": "Ideal standards assume perfect conditions with no losses."
+        }
+      ]
+    },
+    "CST-12": {
+      "title": "Lean System & Innovation (JIT, Kaizen, 5S, TPM, Six Sigma, BPR, Cellular Mfg, ABC Costing)",
+      "notes": [
+        "Lean, from the Toyota Production System (Taiichi Ohno), means creating customer value with least waste. Its three enemies are Muda (waste), Mura (unevenness) and Muri (overburden).",
+        "Eight wastes, TIMWOODS: transport, inventory, motion, waiting, overproduction, over-processing, defects, and unused skills. Ohno's original list had seven. He saw overproduction as the worst.",
+        "JIT is a PULL system: produce only what is needed, when needed. Kanban signals trigger work. It needs reliable suppliers, short set-ups and quality at source.",
+        "Kaizen (Masaaki Imai) is small, continuous improvement by everyone, run through the PDCA cycle at the gemba, the actual workplace.",
+        "5S: Seiri (sort), Seiton (set in order), Seiso (shine), Seiketsu (standardise), Shitsuke (sustain). \"6S\" adds safety.",
+        "TPM (Seiichi Nakajima) aims at zero breakdowns, defects and accidents. Operators do routine care, called autonomous maintenance. Its measure is OEE, and it attacks six big losses.",
+        "Six Sigma (Motorola, Bill Smith, 1986) cuts VARIATION. DMAIC improves an existing process; DMADV designs a new one. Champions sponsor; Master Black Belts coach; Black Belts lead full time; Green Belts lead part time.",
+        "BPR (Hammer and Champy) is fundamental rethinking and RADICAL redesign for dramatic gains. It starts from a clean sheet, is top-down and is risky.",
+        "Activity-based costing (Cooper and Kaplan): resources → activities → products. Cost pools are traced by cost drivers at unit, batch, product and facility level.",
+        "Cellular manufacturing groups different machines into a cell for one family of parts. It cuts transport, waiting and WIP.",
+        "Related tools: poka-yoke (mistake-proofing) and SMED (set-up under 10 minutes), both Shigeo Shingo; jidoka (stop when a fault occurs); heijunka (level the load); value stream mapping."
+      ],
+      "numbers": [
+        [
+          "Takt time",
+          "Available production time ÷ customer demand",
+          "Not cycle time"
+        ],
+        [
+          "OEE",
+          "Availability × performance × quality",
+          "85% often called world class"
+        ],
+        [
+          "DPMO",
+          "Defects ÷ (units × opportunities per unit) × 10,00,000",
+          "Per opportunity"
+        ],
+        [
+          "Six Sigma level",
+          "3.4 DPMO, or 99.99966% defect-free",
+          "With 1.5 sigma shift"
+        ],
+        [
+          "Process Cycle Efficiency",
+          "Value-added time ÷ total lead time",
+          "Low in most plants"
+        ],
+        [
+          "Activity cost driver rate",
+          "Cost pool ÷ total driver units",
+          "Per set-up, order"
+        ],
+        [
+          "Target cost",
+          "Target price − desired margin",
+          "Market first"
+        ],
+        [
+          "Number of kanbans",
+          "Demand × lead time × (1 + safety) ÷ container size",
+          "Round up"
+        ]
+      ],
+      "traps": [
+        [
+          "Kaizen and BPR are the same",
+          "Kaizen is gradual, low cost and bottom-up. BPR is radical, costly and top-down."
+        ],
+        [
+          "JIT means holding large safety stock",
+          "It aims for near-zero stock, so a supply shock can stop the line."
+        ],
+        [
+          "Seiso means standardise",
+          "Seiso is shine. Seiketsu is standardise. Seiton is set in order, and Seiri is sort."
+        ],
+        [
+          "Six Sigma means zero defects",
+          "It allows 3.4 defects per million opportunities. \"Zero defects\" is Philip Crosby."
+        ],
+        [
+          "DMAIC is for new products",
+          "DMAIC fixes existing processes. DMADV is for new designs."
+        ],
+        [
+          "ABC cuts total overhead by itself",
+          "It only traces overhead better. Traditional costing usually overcosts high-volume simple products and undercosts low-volume complex ones."
+        ],
+        [
+          "TPM is the maintenance team's job",
+          "Everyone takes part, with operators doing daily care."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Which 5S pairing is INCORRECT?",
+          "options": [
+            "Seiri: sort",
+            "Shitsuke: sustain",
+            "Seiton: set in order",
+            "Seiso: standardise"
+          ],
+          "answer": 3,
+          "why": "Seiso is shine. Seiketsu is standardise."
+        },
+        {
+          "q": "Which statement about BPR is INCORRECT?",
+          "options": [
+            "It is linked with Hammer and Champy",
+            "It relies on small, continuous improvements",
+            "It is usually driven from the top",
+            "It calls for radical redesign"
+          ],
+          "answer": 1,
+          "why": "Small continuous steps describe kaizen."
+        },
+        {
+          "q": "Availability 90%, performance 95%, quality 98%. OEE is about",
+          "options": [
+            "83.8%",
+            "88.2%",
+            "94.3%",
+            "85.5%"
+          ],
+          "answer": 0,
+          "why": "0.90 × 0.95 × 0.98."
+        },
+        {
+          "q": "Consider:\n1. DMAIC is used to improve an existing process.\n2. Six Sigma quality means 3.4 defects per thousand opportunities.\n3. Green Belts usually work on projects part time.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 2 only",
+            "1 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "It is 3.4 per million opportunities, not per thousand."
+        },
+        {
+          "q": "A plant works 480 minutes a day and customers need 240 units a day. Takt time is",
+          "options": [
+            "4 minutes",
+            "0.5 minutes",
+            "1 minute",
+            "2 minutes"
+          ],
+          "answer": 3,
+          "why": "Available time ÷ demand."
+        },
+        {
+          "q": "Which is INCORRECT about JIT?",
+          "options": [
+            "It depends on reliable suppliers",
+            "It pushes output based on forecasts",
+            "It exposes hidden production problems",
+            "It uses kanban signals"
+          ],
+          "answer": 1,
+          "why": "JIT is a pull system driven by actual demand."
+        },
+        {
+          "q": "1,000 units are checked, each with 10 defect opportunities, and 30 defects are found. DPMO is",
+          "options": [
+            "3.4",
+            "300",
+            "30,000",
+            "3,000"
+          ],
+          "answer": 3,
+          "why": "30 ÷ 10,000 × 10,00,000."
+        },
+        {
+          "q": "A traditional plant-wide rate based on labour hours, compared with activity-based costing, tends to",
+          "options": [
+            "give the same product costs",
+            "undercost low-volume complex products",
+            "undercost high-volume simple products",
+            "reduce total overhead"
+          ],
+          "answer": 1,
+          "why": "Complex products use more set-ups and inspections than their labour hours suggest."
+        },
+        {
+          "q": "Machine set-up cost in activity-based costing is a",
+          "options": [
+            "product-sustaining cost",
+            "unit-level cost",
+            "batch-level cost",
+            "facility-level cost"
+          ],
+          "answer": 2,
+          "why": "It is incurred once per batch, whatever the batch size."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "TPM: Philip Crosby",
+            "Poka-yoke: Shigeo Shingo",
+            "Activity-based costing: Cooper and Kaplan",
+            "Kaizen: Masaaki Imai"
+          ],
+          "answer": 0,
+          "why": "TPM is linked with Seiichi Nakajima. Crosby is known for zero defects."
+        }
+      ]
+    }
+  }
+}
