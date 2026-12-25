@@ -1292,7 +1292,7 @@
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
       ${n.example ? `<h3>Worked example</h3><div class="ex"><strong>${esc(n.example.q)}</strong><ol>${n.example.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(n.example.ans)}</strong></div>` : ''}
-      <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones test one fact or trap each. The ones at the end are exam level.</p><div id="drMcqs"></div>
+      <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones are warm-ups that test one fact or trap each. Judge yourself on the exam-level ones at the end.</p><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
       <div id="drPyq"></div>
       <h3>Mastery</h3><div class="m-row" id="drMastery"></div>

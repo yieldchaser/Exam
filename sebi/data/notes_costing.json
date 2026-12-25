@@ -25,6 +25,14 @@
     "CST-01": {
       "title": "Overview of Cost & Management Accounting, Cost Classification & Cost Sheet",
       "plain": "Financial accounting tells outsiders how the whole firm did; cost accounting tells managers what each product costs. A cost sheet builds that figure layer by layer, from raw material to sale.",
+      "lesson": [
+        "Financial accounts tell outsiders how the year went. Cost accounts tell managers what each product costs, so they can price and control it.",
+        "Sort costs by link: direct (traced to the product) or indirect (overhead). Sort by behaviour: fixed, variable or semi-variable.",
+        "Cost sheet, step 1: direct material + direct labour + direct expenses = prime cost.",
+        "Step 2: add factory overhead and adjust work in progress = works cost. Step 3: add office overhead linked to production = cost of production.",
+        "Step 4: adjust finished stock = cost of goods sold. Step 5: add selling and distribution = cost of sales. Add profit = sales.",
+        "For decisions, only costs that will CHANGE matter. Money already spent (sunk) is ignored. The benefit you give up (opportunity cost) counts."
+      ],
       "notes": [
         "Prime cost = direct material + direct labour + direct expenses. Add factory overhead for works cost, then production-related administration for cost of production.",
         "Cost of goods sold = cost of production + opening finished goods − closing finished goods. Add selling and distribution for cost of sales.",
@@ -219,6 +227,19 @@
           ],
           "answer": 2,
           "why": "Book value is sunk and committed rent does not change. The rent given up is an opportunity cost.",
+          "x": 1
+        },
+        {
+          "q": "In ₹ lakh: opening material 20, purchases 100, closing material 30; wages 40; factory overhead 20; opening work in progress 10, closing 15. What is works cost?",
+          "options": [
+            "150",
+            "155",
+            "165",
+            "145",
+            "130"
+          ],
+          "answer": 3,
+          "why": "Material used 90 + wages 40 = prime cost 130. Add 20 and 10, less 15.",
           "x": 1
         }
       ],
@@ -957,6 +978,13 @@
     "CST-05": {
       "title": "Single/Output, Job & Batch Costing (EBQ)",
       "plain": "Match the costing method to the work: one-off orders get a job sheet, groups of identical items get a batch cost, and one uniform product gets a simple average.",
+      "lesson": [
+        "How you find cost depends on how you make things. One identical product (bricks): total cost ÷ units. This is unit costing.",
+        "Each order different (printing, repairs): keep a separate cost sheet for every job. This is job costing.",
+        "A group of identical items made together (500 shirts): cost the batch, then divide. This is batch costing.",
+        "Batch size matters. Each batch needs a set-up, and big batches must be stored. Best size (EBQ) = √(2 × demand × set-up cost ÷ holding cost per unit). It is the EOQ idea used in a factory.",
+        "Watch the profit base. 25% on cost is the same as 20% on sales. For a price from profit on sales: cost ÷ (1 − profit %)."
+      ],
       "notes": [
         "Job costing suits work done to a customer's order. Each job is a cost unit with its own cost sheet.",
         "Batch costing is job costing for a group of identical items. Cost per unit = batch cost ÷ good units.",
@@ -1144,6 +1172,19 @@
           ],
           "answer": 2,
           "why": "Spoilage that is normal to the process is an overhead of all jobs. Abnormal spoilage goes to costing profit and loss.",
+          "x": 1
+        },
+        {
+          "q": "A job costs ₹8,000 in material, labour and overhead. The firm wants a profit of 20% of the selling price. What price should it quote?",
+          "options": [
+            "₹9,600",
+            "₹10,400",
+            "₹9,000",
+            "₹12,000",
+            "₹10,000"
+          ],
+          "answer": 4,
+          "why": "8,000 ÷ 0.80. Adding 20% to cost gives 9,600, where profit is only 16.7% of sales.",
           "x": 1
         }
       ],
@@ -1833,6 +1874,13 @@
     "CST-09": {
       "title": "Service / Operating Costing (Transport, Hospital, Hotel, Power — Composite Units)",
       "plain": "A bus company sells travel, not goods, so it needs a unit such as one passenger carried one kilometre. Cost per unit then depends mostly on how full the service runs.",
+      "lesson": [
+        "A bus company or hospital makes nothing you can hold. So first choose a unit of service: passenger-km, tonne-km, patient-day, room-day.",
+        "Such a unit usually joins two things: how much and how far, or how many and how long. That is a composite unit.",
+        "Group costs: standing (fixed: licence, insurance), running (fuel) and maintenance. Then cost per unit = total cost ÷ units of service.",
+        "Capacity matters. 100 rooms, 30 days, 80% full = 2,400 room-days. Always use the occupied figure.",
+        "Tonne-km: absolute = add up each trip's weight × distance. Commercial = average weight × total distance. They match when all legs are the same length, and differ when both load and distance change from leg to leg."
+      ],
       "notes": [
         "Service costing finds the cost of a service unit. Most units are COMPOSITE, combining two measures, such as tonne-km.",
         "Absolute tonne-km adds load × distance for each leg. Commercial tonne-km = average load × total distance.",
@@ -2036,6 +2084,19 @@
           ],
           "answer": 0,
           "why": "Seats sold = 200 × 2 × 25 × 0.8 = 8,000. Cost is ₹150 a seat, and 150 / 0.75 = ₹200.",
+          "x": 1
+        },
+        {
+          "q": "A hotel has 100 rooms and is 80% occupied for a 30-day month. Monthly cost is ₹4,80,000. It wants a profit of 20% on room rent. What rent should it charge per room-day?",
+          "options": [
+            "₹250",
+            "₹240",
+            "₹200",
+            "₹192",
+            "₹300"
+          ],
+          "answer": 0,
+          "why": "Cost = 4,80,000 ÷ 2,400 = 200. Profit is on RENT, so 200 ÷ 0.8. Adding 20% to cost gives 240.",
           "x": 1
         }
       ],
@@ -2613,6 +2674,14 @@
     "CST-12": {
       "title": "Lean System & Innovation (JIT, Kaizen, 5S, TPM, Six Sigma, BPR, Cellular Mfg, ABC Costing)",
       "plain": "Lean means finding steps the customer would not pay for and removing them. The tools differ in what they attack: waste, variation, breakdowns or the whole process design.",
+      "lesson": [
+        "Lean means giving the customer value with the least waste. Waste is anything they would not pay for: waiting, extra stock, extra movement, defects.",
+        "Just-in-time: make and buy only when needed, so stock is nearly nil. It needs reliable suppliers and quality. A Kanban card signals when to make more.",
+        "Kaizen: small improvements all the time, by everyone. BPR is the opposite: throw the process away and redesign it. 5S: sort, set in order, shine, standardise, sustain.",
+        "TPM: operators help maintain machines, aiming at zero breakdowns. Six Sigma: use data to cut defects to 3.4 per million, in the steps define, measure, analyse, improve, control.",
+        "Cellular manufacturing: group machines by product family, so each piece flows straight through.",
+        "Activity-based costing: charge overhead by what causes it. If set-ups cause the cost, the product with more set-ups pays more, even if few units are made."
+      ],
       "notes": [
         "Lean, from the Toyota Production System (Taiichi Ohno), means creating customer value with least waste. Its three enemies are Muda (waste), Mura (unevenness) and Muri (overburden).",
         "Eight wastes, TIMWOODS: transport, inventory, motion, waiting, overproduction, over-processing, defects, and unused skills. Ohno's original list had seven. He saw overproduction as the worst.",
@@ -2868,6 +2937,19 @@
           ],
           "answer": 4,
           "why": "Kaizen starts from last period's ACTUAL cost: 200 × 0.95. Design-stage cost planning is target costing.",
+          "x": 1
+        },
+        {
+          "q": "Set-up overhead is ₹60,000. Product A makes 9,000 units in 4 set-ups; product B makes 1,000 units in 8 set-ups. How does B's set-up cost per unit change from volume-based to activity-based costing?",
+          "options": [
+            "From ₹6 to ₹60",
+            "From ₹6 to ₹40",
+            "From ₹40 to ₹6",
+            "From ₹6 to ₹5",
+            "It stays at ₹6"
+          ],
+          "answer": 1,
+          "why": "Volume: 60,000 ÷ 10,000 = 6. Activity: 8 of 12 set-ups = 40,000 ÷ 1,000 = 40. Volume methods undercost small-batch products.",
           "x": 1
         }
       ],

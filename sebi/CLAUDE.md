@@ -11,7 +11,7 @@ State as of 26 December 2026. Content is complete and frozen. Scheduled refresh:
 
 ## Where things are
 - `index.html`: the whole app, one inline script. Progress is in `localStorage['sebi_quant_os_v1']`, shared with `/brain/`. Always write through `commit()`, which merges, so neither page wipes the other.
-- `data/notes_*.json`: one file per pillar, loaded on demand. Each topic has `plain`, optional `figs` (inline SVG), `notes`, `numbers`, `traps`, optional `example`, and `mcqs`. Companies Act topics also have `penalties`.
+- `data/notes_*.json`: one file per pillar, loaded on demand. Each topic has `plain`, `lesson` (4 to 6 steps for a first-time reader), optional `figs` (inline SVG), `notes`, `numbers`, `traps`, optional `example`, and `mcqs`. Companies Act topics also have `penalties`.
 - `mcqs`: five options, `answer` is a 0-based index, `x: 1` marks exam level. Mistakes are saved as `TOPIC:index`, so only ever ADD questions at the end. Keep answers balanced across the five positions.
 - `data/pyq_vault.json`: 227 PYQs. `data/phase1_drills.json`: five drill sets. `data/sebi_brain_graph.json`: Brain nodes and merit shares. `data/sebi_portal_data.json`: everything else.
 - `docs/`: older snapshots, not updated.
@@ -20,6 +20,7 @@ State as of 26 December 2026. Content is complete and frozen. Scheduled refresh:
 - Final score: English 28.33%, Paper 2 56.67%, interview 15%. Phase 1 only qualifies.
 - Paper 2: 100 questions, 90 minutes, five options, -0.25 (SEBI handout, February 2026).
 - Mock mix: Finance 25, Management 19, Companies Act 15, Commerce 14, Costing 14, Economics 13 (average of the last two papers).
+- Mocks draw two exam-level questions for every warm-up, unseen first (`drawMock`).
 - Syllabus checked against the annexure in SEBI's October 2025 notification.
 - Ind AS 1 para 74: a lender's waiver after year end keeps the loan non-current up to FY 2025-26, and current from FY 2026-27.
 - NPS exit rules follow the PFRDA regulations as amended on 16 December 2025.

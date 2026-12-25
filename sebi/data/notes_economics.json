@@ -25,6 +25,14 @@
     "ECO-01": {
       "title": "Demand, Supply, Elasticity (Price, Income, Cross) & Consumer Surplus",
       "plain": "Buyers buy less when price rises and sellers offer more; the market settles where the two match. Elasticity measures how strongly each side reacts.",
+      "lesson": [
+        "Demand: when price rises, people buy less. Supply: when price rises, sellers offer more. They meet at the equilibrium price.",
+        "A change in the good's OWN price moves you along the curve. A change in anything else (income, taste, other prices) shifts the whole curve.",
+        "Elasticity asks how strongly buyers react: % change in quantity ÷ % change in price. Above 1 is elastic, below 1 inelastic.",
+        "Why it matters: if demand is inelastic (salt), a higher price raises total revenue. If elastic (holiday trips), it lowers it.",
+        "Income elasticity: positive for normal goods, negative for inferior ones. Cross elasticity: positive for substitutes (tea, coffee), negative for complements (car, petrol).",
+        "Consumer surplus = what you were ready to pay − what you paid. On a graph it is the area below demand and above price."
+      ],
       "figs": [
         {
           "title": "Consumer and producer surplus",
@@ -224,6 +232,19 @@
           "answer": 3,
           "why": "Income elasticity is −0.5 for A and +2 for B. A Giffen good is defined by its own price, not by income alone.",
           "x": 1
+        },
+        {
+          "q": "Price elasticity of demand is 0.5 in absolute terms. The seller raises the price by 10%. What happens to total revenue?",
+          "options": [
+            "It falls by about 5%",
+            "It rises by about 10%",
+            "It does not change",
+            "It rises by about 4.5%",
+            "It rises by about 15%"
+          ],
+          "answer": 3,
+          "why": "Quantity falls 5%: 1.10 × 0.95 = 1.045. With inelastic demand, price and revenue move together.",
+          "x": 1
         }
       ],
       "example": {
@@ -239,6 +260,14 @@
     "ECO-02": {
       "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
       "plain": "People have limited money and many wants. This topic shows how they pick the best affordable mix, and how that mix changes when a price or income changes.",
+      "lesson": [
+        "Each extra unit you consume gives less extra satisfaction: the first glass of water matters more than the fifth. This is diminishing marginal utility.",
+        "With limited money, spend so that the last rupee gives the same satisfaction everywhere: MUx ÷ Px = MUy ÷ Py. If X gives more per rupee, buy more X.",
+        "Indifference curve: all pairs of goods that please you equally. Higher curve, happier. They never cross and bend towards the origin.",
+        "Budget line: all pairs you can afford. Best choice: where the line just touches the highest curve, so MRS = Px ÷ Py.",
+        "When a price falls, two things happen. Substitution effect: it is now cheaper than others, so buy more. Income effect: you feel richer.",
+        "For an inferior good the income effect works the other way. If it is strong enough to win, demand falls when price falls: a Giffen good."
+      ],
       "notes": [
         "Cardinal utility (Marshall) measures utility in units. Ordinal utility (Hicks and Allen) only ranks bundles.",
         "Equilibrium with cardinal utility: MUx ÷ Px = MUy ÷ Py. With indifference curves: MRS = Px ÷ Py.",
@@ -438,6 +467,19 @@
           "answer": 0,
           "why": "A negative income effect makes it inferior. It would be Giffen only if that effect were larger than the substitution effect.",
           "x": 1
+        },
+        {
+          "q": "A consumer's income and the prices of both goods all double. What happens to the budget line and to the chosen bundle?",
+          "options": [
+            "The line shifts out; more of both is bought",
+            "The line shifts in; less of both is bought",
+            "The line gets steeper; less of X is bought",
+            "The line stays, but more of the normal good is bought",
+            "Neither changes"
+          ],
+          "answer": 4,
+          "why": "Both intercepts (income ÷ price) and the slope (Px ÷ Py) stay the same. There is no money illusion.",
+          "x": 1
         }
       ],
       "example": {
@@ -452,6 +494,14 @@
     "ECO-03": {
       "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
       "plain": "Adding workers to a fixed factory helps at first, then helps less and less. That single fact gives cost curves their U shape.",
+      "lesson": [
+        "Short run: at least one input is fixed (the factory). Long run: everything can change.",
+        "Add workers to one small kitchen. At first output jumps, then each new cook adds less, then they get in each other's way. These are the three stages of variable proportions.",
+        "Marginal product is what the LAST worker adds. While it is above the average, it pulls the average up. When below, it pulls it down.",
+        "Costs mirror this. Marginal cost cuts average cost at its lowest point. Average fixed cost keeps falling as output grows.",
+        "Long run: double all inputs. Output more than doubles: increasing returns to scale. Exactly doubles: constant. Less: decreasing.",
+        "When to shut down in the short run: if price does not cover average VARIABLE cost. Fixed cost is lost either way."
+      ],
       "notes": [
         "Law of variable proportions is SHORT run: one input varies. Returns to scale is LONG run: all inputs vary.",
         "Stage II, from maximum average product to zero marginal product, is where a rational firm works.",
@@ -634,6 +684,19 @@
           "answer": 1,
           "why": "Price covers AVC, so producing loses ₹800 while closing loses the fixed cost of ₹1,300.",
           "x": 1
+        },
+        {
+          "q": "Five workers make 100 units. A sixth raises output to 114. What happens to average product, and why?",
+          "options": [
+            "It falls to 19, as marginal product is below average",
+            "It rises to 22.8, as output has gone up",
+            "It falls to 14, the marginal product",
+            "It stays at 20, as returns are constant",
+            "It rises, as marginal product is still positive"
+          ],
+          "answer": 0,
+          "why": "Marginal product 14 is below the average of 20, so the average falls: 114 ÷ 6.",
+          "x": 1
         }
       ],
       "example": {
@@ -649,6 +712,14 @@
     "ECO-04": {
       "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
       "plain": "The fewer the rivals, the more a firm can set its own price. This topic runs from many tiny sellers with no power to a single seller with a lot.",
+      "lesson": [
+        "Markets differ by the number of sellers and how alike their goods are. That decides who sets the price.",
+        "Every firm, in any market, earns the most where marginal revenue = marginal cost (MR = MC).",
+        "Perfect competition: many sellers, same good. Each takes the market price, so P = MR. In the long run, new entry wipes out extra profit.",
+        "Monopoly: one seller. To sell more it must cut the price for all, so MR is below price. It sells less and charges more. The lost trade is deadweight loss.",
+        "Monopolistic competition: many sellers of slightly different goods (cafes). Extra profit vanishes in the long run, but there is spare capacity.",
+        "Oligopoly: a few big sellers watching each other. Kinked demand: rivals follow a price cut but not a rise, so prices stay sticky."
+      ],
       "figs": [
         {
           "title": "Perfect competition, long run",
@@ -864,6 +935,19 @@
           ],
           "answer": 3,
           "why": "MR has a vertical gap at the kink. Any MC inside it gives the same profit-maximising point.",
+          "x": 1
+        },
+        {
+          "q": "A firm in perfect competition faces a price of ₹50. Its marginal cost is 10 + 2Q, and average total cost is ₹45 at its best output. What are its output and profit?",
+          "options": [
+            "20 units; ₹1,000",
+            "20 units; ₹100",
+            "25 units; ₹125",
+            "30 units; ₹150",
+            "20 units; zero"
+          ],
+          "answer": 1,
+          "why": "50 = 10 + 2Q gives 20. Profit = (50 − 45) × 20. In the long run entry removes it.",
           "x": 1
         }
       ],
@@ -1591,6 +1675,14 @@
     "ECO-08": {
       "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
       "plain": "What makes people spend and firms invest? The theories differ on whether today's income, lifetime income, interest rates or share prices matter most.",
+      "lesson": [
+        "What decides how much we spend? Keynes: today's income. As income rises, we spend more, but not all of the rise. So the share spent (APC) falls.",
+        "Later data showed the share stays steady in the long run. Three theories explain this.",
+        "Friedman (permanent income): we spend by what we expect to earn on average. A one-time bonus is mostly saved.",
+        "Modigliani (life cycle): we borrow when young, save in working years and spend savings in old age. Duesenberry (relative income): we copy neighbours and do not cut back easily (ratchet).",
+        "Investment: firms invest if the expected return (Keynes's marginal efficiency of capital) beats the interest rate.",
+        "Tobin's q = market value of the firm ÷ cost of replacing its assets. Above 1: building new is worthwhile. Accelerator: investment follows the CHANGE in demand."
+      ],
       "notes": [
         "Keynes (absolute income): consumption depends on CURRENT income, and APC falls as income rises.",
         "Duesenberry (relative income): people copy neighbours and defend past living standards, the ratchet effect.",
@@ -1783,6 +1875,19 @@
           ],
           "answer": 1,
           "why": "Consumption follows permanent income, so most of a windfall is saved.",
+          "x": 1
+        },
+        {
+          "q": "Consumption is C = 100 + 0.8Y. Income rises from 500 to 1,000. What happens to APC and MPC?",
+          "options": [
+            "APC stays at 0.8; MPC falls",
+            "Both stay at 0.8",
+            "APC falls from 1.0 to 0.9; MPC stays at 0.8",
+            "APC rises from 0.9 to 1.0; MPC stays at 0.8",
+            "Both fall to 0.8"
+          ],
+          "answer": 2,
+          "why": "C is 500 at 500 and 900 at 1,000. The fixed 100 matters less as income grows.",
           "x": 1
         }
       ],
@@ -2027,6 +2132,14 @@
     "ECO-10": {
       "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
       "plain": "In the short run, lower unemployment often comes with higher inflation. Once people expect that inflation, the gain in jobs disappears.",
+      "lesson": [
+        "Two sources of inflation. Demand-pull: too much money chasing too few goods. Cost-push: oil or wages become dearer.",
+        "Phillips saw that when unemployment was low, wages rose fast. So it looked like a menu: accept some inflation to get more jobs.",
+        "Friedman: this works only while people are fooled. Once workers expect the inflation, they ask for higher pay and unemployment returns to its natural rate (NAIRU).",
+        "So the short-run curve slopes down, but the long-run curve is a vertical line. Trying to stay below NAIRU only makes inflation speed up.",
+        "Formula: inflation = expected inflation − b × (unemployment − NAIRU).",
+        "Stagflation: high inflation and high unemployment together. A supply shock shifts the short-run curve outwards. Disinflation is slower inflation; deflation is falling prices."
+      ],
       "figs": [
         {
           "title": "Short-run trade-off, no long-run trade-off",
@@ -2237,6 +2350,19 @@
           "answer": 2,
           "why": "8 / 4 = 2 points of output for each point of inflation removed.",
           "x": 1
+        },
+        {
+          "q": "Inflation = expected inflation − 0.5 × (u − NAIRU). Expected inflation is 6%, NAIRU 5% and unemployment 7%. What is inflation, and what happens next if expectations follow it?",
+          "options": [
+            "5%; it then stays at 5%",
+            "7%; it keeps rising",
+            "6%; no change, as the long-run curve is vertical",
+            "5%; it keeps falling while unemployment stays at 7%",
+            "2.5%; it then returns to 6%"
+          ],
+          "answer": 3,
+          "why": "6 − 0.5 × 2 = 5. Next year expected inflation is 5, so inflation is 4, and so on.",
+          "x": 1
         }
       ],
       "example": {
@@ -2252,6 +2378,14 @@
     "ECO-11": {
       "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
       "plain": "Economies grow in waves: boom, slowdown, slump and recovery. Some numbers turn before the economy does and some after, which is why the order matters.",
+      "lesson": [
+        "Economies do not grow in a straight line. They go through expansion, peak, contraction and trough, then recover.",
+        "Slowdown: growth is still positive but lower. Recession: output falls, by the common rule for two quarters in a row. Depression: a deep, long recession.",
+        "Leading indicators turn first (share prices, new orders). Coincident ones move with the economy (output, sales). Lagging ones turn last (unemployment).",
+        "Why cycles? Keynes: moods and investment swing. Monetarists: money supply is mismanaged. Schumpeter: waves of innovation. Hayek: too much cheap credit.",
+        "Multiplier-accelerator (Samuelson, Hicks): spending raises income, rising income raises investment, which raises income again. When growth slows, investment falls and the cycle turns.",
+        "Policy should lean against the wind: spend more or cut rates in a slump, do the reverse in a boom."
+      ],
       "notes": [
         "Four phases: expansion, peak, contraction, trough. A common rule of thumb for recession is two straight quarters of falling real GDP.",
         "Leading indicators move before the economy, coincident ones with it, and lagging ones after it.",
@@ -2442,6 +2576,19 @@
           ],
           "answer": 1,
           "why": "Net investment is 3 × the change in output. It grows only if demand growth itself speeds up.",
+          "x": 1
+        },
+        {
+          "q": "Real GDP growth goes 7.5%, 6.0%, 4.5% and 3.8% over four quarters. Which phase is this, and what does the accelerator predict for investment?",
+          "options": [
+            "A recession; investment falls",
+            "A slowdown; investment keeps rising, as output rises",
+            "A depression; investment is zero",
+            "A trough; investment is about to rise",
+            "A slowdown; investment can fall even though output still rises"
+          ],
+          "answer": 4,
+          "why": "Output is still growing, so it is not a recession. Investment follows the CHANGE in output, which is shrinking.",
           "x": 1
         }
       ],
@@ -2685,6 +2832,14 @@
     "ECO-13": {
       "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
       "plain": "Markets fail when costs or benefits fall on others, or when people can use something without paying. That is the case for taxes, subsidies and public provision.",
+      "lesson": [
+        "Markets usually work, but sometimes fail. Then the government has a reason to step in.",
+        "Public goods (defence): one person's use does not reduce another's, and you cannot keep anyone out. So nobody wants to pay: the free rider problem.",
+        "Externality: a side effect on others. Pollution means too much is made; tax it (Pigou). Vaccines help others, so too few are taken; subsidise them.",
+        "Hidden information: before the deal, bad risks come forward (adverse selection). After the deal, people get careless (moral hazard).",
+        "Laffer curve: at 0% tax you collect nothing, and at 100% also nothing, as nobody works. So somewhere between is the rate that collects the most.",
+        "Public debt as a share of GDP falls if the economy grows faster than the interest rate, unless the primary deficit is large."
+      ],
       "notes": [
         "Public goods are non-rival AND non-excludable, so people free ride. Defence is the standard example.",
         "Common resources are rival but non-excludable, so they get overused (tragedy of the commons). Club goods are the reverse.",
@@ -2881,6 +3036,19 @@
           "answer": 0,
           "why": "Fish are rival but not excludable. Subscription television is excludable but not rival.",
           "x": 1
+        },
+        {
+          "q": "Public debt is 80% of GDP. Nominal interest is 7%, nominal growth 10% and the primary deficit 1% of GDP. By the usual approximation, what happens to the debt ratio this year?",
+          "options": [
+            "It falls by about 1.4 points",
+            "It rises by about 3.4 points",
+            "It rises by 1 point",
+            "It falls by about 2.4 points",
+            "It falls by about 3 points"
+          ],
+          "answer": 0,
+          "why": "Change ≈ (7% − 10%) × 80 + 1 = −2.4 + 1.",
+          "x": 1
         }
       ],
       "example": {
@@ -2896,6 +3064,14 @@
     "ECO-14": {
       "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
       "plain": "Reserves are a country's emergency stock of foreign money. The IMF helps in a payments crisis, the World Bank funds development, and the WTO sets trade rules.",
+      "lesson": [
+        "Reserves are the country's emergency savings in foreign money. They consist of foreign currency assets, gold, SDRs and the reserve position at the IMF.",
+        "How many are enough? Import cover = reserves ÷ monthly imports. Also compare with short-term foreign debt.",
+        "IMF: helps countries short of foreign exchange, with conditions. SDR is its reserve asset, valued on five currencies: dollar, euro, yuan, yen, pound.",
+        "World Bank: long-term loans for development. IBRD lends to middle-income countries, IDA gives soft loans to the poorest, IFC lends to companies, MIGA insures against political risk.",
+        "WTO: trade rules. Most favoured nation: treat all members alike. National treatment: do not favour home goods once imports are inside.",
+        "Farm subsidies: Green Box is allowed without limit, Amber Box is capped, Blue Box is tied to limits on production."
+      ],
       "notes": [
         "India's reserves have four parts: foreign currency assets (the largest), gold, SDRs and the IMF reserve tranche position.",
         "SDR is a reserve asset, not a currency. Its basket is dollar, euro, renminbi, yen and pound.",
@@ -3091,6 +3267,19 @@
           ],
           "answer": 4,
           "why": "Green Box support causes little or no trade distortion. Payments under production-limiting schemes are Blue Box, and price support is Amber Box.",
+          "x": 1
+        },
+        {
+          "q": "A country has reserves of $720 billion, imports of $80 billion a month and short-term external debt of $144 billion. What are its import cover and its short-term debt to reserves ratio?",
+          "options": [
+            "9 months; 5%",
+            "9 months; 20%",
+            "7.2 months; 20%",
+            "11.1 months; 20%",
+            "9 months; 25%"
+          ],
+          "answer": 1,
+          "why": "720 ÷ 80 = 9. 144 ÷ 720 = 20%. A lower ratio is safer.",
           "x": 1
         }
       ],

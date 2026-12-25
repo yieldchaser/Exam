@@ -189,6 +189,13 @@
     "FIN-01": {
       "title": "Financial System Architecture & Regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA)",
       "plain": "The financial system moves money from savers to those who can use it. Each regulator guards one part: RBI banks and money, SEBI securities markets, IRDAI insurance, PFRDA pensions and IFSCA the GIFT City centre.",
+      "lesson": [
+        "Some people have spare money, others need it. The financial system links them, through banks (indirect) or through shares and bonds (direct).",
+        "Because outsiders' money is at stake, each area has a watchdog. RBI: banks, NBFCs, payments, foreign exchange. SEBI: securities markets.",
+        "IRDAI: insurance. PFRDA: pensions (NPS). IFSCA: everything inside GIFT City. IBBI: insolvency.",
+        "SEBI makes rules, enforces them and passes orders. Unhappy with an order? Appeal to the Securities Appellate Tribunal (SAT), then the Supreme Court on a question of law.",
+        "Bank deposits are insured by DICGC up to ₹5 lakh per depositor per bank. All your accounts in one bank are added together, interest included."
+      ],
       "notes": [
         "RBI regulates banks, NBFCs, payments and money, forex and G-sec markets. SEBI regulates securities markets, including commodity derivatives since the Forward Markets Commission merged into it in September 2015.",
         "SEBI was set up in 1988 and became statutory in 1992. It has quasi-legislative, quasi-judicial and quasi-executive powers.",
@@ -429,6 +436,19 @@
           ],
           "answer": 4,
           "why": "This is early exit: at least 80% goes to an annuity unless the corpus is ₹5 lakh or less. The ₹8 lakh limit is for normal exit.",
+          "x": 1
+        },
+        {
+          "q": "A person has a ₹4 lakh savings account and a ₹3 lakh fixed deposit in two branches of Bank X, and ₹2 lakh in Bank Y, all in the same name. Both banks fail. What does deposit insurance pay, interest included in these figures?",
+          "options": [
+            "₹9 lakh",
+            "₹7 lakh",
+            "₹5 lakh",
+            "₹10 lakh",
+            "₹6 lakh"
+          ],
+          "answer": 1,
+          "why": "Bank X: 7 lakh in total, capped at 5. Bank Y: 2. Branches are not counted separately.",
           "x": 1
         }
       ],
@@ -680,6 +700,14 @@
     "FIN-03": {
       "title": "Primary & Secondary Capital Markets (IPO, FPO, OFS, QIP, ASBA, T+1/T+0 Settlement)",
       "plain": "In the primary market a company sells new shares and receives the money. In the secondary market investors trade those shares among themselves and the company gets nothing.",
+      "lesson": [
+        "Primary market: the company sells new securities and gets the money. Secondary market: investors trade among themselves and the company gets nothing.",
+        "IPO is the first sale to the public. FPO is a later one. In an offer for sale (OFS), existing owners sell, so the money goes to them.",
+        "Price: fixed price, or book building, where buyers bid within a band and the issue is sold at the cut-off price.",
+        "With ASBA your money stays in your bank, only blocked, until shares are allotted.",
+        "Faster ways for listed companies: QIP (to big institutions), rights issue, preferential issue. Trades settle on T+1: buy on Monday, get shares on Tuesday.",
+        "Green shoe: up to 15% extra shares are sold at listing. If the price falls, that money is used to buy shares and support the price."
+      ],
       "notes": [
         "Primary market: new money to the issuer. In an offer for sale (OFS), the money goes to the selling shareholders.",
         "Book building has a price band. The cap may be up to 120% of the floor and must be at least 105%.",
@@ -887,6 +915,19 @@
           "answer": 3,
           "why": "An offer for sale moves shares between holders, so the money goes to the seller.",
           "x": 1
+        },
+        {
+          "q": "A company sells 15% extra shares in its IPO under a green shoe option. After listing, the price falls below the issue price. What does the stabilising agent do?",
+          "options": [
+            "Asks the company to issue the extra shares",
+            "Sells more shares in the market",
+            "Buys shares in the market and returns them to the lender",
+            "Refunds the extra subscribers at issue price",
+            "Extends the option beyond 30 days"
+          ],
+          "answer": 2,
+          "why": "Below issue price, buying in the market supports it. The company issues new shares only if the price stays up.",
+          "x": 1
         }
       ],
       "example": {
@@ -902,6 +943,14 @@
     "FIN-04": {
       "title": "Money Market Instruments (T-Bills, CMB, Call/Notice/Term, CD, CP, TREPS, Repo)",
       "plain": "Governments, banks and firms often need money for only days or months. The money market is where they borrow for up to one year, usually by selling a paper below face value and repaying the full amount.",
+      "lesson": [
+        "The money market is for borrowing up to one year. It suits those with spare cash for days or weeks.",
+        "Treasury bills: the government borrows for 91, 182 or 364 days. No interest is paid; they are sold cheaper than face value. Buy at 98.50, get 100.",
+        "Commercial paper: strong companies borrow without security. Certificate of deposit: banks do the same. Both can run from 7 days to 1 year.",
+        "Banks lend to each other: call (overnight), notice (2 to 14 days), term (15 days to 1 year), with no collateral.",
+        "Repo: sell a bond today and agree to buy it back tomorrow at a little more. It is really a secured loan. TREPS is repo through a clearing house.",
+        "Yield on a discount paper = (100 − price) ÷ price × 365 ÷ days."
+      ],
       "notes": [
         "Money market instruments mature within one year. They are for liquidity, not long-term capital.",
         "T-Bills are zero coupon, issued only by the Central Government at a discount. States do not issue them.",
@@ -1095,6 +1144,19 @@
           ],
           "answer": 4,
           "why": "Call is overnight, notice is 2 to 14 days and term is beyond 14 days.",
+          "x": 1
+        },
+        {
+          "q": "A 182-day Treasury bill of face value ₹100 is sold at ₹97. What is its annual yield, on a 365-day basis?",
+          "options": [
+            "About 6.02%",
+            "About 3.09%",
+            "About 3.00%",
+            "About 6.20%",
+            "About 6.00%"
+          ],
+          "answer": 3,
+          "why": "3 ÷ 97 × 365 ÷ 182 = 6.20%. Dividing by 100 instead of the price gives 6.02%.",
           "x": 1
         }
       ],
@@ -2057,6 +2119,13 @@
     "FIN-09": {
       "title": "Non-Banking Financial Companies (NBFCs — Scale-Based Regulation: Base/Middle/Upper/Top)",
       "plain": "NBFCs lend like banks but cannot take demand deposits such as savings accounts. The bigger or riskier the company, the more rules it faces, which is what the four layers show.",
+      "lesson": [
+        "An NBFC lends and invests like a bank, but is a company registered with the RBI, not a bank.",
+        "What it cannot do: take demand deposits (savings or current accounts), or issue cheques drawn on itself. Its deposits have no DICGC cover.",
+        "Test for being one (50-50): financial assets are more than 50% of total assets AND income from them is more than 50% of gross income.",
+        "Rules grow with size and risk, in four layers: Base (small), Middle (deposit-taking, or ₹1,000 crore and above), Upper (₹1 lakh crore and above) and Top (normally empty, for very high risk).",
+        "Higher layers face stricter rules on capital, bad loans and governance. The idea: a failing giant can hurt everyone, a small firm cannot."
+      ],
       "figs": [
         {
           "title": "NBFC scale-based regulation",
@@ -2266,6 +2335,19 @@
           "answer": 2,
           "why": "Some NBFCs may take term deposits with RBI's permission, but no NBFC can take demand deposits.",
           "x": 1
+        },
+        {
+          "q": "An NBFC with assets of ₹400 crore accepts public deposits. Another with assets of ₹900 crore does not. Which layers are they in?",
+          "options": [
+            "Base; Base",
+            "Base; Middle",
+            "Middle; Middle",
+            "Upper; Base",
+            "Middle; Base"
+          ],
+          "answer": 4,
+          "why": "Any deposit-taking NBFC is in the Middle Layer whatever its size. Without deposits, below ₹1,000 crore is Base.",
+          "x": 1
         }
       ],
       "example": {
@@ -2281,6 +2363,14 @@
     "FIN-10": {
       "title": "Mutual Funds, ETFs, REITs, InvITs, AIFs (Cat I/II/III) & SM-REITs",
       "plain": "Each vehicle pools money from many investors and has a manager invest it. They differ in what they buy, who may invest and how much risk is allowed.",
+      "lesson": [
+        "Pooling: many people put money together and an expert invests it. A mutual fund is the common form.",
+        "Net asset value (NAV) = (assets − liabilities) ÷ units. If the fund holds ₹500 crore, owes ₹10 crore and has 10 crore units, NAV is ₹49.",
+        "Open-ended funds buy and sell units any day at NAV. ETFs track an index and trade like shares.",
+        "REIT: a pool that owns rented offices and passes on the rent. InvIT: the same for roads and power lines. SM REIT: small ones, ₹50 to 500 crore.",
+        "AIFs are private pools for wealthy investors, ₹1 crore minimum. Category I: start-ups, social, infrastructure. II: private equity and debt. III: hedge funds, which may borrow to trade.",
+        "Other ways to raise money: venture capital, crowdfunding, securitisation, factoring, green bonds."
+      ],
       "notes": [
         "A mutual fund has a sponsor, a trust, trustees, an AMC and a custodian. The AMC manages; trustees protect unit holders.",
         "The SEBI (Mutual Funds) Regulations, 2026 replaced the 1996 rules from 1 April 2026.",
@@ -2485,6 +2575,19 @@
           "answer": 1,
           "why": "(480 + 30 − 10) / 20 = ₹25. An exit load is deducted from NAV.",
           "x": 1
+        },
+        {
+          "q": "A scheme has assets of ₹520 crore, liabilities of ₹20 crore and 10 crore units. It charges a 1% exit load. What does an investor get for redeeming 1,000 units?",
+          "options": [
+            "₹49,500",
+            "₹50,000",
+            "₹51,480",
+            "₹50,500",
+            "₹52,000"
+          ],
+          "answer": 0,
+          "why": "NAV = 500 ÷ 10 = ₹50. Less 1% = ₹49.50 a unit.",
+          "x": 1
         }
       ],
       "example": {
@@ -2500,6 +2603,14 @@
     "FIN-11": {
       "title": "Recent SEBI Regulatory Developments (LODR, ICDR, PIT, SAST, Finfluencers, Algo Trading)",
       "plain": "SEBI's rulebooks answer different questions: what a listed company must tell (LODR), how to raise money (ICDR), who may not trade on secrets (PIT) and what a buyer of control must offer others (SAST). Find the question first, then recall the number.",
+      "lesson": [
+        "SEBI's rules come in named sets. Learn what each one is for, and the numbers will stick.",
+        "ICDR: how a company raises money. LODR: what a listed company must tell the market and how it must be run.",
+        "PIT: no trading on inside information. Unpublished price-sensitive information (UPSI) may be shared only for a genuine work need. Insiders cannot trade from quarter end until 48 hours after results.",
+        "SAST: takeovers. Reach 25% of votes and you must offer to buy at least 26% more from the public. Those already between 25% and 75% may add up to 5% in a financial year; beyond that, an open offer.",
+        "Newer themes: optional same-day settlement (T+0), checks on finance influencers, registration of algorithms, and tighter index options rules.",
+        "These rules change often. Before the exam, check the latest circular for each number."
+      ],
       "notes": [
         "LODR: listed companies disclose. ICDR: raising capital. PIT: insider trading. SAST: takeovers. Pick the regulation before the number.",
         "PIT: unpublished price sensitive information (UPSI) plus access makes an insider. The trading window opens 48 hours after results are public.",
@@ -2737,6 +2848,19 @@
           "answer": 1,
           "why": "Anyone who holds unpublished price-sensitive information is an insider. Passing it on without a legitimate purpose is itself a breach.",
           "x": 1
+        },
+        {
+          "q": "An investor holds 30% of a listed company. In one financial year they buy 4% in May and plan to buy 2% more in January. What does the takeover code require?",
+          "options": [
+            "Nothing, as each purchase is below 5%",
+            "An open offer, as the total for the year would cross 5%",
+            "Nothing, as the holding stays below 75%",
+            "An open offer at the May purchase itself",
+            "Only a disclosure, as 25% was crossed earlier"
+          ],
+          "answer": 1,
+          "why": "Creeping acquisition is counted over the financial year: 4 + 2 = 6%, above 5%.",
+          "x": 1
         }
       ],
       "example": {
@@ -2751,6 +2875,14 @@
     "FIN-12": {
       "title": "FinTech, Digital Payments (UPI, CBDC e₹, Account Aggregator, ONDC, OCEN, Sandbox)",
       "plain": "FinTech uses shared public systems, such as UPI, to make payments and lending quick and cheap. RBI's rules keep one idea in front: customers must know who holds their money and their data.",
+      "lesson": [
+        "FinTech is finance delivered through technology: cheaper, faster and able to reach people without a branch.",
+        "UPI moves money between bank accounts in seconds using a phone. It is run by NPCI. UPI Lite handles small payments without a PIN.",
+        "The digital rupee (CBDC) is different. It is cash in digital form, a direct promise of the RBI. UPI only moves money that sits in a bank.",
+        "Account Aggregator: carries your financial data from one institution to another, only with your consent. It cannot read or store it. OCEN links lenders; ONDC links shops.",
+        "Regulatory sandbox: a safe space to test a new product on a few customers under relaxed rules.",
+        "Digital lending: the money must go straight between lender and borrower, not through the app's account."
+      ],
       "notes": [
         "UPI is run by NPCI, a not-for-profit company promoted by banks and RBI. It moves money between bank accounts in real time.",
         "The digital rupee (e₹) is legal tender and a direct RBI liability. Wholesale pilot: 1 November 2022. Retail pilot: 1 December 2022.",
@@ -2942,6 +3074,19 @@
           "answer": 3,
           "why": "RBI's digital lending rules cap the default loss guarantee at 5% and need money to flow directly between borrower and lender.",
           "x": 1
+        },
+        {
+          "q": "Which statement separates the digital rupee from a UPI payment?",
+          "options": [
+            "The digital rupee earns interest; UPI balances do not",
+            "UPI is legal tender; the digital rupee is not",
+            "The digital rupee is a liability of the RBI; UPI moves a bank's liability",
+            "The digital rupee is issued by NPCI; UPI is run by the RBI",
+            "Both are liabilities of commercial banks"
+          ],
+          "answer": 2,
+          "why": "It is digital cash, so there is no commercial bank risk. UPI is only a message that moves bank deposits.",
+          "x": 1
         }
       ],
       "example": {
@@ -2956,6 +3101,14 @@
     "FIN-13": {
       "title": "Financial Inclusion, Priority Sector Lending (PSL), Microfinance & Financial Literacy",
       "plain": "Left alone, banks lend where it is easy and profitable. Priority sector rules make them lend a fixed share to farmers, tiny firms and weaker groups.",
+      "lesson": [
+        "Financial inclusion means every household can save, borrow, pay and insure at fair cost.",
+        "Jan Dhan opened basic zero-balance accounts. With Aadhaar and mobile (JAM), subsidies now go straight to people.",
+        "Priority sector lending: banks must give 40% of their adjusted net credit to areas such as farming (18%), micro enterprises (7.5%) and weaker sections (12%).",
+        "Small finance banks must give 60%. A bank that falls short buys certificates from one that did extra, or deposits money in funds such as RIDF.",
+        "Microfinance: small loans without security to households earning up to ₹3 lakh a year. Repayments on all loans must stay within 50% of income.",
+        "Cheap cover: life ₹436 a year, accident ₹20 a year, each for ₹2 lakh. Atal Pension gives ₹1,000 to 5,000 a month after 60."
+      ],
       "notes": [
         "Priority sector targets use ANBC or the credit equivalent of off-balance-sheet exposure, whichever is higher.",
         "Shortfalls go to NABARD's RIDF and similar funds, or are covered by buying priority sector lending certificates (PSLCs). PSLCs do not transfer the loan or its risk.",
@@ -3162,6 +3315,19 @@
           "answer": 4,
           "why": "Income is within ₹3 lakh. Total repayments are capped at 50% of monthly income: 23,333 / 2 = ₹11,667, less ₹9,000.",
           "x": 1
+        },
+        {
+          "q": "A small finance bank has adjusted net bank credit of ₹500 crore and has given ₹270 crore to priority sectors. How far is it from its target?",
+          "options": [
+            "Short by ₹105 crore",
+            "Above by ₹70 crore",
+            "Above by ₹45 crore",
+            "Short by ₹30 crore",
+            "Exactly on target"
+          ],
+          "answer": 3,
+          "why": "Target 60% = 300. The old 75% gives a gap of 105, and the 40% for commercial banks gives +70.",
+          "x": 1
         }
       ],
       "example": {
@@ -3177,6 +3343,14 @@
     "FIN-14": {
       "title": "Direct & Indirect Taxes (Income Tax Slabs, LTCG/STCG, STT, GST Council, Finance Commission)",
       "plain": "A direct tax falls on income and is paid by the person taxed; an indirect tax sits inside the price of goods and services. The Finance Commission then decides how the Centre shares its taxes with states.",
+      "lesson": [
+        "Direct tax falls on the person who pays it (income tax). Indirect tax is passed on in the price (GST). Direct taxes can charge the rich a higher rate, so they are progressive.",
+        "Capital gains: profit on selling an asset. Listed shares held over 12 months are long term: 12.5% on gains above ₹1.25 lakh a year. Held for less: 20%, with no such exemption.",
+        "GST is one tax on supply, collected at each stage. You set off the tax you paid on purchases. Within a state it splits into CGST and SGST; between states it is IGST.",
+        "The GST Council decides rates. The Centre has one-third of the vote and the states two-thirds. A decision needs three-fourths of the weighted votes.",
+        "The Finance Commission suggests how central taxes are shared with states: 41% now, not counting cesses and surcharges.",
+        "Non-tax revenue is income such as RBI surplus, dividends and fees. Selling government companies (disinvestment) is a capital receipt, not revenue."
+      ],
       "notes": [
         "Listed equity: long term means held over 12 months. LTCG 12.5% above ₹1.25 lakh a year, STCG 20%.",
         "Budget 2026 raised STT on derivatives from 1 April 2026 and moved buyback proceeds to capital gains tax in shareholders' hands.",
@@ -3386,6 +3560,19 @@
           "answer": 1,
           "why": "200 + 40 + 20. Disinvestment, loan recovery and borrowing are capital receipts.",
           "x": 1
+        },
+        {
+          "q": "Listed shares on which securities transaction tax was paid are sold after 10 months at a gain of ₹2,00,000. The seller also has high salary income. What is the tax on this gain, before cess and surcharge?",
+          "options": [
+            "₹15,000",
+            "₹9,375",
+            "₹25,000",
+            "₹30,000",
+            "₹40,000"
+          ],
+          "answer": 4,
+          "why": "Held for 12 months or less, so 20% on the whole gain. The ₹1.25 lakh exemption is only for long-term gains.",
+          "x": 1
         }
       ],
       "example": {
@@ -3401,6 +3588,14 @@
     "FIN-15": {
       "title": "Inflation (CPI, WPI, Core, GDP Deflator) & Union Budget / Fiscal Indicators",
       "plain": "Inflation measures how fast prices rise; deficits measure how far the Government spends beyond what it earns. Each index and each deficit leaves something different out, and that is what questions test.",
+      "lesson": [
+        "Inflation is a general rise in prices, so each rupee buys less. If the index goes from 180 to 189, inflation is 9 ÷ 180 = 5%.",
+        "CPI tracks what households buy, and food weighs a lot. WPI tracks wholesale goods and leaves out services. Core inflation leaves out food and fuel, which jump around.",
+        "Base effect: this year's rate depends on last year's level. If prices shot up last year, the rate can look low now though prices are still high.",
+        "The Budget has two halves. Revenue: day-to-day income and spending. Capital: assets, loans and their repayment.",
+        "Fiscal deficit = total spending − all receipts except borrowing. It equals what the government must borrow. Take away interest and you get the primary deficit.",
+        "Revenue deficit = revenue spending − revenue receipts. It means borrowing to pay daily bills, which is worse than borrowing to build."
+      ],
       "notes": [
         "CPI is the policy measure. The new series has base 2024 and a food and beverages weight of 36.75%, down from 45.86%.",
         "WPI has base 2022–23 since June 2026 and covers goods only. India also launched Producer Price Indices that month. GDP has base 2022–23 too.",
@@ -3619,6 +3814,19 @@
           ],
           "answer": 2,
           "why": "This is a supply shock. The other four squeeze demand, which is already weak.",
+          "x": 1
+        },
+        {
+          "q": "The price index was 100 two years ago, 112 last year and 114 now. Which description is right?",
+          "options": [
+            "Inflation fell to about 1.8% because of a high base, though prices are 14% above two years ago",
+            "Prices fell by about 10%",
+            "Inflation is 14%, as prices rose by 14 points",
+            "Inflation fell to 2%, so prices are back near the start",
+            "This is deflation, as the index rose by less than last year"
+          ],
+          "answer": 0,
+          "why": "2 ÷ 112 = 1.8%. A lower RATE means slower rise, not lower prices.",
           "x": 1
         }
       ],

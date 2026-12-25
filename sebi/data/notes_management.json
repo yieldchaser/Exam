@@ -25,6 +25,13 @@
     "MGT-01": {
       "title": "Management: Nature, Scope, Fayol's 14 Principles & Mintzberg's 10 Roles",
       "plain": "Management is getting work done through other people. Fayol listed what managers should follow; Mintzberg watched what they really do all day.",
+      "lesson": [
+        "Management is getting things done with and through people. It is a science (tested ideas), an art (skill in use) and partly a profession.",
+        "Effectiveness is doing the right things. Efficiency is doing things right, with little waste. You need both.",
+        "Three levels: top (direction), middle (carrying it out), first line (daily work). Top managers need conceptual skill most, first-line managers technical skill; human skill matters at every level (Katz).",
+        "Fayol, a mine manager, gave 14 principles. Often confused: unity of COMMAND means one boss per person. Unity of DIRECTION means one plan and one head for activities with the same aim.",
+        "Mintzberg watched managers and found 10 roles: interpersonal (figurehead, leader, liaison), informational (monitor, disseminator, spokesperson), decisional (entrepreneur, disturbance handler, resource allocator, negotiator)."
+      ],
       "notes": [
         "Management is both a science and an art. Effectiveness is doing the right things; efficiency is doing things right.",
         "Fayol's five functions: planning, organising, commanding, coordinating, controlling.",
@@ -212,12 +219,33 @@
           "answer": 1,
           "why": "The gang plank lets peers communicate directly with their superiors' knowledge. Neither officer receives orders from a second boss, so unity of command holds.",
           "x": 1
+        },
+        {
+          "q": "Two departments run separate campaigns for the same product, with different plans and heads. Each employee still reports to only one boss. Which of Fayol's principles is broken?",
+          "options": [
+            "Unity of command",
+            "Unity of direction",
+            "Scalar chain",
+            "Division of work",
+            "Esprit de corps"
+          ],
+          "answer": 1,
+          "why": "One aim should have one head and one plan. Unity of command holds, as each person has one boss.",
+          "x": 1
         }
       ]
     },
     "MGT-02": {
       "title": "Management Processes: Planning, Organizing, Staffing, Directing, Controlling",
       "plain": "Managing is a loop: decide where to go, arrange people and resources, guide them, then check results and adjust. Each step feeds the next.",
+      "lesson": [
+        "Five functions in a cycle: plan (decide the goal and route), organise (divide work and authority), staff (find and train people), direct (guide and motivate), control (check and correct).",
+        "Plans come in two types. Standing plans are used again and again: policy (guide to thinking), procedure (steps), rule (no choice). Single-use plans serve once: programme, project, budget.",
+        "Organising: authority can be delegated, but final accountability stays with the one who delegates. Decentralisation is delegation spread through the whole organisation.",
+        "Span of control is how many people one manager handles. Wide span: flat structure. Narrow span: tall structure.",
+        "Control: set standards, measure, compare, correct. It can happen before (feedforward), during (concurrent) or after (feedback).",
+        "Management by objectives (Drucker): boss and employee agree on goals together, and results are judged against them."
+      ],
       "notes": [
         "Planning comes first and controlling last, yet they are linked: control needs plans, and its feedback improves them.",
         "Plans: mission, objectives, strategies, policies (guides to thinking), procedures (steps), rules (no discretion), programmes, budgets.",
@@ -413,6 +441,19 @@
           "answer": 2,
           "why": "Authority can be delegated and withdrawn, but ultimate accountability cannot be passed down. Decentralisation is a systematic spread across the organisation, not one grant.",
           "x": 1
+        },
+        {
+          "q": "Which set contains only single-use plans?",
+          "options": [
+            "A policy, a procedure and a rule",
+            "A budget, a policy and a project",
+            "A rule, a programme and a procedure",
+            "A project, a programme and a budget",
+            "A project, a rule and a budget"
+          ],
+          "answer": 3,
+          "why": "Policies, procedures and rules are standing plans, used every time the situation comes up.",
+          "x": 1
         }
       ],
       "example": {
@@ -428,6 +469,14 @@
     "MGT-03": {
       "title": "Evolution of Management Thought (Taylor, Weber, Hawthorne/Mayo, Systems)",
       "plain": "Early thinkers treated work like a machine to be tuned. Later ones found that people and groups matter, and modern ones say the best way depends on the situation.",
+      "lesson": [
+        "Ideas about managing grew in stages, each fixing what the last one missed.",
+        "Taylor (scientific management): study each task, find the one best way, pay by output. Focus: the worker's task. Fayol looked at the whole organisation from the top.",
+        "Weber (bureaucracy): clear rules, ranks, records and hiring by merit. Fair and predictable, but slow.",
+        "Mayo (Hawthorne studies): output rose even when lighting got worse, because workers felt noticed and belonged to a group. This began the human relations approach.",
+        "Systems view: the organisation is parts working together, taking inputs from outside. Contingency view: no single best way, it depends on the situation.",
+        "Others: Gantt (chart), the Gilbreths (motion study), Follett (power with, not over), Barnard (authority depends on acceptance)."
+      ],
       "notes": [
         "Order of schools: classical (Taylor, Fayol, Weber), then neo-classical or human relations (Mayo), then modern (systems, contingency).",
         "Taylor worked from the shop floor UP. Fayol worked from the top DOWN.",
@@ -632,12 +681,33 @@
           "answer": 2,
           "why": "The bank wiring group restricted its own output, which is the classic evidence for informal group norms.",
           "x": 1
+        },
+        {
+          "q": "Under Taylor's functional foremanship, a worker takes orders from separate foremen for speed, repair, inspection and discipline. Which principle does this conflict with, and whose is it?",
+          "options": [
+            "Unity of command; Fayol",
+            "Unity of direction; Fayol",
+            "Hierarchy of authority; Mayo",
+            "Exception principle; Taylor",
+            "Acceptance of authority; Weber"
+          ],
+          "answer": 0,
+          "why": "Eight specialist foremen mean many bosses. Fayol said each person should have one.",
+          "x": 1
         }
       ]
     },
     "MGT-04": {
       "title": "Motivation — Content Theories (Maslow, Herzberg, Alderfer ERG, McClelland)",
       "plain": "These theories list what people want from work, from pay and safety to growth. They differ on whether needs come in order and which ones really motivate.",
+      "lesson": [
+        "Content theories ask WHAT people want.",
+        "Maslow: five steps, from basic to high: physical needs, safety, belonging, esteem, self-actualisation. Once a level is mostly met, the next one drives you.",
+        "Alderfer's ERG groups them into three: existence, relatedness, growth. Several can work at once, and if growth is blocked, people fall back on relatedness.",
+        "Herzberg: two separate lists. Hygiene factors (pay, policy, conditions) only stop unhappiness. Motivators (achievement, recognition, the work itself) create real drive. So more pay alone does not motivate.",
+        "McClelland: three needs learned in life: achievement (wants moderate challenge and feedback), affiliation (wants to be liked), power (wants influence).",
+        "McGregor: Theory X managers think people avoid work; Theory Y managers think people can enjoy it."
+      ],
       "figs": [
         {
           "title": "Maslow beside Herzberg",
@@ -839,12 +909,33 @@
           "answer": 4,
           "why": "In ERG theory a blocked growth need can push a person back to relatedness needs. Maslow's basic model has no such regression.",
           "x": 1
+        },
+        {
+          "q": "A sales executive picks targets that are hard but reachable, wants quick figures on results, and prefers to be personally responsible. Which need is strongest?",
+          "options": [
+            "Power (McClelland)",
+            "Achievement (McClelland)",
+            "Affiliation (McClelland)",
+            "Relatedness (Alderfer)",
+            "Esteem hygiene (Herzberg)"
+          ],
+          "answer": 1,
+          "why": "Moderate risk, feedback and personal responsibility are the marks of high need for achievement. Power seekers want influence over others.",
+          "x": 1
         }
       ]
     },
     "MGT-05": {
       "title": "Motivation — Process Theories (Vroom Expectancy, Adams Equity, Locke Goal, Porter-Lawler)",
       "plain": "These theories explain how a person decides to put in effort. In short: can I do it, will it be rewarded, do I want that reward, and is it fair?",
+      "lesson": [
+        "Process theories ask HOW motivation works in the mind.",
+        "Vroom: motivation = expectancy × instrumentality × valence. Can I do it? Will I be rewarded? Do I want that reward? If any one is zero, motivation is zero.",
+        "Adams (equity): I compare my reward ÷ effort with yours. If it seems unfair, I work less, ask for more, change my comparison, or leave.",
+        "Locke (goal setting): clear and hard goals, accepted by the person, with feedback, beat 'do your best'.",
+        "Porter and Lawler: effort leads to performance only with ability and a clear role. Fair rewards then bring satisfaction. So performance leads to satisfaction, not the reverse.",
+        "Skinner (reinforcement): behaviour followed by reward is repeated. Negative reinforcement removes something unpleasant; it is not punishment."
+      ],
       "notes": [
         "Vroom: motivation = expectancy × instrumentality × valence. If any one is zero, motivation is zero.",
         "Expectancy: effort leads to performance. Instrumentality: performance leads to reward. Valence: value of the reward.",
@@ -1034,6 +1125,19 @@
           "answer": 1,
           "why": "An over-rewarded person can restore the ratio by putting in more. Lowering inputs would widen the gap.",
           "x": 1
+        },
+        {
+          "q": "Workers are sure they can hit the target and want the bonus. But last year the firm did not pay it even to those who succeeded. Which part of Vroom's model has dropped?",
+          "options": [
+            "Expectancy",
+            "Valence",
+            "Instrumentality",
+            "Equity",
+            "Goal acceptance"
+          ],
+          "answer": 2,
+          "why": "Instrumentality links performance to reward. Expectancy links effort to performance, and that is intact.",
+          "x": 1
         }
       ],
       "example": {
@@ -1049,6 +1153,14 @@
     "MGT-06": {
       "title": "Morale, Incentives & Job Design (Hackman-Oldham Job Characteristics Model)",
       "plain": "Morale is how a group feels about its work. Job design tries to raise motivation by changing the work itself, not only the pay.",
+      "lesson": [
+        "Morale is the group's spirit: how willingly people work together. Motivation is one person's drive. High morale does not always mean high output.",
+        "Morale depends on fair leadership, clear goals, pay, good colleagues and being heard. Signs of low morale: absence, people leaving, complaints.",
+        "Incentives can be money (bonus, profit share) or not (recognition, promotion, freedom).",
+        "Job design. Rotation: change tasks at the same level. Enlargement: more tasks of the same level (horizontal). Enrichment: more control and responsibility (vertical).",
+        "Hackman and Oldham: five features make a job motivating. Skill variety, task identity and task significance give meaning. Autonomy gives responsibility. Feedback gives knowledge of results.",
+        "Score = (variety + identity + significance) ÷ 3 × autonomy × feedback. If autonomy or feedback is zero, the score is zero."
+      ],
       "notes": [
         "Morale is a GROUP feeling of confidence and willingness. Motivation belongs to the individual. High morale does not always mean high output.",
         "Hackman-Oldham: five core dimensions lead to three psychological states, which lead to motivation and performance.",
@@ -1237,6 +1349,19 @@
           "answer": 4,
           "why": "Q adds tasks at the same level (horizontal). R adds control and responsibility (vertical).",
           "x": 1
+        },
+        {
+          "q": "A clerk's job is varied, important and gives clear feedback, but every step must be approved by a supervisor. Which psychological state is missing in the Hackman-Oldham model?",
+          "options": [
+            "Felt meaning of the work",
+            "Knowledge of the results",
+            "Growth need strength",
+            "Felt responsibility for the outcome",
+            "Satisfaction with pay"
+          ],
+          "answer": 3,
+          "why": "Autonomy produces felt responsibility. Variety and significance give meaning, and feedback gives knowledge of results.",
+          "x": 1
         }
       ],
       "example": {
@@ -1251,6 +1376,14 @@
     "MGT-07": {
       "title": "Leadership — Trait, Behavioral (Ohio, Michigan, Blake-Mouton Grid) & Styles",
       "plain": "Early studies looked for born leaders; later ones looked at what leaders do. Most behaviour models use two scales: care for the task and care for people.",
+      "lesson": [
+        "Managers have authority from their post. Leaders have followers because of influence. A person can be one without the other.",
+        "Trait theory: leaders are born with certain qualities. Weak, because no list fits all leaders. Behaviour theory: look at what leaders DO, which can be taught.",
+        "Lewin's styles: autocratic (I decide), democratic (we decide), laissez-faire (you decide).",
+        "Most studies found the same two sides. Ohio: initiating structure and consideration. Michigan: production-centred and employee-centred.",
+        "Blake and Mouton put them on a grid of 1 to 9, writing concern for production first. (9,1) task, (1,9) country club, (1,1) impoverished, (5,5) middle, (9,9) team, which they call best.",
+        "Successful leader: gets promoted quickly. Effective leader: gets good, lasting results from the team."
+      ],
       "figs": [
         {
           "title": "Blake-Mouton managerial grid",
@@ -1474,12 +1607,33 @@
           "answer": 3,
           "why": "Successful managers, those promoted fast, networked most. For effective managers networking contributed least; communication and human resource work contributed most.",
           "x": 1
+        },
+        {
+          "q": "A manager explains the problem, takes the team's suggestions and then makes the final decision alone. On the Tannenbaum-Schmidt continuum, where does this fall?",
+          "options": [
+            "At the boss-centred end: 'tells'",
+            "At the subordinate-centred end: full delegation",
+            "Laissez-faire",
+            "Impoverished management",
+            "Between the two ends: consultative"
+          ],
+          "answer": 4,
+          "why": "The team has a say but the manager keeps the decision. The impoverished style belongs to the managerial grid.",
+          "x": 1
         }
       ]
     },
     "MGT-08": {
       "title": "Leadership — Contingency & Modern Theories (Fiedler, Hersey-Blanchard, Path-Goal, Transformational)",
       "plain": "No one style works everywhere. These theories match the leader to the followers and the situation, or look at leaders who change what people value.",
+      "lesson": [
+        "Contingency theories say the best style depends on the situation.",
+        "Fiedler: your style is fixed, so match the leader to the situation. Task leaders do best when control is very high or very low; people-focused leaders do best in the middle.",
+        "Hersey and Blanchard: change your style as followers grow. New but keen: tell. Some skill, less confidence: sell. Able but unsure: participate. Able and willing: delegate.",
+        "House (path-goal): clear the path to the goal. Four styles: directive, supportive, participative, achievement-oriented. Give what the work itself does not provide.",
+        "Transactional leader: reward for work done. Transformational leader: changes people through vision, inspiration, new thinking and personal attention.",
+        "Servant leader (Greenleaf): serves the team first. Leader-member exchange: leaders treat an in-group better than an out-group."
+      ],
       "notes": [
         "Fiedler: style is FIXED, so change the situation. A low LPC score means task-oriented; a high score means relationship-oriented.",
         "Fiedler: task-oriented leaders do best when the situation is very favourable or very unfavourable. Relationship-oriented leaders do best in between.",
@@ -1689,12 +1843,33 @@
           "answer": 1,
           "why": "Low ability with willingness calls for S1. Some ability with falling commitment is the next stage in the common version of the model, which calls for S2: high task and high relationship.",
           "x": 1
+        },
+        {
+          "q": "Skilled engineers do a clear, routine and boring task. By path-goal theory, which style helps most, and which adds least?",
+          "options": [
+            "Supportive helps; directive adds least",
+            "Directive helps; supportive adds least",
+            "Directive helps; participative adds least",
+            "Achievement-oriented helps; supportive adds least",
+            "Autocratic helps; democratic adds least"
+          ],
+          "answer": 0,
+          "why": "The task is already clear, so more direction is redundant. Support makes up for the boredom.",
+          "x": 1
         }
       ]
     },
     "MGT-09": {
       "title": "Human Resource Development (HRD) Concept, Goals & TV Rao Framework",
       "plain": "HRD treats people as something to build, not only to use. It covers training for today's job, development for tomorrow's, and the feedback in between.",
+      "lesson": [
+        "Personnel management handled hiring, pay and rules. Human resource development (HRD) sees people as something to grow.",
+        "T. V. Rao, with Udai Pareek, shaped HRD in India. Aim: build ability in each person, each pair (boss and staff), each team and the organisation. A culture of openness and trust (OCTAPACE) supports it.",
+        "Tools of HRD: performance appraisal, potential appraisal, career planning, training, feedback and counselling, organisation development, rewards, welfare.",
+        "Training is for the current job; development is for the future. On the job: coaching, rotation. Off the job: case study, role play.",
+        "Kirkpatrick checks training at four levels: reaction, learning, behaviour, results.",
+        "Appraisal errors: halo (one good trait colours all), central tendency (all rated average), recency (only recent work remembered). 360-degree: views from boss, peers, staff and customers."
+      ],
       "notes": [
         "HRD builds people's capability through planned learning. It is wider than training and sees employees as assets.",
         "Training is for the present job and is short term. Development is for future roles and is long term.",
@@ -1887,12 +2062,33 @@
           "answer": 0,
           "why": "One good trait colouring all ratings is halo. Bunching everyone at the middle is central tendency.",
           "x": 1
+        },
+        {
+          "q": "A bank's best salesperson is promoted to branch manager on the strength of past sales, and then fails at leading people. Which HRD tool did the bank skip?",
+          "options": [
+            "Performance appraisal",
+            "Potential appraisal",
+            "Job evaluation",
+            "Exit interview",
+            "Reward administration"
+          ],
+          "answer": 1,
+          "why": "Performance appraisal looks at the present job. Potential appraisal asks whether the person can handle a different, higher one.",
+          "x": 1
         }
       ]
     },
     "MGT-10": {
       "title": "Communication Process, Channels, Networks (Wheel/Chain/Y/Circle/All-Channel) & Grapevine",
       "plain": "Communication works only if the receiver understands what the sender meant. The channel and the shape of the network decide how fast and how accurately that happens.",
+      "lesson": [
+        "Communication is passing meaning, not just words. It works only if the other person understands what you meant.",
+        "Steps: sender, encoding (put it in words), message, channel, decoding (receiver makes sense of it), receiver, feedback. Noise can enter at any step.",
+        "Directions: downward (orders), upward (reports, complaints), lateral (same level), diagonal (different level and department).",
+        "Oral is quick and gives instant feedback but leaves no record. Written is a record but slow. Body language often speaks louder than words.",
+        "Networks: wheel (everyone through one centre: fast for simple tasks), chain, Y, circle, all-channel (everyone with everyone: best for complex work and morale).",
+        "Grapevine is the informal route: fast and partly true. The common pattern is the cluster chain. Johari window: open, blind, hidden and unknown areas of what you and others know about you."
+      ],
       "figs": [
         {
           "title": "The communication loop",
@@ -2112,6 +2308,19 @@
           "answer": 0,
           "why": "It crosses both level and department. Lateral communication stays at the same level.",
           "x": 1
+        },
+        {
+          "q": "A team of 6 moves from a wheel network to an all-channel network. How many two-way links does it have before and after?",
+          "options": [
+            "6, then 15",
+            "5, then 30",
+            "5, then 15",
+            "6, then 36",
+            "5, then 6"
+          ],
+          "answer": 2,
+          "why": "Wheel: the centre links to 5 others. All-channel: 6 × 5 ÷ 2 = 15.",
+          "x": 1
         }
       ],
       "example": {
@@ -2127,6 +2336,14 @@
     "MGT-11": {
       "title": "Barriers to Communication & Active Listening / Non-Verbal Cues",
       "plain": "Messages go wrong through words, emotions, rank or noise. Much of the meaning also comes from tone, face and distance, not only words.",
+      "lesson": [
+        "A barrier is anything that changes or blocks meaning between sender and receiver.",
+        "Semantic: the words confuse (jargon, words with two meanings). Physical: noise, distance. Psychological: fear, anger, prejudice.",
+        "Organisational: too many levels, or fear of rank. Filtering: hiding bad news from the boss. Selective perception: hearing only what fits your view. Overload: too much to take in.",
+        "Cures: simple words, the right channel, fewer levels, asking for feedback, and matching words with actions.",
+        "Active listening: give full attention, do not interrupt, repeat the main point in your own words, ask questions. Hearing is physical; listening takes effort.",
+        "Non-verbal signs: kinesics (body movement), proxemics (space), paralanguage (tone), haptics (touch), chronemics (use of time)."
+      ],
       "notes": [
         "Barriers: semantic (words, jargon), psychological (emotion, distrust, poor listening), organisational (rules, status, long chain), personal, and physical (noise, distance).",
         "Filtering: the SENDER changes the message to please the receiver. Selective perception: the RECEIVER hears what fits their views.",
@@ -2318,12 +2535,33 @@
           "answer": 2,
           "why": "Nods and eye contact show attention. Restating the point in your own words tests understanding.",
           "x": 1
+        },
+        {
+          "q": "A manager says 'my door is always open' while checking the phone and looking away. Staff stop coming. What is the main barrier?",
+          "options": [
+            "A semantic barrier from technical words",
+            "Filtering by the staff",
+            "Information overload",
+            "Mixed messages: non-verbal cues contradict the words",
+            "A physical barrier of distance"
+          ],
+          "answer": 3,
+          "why": "When words and body language disagree, people believe the body language.",
+          "x": 1
         }
       ]
     },
     "MGT-12": {
       "title": "Organizational Structure, Culture & Change Management (Lewin, Kotter)",
       "plain": "Structure is who reports to whom; culture is how things are really done. Change fails when leaders alter the first and ignore the second.",
+      "lesson": [
+        "Structure is who does what and who reports to whom.",
+        "Functional: grouped by skill (finance, sales). Efficient, but departments pull apart. Divisional: grouped by product, region or customer. Quick to respond, but work is duplicated.",
+        "Matrix: both at once, so a person has two bosses. Flexible, but breaks unity of command. Burns and Stalker: mechanistic (rigid) suits stable markets, organic (loose) suits changing ones.",
+        "Culture is 'how we do things here'. Schein's three levels: things you can see, stated values, hidden beliefs. The deepest is the hardest to change.",
+        "Lewin's change: unfreeze (create the need), change, refreeze (make it stick). His force field: it is often better to weaken what resists than to push harder.",
+        "Kotter gives 8 steps, starting with urgency and ending with anchoring in the culture. People resist from fear of loss, habit and lack of information."
+      ],
       "notes": [
         "Functional structure gives specialisation; divisional gives focus on products or regions; matrix has two bosses, so it breaks unity of command.",
         "Schein's three levels of culture: artefacts (visible), espoused values (stated), basic assumptions (deepest, taken for granted).",
@@ -2527,12 +2765,32 @@
           "answer": 1,
           "why": "Urgency, coalition, vision, communicate, empower, short-term wins, consolidate, anchor. Culture comes last.",
           "x": 1
+        },
+        {
+          "q": "A company sells medicines, tractors and insurance. Its functional structure is slow, and no one is answerable for the profit of each business. Which structure fits best, and what is its main cost?",
+          "options": [
+            "Matrix; loss of all specialists",
+            "Functional with more levels; higher pay",
+            "Divisional; no profit accountability",
+            "Mechanistic; too much flexibility",
+            "Divisional; duplicated functions"
+          ],
+          "answer": 4,
+          "why": "Unrelated businesses suit divisions with their own profit responsibility. Each division then needs its own support staff.",
+          "x": 1
         }
       ]
     },
     "MGT-13": {
       "title": "Group Dynamics, Conflict Resolution (Thomas-Kilmann) & Emotional Intelligence (Goleman)",
       "plain": "Groups go through a rough patch before they work well, and some conflict is useful. The skill lies in choosing how hard to push and how far to give way.",
+      "lesson": [
+        "A group shares space; a team shares a goal and depends on each other. Tuckman's stages: forming (polite), storming (conflict), norming (rules agreed), performing (results), adjourning (break up).",
+        "Two dangers. Groupthink (Janis): people hide doubts to keep harmony. Social loafing: some work less because others will cover.",
+        "Conflict is not always bad. Conflict about the task, at a moderate level, can improve ideas. Personal conflict usually hurts.",
+        "Thomas-Kilmann: five ways, by how far you push your own aim and the other's. Compete (win), accommodate (give in), avoid (stay out), compromise (split), collaborate (find a full win for both).",
+        "Emotional intelligence (Goleman): self-awareness, self-regulation, motivation, empathy, social skill. In simple terms: know and manage your feelings, and read those of others."
+      ],
       "figs": [
         {
           "title": "Tuckman's stages of a group",
@@ -2742,12 +3000,33 @@
           "answer": 4,
           "why": "This is groupthink. More cohesion, or a leader speaking first, would make it worse.",
           "x": 1
+        },
+        {
+          "q": "A new project team has agreed on roles and ground rules, trusts each other more and has begun to settle differences openly. But output has not yet peaked. Which Tuckman stage is this?",
+          "options": [
+            "Norming",
+            "Storming",
+            "Performing",
+            "Forming",
+            "Adjourning"
+          ],
+          "answer": 0,
+          "why": "Agreed rules and growing trust mark norming. Performing is when that turns into full output.",
+          "x": 1
         }
       ]
     },
     "MGT-14": {
       "title": "Corporate Governance, Business Ethics & Role of Manager in an Organization",
       "plain": "Managers run companies with other people's money, so owners need checks on them. Governance is that set of checks: independent directors, audit, disclosure and ethics.",
+      "lesson": [
+        "Owners (shareholders) hire managers (directors) to run the company. Managers may serve themselves instead. This is the agency problem, and corporate governance is the set of checks on it.",
+        "Main checks: independent directors, an audit committee, honest disclosure, outside auditors and shareholder votes.",
+        "Indian committees, in order: Kumar Mangalam Birla (1999), Naresh Chandra (2002), Narayana Murthy (2003), Uday Kotak (2017). The UK's Cadbury report (1992) came first.",
+        "Shareholder view (Friedman): make profit within the rules. Stakeholder view (Freeman): serve workers, customers and society too.",
+        "Ethics: utilitarian (most good for most people), rights (respect basic rights), justice (be fair). Whistle-blowing: reporting wrongdoing safely.",
+        "CSR is about duty to society. In India large companies must spend 2% of average profit on it."
+      ],
       "notes": [
         "Governance rests on accountability, transparency, fairness and responsibility. Agency theory (Jensen and Meckling) studies managers acting against owners' interests.",
         "Indian committees: CII code (1998), Kumar Mangalam Birla (1999, led to Clause 49), Naresh Chandra (2002), Narayana Murthy (2003), J. J. Irani (2005), Uday Kotak (2017).",
@@ -2948,6 +3227,19 @@
           ],
           "answer": 2,
           "why": "Agency theory is about managers serving themselves at the owners' cost. Stakeholder theory widens duty to employees, customers and society.",
+          "x": 1
+        },
+        {
+          "q": "Put these in order, earliest first: (P) Uday Kotak Committee (Q) Kumar Mangalam Birla Committee (R) Cadbury Committee (S) Narayana Murthy Committee.",
+          "options": [
+            "Q, R, S, P",
+            "R, Q, S, P",
+            "R, S, Q, P",
+            "R, Q, P, S",
+            "Q, S, R, P"
+          ],
+          "answer": 1,
+          "why": "Cadbury 1992, Birla 1999, Murthy 2003, Kotak 2017.",
           "x": 1
         }
       ]
