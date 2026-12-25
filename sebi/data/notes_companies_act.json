@@ -1264,6 +1264,13 @@
         "Late payment: directors who knew face jail up to 2 years and a fine, and the company pays 18% interest.",
         "In a bad year, a company may pay from old reserves, but only within limits on the rate, the amount drawn and the balance left."
       ],
+      "figs": [
+        {
+          "title": "Life of a dividend",
+          "svg": "<svg viewBox=\"0 0 320 254\" role=\"img\" aria-label=\"Timeline of a dividend: declared, deposited in 5 days, paid in 30, unpaid money moved in 7 more, sent to IEPF after 7 years.\"><path class=\"ar\" d=\"M16 20L16 220\"/><circle class=\"dot\" cx=\"16\" cy=\"20\" r=\"4\"/><text x=\"32\" y=\"21\" class=\"b\">Day 0</text><text x=\"32\" y=\"38\">Dividend declared</text><circle class=\"dot\" cx=\"16\" cy=\"70\" r=\"4\"/><text x=\"32\" y=\"71\" class=\"b\">By day 5</text><text x=\"32\" y=\"88\">Amount placed in a separate bank account</text><circle class=\"dot\" cx=\"16\" cy=\"120\" r=\"4\"/><text x=\"32\" y=\"121\" class=\"b\">By day 30</text><text x=\"32\" y=\"138\">Paid to shareholders</text><circle class=\"dot\" cx=\"16\" cy=\"170\" r=\"4\"/><text x=\"32\" y=\"171\" class=\"b\">Within the next 7 days</text><text x=\"32\" y=\"188\">Unpaid part to Unpaid Dividend Account</text><circle class=\"dot\" cx=\"16\" cy=\"220\" r=\"4\"/><text x=\"32\" y=\"221\" class=\"b\">After 7 years unclaimed</text><text x=\"32\" y=\"238\">Money and the related shares go to IEPF</text></svg>",
+          "cap": "Late payment costs the company 18% a year. The owner can still claim from the IEPF."
+        }
+      ],
       "notes": [
         "Dividend may come from current profits after depreciation, past undistributed profits after depreciation, or government money under a guarantee (Sec 123).",
         "Unrealised or notional gains, revaluation and fair-value changes are excluded from profit. Past losses and depreciation must first be set off.",
@@ -1766,6 +1773,13 @@
         "The large-fraud route has steps: board within 2 days, wait up to 45 days for its reply, then the Government within 15 days.",
         "An auditor cannot also do work they would later have to check. Sec 144 bars eight services, such as bookkeeping, internal audit and investment banking. Tax advice is not on the list.",
         "Cost audit (Sec 148) is separate: a cost accountant checks cost records in certain industries. The statutory auditor cannot do it."
+      ],
+      "figs": [
+        {
+          "title": "Auditor finds a fraud of ₹1 crore or more",
+          "svg": "<svg viewBox=\"0 0 320 204\" role=\"img\" aria-label=\"Timeline for reporting fraud of one crore rupees or more: board in 2 days, reply in 45 days, Central Government in 15 more days.\"><path class=\"ar\" d=\"M16 20L16 170\"/><circle class=\"dot\" cx=\"16\" cy=\"20\" r=\"4\"/><text x=\"32\" y=\"21\" class=\"b\">Day 0</text><text x=\"32\" y=\"38\">Auditor comes to know of the fraud</text><circle class=\"dot\" cx=\"16\" cy=\"70\" r=\"4\"/><text x=\"32\" y=\"71\" class=\"b\">Within 2 days</text><text x=\"32\" y=\"88\">Report to the Board or Audit Committee</text><circle class=\"dot\" cx=\"16\" cy=\"120\" r=\"4\"/><text x=\"32\" y=\"121\" class=\"b\">Within 45 days of that</text><text x=\"32\" y=\"138\">Board or Committee sends its reply</text><circle class=\"dot\" cx=\"16\" cy=\"170\" r=\"4\"/><text x=\"32\" y=\"171\" class=\"b\">Within the next 15 days</text><text x=\"32\" y=\"188\">Report to Central Government (ADT-4)</text></svg>",
+          "cap": "If no reply comes in 45 days, the auditor still reports within the next 15 days and says so. Below ₹1 crore, only the first report is made, and the Board’s report discloses it."
+        }
       ],
       "notes": [
         "The auditor has a right of access to books and vouchers at all times, including those of subsidiaries and associates for consolidation (Sec 143(1)).",
@@ -3330,6 +3344,13 @@
         "Appeal to NCLAT: 45 days from getting the order, plus up to 45 more for good reason.",
         "Appeal to the Supreme Court: 60 days plus up to 60 more, and only on a question of law.",
         "NCLT can fix an obvious slip in its own order within 2 years, but not once an appeal is filed. An order made with everyone's consent cannot be appealed."
+      ],
+      "figs": [
+        {
+          "title": "The appeal ladder",
+          "svg": "<svg viewBox=\"0 0 320 222\" role=\"img\" aria-label=\"Appeal ladder: NCLT to NCLAT within 45 plus 45 days, then the Supreme Court within 60 plus 60 days on a question of law.\"><rect class=\"bx b2\" x=\"40\" y=\"4\" width=\"240\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"22\" class=\"b\" text-anchor=\"middle\">Supreme Court</text><text x=\"160\" y=\"39\" text-anchor=\"middle\">Question of law only</text><rect class=\"bx\" x=\"40\" y=\"90\" width=\"240\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"108\" class=\"b\" text-anchor=\"middle\">NCLAT</text><text x=\"160\" y=\"125\" text-anchor=\"middle\">Facts and law</text><rect class=\"bx b1\" x=\"40\" y=\"176\" width=\"240\" height=\"42\" rx=\"4\"/><text x=\"160\" y=\"194\" class=\"b\" text-anchor=\"middle\">NCLT</text><text x=\"160\" y=\"211\" text-anchor=\"middle\">Can fix its own slip within 2 years</text><path class=\"ar\" d=\"M160 176L160 141\"/><path class=\"fh\" d=\"M160 136L164 144L156 144Z\"/><path class=\"ar\" d=\"M160 90L160 55\"/><path class=\"fh\" d=\"M160 50L164 58L156 58Z\"/><text x=\"172\" y=\"160\">45 + 45 days (Sec 421)</text><text x=\"172\" y=\"74\">60 + 60 days (Sec 423)</text></svg>",
+          "cap": "The second figure is the extra time allowed for good reason. High Courts and civil courts are not on this ladder. Consent orders cannot be appealed."
+        }
       ],
       "notes": [
         "NCLT is constituted under Sec 408 and NCLAT under Sec 410. NCLAT also hears appeals from NFRA orders and under the Competition Act.",

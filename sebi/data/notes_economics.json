@@ -268,6 +268,13 @@
         "When a price falls, two things happen. Substitution effect: it is now cheaper than others, so buy more. Income effect: you feel richer.",
         "For an inferior good the income effect works the other way. If it is strong enough to win, demand falls when price falls: a Giffen good."
       ],
+      "figs": [
+        {
+          "title": "Where the consumer settles",
+          "svg": "<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"Indifference curves and a budget line from 10 units of Y to 10 units of X. The line touches the middle curve at 5 and 5, the best choice. A higher curve cannot be reached.\"><path class=\"ax\" d=\"M36 22L36 206L310 206\"/><text x=\"310\" y=\"223\" class=\"s\" text-anchor=\"end\">Good X</text><text x=\"28\" y=\"15\" class=\"s\">Good Y</text><path class=\"c1 da\" d=\"M57.6 32L63.2 68.2L68.9 91.9L74.5 108.7L80.2 121.2L85.9 130.8L91.5 138.5L97.2 144.7L102.8 149.9L108.5 154.3L114.2 158L119.8 161.3L125.5 164.1L131.1 166.6L136.8 168.8L142.5 170.8L148.1 172.6L153.8 174.2L159.5 175.6L165.1 177L170.8 178.2L176.4 179.3L182.1 180.3L187.8 181.3L193.4 182.2L199.1 183L204.7 183.8L210.4 184.5L216.1 185.2L221.7 185.8L227.4 186.4L233 187L238.7 187.5L244.4 188L250 188.5L255.7 188.9L261.4 189.4L267 189.8L272.7 190.2L278.3 190.5L284 190.9\"/><text x=\"287\" y=\"194.9\" class=\"s\">IC1</text><path class=\"c1\" d=\"M79.1 32L84.2 50.5L89.3 65.4L94.5 77.7L99.6 88.1L104.7 96.9L109.8 104.4L115 111L120.1 116.8L125.2 121.9L130.3 126.5L135.4 130.6L140.6 134.3L145.7 137.6L150.8 140.7L155.9 143.5L161.1 146L166.2 148.4L171.3 150.6L176.4 152.6L181.6 154.5L186.7 156.2L191.8 157.9L196.9 159.4L202 160.8L207.2 162.2L212.3 163.5L217.4 164.7L222.5 165.8L227.7 166.9L232.8 167.9L237.9 168.9L243 169.8L248.1 170.6L253.3 171.5L258.4 172.3L263.5 173L268.6 173.8L273.8 174.5L278.9 175.1L284 175.8\"/><text x=\"287\" y=\"179.8\" class=\"s\">IC2</text><path class=\"c1 da\" d=\"M108.4 32L112.8 41.9L117.2 50.8L121.6 58.8L126 66L130.4 72.5L134.8 78.4L139.1 83.8L143.5 88.8L147.9 93.4L152.3 97.7L156.7 101.6L161.1 105.3L165.5 108.7L169.9 111.9L174.3 114.9L178.6 117.7L183 120.3L187.4 122.8L191.8 125.1L196.2 127.4L200.6 129.4L205 131.4L209.4 133.3L213.8 135.1L218.2 136.8L222.5 138.5L226.9 140L231.3 141.5L235.7 142.9L240.1 144.3L244.5 145.6L248.9 146.8L253.3 148L257.7 149.2L262.1 150.3L266.4 151.3L270.8 152.3L275.2 153.3L279.6 154.3L284 155.2\"/><text x=\"287\" y=\"159.2\" class=\"s\">IC3</text><path class=\"c2\" d=\"M36 56L236 206\"/><circle class=\"dot\" cx=\"136\" cy=\"131\" r=\"4\"/><text x=\"176\" y=\"53\" class=\"b\">Best choice</text><path class=\"ar\" d=\"M194 59L144.1 121.1\"/><path class=\"fh\" d=\"M141 125L142.9 116.3L149.1 121.3Z\"/><text x=\"85\" y=\"196\" class=\"s\">Budget line</text><path class=\"ar\" d=\"M151 192L209 188.1\"/><path class=\"fh\" d=\"M214 187.8L206.3 192.3L205.7 184.3Z\"/></svg>",
+          "cap": "The budget line touches IC2 at one point. There the slope of the curve equals the slope of the line: MRS = Px ÷ Py. IC1 wastes money; IC3 costs too much."
+        }
+      ],
       "notes": [
         "Cardinal utility (Marshall) measures utility in units. Ordinal utility (Hicks and Allen) only ranks bundles.",
         "Equilibrium with cardinal utility: MUx ÷ Px = MUy ÷ Py. With indifference curves: MRS = Px ÷ Py.",
@@ -501,6 +508,13 @@
         "Costs mirror this. Marginal cost cuts average cost at its lowest point. Average fixed cost keeps falling as output grows.",
         "Long run: double all inputs. Output more than doubles: increasing returns to scale. Exactly doubles: constant. Less: decreasing.",
         "When to shut down in the short run: if price does not cover average VARIABLE cost. Fixed cost is lost either way."
+      ],
+      "figs": [
+        {
+          "title": "Short-run cost curves",
+          "svg": "<svg viewBox=\"0 0 320 246\" role=\"img\" aria-label=\"Short-run cost curves. Marginal cost cuts average variable cost and average total cost at their lowest points.\"><path class=\"ax\" d=\"M36 20L36 214L310 214\"/><text x=\"310\" y=\"231\" class=\"s\" text-anchor=\"end\">Output</text><text x=\"28\" y=\"13\" class=\"s\">Cost</text><path class=\"gd\" d=\"M193.1 214L193.1 130.7\"/><path class=\"gd\" d=\"M162 214L162 172\"/><path class=\"c1\" d=\"M75.9 -4.8L80.8 14.7L85.8 30.8L90.7 44.3L95.6 55.9L100.6 66L105.5 74.7L110.4 82.5L115.4 89.3L120.3 95.4L125.2 100.8L130.2 105.6L135.1 109.8L140.1 113.6L145 116.9L149.9 119.8L154.9 122.3L159.8 124.5L164.7 126.3L169.7 127.8L174.6 128.9L179.5 129.8L184.5 130.4L189.4 130.7L194.3 130.7L199.3 130.5L204.2 130L209.1 129.2L214.1 128.2L219 127L223.9 125.5L228.9 123.8L233.8 121.8L238.8 119.6L243.7 117.2L248.6 114.6L253.6 111.7L258.5 108.6L263.4 105.3L268.4 101.8L273.3 98.1\"/><path class=\"c1 da\" d=\"M48.6 121L54.6 126.2L60.6 131.2L66.6 135.9L72.5 140.2L78.5 144.3L84.5 148.2L90.5 151.7L96.5 155L102.5 157.9L108.5 160.6L114.4 163L120.4 165.1L126.4 167L132.4 168.5L138.4 169.8L144.4 170.8L150.3 171.5L156.3 171.9L162.3 172L168.3 171.8L174.3 171.4L180.3 170.7L186.3 169.7L192.2 168.4L198.2 166.8L204.2 164.9L210.2 162.8L216.2 160.4L222.2 157.6L228.2 154.6L234.1 151.4L240.1 147.8L246.1 143.9L252.1 139.8L258.1 135.4L264.1 130.7L270 125.7L276 120.4L282 114.8L288 109\"/><path class=\"c2\" d=\"M40.2 117.2L44.9 125.9L49.7 134.2L54.4 141.8L59.2 149L63.9 155.6L68.7 161.6L73.4 167.2L78.2 172.2L82.9 176.6L87.7 180.5L92.4 183.9L97.2 186.8L101.9 189.1L106.6 190.9L111.4 192.1L116.1 192.8L120.9 193L125.6 192.6L130.4 191.7L135.1 190.3L139.9 188.3L144.6 185.8L149.4 182.7L154.1 179.2L158.9 175L163.6 170.4L168.3 165.2L173.1 159.4L177.8 153.2L182.6 146.4L187.3 139L192.1 131.2L196.8 122.7L201.6 113.8L206.3 104.3L211.1 94.3L215.8 83.7L220.5 72.6L225.3 61L230 48.8\"/><circle class=\"dot\" cx=\"162\" cy=\"172\" r=\"4\"/><circle class=\"dot\" cx=\"193.1\" cy=\"130.7\" r=\"4\"/><text x=\"224\" y=\"54.8\" class=\"b\" text-anchor=\"end\">MC</text><text x=\"277.3\" y=\"100.1\" class=\"b\">ATC</text><text x=\"292\" y=\"115\" class=\"b\">AVC</text><text x=\"158\" y=\"229\" class=\"s\" text-anchor=\"end\">Shut-down</text><text x=\"187.1\" y=\"229\" class=\"s\">Break-even</text></svg>",
+          "cap": "MC passes through the lowest point of both averages. Below the lowest AVC the firm shuts down. Between the two points it runs at a loss to recover part of its fixed cost. Above the lowest ATC it makes a profit."
+        }
       ],
       "notes": [
         "Law of variable proportions is SHORT run: one input varies. Returns to scale is LONG run: all inputs vary.",
@@ -972,6 +986,13 @@
         "Market price to factor cost: subtract indirect taxes and add subsidies.",
         "Real GDP uses base-year prices, so it shows real growth. Nominal uses today's prices. GDP deflator = nominal ÷ real × 100. Leave out transfers (pensions), used goods and share trading."
       ],
+      "figs": [
+        {
+          "title": "From GDP to national income",
+          "svg": "<svg viewBox=\"0 0 320 262\" role=\"img\" aria-label=\"From GDP at market price 500 down to national income 400: subtract depreciation 50, add net factor income from abroad of minus 10, subtract net indirect taxes 40.\"><rect class=\"bx b1\" x=\"30\" y=\"6\" width=\"260\" height=\"32\" rx=\"4\"/><text x=\"42\" y=\"27\" class=\"b\">GDP at market price</text><text x=\"278\" y=\"27\" class=\"b\" text-anchor=\"end\">500</text><path class=\"ar\" d=\"M54 39L54 67\"/><path class=\"fh\" d=\"M54 72L50 64L58 64Z\"/><text x=\"66\" y=\"60\">− depreciation 50</text><rect class=\"bx\" x=\"30\" y=\"74\" width=\"260\" height=\"32\" rx=\"4\"/><text x=\"42\" y=\"95\" class=\"b\">NDP at market price</text><text x=\"278\" y=\"95\" class=\"b\" text-anchor=\"end\">450</text><path class=\"ar\" d=\"M54 107L54 135\"/><path class=\"fh\" d=\"M54 140L50 132L58 132Z\"/><text x=\"66\" y=\"128\">+ net factor income from abroad (−10)</text><rect class=\"bx\" x=\"30\" y=\"142\" width=\"260\" height=\"32\" rx=\"4\"/><text x=\"42\" y=\"163\" class=\"b\">NNP at market price</text><text x=\"278\" y=\"163\" class=\"b\" text-anchor=\"end\">440</text><path class=\"ar\" d=\"M54 175L54 203\"/><path class=\"fh\" d=\"M54 208L50 200L58 200Z\"/><text x=\"66\" y=\"196\">− net indirect taxes 40</text><rect class=\"bx b1\" x=\"30\" y=\"210\" width=\"260\" height=\"32\" rx=\"4\"/><text x=\"42\" y=\"231\" class=\"b\">NNP at factor cost</text><text x=\"278\" y=\"231\" class=\"b\" text-anchor=\"end\">400</text></svg>",
+          "cap": "Three switches: Gross to Net (depreciation), Domestic to National (factor income from abroad), Market price to Factor cost (indirect taxes less subsidies). Each can be applied in any order."
+        }
+      ],
       "notes": [
         "GDP is final output produced WITHIN the country. GNP adds net factor income from abroad.",
         "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
@@ -1200,6 +1221,13 @@
         "Multiplier: the government spends 100, someone earns 100 and spends 80, the next spends 64, and so on. Total = 1 ÷ (1 − 0.8) = 5 times.",
         "Leaks shrink it. With an income tax rate t: 1 ÷ (1 − MPC × (1 − t)).",
         "Paradox of thrift: if everyone saves more at once, incomes fall and total saving may not rise. In a slump, Keynes wants the government to spend."
+      ],
+      "figs": [
+        {
+          "title": "The Keynesian cross and the multiplier",
+          "svg": "<svg viewBox=\"0 0 320 250\" role=\"img\" aria-label=\"Keynesian cross. Planned spending of 200 plus half of income meets the 45 degree line at income 400. Raising spending by 100 moves equilibrium to 600.\"><path class=\"ax\" d=\"M42 20L42 214L310 214\"/><text x=\"34\" y=\"13\" class=\"s\">Spending</text><text x=\"310\" y=\"208\" class=\"s\" text-anchor=\"end\">Income</text><path class=\"gd\" d=\"M170 214L170 120\"/><circle class=\"dot\" cx=\"170\" cy=\"120\" r=\"4\"/><text x=\"170\" y=\"229\" text-anchor=\"middle\">400</text><path class=\"gd\" d=\"M234 214L234 73\"/><circle class=\"dot\" cx=\"234\" cy=\"73\" r=\"4\"/><text x=\"234\" y=\"229\" text-anchor=\"middle\">600</text><path class=\"gr\" d=\"M42 214L298 26\"/><text x=\"277.2\" y=\"33.1\" class=\"s\" text-anchor=\"end\">45° line</text><path class=\"c1\" d=\"M42 167L298 73\"/><path class=\"c2\" d=\"M42 143.5L298 49.5\"/><circle class=\"dot\" cx=\"170\" cy=\"120\" r=\"4\"/><circle class=\"dot\" cx=\"234\" cy=\"73\" r=\"4\"/><text x=\"46.8\" y=\"120\" class=\"b\">After +100</text><text x=\"61.2\" y=\"175.2\" class=\"b\">Before</text><text x=\"202\" y=\"246\" class=\"s\" text-anchor=\"middle\">income +200</text></svg>",
+          "cap": "Equilibrium is where planned spending equals income. With an MPC of 0.5, extra spending of 100 raises income by 200, because the multiplier is 1 ÷ (1 − 0.5) = 2."
+        }
       ],
       "notes": [
         "Classical: Say's law, flexible wages and prices, full employment, vertical aggregate supply. Money affects only prices.",
@@ -2386,6 +2414,13 @@
         "Multiplier-accelerator (Samuelson, Hicks): spending raises income, rising income raises investment, which raises income again. When growth slows, investment falls and the cycle turns.",
         "Policy should lean against the wind: spend more or cut rates in a slump, do the reverse in a boom."
       ],
+      "figs": [
+        {
+          "title": "Phases of a business cycle",
+          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Business cycle: output rises and falls around a rising trend, through expansion, peak, contraction and trough.\"><path class=\"ax\" d=\"M30 20L30 192L312 192\"/><text x=\"22\" y=\"13\" class=\"s\">Output</text><text x=\"310\" y=\"207\" class=\"s\" text-anchor=\"end\">Time</text><path class=\"gd\" d=\"M30 178L306 73.1\"/><path class=\"c1\" d=\"M42 186.7L45 180.7L48 174.5L51 168.3L54 162.2L57 156.1L60 150.2L63 144.5L66 139.1L69 134.1L72 129.5L75 125.4L78 121.8L81 118.8L84 116.3L87 114.5L90 113.2L93 112.6L96 112.5L99 113.1L102 114.2L105 115.8L108 118L111 120.5L114 123.5L117 126.8L120 130.3L123 134.1L126 137.9L129 141.9L132 145.8L135 149.6L138 153.2L141 156.6L144 159.7L147 162.4L150 164.8L153 166.6L156 167.9L159 168.7L162 168.9L165 168.5L168 167.5L171 165.9L174 163.7L177 160.9L180 157.5L183 153.7L186 149.3L189 144.4L192 139.2L195 133.7L198 127.8L201 121.8L204 115.7L207 109.5L210 103.3L213 97.2L216 91.3L219 85.6L222 80.2L225 75.1L228 70.5L231 66.4L234 62.8L237 59.7L240 57.2L243 55.2L246 53.9L249 53.2L252 53.1L255 53.6L258 54.7L261 56.3L264 58.4L267 60.9L270 63.9L273 67.1L276 70.6L279 74.4L282 78.2L285 82.2L288 86.1L291 89.9L294 93.5L297 97L300 100.1L303 102.9\"/><circle class=\"dot\" cx=\"95\" cy=\"112.5\" r=\"4\"/><circle class=\"dot\" cx=\"162\" cy=\"168.9\" r=\"4\"/><text x=\"95\" y=\"102.5\" class=\"b\" text-anchor=\"middle\">Peak</text><text x=\"162\" y=\"188.9\" class=\"b\" text-anchor=\"middle\">Trough</text><text x=\"129\" y=\"126.5\" class=\"s\">Contraction</text><text x=\"206\" y=\"146.9\" class=\"s\">Expansion</text><text x=\"318\" y=\"65.1\" class=\"s\" text-anchor=\"end\">Trend</text></svg>",
+          "cap": "Share prices and new orders turn before the peak or trough (leading). Output turns with it (coincident). Unemployment turns after it (lagging)."
+        }
+      ],
       "notes": [
         "Four phases: expansion, peak, contraction, trough. A common rule of thumb for recession is two straight quarters of falling real GDP.",
         "Leading indicators move before the economy, coincident ones with it, and lagging ones after it.",
@@ -2613,6 +2648,18 @@
         "A weaker currency helps the trade balance only if demand reacts enough: export and import elasticities must add up to more than 1 (Marshall-Lerner). At first the balance can get worse (J-curve).",
         "Impossible trinity: a country cannot have a fixed exchange rate, free capital flows and its own interest rate policy together. Pick two."
       ],
+      "figs": [
+        {
+          "title": "The impossible trinity",
+          "svg": "<svg viewBox=\"0 0 320 226\" role=\"img\" aria-label=\"Impossible trinity: a triangle of fixed exchange rate, free capital flows and independent monetary policy. A country can choose only one side, that is two corners.\"><path class=\"f1\" d=\"M160 52L62 176L258 176Z\"/><path class=\"c1\" d=\"M160 52L62 176L258 176L160 52\"/><rect class=\"bx\" x=\"90\" y=\"6\" width=\"140\" height=\"28\" rx=\"4\"/><text x=\"160\" y=\"24\" class=\"b\" text-anchor=\"middle\">Fixed exchange rate</text><rect class=\"bx\" x=\"4\" y=\"180\" width=\"140\" height=\"42\" rx=\"4\"/><text x=\"74\" y=\"198\" class=\"b\" text-anchor=\"middle\">Free capital</text><text x=\"74\" y=\"215\" class=\"b\" text-anchor=\"middle\">flows</text><rect class=\"bx\" x=\"176\" y=\"180\" width=\"140\" height=\"42\" rx=\"4\"/><text x=\"246\" y=\"198\" class=\"b\" text-anchor=\"middle\">Own interest</text><text x=\"246\" y=\"215\" class=\"b\" text-anchor=\"middle\">rate policy</text><text x=\"100\" y=\"104\" class=\"s\" text-anchor=\"end\">Euro area,</text><text x=\"100\" y=\"119\" class=\"s\" text-anchor=\"end\">Hong Kong</text><text x=\"220\" y=\"104\" class=\"s\">China, in</text><text x=\"220\" y=\"119\" class=\"s\">the past</text><text x=\"160\" y=\"168\" class=\"s\" text-anchor=\"middle\">US, UK</text></svg>",
+          "cap": "Pick one side of the triangle: you get the two corners it joins and give up the third. India sits in between: a managed float, partly open capital account and its own rate policy."
+        },
+        {
+          "title": "The J-curve",
+          "svg": "<svg viewBox=\"0 0 320 196\" role=\"img\" aria-label=\"J-curve: after a devaluation the trade balance first worsens and later improves above where it began.\"><path class=\"ax\" d=\"M36 20L36 176L310 176\"/><text x=\"28\" y=\"13\" class=\"s\">Trade balance</text><path class=\"gd\" d=\"M36 96L310 96\"/><text x=\"308\" y=\"90\" class=\"s\" text-anchor=\"end\">Zero</text><text x=\"310\" y=\"191\" class=\"s\" text-anchor=\"end\">Time</text><path class=\"c1\" d=\"M36 118L70 118L72.3 120L74.6 122.1L76.9 124.1L79.2 126.1L81.5 128.1L83.8 130L86.1 132L88.4 133.9L90.7 135.8L93 137.6L95.3 139.4L97.6 141.2L99.9 142.9L102.2 144.5L104.5 146.1L106.8 147.6L109.1 149.1L111.4 150.5L113.7 151.9L116 153.1L118.3 154.3L120.6 155.4L122.9 156.4L125.2 157.4L127.5 158.3L129.8 159L132.1 159.7L134.4 160.3L136.7 160.8L139 161.3L141.3 161.6L143.6 161.8L145.9 162L148.2 162L150.5 161.9L152.8 161.7L155.1 161.4L157.4 161L159.7 160.4L162 159.7L164.3 158.9L166.6 158L168.9 156.9L171.2 155.8L173.5 154.5L175.8 153.1L178.1 151.6L180.4 150L182.7 148.3L185 146.5L187.3 144.6L189.6 142.7L191.9 140.6L194.2 138.5L196.5 136.3L198.8 134L201.1 131.7L203.4 129.3L205.7 126.8L208 124.3L210.3 121.8L212.6 119.2L214.9 116.6L217.2 114L219.5 111.3L221.8 108.7L224.1 106L226.4 103.3L228.7 100.7L231 98L233.3 95.4L235.6 92.8L237.9 90.2L240.2 87.7L242.5 85.2L244.8 82.7L247.1 80.3L249.4 78L251.7 75.7L254 73.5L256.3 71.4L258.6 69.3L260.9 67.4L263.2 65.5L265.5 63.7L267.8 62L270.1 60.4L272.4 58.9L274.7 57.5L277 56.2L279.3 55.1L281.6 54L283.9 53.1L286.2 52.3L288.5 51.6L290.8 51L293.1 50.6L295.4 50.3L297.7 50.1L300 50\"/><path class=\"gd\" d=\"M70 60L70 176\"/><text x=\"74\" y=\"58\" class=\"b\">Devaluation</text><text x=\"170\" y=\"166\" class=\"s\">Gets worse first</text><text x=\"226\" y=\"80\" class=\"s\" text-anchor=\"end\">Then better</text></svg>",
+          "cap": "Contracts are already signed, so at first the country pays more for the same imports. Volumes react later, and the balance improves only if the two elasticities add up to more than 1 (Marshall-Lerner)."
+        }
+      ],
       "notes": [
         "Impossible Trinity: a country can have only TWO of a fixed exchange rate, free capital movement and an independent monetary policy.",
         "Mundell-Fleming with perfect capital mobility: under a FIXED rate, fiscal policy works and monetary policy fails. Under a FLOATING rate it is the reverse.",
@@ -2839,6 +2886,13 @@
         "Hidden information: before the deal, bad risks come forward (adverse selection). After the deal, people get careless (moral hazard).",
         "Laffer curve: at 0% tax you collect nothing, and at 100% also nothing, as nobody works. So somewhere between is the rate that collects the most.",
         "Public debt as a share of GDP falls if the economy grows faster than the interest rate, unless the primary deficit is large."
+      ],
+      "figs": [
+        {
+          "title": "The Laffer curve",
+          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Laffer curve: tax revenue is zero at 0 and 100 percent tax and highest at some rate in between.\"><path class=\"ax\" d=\"M36 20L36 178L310 178\"/><text x=\"28\" y=\"13\" class=\"s\">Tax revenue</text><path class=\"c1\" d=\"M36 178L42.5 164.3L49 151.4L55.5 139.2L62 127.6L68.5 116.8L75 106.6L81.5 97.1L88 88.4L94.5 80.3L101 73L107.5 66.3L114 60.4L120.5 55.1L127 50.6L133.5 46.8L140 43.6L146.5 41.2L153 39.4L159.5 38.3L166 38L172.5 38.3L179 39.4L185.5 41.2L192 43.6L198.5 46.8L205 50.6L211.5 55.1L218 60.4L224.5 66.3L231 73L237.5 80.3L244 88.4L250.5 97.1L257 106.6L263.5 116.8L270 127.6L276.5 139.2L283 151.4L289.5 164.3L296 178\"/><path class=\"gd\" d=\"M166 178L166 38\"/><circle class=\"dot\" cx=\"166\" cy=\"38\" r=\"4\"/><text x=\"36\" y=\"193\" text-anchor=\"middle\">0%</text><text x=\"166\" y=\"193\" class=\"b\" text-anchor=\"middle\">t*</text><text x=\"296\" y=\"193\" text-anchor=\"middle\">100%</text><text x=\"166\" y=\"209\" class=\"s\" text-anchor=\"middle\">Tax rate</text><text x=\"158.2\" y=\"122\" class=\"s\" text-anchor=\"end\">Raise the rate:</text><text x=\"158.2\" y=\"137\" class=\"s\" text-anchor=\"end\">revenue rises</text><text x=\"173.8\" y=\"122\" class=\"s\">Cut the rate:</text><text x=\"173.8\" y=\"137\" class=\"s\">revenue rises</text></svg>",
+          "cap": "The peak t* need not be at 50%, and nobody knows exactly where it is. A tax cut raises revenue only if the present rate is to the right of t*."
+        }
       ],
       "notes": [
         "Public goods are non-rival AND non-excludable, so people free ride. Defence is the standard example.",

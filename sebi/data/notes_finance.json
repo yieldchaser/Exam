@@ -3851,6 +3851,13 @@
         "Cost of capital (WACC) is the weighted average of what owners and lenders want. Debt is taken after tax, because interest saves tax: 10% × (1 − 0.25) = 7.5%.",
         "What owners want comes from CAPM: risk-free rate + beta × (market return − risk-free rate). 6 + 1.2 × (13 − 6) = 14.4%. Beta above 1 means riskier than the market."
       ],
+      "figs": [
+        {
+          "title": "NPV falls as the discount rate rises",
+          "svg": "<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"NPV profile: a project costing 1,000 and returning 500 a year for three years has an NPV of 243 at 10 percent and zero at an IRR of about 23.4 percent.\"><path class=\"ax\" d=\"M44 28L44 218\"/><path class=\"ax\" d=\"M44 158L310 158\"/><text x=\"36\" y=\"21\" class=\"s\">NPV (₹)</text><text x=\"310\" y=\"150\" class=\"s\" text-anchor=\"end\">Discount rate</text><path class=\"c1\" d=\"M44 33L50.6 40.4L57.2 47.5L63.8 54.4L70.4 61.1L77 67.6L83.6 73.9L90.2 80L96.8 85.9L103.4 91.6L110 97.1L116.6 102.5L123.2 107.8L129.8 112.9L136.4 117.8L143 122.6L149.6 127.3L156.2 131.8L162.8 136.2L169.4 140.5L176 144.7L182.6 148.8L189.2 152.7L195.8 156.6L202.4 160.3L209 164L215.6 167.6L222.2 171.1L228.8 174.4L235.4 177.8L242 181L248.6 184.1L255.2 187.2L261.8 190.2L268.4 193.2L275 196L281.6 198.8L288.2 201.5L294.8 204.2L301.4 206.8L308 209.4\"/><path class=\"gd\" d=\"M110 158L110 97.1\"/><circle class=\"dot\" cx=\"110\" cy=\"97.1\" r=\"4\"/><circle class=\"dot\" cx=\"198.4\" cy=\"158\" r=\"4\"/><text x=\"118\" y=\"91.1\" class=\"b\">243 at 10%</text><text x=\"110\" y=\"174\" text-anchor=\"middle\">10%</text><text x=\"194.4\" y=\"175\" class=\"b\" text-anchor=\"end\">IRR 23.4%</text><text x=\"74.4\" y=\"143\" class=\"s\" text-anchor=\"middle\">Accept</text><text x=\"288.2\" y=\"180\" class=\"s\" text-anchor=\"middle\">Reject</text></svg>",
+          "cap": "IRR is where the curve crosses zero. Cost of capital below 23.4%: accept. For two rival projects the curves can cross, so IRR and NPV may rank them differently. Then trust NPV."
+        }
+      ],
       "notes": [
         "NPV is the present value of inflows less outlay. Accept if above zero. It adds up across projects and assumes reinvestment at the cost of capital.",
         "IRR is the rate at which NPV is zero. It assumes reinvestment at the IRR and can give several answers when cash flows change sign more than once.",
