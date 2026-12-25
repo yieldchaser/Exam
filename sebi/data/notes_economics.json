@@ -1,0 +1,2292 @@
+{
+  "meta": {
+    "pillar": "Economics",
+    "checked_on": "2026-12-25",
+    "tables": {
+      "numbers": {
+        "title": "Formulas, shifts and results",
+        "cols": [
+          "Concept",
+          "Result",
+          "Why or note"
+        ]
+      },
+      "traps": {
+        "title": "Trap box",
+        "cols": [
+          "Trap",
+          "What is right"
+        ]
+      }
+    },
+    "basis": "Written from standard textbook treatment. Every calculated answer was recomputed. India-specific base years were checked in published summaries."
+  },
+  "topics": {
+    "ECO-01": {
+      "title": "Demand, Supply, Elasticity (Price, Income, Cross) & Consumer Surplus",
+      "notes": [
+        "A price change moves you ALONG the demand curve. Income, tastes, and prices of other goods SHIFT it.",
+        "Elastic demand (above 1): price and revenue move opposite ways. Inelastic (below 1): they move together. At 1, revenue is highest.",
+        "On a straight-line demand curve elasticity is 1 at the midpoint, above 1 in the upper half and below 1 in the lower half.",
+        "Giffen good: an inferior good whose income effect outweighs its substitution effect. Veblen good: bought more at a higher price for status.",
+        "Consumer surplus is willingness to pay less price paid. Producer surplus is price received less minimum acceptable price.",
+        "The side of the market that is LESS elastic bears more of a tax."
+      ],
+      "numbers": [
+        [
+          "Price elasticity",
+          "% change in quantity ÷ % change in price",
+          "Own price"
+        ],
+        [
+          "Point on a straight-line curve",
+          "Lower segment ÷ upper segment",
+          "Geometry"
+        ],
+        [
+          "Income elasticity",
+          "Below 0 inferior; 0 to 1 necessity; above 1 luxury",
+          "Sign and size"
+        ],
+        [
+          "Cross elasticity",
+          "Positive for substitutes; negative for complements",
+          "Sign matters"
+        ],
+        [
+          "Marginal revenue",
+          "Price × (1 − 1 ÷ elasticity)",
+          "Zero when elasticity is 1"
+        ],
+        [
+          "Price ceiling below equilibrium",
+          "Shortage",
+          "Must bind"
+        ],
+        [
+          "Price floor above equilibrium",
+          "Surplus",
+          "Must bind"
+        ]
+      ],
+      "traps": [
+        [
+          "Slope and elasticity are the same",
+          "Slope is constant on a straight line, but elasticity changes along it."
+        ],
+        [
+          "Every inferior good is a Giffen good",
+          "Every Giffen good is inferior, but few inferior goods are Giffen."
+        ],
+        [
+          "If demand and supply both rise, price must rise",
+          "Quantity rises. The price effect depends on which shift is larger."
+        ],
+        [
+          "A ceiling above equilibrium causes a shortage",
+          "It has no effect."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Price rises from ₹10 to ₹12 and quantity falls from 100 to 90. Using the starting values, price elasticity is",
+          "options": [
+            "0.5",
+            "0.2",
+            "1",
+            "2"
+          ],
+          "answer": 0,
+          "why": "10% ÷ 20%."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Its slope is constant",
+            "Elasticity is 1 at its midpoint",
+            "Total revenue is highest at the midpoint",
+            "A linear demand curve has the same elasticity at every point"
+          ],
+          "answer": 3,
+          "why": "Elasticity falls as you move down the line."
+        },
+        {
+          "q": "Cross elasticity of demand between two goods is −0.8. They are",
+          "options": [
+            "unrelated",
+            "complements",
+            "substitutes",
+            "both inferior"
+          ],
+          "answer": 1,
+          "why": "A rise in one price cuts demand for the other."
+        },
+        {
+          "q": "Consider:\n1. A Giffen good has an upward-sloping demand curve.\n2. All inferior goods are Giffen goods.\n3. For a Giffen good the income effect outweighs the substitution effect.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "2 and 3 only",
+            "1 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Most inferior goods still obey the law of demand."
+        },
+        {
+          "q": "Demand is inelastic and supply is elastic. A new tax per unit falls mainly on",
+          "options": [
+            "buyers",
+            "the government",
+            "both equally",
+            "sellers"
+          ],
+          "answer": 0,
+          "why": "The less elastic side cannot easily escape the tax."
+        },
+        {
+          "q": "Both demand and supply increase. What is certain?",
+          "options": [
+            "Price falls",
+            "Price rises",
+            "Quantity falls",
+            "Quantity rises"
+          ],
+          "answer": 3,
+          "why": "The effect on price depends on the size of each shift."
+        },
+        {
+          "q": "A firm raises its price and total revenue rises. Demand in that range is",
+          "options": [
+            "elastic",
+            "unit elastic",
+            "inelastic",
+            "perfectly elastic"
+          ],
+          "answer": 2,
+          "why": "Quantity falls by a smaller percentage than price rises."
+        },
+        {
+          "q": "Which will NOT shift the demand curve for tea?",
+          "options": [
+            "A health report praising tea",
+            "A fall in the price of tea",
+            "A rise in consumer income",
+            "A rise in the price of coffee"
+          ],
+          "answer": 1,
+          "why": "A change in own price is a movement along the curve."
+        }
+      ]
+    },
+    "ECO-02": {
+      "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
+      "notes": [
+        "Cardinal utility (Marshall) measures utility in units. Ordinal utility (Hicks and Allen) only ranks bundles.",
+        "Equilibrium with cardinal utility: MUx ÷ Px = MUy ÷ Py. With indifference curves: MRS = Px ÷ Py.",
+        "Indifference curves slope down, never cross, and are convex because MRS diminishes. Higher curves are better.",
+        "Price effect = substitution effect + income effect. The substitution effect always moves against the price change.",
+        "Hicks keeps the consumer on the same UTILITY. Slutsky keeps the original BUNDLE affordable, so it slightly over-compensates.",
+        "Revealed preference (Samuelson) infers preference from actual choices."
+      ],
+      "numbers": [
+        [
+          "Equilibrium",
+          "Budget line tangent to the indifference curve",
+          "MRS = price ratio"
+        ],
+        [
+          "Slope of budget line",
+          "−Px ÷ Py",
+          "Prices only"
+        ],
+        [
+          "Income change",
+          "Parallel shift of the budget line",
+          "Slope fixed"
+        ],
+        [
+          "One price change",
+          "Budget line rotates",
+          "Slope changes"
+        ],
+        [
+          "Perfect substitutes",
+          "Straight-line indifference curves",
+          "MRS constant"
+        ],
+        [
+          "Perfect complements",
+          "L-shaped indifference curves",
+          "No substitution"
+        ],
+        [
+          "Income consumption curve",
+          "Traces the Engel curve",
+          "Income varies"
+        ],
+        [
+          "Total utility at its peak",
+          "Marginal utility is zero",
+          "Point of satiety"
+        ]
+      ],
+      "traps": [
+        [
+          "Marginal utility falls, so total utility falls",
+          "Total utility still rises while marginal utility is positive."
+        ],
+        [
+          "Slutsky and Hicks give the same result",
+          "Only for very small price changes."
+        ],
+        [
+          "Doubling all prices and income moves the budget line",
+          "Nothing changes."
+        ],
+        [
+          "Indifference curves can be parallel only",
+          "They need not be parallel, but they cannot cross."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "A consumer spends all income where MRS of X for Y is greater than Px ÷ Py. To gain utility the consumer should",
+          "options": [
+            "buy more Y and less X",
+            "buy less of both",
+            "buy more X and less Y",
+            "change nothing"
+          ],
+          "answer": 2,
+          "why": "X is worth more to them than its market price in terms of Y."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Two indifference curves can cross at one point",
+            "A higher curve shows more satisfaction",
+            "Convexity reflects diminishing MRS",
+            "Indifference curves slope downward"
+          ],
+          "answer": 0,
+          "why": "Crossing would break consistency of choice."
+        },
+        {
+          "q": "Total utility is at its maximum when marginal utility is",
+          "options": [
+            "negative",
+            "highest",
+            "equal to price",
+            "zero"
+          ],
+          "answer": 3,
+          "why": "Beyond that point extra units cut total utility."
+        },
+        {
+          "q": "Income is ₹100, X costs ₹10 and Y costs ₹5. If only X is bought, the consumer gets how many units?",
+          "options": [
+            "5",
+            "10",
+            "15",
+            "20"
+          ],
+          "answer": 1,
+          "why": "100 ÷ 10 is the X intercept of the budget line."
+        },
+        {
+          "q": "Consider the substitution effect:\n1. It always moves opposite to the price change.\n2. In Hicks's version, utility is held constant.\n3. For a normal good it works against the income effect.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 3 only"
+          ],
+          "answer": 0,
+          "why": "For a normal good both effects work in the same direction."
+        },
+        {
+          "q": "Left and right shoes have indifference curves that are",
+          "options": [
+            "circles",
+            "L-shaped",
+            "straight lines",
+            "concave"
+          ],
+          "answer": 1,
+          "why": "They are perfect complements."
+        },
+        {
+          "q": "All prices and the consumer's income double. The budget line",
+          "options": [
+            "becomes steeper",
+            "shifts outward",
+            "stays where it is",
+            "shifts inward"
+          ],
+          "answer": 2,
+          "why": "Real income and relative prices are unchanged."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Ordinal utility: Hicks and Allen",
+            "Cardinal utility: Marshall",
+            "Engel curve: income and quantity",
+            "Revealed preference: Marshall"
+          ],
+          "answer": 3,
+          "why": "Revealed preference is Samuelson's idea."
+        }
+      ]
+    },
+    "ECO-03": {
+      "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
+      "notes": [
+        "Law of variable proportions is SHORT run: one input varies. Returns to scale is LONG run: all inputs vary.",
+        "Stage II, from maximum average product to zero marginal product, is where a rational firm works.",
+        "MC cuts both AVC and AC at their lowest points. AFC falls all the time and never touches zero.",
+        "Long-run average cost is the envelope of short-run curves. It falls with economies of scale and rises with diseconomies.",
+        "Shutdown: in the short run stop if price is below AVERAGE VARIABLE cost. In the long run exit if price is below average cost.",
+        "Economic profit deducts implicit cost too. Normal profit means zero economic profit."
+      ],
+      "numbers": [
+        [
+          "Marginal product at its peak",
+          "Marginal cost is at its lowest",
+          "Mirror image"
+        ],
+        [
+          "Average product at its peak",
+          "Average variable cost is at its lowest",
+          "Mirror image"
+        ],
+        [
+          "Least-cost input mix",
+          "MPL ÷ w = MPK ÷ r, or MRTS = w ÷ r",
+          "Isoquant touches isocost"
+        ],
+        [
+          "Cobb-Douglas Q = A·Lᵃ·Kᵇ",
+          "a + b = 1 constant; above 1 increasing; below 1 decreasing returns",
+          "Add the powers"
+        ],
+        [
+          "Average cost falls",
+          "MC is below AC",
+          "Not MC falling"
+        ],
+        [
+          "Economies of scope",
+          "Making two goods together costs less",
+          "Variety, not size"
+        ]
+      ],
+      "traps": [
+        [
+          "When MC rises, AC rises",
+          "AC keeps falling as long as MC is below it."
+        ],
+        [
+          "Diminishing returns means output falls",
+          "Output still rises, but by smaller amounts, until marginal product is negative."
+        ],
+        [
+          "Loss means shut down at once",
+          "If price covers AVC, keep going in the short run."
+        ],
+        [
+          "Diminishing returns and diseconomies of scale are the same",
+          "One is short run with a fixed input. The other is long run."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Price ₹40, AVC ₹35, AC ₹50. In the short run the firm should",
+          "options": [
+            "raise output without limit",
+            "exit the industry now",
+            "keep producing at a loss",
+            "shut down now"
+          ],
+          "answer": 2,
+          "why": "Price covers variable cost and part of fixed cost."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "MC is unaffected by fixed cost",
+            "MC cuts AC at its minimum",
+            "AFC falls as output rises",
+            "AFC becomes zero at very high output"
+          ],
+          "answer": 3,
+          "why": "AFC gets close to zero but never reaches it."
+        },
+        {
+          "q": "A production function is Q = 5·L^0.6·K^0.5. Returns to scale are",
+          "options": [
+            "increasing",
+            "decreasing",
+            "zero",
+            "constant"
+          ],
+          "answer": 0,
+          "why": "0.6 + 0.5 = 1.1, which is above 1."
+        },
+        {
+          "q": "Total cost is ₹500 at 10 units and ₹530 at 11 units. The marginal cost of the 11th unit is",
+          "options": [
+            "₹48.2",
+            "₹30",
+            "₹530",
+            "₹50"
+          ],
+          "answer": 1,
+          "why": "530 − 500."
+        },
+        {
+          "q": "Consider:\n1. When MC is below AC, AC falls.\n2. When marginal product is falling, total product must fall.\n3. A rational firm produces in Stage II.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Total product rises as long as marginal product is positive."
+        },
+        {
+          "q": "The long-run average cost curve is called an envelope because it",
+          "options": [
+            "is always horizontal",
+            "lies above them",
+            "touches the short-run average cost curves from below",
+            "joins all their minimum points"
+          ],
+          "answer": 2,
+          "why": "It meets each at a tangent, and only one at its minimum."
+        },
+        {
+          "q": "Marginal product per rupee is higher for labour than for capital. The firm should",
+          "options": [
+            "keep the mix",
+            "use more labour and less capital",
+            "use more capital and less labour",
+            "cut both"
+          ],
+          "answer": 1,
+          "why": "It gets more output for the same money."
+        },
+        {
+          "q": "Which is INCORRECT about economic profit?",
+          "options": [
+            "It ignores the owner's opportunity cost",
+            "It is normally lower than accounting profit",
+            "It is zero when only normal profit is earned",
+            "It deducts implicit costs"
+          ],
+          "answer": 0,
+          "why": "Including opportunity cost is what makes it different."
+        }
+      ]
+    },
+    "ECO-04": {
+      "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
+      "notes": [
+        "Every firm maximises profit where MR = MC, with MC rising. Under perfect competition price = MR = AR.",
+        "Long run: perfect competition and monopolistic competition both earn zero economic profit. Only perfect competition reaches minimum average cost.",
+        "Monopoly has no supply curve. It always works in the ELASTIC part of demand, because MR must be positive.",
+        "Kinked demand (Sweezy): rivals match price cuts but ignore rises. Demand is elastic above the kink, inelastic below, and MR has a GAP, so price stays rigid.",
+        "Cournot firms choose output, Bertrand firms choose price, and in Stackelberg one firm leads.",
+        "Price discrimination needs market power, separate markets, different elasticities and no resale."
+      ],
+      "numbers": [
+        [
+          "Kink",
+          "Elastic above, inelastic below the going price",
+          "MR breaks vertically"
+        ],
+        [
+          "MC shifts inside the MR gap",
+          "Price and output do not change",
+          "Explains rigidity"
+        ],
+        [
+          "Lerner index",
+          "(P − MC) ÷ P = 1 ÷ elasticity",
+          "Zero in perfect competition"
+        ],
+        [
+          "Monopoly loss to society",
+          "Output too low, price above MC",
+          "Deadweight loss"
+        ],
+        [
+          "Bertrand, identical goods",
+          "Price falls to MC even with two firms",
+          "Bertrand paradox"
+        ],
+        [
+          "First-degree discrimination",
+          "All consumer surplus is taken",
+          "No deadweight loss"
+        ],
+        [
+          "Herfindahl index",
+          "Sum of squared market shares; 10,000 is monopoly",
+          "Concentration"
+        ],
+        [
+          "Cartel",
+          "Acts as one monopoly; each member gains by cheating",
+          "Prisoner's dilemma"
+        ]
+      ],
+      "traps": [
+        [
+          "The kink explains how price is set",
+          "It explains why price is STICKY, not how it got there."
+        ],
+        [
+          "A monopolist can never lose money",
+          "It can, if demand lies below average cost."
+        ],
+        [
+          "Zero economic profit means the owner earns nothing",
+          "The owner still earns normal profit."
+        ],
+        [
+          "Monopolistic competition is efficient in the long run",
+          "It has excess capacity and price above MC."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "In the kinked demand model, the demand curve above the current price is",
+          "options": [
+            "unit elastic",
+            "more elastic, as rivals do not follow a rise",
+            "less elastic, as rivals follow a rise",
+            "vertical"
+          ],
+          "answer": 1,
+          "why": "The firm loses many buyers if it alone raises price."
+        },
+        {
+          "q": "Under kinked demand, marginal cost rises slightly but stays within the gap in MR. The firm will",
+          "options": [
+            "keep price and output unchanged",
+            "raise price",
+            "cut output only",
+            "cut price"
+          ],
+          "answer": 0,
+          "why": "MR still equals MC at the same output."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "A monopolist charges more than MC",
+            "A monopolist may earn a loss in the short run",
+            "A monopolist sets MR equal to MC",
+            "A monopolist produces where demand is inelastic"
+          ],
+          "answer": 3,
+          "why": "In the inelastic range MR is negative, so it is never chosen."
+        },
+        {
+          "q": "Price is ₹50 and marginal cost ₹40. The Lerner index is",
+          "options": [
+            "1.25",
+            "0.80",
+            "0.20",
+            "0.25"
+          ],
+          "answer": 2,
+          "why": "(50 − 40) ÷ 50."
+        },
+        {
+          "q": "Consider, for long-run equilibrium:\n1. A monopolistically competitive firm earns zero economic profit.\n2. It produces at minimum average cost.\n3. Its price is above marginal cost.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "It has excess capacity, so average cost is not at its minimum."
+        },
+        {
+          "q": "Two firms sell identical goods and compete on price. The Bertrand model predicts that price",
+          "options": [
+            "cannot be found",
+            "equals marginal cost",
+            "lies halfway between the two",
+            "equals the monopoly price"
+          ],
+          "answer": 1,
+          "why": "Each undercuts the other until no margin remains."
+        },
+        {
+          "q": "Which is NOT required for price discrimination?",
+          "options": [
+            "Identical elasticity in all markets",
+            "Market power",
+            "No resale between buyers",
+            "Ability to separate buyers"
+          ],
+          "answer": 0,
+          "why": "Elasticities must differ for it to pay."
+        },
+        {
+          "q": "Four firms hold 40%, 30%, 20% and 10% of a market. The Herfindahl index is",
+          "options": [
+            "2,500",
+            "100",
+            "3,000",
+            "10,000"
+          ],
+          "answer": 2,
+          "why": "1,600 + 900 + 400 + 100."
+        },
+        {
+          "q": "Cartels tend to break down mainly because each member",
+          "options": [
+            "has the same costs",
+            "gains by secretly producing more",
+            "sells a different product",
+            "faces no competition"
+          ],
+          "answer": 1,
+          "why": "It is a prisoner's dilemma."
+        }
+      ]
+    },
+    "ECO-05": {
+      "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
+      "notes": [
+        "GDP is final output produced WITHIN the country. GNP adds net factor income from abroad.",
+        "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
+        "National income = NNP at factor cost.",
+        "Left out: intermediate goods, second-hand sales, transfer payments, share trading and unpaid housework. Broker commission IS counted.",
+        "India's new GDP series uses base 2022–23, released on 27 February 2026. India's headline growth uses GDP at market prices; GVA is at basic prices."
+      ],
+      "numbers": [
+        [
+          "Expenditure method",
+          "C + I + G + (X − M)",
+          "GDP at market price"
+        ],
+        [
+          "GNP",
+          "GDP + net factor income from abroad",
+          "Residents"
+        ],
+        [
+          "GVA at basic prices to GDP",
+          "Add product taxes, subtract product subsidies",
+          "India's method"
+        ],
+        [
+          "Personal disposable income",
+          "Personal income − direct taxes and similar payments",
+          "What people can spend"
+        ],
+        [
+          "Real GDP",
+          "Nominal GDP ÷ deflator × 100",
+          "Base-year prices"
+        ],
+        [
+          "Real growth",
+          "About nominal growth − inflation",
+          "Approximation"
+        ]
+      ],
+      "traps": [
+        [
+          "Transfer payments are part of G",
+          "G counts only purchases. Pensions are transfers."
+        ],
+        [
+          "Buying shares is investment",
+          "It is only a change of ownership. Investment means new capital and stock."
+        ],
+        [
+          "GNP is always larger than GDP",
+          "For India it is smaller, since net factor income from abroad is negative."
+        ],
+        [
+          "An imported car raises GDP",
+          "It enters C and is removed by M, so the net effect is zero."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "C = 600, I = 200, G = 150, exports = 80, imports = 100. GDP is",
+          "options": [
+            "930",
+            "970",
+            "1,130",
+            "950"
+          ],
+          "answer": 0,
+          "why": "600 + 200 + 150 + 80 − 100."
+        },
+        {
+          "q": "GDP at market price is 1,000, depreciation 80, net indirect taxes 60, net factor income from abroad −20. National income is",
+          "options": [
+            "900",
+            "860",
+            "880",
+            "840"
+          ],
+          "answer": 3,
+          "why": "1,000 − 20 − 80 − 60."
+        },
+        {
+          "q": "Which item is INCLUDED in GDP?",
+          "options": [
+            "Old-age pension",
+            "Purchase of shares",
+            "Commission paid on resale of a house",
+            "Sale price of an old house"
+          ],
+          "answer": 2,
+          "why": "The agent's service is new output this year."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "GNP must exceed GDP for every country",
+            "NNP leaves out depreciation",
+            "GDP covers output inside the country",
+            "Value added avoids double counting"
+          ],
+          "answer": 0,
+          "why": "If factor income paid abroad is larger, GNP is below GDP."
+        },
+        {
+          "q": "Consider:\n1. An increase in unsold stock counts as investment.\n2. Government salaries are part of G.\n3. Farm subsidies paid as transfers are part of G.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "Transfers buy no goods or services."
+        },
+        {
+          "q": "GVA at basic prices is ₹280 lakh crore, product taxes ₹30 lakh crore and product subsidies ₹10 lakh crore. GDP is",
+          "options": [
+            "₹320 lakh crore",
+            "₹260 lakh crore",
+            "₹300 lakh crore",
+            "₹310 lakh crore"
+          ],
+          "answer": 2,
+          "why": "280 + 30 − 10."
+        },
+        {
+          "q": "Nominal GDP grew 10% and the deflator rose 4%. Real growth was about",
+          "options": [
+            "14%",
+            "6%",
+            "2.5%",
+            "40%"
+          ],
+          "answer": 1,
+          "why": "Exact figure: 1.10 ÷ 1.04 − 1 = 5.8%."
+        },
+        {
+          "q": "India's current GDP series uses which base year?",
+          "options": [
+            "2022–23",
+            "2011–12",
+            "2017–18",
+            "2024"
+          ],
+          "answer": 0,
+          "why": "2024 is the CPI base."
+        }
+      ]
+    },
+    "ECO-06": {
+      "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
+      "notes": [
+        "Classical: Say's law, flexible wages and prices, full employment, vertical aggregate supply. Money affects only prices.",
+        "Keynes: effective demand decides output; wages are sticky; equilibrium can sit below full employment.",
+        "Multiplier = 1 ÷ (1 − MPC). A tax or import leakage makes it smaller.",
+        "Government spending has a bigger multiplier than an equal tax cut, because part of the tax cut is saved.",
+        "Paradox of thrift: if everyone tries to save more, income falls and total saving may not rise.",
+        "Inflationary gap: demand exceeds full-employment output. Deflationary gap: demand falls short."
+      ],
+      "numbers": [
+        [
+          "Spending multiplier",
+          "1 ÷ (1 − MPC) = 1 ÷ MPS",
+          "Closed, no tax rate"
+        ],
+        [
+          "Tax multiplier",
+          "−MPC ÷ (1 − MPC)",
+          "Smaller in size"
+        ],
+        [
+          "Balanced budget multiplier",
+          "1",
+          "Lump-sum tax"
+        ],
+        [
+          "With tax rate t and import share m",
+          "1 ÷ [1 − MPC(1 − t) + m]",
+          "More leakages"
+        ],
+        [
+          "MPC + MPS",
+          "1",
+          "Always"
+        ],
+        [
+          "Classical aggregate supply",
+          "Vertical",
+          "Demand moves prices only"
+        ],
+        [
+          "Extreme Keynesian supply",
+          "Horizontal",
+          "Demand moves output only"
+        ]
+      ],
+      "traps": [
+        [
+          "APC equals MPC",
+          "Only if there is no autonomous consumption. Keynes's APC falls as income rises."
+        ],
+        [
+          "Balanced budget changes have no effect",
+          "Equal rises in spending and tax raise income by that same amount."
+        ],
+        [
+          "Higher saving always raises investment",
+          "That is the classical view. Keynes says income falls instead."
+        ],
+        [
+          "The multiplier works at full employment",
+          "Then extra demand raises prices, not real output."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "MPC is 0.8. Government spending rises by ₹100 crore. In the simple model income rises by",
+          "options": [
+            "₹80 crore",
+            "₹125 crore",
+            "₹500 crore",
+            "₹400 crore"
+          ],
+          "answer": 2,
+          "why": "Multiplier is 1 ÷ 0.2 = 5."
+        },
+        {
+          "q": "MPC is 0.75. A lump-sum tax rise of ₹100 crore changes income by",
+          "options": [
+            "+₹300 crore",
+            "−₹400 crore",
+            "−₹75 crore",
+            "−₹300 crore"
+          ],
+          "answer": 3,
+          "why": "−0.75 ÷ 0.25 = −3."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Classical aggregate supply is vertical",
+            "Keynes held that wages adjust quickly to clear the labour market",
+            "Classical economists relied on Say's law",
+            "Keynes stressed effective demand"
+          ],
+          "answer": 1,
+          "why": "Sticky wages are central to Keynes's case for unemployment."
+        },
+        {
+          "q": "Government spending and lump-sum taxes both rise by ₹50 crore. Income rises by",
+          "options": [
+            "zero",
+            "₹250 crore",
+            "₹50 crore",
+            "₹100 crore"
+          ],
+          "answer": 2,
+          "why": "The balanced budget multiplier is 1."
+        },
+        {
+          "q": "Consider the multiplier:\n1. It rises with MPC.\n2. A higher import share makes it smaller.\n3. A higher tax rate makes it larger.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "Taxes are a leakage, so they reduce it."
+        },
+        {
+          "q": "The paradox of thrift says that when all households try to save more,",
+          "options": [
+            "total income falls and saving may not rise",
+            "investment rises at once",
+            "interest rates must rise",
+            "total saving rises by the same amount"
+          ],
+          "answer": 0,
+          "why": "Lower spending cuts income, which cuts saving."
+        },
+        {
+          "q": "The consumption function is C = 50 + 0.8Y. At income of 500, APC is",
+          "options": [
+            "0.10",
+            "0.90",
+            "1.00",
+            "0.80"
+          ],
+          "answer": 1,
+          "why": "C = 450; 450 ÷ 500."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Animal spirits: Keynes",
+            "Paradox of thrift: linked with Keynes",
+            "Effective demand: J. B. Say",
+            "Supply creates its own demand: Say"
+          ],
+          "answer": 2,
+          "why": "Effective demand is Keynes's central idea."
+        }
+      ]
+    },
+    "ECO-07": {
+      "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
+      "notes": [
+        "IS shows goods-market equilibrium and slopes DOWN. LM shows money-market equilibrium and slopes UP.",
+        "Fiscal expansion moves IS right: income and interest rate both rise. Monetary expansion moves LM right (down): income rises and the rate falls.",
+        "Liquidity trap: LM is HORIZONTAL. People hold any extra money, so monetary policy fails and fiscal policy has its full multiplier with no crowding out.",
+        "Classical range: LM is VERTICAL. Fiscal policy only raises interest rates (full crowding out); monetary policy is fully effective.",
+        "Monetary policy also fails if investment ignores interest rates (vertical IS).",
+        "Crowding out: higher rates from government borrowing reduce private investment."
+      ],
+      "numbers": [
+        [
+          "Government spending rises",
+          "IS shifts right; Y up, r up",
+          "Partial crowding out"
+        ],
+        [
+          "Taxes rise",
+          "IS shifts left; Y down, r down",
+          "Smaller than equal spending cut"
+        ],
+        [
+          "Money supply rises",
+          "LM shifts right; Y up, r down",
+          "Liquidity effect"
+        ],
+        [
+          "Money demand rises",
+          "LM shifts left; Y down, r up",
+          "Tightening"
+        ],
+        [
+          "Price level rises",
+          "LM shifts left",
+          "Real money falls"
+        ],
+        [
+          "Horizontal LM",
+          "Fiscal full, monetary zero",
+          "Liquidity trap"
+        ],
+        [
+          "Vertical LM",
+          "Fiscal zero, monetary full",
+          "Classical"
+        ],
+        [
+          "Vertical IS",
+          "Fiscal full, monetary zero",
+          "Investment ignores r"
+        ],
+        [
+          "Flatter IS",
+          "Investment very sensitive to r",
+          "More crowding out"
+        ]
+      ],
+      "traps": [
+        [
+          "Crowding out is largest in the liquidity trap",
+          "It is ZERO there, because the interest rate does not rise."
+        ],
+        [
+          "Fiscal and monetary expansion both lower the interest rate",
+          "Fiscal raises it; monetary lowers it."
+        ],
+        [
+          "A steep LM helps fiscal policy",
+          "A steep LM weakens fiscal policy and strengthens monetary policy."
+        ],
+        [
+          "Points right of IS have excess demand",
+          "Right of IS means excess SUPPLY of goods. Right of (below) LM means excess demand for money."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "In a liquidity trap an increase in government spending",
+          "options": [
+            "has no effect on income",
+            "raises income by the full multiplier",
+            "is fully crowded out",
+            "raises only the interest rate"
+          ],
+          "answer": 1,
+          "why": "LM is flat, so the interest rate does not rise."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "In the liquidity trap the LM curve is vertical",
+            "In the classical range fiscal policy cannot raise income",
+            "Fiscal expansion normally raises the interest rate",
+            "In the liquidity trap money demand is perfectly elastic"
+          ],
+          "answer": 0,
+          "why": "LM is horizontal in the trap and vertical in the classical range."
+        },
+        {
+          "q": "The central bank buys bonds in the open market. In the normal IS-LM case",
+          "options": [
+            "IS shifts left, the interest rate falls",
+            "LM shifts left, income falls",
+            "IS shifts right, income and interest rate rise",
+            "LM shifts right, income rises, interest rate falls"
+          ],
+          "answer": 3,
+          "why": "Buying bonds adds money."
+        },
+        {
+          "q": "Government spending rises and the central bank adds enough money to hold the interest rate constant. Then",
+          "options": [
+            "crowding out is avoided and income rises more",
+            "income does not change",
+            "the interest rate falls",
+            "investment falls"
+          ],
+          "answer": 0,
+          "why": "IS and LM both shift right."
+        },
+        {
+          "q": "Consider:\n1. A rise in taxes shifts IS to the left.\n2. A rise in the price level shifts LM to the left.\n3. A rise in money demand shifts LM to the right.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Higher money demand raises the interest rate at each income, so LM shifts left."
+        },
+        {
+          "q": "Crowding out is complete when",
+          "options": [
+            "LM is horizontal",
+            "investment ignores the interest rate",
+            "IS is vertical",
+            "LM is vertical"
+          ],
+          "answer": 3,
+          "why": "Income is then fixed by the money supply alone."
+        },
+        {
+          "q": "Fiscal tightening together with monetary easing will certainly",
+          "options": [
+            "lower income",
+            "lower the interest rate",
+            "raise the interest rate",
+            "raise income"
+          ],
+          "answer": 1,
+          "why": "IS moves left and LM right: the rate falls, but income can go either way."
+        },
+        {
+          "q": "Monetary policy is weakest when",
+          "options": [
+            "money demand ignores the interest rate",
+            "investment is very sensitive to the interest rate",
+            "money demand is very sensitive to the interest rate and investment is not",
+            "LM is vertical"
+          ],
+          "answer": 2,
+          "why": "A flat LM and a steep IS both blunt it."
+        },
+        {
+          "q": "Which is INCORRECT about the IS curve?",
+          "options": [
+            "An autonomous rise in investment shifts it right",
+            "It shows equilibrium in the money market",
+            "It is flatter when investment responds strongly to interest",
+            "It slopes downward"
+          ],
+          "answer": 1,
+          "why": "LM covers the money market."
+        }
+      ]
+    },
+    "ECO-08": {
+      "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
+      "notes": [
+        "Keynes (absolute income): consumption depends on CURRENT income, and APC falls as income rises.",
+        "Duesenberry (relative income): people copy neighbours and defend past living standards, the ratchet effect.",
+        "Friedman (permanent income): people spend from long-run expected income. Windfalls are mostly saved.",
+        "Modigliani (life cycle): borrow when young, save while working, dissave in retirement.",
+        "Keynes on investment: invest while the marginal efficiency of capital exceeds the interest rate.",
+        "Tobin's q = market value of installed capital ÷ replacement cost. Above 1, invest. In theory it is MARGINAL q that matters; what we observe is average q."
+      ],
+      "numbers": [
+        [
+          "Tobin's q above 1",
+          "Investment rises",
+          "Shares value capital above its cost"
+        ],
+        [
+          "Tobin's q below 1",
+          "Buy existing firms, not new plant",
+          "Investment weak"
+        ],
+        [
+          "Accelerator",
+          "Investment = v × change in output",
+          "Depends on CHANGE"
+        ],
+        [
+          "MEC",
+          "Discount rate that equates expected returns with supply price",
+          "Like an IRR"
+        ],
+        [
+          "Kuznets puzzle",
+          "Long-run APC is stable though Keynes expected a fall",
+          "Led to PIH and LCH"
+        ],
+        [
+          "Temporary tax cut",
+          "Small effect on spending",
+          "Permanent income view"
+        ],
+        [
+          "Random walk of consumption",
+          "Only surprises change consumption",
+          "Robert Hall"
+        ]
+      ],
+      "traps": [
+        [
+          "A temporary bonus raises spending as much as a raise",
+          "Not under permanent income or life cycle theory."
+        ],
+        [
+          "The accelerator links investment to the level of income",
+          "It links it to the CHANGE. If output merely stops growing, net investment falls to zero."
+        ],
+        [
+          "Tobin's q is book value ÷ market value",
+          "It is market value ÷ REPLACEMENT cost."
+        ],
+        [
+          "The ratchet effect works both ways",
+          "Consumption rises easily and falls slowly."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "A firm's assets have a market value of ₹900 crore and a replacement cost of ₹750 crore. Tobin's q and the signal are",
+          "options": [
+            "1.2, do not invest",
+            "0.83, invest",
+            "0.83, do not invest",
+            "1.2, invest"
+          ],
+          "answer": 3,
+          "why": "900 ÷ 750 is above 1."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Permanent income: Duesenberry",
+            "Relative income: Duesenberry",
+            "Life cycle: Modigliani",
+            "Absolute income: Keynes"
+          ],
+          "answer": 0,
+          "why": "Permanent income is Friedman's."
+        },
+        {
+          "q": "Under the permanent income hypothesis, a one-time lottery win will mostly be",
+          "options": [
+            "taxed away",
+            "saved",
+            "given to others",
+            "spent at once"
+          ],
+          "answer": 1,
+          "why": "It is transitory income."
+        },
+        {
+          "q": "The accelerator coefficient is 3 and output rises from 200 to 220. Induced net investment is",
+          "options": [
+            "20",
+            "73",
+            "60",
+            "660"
+          ],
+          "answer": 2,
+          "why": "3 × 20."
+        },
+        {
+          "q": "Consider:\n1. In the life cycle model retired people dissave.\n2. Keynes's theory predicts that APC rises with income.\n3. The ratchet effect belongs to relative income theory.\nWhich are correct?",
+          "options": [
+            "1 and 3 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 0,
+          "why": "Keynes expected APC to fall as income rises."
+        },
+        {
+          "q": "Which statement on Tobin's q is INCORRECT?",
+          "options": [
+            "q uses replacement cost in the denominator",
+            "q below 1 makes takeovers attractive",
+            "q above 1 encourages new investment",
+            "A fall in share prices raises q"
+          ],
+          "answer": 3,
+          "why": "Lower share prices cut market value and so cut q."
+        },
+        {
+          "q": "Under the simple accelerator, when output stays high but stops growing, net investment is",
+          "options": [
+            "rising",
+            "at its peak",
+            "zero",
+            "equal to output"
+          ],
+          "answer": 2,
+          "why": "It depends on the change in output."
+        },
+        {
+          "q": "The marginal efficiency of capital is 12% and the market interest rate 9%. By Keynes's theory a firm should",
+          "options": [
+            "stop investing",
+            "repay all its loans",
+            "wait for rates to rise",
+            "invest more"
+          ],
+          "answer": 3,
+          "why": "Expected return is above the cost of funds."
+        }
+      ]
+    },
+    "ECO-09": {
+      "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
+      "notes": [
+        "RBI's reserve money M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
+        "M1 is narrow money; M3 is broad money. Liquidity falls from M1 to M4.",
+        "The multiplier rises when people hold less cash and banks hold fewer reserves.",
+        "Fisher: MV = PT, with V and T stable, so prices follow money. Cambridge: M = kPY, where k = 1 ÷ V.",
+        "Keynes: money is demanded for transactions, precaution (both on income) and speculation (on the interest rate).",
+        "Friedman restated the quantity theory as a stable demand for money and called inflation \"always and everywhere a monetary phenomenon\"."
+      ],
+      "numbers": [
+        [
+          "M1",
+          "Currency with public + demand deposits + other deposits with RBI",
+          "Narrow"
+        ],
+        [
+          "M2",
+          "M1 + post office savings deposits",
+          "Rarely used"
+        ],
+        [
+          "M3",
+          "M1 + time deposits with banks",
+          "Broad"
+        ],
+        [
+          "M4",
+          "M3 + all post office deposits (except NSCs)",
+          "Widest"
+        ],
+        [
+          "Money multiplier",
+          "(1 + c) ÷ (c + r)",
+          "c cash-deposit, r reserve-deposit"
+        ],
+        [
+          "Simple deposit multiplier",
+          "1 ÷ reserve ratio",
+          "No cash leakage"
+        ],
+        [
+          "Money growth rule",
+          "% M + % V = % P + % Y",
+          "From MV = PY"
+        ],
+        [
+          "Interbank deposits",
+          "Not part of money supply",
+          "Avoids double count"
+        ]
+      ],
+      "traps": [
+        [
+          "M0 is a part of M3",
+          "M0 includes bank reserves, which are not in M3."
+        ],
+        [
+          "A CRR cut raises M0",
+          "It raises the multiplier, not reserve money itself."
+        ],
+        [
+          "Moving cash into a time deposit changes M3 at once",
+          "M3 is unchanged at first. M1 falls."
+        ],
+        [
+          "Higher velocity needs more money",
+          "Higher velocity means each rupee does more work."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Currency-deposit ratio is 0.2 and reserve-deposit ratio 0.1. The money multiplier is",
+          "options": [
+            "5",
+            "4",
+            "3.33",
+            "10"
+          ],
+          "answer": 1,
+          "why": "1.2 ÷ 0.3."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Interbank deposits are part of M3",
+            "M0 includes banks' balances with RBI",
+            "M3 includes time deposits with banks",
+            "M1 is more liquid than M3"
+          ],
+          "answer": 0,
+          "why": "Money supply counts money held by the public only."
+        },
+        {
+          "q": "A person moves ₹1 lakh from a current account to a fixed deposit. At first",
+          "options": [
+            "M1 falls and M3 is unchanged",
+            "both fall",
+            "M0 falls",
+            "M1 is unchanged and M3 rises"
+          ],
+          "answer": 0,
+          "why": "Demand deposits fall and time deposits rise equally."
+        },
+        {
+          "q": "Money supply grows 12%, real output 7%, and velocity is constant. By the quantity theory inflation is about",
+          "options": [
+            "7%",
+            "19%",
+            "12%",
+            "5%"
+          ],
+          "answer": 3,
+          "why": "12 − 7."
+        },
+        {
+          "q": "Consider:\n1. A rise in the currency-deposit ratio lowers the money multiplier.\n2. A rise in CRR lowers the money multiplier.\n3. In the Cambridge equation, k is the inverse of velocity.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 1,
+          "why": "Cash and reserves are both leakages from credit creation."
+        },
+        {
+          "q": "Which event raises reserve money (M0)?",
+          "options": [
+            "Government raises the tax rate",
+            "The public opens more fixed deposits",
+            "RBI buys government bonds",
+            "Banks give more loans"
+          ],
+          "answer": 2,
+          "why": "RBI pays with newly created money."
+        },
+        {
+          "q": "In Keynes's theory the speculative demand for money depends mainly on",
+          "options": [
+            "the tax rate",
+            "the price level alone",
+            "the interest rate",
+            "income"
+          ],
+          "answer": 2,
+          "why": "At low rates people expect bond prices to fall, so they hold cash."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Cambridge cash-balance equation: Fisher",
+            "Square-root rule for cash: Baumol",
+            "Liquidity preference: Keynes",
+            "MV = PT: Fisher"
+          ],
+          "answer": 0,
+          "why": "The Cambridge version came from Marshall and Pigou."
+        }
+      ]
+    },
+    "ECO-10": {
+      "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
+      "notes": [
+        "Demand-pull: too much spending. Cost-push: supply shock, shifting supply left; it causes stagflation, with prices and unemployment both up.",
+        "Short-run Phillips curve slopes down: lower unemployment for higher inflation, for a GIVEN expected inflation.",
+        "Long run: VERTICAL at the natural rate (NAIRU). Any inflation rate fits, so there is no lasting trade-off (Friedman and Phelps).",
+        "When expected inflation rises the short-run curve shifts UP. Trying to hold unemployment below the natural rate gives accelerating inflation.",
+        "Adaptive expectations look back. Rational expectations look forward, so announced policy may have no real effect.",
+        "Disinflation: inflation is falling but positive. Deflation: prices are falling. Reflation: raising prices back towards trend."
+      ],
+      "numbers": [
+        [
+          "Demand expands",
+          "Move up along the short-run curve",
+          "Unemployment falls"
+        ],
+        [
+          "Expected inflation rises",
+          "Short-run curve shifts up (right)",
+          "Worse trade-off"
+        ],
+        [
+          "Adverse supply shock",
+          "Short-run curve shifts up",
+          "Stagflation"
+        ],
+        [
+          "Long-run curve",
+          "Vertical at NAIRU",
+          "No trade-off"
+        ],
+        [
+          "Expectations-augmented curve",
+          "π = πᵉ − b(u − uₙ)",
+          "At u = uₙ, π = πᵉ"
+        ],
+        [
+          "Sacrifice ratio",
+          "% of a year's output lost ÷ points of inflation reduced",
+          "Lower if policy is credible"
+        ],
+        [
+          "Okun's law",
+          "Output gap moves opposite to cyclical unemployment",
+          "About 2 to 1"
+        ],
+        [
+          "Fisher equation",
+          "Nominal rate = real rate + expected inflation",
+          "Real rate = nominal − inflation"
+        ]
+      ],
+      "traps": [
+        [
+          "NAIRU means zero unemployment",
+          "Frictional and structural unemployment remain."
+        ],
+        [
+          "The original Phillips curve used price inflation",
+          "A. W. Phillips (1958) used WAGE inflation in the UK."
+        ],
+        [
+          "A supply shock moves the economy along the curve",
+          "It SHIFTS the curve."
+        ],
+        [
+          "Inflation hurts borrowers",
+          "Unexpected inflation helps borrowers and hurts lenders."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "In the long run the Phillips curve is",
+          "options": [
+            "upward sloping",
+            "horizontal at the target rate",
+            "downward sloping",
+            "vertical at the natural rate of unemployment"
+          ],
+          "answer": 3,
+          "why": "Expectations catch up, so the trade-off disappears."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "The original study used wage inflation",
+            "A rise in expected inflation moves the economy down a fixed short-run Phillips curve",
+            "An oil shock can shift the short-run curve up",
+            "At the natural rate, actual inflation equals expected inflation"
+          ],
+          "answer": 1,
+          "why": "A change in expectations shifts the whole curve."
+        },
+        {
+          "q": "Expected inflation is 5%, the natural rate of unemployment 4%, actual unemployment 6% and b = 0.5. Inflation is",
+          "options": [
+            "4%",
+            "5%",
+            "6%",
+            "3%"
+          ],
+          "answer": 0,
+          "why": "5 − 0.5 × (6 − 4)."
+        },
+        {
+          "q": "Consider:\n1. Stagflation is high inflation with high unemployment.\n2. Disinflation means falling prices.\n3. Unexpected inflation benefits borrowers.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only"
+          ],
+          "answer": 1,
+          "why": "Disinflation is a falling RATE of inflation. Falling prices is deflation."
+        },
+        {
+          "q": "Bringing inflation down from 9% to 5% cost a total of 8% of one year's GDP. The sacrifice ratio is",
+          "options": [
+            "4",
+            "0.5",
+            "32",
+            "2"
+          ],
+          "answer": 3,
+          "why": "8 ÷ 4 points."
+        },
+        {
+          "q": "Under rational expectations with flexible prices, a fully announced and believed cut in money growth will",
+          "options": [
+            "cause a deep recession",
+            "have no effect on inflation",
+            "lower inflation with little loss of output",
+            "raise unemployment for good"
+          ],
+          "answer": 2,
+          "why": "People adjust their wage and price plans at once."
+        },
+        {
+          "q": "If the government keeps unemployment below NAIRU, inflation will",
+          "options": [
+            "not change",
+            "keep accelerating",
+            "settle at a steady higher rate",
+            "fall to zero"
+          ],
+          "answer": 1,
+          "why": "Expected inflation keeps rising, so the short-run curve keeps shifting up."
+        },
+        {
+          "q": "The nominal interest rate is 7% and expected inflation 5%. The real interest rate is about",
+          "options": [
+            "12%",
+            "35%",
+            "1.4%",
+            "2%"
+          ],
+          "answer": 3,
+          "why": "Fisher equation: 7 − 5."
+        },
+        {
+          "q": "Which is INCORRECT about cost-push inflation?",
+          "options": [
+            "It is caused by a rise in aggregate demand",
+            "It shifts aggregate supply left",
+            "It can reduce output",
+            "It can follow an oil price rise"
+          ],
+          "answer": 0,
+          "why": "That describes demand-pull inflation."
+        }
+      ]
+    },
+    "ECO-11": {
+      "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
+      "notes": [
+        "Four phases: expansion, peak, contraction, trough. A common rule of thumb for recession is two straight quarters of falling real GDP.",
+        "Leading indicators move before the economy, coincident ones with it, and lagging ones after it.",
+        "An inverted yield curve (short rates above long rates) often leads a recession.",
+        "Theories: Hawtrey (monetary), Hayek (over-investment through cheap credit), Schumpeter (innovation), Keynes (marginal efficiency of capital), Samuelson and Hicks (multiplier with accelerator).",
+        "Real business cycle theory blames technology and supply shocks and sees no need for demand management.",
+        "Automatic stabilisers, such as progressive tax and jobless benefits, work without new decisions."
+      ],
+      "numbers": [
+        [
+          "Leading",
+          "Share prices, new orders, building permits, yield curve",
+          "Before"
+        ],
+        [
+          "Coincident",
+          "GDP, industrial output, employment, sales",
+          "With"
+        ],
+        [
+          "Lagging",
+          "Unemployment rate, CPI, outstanding loans",
+          "After"
+        ],
+        [
+          "Kitchin cycle",
+          "About 3 to 5 years",
+          "Inventories"
+        ],
+        [
+          "Juglar cycle",
+          "About 7 to 11 years",
+          "Fixed investment"
+        ],
+        [
+          "Kuznets cycle",
+          "About 15 to 25 years",
+          "Building"
+        ],
+        [
+          "Kondratieff wave",
+          "About 45 to 60 years",
+          "Technology"
+        ],
+        [
+          "PMI",
+          "Above 50 means expansion over the previous month",
+          "Survey"
+        ]
+      ],
+      "traps": [
+        [
+          "Unemployment is a leading indicator",
+          "The unemployment rate usually lags."
+        ],
+        [
+          "PMI of 52 after 55 means contraction",
+          "It is still expansion, only slower."
+        ],
+        [
+          "Trough is the period of falling output",
+          "That is contraction. Trough is the turning point."
+        ],
+        [
+          "Consumer durables are stable in a slump",
+          "Durables and capital goods swing most. Food swings least."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Which is a LAGGING indicator?",
+          "options": [
+            "Share prices",
+            "Building permits",
+            "Unemployment rate",
+            "New orders"
+          ],
+          "answer": 2,
+          "why": "Firms change their staff only after conditions change."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "PMI is based on a survey",
+            "A PMI fall from 56 to 53 means output is shrinking",
+            "The 50 mark means no change",
+            "A PMI below 50 signals contraction"
+          ],
+          "answer": 1,
+          "why": "Above 50 still means expansion."
+        },
+        {
+          "q": "The theory that waves of innovation cause business cycles belongs to",
+          "options": [
+            "Schumpeter",
+            "Hawtrey",
+            "Hicks",
+            "Friedman"
+          ],
+          "answer": 0,
+          "why": "He linked booms to clusters of innovation."
+        },
+        {
+          "q": "Consider:\n1. The Juglar cycle is linked with fixed investment.\n2. The Kondratieff wave lasts about 5 years.\n3. The Kitchin cycle is linked with inventories.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "A Kondratieff wave lasts roughly half a century."
+        },
+        {
+          "q": "Which is an automatic stabiliser?",
+          "options": [
+            "A new road programme",
+            "A repo rate cut",
+            "Progressive income tax",
+            "A one-time loan waiver"
+          ],
+          "answer": 2,
+          "why": "Tax falls by itself when incomes fall."
+        },
+        {
+          "q": "Samuelson and Hicks explained cycles through",
+          "options": [
+            "money supply alone",
+            "interaction of the multiplier and the accelerator",
+            "technology shocks alone",
+            "sunspots"
+          ],
+          "answer": 1,
+          "why": "Income raises investment, which in turn raises income."
+        },
+        {
+          "q": "Sales of which product fall most in a downturn?",
+          "options": [
+            "Cars",
+            "Medicines",
+            "Salt",
+            "Cooking oil"
+          ],
+          "answer": 0,
+          "why": "Purchases of durables can be put off."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Schumpeter: innovation",
+            "Hawtrey: monetary theory",
+            "Hayek: purely psychological theory",
+            "Keynes: marginal efficiency of capital"
+          ],
+          "answer": 2,
+          "why": "Hayek's is a monetary over-investment theory. Pigou stressed psychology."
+        }
+      ]
+    },
+    "ECO-12": {
+      "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
+      "notes": [
+        "Impossible Trinity: a country can have only TWO of a fixed exchange rate, free capital movement and an independent monetary policy.",
+        "Mundell-Fleming with perfect capital mobility: under a FIXED rate, fiscal policy works and monetary policy fails. Under a FLOATING rate it is the reverse.",
+        "Why: fiscal expansion raises interest rates and draws capital in. With a float the currency rises and net exports fall; with a peg the central bank must add money.",
+        "Absolute PPP: exchange rate = ratio of price levels. Relative PPP: % change in the rate = inflation difference.",
+        "Devaluation helps the trade balance only if export and import demand elasticities add up to more than 1 (Marshall-Lerner).",
+        "J-curve: the balance worsens first, since volumes take time to respond."
+      ],
+      "numbers": [
+        [
+          "Fiscal expansion, floating",
+          "Currency appreciates; output unchanged",
+          "Net exports crowded out"
+        ],
+        [
+          "Fiscal expansion, fixed",
+          "Money supply rises; output up strongly",
+          "Bank defends the peg"
+        ],
+        [
+          "Monetary expansion, floating",
+          "Currency depreciates; output up",
+          "Net exports rise"
+        ],
+        [
+          "Monetary expansion, fixed",
+          "Reserves fall; output unchanged",
+          "Money flows out again"
+        ],
+        [
+          "Marshall-Lerner condition",
+          "Sum of the two elasticities above 1",
+          "Absolute values"
+        ],
+        [
+          "Relative PPP",
+          "% change in rate = home − foreign inflation",
+          "High inflation currency weakens"
+        ],
+        [
+          "Overshooting",
+          "Exchange rate jumps past its long-run level",
+          "Dornbusch: sticky prices"
+        ],
+        [
+          "Dutch disease",
+          "Resource boom raises the currency and hurts industry",
+          "Real appreciation"
+        ]
+      ],
+      "traps": [
+        [
+          "India picks a corner of the trinity",
+          "India takes a middle path: managed float, partly open capital account, mostly independent policy."
+        ],
+        [
+          "PPP explains daily exchange rate moves",
+          "It is a long-run idea. Non-traded goods and trade costs break it."
+        ],
+        [
+          "Devaluation improves trade at once",
+          "The J-curve shows a worsening first."
+        ],
+        [
+          "Euro members have independent monetary policy",
+          "They gave it up for fixed rates and free capital."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "A country has a fixed exchange rate and full capital mobility. According to the Impossible Trinity it cannot have",
+          "options": [
+            "a fiscal deficit",
+            "free trade",
+            "foreign exchange reserves",
+            "an independent monetary policy"
+          ],
+          "answer": 3,
+          "why": "Its interest rate must follow the anchor country's."
+        },
+        {
+          "q": "Under Mundell-Fleming with floating rates and perfect capital mobility, fiscal expansion",
+          "options": [
+            "appreciates the currency and leaves output unchanged",
+            "depreciates the currency and raises output",
+            "has its full multiplier effect",
+            "raises foreign exchange reserves"
+          ],
+          "answer": 0,
+          "why": "Lower net exports cancel the extra spending."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "A central bank must trade reserves to defend a peg",
+            "Under a fixed rate, fiscal policy is effective",
+            "Under a fixed rate with perfect capital mobility, monetary policy is very effective",
+            "Under a floating rate, monetary policy is effective"
+          ],
+          "answer": 2,
+          "why": "Any extra money leaks abroad when the peg is defended."
+        },
+        {
+          "q": "The sum of the price elasticities of export and import demand is 0.7. A devaluation will",
+          "options": [
+            "improve the trade balance",
+            "leave it unchanged",
+            "remove inflation",
+            "worsen the trade balance"
+          ],
+          "answer": 3,
+          "why": "Marshall-Lerner needs a sum above 1."
+        },
+        {
+          "q": "Inflation is 6% in India and 2% in the US. Relative PPP predicts the rupee will",
+          "options": [
+            "stay unchanged",
+            "depreciate by about 4% a year",
+            "depreciate by about 8% a year",
+            "appreciate by about 4% a year"
+          ],
+          "answer": 1,
+          "why": "The gap is 6 − 2."
+        },
+        {
+          "q": "Consider:\n1. The J-curve shows a trade balance that first worsens after devaluation.\n2. Dutch disease follows a real depreciation.\n3. Dornbusch's overshooting relies on sticky prices.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Dutch disease comes from a real appreciation."
+        },
+        {
+          "q": "A burger costs ₹200 in India and $5 in the US, and the market rate is ₹85 a dollar. By this measure the rupee is",
+          "options": [
+            "undervalued",
+            "pegged",
+            "fairly valued",
+            "overvalued"
+          ],
+          "answer": 0,
+          "why": "The implied PPP rate is ₹40 a dollar."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Purchasing power parity: Cassel",
+            "Overshooting: Marshall and Lerner",
+            "Impossible Trinity: Mundell and Fleming",
+            "J-curve: delayed response of trade volumes"
+          ],
+          "answer": 1,
+          "why": "Overshooting is Dornbusch's."
+        }
+      ]
+    },
+    "ECO-13": {
+      "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
+      "notes": [
+        "Public goods are non-rival AND non-excludable, so people free ride. Defence is the standard example.",
+        "Common resources are rival but non-excludable, so they get overused (tragedy of the commons). Club goods are the reverse.",
+        "Negative externality: social cost exceeds private cost, so the market produces too MUCH. A Pigouvian tax equal to the marginal external cost fixes it.",
+        "Coase: with clear property rights and no bargaining cost, private parties reach the efficient result whoever holds the right.",
+        "Adverse selection is hidden information BEFORE a deal. Moral hazard is hidden action AFTER it.",
+        "Laffer curve: beyond some tax rate, higher rates bring in less revenue."
+      ],
+      "numbers": [
+        [
+          "Public good",
+          "Non-rival, non-excludable",
+          "Defence, street light"
+        ],
+        [
+          "Club good",
+          "Non-rival, excludable",
+          "Pay TV, toll road without crowding"
+        ],
+        [
+          "Common resource",
+          "Rival, non-excludable",
+          "Ocean fish"
+        ],
+        [
+          "Merit good",
+          "Under-used if left to the market",
+          "Education, vaccines"
+        ],
+        [
+          "Laffer curve",
+          "Revenue zero at 0% and at 100%",
+          "Peak in between"
+        ],
+        [
+          "Tax buoyancy",
+          "% change in revenue ÷ % change in GDP",
+          "Includes rate changes"
+        ],
+        [
+          "Tax elasticity",
+          "Same, but without rate or base changes",
+          "Automatic growth only"
+        ],
+        [
+          "Efficient supply of a public good",
+          "Sum of marginal benefits = marginal cost",
+          "Samuelson; add vertically"
+        ],
+        [
+          "Crowding in",
+          "Public investment draws private investment",
+          "Opposite of crowding out"
+        ]
+      ],
+      "traps": [
+        [
+          "Everything the government provides is a public good",
+          "Subsidised food is rival and excludable, so it is a private good."
+        ],
+        [
+          "Buoyancy and elasticity of tax are the same",
+          "Buoyancy includes the effect of policy changes."
+        ],
+        [
+          "A smoker buying health insurance quietly is moral hazard",
+          "Hiding it before buying is adverse selection. Taking more risk after buying is moral hazard."
+        ],
+        [
+          "The Laffer curve says tax cuts always raise revenue",
+          "Only if the rate is already above the peak."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Which good is non-rival but excludable?",
+          "options": [
+            "National defence",
+            "A loaf of bread",
+            "Subscription TV",
+            "Ocean fish"
+          ],
+          "answer": 2,
+          "why": "Such goods are called club goods."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "Free riding leads to under-supply of public goods",
+            "Education has positive externalities",
+            "With a negative externality the free market produces too little",
+            "A Pigouvian tax raises private cost to social cost"
+          ],
+          "answer": 2,
+          "why": "The producer ignores part of the cost, so output is too high."
+        },
+        {
+          "q": "GDP grows 10% and tax revenue 12%. Tax buoyancy is",
+          "options": [
+            "1.2",
+            "1.1",
+            "0.83",
+            "2.0"
+          ],
+          "answer": 0,
+          "why": "12 ÷ 10."
+        },
+        {
+          "q": "After buying theft insurance, a person stops locking the car. This is",
+          "options": [
+            "adverse selection",
+            "moral hazard",
+            "a positive externality",
+            "free riding"
+          ],
+          "answer": 1,
+          "why": "Behaviour changes after the contract."
+        },
+        {
+          "q": "Consider the Coase theorem:\n1. It needs well-defined property rights.\n2. It assumes low or no bargaining cost.\n3. The efficient result depends on who holds the right.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "Who holds the right affects who pays, not efficiency."
+        },
+        {
+          "q": "On the Laffer curve, a tax cut raises revenue only if the starting rate is",
+          "options": [
+            "zero",
+            "below the revenue-maximising rate",
+            "above the revenue-maximising rate",
+            "exactly at the peak"
+          ],
+          "answer": 2,
+          "why": "To the left of the peak a cut loses revenue."
+        },
+        {
+          "q": "Marginal benefit of a park is ₹30, ₹20 and ₹10 for the only three residents. The park should be expanded while marginal cost is below",
+          "options": [
+            "₹20",
+            "₹10",
+            "₹30",
+            "₹60"
+          ],
+          "answer": 3,
+          "why": "For public goods, individual benefits are added."
+        },
+        {
+          "q": "Which pairing is INCORRECT?",
+          "options": [
+            "Tragedy of the commons: non-rival good",
+            "Market for lemons: Akerlof",
+            "Public goods theory: Samuelson",
+            "Pollution tax: Pigou"
+          ],
+          "answer": 0,
+          "why": "Commons are rival, which is why they get exhausted."
+        }
+      ]
+    },
+    "ECO-14": {
+      "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
+      "notes": [
+        "India's reserves have four parts: foreign currency assets (the largest), gold, SDRs and the IMF reserve tranche position.",
+        "SDR is a reserve asset, not a currency. Its basket is dollar, euro, renminbi, yen and pound.",
+        "IMF lends for balance of payments problems. The World Bank lends for development. IMF quotas decide subscription, votes and access.",
+        "The World Bank Group has five arms: IBRD, IDA, IFC, MIGA and ICSID. India is not a member of ICSID.",
+        "WTO (1995) succeeded GATT (1947). Decisions are by consensus. Its Appellate Body has not worked since December 2019.",
+        "Farm subsidies at the WTO: amber distorts trade and is capped, blue is tied to production limits, green has little or no distortion and no cap."
+      ],
+      "numbers": [
+        [
+          "SDR basket weights (2022 review)",
+          "USD 43.38, EUR 29.31, CNY 12.28, JPY 7.59, GBP 7.44",
+          "IMF"
+        ],
+        [
+          "De minimis, developing countries",
+          "10% of value of production (5% for developed)",
+          "WTO"
+        ],
+        [
+          "IMF Extended Fund Facility",
+          "Longer-term, for structural problems",
+          "IMF"
+        ],
+        [
+          "IMF Stand-By Arrangement",
+          "Short-term balance of payments need",
+          "IMF"
+        ],
+        [
+          "IBRD and IDA",
+          "Middle-income lending; soft loans and grants to the poorest",
+          "World Bank"
+        ],
+        [
+          "Most favoured nation",
+          "Same treatment for all members",
+          "WTO"
+        ],
+        [
+          "National treatment",
+          "Foreign goods treated like local ones after entry",
+          "WTO"
+        ],
+        [
+          "Import cover",
+          "Reserves ÷ average monthly imports",
+          "Safety measure"
+        ],
+        [
+          "Greenspan-Guidotti rule",
+          "Reserves cover short-term external debt due in a year",
+          "Safety measure"
+        ]
+      ],
+      "traps": [
+        [
+          "SDRs can be used to buy goods",
+          "Only members and approved institutions can hold and exchange them."
+        ],
+        [
+          "IMF funds roads and dams",
+          "That is the World Bank."
+        ],
+        [
+          "MFN means special favours to one country",
+          "It means equal treatment for all. FTAs are an allowed exception."
+        ],
+        [
+          "External debt includes all foreign investment",
+          "It covers DEBT. Equity FDI is not debt."
+        ]
+      ],
+      "mcqs": [
+        {
+          "q": "Which currency is NOT in the SDR basket?",
+          "options": [
+            "Japanese yen",
+            "Swiss franc",
+            "Pound sterling",
+            "Chinese renminbi"
+          ],
+          "answer": 1,
+          "why": "The five are dollar, euro, renminbi, yen and pound."
+        },
+        {
+          "q": "Which statement is INCORRECT?",
+          "options": [
+            "MIGA gives political risk insurance",
+            "IDA gives soft loans to poor countries",
+            "India is a member of all five World Bank Group institutions",
+            "IFC lends to the private sector"
+          ],
+          "answer": 2,
+          "why": "India has not joined ICSID."
+        },
+        {
+          "q": "Subsidies that directly raise farm output, such as price support, fall in the WTO's",
+          "options": [
+            "amber box",
+            "red box",
+            "blue box",
+            "green box"
+          ],
+          "answer": 0,
+          "why": "They distort trade, so they are subject to limits."
+        },
+        {
+          "q": "Consider:\n1. IMF quotas affect voting power.\n2. WTO decisions are normally taken by weighted voting.\n3. The reserve tranche is part of India's forex reserves.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 and 3 only"
+          ],
+          "answer": 1,
+          "why": "The WTO works by consensus, one member one vote."
+        },
+        {
+          "q": "Reserves are $700 billion and imports average $70 billion a month. Import cover is",
+          "options": [
+            "7 months",
+            "49 months",
+            "1 month",
+            "10 months"
+          ],
+          "answer": 3,
+          "why": "700 ÷ 70."
+        },
+        {
+          "q": "The largest part of India's foreign exchange reserves is",
+          "options": [
+            "gold",
+            "foreign currency assets",
+            "SDRs",
+            "the reserve tranche"
+          ],
+          "answer": 1,
+          "why": "They are mainly foreign government securities and deposits."
+        },
+        {
+          "q": "The WTO's rule that a foreign product must be treated like a local one after it enters the market is",
+          "options": [
+            "most favoured nation",
+            "special and differential treatment",
+            "national treatment",
+            "safeguard duty"
+          ],
+          "answer": 2,
+          "why": "MFN compares foreign members with one another."
+        },
+        {
+          "q": "The IMF facility meant for longer-term structural balance of payments problems is the",
+          "options": [
+            "Rapid Financing Instrument",
+            "Stand-By Arrangement",
+            "International Development Association",
+            "Extended Fund Facility"
+          ],
+          "answer": 3,
+          "why": "IDA belongs to the World Bank."
+        }
+      ]
+    }
+  }
+}

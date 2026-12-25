@@ -1,0 +1,1739 @@
+{
+  "meta": {
+    "checked_on": "2026-12-25",
+    "questions_per_set": 20,
+    "negative": 0.25,
+    "basis": "Original practice questions on the topic mix candidates reported for the 10 January 2026 paper. They are not actual exam questions."
+  },
+  "sets": [
+    {
+      "id": "P1-1",
+      "title": "Speed Set 1",
+      "minutes": 10,
+      "tip": "Use the 30% sectional cut-off as a floor, not a target. In a quadratic, the sign of the last term tells you if both roots share a sign.",
+      "quad": [
+        {
+          "type": "Quadratic",
+          "q": "I. x² − 7x + 12 = 0\nII. y² − 3y + 2 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 0,
+          "why": "x = 3, 4; y = 1, 2. The smaller x root beats the larger y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 8x + 15 = 0\nII. y² + y − 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 3,
+          "why": "x = −5, −3; y = −3, 2. The larger x root equals the smaller y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. 2x² − 11x + 15 = 0\nII. y² − 8y + 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 3,
+          "why": "x = 5/2, 3; y = 3, 5. The larger x root equals the smaller y root."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n24.97% of 639.8 + 18.02 × 4.99 = ?",
+          "options": [
+            "235",
+            "250",
+            "265",
+            "280",
+            "295"
+          ],
+          "answer": 1,
+          "why": "25% of 640 = 160; 18 × 5 = 90. Round 24.97% to a quarter."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n√1295.8 × 11.98 ÷ 8.02 = ?",
+          "options": [
+            "36",
+            "42",
+            "48",
+            "54",
+            "60"
+          ],
+          "answer": 3,
+          "why": "36 × 12 ÷ 8 = 54. Spot 1296 = 36²."
+        }
+      ],
+      "series": [
+        {
+          "type": "Wrong number",
+          "q": "7, 8, 12, 21, 39, 62, 98",
+          "options": [
+            "7",
+            "8",
+            "39",
+            "62",
+            "98"
+          ],
+          "answer": 2,
+          "why": "39 should be 37. Add 1², 2², 3², 4²…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "5, 11, 23, 46, 95, 191, 383",
+          "options": [
+            "5",
+            "11",
+            "23",
+            "46",
+            "95"
+          ],
+          "answer": 3,
+          "why": "46 should be 47. Double and add 1."
+        },
+        {
+          "type": "Wrong number",
+          "q": "480, 470, 454, 436, 404, 370, 330",
+          "options": [
+            "454",
+            "436",
+            "404",
+            "370",
+            "330"
+          ],
+          "answer": 1,
+          "why": "436 should be 432. Subtract 10, 16, 22, 28…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "4, 5, 12, 40, 160, 805",
+          "options": [
+            "4",
+            "12",
+            "40",
+            "160",
+            "805"
+          ],
+          "answer": 2,
+          "why": "40 should be 39. ×1 + 1, ×2 + 2, ×3 + 3…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "12, 14, 20, 32, 52, 84, 124",
+          "options": [
+            "12",
+            "14",
+            "20",
+            "32",
+            "84"
+          ],
+          "answer": 4,
+          "why": "84 should be 82. Add 1×2, 2×3, 3×4…"
+        }
+      ],
+      "di": {
+        "kind": "line",
+        "intro": "The line graph shows new demat accounts (in thousands) opened by brokers A and B in six months.",
+        "chart": {
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "series": {
+            "A": [
+              40,
+              50,
+              45,
+              60,
+              75,
+              90
+            ],
+            "B": [
+              30,
+              45,
+              60,
+              50,
+              65,
+              80
+            ]
+          },
+          "unit": "thousand accounts"
+        },
+        "questions": [
+          {
+            "type": "Data interpretation",
+            "q": "What is the total for broker A over the six months (in thousands)?",
+            "options": [
+              "330",
+              "340",
+              "350",
+              "360",
+              "370"
+            ],
+            "answer": 3,
+            "why": "40 + 50 + 45 + 60 + 75 + 90. Pair 40 + 60, 50 + 90, 45 + 75."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "Broker A opened what % more accounts than broker B in April?",
+            "options": [
+              "5%",
+              "10%",
+              "15%",
+              "20%",
+              "25%"
+            ],
+            "answer": 3,
+            "why": "60 against 50 is 10 more on a base of 50."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What is the average for broker B over the six months (in thousands)?",
+            "options": [
+              "50",
+              "52",
+              "55",
+              "58",
+              "60"
+            ],
+            "answer": 2,
+            "why": "Total 330 ÷ 6. Guess 55 and check that the deviations cancel."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "By what % did broker A grow from January to June?",
+            "options": [
+              "100%",
+              "110%",
+              "125%",
+              "150%",
+              "225%"
+            ],
+            "answer": 2,
+            "why": "50 on a base of 40. 225% is the trap: that is the ratio, not the growth."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "In how many months did broker B open more accounts than broker A?",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "answer": 1,
+            "why": "Only in March (60 against 45)."
+          }
+        ]
+      },
+      "puzzle": {
+        "intro": "Six people take an exam in six months, January to June of one year. Each likes a different subject.",
+        "clues": [
+          "Asha comes immediately before the one who likes Law.",
+          "Exactly two people come between Bilal and the one who likes Accounts.",
+          "Dev comes immediately before Chitra.",
+          "Exactly two people come between Esha and the one who likes Economics.",
+          "Exactly one person comes between Farhan and the one who likes English.",
+          "Esha comes immediately after the one who likes Finance.",
+          "Bilal comes in June."
+        ],
+        "questions": [
+          {
+            "type": "Puzzle",
+            "q": "Who comes in April?",
+            "options": [
+              "Dev",
+              "Farhan",
+              "Asha",
+              "Esha",
+              "Chitra"
+            ],
+            "answer": 2,
+            "why": "See the final arrangement: Asha is at April."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Bilal likes which of these?",
+            "options": [
+              "Law",
+              "Costing",
+              "Economics",
+              "English",
+              "Accounts"
+            ],
+            "answer": 1,
+            "why": "Bilal is at June, matched with Costing."
+          },
+          {
+            "type": "Puzzle",
+            "q": "How many people come between Dev and the one who likes Accounts?",
+            "options": [
+              "None",
+              "One",
+              "Two",
+              "Three",
+              "More than three"
+            ],
+            "answer": 1,
+            "why": "Dev is at January and Farhan (Accounts) at March."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Which combination is correct?",
+            "options": [
+              "Chitra – English",
+              "Farhan – Costing",
+              "Dev – English",
+              "Bilal – Accounts",
+              "Chitra – Costing"
+            ],
+            "answer": 2,
+            "why": "The other four pairs do not match in the final arrangement."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Who comes immediately after the one who likes Law?",
+            "options": [
+              "Esha",
+              "Dev",
+              "Asha",
+              "Farhan",
+              "Bilal"
+            ],
+            "answer": 4,
+            "why": "Esha has Law, and Bilal comes next."
+          }
+        ],
+        "solution": {
+          "cols": [
+            "Month",
+            "Person",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "January",
+              "Dev",
+              "English"
+            ],
+            [
+              "February",
+              "Chitra",
+              "Economics"
+            ],
+            [
+              "March",
+              "Farhan",
+              "Accounts"
+            ],
+            [
+              "April",
+              "Asha",
+              "Finance"
+            ],
+            [
+              "May",
+              "Esha",
+              "Law"
+            ],
+            [
+              "June",
+              "Bilal",
+              "Costing"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "P1-2",
+      "title": "Speed Set 2",
+      "minutes": 10,
+      "tip": "For a wrong number series, write the differences first. If they jump, test multiplication.",
+      "quad": [
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 2x − 8 = 0\nII. y² − 2y − 15 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 4,
+          "why": "x = −4, 2; y = −3, 5. The root ranges overlap, so stop there."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 13x + 42 = 0\nII. y² + 9y + 20 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 2,
+          "why": "x = −7, −6; y = −5, −4. The larger x root is below the smaller y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² − 14x + 48 = 0\nII. y² − 10y + 24 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 1,
+          "why": "x = 6, 8; y = 4, 6. The smaller x root equals the larger y root."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n(14.99)² − 12.01 × 7.98 = ?",
+          "options": [
+            "129",
+            "139",
+            "149",
+            "159",
+            "169"
+          ],
+          "answer": 0,
+          "why": "225 − 96 = 129."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n66.67% of 449.9 + 37.5% of 320.1 = ?",
+          "options": [
+            "340",
+            "360",
+            "380",
+            "400",
+            "420"
+          ],
+          "answer": 4,
+          "why": "Two-thirds of 450 = 300; three-eighths of 320 = 120."
+        }
+      ],
+      "series": [
+        {
+          "type": "Wrong number",
+          "q": "3, 7, 19, 56, 163, 487",
+          "options": [
+            "3",
+            "7",
+            "19",
+            "56",
+            "163"
+          ],
+          "answer": 3,
+          "why": "56 should be 55. Triple and subtract 2."
+        },
+        {
+          "type": "Wrong number",
+          "q": "9, 10, 18, 45, 107, 234",
+          "options": [
+            "9",
+            "10",
+            "18",
+            "107",
+            "234"
+          ],
+          "answer": 3,
+          "why": "107 should be 109. Add the cubes 1, 8, 27, 64…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "32, 16, 24, 62, 210, 945",
+          "options": [
+            "32",
+            "24",
+            "62",
+            "210",
+            "945"
+          ],
+          "answer": 2,
+          "why": "62 should be 60. ×0.5, ×1.5, ×2.5, ×3.5…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "1500, 1331, 1137, 910, 654, 365",
+          "options": [
+            "1500",
+            "1137",
+            "910",
+            "654",
+            "365"
+          ],
+          "answer": 1,
+          "why": "1137 should be 1135. Subtract 13², 14², 15²…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "6, 13, 24, 37, 55, 73, 96",
+          "options": [
+            "13",
+            "37",
+            "55",
+            "73",
+            "96"
+          ],
+          "answer": 2,
+          "why": "55 should be 54. Add the primes 7, 11, 13, 17…"
+        }
+      ],
+      "di": {
+        "kind": "caselet",
+        "intro": "A bank interviewed 800 candidates. Men and women were in the ratio 5 : 3. Of the men, 40% were selected. Of the women, 45% were selected. One-fifth of the selected men and one-third of the selected women chose the Mumbai office.",
+        "questions": [
+          {
+            "type": "Data interpretation",
+            "q": "How many men were selected?",
+            "options": [
+              "200",
+              "220",
+              "240",
+              "260",
+              "280"
+            ],
+            "answer": 0,
+            "why": "Men = 500; 40% = 200."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "How many women were NOT selected?",
+            "options": [
+              "155",
+              "165",
+              "175",
+              "185",
+              "195"
+            ],
+            "answer": 1,
+            "why": "Women = 300; 55% = 165."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "How many selected candidates chose Mumbai?",
+            "options": [
+              "85",
+              "90",
+              "95",
+              "100",
+              "105"
+            ],
+            "answer": 0,
+            "why": "40 men and 45 women."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "Selected women are what % of selected men?",
+            "options": [
+              "65%",
+              "67.5%",
+              "70%",
+              "72.5%",
+              "75.0%"
+            ],
+            "answer": 1,
+            "why": "135 ÷ 200."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What % of all candidates was selected, nearest whole number?",
+            "options": [
+              "38%",
+              "40%",
+              "42%",
+              "44%",
+              "46%"
+            ],
+            "answer": 2,
+            "why": "335 ÷ 800 = 41.9%. As a check, 40% and 45% are weighted 5 : 3."
+          }
+        ]
+      },
+      "puzzle": {
+        "intro": "Six people live on six floors, numbered 1 (lowest) to 6. Each owns shares in a different company. \"Before\" means on a lower floor.",
+        "clues": [
+          "Exactly two people come between Imran and the one who owns TCS.",
+          "The one who owns ITC comes immediately before the one who owns Titan.",
+          "The one who owns TCS comes on floor 3.",
+          "Exactly one person comes between Leela and the one who owns Infosys.",
+          "Hari comes immediately before Gita.",
+          "The one who owns Titan comes immediately before the one who owns LIC.",
+          "Kabir comes immediately after the one who owns TCS."
+        ],
+        "questions": [
+          {
+            "type": "Puzzle",
+            "q": "Who comes on floor 1?",
+            "options": [
+              "Jaya",
+              "Kabir",
+              "Hari",
+              "Leela",
+              "Imran"
+            ],
+            "answer": 2,
+            "why": "See the final arrangement: Hari is at 1."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Jaya owns which of these?",
+            "options": [
+              "SBI",
+              "Titan",
+              "TCS",
+              "ITC",
+              "Infosys"
+            ],
+            "answer": 1,
+            "why": "Jaya is at 5, matched with Titan."
+          },
+          {
+            "type": "Puzzle",
+            "q": "How many people come between Hari and the one who owns ITC?",
+            "options": [
+              "None",
+              "One",
+              "Two",
+              "Three",
+              "More than three"
+            ],
+            "answer": 2,
+            "why": "Hari is at 1 and Kabir (ITC) at 4."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Which combination is correct?",
+            "options": [
+              "Leela – LIC",
+              "Imran – ITC",
+              "Kabir – TCS",
+              "Imran – Infosys",
+              "Imran – LIC"
+            ],
+            "answer": 4,
+            "why": "The other four pairs do not match in the final arrangement."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Who comes immediately after the one who owns ITC?",
+            "options": [
+              "Jaya",
+              "Leela",
+              "Gita",
+              "Kabir",
+              "Imran"
+            ],
+            "answer": 0,
+            "why": "Kabir has ITC, and Jaya comes next."
+          }
+        ],
+        "solution": {
+          "cols": [
+            "Floor",
+            "Person",
+            "Company"
+          ],
+          "rows": [
+            [
+              "1",
+              "Hari",
+              "Infosys"
+            ],
+            [
+              "2",
+              "Gita",
+              "SBI"
+            ],
+            [
+              "3",
+              "Leela",
+              "TCS"
+            ],
+            [
+              "4",
+              "Kabir",
+              "ITC"
+            ],
+            [
+              "5",
+              "Jaya",
+              "Titan"
+            ],
+            [
+              "6",
+              "Imran",
+              "LIC"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "P1-3",
+      "title": "Speed Set 3",
+      "minutes": 10,
+      "tip": "In a caselet, turn ratios into real numbers before reading the questions.",
+      "quad": [
+        {
+          "type": "Quadratic",
+          "q": "I. x² − 16x + 63 = 0\nII. y² − 7y + 10 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 0,
+          "why": "x = 7, 9; y = 2, 5. The smaller x root beats the larger y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. 2x² + x − 6 = 0\nII. y² − 3y − 4 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 4,
+          "why": "x = −2, 3/2; y = −1, 4. The root ranges overlap, so stop there."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 13x + 40 = 0\nII. y² + 6y + 5 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 3,
+          "why": "x = −8, −5; y = −5, −1. The larger x root equals the smaller y root."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n1799.9 ÷ 15.02 + 24.98 × 3.99 = ?",
+          "options": [
+            "180",
+            "200",
+            "220",
+            "240",
+            "260"
+          ],
+          "answer": 2,
+          "why": "1800 ÷ 15 = 120; 25 × 4 = 100."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n∛(1727.7) × 15.05 − 44.9 = ?",
+          "options": [
+            "105",
+            "115",
+            "125",
+            "135",
+            "145"
+          ],
+          "answer": 3,
+          "why": "12³ = 1728, so 180 − 45 = 135."
+        }
+      ],
+      "series": [
+        {
+          "type": "Wrong number",
+          "q": "2, 10, 30, 68, 132, 222, 350",
+          "options": [
+            "2",
+            "68",
+            "132",
+            "222",
+            "350"
+          ],
+          "answer": 2,
+          "why": "132 should be 130. n³ + n: 1+1, 8+2, 27+3…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "8, 14, 28, 34, 48, 74, 148",
+          "options": [
+            "8",
+            "14",
+            "28",
+            "34",
+            "48"
+          ],
+          "answer": 4,
+          "why": "48 should be 68. Add 6, then double, and repeat."
+        },
+        {
+          "type": "Wrong number",
+          "q": "720, 120, 24, 8, 2, 1",
+          "options": [
+            "720",
+            "120",
+            "8",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "why": "8 should be 6. Divide by 6, 5, 4, 3, 2."
+        },
+        {
+          "type": "Wrong number",
+          "q": "15, 24, 42, 71, 105, 150, 204",
+          "options": [
+            "15",
+            "24",
+            "42",
+            "71",
+            "204"
+          ],
+          "answer": 3,
+          "why": "71 should be 69. Add 9, 18, 27, 36…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "2, 3, 8, 31, 58, 923",
+          "options": [
+            "2",
+            "3",
+            "31",
+            "58",
+            "923"
+          ],
+          "answer": 3,
+          "why": "58 should be 154. ×2 − 1, ×3 − 1, ×4 − 1…"
+        }
+      ],
+      "di": {
+        "kind": "line",
+        "intro": "The line graph shows the number of IPOs handled by merchant bankers P and Q in five years.",
+        "chart": {
+          "labels": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "series": {
+            "P": [
+              24,
+              18,
+              30,
+              36,
+              42
+            ],
+            "Q": [
+              20,
+              25,
+              15,
+              40,
+              50
+            ]
+          },
+          "unit": "IPOs"
+        },
+        "questions": [
+          {
+            "type": "Data interpretation",
+            "q": "What is the ratio of the five-year total of P to that of Q?",
+            "options": [
+              "0.8",
+              "0.9",
+              "1.0",
+              "1.1",
+              "1.2"
+            ],
+            "answer": 2,
+            "why": "Both add up to 150, so the ratio is 1."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "In 2023, Q handled what % fewer IPOs than P?",
+            "options": [
+              "10%",
+              "20%",
+              "30%",
+              "40%",
+              "50%"
+            ],
+            "answer": 4,
+            "why": "15 fewer on a base of 30."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What is the difference between P and Q in 2025?",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "10"
+            ],
+            "answer": 3,
+            "why": "50 − 42."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "Q's total for 2024 and 2025 is what % of its five-year total?",
+            "options": [
+              "40%",
+              "45%",
+              "50%",
+              "55%",
+              "60%"
+            ],
+            "answer": 4,
+            "why": "90 ÷ 150."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "If P grows in 2026 by the same number as from 2024 to 2025, how many will it handle?",
+            "options": [
+              "46",
+              "48",
+              "49",
+              "50",
+              "52"
+            ],
+            "answer": 1,
+            "why": "Same NUMBER, so add 6. A same-percentage rise would give 49."
+          }
+        ]
+      },
+      "puzzle": {
+        "intro": "Six officers attend a training session on six days, Monday to Saturday. Each picks a different city.",
+        "clues": [
+          "Exactly one person comes between Ravi and the one who picks Kolkata.",
+          "Omar comes immediately after the one who picks Pune.",
+          "The one who picks Chennai comes on Friday.",
+          "Exactly two people come between Meera and the one who picks Delhi.",
+          "Priya comes immediately after the one who picks Delhi.",
+          "The one who picks Mumbai comes immediately before the one who picks Chennai.",
+          "Exactly two people come between Nikhil and the one who picks Jaipur."
+        ],
+        "questions": [
+          {
+            "type": "Puzzle",
+            "q": "Who comes on Tuesday?",
+            "options": [
+              "Meera",
+              "Ravi",
+              "Omar",
+              "Nikhil",
+              "Priya"
+            ],
+            "answer": 2,
+            "why": "See the final arrangement: Omar is at Tuesday."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Qasim picks which of these?",
+            "options": [
+              "Pune",
+              "Kolkata",
+              "Jaipur",
+              "Mumbai",
+              "Delhi"
+            ],
+            "answer": 0,
+            "why": "Qasim is at Monday, matched with Pune."
+          },
+          {
+            "type": "Puzzle",
+            "q": "How many people come between Qasim and the one who picks Mumbai?",
+            "options": [
+              "None",
+              "One",
+              "Two",
+              "Three",
+              "More than three"
+            ],
+            "answer": 2,
+            "why": "Qasim is at Monday and Ravi (Mumbai) at Thursday."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Which combination is correct?",
+            "options": [
+              "Priya – Delhi",
+              "Qasim – Kolkata",
+              "Omar – Delhi",
+              "Omar – Kolkata",
+              "Nikhil – Jaipur"
+            ],
+            "answer": 2,
+            "why": "The other four pairs do not match in the final arrangement."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Who comes immediately after the one who picks Chennai?",
+            "options": [
+              "Ravi",
+              "Qasim",
+              "Meera",
+              "Omar",
+              "Nikhil"
+            ],
+            "answer": 4,
+            "why": "Meera has Chennai, and Nikhil comes next."
+          }
+        ],
+        "solution": {
+          "cols": [
+            "Day",
+            "Person",
+            "City"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "Qasim",
+              "Pune"
+            ],
+            [
+              "Tuesday",
+              "Omar",
+              "Delhi"
+            ],
+            [
+              "Wednesday",
+              "Priya",
+              "Jaipur"
+            ],
+            [
+              "Thursday",
+              "Ravi",
+              "Mumbai"
+            ],
+            [
+              "Friday",
+              "Meera",
+              "Chennai"
+            ],
+            [
+              "Saturday",
+              "Nikhil",
+              "Kolkata"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "P1-4",
+      "title": "Speed Set 4",
+      "minutes": 10,
+      "tip": "In a puzzle, place the fixed clues first, then the \"immediately\" clues, then the gaps.",
+      "quad": [
+        {
+          "type": "Quadratic",
+          "q": "I. x² − 10x + 25 = 0\nII. y² − 10y + 25 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 4,
+          "why": "x = 5, 5; y = 5, 5. Both are perfect squares with the same root, so x = y."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. 2x² − 5x + 2 = 0\nII. y² − 7y + 12 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 2,
+          "why": "x = 1/2, 2; y = 3, 4. The larger x root is below the smaller y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 4x + 3 = 0\nII. y² + 9y + 18 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 1,
+          "why": "x = −3, −1; y = −6, −3. The smaller x root equals the larger y root."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n12.49% of 799.9 + 16.67% of 540.2 = ?",
+          "options": [
+            "110",
+            "130",
+            "150",
+            "170",
+            "190"
+          ],
+          "answer": 4,
+          "why": "One-eighth of 800 = 100; one-sixth of 540 = 90."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n(29.98 × 15.01) ÷ 8.99 + √624.7 = ?",
+          "options": [
+            "65",
+            "75",
+            "85",
+            "95",
+            "105"
+          ],
+          "answer": 1,
+          "why": "450 ÷ 9 = 50; √625 = 25."
+        }
+      ],
+      "series": [
+        {
+          "type": "Wrong number",
+          "q": "11, 15, 23, 41, 71, 135, 263",
+          "options": [
+            "11",
+            "41",
+            "71",
+            "135",
+            "263"
+          ],
+          "answer": 1,
+          "why": "41 should be 39. Add 4, 8, 16, 32…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "1, 2, 8, 33, 97, 765",
+          "options": [
+            "1",
+            "2",
+            "33",
+            "97",
+            "765"
+          ],
+          "answer": 3,
+          "why": "97 should be 148. ×1 + 1², ×2 + 2², ×3 + 3²…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "660, 340, 180, 110, 60, 40",
+          "options": [
+            "660",
+            "340",
+            "180",
+            "110",
+            "60"
+          ],
+          "answer": 3,
+          "why": "110 should be 100. Halve and add 10."
+        },
+        {
+          "type": "Wrong number",
+          "q": "24, 48, 80, 122, 168, 224, 288",
+          "options": [
+            "24",
+            "48",
+            "80",
+            "122",
+            "288"
+          ],
+          "answer": 3,
+          "why": "122 should be 120. Squares of odd numbers less 1."
+        },
+        {
+          "type": "Wrong number",
+          "q": "20, 23, 30, 43, 64, 115, 138",
+          "options": [
+            "30",
+            "43",
+            "64",
+            "115",
+            "138"
+          ],
+          "answer": 3,
+          "why": "115 should be 95. Add 3, 7, 13, 21, 31…"
+        }
+      ],
+      "di": {
+        "kind": "caselet",
+        "intro": "A fund of ₹1,200 crore is invested in equity, bonds and gold in the ratio 7 : 4 : 1. In a year, equity returned 12%, bonds 7.5% and gold 15%.",
+        "questions": [
+          {
+            "type": "Data interpretation",
+            "q": "How much is invested in bonds (₹ crore)?",
+            "options": [
+              "400",
+              "450",
+              "500",
+              "550",
+              "600"
+            ],
+            "answer": 0,
+            "why": "12 parts = 1,200, so one part = 100."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What was the return on equity (₹ crore)?",
+            "options": [
+              "78",
+              "84",
+              "90",
+              "96",
+              "102"
+            ],
+            "answer": 1,
+            "why": "12% of 700."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What was the total return (₹ crore)?",
+            "options": [
+              "119",
+              "124",
+              "129",
+              "134",
+              "139"
+            ],
+            "answer": 2,
+            "why": "84 + 30 + 15."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What was the overall return on the fund?",
+            "options": [
+              "9.75%",
+              "10.0%",
+              "10.25%",
+              "10.75%",
+              "11.25%"
+            ],
+            "answer": 3,
+            "why": "129 ÷ 1,200. Do not average the three rates."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "Return on bonds was what fraction of the return on equity, in % (nearest whole number)?",
+            "options": [
+              "36%",
+              "40%",
+              "45%",
+              "48%",
+              "51%"
+            ],
+            "answer": 0,
+            "why": "30 ÷ 84 is just above one-third."
+          }
+        ]
+      },
+      "puzzle": {
+        "intro": "Six people stand in a queue, position 1 at the front. Each wears a different colour. \"Before\" means nearer the front.",
+        "clues": [
+          "Exactly one person comes between Uma and the one who wears Yellow.",
+          "Exactly two people come between Sana and the one who wears Green.",
+          "Wasim comes immediately before Uma.",
+          "Uma comes immediately before the one who wears Blue.",
+          "Varun comes immediately after the one who wears Red.",
+          "The one who wears Yellow comes immediately before the one who wears Red.",
+          "Tarun comes immediately after the one who wears Black."
+        ],
+        "questions": [
+          {
+            "type": "Puzzle",
+            "q": "Who comes at position 5?",
+            "options": [
+              "Yash",
+              "Tarun",
+              "Uma",
+              "Sana",
+              "Varun"
+            ],
+            "answer": 0,
+            "why": "See the final arrangement: Yash is at 5."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Uma wears which of these?",
+            "options": [
+              "Black",
+              "Red",
+              "Green",
+              "White",
+              "Yellow"
+            ],
+            "answer": 0,
+            "why": "Uma is at 2, matched with Black."
+          },
+          {
+            "type": "Puzzle",
+            "q": "How many people come between Tarun and the one who wears Red?",
+            "options": [
+              "None",
+              "One",
+              "Two",
+              "Three",
+              "More than three"
+            ],
+            "answer": 1,
+            "why": "Tarun is at 3 and Yash (Red) at 5."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Which combination is correct?",
+            "options": [
+              "Varun – Yellow",
+              "Varun – White",
+              "Uma – Blue",
+              "Wasim – Black",
+              "Sana – Blue"
+            ],
+            "answer": 1,
+            "why": "The other four pairs do not match in the final arrangement."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Who comes immediately after the one who wears Red?",
+            "options": [
+              "Sana",
+              "Yash",
+              "Wasim",
+              "Varun",
+              "Tarun"
+            ],
+            "answer": 3,
+            "why": "Yash has Red, and Varun comes next."
+          }
+        ],
+        "solution": {
+          "cols": [
+            "Position",
+            "Person",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "1",
+              "Wasim",
+              "Green"
+            ],
+            [
+              "2",
+              "Uma",
+              "Black"
+            ],
+            [
+              "3",
+              "Tarun",
+              "Blue"
+            ],
+            [
+              "4",
+              "Sana",
+              "Yellow"
+            ],
+            [
+              "5",
+              "Yash",
+              "Red"
+            ],
+            [
+              "6",
+              "Varun",
+              "White"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "P1-5",
+      "title": "Speed Set 5",
+      "minutes": 10,
+      "tip": "Skip any question that passes 45 seconds. A wrong answer costs a quarter of the mark.",
+      "quad": [
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 5x − 36 = 0\nII. y² − y − 6 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 4,
+          "why": "x = −9, 4; y = −2, 3. The root ranges overlap, so stop there."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² − 23x + 132 = 0\nII. y² − 19y + 90 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 0,
+          "why": "x = 11, 12; y = 9, 10. The smaller x root beats the larger y root."
+        },
+        {
+          "type": "Quadratic",
+          "q": "I. x² + 8x + 12 = 0\nII. y² − 5y − 14 = 0",
+          "options": [
+            "x > y",
+            "x ≥ y",
+            "x < y",
+            "x ≤ y",
+            "x = y, or no relation"
+          ],
+          "answer": 3,
+          "why": "x = −6, −2; y = −2, 7. The larger x root equals the smaller y root."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n? % of 1249.8 = 374.9 + 125.1",
+          "options": [
+            "30",
+            "35",
+            "40",
+            "45",
+            "50"
+          ],
+          "answer": 2,
+          "why": "374.9 + 125.1 = 500, and 500 ÷ 1250 = 40%."
+        },
+        {
+          "type": "Approximation",
+          "q": "Work out what value should come in place of the question mark, approximately.\n(7.02)³ − (12.98)² + 25.9 = ?",
+          "options": [
+            "200",
+            "215",
+            "230",
+            "245",
+            "260"
+          ],
+          "answer": 0,
+          "why": "343 − 169 + 26 = 200."
+        }
+      ],
+      "series": [
+        {
+          "type": "Wrong number",
+          "q": "64, 96, 140, 216, 324, 486",
+          "options": [
+            "96",
+            "140",
+            "216",
+            "324",
+            "486"
+          ],
+          "answer": 1,
+          "why": "140 should be 144. Multiply by 1.5 each time."
+        },
+        {
+          "type": "Wrong number",
+          "q": "50, 51, 47, 56, 42, 65, 29",
+          "options": [
+            "50",
+            "56",
+            "42",
+            "65",
+            "29"
+          ],
+          "answer": 2,
+          "why": "42 should be 40. +1², −2², +3², −4²…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "3, 7, 16, 35, 75, 153, 312",
+          "options": [
+            "3",
+            "7",
+            "16",
+            "35",
+            "75"
+          ],
+          "answer": 4,
+          "why": "75 should be 74. ×2 + 1, ×2 + 2, ×2 + 3…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "1000, 975, 939, 889, 826, 745, 645",
+          "options": [
+            "1000",
+            "939",
+            "889",
+            "826",
+            "645"
+          ],
+          "answer": 2,
+          "why": "889 should be 890. Subtract 5², 6², 7², 8²…"
+        },
+        {
+          "type": "Wrong number",
+          "q": "14, 22, 42, 74, 120, 174, 242",
+          "options": [
+            "14",
+            "22",
+            "42",
+            "120",
+            "242"
+          ],
+          "answer": 3,
+          "why": "120 should be 118. Add 8, 20, 32, 44…"
+        }
+      ],
+      "di": {
+        "kind": "line",
+        "intro": "The line graph shows complaints received and resolved (in hundreds) by a regulator in six months.",
+        "chart": {
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": {
+            "Received": [
+              25,
+              30,
+              40,
+              35,
+              50,
+              60
+            ],
+            "Resolved": [
+              20,
+              27,
+              30,
+              35,
+              40,
+              48
+            ]
+          },
+          "unit": "hundred complaints"
+        },
+        "questions": [
+          {
+            "type": "Data interpretation",
+            "q": "How many complaints were left unresolved in total (in hundreds)?",
+            "options": [
+              "31",
+              "33",
+              "35",
+              "38",
+              "40"
+            ],
+            "answer": 4,
+            "why": "Add monthly gaps: 5 + 3 + 10 + 0 + 10 + 12."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "In December, what % of complaints received was resolved?",
+            "options": [
+              "73%",
+              "75%",
+              "78%",
+              "80%",
+              "85%"
+            ],
+            "answer": 3,
+            "why": "48 ÷ 60 = 4 ÷ 5."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "By what % did complaints received rise from August to September? (one decimal)",
+            "options": [
+              "30.0%",
+              "33.3%",
+              "37.5%",
+              "40.0%",
+              "42.5%"
+            ],
+            "answer": 1,
+            "why": "10 on a base of 30 is one-third."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "What is the average received per month (in hundreds)?",
+            "options": [
+              "36",
+              "38",
+              "40",
+              "42",
+              "45"
+            ],
+            "answer": 2,
+            "why": "240 ÷ 6."
+          },
+          {
+            "type": "Data interpretation",
+            "q": "In how many months was the resolution rate 80% or more?",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "answer": 3,
+            "why": "Only September misses it, at 75%. July, November and December are exactly 80%."
+          }
+        ]
+      },
+      "puzzle": {
+        "intro": "Six people joined a firm in six different years, 2019 to 2024, one a year. Each prefers a different asset.",
+        "clues": [
+          "Elina comes immediately before the one who prefers Shares.",
+          "Exactly two people come between Faiz and the one who prefers Silver.",
+          "Dinesh comes in 2021.",
+          "Bela comes immediately before the one who prefers Funds.",
+          "Exactly two people come between Arjun and the one who prefers Land.",
+          "Exactly two people come between Elina and the one who prefers Gold.",
+          "Exactly one person comes between Faiz and the one who prefers Bonds."
+        ],
+        "questions": [
+          {
+            "type": "Puzzle",
+            "q": "Who comes in 2023?",
+            "options": [
+              "Charu",
+              "Elina",
+              "Arjun",
+              "Bela",
+              "Dinesh"
+            ],
+            "answer": 3,
+            "why": "See the final arrangement: Bela is at 2023."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Arjun prefers which of these?",
+            "options": [
+              "Gold",
+              "Bonds",
+              "Land",
+              "Funds",
+              "Silver"
+            ],
+            "answer": 4,
+            "why": "Arjun is at 2019, matched with Silver."
+          },
+          {
+            "type": "Puzzle",
+            "q": "How many people come between Arjun and the one who prefers Land?",
+            "options": [
+              "None",
+              "One",
+              "Two",
+              "Three",
+              "More than three"
+            ],
+            "answer": 2,
+            "why": "Arjun is at 2019 and Faiz (Land) at 2022."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Which combination is correct?",
+            "options": [
+              "Dinesh – Bonds",
+              "Elina – Gold",
+              "Elina – Bonds",
+              "Arjun – Gold",
+              "Charu – Bonds"
+            ],
+            "answer": 2,
+            "why": "The other four pairs do not match in the final arrangement."
+          },
+          {
+            "type": "Puzzle",
+            "q": "Who comes immediately after the one who prefers Silver?",
+            "options": [
+              "Charu",
+              "Dinesh",
+              "Arjun",
+              "Bela",
+              "Elina"
+            ],
+            "answer": 4,
+            "why": "Arjun has Silver, and Elina comes next."
+          }
+        ],
+        "solution": {
+          "cols": [
+            "Year",
+            "Person",
+            "Asset"
+          ],
+          "rows": [
+            [
+              "2019",
+              "Arjun",
+              "Silver"
+            ],
+            [
+              "2020",
+              "Elina",
+              "Bonds"
+            ],
+            [
+              "2021",
+              "Dinesh",
+              "Shares"
+            ],
+            [
+              "2022",
+              "Faiz",
+              "Land"
+            ],
+            [
+              "2023",
+              "Bela",
+              "Gold"
+            ],
+            [
+              "2024",
+              "Charu",
+              "Funds"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

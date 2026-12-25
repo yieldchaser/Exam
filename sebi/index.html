@@ -252,6 +252,13 @@
   .mcq-o.right { border-color: var(--ok); background: #f0fdf4; font-weight: 700; }
   .mcq-o.wrong { border-color: var(--accent); background: #fdf4f0; }
   .mcq-why { font-size: 13px; padding-top: 4px; }
+  .dq-o { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 6px; }
+  .dq-o .mcq-o { margin: 0; }
+  .mcq-o.sel { border-color: var(--primary); background: #eef3f9; font-weight: 700; }
+  .dq-time { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .dq-time.low { color: var(--accent); }
+  .dq-chart { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin-bottom: 10px; }
+  #p1Drills { scroll-margin-top: 70px; }
   .passage { font-family: Georgia, serif; font-size: 15px; line-height: 1.65; margin-top: 10px; }
   .passage p { margin-bottom: 10px; }
   .passage ol { padding-left: 22px; } .passage ol li { margin-bottom: 8px; }
@@ -501,6 +508,12 @@
       <div class="kpi-grid" id="p1Kpis"></div>
       <div id="p1List"></div>
     </div>
+
+    <div class="card" id="p1Drills">
+      <div class="card-title">Phase 1 Speed Drills</div>
+      <div class="card-sub">5 sets of 20 questions in 10 minutes: quadratics and approximation, wrong number series, data interpretation, and one puzzle. That is 30 seconds a question, tighter than the real paper. Wrong answers cost a quarter mark. The answer key opens when you finish.</div>
+      <div class="seg-row" id="p1DrillBtns" style="margin-bottom:0;"></div>
+    </div>
   </section>
 
   <!-- TAB 5: STRATEGY, VACANCY, FUNNEL & DOCS -->
@@ -510,6 +523,7 @@
       <div class="card-sub" id="planSub"></div>
       <div class="seg-row" id="planToggle"></div>
       <div id="planRows"></div>
+      <a class="btn" href="#p1" style="display:inline-block;margin-top:10px;">Open Phase 1 speed drills</a>
       <div class="sub" style="margin-top:8px;">First-pass progress counts a topic once it reaches Lv 1 in the syllabus grid or Brain Map.</div>
     </div>
 
@@ -858,7 +872,7 @@
 
   // --- STUDY DRAWER: notes load on first open, never with the page ---
   const drawer = document.getElementById('drawer');
-  const NOTE_FILES = { ACT: 'notes_companies_act', ACC: 'notes_commerce', CST: 'notes_costing' };
+  const NOTE_FILES = { ACT: 'notes_companies_act', ACC: 'notes_commerce', CST: 'notes_costing', FIN: 'notes_finance', ECO: 'notes_economics', MGT: 'notes_management' };
   const NOTES = {};
   let drTid = null, drPicks = [];
   const pillarKey = tid => tid.split('-')[0];
@@ -910,8 +924,137 @@
     const b = e.target.closest('[data-study]');
     if (b) openStudy(b.dataset.study);
   });
+  // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
+  const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
+  let DRILLS = null, drill = null;
+  function renderDrillBtns() {
+    const log = isObj(state.phase1.drills) ? state.phase1.drills : {};
+    document.getElementById('p1DrillBtns').innerHTML = DRILL_SETS.map((id, i) => {
+      const b = isObj(log[id]) ? ` · Best ${esc(Number(log[id].best) || 0)}/20` : '';
+      return `<button class="btn" data-drill="${id}" aria-haspopup="dialog">Set ${i + 1}${b}</button>`;
+    }).join('');
+  }
+  document.getElementById('p1DrillBtns').addEventListener('click', e => {
+    const b = e.target.closest('[data-drill]');
+    if (b) openDrill(b.dataset.drill);
+  });
+  function openDrill(id) {
+    const me = drill = { id, set: null, qs: [], picks: [], end: 0, timer: null, running: false };
+    drTid = null;
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Phase 1 speed drill</div><h2 id="drTitle">Set ${DRILL_SETS.indexOf(id) + 1}</h2></div><div class="dq-time" id="dqTime" role="timer">10:00</div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading drill…</div>`;
+    if (!drawer.open) drawer.showModal();
+    document.body.style.overflow = 'hidden';
+    drawer.scrollTop = 0;
+    DRILLS = DRILLS || fetch('./data/phase1_drills.json', { cache: 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    DRILLS.then(d => {
+      if (drill !== me) return;
+      const st = me.set = d.sets.find(x => x.id === id);
+      me.qs = [...st.quad, ...st.series, ...st.di.questions, ...st.puzzle.questions];
+      me.picks = me.qs.map(() => null);
+      document.getElementById('drBody').innerHTML = `<h3>20 questions, 10 minutes</h3><p>${esc(st.tip)}</p><button class="btn primary" data-dstart style="margin:14px 0;">Start the clock</button><p class="sub">${esc(d.meta.basis)}</p>`;
+    }).catch(err => {
+      DRILLS = null;
+      if (drill === me) document.getElementById('drBody').innerHTML = `<p>Could not load the drill (${esc(err.message)}). Check your connection.</p><button class="btn" data-dretry style="margin-top:10px;">Try again</button>`;
+    });
+  }
+  function lineChart(c) {
+    const W = 360, H = 230, L = 14, R = 14, T = 34, B = 30, n = c.labels.length;
+    const names = Object.keys(c.series), vals = names.flatMap(k => c.series[k]);
+    const lo = Math.min(...vals) * 0.7, hi = Math.max(...vals) * 1.08;
+    const x = i => L + 10 + i * (W - L - R - 20) / (n - 1), y = v => T + (hi - v) * (H - T - B) / (hi - lo);
+    const col = ['#1f3a5f', '#b4430f'];
+    const lines = names.map((k, a) => {
+      const v = c.series[k], o = c.series[names[1 - a]];
+      return `<polyline fill="none" stroke="${col[a]}" stroke-width="2.2" ${a ? 'stroke-dasharray="6 4"' : ''} points="${v.map((q, i) => x(i) + ',' + y(q)).join(' ')}"/>` +
+        v.map((q, i) => `<circle cx="${x(i)}" cy="${y(q)}" r="3.5" fill="${col[a]}"/><text x="${x(i)}" y="${y(q) + (q > o[i] || (q === o[i] && !a) ? -9 : 17)}" text-anchor="middle" font-size="12" font-weight="700" fill="${col[a]}">${q}</text>`).join('');
+    }).join('');
+    const legend = names.map((k, a) => `<line x1="${L + a * 110}" y1="14" x2="${L + 24 + a * 110}" y2="14" stroke="${col[a]}" stroke-width="2.2" ${a ? 'stroke-dasharray="6 4"' : ''}/><text x="${L + 30 + a * 110}" y="18" font-size="12" fill="#333">${esc(k)}</text>`).join('');
+    return `<svg class="dq-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(names.map(k => k + ': ' + c.labels.map((l, i) => l + ' ' + c.series[k][i]).join(', ')).join('. '))}">${legend}${lines}${c.labels.map((l, i) => `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#555">${esc(l)}</text>`).join('')}</svg>`;
+  }
+  function startDrill() {
+    const st = drill.set;
+    let i = 0;
+    const block = qs => qs.map(q => {
+      const k = i++;
+      return `<div class="mcq" data-i="${k}"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div><div class="mcq-why"></div></div>`;
+    }).join('');
+    document.getElementById('drBody').innerHTML = `<div id="dqResult" tabindex="-1"></div>
+      <h3>Quadratics and approximation</h3>${block(st.quad)}
+      <h3>Wrong number series</h3><p class="sub" style="margin-bottom:8px;">Find the number that breaks the pattern.</p>${block(st.series)}
+      <h3>Data interpretation</h3><p style="font-size:14px;margin-bottom:10px;">${esc(st.di.intro)}</p>${st.di.chart ? lineChart(st.di.chart) : ''}${block(st.di.questions)}
+      <h3>Puzzle</h3><p style="font-size:14px;margin-bottom:8px;">${esc(st.puzzle.intro)}</p><ul style="margin-bottom:10px;">${st.puzzle.clues.map(c => `<li>${esc(c)}</li>`).join('')}</ul>${block(st.puzzle.questions)}
+      <div id="dqSolution"></div>
+      <button class="btn primary" data-dfinish style="width:100%;min-height:48px;">Finish and see answers</button>`;
+    drill.end = Date.now() + st.minutes * 60000;
+    drill.running = true;
+    drill.timer = setInterval(tickDrill, 250);
+    drawer.scrollTop = 0;
+    tickDrill();
+  }
+  function tickDrill() {
+    if (!drill || !drill.running) return;
+    const left = Math.max(0, Math.ceil((drill.end - Date.now()) / 1000)), el = document.getElementById('dqTime');
+    el.textContent = `${String(Math.floor(left / 60)).padStart(2, '0')}:${String(left % 60).padStart(2, '0')}`;
+    el.classList.toggle('low', left <= 60);
+    if (!left) finishDrill(true);
+  }
+  function finishDrill(timeUp) {
+    clearInterval(drill.timer);
+    drill.running = false;
+    const { qs, picks, set, id } = drill;
+    let right = 0, wrong = 0;
+    const sec = [0, 0, 0, 0];
+    qs.forEach((q, i) => {
+      const box = drawer.querySelector(`.mcq[data-i="${i}"]`), p = picks[i];
+      if (p === q.answer) { right++; sec[Math.floor(i / 5)]++; } else if (p !== null) wrong++;
+      box.querySelectorAll('.mcq-o').forEach((b, j) => {
+        b.disabled = true;
+        b.classList.remove('sel');
+        if (j === q.answer) b.classList.add('right'); else if (j === p) b.classList.add('wrong');
+      });
+      box.querySelector('.mcq-why').innerHTML = `<strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+    });
+    const score = right - wrong * 0.25;
+    const so = set.puzzle.solution;
+    document.getElementById('dqSolution').innerHTML = `<h3>Final arrangement</h3><table style="margin-bottom:14px;"><thead><tr>${so.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${so.rows.map(w => `<tr>${w.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    document.getElementById('dqResult').innerHTML = `<h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/20</h3><p style="font-size:14px;">${right} right, ${wrong} wrong, ${20 - right - wrong} skipped. Quadratics and approximation ${sec[0]}/5, series ${sec[1]}/5, data ${sec[2]}/5, puzzle ${sec[3]}/5. Short tricks are under each question.</p>`;
+    drawer.querySelector('[data-dfinish]').outerHTML = `<button class="btn" data-dagain style="width:100%;min-height:48px;">Try this set again</button>`;
+    commit(s => {
+      const log = Object.assign({}, isObj(s.phase1.drills) ? s.phase1.drills : {});
+      const prev = isObj(log[id]) ? Number(log[id].best) : NaN;
+      log[id] = { best: Number.isFinite(prev) ? Math.max(prev, score) : score, last: score, at: Date.now() };
+      s.phase1 = Object.assign({}, s.phase1, { drills: log });
+    });
+    drawer.scrollTop = 0;
+    document.getElementById('dqResult').focus({ preventScroll: true });
+  }
+  const leaveDrill = () => !drill || !drill.running || confirm('Leave this drill? Your answers so far will be lost.');
+  function drillClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveDrill()) drawer.close(); return; }
+    if (e.target.closest('[data-dstart]')) { startDrill(); return; }
+    if (e.target.closest('[data-dretry], [data-dagain]')) { openDrill(drill.id); return; }
+    if (e.target.closest('[data-dfinish]')) { finishDrill(false); return; }
+    const o = e.target.closest('.mcq-o');
+    if (!o || !drill.running) return;
+    const box = o.closest('.mcq'), i = Number(box.dataset.i), j = Number(o.dataset.o);
+    drill.picks[i] = drill.picks[i] === j ? null : j;
+    box.querySelectorAll('.mcq-o').forEach((b, k) => {
+      b.classList.toggle('sel', drill.picks[i] === k);
+      b.setAttribute('aria-pressed', drill.picks[i] === k);
+    });
+  }
+  drawer.addEventListener('cancel', e => { if (!leaveDrill()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
+    if (drill) {
+      const id = drill.id;
+      clearInterval(drill.timer);
+      drill = null;
+      renderDrillBtns();
+      document.querySelector(`[data-drill="${id}"]`).focus({ preventScroll: true });
+      return;
+    }
     const tid = drTid;
     drTid = null;
     renderVault();
@@ -919,6 +1062,7 @@
     if (back) back.focus({ preventScroll: true });
   });
   drawer.addEventListener('click', async e => {
+    if (drill) { drillClick(e); return; }
     if (e.target === drawer || e.target.closest('[data-close]')) { drawer.close(); return; }
     if (e.target.closest('[data-retry]')) { openStudy(drTid); return; }
     const m = e.target.closest('[data-dlvl]');
@@ -1193,6 +1337,7 @@
         <button class="btn sm" data-p1="${id}" data-d="-1" aria-label="Remove a ${esc(l)} drill" ${cnt(id) ? '' : 'disabled'}>&minus;</button>
         <button class="btn sm primary" data-p1="${id}" data-d="1" aria-label="Log a 30-minute ${esc(l)} drill">+30m</button>
       </div>`).join('')).join('');
+    renderDrillBtns();
   }
   function todayKey() {
     return new Date(Date.now() + 19800000).toISOString().slice(0, 10);
@@ -1368,6 +1513,11 @@
     const raw = (window.location.hash || '').replace(/^#/, '');
     if (!raw) return;
     const [tabPart, qPart] = raw.split('?');
+    if (tabPart === 'p1') {
+      switchTab('arena', false);
+      setTimeout(() => document.getElementById('p1Drills').scrollIntoView({ block: 'start' }), 60);
+      return;
+    }
     if (['audit','vault','fsrs','arena','strategy'].includes(tabPart)) {
       switchTab(tabPart, false);
     }

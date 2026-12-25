@@ -1107,7 +1107,7 @@
       "upsc_overlap": "UPSC-Econ",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "RBI 4-layer SBR; Principal Business Criteria (50-50 test: >50% fin assets & >50% fin income)",
+      "key_hook": "RBI 4-layer SBR (Upper Layer = assets ≥₹1 lakh Cr since June 2026); Principal Business Criteria (50-50 test: >50% fin assets & >50% fin income)",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1151,7 +1151,7 @@
       "upsc_overlap": "UPSC-Econ",
       "type": "Conceptual",
       "tier": "A",
-      "key_hook": "PSL 40% ANBC (Agri 18%, Weaker 12%, Micro 7.5%); SFBs 75% (revised 60% per 2025 RBI circular)",
+      "key_hook": "PSL 40% ANBC (Agri 18%, Weaker 12%, Micro 7.5%); SFBs 60% (cut from 75% in 2025), RRBs 75%",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
