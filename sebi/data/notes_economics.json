@@ -476,16 +476,16 @@
           "x": 1
         },
         {
-          "q": "A consumer's income and the prices of both goods all double. What happens to the budget line and to the chosen bundle?",
+          "q": "A consumer's utility is U = X × Y. Income is ₹240, X costs ₹4 and Y costs ₹6. Which bundle is best?",
           "options": [
-            "The line shifts out; more of both is bought",
-            "The line shifts in; less of both is bought",
-            "The line gets steeper; less of X is bought",
-            "The line stays, but more of the normal good is bought",
-            "Neither changes"
+            "24 of X and 24 of Y",
+            "60 of X and none of Y",
+            "20 of X and 30 of Y",
+            "36 of X and 16 of Y",
+            "30 of X and 20 of Y"
           ],
           "answer": 4,
-          "why": "Both intercepts (income ÷ price) and the slope (Px ÷ Py) stay the same. There is no money illusion.",
+          "why": "MRS = Y ÷ X must equal 4 ÷ 6. With the budget 4X + 6Y = 240, half the income goes on each good.",
           "x": 1
         }
       ],
@@ -1188,16 +1188,16 @@
           "x": 1
         },
         {
-          "q": "GDP at market price is 500, depreciation 50, net factor income from abroad −10 and net indirect taxes 40. What is national income (NNP at factor cost)?",
+          "q": "A farmer sells wheat for ₹100 to a miller, who sells all the flour for ₹160 to a baker. The baker sells bread for ₹250 to households and has ₹10 of flour left in stock. What is the contribution to GDP?",
           "options": [
-            "420",
-            "400",
-            "410",
-            "480",
-            "500"
+            "₹250",
+            "₹260",
+            "₹510",
+            "₹520",
+            "₹240"
           ],
           "answer": 1,
-          "why": "500 − 50 − 10 − 40. The −10 is added as a negative number; missing its sign gives 420.",
+          "why": "Final sales 250 + rise in stock 10. By value added: 100 + 60 + (250 + 10 − 160) = 260.",
           "x": 1
         }
       ],

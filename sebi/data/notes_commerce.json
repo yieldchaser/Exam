@@ -720,16 +720,16 @@
           "x": 1
         },
         {
-          "q": "200 shares of ₹10, issued at a ₹2 premium, are forfeited for not paying the final call of ₹4. The premium had been received. 150 of them are reissued as fully paid at ₹7. How much goes to Capital Reserve?",
+          "q": "Shares of ₹10 are allotted pro rata: 2 shares for every 3 applied for. Application money is ₹3 and allotment money ₹4 a share, and excess application money is kept for allotment. Meera applied for 300 shares and does not pay on allotment. How much does she owe?",
           "options": [
-            "₹750",
-            "₹450",
+            "₹800",
+            "₹500",
+            "₹200",
             "₹900",
-            "₹600",
             "₹300"
           ],
           "answer": 1,
-          "why": "Forfeited 6 × 150 = 900, less discount 3 × 150 = 450. The premium and the 50 unsold shares stay out.",
+          "why": "She paid 300 × 3 = 900 but needed 200 × 3 = 600. Allotment due 800, less the excess 300.",
           "x": 1
         }
       ],
@@ -965,16 +965,16 @@
           "x": 1
         },
         {
-          "q": "A company buys back 10,000 shares of ₹10 at ₹50 each out of free reserves. How much must it transfer to Capital Redemption Reserve?",
+          "q": "100 employees get 50 options each, with a grant-date fair value of ₹30 an option and a 3-year vesting period. At the end of year 1 the company expects 20% of them to leave before vesting. What expense is recorded in year 1 under Ind AS 102?",
           "options": [
-            "₹5,00,000",
-            "₹4,00,000",
-            "₹1,00,000",
             "₹50,000",
-            "Nil, as no fresh issue was made"
+            "₹1,20,000",
+            "₹40,000",
+            "₹1,50,000",
+            "₹30,000"
           ],
           "answer": 2,
-          "why": "CRR replaces the NOMINAL capital cancelled: 10,000 × 10. The ₹4,00,000 premium is charged to securities premium or free reserves.",
+          "why": "80 employees × 50 × 30 = 1,20,000, spread over 3 years. The estimate of leavers is updated each year; the fair value is not.",
           "x": 1
         }
       ],
@@ -2697,16 +2697,16 @@
           "x": 1
         },
         {
-          "q": "The current ratio is 2.5, the quick ratio 1.5 and current liabilities ₹4 lakh, with no prepaid expenses. Cost of goods sold is ₹24 lakh. What is inventory turnover on closing stock?",
+          "q": "Current assets are ₹300 lakh and current liabilities ₹200 lakh. How much should the company pay its creditors in cash to bring the current ratio to 2?",
           "options": [
-            "6 times",
-            "4 times",
-            "2.4 times",
-            "10 times",
-            "15 times"
+            "₹100 lakh",
+            "₹50 lakh",
+            "₹75 lakh",
+            "₹150 lakh",
+            "It cannot be done by paying creditors"
           ],
           "answer": 0,
-          "why": "Stock = (2.5 − 1.5) × 4 = ₹4 lakh. 24 ÷ 4 = 6.",
+          "why": "(300 − x) ÷ (200 − x) = 2 gives x = 100: 200 ÷ 100. Paying creditors raises a ratio that is above 1.",
           "x": 1
         }
       ],

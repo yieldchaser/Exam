@@ -663,16 +663,16 @@
           "x": 1
         },
         {
-          "q": "Preference shares of ₹20 lakh are redeemed at a 10% premium. A fresh issue brings in ₹8 lakh of face value at par. How much goes to Capital Redemption Reserve?",
+          "q": "A public company wants to issue preference shares redeemable after 25 years to fund a shopping mall that is not an infrastructure project. Which statement is right?",
           "options": [
-            "₹14 lakh",
-            "₹20 lakh",
-            "₹22 lakh",
-            "₹8 lakh",
-            "₹12 lakh"
+            "It can, with a special resolution",
+            "It can, if 10% is redeemed each year from year 21",
+            "It can, as preference shares may be irredeemable",
+            "It can, with NCLT approval",
+            "It cannot: 20 years is the limit for such a company"
           ],
           "answer": 4,
-          "why": "CRR = face value redeemed − face value of the fresh issue. The premium is provided for separately.",
+          "why": "Section 55 bars a term above 20 years. The longer term, with 10% redeemed yearly from year 21, is only for specified infrastructure projects.",
           "x": 1
         }
       ],
@@ -1464,16 +1464,16 @@
           "x": 1
         },
         {
-          "q": "A company with no profit this year wants to pay dividend from free reserves. Paid-up capital is ₹100 crore and free reserves are ₹60 crore. What is the most it may draw?",
+          "q": "This year's profit after depreciation is ₹30 crore. The company carries forward an earlier loss of ₹20 crore and has ₹5 crore of depreciation not provided in earlier years. From this year's profit, how much is available for dividend?",
           "options": [
+            "₹30 crore",
             "₹10 crore",
-            "₹6 crore",
-            "₹16 crore",
-            "₹45 crore",
-            "₹24 crore"
+            "₹5 crore",
+            "₹25 crore",
+            "₹15 crore"
           ],
           "answer": 2,
-          "why": "One-tenth of paid-up capital + free reserves = 160 ÷ 10. The 44 left is above the floor of 15% of capital.",
+          "why": "Section 123 needs both past losses AND past unprovided depreciation to be set off: 30 − 20 − 5.",
           "x": 1
         }
       ],
@@ -1723,16 +1723,16 @@
           "x": 1
         },
         {
-          "q": "The auditor of a non-government company resigns midway through the term. Who fills the vacancy?",
+          "q": "A company wants to remove its auditor before the term ends. Which order of steps is right?",
           "options": [
-            "The board within 30 days, with no approval needed",
-            "Members within 90 days, with no role for the board",
-            "The CAG within 60 days",
-            "The board within 30 days, approved by members within 3 months",
-            "The board within 60 days, approved by the Central Government"
+            "Special resolution, board resolution, Central Government approval",
+            "Central Government approval, board resolution, ordinary resolution",
+            "Board resolution, ordinary resolution, NCLT approval",
+            "Board resolution, Central Government approval, special resolution",
+            "Special resolution, NCLT approval, board resolution"
           ],
           "answer": 3,
-          "why": "Members' approval is needed only when the vacancy comes from resignation. Such an auditor holds office until the next AGM.",
+          "why": "Section 140(1): apply within 30 days of the board resolution, then hold the general meeting within 60 days of approval. The auditor must be heard.",
           "x": 1
         }
       ],
@@ -2455,16 +2455,16 @@
           "x": 1
         },
         {
-          "q": "A shareholder, not a retiring director, gives notice under Section 160 with a ₹1,00,000 deposit. The candidate loses but gets 28% of the valid votes. What happens to the deposit?",
+          "q": "In a public company, P was elected director and was due to retire at the 2028 AGM. P dies in 2026 and the board appoints Q in the vacancy, which members approve. Until when does Q hold office?",
           "options": [
-            "It is forfeited, as the candidate lost",
-            "It is refunded, as the votes exceed 25%",
-            "Half is refunded",
-            "It is refunded only if votes exceed one-third",
-            "It goes to the IEPF"
+            "Until the next AGM",
+            "Until the date P would have held office",
+            "For a fresh term of three years",
+            "For five years from appointment",
+            "Until the board removes Q"
           ],
           "answer": 1,
-          "why": "The deposit is returned if the person is elected or gets more than 25% of valid votes.",
+          "why": "Section 161(4): a casual vacancy is filled only for the time left. 'Until the next AGM' is the rule for an additional director.",
           "x": 1
         }
       ],
@@ -2965,16 +2965,16 @@
           "x": 1
         },
         {
-          "q": "A board has 10 sanctioned seats, two of them vacant. No director is interested in any item. What is the quorum?",
+          "q": "A board meeting is called at two days' notice for urgent business. No independent director attends, though the company has two. What is the position of the decisions taken?",
           "options": [
-            "4",
-            "2",
-            "5",
-            "3",
-            "8"
+            "They are valid at once if quorum was present",
+            "They are void and cannot be saved",
+            "They are final only after shareholders approve",
+            "They are final only once at least one independent director ratifies them",
+            "They are final once circulated to all directors, with no further step"
           ],
           "answer": 3,
-          "why": "Vacant seats are left out: 8 ÷ 3 = 2.67, rounded up to 3. Using 10 gives the wrong answer 4.",
+          "why": "Section 173(3): the decisions go to all directors and become final only on ratification by at least one independent director, if the company has any.",
           "x": 1
         }
       ],

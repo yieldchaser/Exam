@@ -1147,16 +1147,16 @@
           "x": 1
         },
         {
-          "q": "A 182-day Treasury bill of face value ₹100 is sold at ₹97. What is its annual yield, on a 365-day basis?",
+          "q": "A bank sells government bonds for ₹100 crore under a 7-day repo at 6% a year, on a 365-day basis. What does it pay to get them back, and what is this deal in substance?",
           "options": [
-            "About 6.02%",
-            "About 3.09%",
-            "About 3.00%",
-            "About 6.20%",
-            "About 6.00%"
+            "About ₹100.42 crore; a secured loan taken",
+            "About ₹99.88 crore; a secured loan taken",
+            "About ₹100.12 crore; an outright sale",
+            "About ₹100.12 crore; a secured loan taken",
+            "₹106 crore; a loan given"
           ],
           "answer": 3,
-          "why": "3 ÷ 97 × 365 ÷ 182 = 6.20%. Dividing by 100 instead of the price gives 6.02%.",
+          "why": "100 × (1 + 0.06 × 7 ÷ 365) = 100.115. The seller of the bond is the borrower.",
           "x": 1
         }
       ],
@@ -2850,16 +2850,16 @@
           "x": 1
         },
         {
-          "q": "An investor holds 30% of a listed company. In one financial year they buy 4% in May and plan to buy 2% more in January. What does the takeover code require?",
+          "q": "An investor's holding in a listed company rises from 4% to 5.5%, then to 6.8%, then to 7.6%, in three purchases. How many times must it be disclosed under Regulation 29 of the Takeover Regulations?",
           "options": [
-            "Nothing, as each purchase is below 5%",
-            "An open offer, as the total for the year would cross 5%",
-            "Nothing, as the holding stays below 75%",
-            "An open offer at the May purchase itself",
-            "Only a disclosure, as 25% was crossed earlier"
+            "Three times: at every purchase",
+            "Twice: at 5.5% and at 7.6%",
+            "Once: at 5.5%",
+            "Twice: at 5.5% and at 6.8%",
+            "Never, as the holding is below 25%"
           ],
           "answer": 1,
-          "why": "Creeping acquisition is counted over the financial year: 4 + 2 = 6%, above 5%.",
+          "why": "Disclose on reaching 5%, then on a change of more than 2% since the last disclosure: 7.6 − 5.5 = 2.1. Time limit: 2 working days.",
           "x": 1
         }
       ],
