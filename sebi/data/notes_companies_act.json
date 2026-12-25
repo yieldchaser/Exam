@@ -61,7 +61,8 @@
             "90 days after delivery",
             "30 days after delivery",
             "60 days after delivery",
-            "1 year after delivery"
+            "1 year after delivery",
+            "120 days after delivery"
           ],
           "answer": 0,
           "why": "Sec 26(8): a prospectus issued more than 90 days after delivery is invalid. One year is the shelf prospectus limit."
@@ -70,12 +71,14 @@
           "q": "Which statement about a red herring prospectus is INCORRECT?",
           "options": [
             "Its variations from the final prospectus must be highlighted",
-            "It carries lighter obligations than a prospectus",
+            "It is issued before the final prospectus",
             "It omits complete price or quantum details",
-            "It is filed at least 3 days before the offer opens"
+            "It is filed at least 3 days before the offer opens",
+            "It carries lighter obligations than a prospectus"
           ],
-          "answer": 1,
-          "why": "Sec 32(3) gives it the same obligations as a prospectus."
+          "answer": 4,
+          "why": "Sec 32(3) gives it the same obligations as a prospectus.",
+          "was": 1
         },
         {
           "q": "The one-year validity of a shelf prospectus runs from:",
@@ -83,7 +86,8 @@
             "SEBI's observation letter",
             "Filing with the Registrar",
             "Closing of the first offer",
-            "Opening of the first offer under it"
+            "Opening of the first offer under it",
+            "Allotment under the first offer"
           ],
           "answer": 3,
           "why": "Sec 31(1) starts the clock at the opening of the first offer, not at filing."
@@ -94,7 +98,8 @@
             "1, 2 and 3",
             "1 and 2 only",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 2,
           "why": "Sec 23(2) allows only rights, bonus and private placement for a private company."
@@ -105,7 +110,8 @@
             "A special resolution and Tribunal confirmation",
             "An ordinary resolution only",
             "A special resolution and an exit offer to dissenters",
-            "A Board resolution and prior consent of SEBI"
+            "A Board resolution and prior consent of SEBI",
+            "A special resolution and the lead manager's consent"
           ],
           "answer": 2,
           "why": "Sec 27 requires a special resolution, and dissenters get an exit from promoters or controlling shareholders."
@@ -116,7 +122,8 @@
             "A fresh prospectus",
             "An information memorandum",
             "A red herring prospectus",
-            "An abridged prospectus"
+            "An abridged prospectus",
+            "A letter of offer"
           ],
           "answer": 1,
           "why": "Sec 31(2): the information memorandum updates material facts. No further prospectus is needed."
@@ -127,7 +134,8 @@
             "A fine of ₹50,000 to ₹3 lakh, without imprisonment",
             "A fine of ₹5 lakh to ₹50 lakh, without imprisonment",
             "Imprisonment up to 3 years, or a fine, or both",
-            "A penalty of ₹1,000 a day"
+            "A penalty of ₹1,000 a day",
+            "A fine of ₹1 lakh to ₹5 lakh, without imprisonment"
           ],
           "answer": 0,
           "why": "The 2020 amendment removed imprisonment from Sec 26(9). The ₹5–50 lakh range belongs to Sec 40."
@@ -138,10 +146,12 @@
             "Alteration of the memorandum",
             "Return of allotment",
             "Redemption of preference shares",
+            "Appointment of the auditor",
             "Non-payment of dividend"
           ],
-          "answer": 3,
-          "why": "Sec 24 names issue, transfer and non-payment of dividend. The Explanation leaves return of allotment and preference redemption with others."
+          "answer": 4,
+          "why": "Sec 24 names issue, transfer and non-payment of dividend. The Explanation leaves return of allotment and preference redemption with others.",
+          "was": 3
         }
       ],
       "traps": [
@@ -241,11 +251,13 @@
           "options": [
             "The date of the Tribunal order",
             "Day 0",
-            "The 60th day",
-            "The 75th day"
+            "The 90th day",
+            "The 75th day",
+            "The 60th day"
           ],
-          "answer": 2,
-          "why": "Sec 42(6): 12% p.a. from the expiry of the 60th day, even though refund was allowed until day 75."
+          "answer": 4,
+          "why": "Sec 42(6): 12% p.a. from the expiry of the 60th day, even though refund was allowed until day 75.",
+          "was": 2
         },
         {
           "q": "Which statement on private placement is INCORRECT?",
@@ -253,7 +265,8 @@
             "The offer letter may carry a right of renunciation",
             "QIBs are excluded from the 200-person count",
             "Public advertising is prohibited",
-            "Cash subscription is not allowed"
+            "Cash subscription is not allowed",
+            "The return of allotment is due within 15 days"
           ],
           "answer": 0,
           "why": "The proviso to Sec 42(3) bars any right of renunciation."
@@ -264,7 +277,8 @@
             "₹2 crore",
             "₹80 lakh",
             "₹1.6 crore",
-            "₹25 lakh"
+            "₹25 lakh",
+            "₹40 lakh"
           ],
           "answer": 1,
           "why": "It is the amount raised or ₹2 crore, whichever is LOWER."
@@ -275,7 +289,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "2 only"
           ],
           "answer": 3,
           "why": "Sec 36 leads to action for fraud under Sec 447. It is not merely administrative."
@@ -286,7 +301,8 @@
             "Schedule III",
             "SEBI ICDR Regulations",
             "Sec 39 of the Act",
-            "Sec 42 of the Act"
+            "Sec 42 of the Act",
+            "Sec 26 of the Act"
           ],
           "answer": 1,
           "why": "Sec 39 refers only to the minimum amount stated in the prospectus."
@@ -294,13 +310,15 @@
         {
           "q": "Gains disgorged for applying in fictitious names under Sec 38 are credited to:",
           "options": [
-            "Investor Education and Protection Fund",
+            "Prime Minister's National Relief Fund",
             "The Consolidated Fund of India directly",
             "The issuing company",
-            "SEBI's general fund for enforcement costs"
+            "SEBI's general fund for enforcement costs",
+            "Investor Education and Protection Fund"
           ],
-          "answer": 0,
-          "why": "Sec 38(4) sends disgorged amounts to the IEPF."
+          "answer": 4,
+          "why": "Sec 38(4) sends disgorged amounts to the IEPF.",
+          "was": 0
         },
         {
           "q": "A company has allotted privately placed shares but has not filed the return of allotment. It may:",
@@ -308,7 +326,8 @@
             "Use the money with Board approval",
             "Use the money freely after allotment",
             "Use up to 50% of the money",
-            "Not yet use the money"
+            "Not yet use the money",
+            "Use the money with the Registrar's consent"
           ],
           "answer": 3,
           "why": "The proviso to Sec 42(4) requires both allotment and filing before use."
@@ -319,7 +338,8 @@
             "1, 2 and 3",
             "1 and 3 only",
             "1 and 2 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "2 only"
           ],
           "answer": 2,
           "why": "With intent to defraud, Sec 35(3) makes liability personal and unlimited."
@@ -416,13 +436,15 @@
         {
           "q": "Securities premium can NOT be used for:",
           "options": [
-            "Paying a cash dividend",
+            "Writing off commission on a share issue",
             "Buying back shares",
             "Writing off preliminary expenses",
-            "Issuing fully paid bonus shares"
+            "Issuing fully paid bonus shares",
+            "Paying a cash dividend"
           ],
-          "answer": 0,
-          "why": "Sec 52(2) lists five uses. Cash dividend is not one of them."
+          "answer": 4,
+          "why": "Sec 52(2) lists five uses. Cash dividend is not one of them.",
+          "was": 0
         },
         {
           "q": "Preference shares of ₹10 lakh nominal are redeemed at par, with ₹6 lakh coming from a fresh issue of shares. The transfer to CRR is:",
@@ -430,7 +452,8 @@
             "₹10 lakh",
             "Nil",
             "₹6 lakh",
-            "₹4 lakh"
+            "₹4 lakh",
+            "₹16 lakh"
           ],
           "answer": 3,
           "why": "CRR covers only the nominal value redeemed out of profits: 10 − 6."
@@ -441,7 +464,8 @@
             "1, 2 and 3",
             "1 and 2 only",
             "2 and 3 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "2 only"
           ],
           "answer": 1,
           "why": "Sec 53 has only the sweat equity and debt-conversion exceptions."
@@ -452,7 +476,8 @@
             "3 years or more",
             "1 year or more",
             "2 years or more",
-            "2 consecutive quarters"
+            "2 consecutive quarters",
+            "18 months or more"
           ],
           "answer": 2,
           "why": "Second proviso to Sec 47(2)."
@@ -463,7 +488,8 @@
             "21 days",
             "30 days",
             "3 months",
-            "60 days"
+            "60 days",
+            "45 days"
           ],
           "answer": 0,
           "why": "Sec 48(2): 10% or more may apply within 21 days, and the variation waits for confirmation."
@@ -474,7 +500,8 @@
             "Ordinary tenure cannot exceed 20 years",
             "CRR may be used to issue bonus shares",
             "Partly paid preference shares may be redeemed out of profits",
-            "Irredeemable preference shares cannot be issued"
+            "Irredeemable preference shares cannot be issued",
+            "Infrastructure companies may issue them for up to 30 years"
           ],
           "answer": 2,
           "why": "Sec 55(2)(b): only fully paid preference shares can be redeemed."
@@ -485,10 +512,12 @@
             "₹4 crore",
             "₹10 crore",
             "₹3 crore",
+            "₹2 crore",
             "₹5 crore issue value"
           ],
-          "answer": 3,
-          "why": "15% of ₹20 crore is ₹3 crore. The rule takes the higher of that and ₹5 crore."
+          "answer": 4,
+          "why": "15% of ₹20 crore is ₹3 crore. The rule takes the higher of that and ₹5 crore.",
+          "was": 3
         },
         {
           "q": "The voting power of shares with differential rights may go up to:",
@@ -496,7 +525,8 @@
             "26% of total voting power",
             "74% of total voting power",
             "49% of total voting power",
-            "50% of paid-up capital"
+            "50% of paid-up capital",
+            "75% of total voting power"
           ],
           "answer": 1,
           "why": "Rule 4 was relaxed in 2019 from 26% to 74%, and the base is voting power."
@@ -625,11 +655,13 @@
           "options": [
             "15 days",
             "3 days",
-            "7 days",
-            "21 days"
+            "10 days",
+            "21 days",
+            "7 days"
           ],
-          "answer": 2,
-          "why": "Rule 12A prescribes 7 days, using the power added to Sec 62. Three days is the notice period."
+          "answer": 4,
+          "why": "Rule 12A prescribes 7 days, using the power added to Sec 62. Three days is the notice period.",
+          "was": 2
         },
         {
           "q": "Debentures were allotted on 1 January. Certificates must be delivered within:",
@@ -637,7 +669,8 @@
             "3 months",
             "2 months",
             "1 month",
-            "6 months"
+            "6 months",
+            "1 year"
           ],
           "answer": 3,
           "why": "Sec 56(4)(d). Two months applies to shares and one month to transfers."
@@ -648,7 +681,8 @@
             "Capital redemption reserve",
             "Revaluation reserve",
             "Free reserves",
-            "Securities premium"
+            "Securities premium",
+            "General reserve"
           ],
           "answer": 1,
           "why": "The proviso to Sec 63(1) bars capitalising revaluation reserves."
@@ -659,7 +693,8 @@
             "1 and 2 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "2 and 3 only"
+            "2 and 3 only",
+            "2 only"
           ],
           "answer": 0,
           "why": "The proviso to Sec 66(2) presumes NO objection after 3 months."
@@ -670,7 +705,8 @@
             "30 days of refusal",
             "60 days of refusal",
             "90 days of refusal",
-            "45 days of refusal"
+            "45 days of refusal",
+            "15 days of refusal"
           ],
           "answer": 1,
           "why": "Sec 58(4). Ninety days applies when no intimation is received; 30 days applies to private companies."
@@ -681,7 +717,8 @@
             "A legal representative may transfer a deceased member's shares",
             "Transmission arises by operation of law",
             "Transmission requires an executed instrument of transfer",
-            "Transfer needs a stamped instrument"
+            "Transfer needs a stamped instrument",
+            "A transfer deed must reach the company within 60 days of execution"
           ],
           "answer": 2,
           "why": "Sec 56(2) allows transmission on intimation alone."
@@ -692,7 +729,8 @@
             "A special resolution and a registered valuer's report",
             "Tribunal approval",
             "A Board resolution and CA certificate",
-            "An ordinary resolution only"
+            "An ordinary resolution only",
+            "Prior approval of the Registrar"
           ],
           "answer": 0,
           "why": "Sec 62(1)(c) requires both."
@@ -703,10 +741,12 @@
             "True only for listed companies",
             "True for every company",
             "True only above 10%",
+            "True only when debt is outstanding",
             "False, as Sec 66(6) excludes it"
           ],
-          "answer": 3,
-          "why": "Sec 66 does not apply to a buyback under Sec 68."
+          "answer": 4,
+          "why": "Sec 66 does not apply to a buyback under Sec 68.",
+          "was": 3
         }
       ],
       "traps": [
@@ -823,7 +863,8 @@
             "6 months",
             "3 years",
             "1 year",
-            "3 months"
+            "3 months",
+            "2 years"
           ],
           "answer": 0,
           "why": "Sec 68(8). The 1-year bar is on the next buyback offer."
@@ -834,7 +875,8 @@
             "₹10 crore",
             "₹100 crore",
             "₹75 crore",
-            "₹40 crore"
+            "₹40 crore",
+            "₹30 crore"
           ],
           "answer": 3,
           "why": "10% of (100 + 300). Free reserves include securities premium for Sec 68."
@@ -845,7 +887,8 @@
             "Proceeds of a preference share issue",
             "Proceeds of an earlier issue of equity shares",
             "Free reserves",
-            "Securities premium"
+            "Securities premium",
+            "General reserve"
           ],
           "answer": 1,
           "why": "The proviso to Sec 68(1) bars proceeds of an earlier issue of the same kind."
@@ -856,7 +899,8 @@
             "1 and 2 only",
             "1, 2 and 3",
             "2 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 and 3 only"
           ],
           "answer": 2,
           "why": "Voting rights are barred outright, and listed companies have been exempt from the reserve since 2019."
@@ -867,7 +911,8 @@
             "After 1 year from the default ceasing",
             "Immediately",
             "After 3 years from its ceasing",
-            "After 5 years from the default ceasing"
+            "After 5 years from the default ceasing",
+            "After 2 years from its ceasing"
           ],
           "answer": 2,
           "why": "Proviso to Sec 70(1): remedied, and 3 years must have passed."
@@ -876,12 +921,14 @@
           "q": "Which statement about buyback is INCORRECT?",
           "options": [
             "Articles must authorise it",
-            "It may be routed through a subsidiary company",
+            "Shares bought back must be extinguished within 7 days",
             "Shares must be fully paid",
-            "A solvency declaration is required"
+            "A solvency declaration is required",
+            "It may be routed through a subsidiary company"
           ],
-          "answer": 1,
-          "why": "Sec 70(1)(a) prohibits purchase through any subsidiary."
+          "answer": 4,
+          "why": "Sec 70(1)(a) prohibits purchase through any subsidiary.",
+          "was": 1
         },
         {
           "q": "Shares of ₹50 lakh nominal value were bought back for ₹90 lakh out of free reserves. The transfer to CRR is:",
@@ -889,7 +936,8 @@
             "₹50 lakh",
             "Nil",
             "₹90 lakh",
-            "₹40 lakh"
+            "₹40 lakh",
+            "₹1.4 crore"
           ],
           "answer": 0,
           "why": "Sec 69 uses the nominal value, not the price paid."
@@ -900,7 +948,8 @@
             "A whole-time director, up to 6 months' salary",
             "The CFO, up to 12 months' salary",
             "Any shareholder with Board approval",
-            "A non-KMP employee, up to 6 months' salary"
+            "A non-KMP employee, up to 6 months' salary",
+            "An independent director, up to 3 months' sitting fees"
           ],
           "answer": 3,
           "why": "Sec 67(3)(c) excludes directors and key managerial personnel."
@@ -909,12 +958,14 @@
           "q": "The debt test after a buyback requires debt to be no more than:",
           "options": [
             "Twice paid-up equity capital alone",
-            "Twice paid-up capital and free reserves",
+            "Three times paid-up capital and free reserves",
             "Three times net worth",
-            "Equal to paid-up capital and free reserves"
+            "Equal to paid-up capital and free reserves",
+            "Twice paid-up capital and free reserves"
           ],
-          "answer": 1,
-          "why": "Sec 68(2)(d) counts secured and unsecured debt."
+          "answer": 4,
+          "why": "Sec 68(2)(d) counts secured and unsecured debt.",
+          "was": 1
         }
       ],
       "traps": [
@@ -1018,13 +1069,15 @@
         {
           "q": "A dividend was declared on 1 September. Counting from declaration, by which day must any unpaid amount be in the Unpaid Dividend Account?",
           "options": [
-            "Day 37",
+            "Day 45",
             "Day 12",
             "Day 30",
-            "Day 35"
+            "Day 35",
+            "Day 37"
           ],
-          "answer": 0,
-          "why": "30 days to pay plus 7 days to transfer. The 5-day deposit is a separate step."
+          "answer": 4,
+          "why": "30 days to pay plus 7 days to transfer. The 5-day deposit is a separate step.",
+          "was": 0
         },
         {
           "q": "Which interest rate applies when a declared dividend is not paid within 30 days?",
@@ -1032,7 +1085,8 @@
             "12% p.a.",
             "15% p.a.",
             "9% p.a. simple",
-            "18% p.a. simple"
+            "18% p.a. simple",
+            "24% p.a."
           ],
           "answer": 3,
           "why": "Sec 127. The 12% rate in Sec 124(3) is for late transfer to the Unpaid Dividend Account."
@@ -1042,11 +1096,13 @@
           "options": [
             "Revaluation gains are excluded from profit",
             "A company defaulting on deposits cannot declare equity dividend",
-            "A company must transfer 10% of profit to reserves before dividend",
-            "Interim dividend is declared by the Board"
+            "Past undistributed profits can fund a dividend",
+            "Interim dividend is declared by the Board",
+            "A company must transfer 10% of profit to reserves before dividend"
           ],
-          "answer": 2,
-          "why": "Transfer to reserves is voluntary under the first proviso to Sec 123(1)."
+          "answer": 4,
+          "why": "Transfer to reserves is voluntary under the first proviso to Sec 123(1).",
+          "was": 2
         },
         {
           "q": "A company is in loss up to the latest quarter. Its last three dividend rates were 10%, 12% and 14%. The highest interim rate is:",
@@ -1054,7 +1110,8 @@
             "Nil",
             "10%",
             "12%",
-            "14%"
+            "14%",
+            "13%"
           ],
           "answer": 2,
           "why": "Proviso to Sec 123(3): the average of the 3 preceding years."
@@ -1065,7 +1122,8 @@
             "1 and 2 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 0,
           "why": "The proviso to Sec 124(6) lets the claimant recover the shares."
@@ -1076,7 +1134,8 @@
             "₹7.5 crore",
             "₹3 crore",
             "₹5 crore",
-            "₹8 crore"
+            "₹8 crore",
+            "₹10 crore"
           ],
           "answer": 3,
           "why": "Rule 3: one-tenth of paid-up capital plus free reserves, that is 10% of ₹80 crore."
@@ -1087,7 +1146,8 @@
             "Are transferred in proportion",
             "Are not transferred to the IEPF",
             "Are cancelled",
-            "Are transferred to the IEPF"
+            "Are transferred to the IEPF",
+            "Go to a company suspense account"
           ],
           "answer": 1,
           "why": "The Explanation to Sec 124(6) requires 7 CONSECUTIVE unclaimed years."
@@ -1098,7 +1158,8 @@
             "There is a dispute about the right to receive it",
             "The company has a temporary cash shortage",
             "The Board later withdrew its recommendation",
-            "The AGM was adjourned"
+            "The AGM was adjourned",
+            "The dividend bank account was opened late"
           ],
           "answer": 0,
           "why": "Sec 127 proviso (c). Lack of cash is not a listed excuse."
@@ -1223,7 +1284,8 @@
             "60 days at an EGM",
             "90 days at an EGM",
             "30 days at an EGM",
-            "The first AGM"
+            "The first AGM",
+            "45 days at an EGM"
           ],
           "answer": 1,
           "why": "Sec 139(6). Sixty days applies to a government company under Sec 139(7)."
@@ -1234,7 +1296,8 @@
             "Special resolution only",
             "Board resolution and Tribunal approval",
             "Ordinary resolution with special notice",
-            "Special resolution and prior Central Government approval"
+            "Special resolution and prior Central Government approval",
+            "Ordinary resolution and Tribunal approval"
           ],
           "answer": 3,
           "why": "Sec 140(1). A director, by contrast, goes by ordinary resolution under Sec 169."
@@ -1245,7 +1308,8 @@
             "1 and 3 only",
             "2 and 3 only",
             "1 and 2 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "2 only"
           ],
           "answer": 2,
           "why": "The gap is 5 years. Three years is the gap for independent directors."
@@ -1255,22 +1319,26 @@
           "options": [
             "Board fills it in 30 days and no approval is needed",
             "Members alone fill it in an EGM within 60 days",
-            "Board fills it in 30 days and members approve within 3 months",
-            "CAG fills it in 30 days"
+            "Board fills it in 60 days and the Registrar approves",
+            "CAG fills it in 30 days",
+            "Board fills it in 30 days and members approve within 3 months"
           ],
-          "answer": 2,
-          "why": "Sec 139(8)(i) adds member approval when the cause is resignation."
+          "answer": 4,
+          "why": "Sec 139(8)(i) adds member approval when the cause is resignation.",
+          "was": 2
         },
         {
           "q": "Which person is NOT disqualified as auditor?",
           "options": [
-            "One whose relative holds shares of ₹80,000 face value",
+            "A business partner of an officer of the company",
             "One indebted to the company for ₹6 lakh",
             "An employee of the company",
-            "One convicted of fraud 7 years ago"
+            "One convicted of fraud 7 years ago",
+            "One whose relative holds shares of ₹80,000 face value"
           ],
-          "answer": 0,
-          "why": "Rule 10 allows a relative up to ₹1 lakh face value."
+          "answer": 4,
+          "why": "Rule 10 allows a relative up to ₹1 lakh face value.",
+          "was": 0
         },
         {
           "q": "Which statement about auditor appointment and rotation is INCORRECT?",
@@ -1278,7 +1346,8 @@
             "ADT-1 is filed within 15 days",
             "The Board can fix the first auditor's pay",
             "An LLP can be appointed auditor",
-            "Members must ratify the auditor's appointment at every AGM"
+            "Members must ratify the auditor's appointment at every AGM",
+            "The first auditor holds office till the end of the first AGM"
           ],
           "answer": 3,
           "why": "The ratification proviso to Sec 139(1) has been omitted."
@@ -1289,7 +1358,8 @@
             "₹20 crore",
             "₹50 crore",
             "₹10 crore",
-            "₹100 crore"
+            "₹100 crore",
+            "₹25 crore"
           ],
           "answer": 1,
           "why": "Rule 5. ₹10 crore is the unlisted PUBLIC company trigger."
@@ -1300,7 +1370,8 @@
             "90 days from its start",
             "60 days from its start",
             "180 days from its start",
-            "30 days from the AGM"
+            "30 days from the AGM",
+            "120 days from its start"
           ],
           "answer": 2,
           "why": "Sec 139(5). Sixty days is for the FIRST auditor."
@@ -1410,7 +1481,8 @@
             "Report to SEBI within 15 days",
             "Report to the Board or Audit Committee within 2 days",
             "Resign and file ADT-3",
-            "Report to the Central Government within 2 days"
+            "Report to the Central Government within 2 days",
+            "Report to the Registrar within 7 days"
           ],
           "answer": 1,
           "why": "Rule 13: Board first (2 days), reply (45 days), then the Government (15 days)."
@@ -1421,7 +1493,8 @@
             "Internal audit",
             "Actuarial services",
             "Management services",
-            "Tax advisory services"
+            "Tax advisory services",
+            "Design of a financial information system"
           ],
           "answer": 3,
           "why": "Tax work is absent from the list, though it still needs Board or Audit Committee approval."
@@ -1432,7 +1505,8 @@
             "1 and 3 only",
             "1 and 2 only",
             "2 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 0,
           "why": "The first proviso to Sec 148(3) bars the statutory auditor."
@@ -1441,23 +1515,27 @@
           "q": "An auditor of an unlisted company failed to report a ₹3 crore fraud. The penalty is:",
           "options": [
             "₹50,000",
-            "₹1 lakh",
+            "₹10 lakh",
             "₹25 lakh",
-            "₹5 lakh"
+            "₹5 lakh",
+            "₹1 lakh"
           ],
-          "answer": 1,
-          "why": "Sec 143(15): ₹5 lakh applies only to listed companies."
+          "answer": 4,
+          "why": "Sec 143(15): ₹5 lakh applies only to listed companies.",
+          "was": 1
         },
         {
           "q": "Which statement about an auditor's powers and duties is INCORRECT?",
           "options": [
-            "The auditor may offer internal audit services to the holding company",
+            "The auditor can ask officers for information and explanations",
             "The auditor can access books at all times",
             "The auditor may send a qualified representative to the general meeting",
-            "Adverse remarks are read at the general meeting"
+            "Adverse remarks are read at the general meeting",
+            "The auditor may offer internal audit services to the holding company"
           ],
-          "answer": 0,
-          "why": "Sec 144 covers the company, its holding company and its subsidiary."
+          "answer": 4,
+          "why": "Sec 144 covers the company, its holding company and its subsidiary.",
+          "was": 0
         },
         {
           "q": "Fraud of ₹40 lakh by an employee is found. It must be:",
@@ -1465,7 +1543,8 @@
             "Mentioned only in working papers",
             "Reported to the Tribunal",
             "Reported to the Central Government in 60 days",
-            "Reported to the Board or Audit Committee within 2 days"
+            "Reported to the Board or Audit Committee within 2 days",
+            "Reported to SEBI within 15 days"
           ],
           "answer": 3,
           "why": "Below ₹1 crore the matter stays with the Board and is disclosed in the Board's report."
@@ -1476,7 +1555,8 @@
             "₹8 lakh",
             "₹1 lakh",
             "₹4 lakh",
-            "₹5 lakh"
+            "₹5 lakh",
+            "₹2 lakh"
           ],
           "answer": 2,
           "why": "Sec 147(2): ₹5 lakh or 4 times remuneration, whichever is LESS."
@@ -1487,7 +1567,8 @@
             "180 days",
             "60 days",
             "30 days",
-            "90 days"
+            "90 days",
+            "45 days"
           ],
           "answer": 1,
           "why": "Sec 143(6)."
@@ -1602,10 +1683,12 @@
             "2",
             "3",
             "5",
+            "6",
             "4"
           ],
-          "answer": 3,
-          "why": "One-third of 10 is 3.33, and the Explanation to Sec 149(4) rounds any fraction to one."
+          "answer": 4,
+          "why": "One-third of 10 is 3.33, and the Explanation to Sec 149(4) rounds any fraction to one.",
+          "was": 3
         },
         {
           "q": "To have 17 directors, a company needs:",
@@ -1613,7 +1696,8 @@
             "A special resolution",
             "An ordinary resolution",
             "Central Government approval",
-            "Tribunal approval"
+            "Tribunal approval",
+            "SEBI's approval"
           ],
           "answer": 0,
           "why": "First proviso to Sec 149(1). No government approval is needed."
@@ -1624,7 +1708,8 @@
             "They may receive profit commission if members approve",
             "They may be paid sitting fees",
             "They may receive stock options with member approval",
-            "They do not retire by rotation"
+            "They do not retire by rotation",
+            "They must meet at least once a year without the executives"
           ],
           "answer": 2,
           "why": "Sec 149(9) bars stock options outright."
@@ -1635,7 +1720,8 @@
             "May join as a non-executive director",
             "Cannot be associated with the company in any capacity",
             "May act as a consultant",
-            "May join a third term by special resolution"
+            "May join a third term by special resolution",
+            "May become managing director with the NRC's consent"
           ],
           "answer": 1,
           "why": "The proviso to Sec 149(11) bars direct and indirect association."
@@ -1646,7 +1732,8 @@
             "1, 2 and 3",
             "2 and 3 only",
             "1 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "2 only"
           ],
           "answer": 3,
           "why": "Rule 7 allows no reappointment."
@@ -1656,11 +1743,13 @@
           "options": [
             "500",
             "1,000",
-            "600",
-            "100"
+            "300",
+            "100",
+            "600"
           ],
-          "answer": 2,
-          "why": "Rule 7: 1,000 or one-tenth, whichever is LOWER."
+          "answer": 4,
+          "why": "Rule 7: 1,000 or one-tenth, whichever is LOWER.",
+          "was": 2
         },
         {
           "q": "An unlisted public company must have a woman director when its turnover is at least:",
@@ -1668,7 +1757,8 @@
             "₹300 crore",
             "₹500 crore",
             "₹1,000 crore",
-            "₹100 crore"
+            "₹100 crore",
+            "₹250 crore"
           ],
           "answer": 0,
           "why": "Rule 3. ₹100 crore is the paid-up capital trigger."
@@ -1679,7 +1769,8 @@
             "An ordinary resolution",
             "A Board resolution only",
             "Approval of the NRC only",
-            "A special resolution"
+            "A special resolution",
+            "Unanimous Board approval"
           ],
           "answer": 3,
           "why": "Sec 149(10)."
@@ -1778,7 +1869,8 @@
             "6",
             "9",
             "8",
-            "4"
+            "4",
+            "3"
           ],
           "answer": 0,
           "why": "Independent directors are excluded: two-thirds of 9 is 6."
@@ -1789,7 +1881,8 @@
             "4",
             "3",
             "2",
-            "6"
+            "6",
+            "1"
           ],
           "answer": 2,
           "why": "Sec 152(6)(c): one-third of the rotational directors."
@@ -1800,7 +1893,8 @@
             "Director 30 days, company 7 days",
             "Director 1 month, company 15 days",
             "Director 15 days, company 1 month",
-            "Director 1 month, company 30 days"
+            "Director 1 month, company 30 days",
+            "Director 7 days, company 15 days"
           ],
           "answer": 1,
           "why": "Sec 156 gives the director one month; Sec 157 gives the company 15 days."
@@ -1811,7 +1905,8 @@
             "50% of valid votes",
             "25% of valid votes",
             "One-third of valid votes",
-            "10% of valid votes"
+            "10% of valid votes",
+            "5% of valid votes"
           ],
           "answer": 1,
           "why": "Sec 160(1)."
@@ -1822,7 +1917,8 @@
             "The longest-serving directors retire first",
             "A retiring director may be reappointed at the AGM",
             "Consent is filed within 30 days",
-            "A person may hold two DINs if director in two groups"
+            "A person may hold two DINs if director in two groups",
+            "One-third of rotational directors retire at each AGM"
           ],
           "answer": 3,
           "why": "Sec 155 prohibits a second DIN."
@@ -1833,7 +1929,8 @@
             "Once every third financial year",
             "Every financial year",
             "Only once, on first appointment",
-            "Once every fifth financial year"
+            "Once every fifth financial year",
+            "Once every second financial year"
           ],
           "answer": 0,
           "why": "The 2025 amendment took effect on 31 March 2026."
@@ -1843,11 +1940,13 @@
           "options": [
             "Deemed retired",
             "Appointed as additional director",
-            "Deemed reappointed",
-            "Appointed by the Tribunal"
+            "Retained only until the next Board meeting",
+            "Appointed by the Tribunal",
+            "Deemed reappointed"
           ],
-          "answer": 2,
-          "why": "Sec 152(7)(b), unless an exception applies, such as a lost resolution or unwillingness."
+          "answer": 4,
+          "why": "Sec 152(7)(b), unless an exception applies, such as a lost resolution or unwillingness.",
+          "was": 2
         },
         {
           "q": "Consider the following:\n1. An independent director's candidature needs a ₹1 lakh deposit.\n2. A director recommended by the NRC is exempt from the deposit.\n3. Notice must be left 14 days before the meeting.\nWhich are correct?",
@@ -1855,7 +1954,8 @@
             "1 and 3 only",
             "1 and 2 only",
             "2 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "3 only"
           ],
           "answer": 2,
           "why": "The proviso to Sec 160(1) exempts independent directors."
@@ -1981,7 +2081,8 @@
             "Becomes vacant",
             "Continues until the next AGM",
             "Becomes vacant only with a special resolution",
-            "Continues, as leave was granted"
+            "Continues, as leave was granted",
+            "Becomes vacant only after a Tribunal order"
           ],
           "answer": 0,
           "why": "Sec 167(1)(b) applies \"with or without seeking leave of absence\"."
@@ -1992,7 +2093,8 @@
             "X, Y and Z",
             "None of them",
             "X only",
-            "Y and Z, but not X"
+            "Y and Z, but not X",
+            "X and Y, but not Z"
           ],
           "answer": 3,
           "why": "Proviso to Sec 167(1)(a): all companies other than the one in default."
@@ -2003,7 +2105,8 @@
             "Office ends when the original returns to India",
             "One person may be alternate for two directors of the same company",
             "The original must be away for at least 3 months",
-            "An alternate for an independent director must qualify as independent"
+            "An alternate for an independent director must qualify as independent",
+            "The articles or the members must authorise the appointment"
           ],
           "answer": 1,
           "why": "Sec 161(2) allows a person to be alternate for only one director."
@@ -2014,7 +2117,8 @@
             "11",
             "2",
             "1",
-            "3"
+            "3",
+            "None"
           ],
           "answer": 2,
           "why": "The overall limit of 20 leaves room for 3, but the public company cap of 10 leaves room for only 1."
@@ -2025,7 +2129,8 @@
             "Tribunal approval",
             "An ordinary resolution with special notice",
             "A special resolution without special notice",
-            "A Board resolution with special notice"
+            "A Board resolution with special notice",
+            "Consent of three-fourths of the directors"
           ],
           "answer": 1,
           "why": "Sec 169(1) and (2). A special resolution is needed only for a second-term independent director."
@@ -2036,7 +2141,8 @@
             "2 and 3 only",
             "1 and 2 only",
             "1, 2 and 3",
-            "1 and 3 only"
+            "1 and 3 only",
+            "2 only"
           ],
           "answer": 0,
           "why": "Sec 161(1) excludes a person who failed to get appointed."
@@ -2047,7 +2153,8 @@
             "Barred only in listed companies",
             "Barred for 5 years after the sentence",
             "Barred for 10 years",
-            "Ineligible in any company for ever"
+            "Ineligible in any company for ever",
+            "Barred only until the sentence ends"
           ],
           "answer": 3,
           "why": "Proviso to Sec 164(1)(d): 7 years or more."
@@ -2055,13 +2162,15 @@
         {
           "q": "A single resolution appointing three directors was passed without prior unanimous agreement and nobody objected. It is:",
           "options": [
-            "Void",
+            "Valid for the first of the three only",
             "Valid",
             "Valid if ratified by the Board",
-            "Voidable at the members' option"
+            "Voidable at the members' option",
+            "Void"
           ],
-          "answer": 0,
-          "why": "Sec 162(2): void whether or not anyone objected."
+          "answer": 4,
+          "why": "Sec 162(2): void whether or not anyone objected.",
+          "was": 0
         },
         {
           "q": "A resignation letter is dated 1 June, states 10 June, and is received on 15 June. It takes effect on:",
@@ -2069,7 +2178,8 @@
             "The next Board meeting",
             "15 June",
             "10 June",
-            "1 June"
+            "1 June",
+            "30 days after receipt"
           ],
           "answer": 1,
           "why": "Sec 168(2): the later of receipt and the date stated."
@@ -2174,7 +2284,8 @@
             "2",
             "3",
             "4",
-            "5"
+            "5",
+            "6"
           ],
           "answer": 2,
           "why": "Total strength is 10 and a third is 3.33, rounded up to 4."
@@ -2185,7 +2296,8 @@
             "4",
             "1",
             "3",
-            "2"
+            "2",
+            "No quorum is prescribed"
           ],
           "answer": 3,
           "why": "One-third is 1.33, rounded to 2, and the floor is also 2."
@@ -2196,10 +2308,12 @@
             "Four Board meetings a year are needed",
             "Notice may be sent by email",
             "The gap cannot exceed 120 days",
+            "At least 7 days' notice is normally required",
             "Directors attending by video do not count for quorum"
           ],
-          "answer": 3,
-          "why": "Sec 174(1) counts video participation."
+          "answer": 4,
+          "why": "Sec 174(1) counts video participation.",
+          "was": 3
         },
         {
           "q": "A small company held Board meetings on 10 March and 20 May only. It is:",
@@ -2207,7 +2321,8 @@
             "Compliant",
             "Non-compliant only on number",
             "Non-compliant on two counts",
-            "Non-compliant only on the gap"
+            "Non-compliant only on the gap",
+            "Compliant if the Registrar condones it"
           ],
           "answer": 2,
           "why": "Both meetings fall in the first half, and the gap is under 90 days."
@@ -2218,7 +2333,8 @@
             "All 3 non-interested directors",
             "Non-interested directors present, at least 2",
             "Any 3 directors, interested or not",
-            "All 9 directors, with interest disclosed"
+            "All 9 directors, with interest disclosed",
+            "The 3 non-interested directors plus the chairperson"
           ],
           "answer": 1,
           "why": "Sec 174(3) applies when interested directors reach two-thirds."
@@ -2229,7 +2345,8 @@
             "1 and 2 only",
             "2 and 3 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "2 only"
           ],
           "answer": 0,
           "why": "Sec 175 needs a majority, not unanimity."
@@ -2240,7 +2357,8 @@
             "Final only once an independent director ratifies them",
             "Final after 7 days if no director objects",
             "Void",
-            "Final at once, because the business was urgent"
+            "Final at once, because the business was urgent",
+            "Final once the Registrar is informed"
           ],
           "answer": 0,
           "why": "Second proviso to Sec 173(3)."
@@ -2251,7 +2369,8 @@
             "₹2 crore and ₹20 crore",
             "₹4 crore and ₹40 crore",
             "₹50 crore and ₹250 crore",
-            "₹10 crore and ₹100 crore"
+            "₹10 crore and ₹100 crore",
+            "₹5 crore and ₹50 crore"
           ],
           "answer": 3,
           "why": "Both limits must be met together. ₹4 crore and ₹40 crore were the 2022 limits."
@@ -2407,7 +2526,8 @@
             "₹180 crore",
             "₹120 crore",
             "₹200 crore",
-            "₹300 crore"
+            "₹300 crore",
+            "₹250 crore"
           ],
           "answer": 2,
           "why": "60% of 300 is 180; 100% of (150 + 50) is 200. The higher applies."
@@ -2418,7 +2538,8 @@
             "At least half must be independent",
             "The company chairperson may chair it if non-executive",
             "It needs at least three non-executive directors",
-            "It frames the remuneration policy"
+            "It frames the remuneration policy",
+            "It identifies persons qualified to become directors"
           ],
           "answer": 1,
           "why": "The proviso to Sec 178(1) bars the company chairperson from chairing it, executive or not."
@@ -2429,7 +2550,8 @@
             "Spend it, with no CSR Committee",
             "Form a CSR Committee of three",
             "Carry it forward to next year",
-            "Transfer it to the PM's fund"
+            "Transfer it to the PM's fund",
+            "Form a CSR Committee with one independent director"
           ],
           "answer": 0,
           "why": "Sec 135(9) drops only the committee when the amount is ₹50 lakh or less."
@@ -2440,7 +2562,8 @@
             "1 and 3 only",
             "1, 2 and 3",
             "1 and 2 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 2,
           "why": "Issuing debentures within limits is a Board power under Sec 179."
@@ -2451,7 +2574,8 @@
             "A special account by 30 April",
             "Next year's CSR budget",
             "The IEPF by 30 June",
-            "A Schedule VII fund by 30 September"
+            "A Schedule VII fund by 30 September",
+            "A special account by 30 September"
           ],
           "answer": 3,
           "why": "Second proviso to Sec 135(5): 6 months. The 30-day account is for ongoing projects."
@@ -2462,7 +2586,8 @@
             "Tribunal approval",
             "No approval under that section",
             "An ordinary resolution",
-            "A special resolution"
+            "A special resolution",
+            "Prior consent of the Registrar"
           ],
           "answer": 1,
           "why": "Fourth proviso to Sec 188(1). Audit Committee rules may still apply."
@@ -2473,7 +2598,8 @@
             "₹5 lakh",
             "₹1 crore",
             "₹1 lakh",
-            "₹25 lakh"
+            "₹25 lakh",
+            "₹50 lakh"
           ],
           "answer": 3,
           "why": "Sec 188(5): ₹25 lakh listed, ₹5 lakh other."
@@ -2482,12 +2608,14 @@
           "q": "Which is prohibited outright under Sec 185, even with a special resolution?",
           "options": [
             "A loan to a private company where a director is a member",
-            "A loan to a director's spouse",
+            "A guarantee for a subsidiary's bank loan",
             "A loan to the managing director under a scheme for all employees",
-            "A loan to a wholly owned subsidiary"
+            "A loan to a wholly owned subsidiary",
+            "A loan to a director's spouse"
           ],
-          "answer": 1,
-          "why": "Sec 185(1) bans loans to a director's relative. The others fall in Sec 185(2) or (3)."
+          "answer": 4,
+          "why": "Sec 185(1) bans loans to a director's relative. The others fall in Sec 185(2) or (3).",
+          "was": 1
         },
         {
           "q": "A managing director's current term ends on 31 March 2028. The earliest valid reappointment date is:",
@@ -2495,7 +2623,8 @@
             "31 March 2026",
             "1 January 2028",
             "31 March 2027",
-            "30 September 2027"
+            "30 September 2027",
+            "31 December 2027"
           ],
           "answer": 2,
           "why": "Sec 196(2): not earlier than one year before the term expires."
@@ -2506,7 +2635,8 @@
             "Related party services of ₹55 crore",
             "Property purchase from a related party of ₹15 crore",
             "Related party sale of goods of ₹40 crore",
-            "Office of profit at ₹2 lakh a month"
+            "Office of profit at ₹2 lakh a month",
+            "Leasing property to a related party for ₹30 crore"
           ],
           "answer": 0,
           "why": "Services limit is 10% of turnover (₹50 crore). Property limit is 10% of net worth (₹20 crore)."
@@ -2602,7 +2732,8 @@
             "120 days",
             "60 days",
             "90 days",
-            "45 days"
+            "45 days",
+            "180 days"
           ],
           "answer": 2,
           "why": "Sec 421(3): 45 days plus a further period of up to 45 days."
@@ -2613,7 +2744,8 @@
             "Any ground with NCLAT's leave",
             "Quantum of penalty only",
             "Questions of fact and law",
-            "A question of law only"
+            "A question of law only",
+            "Any finding of fact"
           ],
           "answer": 3,
           "why": "Sec 423."
@@ -2624,7 +2756,8 @@
             "NCLT may rectify its order even while it is under appeal",
             "Only mistakes apparent from the record can be rectified",
             "Rectification is allowed within 2 years",
-            "Parties can point out the mistake"
+            "Parties can point out the mistake",
+            "A copy of every order goes to the parties"
           ],
           "answer": 0,
           "why": "Proviso to Sec 420(2): no amendment once an appeal has been preferred."
@@ -2635,7 +2768,8 @@
             "1 and 3 only",
             "2 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "3 only"
           ],
           "answer": 1,
           "why": "Sec 424(1) frees it from the Code; Sec 424(2) gives civil court powers."
@@ -2646,7 +2780,8 @@
             "Maintainable in the High Court",
             "Maintainable within 45 days",
             "Maintainable with NCLAT's leave",
-            "Not maintainable"
+            "Not maintainable",
+            "Maintainable in the Supreme Court"
           ],
           "answer": 3,
           "why": "Sec 421(2)."
@@ -2657,7 +2792,8 @@
             "Securities Appellate Tribunal",
             "NCLT",
             "NCLAT",
-            "High Court"
+            "High Court",
+            "Supreme Court"
           ],
           "answer": 2,
           "why": "Sec 410(a). SAT hears appeals from SEBI."
@@ -2668,7 +2804,8 @@
             "90 days",
             "180 days",
             "45 days",
-            "60 days"
+            "60 days",
+            "30 days"
           ],
           "answer": 0,
           "why": "Sec 422(2), after recording reasons."
@@ -2677,12 +2814,14 @@
           "q": "A civil court granted an injunction against action taken under NCLT's powers. This is:",
           "options": [
             "Valid for 30 days",
-            "Barred by Sec 430",
+            "Valid until NCLAT sets it aside",
             "Valid if the claim exceeds ₹1 crore",
-            "Valid with NCLT's consent"
+            "Valid with NCLT's consent",
+            "Barred by Sec 430"
           ],
-          "answer": 1,
-          "why": "Sec 430 bars both jurisdiction and injunctions."
+          "answer": 4,
+          "why": "Sec 430 bars both jurisdiction and injunctions.",
+          "was": 1
         },
         {
           "q": "Consider the following pairs:\n1. Sec 408 – NCLT\n2. Sec 410 – NCLAT\n3. Sec 425 – Appeal to Supreme Court\nWhich are correct?",
@@ -2690,7 +2829,8 @@
             "1, 2 and 3",
             "1 and 2 only",
             "2 and 3 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "1 only"
           ],
           "answer": 1,
           "why": "Sec 425 is contempt. The Supreme Court appeal is Sec 423."

@@ -253,6 +253,13 @@
   }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
+  #radar, #pyqPapers { scroll-margin-top: 64px; }
+  .rad-h { font-size: 15px; margin: 18px 0 6px; }
+  .rad-h:first-child { margin-top: 0; }
+  .rad-y { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+  .mk-topic span:last-child.rad-y, .mk-topic .rad-y { color: var(--muted); font-weight: 400; }
+  .rad-t { width: 100%; }
+  .rad-t th, .rad-t td { padding: 7px 6px; font-size: 12.5px; white-space: normal; }
   .mk-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--border); font-size: 13px; }
   @media (max-width: 380px) { .dr-head { gap: 8px; padding-left: 12px; padding-right: 12px; } .dr-head h2 { font-size: 13.5px; } .dr-head .btn { padding-left: 8px; padding-right: 8px; } }
   #p2Mock { scroll-margin-top: 70px; }
@@ -453,7 +460,7 @@
 
     <div class="card">
       <div class="card-title">2020–2026 Pillar Volatility &amp; Numerical Collapse (24.5% &rarr; 7.0%)</div>
-      <div class="card-sub">Numerical questions fell from 12/49 (24.5%) in 2022 to 9/100 (9.0%) in 2024 and 7/100 (7.0%) in 2025–26. Numbers show total Qs (numericals in parentheses).</div>
+      <div class="card-sub">Numerical questions fell from 12/49 (24.5%) in 2022 to 9/100 (9.0%) in 2024 and 7/100 (7.0%) in 2025–26. Numbers show total Qs (numericals in parentheses). The 2020 cycle was held in January and February 2021.</div>
       <div class="tbl-wrap"><table class="num" id="tblVolatility"></table></div>
     </div>
 
@@ -590,7 +597,7 @@
 
     <div class="card" id="p2Mock">
       <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 90 min &middot; &minus;0.25 neg)</div>
-      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. The screen works like the real test, with a question palette and mark for review. As in the real test, an answer counts only after Save &amp; Next or Mark for Review &amp; Next. You can resume if the page closes, but the clock keeps running.</div>
+      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. The screen works like the real test, with a question palette and mark for review. Every question has five options. As in the real test, an answer counts only after Save &amp; Next or Mark for Review &amp; Next. You can resume if the page closes, but the clock keeps running.</div>
       <div id="p2MockBody"></div>
     </div>
 
@@ -616,7 +623,7 @@
       <div class="card-sub" id="planSub"></div>
       <div class="seg-row" id="planToggle"></div>
       <div id="planRows"></div>
-      <a class="btn" href="#p1" style="display:inline-block;margin-top:10px;">Open Phase 1 speed drills</a>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;"><a class="btn" href="#p1">Open Phase 1 speed drills</a><a class="btn" href="#radar">See which topics repeat</a></div>
       <div class="sub" style="margin-top:8px;">First-pass progress counts a topic once it reaches Lv 1 in the syllabus grid or Brain Map.</div>
     </div>
 
@@ -691,6 +698,16 @@
 
   <!-- TAB 6: PYQ VAULT -->
   <section class="tab-panel" id="tab-pyq">
+    <div class="card" id="pyqPapers">
+      <div class="card-title">Attempt a Cycle as a Timed Paper</div>
+      <div class="card-sub">Every recalled question from one cycle, both phases, shuffled, on the exam screen. 54 seconds a question, the official Paper 2 pace. +1 right, &minus;0.25 wrong. Misses go to the Mistake Vault. These are the questions candidates recalled, not the full papers.</div>
+      <div id="paperBody"></div>
+    </div>
+    <div class="card" id="radar">
+      <div class="card-title">Predictability &amp; Repeat-Pattern Radar</div>
+      <div class="card-sub" id="radarSub">Loading&hellip;</div>
+      <div id="radarBody"></div>
+    </div>
     <div class="card">
       <div class="card-title">PYQ Vault</div>
       <div class="card-sub" id="pyqBasis">Loading&hellip;</div>
@@ -736,7 +753,7 @@
     return Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
       phase1: pick('phase1'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
-      mistakes: pick('mistakes'), pyq: pick('pyq'), sim: pick('sim'), focus: raw.focus === true,
+      mistakes: pick('mistakes'), pyq: pick('pyq'), pyqPaper: pick('pyqPaper'), sim: pick('sim'), focus: raw.focus === true,
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
@@ -1024,7 +1041,7 @@
     const b = drawer.querySelector('[data-focus]');
     if (b) b.setAttribute('aria-pressed', on);
   }
-  function resetModes() { drill = mock = redo = sim = null; drTid = null; }
+  function resetModes() { drill = mock = redo = sim = paper = null; drTid = null; }
 
   // --- MISTAKES: one store for drawers, drills, PYQs and mocks ---
   // Keys: FIN-01:3 (topic question), P1-2:7 (drill question), PYQ-012.
@@ -1215,7 +1232,7 @@
     drTid = tid; drPicks = []; drCur = -1;
     const t = PORTAL.micro_topics_84.find(x => x.id === tid);
     frame(esc(tid), esc(t.title));
-    if (mockBack) drawer.querySelector('.dr-head').insertAdjacentHTML('afterend', '<div style="padding:12px 16px 0;"><button class="btn" data-mback>&larr; Back to mock result</button></div>');
+    if (mockBack) drawer.querySelector('.dr-head').insertAdjacentHTML('afterend', '<div style="padding:12px 16px 0;"><button class="btn" data-mback>&larr; Back to result</button></div>');
     loadNotes(pillarKey(tid)).then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
       const body = document.getElementById('drBody');
       if (body && drTid === tid) body.innerHTML = `<p>Could not load the notes (${esc(err.message)}). Check your connection.</p><button class="btn" data-retry style="margin-top:10px;">Try again</button>`;
@@ -1267,7 +1284,7 @@
   });
   // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
   const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
-  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null;
+  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null, paper = null;
   const PACES = { exam: { min: 15, label: '15 min (Exam Pace — 45s/Q)', best: 'best15' }, turbo: { min: 10, label: '10 min (Turbo — 30s/Q)', best: 'best' } };
   const pace = () => PACES[state.phase1.pace] ? state.phase1.pace : 'exam';
   const clock = sec => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
@@ -1446,11 +1463,20 @@
     loadAllNotes().then(N => {
       if (mock !== me) return;
       me.N = N;
-      const a = mockActive();
-      if (a && a.items.every(x => Array.isArray(x) && MOCK_MIX[pillarKey(String(x[0]))] && N[pillarKey(x[0])][x[0]] && N[pillarKey(x[0])][x[0]].mcqs[x[1]])) { runMock(a); return; }
+      let a = mockActive();
+      if (a && a.items.every(x => Array.isArray(x) && MOCK_MIX[pillarKey(String(x[0]))] && N[pillarKey(x[0])][x[0]] && N[pillarKey(x[0])][x[0]].mcqs[x[1]])) {
+        if (a.v !== 5) {
+          a = Object.assign({}, a, { v: 5, picks: a.picks.map((p, i) => newPick(N, a.items[i], p, a.v)) });
+          commit(s => { if (isObj(s.mock.active) && s.mock.active.at === a.at) s.mock = Object.assign({}, s.mock, { active: a }); });
+        }
+        runMock(a);
+        return;
+      }
       document.getElementById('drBody').innerHTML = `<h3>100 questions, 90 minutes</h3><p style="font-size:14px;">+1 for a right answer, &minus;0.25 for a wrong one, 0 if skipped. SEBI’s February 2026 handout gave the General stream 90 minutes, which is 54 seconds a question. The pass bar was 40% in this paper and 50% across Phase 2. Top-10 UR median: ${UR_MEDIAN}. Your target: ${P2_TARGET}.</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;"><button class="btn primary" data-mstart="90" style="min-height:44px;">Start 90 min (official)</button><button class="btn" data-mstart="40" style="min-height:44px;">Start 40 min (turbo)</button></div><p class="sub">These are the same questions as the study drawers, so a score on topics you have just drilled will run high. SEBI's own paper will be less familiar.</p>`;
     }).catch(err => mockFail(me, err));
   }
+  // Records from before the fifth option was added: where a right answer moved to E, move the pick too.
+  const newPick = (N, x, p, v) => v === 5 || p === null || p !== mockQ(N, x).was ? p : 4;
   const mockQ = (N, x) => N[pillarKey(x[0])][x[0]].mcqs[x[1]];
   function runMock(a) {
     Object.assign(mock, { at: a.at, min: mockMin(a), items: a.items, picks: a.picks.slice(), end: a.at + mockMin(a) * 60000, running: true });
@@ -1490,7 +1516,7 @@
     commit(s => {
       items.forEach((x, i) => { if (picks[i] !== null && picks[i] !== mockQ(N, x).answer) logWrong(s, x.join(':'), 'Paper 2 mock'); });
       const h = (Array.isArray(s.mock.history) ? s.mock.history : []).filter(x => isObj(x) && x.at !== at);
-      h.push({ at, min: mock.min, score: right - wrong * 0.25, right, wrong, timeUp, p, log: items.map((x, i) => [x[0], x[1], picks[i]]) });
+      h.push({ at, v: 5, min: mock.min, score: right - wrong * 0.25, right, wrong, timeUp, p, log: items.map((x, i) => [x[0], x[1], picks[i]]) });
       // Full answers stay for the last 5 mocks; scores stay for the last 50.
       s.mock = Object.assign({}, s.mock, { active: null, history: h.slice(-50).map((x, i, all) => i < all.length - 5 ? Object.assign({}, x, { log: undefined }) : x) });
     });
@@ -1505,7 +1531,7 @@
     loadAllNotes().then(N => {
       if (mock !== me) return;
       const title = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.title])), miss = {};
-      const rows = h.log.filter(x => N[pillarKey(x[0])] && N[pillarKey(x[0])][x[0]] && mockQ(N, x));
+      const rows = h.log.filter(x => N[pillarKey(x[0])] && N[pillarKey(x[0])][x[0]] && mockQ(N, x)).map(x => [x[0], x[1], newPick(N, x, x[2], h.v)]);
       rows.forEach(x => { if (x[2] !== mockQ(N, x).answer) miss[x[0]] = (miss[x[0]] || 0) + 1; });
       const missed = Object.entries(miss).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
       const skipped = 100 - h.right - h.wrong;
@@ -1525,7 +1551,7 @@
     if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveMock()) drawer.close(); return; }
     if (e.target.closest('[data-mretry]')) { mock.open(); return; }
     if (e.target.closest('[data-mstart]')) {
-      const a = Object.assign({ at: Date.now(), min: Number(e.target.closest('[data-mstart]').dataset.mstart), picks: Array(100).fill(null) }, drawMock(mock.N)), used = a.used;
+      const a = Object.assign({ at: Date.now(), v: 5, min: Number(e.target.closest('[data-mstart]').dataset.mstart), picks: Array(100).fill(null) }, drawMock(mock.N)), used = a.used;
       delete a.used;
       commit(s => { s.mock = Object.assign({}, s.mock, { active: a, used }); });
       runMock(a);
@@ -1649,7 +1675,10 @@
       const opts = (id, all, vals) => `<select class="sel-in" id="${id}" aria-label="${all}"><option value="ALL">${all}</option>${[...new Set(vals)].sort().map(v => `<option>${esc(v)}</option>`).join('')}</select>`;
       document.getElementById('pyqFilters').innerHTML = opts('pqLabel', 'All years and sources', d.items.map(x => x.label)) + opts('pqPhase', 'Both phases', d.items.map(x => x.phase)) + opts('pqPillar', 'All pillars', d.items.map(x => x.pillar));
       renderPyq();
-    }).catch(err => { document.getElementById('pyqBasis').textContent = `Could not load the PYQs (${err.message}). Open this tab again to retry.`; });
+      renderPapers();
+      renderRadar(d.items);
+    }).catch(err => { document.getElementById('radarSub').textContent = '';
+      document.getElementById('pyqBasis').textContent = `Could not load the PYQs (${err.message}). Open this tab again to retry.`; });
   }
   let pyqShown = 0;
   function pyqTally(items, shown = pyqShown) {
@@ -1676,6 +1705,159 @@
     pyqTally((await loadPyq()).items);
     refreshSaves();
   });
+
+  // --- TIMED CYCLE PAPERS: the exam screen over one cycle of the PYQ Vault ---
+  const CYCLES = { '2025–26': 'Exam held Jan–Feb 2026', '2024': 'Exam held 2024', '2022': 'Exam held 2022', '2020–21': '2020 cycle, exam held Jan–Feb 2021' };
+  const paperMin = n => Math.ceil(n * 0.9);
+  const paperLog = () => (Array.isArray(state.pyqPaper.history) ? state.pyqPaper.history : []).filter(h => isObj(h) && Number.isFinite(h.score) && Number.isFinite(h.at) && Array.isArray(h.log));
+  const paperActive = () => {
+    const a = state.pyqPaper.active;
+    return isObj(a) && CYCLES[a.y] && Number.isFinite(a.at) && Array.isArray(a.ids) && Array.isArray(a.picks) && a.ids.length && a.ids.length === a.picks.length ? a : null;
+  };
+  const pct = (a, b) => Math.round(a * 1000 / b) / 10;
+  function renderPapers() {
+    PYQ.then(d => {
+      const a = paperActive(), log = paperLog();
+      document.getElementById('paperBody').innerHTML = ['2025–26', '2024', '2022', '2020–21'].map(y => {
+        const when = CYCLES[y];
+        const n = d.items.filter(x => x.cycle === y).length, h = log.filter(x => x.y === y), on = a && a.y === y;
+        const left = on ? Math.ceil((a.at + paperMin(a.ids.length) * 60000 - Date.now()) / 60000) : 0;
+        const best = h.length ? h.reduce((m, x) => x.score > m.score ? x : m) : null;
+        return `<div class="mk-row"><span><strong>${y}</strong> · ${n} questions · ${paperMin(n)} min<br>${when}${best ? `<br>Best ${best.score}/${best.log.length} (${pct(best.score, best.log.length)}%)` : ''}</span><span style="display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;">${h.length ? `<button class="btn" data-paper-review="${h[h.length - 1].at}">Review</button>` : ''}<button class="btn primary" data-paper="${y}">${!on ? 'Start' : left > 0 ? `Resume (${left} min)` : 'See result'}</button></span></div>`;
+      }).join('');
+    }).catch(() => {});
+  }
+  document.getElementById('paperBody').addEventListener('click', e => {
+    const v = e.target.closest('[data-paper-review]'), b = e.target.closest('[data-paper]');
+    if (v) showPaperResult(Number(v.dataset.paperReview));
+    else if (b) openPaper(b.dataset.paper);
+  });
+  function openPaper(y) {
+    loadPyq().then(d => {
+      const by = Object.fromEntries(d.items.map(x => [x.id, x]));
+      let a = paperActive();
+      if (a && a.ids.some(id => !by[id])) a = null;
+      if (a && a.y !== y && a.at + paperMin(a.ids.length) * 60000 > Date.now() && !confirm(`Your ${a.y} paper is still running. Drop it and start ${y}?`)) return;
+      if (!a || a.y !== y) {
+        const ids = shuffle(d.items.filter(x => x.cycle === y).map(x => x.id));
+        a = { y, at: Date.now(), ids, picks: ids.map(() => null) };
+        commit(s => { s.pyqPaper = Object.assign({}, s.pyqPaper, { active: a }); });
+      }
+      runPaper(a, by);
+    }).catch(err => showToast(`Could not load the paper (${err.message})`));
+  }
+  function runPaper(a, by) {
+    resetModes();
+    mockBack = null;
+    const n = a.ids.length, list = k => Array.isArray(a[k]) && a[k].length === n ? a[k].slice() : Array(n).fill(false);
+    paper = { running: true, y: a.y, at: a.at, ids: a.ids, by, picks: a.picks.slice(), end: a.at + paperMin(n) * 60000 };
+    const { at, ids, picks } = paper, marks = list('marks'), seen = list('seen');
+    frame('PYQ paper', a.y, '<div class="dq-time" id="ppTime" role="timer"></div>', 'wide');
+    frame.timer = setInterval(tickPaper, 250);
+    cbtRun({
+      n, q: i => by[ids[i]], ctx: () => '', label: i => `${by[ids[i]].phase} · +1 for a right answer, −0.25 for a wrong one`, picks, marks, seen, cur: Number.isInteger(a.cur) && a.cur < n ? Math.max(0, a.cur) : 0,
+      save() {
+        const cur = this.cur;
+        commit(s => { if (isObj(s.pyqPaper.active) && s.pyqPaper.active.at === at) s.pyqPaper = Object.assign({}, s.pyqPaper, { active: Object.assign({}, s.pyqPaper.active, { picks: picks.slice(), marks: marks.slice(), seen: seen.slice(), cur }) }); });
+      },
+      submit: () => finishPaper(false)
+    });
+    tickPaper();
+  }
+  function tickPaper() {
+    if (!paper || !paper.running) return;
+    const left = Math.max(0, Math.ceil((paper.end - Date.now()) / 1000)), el = document.getElementById('ppTime');
+    el.textContent = clock(left);
+    el.classList.toggle('low', left <= 120);
+    if (!left) finishPaper(true);
+  }
+  function finishPaper(timeUp) {
+    clearInterval(frame.timer);
+    paper.running = false;
+    const { ids, picks, by, at, y } = paper;
+    const right = ids.filter((id, i) => picks[i] === by[id].answer).length, wrong = picks.filter(p => p !== null).length - right;
+    commit(s => {
+      ids.forEach((id, i) => {
+        if (picks[i] === null) return;
+        const ok = picks[i] === by[id].answer;
+        s.pyq[id] = { ok, at: Date.now() };
+        if (!ok) logWrong(s, id, 'PYQ paper');
+      });
+      const h = (Array.isArray(s.pyqPaper.history) ? s.pyqPaper.history : []).filter(x => isObj(x) && x.at !== at);
+      h.push({ y, at, score: right - wrong * 0.25, right, wrong, timeUp, log: ids.map((id, i) => [id, picks[i]]) });
+      s.pyqPaper = Object.assign({}, s.pyqPaper, { active: null, history: h.slice(-12) });
+    });
+    showPaperResult(at);
+  }
+  function showPaperResult(at, scroll) {
+    const h = paperLog().find(x => x.at === at);
+    if (!h) return;
+    resetModes();
+    mockBack = null;
+    const me = paper = { running: false, at };
+    frame('PYQ paper', `${esc(h.y)} result`, '');
+    loadPyq().then(d => {
+      if (paper !== me) return;
+      const by = Object.fromEntries(d.items.map(x => [x.id, x])), rows = h.log.filter(x => by[x[0]]), n = h.log.length, miss = {}, pil = {};
+      const title = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.title]));
+      rows.forEach(([id, p]) => {
+        const q = by[id], c = pil[q.pillar] = pil[q.pillar] || [0, 0, 0];
+        c[2]++; if (p !== null) c[1]++;
+        if (p === q.answer) c[0]++; else if (q.topic !== 'P1') miss[q.topic] = (miss[q.topic] || 0) + 1;
+      });
+      const missed = Object.entries(miss).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+      document.getElementById('drBody').innerHTML = `
+        <div id="ppResult" tabindex="-1"><h3>${h.timeUp ? 'Time is up. ' : ''}Score ${h.score}/${n} (${pct(h.score, n)}%)</h3><p style="font-size:14px;margin-bottom:12px;">${h.right} right, ${h.wrong} wrong, ${n - h.right - h.wrong} skipped. Wrong answers cost you ${h.wrong * 0.25} marks. The Paper 2 pass bar is 40%, and the Top-10 UR median was ${UR_MEDIAN}%. This set is part of the paper, so read it as a rough guide.</p></div>
+        <h3>Accuracy by pillar</h3><table class="keep"><thead><tr><th>Pillar</th><th>Right</th><th>Accuracy</th></tr></thead><tbody>${Object.entries(pil).sort((a, b) => b[1][2] - a[1][2]).map(([k, c]) => `<tr><td><strong>${esc(k)}</strong></td><td>${c[0]}/${c[2]}</td><td>${c[1] ? `${Math.round(c[0] * 100 / c[1])}% of ${c[1]} tried` : 'None tried'}</td></tr>`).join('')}</tbody></table>
+        <h3>Topics to study (${missed.length})</h3>${missed.map(([t, k]) => `<button class="btn mk-topic" data-pstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${k} missed</span></button>`).join('') || '<p style="font-size:14px;">None.</p>'}
+        <h3>All answers</h3>${rows.map(([id, p], k) => { const q = by[id]; return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn(id)}</div>`; }).join('')}`;
+      drawer.scrollTop = scroll || 0;
+      if (!scroll) document.getElementById('ppResult').focus({ preventScroll: true });
+    });
+  }
+  const leavePaper = () => !paper || !paper.running || confirm('Close the paper? Your answers are saved and you can resume, but the clock keeps running.');
+  function paperClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leavePaper()) drawer.close(); return; }
+    const st = e.target.closest('[data-pstudy]');
+    if (st) { mockBack = { at: paper.at, top: drawer.scrollTop, paper: true }; openStudy(st.dataset.pstudy); return; }
+    if (paper.running) cbtClick(e);
+  }
+
+  // --- REPEAT-PATTERN RADAR: every count below is computed from pyq_vault.json ---
+  const STYLES = { direct: 'Direct conceptual', num: 'Numerical', rule: 'Section, limit or deadline', neg: 'Negative (INCORRECT / NOT)', multi: 'Multi-statement' };
+  const TRAPS6 = [
+    ['Swapped section numbers', 'Misleading prospectus: Section 34 is criminal liability, Section 35 is civil.', 'ACT-02'],
+    ['“Above” for “at least”', 'CSR starts at a net worth of ₹500 crore or more, not only above it.', 'ACT-13'],
+    ['Optional sold as mandatory', 'A company may move profit to reserves before a dividend. It no longer has to.', 'ACT-06'],
+    ['Right rule, wrong year', 'Ind AS 1 still applies for FY 2026–27. Ind AS 118 starts in FY 2027–28.', 'ACC-01'],
+    ['Old tax Act for the new one', 'The NPS 60% exemption was Section 10(12A) of the 1961 Act. It is now in Schedule II of the Income-tax Act, 2025.', 'FIN-01'],
+    ['Old limit for the new one', 'NPS normal exit above ₹12 lakh: up to 80% lump sum and at least 20% annuity, not 60 and 40.', 'FIN-01']
+  ];
+  function renderRadar(items) {
+    const title = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.title])), ys = ['2020–21', '2022', '2024', '2025–26'], tp = {};
+    items.filter(x => x.cycle && x.topic !== 'P1').forEach(x => { const t = tp[x.topic] = tp[x.topic] || { n: 0, by: {} }; t.n++; t.by[x.cycle] = (t.by[x.cycle] || 0) + 1; });
+    const board = Object.entries(tp).map(([id, t]) => ({ id, n: t.n, by: t.by, c: Object.keys(t.by).length })).filter(x => x.c >= 3).sort((a, b) => b.c - a.c || b.n - a.n || (a.id < b.id ? -1 : 1));
+    const p2 = items.filter(x => x.phase === 'Phase 2'), cnt = (l, k) => l.filter(x => x.style === k).length;
+    const styles = Object.keys(STYLES).sort((a, b) => cnt(items, b) - cnt(items, a));
+    const four = board.filter(x => x.c === 4).length, share = pct(board.reduce((a, x) => a + x.n, 0), items.filter(x => x.cycle && x.topic !== 'P1').length);
+    document.getElementById('radarSub').textContent = `Counted live from the ${items.length} PYQs below. The vault holds only what candidates recalled, and just ${items.filter(x => x.cycle === '2020–21').length} questions come from 2020–21, so a topic can be missing from a cycle without having been absent from the paper.`;
+    const ev = [['None', 5], ['One', 4], ['Two', 3], ['Three', 2]].map(([a, k]) => [a, k, 1 / k - 0.25 * (k - 1) / k]);
+    const call = ['Skip', 'Skip, unless short on attempts', 'Mark', 'Always mark'], be = ['–', '80%', '60%', '40%'];
+    document.getElementById('radarBody').innerHTML = `
+      <h3 class="rad-h">Repeat leaderboard: ${board.length} topics in 3 or 4 of 4 cycles</h3>
+      <p class="sub" style="margin-bottom:8px;">${four} came up in all four. Together these ${board.length} topics hold ${share}% of the topic-linked PYQs. A strong signal, not a promise. Tap one to study it.</p>
+      ${board.map((x, i) => `<button class="btn mk-topic" data-rstudy="${x.id}"><span>${i + 1}. <strong>${x.id}</strong> ${esc(title[x.id])}<br><span class="rad-y">${ys.map(y => `${y}: ${x.by[y] || 0}`).join(' · ')}</span></span><span>${x.c}/4 · ${x.n} Q</span></button>`).join('')}
+      <h3 class="rad-h">Question types</h3>
+      <p class="sub" style="margin-bottom:8px;">Each question has one type. The questions are reworded and were picked from longer lists, so this describes the vault, not SEBI's mix. The Audit tab's full-paper count puts numericals at 7 of 100 in 2025–26.</p>
+      <table class="rad-t"><thead><tr><th>Type</th><th>All ${items.length}</th><th>Phase 2 (${p2.length})</th></tr></thead><tbody>${styles.map(k => `<tr><td><strong>${STYLES[k]}</strong></td><td>${cnt(items, k)} · ${pct(cnt(items, k), items.length).toFixed(1)}%</td><td>${cnt(p2, k)} · ${pct(cnt(p2, k), p2.length).toFixed(1)}%</td></tr>`).join('')}</tbody></table>
+      <h3 class="rad-h">When to guess, with five options</h3>
+      <table class="rad-t"><thead><tr><th>Ruled out</th><th>Average marks</th><th>Be this sure</th><th>Call</th></tr></thead><tbody>${ev.map(([a, k, v], i) => `<tr><td><strong>${a}</strong></td><td>${v ? '+' + (v === 0.0625 ? '0.0625' : v.toFixed(3)) : '0.00'}</td><td>${be[i]}</td><td><strong>${call[i]}</strong></td></tr>`).join('')}</tbody></table>
+      <p class="sub" style="margin-top:8px;">“Be this sure” is how often your ruling out must be right for the guess to break even. Rule out one option wrongly more than one time in five and that guess loses marks, which is why it is a skip.</p>
+      <h3 class="rad-h">Six traps to check before you save</h3>
+      <p class="sub" style="margin-bottom:8px;">Chosen from the study notes, not counted from the PYQs.</p>
+      ${TRAPS6.map(([a, b, id], i) => `<button class="btn mk-topic" data-rstudy="${id}"><span>${i + 1}. <strong>${a}</strong><br><span class="rad-y">${b}</span></span><span>${id}</span></button>`).join('')}`;
+  }
+  document.getElementById('radarBody').addEventListener('click', e => { const b = e.target.closest('[data-rstudy]'); if (b) openStudy(b.dataset.rstudy); });
 
   // --- LAST-48H CHEAT SHEET: compiled from the six notes files ---
   let sheetReady = false;
@@ -1728,7 +1910,7 @@
     } else return;
     e.preventDefault();
   });
-  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim()) e.preventDefault(); });
+  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim() || !leavePaper()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
     mockBack = null;
@@ -1736,6 +1918,7 @@
     cbt = null;
     renderMistakes();
     if (redo) { redo = null; return; }
+    if (paper) { paper = null; renderPapers(); renderPyq(); document.querySelector('[data-paper]').focus({ preventScroll: true }); return; }
     if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]').focus({ preventScroll: true }); return; }
     if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
     if (mock) {
@@ -1766,7 +1949,8 @@
     if (sim) { simClick(e); return; }
     if (mock) { mockClick(e); return; }
     if (drill) { drillClick(e); return; }
-    if (e.target.closest('[data-mback]')) { showMockResult(mockBack.at, mockBack.top); return; }
+    if (e.target.closest('[data-mback]')) { (mockBack.paper ? showPaperResult : showMockResult)(mockBack.at, mockBack.top); return; }
+    if (paper) { paperClick(e); return; }
     if (e.target === drawer || e.target.closest('[data-close]')) { drawer.close(); return; }
     if (e.target.closest('[data-retry]')) { openStudy(drTid); return; }
     const go = e.target.closest('[data-sgo]');
@@ -2175,7 +2359,7 @@
       try {
         const parsed = JSON.parse(r.result);
         // A stray JSON file must not wipe saved progress.
-        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock','mistakes','pyq','sim'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
+        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock','mistakes','pyq','pyqPaper','sim'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
         const next = normState(parsed);
         commit(s => { Object.keys(s).forEach(k => delete s[k]); Object.assign(s, next); });
         renderFromState();
@@ -2197,7 +2381,7 @@
     renderMockCard();
     renderMistakes();
     renderSim();
-    if (pyqReady && !drawer.open) renderPyq();
+    if (pyqReady && !drawer.open) { renderPyq(); renderPapers(); }
     renderPlan();
     renderTraps();
   }
@@ -2220,7 +2404,7 @@
     // #topic=FIN-01 opens that topic's study drawer.
     if (raw.startsWith('topic=')) {
       const tid = decodeURIComponent(raw.slice(6));
-      if ((drill && drill.running) || (mock && mock.running) || (sim && sim.running)) { showToast('Finish or close the running test first'); return; }
+      if ((drill && drill.running) || (mock && mock.running) || (sim && sim.running) || (paper && paper.running)) { showToast('Finish or close the running test first'); return; }
       if (!PORTAL.micro_topics_84.some(t => t.id === tid)) { switchTab('vault', false); showToast('Topic not found'); return; }
       showTopicCard(tid, true); // no smooth scroll: it would keep moving behind the open drawer
       mockBack = null;
@@ -2232,6 +2416,11 @@
     if (card) {
       switchTab('arena', false);
       setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
+      return;
+    }
+    if (tabPart === 'radar' || tabPart === 'papers') {
+      switchTab('pyq', false);
+      loadPyq().catch(() => {}).then(() => setTimeout(() => document.getElementById(tabPart === 'radar' ? 'radar' : 'pyqPapers').scrollIntoView({ block: 'start' }), 60));
       return;
     }
     if (['audit','vault','fsrs','arena','strategy','pyq','sheet'].includes(tabPart)) {

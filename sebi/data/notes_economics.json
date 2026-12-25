@@ -94,7 +94,8 @@
             "0.5",
             "0.2",
             "1",
-            "2"
+            "2",
+            "1.2"
           ],
           "answer": 0,
           "why": "10% ÷ 20%."
@@ -105,7 +106,8 @@
             "Its slope is the same at every point",
             "Elasticity is 1 at its midpoint",
             "Total revenue is highest at the midpoint",
-            "Its elasticity is the same throughout"
+            "Its elasticity is the same throughout",
+            "Demand is inelastic in its lower half"
           ],
           "answer": 3,
           "why": "Elasticity falls as you move down the line."
@@ -116,7 +118,8 @@
             "unrelated",
             "complements",
             "substitutes",
-            "both inferior"
+            "both inferior",
+            "luxury goods"
           ],
           "answer": 1,
           "why": "A rise in one price cuts demand for the other."
@@ -127,7 +130,8 @@
             "1 and 2 only",
             "2 and 3 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 2,
           "why": "Most inferior goods still obey the law of demand."
@@ -135,13 +139,15 @@
         {
           "q": "Demand is inelastic and supply is elastic. A new tax per unit falls mainly on",
           "options": [
-            "buyers",
+            "foreign sellers",
             "the government",
             "both equally",
-            "sellers"
+            "sellers",
+            "buyers"
           ],
-          "answer": 0,
-          "why": "The less elastic side cannot easily escape the tax."
+          "answer": 4,
+          "why": "The less elastic side cannot easily escape the tax.",
+          "was": 0
         },
         {
           "q": "Both demand and supply increase. What is certain?",
@@ -149,7 +155,8 @@
             "Price falls",
             "Price rises",
             "Quantity falls",
-            "Quantity rises"
+            "Quantity rises",
+            "Quantity is unchanged"
           ],
           "answer": 3,
           "why": "The effect on price depends on the size of each shift."
@@ -160,7 +167,8 @@
             "elastic",
             "unit elastic",
             "inelastic",
-            "perfectly elastic"
+            "perfectly elastic",
+            "backward-bending"
           ],
           "answer": 2,
           "why": "Quantity falls by a smaller percentage than price rises."
@@ -169,12 +177,14 @@
           "q": "Which will NOT shift the demand curve for tea?",
           "options": [
             "A health report praising tea",
-            "A fall in the price of tea",
+            "A rise in the number of tea drinkers",
             "A rise in consumer income",
-            "A rise in the price of coffee"
+            "A rise in the price of coffee",
+            "A fall in the price of tea"
           ],
-          "answer": 1,
-          "why": "A change in own price is a movement along the curve."
+          "answer": 4,
+          "why": "A change in own price is a movement along the curve.",
+          "was": 1
         }
       ],
       "example": {
@@ -271,7 +281,8 @@
             "buy more Y and less X",
             "buy less of both",
             "buy more X and less Y",
-            "change nothing"
+            "change nothing",
+            "buy more of both"
           ],
           "answer": 2,
           "why": "X is worth more to them than its market price in terms of Y."
@@ -282,7 +293,8 @@
             "Two indifference curves can cross at one point",
             "A higher curve shows more satisfaction",
             "Convexity reflects diminishing MRS",
-            "Indifference curves slope downward"
+            "Indifference curves slope downward",
+            "Every bundle on one curve gives equal satisfaction"
           ],
           "answer": 0,
           "why": "Crossing would break consistency of choice."
@@ -293,10 +305,12 @@
             "negative",
             "highest",
             "equal to price",
+            "equal to average utility",
             "zero"
           ],
-          "answer": 3,
-          "why": "Beyond that point extra units cut total utility."
+          "answer": 4,
+          "why": "Beyond that point extra units cut total utility.",
+          "was": 3
         },
         {
           "q": "Income is ₹100, X costs ₹10 and Y costs ₹5. If only X is bought, the consumer gets how many units?",
@@ -304,7 +318,8 @@
             "5",
             "10",
             "15",
-            "20"
+            "20",
+            "100"
           ],
           "answer": 1,
           "why": "100 ÷ 10 is the X intercept of the budget line."
@@ -315,7 +330,8 @@
             "1 and 2 only",
             "1, 2 and 3",
             "2 and 3 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "1 only"
           ],
           "answer": 0,
           "why": "For a normal good both effects work in the same direction."
@@ -324,12 +340,14 @@
           "q": "Left and right shoes have indifference curves that are",
           "options": [
             "circles",
-            "L-shaped",
+            "upward sloping",
             "straight lines",
-            "concave"
+            "concave",
+            "L-shaped"
           ],
-          "answer": 1,
-          "why": "They are perfect complements."
+          "answer": 4,
+          "why": "They are perfect complements.",
+          "was": 1
         },
         {
           "q": "All prices and the consumer's income double. The budget line",
@@ -337,7 +355,8 @@
             "becomes steeper",
             "shifts outward",
             "stays where it is",
-            "shifts inward"
+            "shifts inward",
+            "becomes flatter"
           ],
           "answer": 2,
           "why": "Real income and relative prices are unchanged."
@@ -348,7 +367,8 @@
             "Ordinal utility: Hicks and Allen",
             "Cardinal utility: Marshall",
             "Engel curve: income and quantity",
-            "Revealed preference: Marshall"
+            "Revealed preference: Marshall",
+            "Law of diminishing marginal utility: Gossen"
           ],
           "answer": 3,
           "why": "Revealed preference is Samuelson's idea."
@@ -429,11 +449,13 @@
           "options": [
             "raise output without limit",
             "exit the industry now",
-            "keep producing at a loss",
-            "shut down now"
+            "raise its price above AC",
+            "shut down now",
+            "keep producing at a loss"
           ],
-          "answer": 2,
-          "why": "Price covers variable cost and part of fixed cost."
+          "answer": 4,
+          "why": "Price covers variable cost and part of fixed cost.",
+          "was": 2
         },
         {
           "q": "Which statement about short-run cost curves is INCORRECT?",
@@ -441,7 +463,8 @@
             "MC is unaffected by fixed cost",
             "MC cuts AC at its minimum",
             "AFC falls as output rises",
-            "AFC becomes zero at very high output"
+            "AFC becomes zero at very high output",
+            "AVC and AC move closer as output rises"
           ],
           "answer": 3,
           "why": "AFC gets close to zero but never reaches it."
@@ -452,7 +475,8 @@
             "increasing",
             "decreasing",
             "zero",
-            "constant"
+            "constant",
+            "negative"
           ],
           "answer": 0,
           "why": "0.6 + 0.5 = 1.1, which is above 1."
@@ -463,7 +487,8 @@
             "₹48.2",
             "₹30",
             "₹530",
-            "₹50"
+            "₹50",
+            "₹53"
           ],
           "answer": 1,
           "why": "530 − 500."
@@ -474,7 +499,8 @@
             "1 and 2 only",
             "1, 2 and 3",
             "2 and 3 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "3 only"
           ],
           "answer": 3,
           "why": "Total product rises as long as marginal product is positive."
@@ -485,7 +511,8 @@
             "is always horizontal in the long run",
             "lies above every short-run average cost curve",
             "touches the short-run average cost curves from below",
-            "joins all their minimum points"
+            "joins all their minimum points",
+            "crosses each short-run average cost curve twice"
           ],
           "answer": 2,
           "why": "It meets each at a tangent, and only one at its minimum."
@@ -496,7 +523,8 @@
             "keep the mix",
             "use more labour and less capital",
             "use more capital and less labour",
-            "cut both"
+            "cut both",
+            "replace all labour with capital"
           ],
           "answer": 1,
           "why": "It gets more output for the same money."
@@ -504,13 +532,15 @@
         {
           "q": "Which is INCORRECT about economic profit?",
           "options": [
-            "It ignores the owner's opportunity cost",
+            "It can be negative when accounting profit is positive",
             "It is normally lower than accounting profit",
             "It is zero when only normal profit is earned",
-            "It deducts implicit costs"
+            "It deducts implicit costs",
+            "It ignores the owner's opportunity cost"
           ],
-          "answer": 0,
-          "why": "Including opportunity cost is what makes it different."
+          "answer": 4,
+          "why": "Including opportunity cost is what makes it different.",
+          "was": 0
         }
       ],
       "example": {
@@ -598,12 +628,14 @@
           "q": "In the kinked demand model, the demand curve above the current price is",
           "options": [
             "unit elastic",
-            "more elastic, as rivals do not follow a rise",
+            "upward sloping",
             "less elastic, as rivals follow a rise",
-            "vertical"
+            "vertical",
+            "more elastic, as rivals do not follow a rise"
           ],
-          "answer": 1,
-          "why": "The firm loses many buyers if it alone raises price."
+          "answer": 4,
+          "why": "The firm loses many buyers if it alone raises price.",
+          "was": 1
         },
         {
           "q": "Under kinked demand, marginal cost rises slightly but stays within the gap in MR. The firm will",
@@ -611,7 +643,8 @@
             "keep price and output unchanged",
             "raise price and cut output",
             "cut output at the same price",
-            "cut price and raise output"
+            "cut price and raise output",
+            "shut down at once"
           ],
           "answer": 0,
           "why": "MR still equals MC at the same output."
@@ -622,7 +655,8 @@
             "A monopolist charges more than MC",
             "A monopolist may earn a loss in the short run",
             "A monopolist sets MR equal to MC",
-            "A monopolist produces where demand is inelastic"
+            "A monopolist produces where demand is inelastic",
+            "A monopolist's MR lies below its price"
           ],
           "answer": 3,
           "why": "In the inelastic range MR is negative, so it is never chosen."
@@ -633,7 +667,8 @@
             "1.25",
             "0.80",
             "0.20",
-            "0.25"
+            "0.25",
+            "0.10"
           ],
           "answer": 2,
           "why": "(50 − 40) ÷ 50."
@@ -644,7 +679,8 @@
             "1 and 2 only",
             "2 and 3 only",
             "1, 2 and 3",
-            "1 and 3 only"
+            "1 and 3 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "It has excess capacity, so average cost is not at its minimum."
@@ -655,7 +691,8 @@
             "cannot be found",
             "equals marginal cost",
             "lies halfway between the two",
-            "equals the monopoly price"
+            "equals the monopoly price",
+            "is set by the larger firm"
           ],
           "answer": 1,
           "why": "Each undercuts the other until no margin remains."
@@ -666,7 +703,8 @@
             "Identical elasticity in all markets",
             "Market power",
             "No resale between buyers",
-            "Ability to separate buyers"
+            "Ability to separate buyers",
+            "Ability to tell groups of buyers apart"
           ],
           "answer": 0,
           "why": "Elasticities must differ for it to pay."
@@ -676,11 +714,13 @@
           "options": [
             "2,500",
             "100",
-            "3,000",
-            "10,000"
+            "4,000",
+            "10,000",
+            "3,000"
           ],
-          "answer": 2,
-          "why": "1,600 + 900 + 400 + 100."
+          "answer": 4,
+          "why": "1,600 + 900 + 400 + 100.",
+          "was": 2
         },
         {
           "q": "Cartels tend to break down mainly because each member",
@@ -688,7 +728,8 @@
             "has the same costs",
             "gains by secretly producing more",
             "sells a different product",
-            "faces no competition"
+            "faces no competition",
+            "fears a rise in market demand"
           ],
           "answer": 1,
           "why": "It is a prisoner's dilemma."
@@ -782,7 +823,8 @@
             "930",
             "970",
             "1,130",
-            "950"
+            "950",
+            "1,030"
           ],
           "answer": 0,
           "why": "600 + 200 + 150 + 80 − 100."
@@ -793,10 +835,12 @@
             "900",
             "860",
             "880",
+            "920",
             "840"
           ],
-          "answer": 3,
-          "why": "1,000 − 20 − 80 − 60."
+          "answer": 4,
+          "why": "1,000 − 20 − 80 − 60.",
+          "was": 3
         },
         {
           "q": "Which item is INCLUDED in GDP?",
@@ -804,7 +848,8 @@
             "Old-age pension",
             "Purchase of shares",
             "Commission paid on resale of a house",
-            "Sale price of an old house"
+            "Sale price of an old house",
+            "Lottery winnings"
           ],
           "answer": 2,
           "why": "The agent's service is new output this year."
@@ -812,13 +857,15 @@
         {
           "q": "Which statement about national income aggregates is INCORRECT?",
           "options": [
-            "GNP must exceed GDP for every country",
+            "National income is NNP at factor cost",
             "NNP leaves out depreciation",
             "GDP covers output inside the country",
-            "Value added avoids double counting"
+            "Value added avoids double counting",
+            "GNP must exceed GDP for every country"
           ],
-          "answer": 0,
-          "why": "If factor income paid abroad is larger, GNP is below GDP."
+          "answer": 4,
+          "why": "If factor income paid abroad is larger, GNP is below GDP.",
+          "was": 0
         },
         {
           "q": "Consider:\n1. An increase in unsold stock counts as investment.\n2. Government salaries are part of G.\n3. Farm subsidies paid as transfers are part of G.\nWhich are correct?",
@@ -826,7 +873,8 @@
             "1 and 3 only",
             "1, 2 and 3",
             "2 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "2 only"
           ],
           "answer": 3,
           "why": "Transfers buy no goods or services."
@@ -837,7 +885,8 @@
             "₹320 lakh crore",
             "₹260 lakh crore",
             "₹300 lakh crore",
-            "₹310 lakh crore"
+            "₹310 lakh crore",
+            "₹290 lakh crore"
           ],
           "answer": 2,
           "why": "280 + 30 − 10."
@@ -848,7 +897,8 @@
             "14%",
             "6%",
             "2.5%",
-            "40%"
+            "40%",
+            "4%"
           ],
           "answer": 1,
           "why": "Exact figure: 1.10 ÷ 1.04 − 1 = 5.8%."
@@ -859,7 +909,8 @@
             "2022–23",
             "2011–12",
             "2017–18",
-            "2024"
+            "2024",
+            "2015–16"
           ],
           "answer": 0,
           "why": "2024 is the CPI base."
@@ -949,7 +1000,8 @@
             "₹80 crore",
             "₹125 crore",
             "₹500 crore",
-            "₹400 crore"
+            "₹400 crore",
+            "₹180 crore"
           ],
           "answer": 2,
           "why": "Multiplier is 1 ÷ 0.2 = 5."
@@ -960,7 +1012,8 @@
             "+₹300 crore",
             "−₹400 crore",
             "−₹75 crore",
-            "−₹300 crore"
+            "−₹300 crore",
+            "−₹100 crore"
           ],
           "answer": 3,
           "why": "−0.75 ÷ 0.25 = −3."
@@ -969,23 +1022,27 @@
           "q": "Which statement about classical and Keynesian views is INCORRECT?",
           "options": [
             "Classical aggregate supply is vertical",
-            "Keynes held that wages adjust quickly",
+            "Keynes accepted that unemployment can persist",
             "Classical economists relied on Say's law",
-            "Keynes put effective demand first"
+            "Keynes put effective demand first",
+            "Keynes held that wages adjust quickly"
           ],
-          "answer": 1,
-          "why": "Sticky wages are central to Keynes's case for unemployment."
+          "answer": 4,
+          "why": "Sticky wages are central to Keynes's case for unemployment.",
+          "was": 1
         },
         {
           "q": "Government spending and lump-sum taxes both rise by ₹50 crore. Income rises by",
           "options": [
             "zero",
             "₹250 crore",
-            "₹50 crore",
-            "₹100 crore"
+            "₹500 crore",
+            "₹100 crore",
+            "₹50 crore"
           ],
-          "answer": 2,
-          "why": "The balanced budget multiplier is 1."
+          "answer": 4,
+          "why": "The balanced budget multiplier is 1.",
+          "was": 2
         },
         {
           "q": "Consider the multiplier:\n1. It rises with MPC.\n2. A higher import share makes it smaller.\n3. A higher tax rate makes it larger.\nWhich are correct?",
@@ -993,7 +1050,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "Taxes are a leakage, so they reduce it."
@@ -1004,7 +1062,8 @@
             "total income falls and saving may not rise",
             "investment rises at once",
             "interest rates must rise",
-            "total saving rises by the same amount"
+            "total saving rises by the same amount",
+            "consumption rises in step with saving"
           ],
           "answer": 0,
           "why": "Lower spending cuts income, which cuts saving."
@@ -1015,7 +1074,8 @@
             "0.10",
             "0.90",
             "1.00",
-            "0.80"
+            "0.80",
+            "0.50"
           ],
           "answer": 1,
           "why": "C = 450; 450 ÷ 500."
@@ -1026,7 +1086,8 @@
             "Animal spirits: Keynes",
             "Paradox of thrift: linked with Keynes",
             "Effective demand: J. B. Say",
-            "Supply creates its own demand: Say"
+            "Supply creates its own demand: Say",
+            "Employment multiplier: Kahn"
           ],
           "answer": 2,
           "why": "Effective demand is Keynes's central idea."
@@ -1124,7 +1185,8 @@
             "has no effect on income",
             "raises income by the full multiplier",
             "is fully crowded out",
-            "raises only the interest rate"
+            "raises only the interest rate",
+            "lowers income through higher taxes"
           ],
           "answer": 1,
           "why": "LM is flat, so the interest rate does not rise."
@@ -1135,7 +1197,8 @@
             "In the liquidity trap the LM curve is vertical",
             "In the classical range fiscal policy cannot raise income",
             "Fiscal expansion normally raises the interest rate",
-            "In the liquidity trap money demand is perfectly elastic"
+            "In the liquidity trap money demand is perfectly elastic",
+            "In the normal range both policies affect income"
           ],
           "answer": 0,
           "why": "LM is horizontal in the trap and vertical in the classical range."
@@ -1146,7 +1209,8 @@
             "IS shifts left, the interest rate falls",
             "LM shifts left, income falls",
             "IS shifts right, income and interest rate rise",
-            "LM shifts right, income rises, interest rate falls"
+            "LM shifts right, income rises, interest rate falls",
+            "IS and LM both shift left"
           ],
           "answer": 3,
           "why": "Buying bonds adds money."
@@ -1154,13 +1218,15 @@
         {
           "q": "Government spending rises and the central bank adds enough money to hold the interest rate constant. Then",
           "options": [
-            "crowding out is avoided and income rises more",
+            "the LM curve becomes vertical",
             "income does not change at all in the short run",
             "the interest rate falls and investment rises",
-            "investment falls"
+            "investment falls",
+            "crowding out is avoided and income rises more"
           ],
-          "answer": 0,
-          "why": "IS and LM both shift right."
+          "answer": 4,
+          "why": "IS and LM both shift right.",
+          "was": 0
         },
         {
           "q": "Consider:\n1. A rise in taxes shifts IS to the left.\n2. A rise in the price level shifts LM to the left.\n3. A rise in money demand shifts LM to the right.\nWhich are correct?",
@@ -1168,7 +1234,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1 and 2 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "2 only"
           ],
           "answer": 2,
           "why": "Higher money demand raises the interest rate at each income, so LM shifts left."
@@ -1179,10 +1246,12 @@
             "LM is horizontal",
             "investment ignores the interest rate",
             "IS is vertical",
+            "the MPC is zero",
             "LM is vertical"
           ],
-          "answer": 3,
-          "why": "Income is then fixed by the money supply alone."
+          "answer": 4,
+          "why": "Income is then fixed by the money supply alone.",
+          "was": 3
         },
         {
           "q": "Fiscal tightening together with monetary easing will certainly",
@@ -1190,7 +1259,8 @@
             "lower income",
             "lower the interest rate",
             "raise the interest rate",
-            "raise income"
+            "raise income",
+            "shift the IS curve to the right"
           ],
           "answer": 1,
           "why": "IS moves left and LM right: the rate falls, but income can go either way."
@@ -1201,7 +1271,8 @@
             "money demand ignores the interest rate",
             "investment is very sensitive to the interest rate",
             "money demand is rate-sensitive but investment is not",
-            "LM is vertical and IS is flat"
+            "LM is vertical and IS is flat",
+            "the money multiplier is large"
           ],
           "answer": 2,
           "why": "A flat LM and a steep IS both blunt it."
@@ -1212,7 +1283,8 @@
             "An autonomous rise in investment shifts it right",
             "It shows equilibrium in the money market",
             "It is flatter when investment responds strongly to interest",
-            "It slopes downward"
+            "It slopes downward",
+            "A tax cut shifts it right"
           ],
           "answer": 1,
           "why": "LM covers the money market."
@@ -1306,7 +1378,8 @@
             "1.2, do not invest",
             "0.83, invest",
             "0.83, do not invest",
-            "1.2, invest"
+            "1.2, invest",
+            "1.2, sell existing assets"
           ],
           "answer": 3,
           "why": "900 ÷ 750 is above 1."
@@ -1317,7 +1390,8 @@
             "Permanent income: Duesenberry",
             "Relative income: Duesenberry",
             "Life cycle: Modigliani",
-            "Absolute income: Keynes"
+            "Absolute income: Keynes",
+            "Random walk of consumption: Hall"
           ],
           "answer": 0,
           "why": "Permanent income is Friedman's."
@@ -1328,7 +1402,8 @@
             "taxed away",
             "saved",
             "given to others",
-            "spent at once"
+            "spent at once",
+            "borrowed against"
           ],
           "answer": 1,
           "why": "It is transitory income."
@@ -1339,7 +1414,8 @@
             "20",
             "73",
             "60",
-            "660"
+            "660",
+            "7"
           ],
           "answer": 2,
           "why": "3 × 20."
@@ -1350,7 +1426,8 @@
             "1 and 3 only",
             "1, 2 and 3",
             "2 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1 only"
           ],
           "answer": 0,
           "why": "Keynes expected APC to fall as income rises."
@@ -1361,21 +1438,25 @@
             "q uses replacement cost in the denominator",
             "q below 1 makes takeovers attractive",
             "q above 1 encourages new investment",
+            "q of 1 means market value equals replacement cost",
             "A fall in share prices raises q"
           ],
-          "answer": 3,
-          "why": "Lower share prices cut market value and so cut q."
+          "answer": 4,
+          "why": "Lower share prices cut market value and so cut q.",
+          "was": 3
         },
         {
           "q": "Under the simple accelerator, when output stays high but stops growing, net investment is",
           "options": [
             "rising",
             "at its peak",
-            "zero",
-            "equal to output"
+            "negative",
+            "equal to output",
+            "zero"
           ],
-          "answer": 2,
-          "why": "It depends on the change in output."
+          "answer": 4,
+          "why": "It depends on the change in output.",
+          "was": 2
         },
         {
           "q": "The marginal efficiency of capital is 12% and the market interest rate 9%. By Keynes's theory a firm should",
@@ -1383,7 +1464,8 @@
             "stop investing",
             "repay all its loans",
             "wait for rates to rise",
-            "invest more"
+            "invest more",
+            "cut its output"
           ],
           "answer": 3,
           "why": "Expected return is above the cost of funds."
@@ -1476,7 +1558,8 @@
             "5",
             "4",
             "3.33",
-            "10"
+            "10",
+            "3"
           ],
           "answer": 1,
           "why": "1.2 ÷ 0.3."
@@ -1487,7 +1570,8 @@
             "Interbank deposits are part of M3",
             "M0 includes banks' balances with RBI",
             "M3 includes time deposits with banks",
-            "M1 is more liquid than M3"
+            "M1 is more liquid than M3",
+            "Currency with the public is part of M1"
           ],
           "answer": 0,
           "why": "Money supply counts money held by the public only."
@@ -1495,13 +1579,15 @@
         {
           "q": "A person moves ₹1 lakh from a current account to a fixed deposit. At first",
           "options": [
-            "M1 falls and M3 is unchanged",
+            "M1 and M3 both rise",
             "both fall",
             "M0 falls",
-            "M1 is unchanged and M3 rises"
+            "M1 is unchanged and M3 rises",
+            "M1 falls and M3 is unchanged"
           ],
-          "answer": 0,
-          "why": "Demand deposits fall and time deposits rise equally."
+          "answer": 4,
+          "why": "Demand deposits fall and time deposits rise equally.",
+          "was": 0
         },
         {
           "q": "Money supply grows 12%, real output 7%, and velocity is constant. By the quantity theory inflation is about",
@@ -1509,10 +1595,12 @@
             "7%",
             "19%",
             "12%",
+            "1.7%",
             "5%"
           ],
-          "answer": 3,
-          "why": "12 − 7."
+          "answer": 4,
+          "why": "12 − 7.",
+          "was": 3
         },
         {
           "q": "Consider:\n1. A rise in the currency-deposit ratio lowers the money multiplier.\n2. A rise in CRR lowers the money multiplier.\n3. In the Cambridge equation, k is the inverse of velocity.\nWhich are correct?",
@@ -1520,7 +1608,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "2 only"
           ],
           "answer": 1,
           "why": "Cash and reserves are both leakages from credit creation."
@@ -1531,7 +1620,8 @@
             "Government raises the tax rate",
             "The public opens more fixed deposits",
             "RBI buys government bonds",
-            "Banks give more loans"
+            "Banks give more loans",
+            "Banks raise their lending rates"
           ],
           "answer": 2,
           "why": "RBI pays with newly created money."
@@ -1542,7 +1632,8 @@
             "the tax rate",
             "the price level alone",
             "the interest rate",
-            "income"
+            "income",
+            "the volume of transactions"
           ],
           "answer": 2,
           "why": "At low rates people expect bond prices to fall, so they hold cash."
@@ -1553,7 +1644,8 @@
             "Cambridge cash-balance equation: Fisher",
             "Square-root rule for cash: Baumol",
             "Liquidity preference: Keynes",
-            "MV = PT: Fisher"
+            "MV = PT: Fisher",
+            "Modern quantity theory: Friedman"
           ],
           "answer": 0,
           "why": "The Cambridge version came from Marshall and Pigou."
@@ -1646,7 +1738,8 @@
             "upward sloping",
             "horizontal at the target rate of inflation",
             "downward sloping, as in the short run",
-            "vertical at the natural rate of unemployment"
+            "vertical at the natural rate of unemployment",
+            "U-shaped around the natural rate of unemployment"
           ],
           "answer": 3,
           "why": "Expectations catch up, so the trade-off disappears."
@@ -1657,7 +1750,8 @@
             "The original study used wage inflation",
             "A rise in expected inflation moves the economy down a fixed short-run Phillips curve",
             "An oil shock can shift the short-run curve up",
-            "At the natural rate, actual inflation equals expected inflation"
+            "At the natural rate, actual inflation equals expected inflation",
+            "The natural rate includes frictional unemployment"
           ],
           "answer": 1,
           "why": "A change in expectations shifts the whole curve."
@@ -1668,7 +1762,8 @@
             "4%",
             "5%",
             "6%",
-            "3%"
+            "3%",
+            "7%"
           ],
           "answer": 0,
           "why": "5 − 0.5 × (6 − 4)."
@@ -1679,7 +1774,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "3 only"
           ],
           "answer": 1,
           "why": "Disinflation is a falling RATE of inflation. Falling prices is deflation."
@@ -1690,7 +1786,8 @@
             "4",
             "0.5",
             "32",
-            "2"
+            "2",
+            "3.2"
           ],
           "answer": 3,
           "why": "8 ÷ 4 points."
@@ -1701,7 +1798,8 @@
             "cause a deep and lasting recession",
             "have no effect on inflation for years",
             "lower inflation with little loss of output",
-            "raise the natural rate for good"
+            "raise the natural rate for good",
+            "double the rate of unemployment for a decade"
           ],
           "answer": 2,
           "why": "People adjust their wage and price plans at once."
@@ -1710,12 +1808,14 @@
           "q": "If the government keeps unemployment below NAIRU, inflation will",
           "options": [
             "not change",
-            "keep accelerating",
+            "depend only on the exchange rate",
             "settle at a steady higher rate",
-            "fall to zero"
+            "fall to zero",
+            "keep accelerating"
           ],
-          "answer": 1,
-          "why": "Expected inflation keeps rising, so the short-run curve keeps shifting up."
+          "answer": 4,
+          "why": "Expected inflation keeps rising, so the short-run curve keeps shifting up.",
+          "was": 1
         },
         {
           "q": "The nominal interest rate is 7% and expected inflation 5%. The real interest rate is about",
@@ -1723,7 +1823,8 @@
             "12%",
             "35%",
             "1.4%",
-            "2%"
+            "2%",
+            "5%"
           ],
           "answer": 3,
           "why": "Fisher equation: 7 − 5."
@@ -1734,7 +1835,8 @@
             "It is caused by a rise in aggregate demand",
             "It shifts aggregate supply left",
             "It can reduce output",
-            "It can follow an oil price rise"
+            "It can follow an oil price rise",
+            "It can follow a sharp rise in wages"
           ],
           "answer": 0,
           "why": "That describes demand-pull inflation."
@@ -1827,7 +1929,8 @@
             "Share prices",
             "Building permits",
             "Unemployment rate",
-            "New orders"
+            "New orders",
+            "Slope of the yield curve"
           ],
           "answer": 2,
           "why": "Firms change their staff only after conditions change."
@@ -1838,7 +1941,8 @@
             "PMI is based on a survey",
             "A fall from 56 to 53 is a contraction",
             "The 50 mark means no change over the month",
-            "A PMI below 50 signals contraction"
+            "A PMI below 50 signals contraction",
+            "Manufacturing and services have separate PMIs"
           ],
           "answer": 1,
           "why": "Above 50 still means expansion."
@@ -1849,7 +1953,8 @@
             "Schumpeter",
             "Hawtrey",
             "Hicks",
-            "Friedman"
+            "Friedman",
+            "Kaldor"
           ],
           "answer": 0,
           "why": "He linked booms to clusters of innovation."
@@ -1860,7 +1965,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "A Kondratieff wave lasts roughly half a century."
@@ -1871,7 +1977,8 @@
             "A new road programme",
             "A repo rate cut",
             "Progressive income tax",
-            "A one-time loan waiver"
+            "A one-time loan waiver",
+            "A special tax rebate voted in a slump"
           ],
           "answer": 2,
           "why": "Tax falls by itself when incomes fall."
@@ -1882,7 +1989,8 @@
             "changes in the money supply alone",
             "interaction of the multiplier and the accelerator",
             "random technology shocks alone",
-            "sunspots and their effect on harvests"
+            "sunspots and their effect on harvests",
+            "swings in foreign trade only"
           ],
           "answer": 1,
           "why": "Income raises investment, which in turn raises income."
@@ -1893,7 +2001,8 @@
             "Cars",
             "Medicines",
             "Salt",
-            "Cooking oil"
+            "Cooking oil",
+            "Milk"
           ],
           "answer": 0,
           "why": "Purchases of durables can be put off."
@@ -1903,11 +2012,13 @@
           "options": [
             "Schumpeter: innovation",
             "Hawtrey: monetary theory",
-            "Hayek: purely psychological theory",
-            "Keynes: marginal efficiency of capital"
+            "Kydland and Prescott: real business cycle",
+            "Keynes: marginal efficiency of capital",
+            "Hayek: purely psychological theory"
           ],
-          "answer": 2,
-          "why": "Hayek's is a monetary over-investment theory. Pigou stressed psychology."
+          "answer": 4,
+          "why": "Hayek's is a monetary over-investment theory. Pigou stressed psychology.",
+          "was": 2
         }
       ],
       "example": {
@@ -1997,7 +2108,8 @@
             "a fiscal deficit",
             "free trade",
             "foreign exchange reserves",
-            "an independent monetary policy"
+            "an independent monetary policy",
+            "a current account surplus"
           ],
           "answer": 3,
           "why": "Its interest rate must follow the anchor country's."
@@ -2008,7 +2120,8 @@
             "appreciates the currency and leaves output unchanged",
             "depreciates the currency and raises output",
             "has its full multiplier effect",
-            "raises foreign exchange reserves"
+            "raises foreign exchange reserves",
+            "depreciates the currency and leaves output unchanged"
           ],
           "answer": 0,
           "why": "Lower net exports cancel the extra spending."
@@ -2019,7 +2132,8 @@
             "A central bank must trade reserves to defend a peg",
             "Under a fixed rate, fiscal policy is highly effective",
             "Under a fixed rate, monetary policy is very effective",
-            "Under a floating rate, monetary policy is effective"
+            "Under a floating rate, monetary policy is effective",
+            "It extends IS-LM to an open economy"
           ],
           "answer": 2,
           "why": "Any extra money leaks abroad when the peg is defended."
@@ -2030,7 +2144,8 @@
             "improve the trade balance",
             "leave it unchanged",
             "remove inflation",
-            "worsen the trade balance"
+            "worsen the trade balance",
+            "raise export volumes by 0.7%"
           ],
           "answer": 3,
           "why": "Marshall-Lerner needs a sum above 1."
@@ -2041,7 +2156,8 @@
             "stay unchanged",
             "depreciate by about 4% a year",
             "depreciate by about 8% a year",
-            "appreciate by about 4% a year"
+            "appreciate by about 4% a year",
+            "depreciate by about 3% a year"
           ],
           "answer": 1,
           "why": "The gap is 6 − 2."
@@ -2052,10 +2168,12 @@
             "1, 2 and 3",
             "1 and 2 only",
             "2 and 3 only",
+            "3 only",
             "1 and 3 only"
           ],
-          "answer": 3,
-          "why": "Dutch disease comes from a real appreciation."
+          "answer": 4,
+          "why": "Dutch disease comes from a real appreciation.",
+          "was": 3
         },
         {
           "q": "A burger costs ₹200 in India and $5 in the US, and the market rate is ₹85 a dollar. By this measure the rupee is",
@@ -2063,7 +2181,8 @@
             "undervalued",
             "pegged",
             "fairly valued",
-            "overvalued"
+            "overvalued",
+            "set by the RBI"
           ],
           "answer": 0,
           "why": "The implied PPP rate is ₹40 a dollar."
@@ -2074,7 +2193,8 @@
             "Purchasing power parity: Cassel",
             "Overshooting: Marshall and Lerner",
             "Impossible Trinity: Mundell and Fleming",
-            "J-curve: delayed response of trade volumes"
+            "J-curve: delayed response of trade volumes",
+            "Exchange rate target zones: Krugman"
           ],
           "answer": 1,
           "why": "Overshooting is Dornbusch's."
@@ -2171,11 +2291,13 @@
           "options": [
             "National defence",
             "A loaf of bread",
-            "Subscription TV",
-            "Ocean fish"
+            "Street lighting",
+            "Ocean fish",
+            "Subscription TV"
           ],
-          "answer": 2,
-          "why": "Such goods are called club goods."
+          "answer": 4,
+          "why": "Such goods are called club goods.",
+          "was": 2
         },
         {
           "q": "Which statement about externalities and public goods is INCORRECT?",
@@ -2183,7 +2305,8 @@
             "Free riding leads to under-supply of public goods",
             "Education has positive externalities",
             "With a negative externality the free market produces too little",
-            "A Pigouvian tax raises private cost to social cost"
+            "A Pigouvian tax raises private cost to social cost",
+            "Factory smoke is a negative externality"
           ],
           "answer": 2,
           "why": "The producer ignores part of the cost, so output is too high."
@@ -2194,7 +2317,8 @@
             "1.2",
             "1.1",
             "0.83",
-            "2.0"
+            "2.0",
+            "0.2"
           ],
           "answer": 0,
           "why": "12 ÷ 10."
@@ -2205,7 +2329,8 @@
             "adverse selection",
             "moral hazard",
             "a positive externality",
-            "free riding"
+            "free riding",
+            "regulatory capture"
           ],
           "answer": 1,
           "why": "Behaviour changes after the contract."
@@ -2216,7 +2341,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "2 only"
           ],
           "answer": 3,
           "why": "Who holds the right affects who pays, not efficiency."
@@ -2227,7 +2353,8 @@
             "zero",
             "below the revenue-maximising rate",
             "above the revenue-maximising rate",
-            "exactly at the peak"
+            "exactly at the peak",
+            "equal to the average tax rate"
           ],
           "answer": 2,
           "why": "To the left of the peak a cut loses revenue."
@@ -2238,7 +2365,8 @@
             "₹20",
             "₹10",
             "₹30",
-            "₹60"
+            "₹60",
+            "₹15"
           ],
           "answer": 3,
           "why": "For public goods, individual benefits are added."
@@ -2249,7 +2377,8 @@
             "Tragedy of the commons: non-rival good",
             "Market for lemons: Akerlof",
             "Public goods theory: Samuelson",
-            "Pollution tax: Pigou"
+            "Pollution tax: Pigou",
+            "Impossibility theorem on voting: Arrow"
           ],
           "answer": 0,
           "why": "Commons are rival, which is why they get exhausted."
@@ -2345,12 +2474,14 @@
           "q": "Which currency is NOT in the SDR basket?",
           "options": [
             "Japanese yen",
-            "Swiss franc",
+            "Euro",
             "Pound sterling",
-            "Chinese renminbi"
+            "Chinese renminbi",
+            "Swiss franc"
           ],
-          "answer": 1,
-          "why": "The five are dollar, euro, renminbi, yen and pound."
+          "answer": 4,
+          "why": "The five are dollar, euro, renminbi, yen and pound.",
+          "was": 1
         },
         {
           "q": "Which statement about the World Bank Group is INCORRECT?",
@@ -2358,7 +2489,8 @@
             "MIGA insures against political risk",
             "IDA gives soft loans to poor countries",
             "India is a member of all five arms",
-            "IFC lends to the private sector"
+            "IFC lends to the private sector",
+            "IBRD lends to middle-income countries"
           ],
           "answer": 2,
           "why": "India has not joined ICSID."
@@ -2369,7 +2501,8 @@
             "amber box",
             "red box",
             "blue box",
-            "green box"
+            "green box",
+            "yellow box"
           ],
           "answer": 0,
           "why": "They distort trade, so they are subject to limits."
@@ -2380,7 +2513,8 @@
             "1, 2 and 3",
             "1 and 3 only",
             "1 and 2 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "3 only"
           ],
           "answer": 1,
           "why": "The WTO works by consensus, one member one vote."
@@ -2391,7 +2525,8 @@
             "7 months",
             "49 months",
             "1 month",
-            "10 months"
+            "10 months",
+            "12 months"
           ],
           "answer": 3,
           "why": "700 ÷ 70."
@@ -2402,7 +2537,8 @@
             "gold",
             "foreign currency assets",
             "SDRs",
-            "the reserve tranche"
+            "the reserve tranche",
+            "bilateral swap lines"
           ],
           "answer": 1,
           "why": "They are mainly foreign government securities and deposits."
@@ -2413,7 +2549,8 @@
             "most favoured nation",
             "special and differential treatment",
             "national treatment",
-            "safeguard duty"
+            "safeguard duty",
+            "tariff binding"
           ],
           "answer": 2,
           "why": "MFN compares foreign members with one another."
@@ -2424,7 +2561,8 @@
             "Rapid Financing Instrument",
             "Stand-By Arrangement",
             "International Development Association",
-            "Extended Fund Facility"
+            "Extended Fund Facility",
+            "Flexible Credit Line"
           ],
           "answer": 3,
           "why": "IDA belongs to the World Bank."

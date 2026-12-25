@@ -94,7 +94,8 @@
             "unity of command",
             "equity",
             "unity of direction",
-            "scalar chain"
+            "scalar chain",
+            "division of work"
           ],
           "answer": 0,
           "why": "Each employee should have one boss."
@@ -105,7 +106,8 @@
             "Negotiator: decisional",
             "Liaison: informational",
             "Figurehead: interpersonal",
-            "Spokesperson: informational"
+            "Spokesperson: informational",
+            "Resource allocator: decisional"
           ],
           "answer": 1,
           "why": "Liaison is an interpersonal role."
@@ -116,7 +118,8 @@
             "monitor",
             "disseminator",
             "figurehead",
-            "spokesperson"
+            "spokesperson",
+            "liaison"
           ],
           "answer": 3,
           "why": "Information is passed outside the organisation."
@@ -127,7 +130,8 @@
             "Gang plank allows direct sideways contact",
             "Esprit de corps is about team spirit",
             "Unity of direction means every worker reports to one boss",
-            "Scalar chain is the line of authority"
+            "Scalar chain is the line of authority",
+            "Order means a place for everything"
           ],
           "answer": 2,
           "why": "That is unity of command. Direction means one head and one plan per objective."
@@ -138,7 +142,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "2 only"
           ],
           "answer": 2,
           "why": "Katz said human skill is vital at every level."
@@ -149,10 +154,12 @@
             "both",
             "neither",
             "efficient but not effective",
+            "economical but slow",
             "effective but not efficient"
           ],
-          "answer": 3,
-          "why": "The goal is met, but resources are misused."
+          "answer": 4,
+          "why": "The goal is met, but resources are misused.",
+          "was": 3
         },
         {
           "q": "Which is NOT one of Fayol's 14 principles?",
@@ -160,7 +167,8 @@
             "Initiative",
             "Exception",
             "Order",
-            "Stability of tenure"
+            "Stability of tenure",
+            "Equity"
           ],
           "answer": 1,
           "why": "Management by exception is linked with Taylor."
@@ -168,13 +176,15 @@
         {
           "q": "A manager steps in to settle a sudden strike. This Mintzberg role is",
           "options": [
-            "disturbance handler",
+            "monitor",
             "leader",
             "resource allocator",
-            "entrepreneur"
+            "entrepreneur",
+            "disturbance handler"
           ],
-          "answer": 0,
-          "why": "It is one of the four decisional roles."
+          "answer": 4,
+          "why": "It is one of the four decisional roles.",
+          "was": 0
         }
       ]
     },
@@ -258,7 +268,8 @@
             "6",
             "9",
             "12",
-            "18"
+            "18",
+            "15"
           ],
           "answer": 3,
           "why": "3 × (2² + 3 − 1)."
@@ -269,7 +280,8 @@
             "Accountability can be fully delegated",
             "A wide span gives a flatter structure",
             "Authority can be delegated",
-            "Decentralisation is wider than delegation"
+            "Decentralisation is wider than delegation",
+            "Span of control counts direct subordinates"
           ],
           "answer": 0,
           "why": "The delegator stays answerable."
@@ -278,12 +290,14 @@
           "q": "Checking raw material before production starts is",
           "options": [
             "concurrent control",
-            "feedforward control",
+            "post-action control",
             "strategic control",
-            "feedback control"
+            "feedback control",
+            "feedforward control"
           ],
-          "answer": 1,
-          "why": "It prevents the problem in advance."
+          "answer": 4,
+          "why": "It prevents the problem in advance.",
+          "was": 1
         },
         {
           "q": "\"No smoking inside the plant\" is a",
@@ -291,7 +305,8 @@
             "procedure",
             "strategy",
             "rule",
-            "policy"
+            "policy",
+            "programme"
           ],
           "answer": 2,
           "why": "It allows no discretion."
@@ -302,7 +317,8 @@
             "2 and 3 only",
             "1 and 2 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 1,
           "why": "Regular review is part of the cycle."
@@ -313,10 +329,12 @@
             "compare, measure, set standards, correct",
             "measure, set standards, correct, compare",
             "set standards, compare, measure, correct",
+            "measure, compare, set standards, correct",
             "set standards, measure, compare, correct"
           ],
-          "answer": 3,
-          "why": "You cannot compare before you measure."
+          "answer": 4,
+          "why": "You cannot compare before you measure.",
+          "was": 3
         },
         {
           "q": "A manager picks the first option that is good enough. Simon called this",
@@ -324,7 +342,8 @@
             "escalation of commitment",
             "groupthink",
             "satisficing",
-            "maximising"
+            "maximising",
+            "anchoring"
           ],
           "answer": 2,
           "why": "It follows from bounded rationality."
@@ -335,7 +354,8 @@
             "It removes all uncertainty",
             "It looks ahead",
             "It is a mental exercise",
-            "It is needed at all levels"
+            "It is needed at all levels",
+            "It comes before the other functions"
           ],
           "answer": 0,
           "why": "It reduces uncertainty but cannot remove it."
@@ -439,11 +459,13 @@
           "options": [
             "resisting group norms",
             "preferring written rules",
-            "changing their work when observed",
-            "working harder because pay has gone up"
+            "following only the informal leader",
+            "working harder because pay has gone up",
+            "changing their work when observed"
           ],
-          "answer": 2,
-          "why": "Attention itself changed behaviour."
+          "answer": 4,
+          "why": "Attention itself changed behaviour.",
+          "was": 2
         },
         {
           "q": "Which management thinker and idea pairing is INCORRECT?",
@@ -451,7 +473,8 @@
             "Organic structure: Burns and Stalker",
             "Functional foremanship: Taylor",
             "Rational-legal authority: Weber",
-            "Therbligs: Max Weber"
+            "Therbligs: Max Weber",
+            "Acceptance theory of authority: Barnard"
           ],
           "answer": 3,
           "why": "Therbligs come from the Gilbreths."
@@ -462,7 +485,8 @@
             "interviews, illumination, bank wiring, relay assembly",
             "illumination, relay assembly, interviews, bank wiring",
             "bank wiring, illumination, interviews, relay assembly",
-            "relay assembly, bank wiring, illumination, interviews"
+            "relay assembly, bank wiring, illumination, interviews",
+            "illumination, bank wiring, relay assembly, interviews"
           ],
           "answer": 1,
           "why": "Bank wiring showed groups limiting output."
@@ -470,13 +494,15 @@
         {
           "q": "Which statement about the schools of management is INCORRECT?",
           "options": [
-            "Contingency theory offers one best way for all firms",
+            "Human relations thinkers stressed social needs",
             "Taylor stressed time study",
             "Systems theory sees the firm as linked parts",
-            "Bureaucracy relies on written rules"
+            "Bureaucracy relies on written rules",
+            "Contingency theory offers one best way for all firms"
           ],
-          "answer": 0,
-          "why": "It says the best way depends on the situation."
+          "answer": 4,
+          "why": "It says the best way depends on the situation.",
+          "was": 0
         },
         {
           "q": "Consider:\n1. Taylor's differential piece rate rewards faster workers.\n2. Functional foremanship follows unity of command.\n3. Fayol focused on top-level administration.\nWhich are correct?",
@@ -484,7 +510,8 @@
             "1 and 3 only",
             "1 and 2 only",
             "1, 2 and 3",
-            "2 and 3 only"
+            "2 and 3 only",
+            "3 only"
           ],
           "answer": 0,
           "why": "Eight foremen break unity of command."
@@ -495,7 +522,8 @@
             "traditional",
             "rational-legal",
             "charismatic",
-            "coercive"
+            "coercive",
+            "expert"
           ],
           "answer": 2,
           "why": "Coercive power is from French and Raven."
@@ -506,7 +534,8 @@
             "refused to be interviewed",
             "asked for more light",
             "raced for a higher bonus",
-            "held output down to a group norm"
+            "held output down to a group norm",
+            "competed with the relay assembly group"
           ],
           "answer": 3,
           "why": "Group pressure beat the money incentive."
@@ -517,7 +546,8 @@
             "tall",
             "organic",
             "mechanistic",
-            "bureaucratic"
+            "bureaucratic",
+            "centralised"
           ],
           "answer": 1,
           "why": "Organic structures are flexible with few rules."
@@ -602,11 +632,13 @@
           "options": [
             "Maslow",
             "McClelland",
-            "Herzberg",
-            "Vroom"
+            "McGregor",
+            "Vroom",
+            "Herzberg"
           ],
-          "answer": 2,
-          "why": "Hygiene factors only prevent dissatisfaction."
+          "answer": 4,
+          "why": "Hygiene factors only prevent dissatisfaction.",
+          "was": 2
         },
         {
           "q": "Which statement about content theories of motivation is INCORRECT?",
@@ -614,7 +646,8 @@
             "In Herzberg's theory, recognition is a hygiene factor",
             "Maslow put self-actualisation at the top",
             "McClelland's needs are learned",
-            "Alderfer allows several needs at once"
+            "Alderfer allows several needs at once",
+            "Maslow put physiological needs at the base"
           ],
           "answer": 0,
           "why": "Recognition is a motivator."
@@ -625,7 +658,8 @@
             "the ratchet effect",
             "satisfaction-progression",
             "negative reinforcement",
-            "frustration-regression"
+            "frustration-regression",
+            "cognitive dissonance"
           ],
           "answer": 3,
           "why": "A blocked higher need revives a lower one."
@@ -636,7 +670,8 @@
             "almost impossible",
             "moderately difficult",
             "done by a large group",
-            "very easy"
+            "very easy",
+            "free of any feedback"
           ],
           "answer": 1,
           "why": "The outcome should depend on their own effort."
@@ -647,7 +682,8 @@
             "1 and 2 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 0,
           "why": "Theory Z is by William Ouchi."
@@ -658,7 +694,8 @@
             "Company policy",
             "Job security",
             "Relations with the supervisor",
-            "Responsibility"
+            "Responsibility",
+            "Working conditions"
           ],
           "answer": 3,
           "why": "The others belong to the job's surroundings."
@@ -669,7 +706,8 @@
             "Need for affiliation with the team",
             "Need for esteem from other managers",
             "Need for institutional power",
-            "Need for safety"
+            "Need for safety",
+            "Need for personal dominance over others"
           ],
           "answer": 2,
           "why": "He called it institutional or socialised power."
@@ -678,12 +716,14 @@
           "q": "Which motivation idea and theorist pairing is INCORRECT?",
           "options": [
             "ERG: Alderfer",
-            "Immaturity-maturity: Ouchi",
+            "Acquired needs: McClelland",
             "Hierarchy of needs: Maslow",
-            "Two-factor: Herzberg"
+            "Two-factor: Herzberg",
+            "Immaturity-maturity: Ouchi"
           ],
-          "answer": 1,
-          "why": "It is by Chris Argyris."
+          "answer": 4,
+          "why": "It is by Chris Argyris.",
+          "was": 1
         }
       ]
     },
@@ -761,7 +801,8 @@
             "0.36",
             "0.73",
             "2.2",
-            "0.40"
+            "0.40",
+            "0.45"
           ],
           "answer": 0,
           "why": "0.8 × 0.5 × 0.9."
@@ -771,11 +812,13 @@
           "options": [
             "Expectancy",
             "Valence",
-            "Instrumentality",
-            "Self-efficacy"
+            "Goal clarity",
+            "Self-efficacy",
+            "Instrumentality"
           ],
-          "answer": 2,
-          "why": "The link from performance to reward is broken."
+          "answer": 4,
+          "why": "The link from performance to reward is broken.",
+          "was": 2
         },
         {
           "q": "Which statement about process theories of motivation is INCORRECT?",
@@ -783,7 +826,8 @@
             "Punishment aims to reduce a behaviour",
             "Extinction withdraws the reward",
             "Positive reinforcement strengthens a behaviour",
-            "Negative reinforcement weakens a behaviour"
+            "Negative reinforcement weakens a behaviour",
+            "Equity theory rests on comparison with others"
           ],
           "answer": 3,
           "why": "It strengthens behaviour by removing something unpleasant."
@@ -794,7 +838,8 @@
             "raise effort",
             "reduce effort",
             "set harder goals",
-            "ignore the comparison"
+            "ignore the comparison",
+            "ask for closer supervision"
           ],
           "answer": 1,
           "why": "Cutting inputs restores the ratio."
@@ -805,7 +850,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "2 only"
           ],
           "answer": 2,
           "why": "Feedback lets people adjust their effort."
@@ -814,12 +860,14 @@
           "q": "The Porter-Lawler model says that",
           "options": [
             "money is the only reward",
-            "performance leads to satisfaction through rewards",
+            "rewards have no link with satisfaction",
             "effort alone decides performance",
-            "satisfaction always leads to performance"
+            "satisfaction always leads to performance",
+            "performance leads to satisfaction through rewards"
           ],
-          "answer": 1,
-          "why": "It reverses the older view that happy workers are productive."
+          "answer": 4,
+          "why": "It reverses the older view that happy workers are productive.",
+          "was": 1
         },
         {
           "q": "Sales commission paid after an unpredictable number of calls is an example of",
@@ -827,7 +875,8 @@
             "fixed ratio",
             "fixed interval",
             "variable interval",
-            "variable ratio"
+            "variable ratio",
+            "continuous reinforcement"
           ],
           "answer": 3,
           "why": "Reward depends on a changing number of responses."
@@ -838,7 +887,8 @@
             "Self-efficacy: Vroom",
             "Reinforcement: Skinner",
             "Equity: Adams",
-            "Goal setting: Locke"
+            "Goal setting: Locke",
+            "Hygiene factors: Herzberg"
           ],
           "answer": 0,
           "why": "Self-efficacy is Bandura's."
@@ -926,7 +976,8 @@
             "300",
             "24",
             "100",
-            "60"
+            "60",
+            "120"
           ],
           "answer": 2,
           "why": "(15 ÷ 3) × 4 × 5."
@@ -937,7 +988,8 @@
             "Task significance leads to a feeling of responsibility",
             "Skill variety adds to meaningfulness",
             "Feedback gives knowledge of results",
-            "Autonomy leads to a feeling of responsibility"
+            "Autonomy leads to a feeling of responsibility",
+            "Task identity adds to meaningfulness"
           ],
           "answer": 0,
           "why": "Significance adds to meaningfulness."
@@ -948,10 +1000,12 @@
             "job rotation",
             "job enrichment",
             "job sharing",
+            "job evaluation",
             "job enlargement"
           ],
-          "answer": 3,
-          "why": "Tasks at the same level were added."
+          "answer": 4,
+          "why": "Tasks at the same level were added.",
+          "was": 3
         },
         {
           "q": "Which change is job enrichment?",
@@ -959,7 +1013,8 @@
             "Moving staff between counters every month",
             "Letting operators plan and inspect their own work",
             "Shortening the work cycle",
-            "Adding a second similar machine"
+            "Adding a second similar machine",
+            "Letting staff swap shifts with each other"
           ],
           "answer": 1,
           "why": "It adds planning and control."
@@ -967,13 +1022,15 @@
         {
           "q": "Consider:\n1. If autonomy is zero, the motivating potential score is zero.\n2. Growth need strength moderates the model.\n3. The model has four core dimensions.\nWhich are correct?",
           "options": [
-            "1 and 2 only",
+            "1 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 and 2 only"
           ],
-          "answer": 0,
-          "why": "There are five core dimensions."
+          "answer": 4,
+          "why": "There are five core dimensions.",
+          "was": 0
         },
         {
           "q": "A plan that shares savings in labour cost with all employees through committees is the",
@@ -981,7 +1038,8 @@
             "Merrick plan",
             "Taylor plan",
             "Scanlon plan",
-            "Halsey plan"
+            "Halsey plan",
+            "Rowan plan"
           ],
           "answer": 2,
           "why": "The others are individual wage incentive plans."
@@ -992,7 +1050,8 @@
             "Absenteeism can signal low morale",
             "It reflects group attitude",
             "It can be measured by surveys",
-            "It is the same as individual motivation"
+            "It is the same as individual motivation",
+            "Good leadership can raise it"
           ],
           "answer": 3,
           "why": "Morale is about the group. Motivation is about the person."
@@ -1003,7 +1062,8 @@
             "only wage and incentive plans",
             "both social and technical needs",
             "only legal rules",
-            "only the speed of machines"
+            "only the speed of machines",
+            "only the wishes of customers"
           ],
           "answer": 1,
           "why": "It came from the Tavistock coal mine studies."
@@ -1095,7 +1155,8 @@
             "1,9",
             "9,1",
             "9,9",
-            "5,5"
+            "5,5",
+            "1,1"
           ],
           "answer": 0,
           "why": "Production is written first."
@@ -1105,11 +1166,12 @@
           "options": [
             "5,5: Middle of the road",
             "9,9: Team",
-            "9,1: Country club",
-            "1,1: Impoverished"
+            "9,1: Consultative",
+            "1,1: Impoverished",
+            "1,9: Country club"
           ],
           "answer": 2,
-          "why": "9,1 is authority-compliance."
+          "why": "9,1 is authority-compliance: high on production, low on people."
         },
         {
           "q": "In the Ohio State studies, trust and respect for subordinates is called",
@@ -1117,7 +1179,8 @@
             "production centring",
             "initiating structure",
             "position power",
-            "consideration"
+            "consideration",
+            "span of control"
           ],
           "answer": 3,
           "why": "Initiating structure is about tasks and roles."
@@ -1126,12 +1189,14 @@
           "q": "Which statement about trait and behavioural theories is INCORRECT?",
           "options": [
             "Lewin's studies compared three styles",
-            "Behavioural theories say leadership cannot be learned",
+            "The Ohio State studies found two dimensions",
             "Likert's System 4 is participative",
-            "Trait theories look for inborn qualities"
+            "Trait theories look for inborn qualities",
+            "Behavioural theories say leadership cannot be learned"
           ],
-          "answer": 1,
-          "why": "Behaviour can be taught, which is their main point."
+          "answer": 4,
+          "why": "Behaviour can be taught, which is their main point.",
+          "was": 1
         },
         {
           "q": "Consider:\n1. Expert power comes from knowledge.\n2. Referent power comes from formal position.\n3. Coercive power rests on fear.\nWhich are correct?",
@@ -1139,10 +1204,12 @@
             "1, 2 and 3",
             "1 and 2 only",
             "2 and 3 only",
+            "3 only",
             "1 and 3 only"
           ],
-          "answer": 3,
-          "why": "Referent power comes from admiration. Formal position gives legitimate power."
+          "answer": 4,
+          "why": "Referent power comes from admiration. Formal position gives legitimate power.",
+          "was": 3
         },
         {
           "q": "Likert's linking pin idea says that a supervisor",
@@ -1150,7 +1217,8 @@
             "belongs to two groups and connects them",
             "reports to two bosses in a matrix",
             "controls the budgets of all groups",
-            "is elected by workers"
+            "is elected by workers",
+            "trains the leaders of other groups"
           ],
           "answer": 0,
           "why": "They are a member of one group and leader of another."
@@ -1161,7 +1229,8 @@
             "Hersey and Blanchard",
             "Tannenbaum and Schmidt",
             "Blake and Mouton",
-            "House"
+            "House",
+            "Lewin, Lippitt and White"
           ],
           "answer": 1,
           "why": "It shows seven styles."
@@ -1172,7 +1241,8 @@
             "democratic",
             "paternalistic",
             "laissez-faire",
-            "autocratic"
+            "autocratic",
+            "transactional"
           ],
           "answer": 2,
           "why": "It suits skilled, self-driven teams."
@@ -1261,7 +1331,8 @@
             "selling",
             "telling",
             "participating",
-            "delegating"
+            "delegating",
+            "abdicating"
           ],
           "answer": 0,
           "why": "High task and high relationship behaviour."
@@ -1272,10 +1343,12 @@
             "Fiedler used three situational factors",
             "House believed one leader can use several styles",
             "A low LPC score shows a task focus",
+            "Hersey and Blanchard focus on follower readiness",
             "Fiedler believed leaders can easily change their style"
           ],
-          "answer": 3,
-          "why": "For Fiedler style is fixed."
+          "answer": 4,
+          "why": "For Fiedler style is fixed.",
+          "was": 3
         },
         {
           "q": "In Fiedler's model a relationship-oriented leader does best when the situation is",
@@ -1283,7 +1356,8 @@
             "very favourable",
             "moderately favourable",
             "either extreme",
-            "very unfavourable"
+            "very unfavourable",
+            "without any position power"
           ],
           "answer": 1,
           "why": "Task-oriented leaders do better at both extremes."
@@ -1294,7 +1368,8 @@
             "Inspirational motivation",
             "Intellectual stimulation",
             "Instrumental reward",
-            "Idealised influence"
+            "Idealised influence",
+            "Individualised consideration"
           ],
           "answer": 2,
           "why": "The fourth is individualised consideration."
@@ -1305,7 +1380,8 @@
             "2 and 3 only",
             "1 and 2 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 1,
           "why": "Contingent reward is transactional."
@@ -1313,13 +1389,15 @@
         {
           "q": "A task is unclear and stressful. Path-goal theory suggests a leader who is",
           "options": [
-            "directive",
+            "transactional",
             "achievement-oriented",
             "laissez-faire",
-            "participative only"
+            "participative only",
+            "directive"
           ],
-          "answer": 0,
-          "why": "Clear guidance removes the confusion."
+          "answer": 4,
+          "why": "Clear guidance removes the confusion.",
+          "was": 0
         },
         {
           "q": "\"A leader's first job is to serve followers\" is the view of",
@@ -1327,21 +1405,23 @@
             "Fiedler",
             "Likert",
             "Greenleaf",
-            "Blake"
+            "Blake",
+            "Burns"
           ],
           "answer": 2,
           "why": "This is servant leadership."
         },
         {
-          "q": "The three situational factors in Fiedler's model do NOT include",
+          "q": "Which of these IS a situational factor in Fiedler's model?",
           "options": [
-            "leader-member relations",
-            "position power",
+            "follower readiness",
+            "the leader's traits",
+            "growth need strength",
             "task structure",
-            "follower readiness"
+            "employee expectancy"
           ],
           "answer": 3,
-          "why": "Readiness belongs to Hersey and Blanchard."
+          "why": "The three factors are leader-member relations, task structure and position power. Readiness belongs to Hersey and Blanchard."
         },
         {
           "q": "Which leadership model and author pairing is INCORRECT?",
@@ -1349,7 +1429,8 @@
             "3-D theory: Reddin",
             "Leader-member exchange: Graen",
             "Situational leadership: Hersey and Blanchard",
-            "LPC scale: House"
+            "LPC scale: House",
+            "Leadership continuum: Tannenbaum and Schmidt"
           ],
           "answer": 3,
           "why": "LPC is Fiedler's."
@@ -1432,11 +1513,13 @@
           "options": [
             "reaction",
             "results",
-            "behaviour",
-            "learning"
+            "return on investment",
+            "learning",
+            "behaviour"
           ],
-          "answer": 2,
-          "why": "Results would measure business outcomes."
+          "answer": 4,
+          "why": "Results would measure business outcomes.",
+          "was": 2
         },
         {
           "q": "Which statement about training, development and appraisal is INCORRECT?",
@@ -1444,7 +1527,8 @@
             "HRD includes career planning",
             "Training mainly prepares people for distant future roles",
             "Development is broader than training",
-            "Potential appraisal looks to future roles"
+            "Potential appraisal looks to future roles",
+            "Performance appraisal can reveal training needs"
           ],
           "answer": 1,
           "why": "That describes development. Training is for the present job."
@@ -1452,13 +1536,15 @@
         {
           "q": "In OCTAPACE, the letter C stands for",
           "options": [
-            "confrontation",
+            "communication",
             "competition",
             "control",
-            "command"
+            "command",
+            "confrontation"
           ],
-          "answer": 0,
-          "why": "The last C is collaboration."
+          "answer": 4,
+          "why": "The last C is collaboration.",
+          "was": 0
         },
         {
           "q": "A manager rates a punctual employee high on every quality. This error is",
@@ -1466,7 +1552,8 @@
             "halo effect",
             "recency effect",
             "leniency across all staff",
-            "central tendency"
+            "central tendency",
+            "contrast error"
           ],
           "answer": 0,
           "why": "One trait colours the whole rating."
@@ -1477,7 +1564,8 @@
             "1, 2 and 3",
             "1 and 3 only",
             "1 and 2 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "2 only"
           ],
           "answer": 2,
           "why": "It takes place in a simulated setting."
@@ -1488,7 +1576,8 @@
             "Tata Steel",
             "Infosys",
             "State Bank of India",
-            "Larsen & Toubro"
+            "Larsen & Toubro",
+            "BHEL"
           ],
           "answer": 3,
           "why": "Pareek and Rao designed it."
@@ -1499,7 +1588,8 @@
             "Job rotation",
             "Case study",
             "Apprenticeship",
-            "Coaching by the supervisor"
+            "Coaching by the supervisor",
+            "Job instruction training"
           ],
           "answer": 1,
           "why": "It takes place away from the work itself."
@@ -1510,7 +1600,8 @@
             "Learning cycle: Kirkpatrick",
             "HRD framework in India: T. V. Rao",
             "Term HRD: Nadler",
-            "Return on investment level: Phillips"
+            "Return on investment level: Phillips",
+            "OCTAPACE culture: Pareek and Rao"
           ],
           "answer": 0,
           "why": "The learning cycle is Kolb's."
@@ -1599,7 +1690,8 @@
             "probability chain",
             "wheel",
             "circle",
-            "all-channel"
+            "all-channel",
+            "chain"
           ],
           "answer": 1,
           "why": "Information passes through one central person."
@@ -1610,7 +1702,8 @@
             "probability chain",
             "gossip chain",
             "cluster chain",
-            "single strand"
+            "single strand",
+            "circular chain"
           ],
           "answer": 2,
           "why": "Selected people pass it to selected others."
@@ -1621,7 +1714,8 @@
             "All-channel suits complex problems",
             "The circle has no central person",
             "The chain follows the formal hierarchy",
-            "The wheel gives the highest member satisfaction"
+            "The wheel gives the highest member satisfaction",
+            "The wheel is quick for simple tasks"
           ],
           "answer": 3,
           "why": "Members at the edge of the wheel are least satisfied."
@@ -1632,7 +1726,8 @@
             "hidden area",
             "unknown area",
             "blind area",
-            "open area"
+            "open area",
+            "neutral area"
           ],
           "answer": 2,
           "why": "It is known to others and not to self."
@@ -1643,7 +1738,8 @@
             "1 and 3 only",
             "2 and 3 only",
             "1, 2 and 3",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1 only"
           ],
           "answer": 0,
           "why": "It arises naturally in any organisation."
@@ -1654,7 +1750,8 @@
             "a notice board",
             "a face-to-face talk",
             "an e-mail",
-            "a circular"
+            "a circular",
+            "a printed manual"
           ],
           "answer": 1,
           "why": "It gives tone, body language and instant feedback."
@@ -1665,10 +1762,12 @@
             "decoding",
             "noise",
             "feedback",
+            "channelling",
             "encoding"
           ],
-          "answer": 3,
-          "why": "The receiver does the decoding."
+          "answer": 4,
+          "why": "The receiver does the decoding.",
+          "was": 3
         },
         {
           "q": "Which message and direction pairing is INCORRECT?",
@@ -1676,7 +1775,8 @@
             "Suggestion scheme: upward",
             "Policy circular: downward",
             "Talk between two department heads: horizontal",
-            "Report to a superior: downward communication"
+            "Report to a superior: downward communication",
+            "Shift orders to workers: downward"
           ],
           "answer": 3,
           "why": "A report to a superior goes upward."
@@ -1769,7 +1869,8 @@
             "filtering",
             "semantic barrier",
             "information overload",
-            "selective perception"
+            "selective perception",
+            "physical noise"
           ],
           "answer": 0,
           "why": "The sender alters the message."
@@ -1780,7 +1881,8 @@
             "organisational",
             "semantic",
             "chronemic",
-            "physical"
+            "physical",
+            "mechanical"
           ],
           "answer": 1,
           "why": "The problem lies in the meaning of words."
@@ -1791,7 +1893,8 @@
             "Paralanguage covers tone and pitch",
             "Chronemics is the use of time",
             "Proxemics is the study of eye contact",
-            "Kinesics is the study of body movement"
+            "Kinesics is the study of body movement",
+            "Haptics is communication by touch"
           ],
           "answer": 2,
           "why": "Proxemics is about space and distance."
@@ -1802,7 +1905,8 @@
             "encoding",
             "filtering",
             "paraphrasing",
-            "interrupting"
+            "interrupting",
+            "stereotyping"
           ],
           "answer": 2,
           "why": "Restating checks understanding."
@@ -1813,7 +1917,8 @@
             "1 and 2 only",
             "1 and 3 only",
             "2 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "3 only"
           ],
           "answer": 1,
           "why": "The original model was linear."
@@ -1824,7 +1929,8 @@
             "paralanguage",
             "feedback",
             "filtering",
-            "selective perception"
+            "selective perception",
+            "empathetic listening"
           ],
           "answer": 3,
           "why": "It happens on the receiver's side."
@@ -1835,7 +1941,8 @@
             "organisational",
             "semantic",
             "cultural",
-            "physical"
+            "physical",
+            "technological"
           ],
           "answer": 0,
           "why": "A long chain of command loses content at each step."
@@ -1845,11 +1952,13 @@
           "options": [
             "Summarising what was said",
             "Asking clarifying questions",
-            "Preparing your reply as they talk",
-            "Keeping comfortable eye contact"
+            "Letting the speaker finish",
+            "Keeping comfortable eye contact",
+            "Preparing your reply as they talk"
           ],
-          "answer": 2,
-          "why": "It takes attention away from the speaker."
+          "answer": 4,
+          "why": "It takes attention away from the speaker.",
+          "was": 2
         }
       ]
     },
@@ -1942,7 +2051,8 @@
             "create urgency",
             "build a vision",
             "form a coalition",
-            "generate short-term wins"
+            "generate short-term wins",
+            "remove obstacles"
           ],
           "answer": 0,
           "why": "Without urgency people do not move."
@@ -1953,7 +2063,8 @@
             "Espoused values",
             "Basic assumptions",
             "Climate",
-            "Artefacts"
+            "Artefacts",
+            "National culture"
           ],
           "answer": 3,
           "why": "They are visible but hard to interpret."
@@ -1964,7 +2075,8 @@
             "A functional structure groups similar skills",
             "In a matrix each employee has only one boss",
             "A divisional structure can duplicate resources",
-            "A network structure outsources many functions"
+            "A network structure outsources many functions",
+            "A simple structure suits a small firm"
           ],
           "answer": 1,
           "why": "Dual reporting is the main feature of a matrix."
@@ -1975,7 +2087,8 @@
             "Style",
             "Systems",
             "Structure",
-            "Strategy"
+            "Strategy",
+            "Suppliers"
           ],
           "answer": 0,
           "why": "The three hard elements are strategy, structure and systems."
@@ -1986,7 +2099,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "Refreezing is the last step."
@@ -1995,12 +2109,14 @@
           "q": "A society that accepts unequal distribution of power scores high on",
           "options": [
             "indulgence",
-            "power distance",
+            "masculinity",
             "uncertainty avoidance",
-            "individualism"
+            "individualism",
+            "power distance"
           ],
-          "answer": 1,
-          "why": "This is one of Hofstede's dimensions."
+          "answer": 4,
+          "why": "This is one of Hofstede's dimensions.",
+          "was": 1
         },
         {
           "q": "\"Structure follows strategy\" is the view of",
@@ -2008,18 +2124,20 @@
             "Michael Porter",
             "Max Weber",
             "Alfred Chandler",
-            "Edgar Schein"
+            "Edgar Schein",
+            "Igor Ansoff"
           ],
           "answer": 2,
           "why": "He studied large American firms."
         },
         {
-          "q": "Which culture or change model and symbol pairing is INCORRECT?",
+          "q": "Which pairing of culture or change idea and name is INCORRECT?",
           "options": [
             "Person culture: Dionysus",
             "Power culture: Zeus",
             "Role culture: Apollo",
-            "Task culture: Zeus"
+            "Task culture: Zeus",
+            "Force field analysis: Lewin"
           ],
           "answer": 3,
           "why": "Task culture is linked with Athena."
@@ -2111,13 +2229,15 @@
         {
           "q": "A manager gives up their own position to keep a good relationship. The mode is",
           "options": [
-            "accommodating",
+            "collaborating",
             "avoiding",
             "compromising",
-            "competing"
+            "competing",
+            "accommodating"
           ],
-          "answer": 0,
-          "why": "Low assertiveness with high cooperation."
+          "answer": 4,
+          "why": "Low assertiveness with high cooperation.",
+          "was": 0
         },
         {
           "q": "Which statement about the Thomas-Kilmann modes is INCORRECT?",
@@ -2125,7 +2245,8 @@
             "Competing is high on assertiveness",
             "Collaborating seeks a win-win result for both",
             "Compromising is high on both axes",
-            "Avoiding is low on both"
+            "Avoiding is low on both",
+            "Accommodating is high on cooperativeness"
           ],
           "answer": 2,
           "why": "It is in the middle on both."
@@ -2136,7 +2257,8 @@
             "forming",
             "storming",
             "norming",
-            "performing"
+            "performing",
+            "adjourning"
           ],
           "answer": 1,
           "why": "Conflict is highest here."
@@ -2147,7 +2269,8 @@
             "Motivation",
             "Technical skill",
             "Empathy",
-            "Self-awareness"
+            "Self-awareness",
+            "Self-regulation"
           ],
           "answer": 1,
           "why": "The others are self-regulation and social skills."
@@ -2158,7 +2281,8 @@
             "1 and 2 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "2 and 3 only"
+            "2 and 3 only",
+            "2 only"
           ],
           "answer": 0,
           "why": "High cohesion makes it more likely."
@@ -2169,7 +2293,8 @@
             "empathy",
             "self-awareness",
             "social skill",
-            "self-regulation"
+            "self-regulation",
+            "motivation"
           ],
           "answer": 3,
           "why": "It is control over one's impulses."
@@ -2180,7 +2305,8 @@
             "synergy",
             "groupthink",
             "social loafing",
-            "norming"
+            "norming",
+            "the halo effect"
           ],
           "answer": 2,
           "why": "Effort is hard to identify in a group."
@@ -2191,7 +2317,8 @@
             "competing",
             "avoiding",
             "accommodating the louder side",
-            "collaborating"
+            "collaborating",
+            "calling a formal vote"
           ],
           "answer": 1,
           "why": "The issue is small and people need to cool down."
@@ -2285,7 +2412,8 @@
             "Kumar Mangalam Birla",
             "Naresh Chandra",
             "Uday Kotak",
-            "J. J. Irani"
+            "J. J. Irani",
+            "N. R. Narayana Murthy"
           ],
           "answer": 0,
           "why": "SEBI brought it in from 2000."
@@ -2296,7 +2424,8 @@
             "Two-thirds",
             "One-fourth",
             "Half",
-            "One-third"
+            "One-third",
+            "Three-fourths"
           ],
           "answer": 2,
           "why": "One-third applies only with an unconnected non-executive chair."
@@ -2307,7 +2436,8 @@
             "Net worth of ₹500 crore can trigger CSR",
             "A net profit of ₹5 crore can trigger CSR",
             "CSR is under Section 135",
-            "CSR spending is 2% of the current year's turnover"
+            "CSR spending is 2% of the current year's turnover",
+            "Turnover of ₹1,000 crore can trigger CSR"
           ],
           "answer": 3,
           "why": "It is 2% of average net profit of the last three years."
@@ -2318,7 +2448,8 @@
             "economic responsibility",
             "legal responsibility",
             "philanthropic responsibility",
-            "ethical responsibility"
+            "ethical responsibility",
+            "environmental responsibility"
           ],
           "answer": 0,
           "why": "A firm must first be profitable."
@@ -2329,7 +2460,8 @@
             "2 and 3 only",
             "1 and 3 only",
             "1 and 2 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 2,
           "why": "Friedman said the duty is to raise profit within the rules."
@@ -2340,7 +2472,8 @@
             "₹40 lakh",
             "₹2 crore",
             "₹8 crore",
-            "₹80 lakh"
+            "₹80 lakh",
+            "₹1.2 crore"
           ],
           "answer": 3,
           "why": "2% of ₹40 crore."
@@ -2351,7 +2484,8 @@
             "deontological",
             "utilitarian",
             "justice as fairness",
-            "virtue ethics"
+            "virtue ethics",
+            "rights-based"
           ],
           "answer": 1,
           "why": "Bentham and Mill are its main thinkers."
@@ -2362,10 +2496,12 @@
             "Irani Committee: company law",
             "Cadbury report: UK",
             "Kotak Committee: India",
+            "King Report: South Africa",
             "Sarbanes-Oxley Act: UK"
           ],
-          "answer": 3,
-          "why": "Sarbanes-Oxley is a US law."
+          "answer": 4,
+          "why": "Sarbanes-Oxley is a US law.",
+          "was": 3
         }
       ]
     }

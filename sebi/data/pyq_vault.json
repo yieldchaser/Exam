@@ -1,6 +1,6 @@
 {
  "meta": {
-  "basis": "SEBI does not publish its papers or answer keys. Questions tagged \"Memory-Based PYQ\" were recalled by candidates and published by coaching sites. They are reworded here, some options are rewritten, and every answer was checked again, so a few differ from the published keys. \"Official SEBI Handout\" marks sample questions printed by SEBI itself. The 2025–26 papers were held in January and February 2026.",
+  "basis": "SEBI does not publish its papers or answer keys. Questions tagged \"Memory-Based PYQ\" were recalled by candidates and published by coaching sites. They are reworded here, some options are rewritten, and every answer was checked again, so a few differ from the published keys. \"Official SEBI Handout\" marks sample questions printed by SEBI itself. The 2020 cycle was delayed by COVID: Phase 1 was held on 17 January 2021 and Phase 2 on 27 February 2021. The 2025–26 papers were held in January and February 2026.",
   "sources": {
    "handout26": {
     "name": "SEBI Phase II information handout, Feb 2026",
@@ -81,7 +81,9 @@
    ],
    "answer": 3,
    "why": "Tobin's q compares market value with replacement cost. Above 1, new investment pays. The last option is the price-to-book ratio, the planned trap.",
-   "src": "handout26"
+   "src": "handout26",
+   "cycle": "",
+   "style": "direct"
   },
   {
    "id": "PYQ-002",
@@ -99,11 +101,13 @@
    ],
    "answer": 1,
    "why": "85 since the December 2025 amendment. The old limit was 75.",
-   "src": "handout26"
+   "src": "handout26",
+   "cycle": "",
+   "style": "rule"
   },
   {
    "id": "PYQ-003",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Companies Act",
    "topic": "ACT-01",
@@ -117,11 +121,13 @@
    ],
    "answer": 4,
    "why": "Section 24 gives SEBI the issue, transfer and non-payment of dividend for listed and to-be-listed companies.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2020–21",
+   "style": "rule"
   },
   {
    "id": "PYQ-004",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Companies Act",
    "topic": "ACT-04",
@@ -135,7 +141,9 @@
    ],
    "answer": 3,
    "why": "Section 66 needs a special resolution, and then confirmation by the Tribunal.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2020–21",
+   "style": "rule"
   },
   {
    "id": "PYQ-005",
@@ -153,7 +161,9 @@
    ],
    "answer": 3,
    "why": "Section 412: appointment follows consultation with the Chief Justice of India.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-006",
@@ -171,7 +181,9 @@
    ],
    "answer": 1,
    "why": "Section 149(10): up to 5 consecutive years, then one more term by special resolution.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-007",
@@ -189,7 +201,9 @@
    ],
    "answer": 3,
    "why": "Section 124(6): seven consecutive years or more.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-008",
@@ -207,7 +221,9 @@
    ],
    "answer": 2,
    "why": "Only a chartered accountant, or a firm where most partners practising in India are chartered accountants.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-009",
@@ -225,7 +241,9 @@
    ],
    "answer": 1,
    "why": "Section 56(3): two weeks from receipt of notice.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-010",
@@ -243,7 +261,9 @@
    ],
    "answer": 0,
    "why": "Section 151 allows one. Notice must come from 1,000 small shareholders or one-tenth of them, whichever is lower.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-011",
@@ -261,7 +281,9 @@
    ],
    "answer": 2,
    "why": "Section 173(3): seven days. The 21-day figure is for a general meeting.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-012",
@@ -279,7 +301,9 @@
    ],
    "answer": 1,
    "why": "Section 177(2): at least three, with independent directors in the majority.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-013",
@@ -297,7 +321,9 @@
    ],
    "answer": 2,
    "why": "Section 39(2): 5%, or another figure SEBI sets. ICDR asks for at least 25% of the issue price.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-014",
@@ -315,7 +341,9 @@
    ],
    "answer": 3,
    "why": "Section 149(6) rules out all three.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-015",
@@ -333,7 +361,9 @@
    ],
    "answer": 2,
    "why": "Section 55: 20 years. Infrastructure projects can go up to 30.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-016",
@@ -351,7 +381,9 @@
    ],
    "answer": 2,
    "why": "Section 157(1): 15 days from the director's intimation.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-017",
@@ -369,7 +401,9 @@
    ],
    "answer": 3,
    "why": "Section 178(5). The test is more than 1,000 holders at any time in the financial year.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-018",
@@ -387,7 +421,9 @@
    ],
    "answer": 2,
    "why": "Section 423: 60 days, on a question of law. NCLT to NCLAT is 45 days.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-019",
@@ -405,7 +441,9 @@
    ],
    "answer": 2,
    "why": "Section 56(1): 60 days.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-020",
@@ -423,7 +461,9 @@
    ],
    "answer": 2,
    "why": "Section 140(5) gives this power to the Tribunal. Ordinary early removal needs a special resolution and Central Government approval.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-021",
@@ -441,7 +481,9 @@
    ],
    "answer": 1,
    "why": "Section 141(1): the majority of partners practising in India.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-022",
@@ -459,7 +501,9 @@
    ],
    "answer": 1,
    "why": "Section 123(4): 5 days. The 7 days is for moving unpaid dividend after the 30-day payment window.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-023",
@@ -477,7 +521,9 @@
    ],
    "answer": 3,
    "why": "Section 71(5).",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-024",
@@ -495,7 +541,9 @@
    ],
    "answer": 1,
    "why": "Section 186(2): 60% or 100%, whichever is more.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-025",
@@ -513,7 +561,9 @@
    ],
    "answer": 2,
    "why": "Section 161(2): not less than three months.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-026",
@@ -531,7 +581,9 @@
    ],
    "answer": 2,
    "why": "Section 420(2). No correction once an appeal has been filed.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-027",
@@ -549,7 +601,9 @@
    ],
    "answer": 4,
    "why": "Section 125(3) lists all four. The published key says 1, 2 and 3, and misses clause (d) on class actions.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-028",
@@ -567,7 +621,9 @@
    ],
    "answer": 4,
    "why": "Section 144 bars all four, for the holding and subsidiary company too.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-029",
@@ -585,7 +641,9 @@
    ],
    "answer": 2,
    "why": "Section 124(1). The IEPF comes only after seven years.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-030",
@@ -603,7 +661,9 @@
    ],
    "answer": 1,
    "why": "Section 52(2) also allows preliminary expenses, issue costs, premium on redemption and buyback.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-031",
@@ -621,7 +681,9 @@
    ],
    "answer": 3,
    "why": "90% of the issue. The original also asked for application money: the Act says 5% of nominal value, ICDR says 25% of the issue price. The published key used 5%.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-032",
@@ -639,7 +701,9 @@
    ],
    "answer": 3,
    "why": "Section 46(5): at least 5 times the face value, up to 10 times or ₹10 crore, whichever is higher.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-033",
@@ -657,7 +721,9 @@
    ],
    "answer": 2,
    "why": "Section 103(2): same day next week, same time and place. Board meetings follow the same rule under Section 174(4).",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-034",
@@ -675,7 +741,9 @@
    ],
    "answer": 3,
    "why": "Section 178, and Schedule IV where independent directors are concerned.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-035",
@@ -693,7 +761,9 @@
    ],
    "answer": 0,
    "why": "Section 247(1). The published key says the Central Government, which does not match the Act.",
-   "src": "et2ACT"
+   "src": "et2ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-036",
@@ -711,7 +781,9 @@
    ],
    "answer": 2,
    "why": "Section 174(1). A fraction is rounded up to one.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-037",
@@ -729,7 +801,9 @@
    ],
    "answer": 4,
    "why": "Section 139(1): five years, so the sixth AGM. Fifth is the trap.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-038",
@@ -747,7 +821,9 @@
    ],
    "answer": 0,
    "why": "Section 409(2). It came up again in 2025–26.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-039",
@@ -765,7 +841,9 @@
    ],
    "answer": 4,
    "why": "Section 27. Dissenting shareholders must get an exit offer.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-040",
@@ -783,7 +861,9 @@
    ],
    "answer": 4,
    "why": "Section 47(1)(b).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-041",
@@ -801,7 +881,9 @@
    ],
    "answer": 0,
    "why": "Section 127. The company also pays 18% simple interest.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-042",
@@ -819,7 +901,9 @@
    ],
    "answer": 1,
    "why": "Section 149(3).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-043",
@@ -837,7 +921,9 @@
    ],
    "answer": 1,
    "why": "Section 421(3): 45 days, plus up to 45 more for sufficient cause.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-044",
@@ -855,7 +941,9 @@
    ],
    "answer": 2,
    "why": "Rule 8: three years from allotment.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-045",
@@ -873,7 +961,9 @@
    ],
    "answer": 1,
    "why": "Section 140(1). Approval comes first, then the resolution.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-046",
@@ -891,7 +981,9 @@
    ],
    "answer": 4,
    "why": "Section 53(2A). Sweat equity under Section 54 is the other exception.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-047",
@@ -909,7 +1001,9 @@
    ],
    "answer": 2,
    "why": "The recalled answer was 15 to 30 days, from the text of Section 62. Rule 12A cut the minimum to 7 days in 2021, so 7 to 30 is right now.",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-048",
@@ -927,7 +1021,9 @@
    ],
    "answer": 2,
    "why": "Section 149(1).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-049",
@@ -945,7 +1041,9 @@
    ],
    "answer": 1,
    "why": "Section 173(1).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-050",
@@ -963,7 +1061,9 @@
    ],
    "answer": 2,
    "why": "Section 135(5) and Rule 7(3).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-051",
@@ -981,11 +1081,13 @@
    ],
    "answer": 1,
    "why": "Section 32(2).",
-   "src": "et1ACT"
+   "src": "et1ACT",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-052",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Commerce & Accountancy",
    "topic": "ACC-05",
@@ -999,11 +1101,13 @@
    ],
    "answer": 3,
    "why": "All four costs bring the asset to working condition, so ₹85,000 is added.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-053",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Commerce & Accountancy",
    "topic": "ACC-08",
@@ -1017,11 +1121,13 @@
    ],
    "answer": 1,
    "why": "30,000 + 2,500 − 7,500 = ₹25,000.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-054",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Commerce & Accountancy",
    "topic": "ACC-11",
@@ -1035,11 +1141,13 @@
    ],
    "answer": 3,
    "why": "Return on assets = margin × turnover, so 9 ÷ 5 = 1.8 times.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-055",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Commerce & Accountancy",
    "topic": "ACC-02",
@@ -1053,11 +1161,13 @@
    ],
    "answer": 3,
    "why": "It is a capital profit, so it goes to capital reserve.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-056",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Commerce & Accountancy",
    "topic": "ACC-07",
@@ -1071,7 +1181,9 @@
    ],
    "answer": 4,
    "why": "Schedule III shows current maturities of long-term debt within short-term borrowings.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-057",
@@ -1089,7 +1201,9 @@
    ],
    "answer": 4,
    "why": "Future operating losses are not provided for under Ind AS 37. Setting profit aside describes a reserve.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-058",
@@ -1107,7 +1221,9 @@
    ],
    "answer": 2,
    "why": "40,000 − 25,000 − 6,500 = ₹8,500. Credit sales are ignored and timing does not matter.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-059",
@@ -1125,7 +1241,9 @@
    ],
    "answer": 2,
    "why": "Profit before tax is 1,00,000 and interest 1,50,000, so 2,50,000 ÷ 1,50,000 = 1.67. EduTap's key says 1.5, which the figures do not support.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-060",
@@ -1143,7 +1261,9 @@
    ],
    "answer": 3,
    "why": "(7,00,000 + 1,75,000) ÷ 70,000 = ₹12.5. Market price is a distractor.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-061",
@@ -1161,7 +1281,9 @@
    ],
    "answer": 1,
    "why": "Cost of goods sold = 75,000 − 2,000 + 2,000 + 5,000 + 10,000 = 90,000. Salary comes below gross profit.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-062",
@@ -1179,7 +1301,9 @@
    ],
    "answer": 3,
    "why": "11,40,000 + 50,000 + 6,000 = ₹11,96,000. Both published keys leave the cash discount out of cost.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-063",
@@ -1197,7 +1321,9 @@
    ],
    "answer": 1,
    "why": "(6,00,000 + 1,20,000) ÷ 8 = ₹90,000.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-064",
@@ -1215,7 +1341,9 @@
    ],
    "answer": 3,
    "why": "The loan is $1 crore. A weaker rupee raises the liability by ₹2.5 crore.",
-   "src": "aj22"
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-065",
@@ -1233,7 +1361,9 @@
    ],
    "answer": 0,
    "why": "Conformity is not on the list in the framework.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "neg"
   },
   {
    "id": "PYQ-066",
@@ -1251,7 +1381,9 @@
    ],
    "answer": 2,
    "why": "₹1 × 1,00,000 shares.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-067",
@@ -1269,7 +1401,9 @@
    ],
    "answer": 0,
    "why": "Bank is debited ₹24,00,000. Only face value goes to share capital.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-068",
@@ -1287,7 +1421,9 @@
    ],
    "answer": 4,
    "why": "More money tied up in working capital is a use of funds.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-069",
@@ -1305,7 +1441,9 @@
    ],
    "answer": 0,
    "why": "Ind AS 7 shows them separately under investing.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-070",
@@ -1323,7 +1461,9 @@
    ],
    "answer": 2,
    "why": "Monetary items use the closing rate. Fair-valued non-monetary items use the rate when fair value was measured.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-071",
@@ -1341,7 +1481,9 @@
    ],
    "answer": 3,
    "why": "Such assets are held at the lower of carrying amount and fair value less costs to sell, and depreciation stops.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-072",
@@ -1359,7 +1501,9 @@
    ],
    "answer": 2,
    "why": "120 ÷ 20.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-073",
@@ -1377,7 +1521,9 @@
    ],
    "answer": 1,
    "why": "Cycle = inventory days + receivable days − payable days.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-074",
@@ -1395,7 +1541,9 @@
    ],
    "answer": 0,
    "why": "Construction contract work is outside AS 2 and falls under AS 7.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-075",
@@ -1413,7 +1561,9 @@
    ],
    "answer": 0,
    "why": "Costs of launching a product are expensed.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-076",
@@ -1431,7 +1581,9 @@
    ],
    "answer": 1,
    "why": "Bearer plants are included, but their produce and mineral rights are not.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-077",
@@ -1449,7 +1601,9 @@
    ],
    "answer": 1,
    "why": "Net realisable value = 25,000 − 10,000 − 1,000 = 14,000, below cost.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-078",
@@ -1467,7 +1621,9 @@
    ],
    "answer": 4,
    "why": "Time proportion, on the amount outstanding and the rate. Royalties accrue under the agreement and dividends when the right to receive arises.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-079",
@@ -1485,7 +1641,9 @@
    ],
    "answer": 2,
    "why": "This stops selective revaluation.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-080",
@@ -1503,7 +1661,9 @@
    ],
    "answer": 2,
    "why": "5,000 × 2/5 = 2,000 extra shares.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-081",
@@ -1521,7 +1681,9 @@
    ],
    "answer": 0,
    "why": "The insurance regulator asks for the direct method. Listed companies use the indirect method.",
-   "src": "et2ACC"
+   "src": "et2ACC",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-082",
@@ -1539,7 +1701,9 @@
    ],
    "answer": 4,
    "why": "Schedule III lists commitments separately from contingent liabilities such as guarantees and claims.",
-   "src": "et1ACC"
+   "src": "et1ACC",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-083",
@@ -1557,7 +1721,9 @@
    ],
    "answer": 2,
    "why": "(8,00,000 − 2,00,000) ÷ 4,80,000. 1.67 is the current ratio.",
-   "src": "et1ACC"
+   "src": "et1ACC",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-084",
@@ -1575,7 +1741,9 @@
    ],
    "answer": 2,
    "why": "Available for use, even if it is idle.",
-   "src": "et1ACC"
+   "src": "et1ACC",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-085",
@@ -1593,7 +1761,9 @@
    ],
    "answer": 0,
    "why": "Normal loss is absorbed by good units. Abnormal loss is expensed.",
-   "src": "et1ACC"
+   "src": "et1ACC",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-086",
@@ -1611,11 +1781,13 @@
    ],
    "answer": 2,
    "why": "Carrying amount is ₹4,50,000, so the surplus is ₹2,00,000.",
-   "src": "et1ACC"
+   "src": "et1ACC",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-087",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Costing",
    "topic": "CST-07",
@@ -1629,11 +1801,13 @@
    ],
    "answer": 2,
    "why": "6,600 + 600. Normal loss earns no equivalent units.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-088",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Costing",
    "topic": "CST-10",
@@ -1647,11 +1821,13 @@
    ],
    "answer": 1,
    "why": "(2,82,000 − 87,000) ÷ 1,62,500 = ₹1.20.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-089",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Costing",
    "topic": "CST-10",
@@ -1665,11 +1841,13 @@
    ],
    "answer": 4,
    "why": "Contribution is ₹16 a unit. 60,000 ÷ 16 = 3,750.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-090",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Costing",
    "topic": "CST-04",
@@ -1683,7 +1861,9 @@
    ],
    "answer": 4,
    "why": "Abnormal causes go to costing profit and loss instead.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-091",
@@ -1701,7 +1881,9 @@
    ],
    "answer": 1,
    "why": "Prime cost holds direct costs only.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-092",
@@ -1719,7 +1901,9 @@
    ],
    "answer": 2,
    "why": "27 − 21 = ₹6 contribution. Forgetting the discount gives 6,667.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-093",
@@ -1737,7 +1921,9 @@
    ],
    "answer": 3,
    "why": "It is a technique, usable with any method.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-094",
@@ -1755,7 +1941,9 @@
    ],
    "answer": 3,
    "why": "Cells exist to cut movement and waiting.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-095",
@@ -1773,7 +1961,9 @@
    ],
    "answer": 2,
    "why": "10,000 × (25 + 20 + 10 + 5 fixed). Administration cost is left out.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-096",
@@ -1791,7 +1981,9 @@
    ],
    "answer": 1,
    "why": "50 × (20 + 22) ÷ 2. The weighted average would give ₹1,067.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-097",
@@ -1809,7 +2001,9 @@
    ],
    "answer": 2,
    "why": "600 + 150 + 200 + 30. Selling overhead comes after production.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-098",
@@ -1827,7 +2021,9 @@
    ],
    "answer": 2,
    "why": "Differential cost is the change in total cost.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-099",
@@ -1845,7 +2041,9 @@
    ],
    "answer": 1,
    "why": "Expected output is 210, so 20 units are lost beyond normal.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-100",
@@ -1863,7 +2061,9 @@
    ],
    "answer": 2,
    "why": "Fixed cost ÷ break-even sales.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-101",
@@ -1881,7 +2081,9 @@
    ],
    "answer": 2,
    "why": "(1,50,000 + 20,000) ÷ 0.5.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-102",
@@ -1899,7 +2101,9 @@
    ],
    "answer": 1,
    "why": "Each part may use its own method, so the final product needs composite costing.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-103",
@@ -1917,7 +2121,9 @@
    ],
    "answer": 1,
    "why": "(2.50 − 2.20) × 500. Using standard hours gives the 180 trap.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-104",
@@ -1935,7 +2141,9 @@
    ],
    "answer": 2,
    "why": "OEE = availability × performance × quality.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-105",
@@ -1953,7 +2161,9 @@
    ],
    "answer": 3,
    "why": "(2.20 − 2.00) × 475.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-106",
@@ -1971,7 +2181,9 @@
    ],
    "answer": 3,
    "why": "Seven in the Toyota list. Later authors add unused talent as the eighth.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-107",
@@ -1989,7 +2201,9 @@
    ],
    "answer": 4,
    "why": "Kaizen is continuous. Target costing belongs to the design stage.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-108",
@@ -2007,7 +2221,9 @@
    ],
    "answer": 1,
    "why": "3.4 defects per million opportunities. 233 is five sigma and 6,210 is four sigma.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-109",
@@ -2025,7 +2241,9 @@
    ],
    "answer": 2,
    "why": "It is rarely met, so it can demotivate.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-110",
@@ -2043,7 +2261,9 @@
    ],
    "answer": 3,
    "why": "Holding large buffers is what just-in-time removes.",
-   "src": "et2CST"
+   "src": "et2CST",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-111",
@@ -2061,7 +2281,9 @@
    ],
    "answer": 2,
    "why": "C is for Control.",
-   "src": "et1CST"
+   "src": "et1CST",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-112",
@@ -2079,7 +2301,9 @@
    ],
    "answer": 0,
    "why": "Costs go to activities first, then to products by driver use.",
-   "src": "et1CST"
+   "src": "et1CST",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-113",
@@ -2097,7 +2321,9 @@
    ],
    "answer": 3,
    "why": "Profit ÷ P/V ratio.",
-   "src": "et1CST"
+   "src": "et1CST",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-114",
@@ -2115,7 +2341,9 @@
    ],
    "answer": 1,
    "why": "A few items hold most of the value.",
-   "src": "et1CST"
+   "src": "et1CST",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-115",
@@ -2133,11 +2361,13 @@
    ],
    "answer": 2,
    "why": "It is also called notional cost.",
-   "src": "et1CST"
+   "src": "et1CST",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-116",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Finance",
    "topic": "FIN-06",
@@ -2151,11 +2381,13 @@
    ],
    "answer": 1,
    "why": "(80 − 50) × 750 − 225. Exams reuse this with the current lot size, so read the figure given.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-117",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Finance",
    "topic": "FIN-14",
@@ -2169,11 +2401,13 @@
    ],
    "answer": 4,
    "why": "The items are naturally bundled, and the room is the principal supply.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-118",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Finance",
    "topic": "FIN-06",
@@ -2187,11 +2421,13 @@
    ],
    "answer": 2,
    "why": "Each open contract is counted once, not twice.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-119",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Finance",
    "topic": "FIN-06",
@@ -2205,11 +2441,13 @@
    ],
    "answer": 2,
    "why": "The loan is ₹36. (P − 36) ÷ P = 20% gives ₹45.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-120",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Finance",
    "topic": "FIN-07",
@@ -2223,7 +2461,9 @@
    ],
    "answer": 1,
    "why": "Registered foreign portfolio investors issue them, and KYC rules still apply.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-121",
@@ -2241,7 +2481,9 @@
    ],
    "answer": 1,
    "why": "Rationing is selective, or qualitative.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-122",
@@ -2259,7 +2501,9 @@
    ],
    "answer": 1,
    "why": "10 days, under the amended Factoring Regulation Act.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-123",
@@ -2277,7 +2521,9 @@
    ],
    "answer": 2,
    "why": "The first option is purchasing power parity.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-124",
@@ -2295,7 +2541,9 @@
    ],
    "answer": 4,
    "why": "Years ≈ 72 ÷ annual rate.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-125",
@@ -2313,7 +2561,9 @@
    ],
    "answer": 2,
    "why": "₹2 lakh under ICDR.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-126",
@@ -2331,7 +2581,9 @@
    ],
    "answer": 1,
    "why": "Those were the 15th Commission's weights. The 16th Commission's apply from 2026-27.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-127",
@@ -2349,7 +2601,9 @@
    ],
    "answer": 2,
    "why": "For shorter loans it is one working day.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-128",
@@ -2367,7 +2621,9 @@
    ],
    "answer": 1,
    "why": "Two working days under the rule asked in 2024.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-129",
@@ -2385,7 +2641,9 @@
    ],
    "answer": 0,
    "why": "SIDBI puts money into SEBI-registered AIFs, which invest in startups.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-130",
@@ -2403,7 +2661,9 @@
    ],
    "answer": 0,
    "why": "It counts as indirect foreign investment.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-131",
@@ -2421,7 +2681,9 @@
    ],
    "answer": 2,
    "why": "Cut from ₹1 lakh to ₹10,000, with a merchant banker required.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "rule"
   },
   {
    "id": "PYQ-132",
@@ -2439,7 +2701,9 @@
    ],
    "answer": 4,
    "why": "Price up with open interest down is short covering.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-133",
@@ -2457,7 +2721,9 @@
    ],
    "answer": 4,
    "why": "IndiaStack is India's digital public infrastructure.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-134",
@@ -2475,7 +2741,9 @@
    ],
    "answer": 3,
    "why": "Section 16 of the CGST Act. The credit returns once payment is made.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-135",
@@ -2493,7 +2761,9 @@
    ],
    "answer": 3,
    "why": "The 2025 change set the range at ₹10 lakh to ₹25 crore.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-136",
@@ -2511,7 +2781,9 @@
    ],
    "answer": 0,
    "why": "In contango futures are above spot, so spot less futures is negative. The published key accepts all three, which works only if basis means futures less spot.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-137",
@@ -2529,7 +2801,9 @@
    ],
    "answer": 2,
    "why": "Bima Vahak is the women-led field force and Bima Vistaar the bundled product.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-138",
@@ -2547,7 +2821,9 @@
    ],
    "answer": 1,
    "why": "The exact Fisher figure is 3.77%.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-139",
@@ -2565,7 +2841,9 @@
    ],
    "answer": 2,
    "why": "0.90%. Statutory levies are charged on top.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-140",
@@ -2583,7 +2861,9 @@
    ],
    "answer": 3,
    "why": "Rating and Investment Information (R&I) raised it from BBB.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-141",
@@ -2601,7 +2881,9 @@
    ],
    "answer": 2,
    "why": "There is no NBFC Act. The power sits in Chapter III-B of the RBI Act.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-142",
@@ -2619,7 +2901,9 @@
    ],
    "answer": 1,
    "why": "Policy rates belong to the Monetary Policy Committee.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-143",
@@ -2637,7 +2921,9 @@
    ],
    "answer": 3,
    "why": "The recalled answer accepts swaps without the bond. In India, retail users may use them only to hedge.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-144",
@@ -2655,7 +2941,9 @@
    ],
    "answer": 2,
    "why": "432 ÷ 1.045 = ₹413.4. The recalled options had ₹414 as the nearest.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-145",
@@ -2673,7 +2961,9 @@
    ],
    "answer": 1,
    "why": "The minimum maturity is 7 days. Banks cannot lend against them either.",
-   "src": "et2FIN"
+   "src": "et2FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-146",
@@ -2691,7 +2981,9 @@
    ],
    "answer": 4,
    "why": "Nobody would pay more than the market price by exercising.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-147",
@@ -2709,7 +3001,9 @@
    ],
    "answer": 4,
    "why": "It pays none, which makes CRR an implicit tax on banks.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2022",
+   "style": "rule"
   },
   {
    "id": "PYQ-148",
@@ -2727,7 +3021,9 @@
    ],
    "answer": 1,
    "why": "Vault managers create the receipts against deposited gold.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-149",
@@ -2745,7 +3041,9 @@
    ],
    "answer": 2,
    "why": "Call is overnight. Term runs from 15 days to a year.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-150",
@@ -2763,7 +3061,9 @@
    ],
    "answer": 2,
    "why": "10 ÷ 80.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-151",
@@ -2781,7 +3081,9 @@
    ],
    "answer": 0,
    "why": "Only the interest difference is settled. EduTap's key marks a description of a swap.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-152",
@@ -2799,7 +3101,9 @@
    ],
    "answer": 0,
    "why": "30/360 for dated securities. T-bills use actual/365.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-153",
@@ -2817,7 +3121,9 @@
    ],
    "answer": 2,
    "why": "The three regular tenors are 91, 182 and 364 days.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-154",
@@ -2835,7 +3141,9 @@
    ],
    "answer": 2,
    "why": "For a zero-coupon bond it equals maturity.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-155",
@@ -2853,7 +3161,9 @@
    ],
    "answer": 2,
    "why": "It also needs an investment-grade rating, and cannot take demand deposits.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-156",
@@ -2871,7 +3181,9 @@
    ],
    "answer": 3,
    "why": "Demand for foreign exchange comes from payments abroad, which are debits.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-157",
@@ -2889,11 +3201,13 @@
    ],
    "answer": 2,
    "why": "10th, with return GSTR-7.",
-   "src": "et1FIN"
+   "src": "et1FIN",
+   "cycle": "2025–26",
+   "style": "rule"
   },
   {
    "id": "PYQ-158",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Economics",
    "topic": "ECO-09",
@@ -2907,7 +3221,9 @@
    ],
    "answer": 0,
    "why": "M3 = M1 + time deposits.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-159",
@@ -2925,7 +3241,9 @@
    ],
    "answer": 1,
    "why": "5,069 − 626 − 495 + 69.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-160",
@@ -2943,7 +3261,9 @@
    ],
    "answer": 0,
    "why": "In the long run it is vertical at NAIRU.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-161",
@@ -2961,7 +3281,9 @@
    ],
    "answer": 0,
    "why": "Long-run profit is normal, yet output stays below minimum average cost, so excess capacity remains.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-162",
@@ -2979,7 +3301,9 @@
    ],
    "answer": 3,
    "why": "Set D = 0 to get 6. With price on the vertical axis the drawn slope is −1/3.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-163",
@@ -2997,7 +3321,9 @@
    ],
    "answer": 4,
    "why": "Administered price rises push up costs.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-164",
@@ -3015,7 +3341,9 @@
    ],
    "answer": 4,
    "why": "Other deposits with the RBI are also part of M0.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-165",
@@ -3033,7 +3361,9 @@
    ],
    "answer": 1,
    "why": "This is stagflation.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-166",
@@ -3051,7 +3381,9 @@
    ],
    "answer": 3,
    "why": "C = a + bY. Permanent income is Friedman's idea.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-167",
@@ -3069,7 +3401,9 @@
    ],
    "answer": 4,
    "why": "It rises in a slump without any new decision.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-168",
@@ -3087,7 +3421,9 @@
    ],
    "answer": 1,
    "why": "Keynes rejected it through effective demand.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-169",
@@ -3105,7 +3441,9 @@
    ],
    "answer": 2,
    "why": "1,600 ÷ (500 + 132 + 2). The recalled option was 2.54. 8.33 is the simple 1/CRR trap.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-170",
@@ -3123,7 +3461,9 @@
    ],
    "answer": 0,
    "why": "Inferior goods have negative income elasticity, so the curve slopes down.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-171",
@@ -3141,7 +3481,9 @@
    ],
    "answer": 1,
    "why": "This drives the interest-sensitive demand for money.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-172",
@@ -3159,7 +3501,9 @@
    ],
    "answer": 2,
    "why": "Cases 2 and 3 use both policies in the same direction.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-173",
@@ -3177,7 +3521,9 @@
    ],
    "answer": 2,
    "why": "1,000 − 120 + 50. The original also asked for personal income, but its recalled data is unclear.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-174",
@@ -3195,7 +3541,9 @@
    ],
    "answer": 1,
    "why": "Lagging indicators confirm a change after it happens.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-175",
@@ -3213,7 +3561,9 @@
    ],
    "answer": 1,
    "why": "The RBI classes reserve requirements as direct, and the market-based tools as indirect.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-176",
@@ -3231,7 +3581,9 @@
    ],
    "answer": 0,
    "why": "For a Veblen good, demand rises with price.",
-   "src": "et2ECO"
+   "src": "et2ECO",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-177",
@@ -3249,7 +3601,9 @@
    ],
    "answer": 4,
    "why": "Constant price is Bertrand. Matching cuts is the kinked demand model.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-178",
@@ -3267,7 +3621,9 @@
    ],
    "answer": 0,
    "why": "High elasticity makes it flat.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2022",
+   "style": "neg"
   },
   {
    "id": "PYQ-179",
@@ -3285,7 +3641,9 @@
    ],
    "answer": 2,
    "why": "12 − P = −3 + 4P gives P = 3.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-180",
@@ -3303,7 +3661,9 @@
    ],
    "answer": 3,
    "why": "GNP = GDP + net factor income from abroad.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-181",
@@ -3321,7 +3681,9 @@
    ],
    "answer": 3,
    "why": "1,200 × 1.10.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-182",
@@ -3339,11 +3701,13 @@
    ],
    "answer": 2,
    "why": "Leave out bankers' deposits, which belong to reserve money.",
-   "src": "et1ECO"
+   "src": "et1ECO",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-183",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Management",
    "topic": "MGT-01",
@@ -3357,11 +3721,13 @@
    ],
    "answer": 1,
    "why": "A spokesperson sends information outside. A disseminator sends it inside.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-184",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Management",
    "topic": "MGT-11",
@@ -3375,11 +3741,13 @@
    ],
    "answer": 2,
    "why": "The listener judges before the message is complete.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-185",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 2",
    "pillar": "Management",
    "topic": "MGT-06",
@@ -3393,7 +3761,9 @@
    ],
    "answer": 0,
    "why": "Morale is a shared group attitude.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2020–21",
+   "style": "direct"
   },
   {
    "id": "PYQ-186",
@@ -3411,7 +3781,9 @@
    ],
    "answer": 0,
    "why": "A reward looks back at what was done.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-187",
@@ -3429,7 +3801,9 @@
    ],
    "answer": 4,
    "why": "Monitor is the information-gathering role.",
-   "src": "aj22"
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-188",
@@ -3447,7 +3821,9 @@
    ],
    "answer": 2,
    "why": "Bass lists idealised influence and inspirational motivation among its parts.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-189",
@@ -3465,7 +3841,9 @@
    ],
    "answer": 3,
    "why": "Ouchi blended Japanese and American practice. McGregor gave Theory X and Theory Y.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-190",
@@ -3483,7 +3861,9 @@
    ],
    "answer": 3,
    "why": "If any term is zero, motivation is zero.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-191",
@@ -3501,7 +3881,9 @@
    ],
    "answer": 2,
    "why": "The wheel is the most centralised.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-192",
@@ -3519,7 +3901,9 @@
    ],
    "answer": 0,
    "why": "Efficiency is doing things right.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-193",
@@ -3537,7 +3921,9 @@
    ],
    "answer": 1,
    "why": "It is inferred from how managers act.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-194",
@@ -3555,7 +3941,9 @@
    ],
    "answer": 0,
    "why": "The opposite, less effort in a group, is social loafing.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-195",
@@ -3573,7 +3961,9 @@
    ],
    "answer": 3,
    "why": "In the democratic style the leader still makes the final decision.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-196",
@@ -3591,7 +3981,9 @@
    ],
    "answer": 1,
    "why": "Exams often dress Maslow in a case like this.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-197",
@@ -3609,7 +4001,9 @@
    ],
    "answer": 1,
    "why": "EduTap's key says achievement-oriented, but clear instructions define the directive style.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-198",
@@ -3627,7 +4021,9 @@
    ],
    "answer": 0,
    "why": "Nadler names training, education and development.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "neg"
   },
   {
    "id": "PYQ-199",
@@ -3645,7 +4041,9 @@
    ],
    "answer": 0,
    "why": "Objectives come first and premises second. Derivative plans come before implementation.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "multi"
   },
   {
    "id": "PYQ-200",
@@ -3663,7 +4061,9 @@
    ],
    "answer": 0,
    "why": "The other four are hygiene factors.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-201",
@@ -3681,7 +4081,9 @@
    ],
    "answer": 1,
    "why": "People filter messages through their needs and experience.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-202",
@@ -3699,7 +4101,9 @@
    ],
    "answer": 2,
    "why": "Relationship-oriented leaders do best in the middle range.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-203",
@@ -3717,7 +4121,9 @@
    ],
    "answer": 3,
    "why": "Doubt about fitting in belongs to forming. Trust and rules belong to norming.",
-   "src": "et2MGT"
+   "src": "et2MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-204",
@@ -3735,7 +4141,9 @@
    ],
    "answer": 1,
    "why": "Servant leadership puts serving followers first.",
-   "src": "et1MGT"
+   "src": "et1MGT",
+   "cycle": "2022",
+   "style": "direct"
   },
   {
    "id": "PYQ-205",
@@ -3753,7 +4161,9 @@
    ],
    "answer": 1,
    "why": "Performance appraisal looks back and potential appraisal looks ahead.",
-   "src": "et1MGT"
+   "src": "et1MGT",
+   "cycle": "2024",
+   "style": "direct"
   },
   {
    "id": "PYQ-206",
@@ -3771,7 +4181,9 @@
    ],
    "answer": 1,
    "why": "Effort to performance is expectancy. Value of the reward is valence.",
-   "src": "et1MGT"
+   "src": "et1MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-207",
@@ -3789,7 +4201,9 @@
    ],
    "answer": 3,
    "why": "Human skill matters equally at all levels, and conceptual skill matters most at the top.",
-   "src": "et1MGT"
+   "src": "et1MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-208",
@@ -3807,11 +4221,13 @@
    ],
    "answer": 2,
    "why": "Able but unwilling is readiness level R3.",
-   "src": "et1MGT"
+   "src": "et1MGT",
+   "cycle": "2025–26",
+   "style": "direct"
   },
   {
    "id": "PYQ-209",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 1",
    "pillar": "Quant (Phase 1)",
    "topic": "P1",
@@ -3825,11 +4241,13 @@
    ],
    "answer": 3,
    "why": "Milk stays at 108 ml and becomes 40% of the total, so the total is 270 ml.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-210",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 1",
    "pillar": "Quant (Phase 1)",
    "topic": "P1",
@@ -3843,11 +4261,13 @@
    ],
    "answer": 2,
    "why": "0.65 × marked price = 1.30 × cost.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-211",
-   "label": "Memory-Based PYQ (2020)",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
    "phase": "Phase 1",
    "pillar": "Quant (Phase 1)",
    "topic": "P1",
@@ -3861,7 +4281,9 @@
    ],
    "answer": 3,
    "why": "Pattern: ×1+2, ×2+3, ×3+4, ×4+5, ×5+6. It should be 273.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2020–21",
+   "style": "num"
   },
   {
    "id": "PYQ-212",
@@ -3879,7 +4301,9 @@
    ],
    "answer": 3,
    "why": "Total efficiency is 47/15 of A's, so 15 × 47/15.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-213",
@@ -3897,7 +4321,9 @@
    ],
    "answer": 2,
    "why": "140 ÷ 270.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-214",
@@ -3915,7 +4341,9 @@
    ],
    "answer": 1,
    "why": "(36 + 6x/11) ÷ (24 + 5x/11) = 15/11.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-215",
@@ -3933,7 +4361,9 @@
    ],
    "answer": 2,
    "why": "Add 1, 4, 9, 16, then 25.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2022",
+   "style": "num"
   },
   {
    "id": "PYQ-216",
@@ -3951,7 +4381,9 @@
    ],
    "answer": 2,
    "why": "Cost is ₹1,200 and marked price ₹2,160.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-217",
@@ -3969,7 +4401,9 @@
    ],
    "answer": 3,
    "why": "Milk 66 + 88, water 88 + 132.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-218",
@@ -3987,7 +4421,9 @@
    ],
    "answer": 1,
    "why": "2,160 ÷ 1.44 = ₹1,500 was invested.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-219",
@@ -4005,7 +4441,9 @@
    ],
    "answer": 2,
    "why": "Pattern: ×6+1, ×5+2, ×4+3, ×3+4, ×2+5. It should be 2191.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-220",
@@ -4023,7 +4461,9 @@
    ],
    "answer": 2,
    "why": "x is 1.25 or 1.5. y is 2 or 2.33.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2024",
+   "style": "num"
   },
   {
    "id": "PYQ-221",
@@ -4041,7 +4481,9 @@
    ],
    "answer": 1,
    "why": "320 − 60 = 260, which is 20% of 1,300.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-222",
@@ -4059,7 +4501,9 @@
    ],
    "answer": 1,
    "why": "50 + 75 = 125.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-223",
@@ -4077,7 +4521,9 @@
    ],
    "answer": 1,
    "why": "10,000 × (1.3225 − 1).",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-224",
@@ -4095,7 +4541,9 @@
    ],
    "answer": 2,
    "why": "There are 96 women, so 36 + 48.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-225",
@@ -4113,7 +4561,9 @@
    ],
    "answer": 3,
    "why": "The rate was 15% and becomes 25%, so interest is ₹2,250.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-226",
@@ -4131,7 +4581,9 @@
    ],
    "answer": 2,
    "why": "0.65x = 1.3(0.35x + 12) gives x = 80.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   },
   {
    "id": "PYQ-227",
@@ -4149,7 +4601,9 @@
    ],
    "answer": 4,
    "why": "Add 2², take 3³, add 4², take 5³, add 6², take 7³. It should be 504.",
-   "src": "et1QNT"
+   "src": "et1QNT",
+   "cycle": "2025–26",
+   "style": "num"
   }
  ]
 }

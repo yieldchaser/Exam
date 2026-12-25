@@ -89,7 +89,8 @@
             "₹110",
             "₹120",
             "₹85",
-            "₹80"
+            "₹80",
+            "₹105"
           ],
           "answer": 0,
           "why": "50 + 30 + 5 + 25. Selling overhead comes later."
@@ -100,7 +101,8 @@
             "Works manager's salary",
             "Factory rent",
             "Depreciation on plant",
-            "Interest on bank loan"
+            "Interest on bank loan",
+            "Factory lighting"
           ],
           "answer": 3,
           "why": "It is a financing charge, not a cost of production."
@@ -111,7 +113,8 @@
             "Total fixed cost is constant within the relevant range",
             "Total variable cost rises with output",
             "Fixed cost per unit stays constant as output rises",
-            "Semi-variable cost has a fixed and a variable part"
+            "Semi-variable cost has a fixed and a variable part",
+            "Variable cost per unit stays constant"
           ],
           "answer": 2,
           "why": "Fixed cost per unit falls as output rises."
@@ -122,7 +125,8 @@
             "₹35,000",
             "₹20,000",
             "₹15,000",
-            "₹30,000"
+            "₹30,000",
+            "₹25,000"
           ],
           "answer": 1,
           "why": "Variable cost is 15,000 ÷ 500 = ₹30; fixed is 50,000 − 30,000."
@@ -132,11 +136,13 @@
           "options": [
             "1 and 3 only",
             "1 and 2 only",
-            "2 and 3 only",
-            "1, 2 and 3"
+            "3 only",
+            "1, 2 and 3",
+            "2 and 3 only"
           ],
-          "answer": 2,
-          "why": "Book value comes from a past outlay, so it is a sunk cost."
+          "answer": 4,
+          "why": "Book value comes from a past outlay, so it is a sunk cost.",
+          "was": 2
         },
         {
           "q": "Rent the owner could have earned on a building used in the business is",
@@ -144,7 +150,8 @@
             "an opportunity cost",
             "a committed cost",
             "a sunk cost",
-            "an out-of-pocket cost"
+            "an out-of-pocket cost",
+            "a direct cost"
           ],
           "answer": 0,
           "why": "It is income given up by using the building."
@@ -155,7 +162,8 @@
             "It assumes savings are always possible",
             "It aims only to keep cost within the set standard",
             "It is a continuous process",
-            "It should not harm quality"
+            "It should not harm quality",
+            "It questions the standards themselves"
           ],
           "answer": 1,
           "why": "Keeping within the standard is cost control."
@@ -166,10 +174,12 @@
             "selling and delivering finished goods",
             "buying and storing raw material",
             "converting debt to equity",
+            "moving goods between warehouses",
             "turning raw material into finished goods"
           ],
-          "answer": 3,
-          "why": "It covers direct labour, direct expenses and factory overhead."
+          "answer": 4,
+          "why": "It covers direct labour, direct expenses and factory overhead.",
+          "was": 3
         },
         {
           "q": "Which industry and cost unit pairing is INCORRECT?",
@@ -177,7 +187,8 @@
             "Bus service: passenger-km",
             "Power plant: kWh",
             "Hospital: tonne-km",
-            "Hotel: room-day"
+            "Hotel: room-day",
+            "Cement: tonne"
           ],
           "answer": 2,
           "why": "A hospital uses patient-day. Tonne-km is for goods transport."
@@ -272,13 +283,15 @@
         {
           "q": "Annual demand 10,000 units, ₹100 per order, carrying cost ₹2 per unit a year. EOQ is",
           "options": [
-            "1,000 units",
+            "2,000 units",
             "500 units",
             "1,414 units",
-            "707 units"
+            "707 units",
+            "1,000 units"
           ],
-          "answer": 0,
-          "why": "√(2 × 10,000 × 100 ÷ 2) = √10,00,000."
+          "answer": 4,
+          "why": "√(2 × 10,000 × 100 ÷ 2) = √10,00,000.",
+          "was": 0
         },
         {
           "q": "Weekly usage: maximum 120, average 100, minimum 80. Lead time: maximum 6 weeks, average 5, minimum 4. Reorder level is",
@@ -286,7 +299,8 @@
             "600",
             "720",
             "500",
-            "320"
+            "320",
+            "480"
           ],
           "answer": 1,
           "why": "120 × 6."
@@ -297,7 +311,8 @@
             "1,220",
             "500",
             "720",
-            "220"
+            "220",
+            "320"
           ],
           "answer": 3,
           "why": "720 − (100 × 5)."
@@ -308,7 +323,8 @@
             "680",
             "1,100",
             "1,320",
-            "1,000"
+            "1,000",
+            "840"
           ],
           "answer": 3,
           "why": "720 + 600 − (80 × 4)."
@@ -319,7 +335,8 @@
             "Doubling annual demand doubles EOQ",
             "At EOQ, ordering and carrying costs are equal",
             "A rise in carrying cost lowers EOQ",
-            "A rise in order cost raises EOQ"
+            "A rise in order cost raises EOQ",
+            "EOQ assumes steady demand"
           ],
           "answer": 0,
           "why": "EOQ varies with the square root of demand, so it rises about 41%."
@@ -330,7 +347,8 @@
             "1 and 3 only",
             "2 and 3 only",
             "1 and 2 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "2 only"
           ],
           "answer": 2,
           "why": "FSN uses movement: fast, slow, non-moving. HML uses unit price."
@@ -341,7 +359,8 @@
             "It is updated at each movement",
             "It shows the value of each issue",
             "It shows quantity received and issued",
-            "It is kept by the storekeeper"
+            "It is kept by the storekeeper",
+            "It is kept where the material is stored"
           ],
           "answer": 1,
           "why": "Value appears in the stores ledger, not on the bin card."
@@ -352,7 +371,8 @@
             "Insurance of stock",
             "Preparing purchase orders",
             "Freight on each order",
-            "Inspection of each delivery"
+            "Inspection of each delivery",
+            "Clerical cost of placing orders"
           ],
           "answer": 0,
           "why": "The others arise per order, so they are ordering costs."
@@ -363,10 +383,12 @@
             "charged to factory overhead",
             "added to material price",
             "added to the cost of good units",
+            "carried forward as a prepaid cost",
             "charged to costing profit and loss"
           ],
-          "answer": 3,
-          "why": "It is abnormal, so it must not distort product cost."
+          "answer": 4,
+          "why": "It is abnormal, so it must not distort product cost.",
+          "was": 3
         }
       ],
       "example": {
@@ -461,7 +483,8 @@
             "₹450",
             "₹480",
             "₹500",
-            "₹400"
+            "₹400",
+            "₹432"
           ],
           "answer": 1,
           "why": "400 + (2 ÷ 10) × 400."
@@ -472,7 +495,8 @@
             "₹480",
             "₹425",
             "₹450",
-            "₹500"
+            "₹500",
+            "₹475"
           ],
           "answer": 2,
           "why": "400 + 50% × 2 × 50."
@@ -483,7 +507,8 @@
             "50% of standard time",
             "two-thirds of standard time",
             "75% of standard time",
-            "25% of standard time"
+            "25% of standard time",
+            "60% of standard time"
           ],
           "answer": 0,
           "why": "Then (S − T) ÷ S × T equals half of (S − T)."
@@ -494,7 +519,8 @@
             "Rowan's plan guarantees time wages",
             "Taylor's plan guarantees a minimum time wage",
             "Taylor's plan uses two piece rates",
-            "Merrick's plan uses three piece rates"
+            "Merrick's plan uses three piece rates",
+            "Halsey's plan shares the benefit of time saved"
           ],
           "answer": 1,
           "why": "Taylor's plan penalises slow workers and guarantees nothing."
@@ -505,7 +531,8 @@
             "10%",
             "8%",
             "5%",
-            "3%"
+            "3%",
+            "15%"
           ],
           "answer": 3,
           "why": "6 ÷ 200. Expansion hires are not replacements."
@@ -516,7 +543,8 @@
             "1 and 3 only",
             "2 and 3 only",
             "1 and 2 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "1 only"
           ],
           "answer": 2,
           "why": "Time keeping covers attendance. Time booking links hours to jobs."
@@ -524,24 +552,28 @@
         {
           "q": "A customer asks for early delivery, so overtime is worked. The overtime premium is",
           "options": [
-            "charged to that job",
+            "charged to selling overhead",
             "ignored",
             "charged to factory overhead",
-            "charged to costing profit and loss"
+            "charged to costing profit and loss",
+            "charged to that job"
           ],
-          "answer": 0,
-          "why": "The customer's request caused the extra cost."
+          "answer": 4,
+          "why": "The customer's request caused the extra cost.",
+          "was": 0
         },
         {
           "q": "Which is INCORRECT about labour turnover?",
           "options": [
             "Flux method counts both leaving and joining",
             "Recruitment of new workers is a replacement cost",
-            "Medical and welfare spending is a replacement cost",
-            "High turnover raises scrap and accidents"
+            "Separation method counts only those who leave",
+            "High turnover raises scrap and accidents",
+            "Medical and welfare spending is a replacement cost"
           ],
-          "answer": 2,
-          "why": "Welfare is a preventive cost, spent to stop people leaving."
+          "answer": 4,
+          "why": "Welfare is a preventive cost, spent to stop people leaving.",
+          "was": 2
         }
       ],
       "example": {
@@ -645,12 +677,14 @@
           "q": "Budget: overhead ₹2,00,000 for 10,000 hours. Actual: ₹2,05,000 for 9,500 hours. Overhead is",
           "options": [
             "under-absorbed by ₹10,000",
-            "under-absorbed by ₹15,000",
+            "over-absorbed by ₹10,000",
             "over-absorbed by ₹15,000",
-            "under-absorbed by ₹5,000"
+            "under-absorbed by ₹5,000",
+            "under-absorbed by ₹15,000"
           ],
-          "answer": 1,
-          "why": "Absorbed 9,500 × ₹20 = ₹1,90,000 against ₹2,05,000."
+          "answer": 4,
+          "why": "Absorbed 9,500 × ₹20 = ₹1,90,000 against ₹2,05,000.",
+          "was": 1
         },
         {
           "q": "Charging the salary of a foreman who works only in Department A to Department A is",
@@ -658,7 +692,8 @@
             "apportionment",
             "absorption",
             "secondary distribution",
-            "allocation"
+            "allocation",
+            "amortisation"
           ],
           "answer": 3,
           "why": "The whole cost belongs to one department."
@@ -669,7 +704,8 @@
             "The direct method ignores services between service departments",
             "Repeated distribution handles reciprocal services",
             "The step-ladder method fully reflects reciprocal services",
-            "Simultaneous equations handle reciprocal services"
+            "Simultaneous equations handle reciprocal services",
+            "The direct method charges production departments only"
           ],
           "answer": 2,
           "why": "Step-ladder works in one direction only."
@@ -680,7 +716,8 @@
             "Machine value",
             "Floor area",
             "Number of employees",
-            "Direct wages"
+            "Direct wages",
+            "Power consumed"
           ],
           "answer": 1,
           "why": "Rent depends on the space occupied."
@@ -691,7 +728,8 @@
             "1, 2 and 3",
             "2 and 3 only",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "Actual rates are known only after the period ends."
@@ -702,7 +740,8 @@
             "machine hour rate",
             "direct labour hour rate",
             "percentage of prime cost",
-            "percentage of direct material"
+            "percentage of direct material",
+            "percentage of direct wages"
           ],
           "answer": 0,
           "why": "Overhead arises from running machines."
@@ -711,12 +750,14 @@
           "q": "Under-absorbed overhead caused by a long strike should be",
           "options": [
             "recovered through a supplementary rate",
-            "written off to costing profit and loss",
+            "charged to prime cost",
             "added to next year's rate",
-            "added to closing stock only"
+            "added to closing stock only",
+            "written off to costing profit and loss"
           ],
-          "answer": 1,
-          "why": "The cause is abnormal."
+          "answer": 4,
+          "why": "The cause is abnormal.",
+          "was": 1
         },
         {
           "q": "Which overhead and apportionment basis pairing is INCORRECT?",
@@ -724,7 +765,8 @@
             "Building insurance: floor area",
             "Supervision: number of employees",
             "Canteen cost: floor area",
-            "Power: horsepower × hours"
+            "Power: horsepower × hours",
+            "Lighting: number of light points"
           ],
           "answer": 2,
           "why": "Canteen cost follows the number of employees."
@@ -813,7 +855,8 @@
             "1,200",
             "2,400",
             "600",
-            "849"
+            "849",
+            "1,697"
           ],
           "answer": 0,
           "why": "√(2 × 8,000 × 90 ÷ 1) = √14,40,000."
@@ -824,10 +867,12 @@
             "₹9,000",
             "₹12,000",
             "₹9,600",
+            "₹9,200",
             "₹10,000"
           ],
-          "answer": 3,
-          "why": "8,000 ÷ 0.8."
+          "answer": 4,
+          "why": "8,000 ÷ 0.8.",
+          "was": 3
         },
         {
           "q": "Which industry is LEAST suited to job costing?",
@@ -835,7 +880,8 @@
             "Oil refining",
             "Interior decoration",
             "Printing to order",
-            "Ship repair"
+            "Ship repair",
+            "Custom furniture making"
           ],
           "answer": 0,
           "why": "Oil refining is continuous, so it uses process costing."
@@ -846,7 +892,8 @@
             "Batch costing is a form of job costing",
             "Job costing keeps a separate cost record per order",
             "In batch costing each unit in a batch is costed separately",
-            "EBQ rises when set-up cost rises"
+            "EBQ rises when set-up cost rises",
+            "Set-up cost is spread over the batch"
           ],
           "answer": 2,
           "why": "The batch is the cost unit. Unit cost is an average."
@@ -857,7 +904,8 @@
             "1, 2 and 3",
             "2 and 3 only",
             "1 and 2 only",
-            "1 and 3 only"
+            "1 and 3 only",
+            "3 only"
           ],
           "answer": 3,
           "why": "Bigger batches raise average stock and so carrying cost."
@@ -866,12 +914,14 @@
           "q": "Units that cannot be repaired economically and are sold as seconds or scrapped are",
           "options": [
             "waste with no value",
-            "spoilage",
+            "abnormal gain",
             "defectives",
-            "by-products"
+            "by-products",
+            "spoilage"
           ],
-          "answer": 1,
-          "why": "Defectives can be brought up to standard with more work."
+          "answer": 4,
+          "why": "Defectives can be brought up to standard with more work.",
+          "was": 1
         },
         {
           "q": "A medicine maker producing tablets in identical lots of 50,000 should use",
@@ -879,7 +929,8 @@
             "operating costing",
             "service costing",
             "batch costing",
-            "contract costing"
+            "contract costing",
+            "joint costing"
           ],
           "answer": 2,
           "why": "Each lot is a batch of identical units."
@@ -890,7 +941,8 @@
             "It suits brick making",
             "It needs a separate cost sheet for every customer",
             "It suits a single standard product",
-            "Cost per unit is an average"
+            "Cost per unit is an average",
+            "It is also called unit costing"
           ],
           "answer": 1,
           "why": "Separate sheets per customer order belong to job costing."
@@ -973,7 +1025,8 @@
             "₹15 lakh",
             "₹18 lakh",
             "₹12 lakh",
-            "₹9 lakh"
+            "₹9 lakh",
+            "₹20 lakh"
           ],
           "answer": 0,
           "why": "60 + 3 − 48."
@@ -984,7 +1037,8 @@
             "₹10 lakh",
             "₹12 lakh",
             "₹4 lakh",
-            "₹8 lakh"
+            "₹8 lakh",
+            "₹15 lakh"
           ],
           "answer": 3,
           "why": "60% complete: ⅔ × 15 × 80%."
@@ -992,13 +1046,15 @@
         {
           "q": "Which statement about profit on incomplete contracts is INCORRECT?",
           "options": [
-            "Profit is credited in full when a contract is 20% complete",
+            "Work not yet certified is carried at cost",
             "Most contract costs are direct",
             "Expected loss is provided in full",
-            "Retention money is part of work certified"
+            "Retention money is part of work certified",
+            "Profit is credited in full when a contract is 20% complete"
           ],
-          "answer": 0,
-          "why": "Below 25% completion the traditional rule credits no profit."
+          "answer": 4,
+          "why": "Below 25% completion the traditional rule credits no profit.",
+          "was": 0
         },
         {
           "q": "Work certified is ₹40 lakh and retention is 10%. Cash received should be",
@@ -1006,10 +1062,12 @@
             "₹30 lakh",
             "₹44 lakh",
             "₹40 lakh",
+            "₹32 lakh",
             "₹36 lakh"
           ],
-          "answer": 3,
-          "why": "The customer holds back 10% of the certified value."
+          "answer": 4,
+          "why": "The customer holds back 10% of the certified value.",
+          "was": 3
         },
         {
           "q": "Consider:\n1. Uncertified work is valued at cost.\n2. A contract expected to make a loss of ₹5 lakh and 40% complete provides ₹2 lakh.\n3. Plant returned to store is credited to the contract at its depreciated value.\nWhich are correct?",
@@ -1017,7 +1075,8 @@
             "1, 2 and 3",
             "1 and 2 only",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 2,
           "why": "The whole ₹5 lakh loss must be provided at once."
@@ -1028,7 +1087,8 @@
             "penalise delay",
             "adjust the price for changes in input costs",
             "raise the retention percentage",
-            "transfer the contract to another firm"
+            "transfer the contract to another firm",
+            "speed up certification of work"
           ],
           "answer": 1,
           "why": "It protects against rises in the price of materials or labour."
@@ -1039,7 +1099,8 @@
             "the contractor needs strong cost discipline",
             "cost cannot be estimated reliably in advance",
             "prices are stable and the design is fixed",
-            "many similar units are made"
+            "many similar units are made",
+            "the customer insists on a fixed price"
           ],
           "answer": 1,
           "why": "Examples are new designs and emergency work."
@@ -1050,7 +1111,8 @@
             "Work is certified by an architect or engineer",
             "Sub-contract cost is a direct cost of the contract",
             "The contractee is the one who does the work",
-            "Each contract is a separate cost unit"
+            "Each contract is a separate cost unit",
+            "The work is usually done at the customer's site"
           ],
           "answer": 2,
           "why": "The contractee is the customer; the contractor does the work."
@@ -1133,7 +1195,8 @@
             "₹19.50",
             "₹18.50",
             "₹20.56",
-            "₹20"
+            "₹20",
+            "₹18"
           ],
           "answer": 3,
           "why": "(18,500 − 500) ÷ 900."
@@ -1144,7 +1207,8 @@
             "₹150",
             "₹50",
             "₹200",
-            "₹250"
+            "₹250",
+            "₹100"
           ],
           "answer": 0,
           "why": "10 units × (20 − 5)."
@@ -1155,7 +1219,8 @@
             "Abnormal gain is debited to the process account",
             "Abnormal loss is absorbed by good units",
             "Normal loss is absorbed by good units",
-            "Abnormal loss is valued at the good-unit rate"
+            "Abnormal loss is valued at the good-unit rate",
+            "Scrap from normal loss is credited to the process account"
           ],
           "answer": 1,
           "why": "Abnormal loss is taken out to costing profit and loss so it does not raise unit cost."
@@ -1166,7 +1231,8 @@
             "950",
             "1,000",
             "830",
-            "870"
+            "870",
+            "930"
           ],
           "answer": 3,
           "why": "900 + 50 − 80."
@@ -1174,13 +1240,15 @@
         {
           "q": "Using the same data (completed 900, closing WIP 100 units at 50%), weighted average equivalent units are",
           "options": [
-            "950",
+            "920",
             "1,000",
             "870",
-            "900"
+            "900",
+            "950"
           ],
-          "answer": 0,
-          "why": "Opening WIP percentage is ignored."
+          "answer": 4,
+          "why": "Opening WIP percentage is ignored.",
+          "was": 0
         },
         {
           "q": "Consider:\n1. With no opening WIP, FIFO and average give the same unit cost.\n2. FIFO mixes last period's cost with this period's.\n3. FIFO is better for judging current efficiency.\nWhich are correct?",
@@ -1188,7 +1256,8 @@
             "1, 2 and 3",
             "1 and 2 only",
             "1 and 3 only",
-            "2 and 3 only"
+            "2 and 3 only",
+            "1 only"
           ],
           "answer": 2,
           "why": "It is weighted average that mixes the two periods."
@@ -1199,7 +1268,8 @@
             "Chemicals",
             "Aircraft repair",
             "Paint",
-            "Sugar"
+            "Sugar",
+            "Cement"
           ],
           "answer": 1,
           "why": "Repairs differ from job to job."
@@ -1209,11 +1279,13 @@
           "options": [
             "Its scrap value reduces process cost",
             "It raises the cost of each good unit",
-            "It is transferred to costing profit and loss",
-            "It cannot be avoided"
+            "It is expected under efficient working",
+            "It cannot be avoided",
+            "It is transferred to costing profit and loss"
           ],
-          "answer": 2,
-          "why": "Only abnormal loss goes to costing profit and loss."
+          "answer": 4,
+          "why": "Only abnormal loss goes to costing profit and loss.",
+          "was": 2
         },
         {
           "q": "Inter-process profit is charged so that",
@@ -1221,7 +1293,8 @@
             "each process can be compared with market price",
             "tax is reduced",
             "closing stock can include the profit in final accounts",
-            "normal loss is eliminated"
+            "normal loss is eliminated",
+            "wages can be paid process by process"
           ],
           "answer": 0,
           "why": "Unrealised profit in stock must be removed for the balance sheet."
@@ -1311,7 +1384,8 @@
             "₹48,000",
             "₹60,000",
             "₹80,000",
-            "₹72,000"
+            "₹72,000",
+            "₹90,000"
           ],
           "answer": 3,
           "why": "1,20,000 × 3,000 ÷ 5,000."
@@ -1320,23 +1394,27 @@
           "q": "Joint cost ₹1,20,000. A sells for ₹1,00,000 after ₹20,000 further processing. B sells at split-off for ₹1,20,000. By NRV, A gets",
           "options": [
             "₹60,000",
-            "₹48,000",
+            "₹40,000",
             "₹72,000",
-            "₹54,545"
+            "₹54,545",
+            "₹48,000"
           ],
-          "answer": 1,
-          "why": "NRV is 80,000 to 1,20,000, or 40:60."
+          "answer": 4,
+          "why": "NRV is 80,000 to 1,20,000, or 40:60.",
+          "was": 1
         },
         {
           "q": "A product sells for ₹50 at split-off, or ₹65 after ₹12 of further cost. Its share of joint cost is ₹40. The firm should",
           "options": [
             "sell at split-off, gaining ₹10",
             "sell at split-off, as processing loses ₹37",
-            "process further, gaining ₹3",
-            "stop making it"
+            "process further, gaining ₹15",
+            "stop making it",
+            "process further, gaining ₹3"
           ],
-          "answer": 2,
-          "why": "Extra revenue ₹15 less extra cost ₹12."
+          "answer": 4,
+          "why": "Extra revenue ₹15 less extra cost ₹12.",
+          "was": 2
         },
         {
           "q": "Which statement about joint cost and by-products is INCORRECT?",
@@ -1344,7 +1422,8 @@
             "Joint cost allocation guides further processing",
             "Allocation is needed for stock valuation",
             "By-products have small value relative to the main ones",
-            "Joint cost arises before split-off"
+            "Joint cost arises before split-off",
+            "Joint cost cannot be traced to a single product"
           ],
           "answer": 0,
           "why": "Joint cost is the same either way, so it is irrelevant."
@@ -1355,7 +1434,8 @@
             "2 and 3 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1 only"
           ],
           "answer": 3,
           "why": "Further processing cost is deducted, not added."
@@ -1366,7 +1446,8 @@
             "have similar prices",
             "are measured in the same unit",
             "are sold at split-off",
-            "differ widely in selling price"
+            "differ widely in selling price",
+            "come from one raw material"
           ],
           "answer": 3,
           "why": "Heavy but cheap products would carry too much cost."
@@ -1377,7 +1458,8 @@
             "allocate joint cost by quantity",
             "charge its full cost to profit and loss",
             "deduct its NRV from the cost of the main product",
-            "carry it at selling price as revenue"
+            "carry it at selling price as revenue",
+            "add its NRV to the cost of the main product"
           ],
           "answer": 2,
           "why": "This keeps the main product's cost close to its true cost."
@@ -1388,7 +1470,8 @@
             "Some products can be sold there",
             "All costs after it are joint costs",
             "Products become separately identifiable there",
-            "Costs before it are common to the products"
+            "Costs before it are common to the products",
+            "Further processing may begin there"
           ],
           "answer": 1,
           "why": "Costs after split-off belong to specific products."
@@ -1490,13 +1573,15 @@
         {
           "q": "A truck carries 10 tonnes for 50 km, then 6 tonnes for 30 km. Absolute tonne-km:",
           "options": [
-            "680",
+            "540",
             "800",
             "1,280",
-            "640"
+            "640",
+            "680"
           ],
-          "answer": 0,
-          "why": "(10 × 50) + (6 × 30)."
+          "answer": 4,
+          "why": "(10 × 50) + (6 × 30).",
+          "was": 0
         },
         {
           "q": "For the same trips (10 tonnes for 50 km, 6 tonnes for 30 km), commercial tonne-km is",
@@ -1504,7 +1589,8 @@
             "640",
             "320",
             "1,280",
-            "680"
+            "680",
+            "560"
           ],
           "answer": 0,
           "why": "Average load 8 tonnes × 80 km."
@@ -1515,7 +1601,8 @@
             "80,000",
             "1,00,000",
             "1,60,000",
-            "2,00,000"
+            "2,00,000",
+            "40,000"
           ],
           "answer": 2,
           "why": "50 × 80% × 200 km × 20."
@@ -1526,7 +1613,8 @@
             "Tyre cost is a running charge",
             "Fuel is a standing charge in transport costing",
             "Insurance is a standing charge",
-            "Licence fee is a standing charge"
+            "Licence fee is a standing charge",
+            "Garage rent is a standing charge"
           ],
           "answer": 1,
           "why": "Fuel varies with distance, so it is a running charge."
@@ -1537,7 +1625,8 @@
             "1 and 3 only",
             "1 and 2 only",
             "2 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "2 only"
           ],
           "answer": 3,
           "why": "All three are standard features of operating costing."
@@ -1548,10 +1637,12 @@
             "Hotel: room-day",
             "Canteen: meals served",
             "Electricity: kWh",
+            "Hospital: patient-day",
             "Boiler house: passenger-km"
           ],
-          "answer": 3,
-          "why": "A boiler house uses kg of steam."
+          "answer": 4,
+          "why": "A boiler house uses kg of steam.",
+          "was": 3
         },
         {
           "q": "If a bus fills more seats while the route and trips are unchanged, cost per passenger-km",
@@ -1559,7 +1650,8 @@
             "becomes zero",
             "falls",
             "rises",
-            "stays the same"
+            "stays the same",
+            "doubles"
           ],
           "answer": 1,
           "why": "Most trip costs stay the same and are spread over more passengers."
@@ -1570,7 +1662,8 @@
             "It rises when trucks return full",
             "It combines weight and distance",
             "It is affected by the number of idle days",
-            "It helps in setting freight rates"
+            "It helps in setting freight rates",
+            "It needs records of load and distance"
           ],
           "answer": 0,
           "why": "Return loads add tonne-km at little extra cost, so cost per unit falls."
@@ -1670,11 +1763,13 @@
           "options": [
             "₹8,00,000",
             "₹2,00,000",
-            "₹5,00,000",
-            "₹3,33,333"
+            "₹4,00,000",
+            "₹3,33,333",
+            "₹5,00,000"
           ],
-          "answer": 2,
-          "why": "P/V 40%: 2,00,000 ÷ 0.4."
+          "answer": 4,
+          "why": "P/V 40%: 2,00,000 ÷ 0.4.",
+          "was": 2
         },
         {
           "q": "Price ₹100, variable cost ₹60, fixed cost ₹2,00,000, sales 8,000 units. Margin of safety ratio is",
@@ -1682,7 +1777,8 @@
             "37.5%",
             "40%",
             "15%",
-            "62.5%"
+            "62.5%",
+            "60%"
           ],
           "answer": 0,
           "why": "Break-even is 5,000 units: 3,000 ÷ 8,000."
@@ -1693,7 +1789,8 @@
             "33.3%",
             "10%",
             "30%",
-            "13.3%"
+            "13.3%",
+            "25%"
           ],
           "answer": 2,
           "why": "0.6 ÷ 2."
@@ -1704,7 +1801,8 @@
             "A rise in selling price raises the P/V ratio",
             "A rise in fixed cost reduces the P/V ratio",
             "A rise in variable cost lowers the P/V ratio",
-            "A rise in fixed cost raises break-even"
+            "A rise in fixed cost raises break-even",
+            "Margin of safety is actual sales less break-even sales"
           ],
           "answer": 1,
           "why": "P/V depends only on price and variable cost."
@@ -1715,7 +1813,8 @@
             "the same profit",
             "lower profit",
             "a loss",
-            "higher profit"
+            "higher profit",
+            "lower closing stock"
           ],
           "answer": 3,
           "why": "Some fixed overhead is carried forward in closing stock."
@@ -1726,7 +1825,8 @@
             "1 and 2 only",
             "1 and 3 only",
             "1, 2 and 3",
-            "2 and 3 only"
+            "2 and 3 only",
+            "2 only"
           ],
           "answer": 0,
           "why": "A lower price with the same variable cost lowers the P/V ratio."
@@ -1737,7 +1837,8 @@
             "X first, at ₹40 per unit",
             "Y first, at ₹15 per hour",
             "both equally",
-            "X first, at ₹10 per hour"
+            "X first, at ₹10 per hour",
+            "neither product"
           ],
           "answer": 1,
           "why": "X earns 40 ÷ 4 = ₹10 an hour; Y earns ₹15."
@@ -1748,7 +1849,8 @@
             "It assumes a constant sales mix",
             "It assumes costs can be split into fixed and variable",
             "It assumes production roughly equals sales",
-            "It assumes selling price falls as volume rises"
+            "It assumes selling price falls as volume rises",
+            "It assumes total fixed cost stays constant"
           ],
           "answer": 3,
           "why": "Simple CVP assumes a constant selling price per unit."
@@ -1759,7 +1861,8 @@
             "reject, losing ₹15 a unit",
             "accept only above ₹85",
             "accept, gaining ₹10 a unit",
-            "reject, as price is below normal"
+            "reject, as price is below normal",
+            "accept, gaining ₹70 a unit"
           ],
           "answer": 2,
           "why": "Fixed cost does not change, so contribution decides."
@@ -1770,7 +1873,8 @@
             "22.5%",
             "6%",
             "2.25%",
-            "16%"
+            "16%",
+            "3.6%"
           ],
           "answer": 3,
           "why": "Operating leverage is 2.67; 2.67 × 6%."
@@ -1872,7 +1976,8 @@
             "₹190 adverse",
             "₹200 adverse",
             "₹60 favourable",
-            "₹260 favourable"
+            "₹260 favourable",
+            "₹200 favourable"
           ],
           "answer": 1,
           "why": "(500 − 520) × ₹10."
@@ -1883,7 +1988,8 @@
             "₹260 favourable",
             "₹260 adverse",
             "₹250 favourable",
-            "₹60 favourable"
+            "₹60 favourable",
+            "₹200 adverse"
           ],
           "answer": 0,
           "why": "(10 − 9.50) × 520."
@@ -1894,7 +2000,8 @@
             "₹20,000 adverse",
             "₹1,000 favourable",
             "₹1,000 adverse",
-            "nil"
+            "nil",
+            "₹21,000 adverse"
           ],
           "answer": 2,
           "why": "20 hours × ₹50. It is always adverse."
@@ -1905,7 +2012,8 @@
             "₹5,000 favourable",
             "₹8,000 adverse",
             "₹3,000 adverse",
-            "₹5,000 adverse"
+            "₹5,000 adverse",
+            "₹8,000 favourable"
           ],
           "answer": 0,
           "why": "Absorbed 1,050 × ₹100 less budget ₹1,00,000."
@@ -1916,7 +2024,8 @@
             "Efficiency variance uses the standard rate",
             "Price variance is measured on actual quantity",
             "Usage variance is measured at actual price",
-            "Mix and yield variances add up to usage variance"
+            "Mix and yield variances add up to usage variance",
+            "Cost variance is price variance plus usage variance"
           ],
           "answer": 2,
           "why": "Quantity variances use standard price, so price effects stay out."
@@ -1925,12 +2034,14 @@
           "q": "Consider:\n1. Idle time variance can be favourable.\n2. Labour rate variance uses hours paid.\n3. Marginal costing has no fixed overhead volume variance.\nWhich are correct?",
           "options": [
             "1, 2 and 3",
-            "2 and 3 only",
+            "2 only",
             "1 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "2 and 3 only"
           ],
-          "answer": 1,
-          "why": "Idle time is wasted paid time, so it can only be adverse."
+          "answer": 4,
+          "why": "Idle time is wasted paid time, so it can only be adverse.",
+          "was": 1
         },
         {
           "q": "Low-grade material was bought cheaply and caused more waste. The likely pattern is",
@@ -1938,7 +2049,8 @@
             "price adverse, usage favourable",
             "both adverse",
             "both favourable",
-            "price favourable, usage adverse"
+            "price favourable, usage adverse",
+            "price adverse, usage nil"
           ],
           "answer": 3,
           "why": "Variances interact, so judge the total."
@@ -1949,7 +2061,8 @@
             "management by exception",
             "responsibility centring",
             "management by objectives",
-            "zero-based review"
+            "zero-based review",
+            "activity-based management"
           ],
           "answer": 0,
           "why": "Attention goes where results differ most from plan."
@@ -1960,7 +2073,8 @@
             "Basic standards stay unchanged for long periods",
             "Current standards reflect present conditions",
             "Ideal standards include an allowance for normal idle time",
-            "Attainable standards allow for normal losses"
+            "Attainable standards allow for normal losses",
+            "Ideal standards can discourage workers"
           ],
           "answer": 2,
           "why": "Ideal standards assume perfect conditions with no losses."
@@ -2068,12 +2182,13 @@
           "q": "Which 5S pairing is INCORRECT?",
           "options": [
             "Seiri: sort",
-            "Shitsuke: sustain",
+            "Shitsuke: self-discipline",
             "Seiton: set in order",
-            "Seiso: standardise"
+            "Seiketsu: sustain",
+            "Seiso: shine"
           ],
           "answer": 3,
-          "why": "Seiso is shine. Seiketsu is standardise."
+          "why": "Seiketsu is standardise. Sustain is Shitsuke."
         },
         {
           "q": "Which statement about BPR is INCORRECT?",
@@ -2081,7 +2196,8 @@
             "It is linked with Hammer and Champy",
             "It relies on small, continuous improvements",
             "It is usually driven from the top",
-            "It calls for radical redesign"
+            "It calls for radical redesign",
+            "It rebuilds a process from scratch"
           ],
           "answer": 1,
           "why": "Small continuous steps describe kaizen."
@@ -2092,7 +2208,8 @@
             "83.8%",
             "88.2%",
             "94.3%",
-            "85.5%"
+            "85.5%",
+            "90.0%"
           ],
           "answer": 0,
           "why": "0.90 × 0.95 × 0.98."
@@ -2103,7 +2220,8 @@
             "2 and 3 only",
             "1 and 2 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "1, 2 and 3",
+            "3 only"
           ],
           "answer": 2,
           "why": "It is 3.4 per million opportunities, not per thousand."
@@ -2114,7 +2232,8 @@
             "4 minutes",
             "0.5 minutes",
             "1 minute",
-            "2 minutes"
+            "2 minutes",
+            "3 minutes"
           ],
           "answer": 3,
           "why": "Available time ÷ demand."
@@ -2125,7 +2244,8 @@
             "It depends on reliable suppliers",
             "It pushes output based on forecasts",
             "It exposes hidden production problems",
-            "It uses kanban signals"
+            "It uses kanban signals",
+            "It aims at very low inventory"
           ],
           "answer": 1,
           "why": "JIT is a pull system driven by actual demand."
@@ -2136,10 +2256,12 @@
             "3.4",
             "300",
             "30,000",
+            "333",
             "3,000"
           ],
-          "answer": 3,
-          "why": "30 ÷ 10,000 × 10,00,000."
+          "answer": 4,
+          "why": "30 ÷ 10,000 × 10,00,000.",
+          "was": 3
         },
         {
           "q": "A traditional plant-wide rate based on labour hours, compared with activity-based costing, tends to",
@@ -2147,7 +2269,8 @@
             "give the same product costs",
             "undercost low-volume complex products",
             "undercost high-volume simple products",
-            "reduce total overhead"
+            "reduce total overhead",
+            "overcost low-volume complex products"
           ],
           "answer": 1,
           "why": "Complex products use more set-ups and inspections than their labour hours suggest."
@@ -2158,7 +2281,8 @@
             "product-sustaining cost",
             "unit-level cost",
             "batch-level cost",
-            "facility-level cost"
+            "facility-level cost",
+            "customer-level cost"
           ],
           "answer": 2,
           "why": "It is incurred once per batch, whatever the batch size."
@@ -2169,7 +2293,8 @@
             "TPM: Philip Crosby",
             "Poka-yoke: Shigeo Shingo",
             "Activity-based costing: Cooper and Kaplan",
-            "Kaizen: Masaaki Imai"
+            "Kaizen: Masaaki Imai",
+            "Just-in-time: Taiichi Ohno"
           ],
           "answer": 0,
           "why": "TPM is linked with Seiichi Nakajima. Crosby is known for zero defects."
