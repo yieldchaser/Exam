@@ -185,6 +185,32 @@
           "answer": 4,
           "why": "It is one of the four decisional roles.",
           "was": 0
+        },
+        {
+          "q": "In one day a plant head cuts the ribbon at a new canteen, settles a dispute between two departments and shifts budget from marketing to maintenance. In Mintzberg's terms these are, in order",
+          "options": [
+            "figurehead, disturbance handler, resource allocator",
+            "liaison, disturbance handler, negotiator",
+            "leader, negotiator, entrepreneur",
+            "spokesperson, leader, entrepreneur",
+            "figurehead, negotiator, resource allocator"
+          ],
+          "answer": 0,
+          "why": "A ceremony is figurehead, an internal dispute is disturbance handler, moving budget is resource allocator. Negotiator is for bargaining with other parties.",
+          "x": 1
+        },
+        {
+          "q": "A sales officer needs urgent stock data from a production officer at the same level. Both bosses have allowed them to deal directly and only want to be told the outcome. Which Fayol idea is at work?",
+          "options": [
+            "Decentralisation of authority",
+            "Gang plank, an exception within the scalar chain",
+            "Esprit de corps",
+            "Unity of direction",
+            "Breach of unity of command"
+          ],
+          "answer": 1,
+          "why": "The gang plank lets peers communicate directly with their superiors' knowledge. Neither officer receives orders from a second boss, so unity of command holds.",
+          "x": 1
         }
       ]
     },
@@ -359,6 +385,32 @@
           ],
           "answer": 0,
           "why": "It reduces uncertainty but cannot remove it."
+        },
+        {
+          "q": "A manager has 4 direct subordinates. By Graicunas' formula, how many relationships must the manager handle?",
+          "options": [
+            "100",
+            "24",
+            "18",
+            "44",
+            "28"
+          ],
+          "answer": 3,
+          "why": "n(2^n / 2 + n − 1) = 4 × (8 + 3) = 44. Three subordinates give 18 and five give 100.",
+          "x": 1
+        },
+        {
+          "q": "A regional head lets a branch manager approve loans up to ₹10 lakh. A bad loan is then approved. Which conclusion is right?",
+          "options": [
+            "Accountability has moved fully to the branch manager",
+            "Responsibility and authority have both ended for the regional head",
+            "The regional head stays accountable for the result to their own superior",
+            "This is decentralisation because a limit was fixed",
+            "Authority cannot be taken back once given"
+          ],
+          "answer": 2,
+          "why": "Authority can be delegated and withdrawn, but ultimate accountability cannot be passed down. Decentralisation is a systematic spread across the organisation, not one grant.",
+          "x": 1
         }
       ],
       "example": {
@@ -551,6 +603,32 @@
           ],
           "answer": 1,
           "why": "Organic structures are flexible with few rules."
+        },
+        {
+          "q": "Under Taylor's differential piece rate the standard is 100 units a day. Workers below standard get 80% of the ₹5 rate, and those at or above get 120%. Worker A makes 95 units and B makes 100. How much more does B earn?",
+          "options": [
+            "₹25",
+            "₹30",
+            "₹120",
+            "₹125",
+            "₹220"
+          ],
+          "answer": 4,
+          "why": "A earns 95 × ₹4 = ₹380 and B earns 100 × ₹6 = ₹600. The gap is ₹220 for 5 extra units.",
+          "x": 1
+        },
+        {
+          "q": "Match the study with its finding: (P) Illumination (Q) Relay assembly room (R) Bank wiring room. (1) Group norms held output down (2) Output rose even when lighting was cut (3) Attention and participation raised output",
+          "options": [
+            "P-3, Q-2, R-1",
+            "P-2, Q-1, R-3",
+            "P-2, Q-3, R-1",
+            "P-1, Q-3, R-2",
+            "P-3, Q-1, R-2"
+          ],
+          "answer": 2,
+          "why": "The bank wiring group restricted its own output, which is the classic evidence for informal group norms.",
+          "x": 1
         }
       ]
     },
@@ -724,6 +802,32 @@
           "answer": 4,
           "why": "It is by Chris Argyris.",
           "was": 1
+        },
+        {
+          "q": "After a pay freeze and a harsh new policy were withdrawn, complaints stopped but effort did not rise. Which theory explains this best?",
+          "options": [
+            "Herzberg: fixing hygiene factors removes dissatisfaction but does not motivate",
+            "McClelland: the need for power was unmet",
+            "McGregor: Theory Y workers dislike policy",
+            "Alderfer: existence needs regress to growth needs",
+            "Maslow: safety needs were never activated"
+          ],
+          "answer": 0,
+          "why": "Pay and policy are hygiene factors. Removing a cause of dissatisfaction leads to 'no dissatisfaction', not to satisfaction.",
+          "x": 1
+        },
+        {
+          "q": "An analyst twice denied a promotion stops seeking growth and puts more energy into friendships at work. Which statement fits?",
+          "options": [
+            "It contradicts every content theory",
+            "Herzberg's hygiene factors explain it",
+            "Maslow's satisfaction–progression explains it",
+            "McClelland's achievement motive explains it",
+            "Alderfer's frustration–regression principle explains it"
+          ],
+          "answer": 4,
+          "why": "In ERG theory a blocked growth need can push a person back to relatedness needs. Maslow's basic model has no such regression.",
+          "x": 1
         }
       ]
     },
@@ -892,6 +996,32 @@
           ],
           "answer": 0,
           "why": "Self-efficacy is Bandura's."
+        },
+        {
+          "q": "Expectancy is 0.8, instrumentality is 0.5 and valence is 0.9. The firm can raise only one factor to 1.0. Which choice gives the highest motivation?",
+          "options": [
+            "All three give the same result",
+            "Instrumentality, giving 0.90",
+            "Valence, giving 0.40",
+            "Instrumentality, giving 0.72",
+            "Expectancy, giving 0.45"
+          ],
+          "answer": 3,
+          "why": "Force = E × I × V. Raising I gives 0.8 × 1 × 0.9 = 0.72. Raising E gives 0.45 and raising V gives 0.40.",
+          "x": 1
+        },
+        {
+          "q": "Ravi compares his output/input ratio with a colleague's and feels overpaid. Which response does Adams' theory predict as a way to restore equity?",
+          "options": [
+            "Waiting for reinforcement on a variable schedule",
+            "Raising his own inputs, such as effort or quality",
+            "Lowering his own inputs",
+            "Setting a harder goal with feedback",
+            "Asking for a further increase in pay"
+          ],
+          "answer": 1,
+          "why": "An over-rewarded person can restore the ratio by putting in more. Lowering inputs would widen the gap.",
+          "x": 1
         }
       ],
       "example": {
@@ -1067,6 +1197,32 @@
           ],
           "answer": 1,
           "why": "It came from the Tavistock coal mine studies."
+        },
+        {
+          "q": "Scores are skill variety 6, task identity 4, task significance 5, autonomy 2 and feedback 5. Which single 2-point rise lifts the Motivating Potential Score most?",
+          "options": [
+            "Task significance",
+            "Feedback",
+            "Skill variety",
+            "Autonomy",
+            "Task identity"
+          ],
+          "answer": 3,
+          "why": "MPS = 5 × 2 × 5 = 50. Autonomy at 4 gives 100, feedback at 7 gives 70 and a 2-point rise in any one task factor gives about 57.",
+          "x": 1
+        },
+        {
+          "q": "A bank does three things: (P) moves tellers between counters each month, (Q) adds cheque sorting to a teller's cash work, (R) lets tellers resolve complaints and check their own work. These are",
+          "options": [
+            "P enlargement, Q enrichment, R rotation",
+            "P enrichment, Q enlargement, R rotation",
+            "P enlargement, Q rotation, R enrichment",
+            "P rotation, Q enrichment, R enlargement",
+            "P rotation, Q enlargement, R enrichment"
+          ],
+          "answer": 4,
+          "why": "Q adds tasks at the same level (horizontal). R adds control and responsibility (vertical).",
+          "x": 1
         }
       ],
       "example": {
@@ -1246,6 +1402,32 @@
           ],
           "answer": 2,
           "why": "It suits skilled, self-driven teams."
+        },
+        {
+          "q": "A supervisor remembers every birthday, avoids conflict and never presses for missed targets. On the Blake–Mouton grid this is closest to",
+          "options": [
+            "1,9 Country Club",
+            "9,1 Authority–Compliance",
+            "1,1 Impoverished",
+            "9,9 Team",
+            "5,5 Middle of the Road"
+          ],
+          "answer": 0,
+          "why": "The grid is written as concern for production first, then people. Low production and high people is 1,9.",
+          "x": 1
+        },
+        {
+          "q": "Which pairing of behavioural studies is correct?",
+          "options": [
+            "Both: leadership depends mainly on the situation",
+            "Ohio State: two independent dimensions; Michigan: originally one continuum",
+            "Both: a single continuum from boss to subordinate",
+            "Ohio State: one continuum; Michigan: two independent dimensions",
+            "Ohio State: production and employee orientation; Michigan: consideration and initiating structure"
+          ],
+          "answer": 1,
+          "why": "Ohio State's initiating structure and consideration can both be high. Michigan first placed employee and production orientation at opposite ends.",
+          "x": 1
         }
       ]
     },
@@ -1434,6 +1616,32 @@
           ],
           "answer": 3,
           "why": "LPC is Fiedler's."
+        },
+        {
+          "q": "Leader–member relations are good, the task is structured and position power is strong. The leader has a high LPC score. What does Fiedler advise?",
+          "options": [
+            "Increase initiating structure to offset the high score",
+            "Train the leader to become task-oriented for this job",
+            "Change the situation or the leader, because this setting suits a low-LPC leader",
+            "Move to a delegating style as followers mature",
+            "Keep the leader, because high LPC suits favourable settings"
+          ],
+          "answer": 2,
+          "why": "The setting is highly favourable, where low-LPC (task) leaders do best. Fiedler treats style as fixed, so fit comes from changing the match.",
+          "x": 1
+        },
+        {
+          "q": "New trainees are keen but do not know the work. After three months their skill has grown a little and their confidence has dropped. By Hersey–Blanchard the style should move from",
+          "options": [
+            "selling to participating",
+            "telling to selling",
+            "telling to delegating",
+            "selling to telling",
+            "participating to delegating"
+          ],
+          "answer": 1,
+          "why": "Low ability with willingness calls for S1. Some ability with falling commitment is the next stage in the common version of the model, which calls for S2: high task and high relationship.",
+          "x": 1
         }
       ]
     },
@@ -1605,6 +1813,32 @@
           ],
           "answer": 0,
           "why": "The learning cycle is Kolb's."
+        },
+        {
+          "q": "After a sales course, participants praised it, passed the test and used the script with customers, but revenue did not change. Up to which Kirkpatrick level did it succeed?",
+          "options": [
+            "Level 2, learning",
+            "Level 4, results",
+            "Level 1, reaction",
+            "No level, because revenue is flat",
+            "Level 3, behaviour"
+          ],
+          "answer": 4,
+          "why": "Praise is level 1, the test is level 2 and using the script on the job is level 3. Level 4 needs a business result.",
+          "x": 1
+        },
+        {
+          "q": "An appraiser rates a punctual clerk high on every trait, and gives nearly everyone else 3 out of 5 to avoid arguments. The two errors are, in order",
+          "options": [
+            "halo effect and central tendency",
+            "contrast effect and similarity",
+            "halo effect and strictness",
+            "recency and central tendency",
+            "horn effect and leniency"
+          ],
+          "answer": 0,
+          "why": "One good trait colouring all ratings is halo. Bunching everyone at the middle is central tendency.",
+          "x": 1
         }
       ]
     },
@@ -1780,6 +2014,32 @@
           ],
           "answer": 3,
           "why": "A report to a superior goes upward."
+        },
+        {
+          "q": "A crisis team needs quick answers to a simple question. A design team needs high member satisfaction on a complex problem. Which networks fit, in order?",
+          "options": [
+            "Chain and wheel",
+            "All-channel and wheel",
+            "Circle and chain",
+            "Wheel and all-channel",
+            "Y and chain"
+          ],
+          "answer": 3,
+          "why": "Centralised networks are fast on simple tasks. Decentralised ones do better on complex tasks and give higher satisfaction.",
+          "x": 1
+        },
+        {
+          "q": "A colleague tells you that you interrupt people, which you had not noticed. In the Johari Window this feedback",
+          "options": [
+            "shrinks the hidden area and enlarges the open area",
+            "moves the unknown area into the hidden area",
+            "shrinks the blind area and enlarges the open area",
+            "enlarges the blind area",
+            "leaves the open area unchanged"
+          ],
+          "answer": 2,
+          "why": "What others know and you do not is the blind area. Feedback shrinks it. Self-disclosure shrinks the hidden area.",
+          "x": 1
         }
       ],
       "example": {
@@ -1959,6 +2219,32 @@
           "answer": 4,
           "why": "It takes attention away from the speaker.",
           "was": 2
+        },
+        {
+          "q": "A foreman hides a machine fault from the manager and reports that everything is fine to avoid blame. This barrier is",
+          "options": [
+            "physical noise",
+            "semantic distortion",
+            "selective perception",
+            "filtering",
+            "information overload"
+          ],
+          "answer": 3,
+          "why": "The sender shapes the message to please the receiver. In selective perception it is the receiver who distorts.",
+          "x": 1
+        },
+        {
+          "q": "A listener nods, repeats the main point in their own words and asks a clarifying question before giving an opinion. Which part shows that the message was understood?",
+          "options": [
+            "Keeping eye contact",
+            "Staying silent",
+            "Paraphrasing",
+            "Giving an opinion",
+            "Nodding"
+          ],
+          "answer": 2,
+          "why": "Nods and eye contact show attention. Restating the point in your own words tests understanding.",
+          "x": 1
         }
       ]
     },
@@ -2141,6 +2427,32 @@
           ],
           "answer": 3,
           "why": "Task culture is linked with Athena."
+        },
+        {
+          "q": "A project engineer reports to both the head of engineering and a project manager. Which principle is most at risk, and in which structure?",
+          "options": [
+            "Unity of command, in a matrix structure",
+            "Scalar chain, in a line structure",
+            "Span of control, in a divisional structure",
+            "Unity of direction, in a functional structure",
+            "Division of work, in a network structure"
+          ],
+          "answer": 0,
+          "why": "A matrix trades unity of command for faster sharing of specialists.",
+          "x": 1
+        },
+        {
+          "q": "Put these Kotter steps in order: (1) Anchor changes in culture (2) Build a guiding coalition (3) Create urgency (4) Generate short-term wins (5) Form the vision",
+          "options": [
+            "3-2-4-5-1",
+            "3-2-5-4-1",
+            "3-5-2-4-1",
+            "5-3-2-1-4",
+            "2-3-5-4-1"
+          ],
+          "answer": 1,
+          "why": "Urgency, coalition, vision, communicate, empower, short-term wins, consolidate, anchor. Culture comes last.",
+          "x": 1
         }
       ]
     },
@@ -2322,6 +2634,32 @@
           ],
           "answer": 1,
           "why": "The issue is small and people need to cool down."
+        },
+        {
+          "q": "Two departments drop part of their demands and settle on a middle figure that satisfies neither fully. In Thomas–Kilmann terms this is",
+          "options": [
+            "competing",
+            "collaborating",
+            "accommodating",
+            "avoiding",
+            "compromising"
+          ],
+          "answer": 4,
+          "why": "Both sides are moderate on assertiveness and cooperation. Collaborating would seek a solution that meets both sets of needs in full.",
+          "x": 1
+        },
+        {
+          "q": "A close-knit board never records dissent, dismisses outside warnings and assumes silence means agreement. Which remedy addresses the problem directly?",
+          "options": [
+            "Taking faster decisions with fewer meetings",
+            "Raising group cohesiveness",
+            "Letting the chair state a view first",
+            "Replacing storming with norming",
+            "Appointing a devil's advocate and inviting outside experts"
+          ],
+          "answer": 4,
+          "why": "This is groupthink. More cohesion, or a leader speaking first, would make it worse.",
+          "x": 1
         }
       ]
     },
@@ -2502,6 +2840,32 @@
           "answer": 4,
           "why": "Sarbanes-Oxley is a US law.",
           "was": 3
+        },
+        {
+          "q": "A company's average net profit over the three preceding years is ₹40 crore and it is covered by Section 135. It spends ₹50 lakh on CSR and has no ongoing project. What must it do with the balance?",
+          "options": [
+            "Transfer ₹30 lakh to a Schedule VII fund within 6 months of the year end",
+            "Transfer ₹30 lakh to an Unspent CSR Account within 30 days",
+            "Carry forward ₹30 lakh for 3 years",
+            "Transfer ₹80 lakh to a Schedule VII fund",
+            "Nothing, if the board's report gives reasons"
+          ],
+          "answer": 0,
+          "why": "2% of ₹40 crore is ₹80 lakh, so ₹30 lakh is unspent. Without an ongoing project it goes to a Schedule VII fund in 6 months. The 30-day Unspent CSR Account is for ongoing projects.",
+          "x": 1
+        },
+        {
+          "q": "A chief executive lets directors take excess pay because shareholders are too scattered to object. Which idea names the problem, and which gives managers duties beyond shareholders?",
+          "options": [
+            "Agency problem; shareholder primacy",
+            "Moral hazard; agency theory",
+            "Agency problem; stakeholder theory",
+            "Stakeholder theory; stewardship theory",
+            "Stewardship theory; agency theory"
+          ],
+          "answer": 2,
+          "why": "Agency theory is about managers serving themselves at the owners' cost. Stakeholder theory widens duty to employees, customers and society.",
+          "x": 1
         }
       ]
     }

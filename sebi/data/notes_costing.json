@@ -192,6 +192,32 @@
           ],
           "answer": 2,
           "why": "A hospital uses patient-day. Tonne-km is for goods transport."
+        },
+        {
+          "q": "Direct material is ₹2,00,000, direct labour ₹1,20,000, direct expenses ₹30,000, factory overhead ₹50,000 and administrative overhead for production ₹20,000. Opening and closing WIP are ₹15,000 and ₹25,000. What is works cost?",
+          "options": [
+            "₹3,50,000",
+            "₹3,90,000",
+            "₹4,20,000",
+            "₹4,00,000",
+            "₹4,10,000"
+          ],
+          "answer": 1,
+          "why": "Prime cost ₹3,50,000 + factory overhead ₹50,000 + opening WIP ₹15,000 − closing WIP ₹25,000 = ₹3,90,000.",
+          "x": 1
+        },
+        {
+          "q": "A firm must decide whether to accept a special order using idle capacity. Which costs matter? (1) Old machine's book value (2) Material to be bought (3) Factory rent already committed (4) Rent that could be earned by letting the idle space",
+          "options": [
+            "2 only",
+            "1 and 4 only",
+            "2 and 4 only",
+            "2, 3 and 4",
+            "1, 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Book value is sunk and committed rent does not change. The rent given up is an opportunity cost.",
+          "x": 1
         }
       ],
       "example": {
@@ -389,6 +415,32 @@
           "answer": 4,
           "why": "It is abnormal, so it must not distort product cost.",
           "was": 3
+        },
+        {
+          "q": "Annual demand is 12,000 units, an order costs ₹60 and carrying cost is ₹4 a unit a year. What are EOQ and the total ordering plus carrying cost at EOQ?",
+          "options": [
+            "600 units and ₹2,400",
+            "1,200 units and ₹2,400",
+            "600 units and ₹1,200",
+            "300 units and ₹2,400",
+            "600 units and ₹4,800"
+          ],
+          "answer": 0,
+          "why": "√(2 × 12,000 × 60 / 4) = 600. 20 orders × ₹60 = ₹1,200 and 300 × ₹4 = ₹1,200.",
+          "x": 1
+        },
+        {
+          "q": "Usage is 100 to 200 units a week and lead time is 4 to 6 weeks. The reorder quantity is 900. What is the maximum stock level?",
+          "options": [
+            "1,500 units",
+            "2,100 units",
+            "1,200 units",
+            "900 units",
+            "1,700 units"
+          ],
+          "answer": 4,
+          "why": "Reorder level = 200 × 6 = 1,200. Maximum = 1,200 + 900 − 100 × 4 = 1,700.",
+          "x": 1
         }
       ],
       "example": {
@@ -574,6 +626,32 @@
           "answer": 4,
           "why": "Welfare is a preventive cost, spent to stop people leaving.",
           "was": 2
+        },
+        {
+          "q": "Time allowed is 10 hours, time taken is 8 hours and the rate is ₹100 an hour. By how much do Rowan earnings exceed Halsey 50% earnings?",
+          "options": [
+            "₹160",
+            "₹20",
+            "₹40",
+            "₹60",
+            "₹100"
+          ],
+          "answer": 3,
+          "why": "Rowan bonus = 8/10 × 2 × 100 = ₹160. Halsey bonus = ₹100. The gap is ₹60.",
+          "x": 1
+        },
+        {
+          "q": "At what time taken does the Rowan bonus equal the Halsey 50% bonus, and what happens if less time is taken?",
+          "options": [
+            "At a quarter of the time allowed; below it Rowan pays more",
+            "At half the time allowed; below it Halsey pays more",
+            "At half the time allowed; below it Rowan pays more",
+            "At the full time allowed; below it Halsey always pays more",
+            "They are never equal"
+          ],
+          "answer": 1,
+          "why": "Rowan pays T/S of the time saved and Halsey pays 1/2. They meet at T = S/2, and T/S falls below 1/2 after that.",
+          "x": 1
         }
       ],
       "example": {
@@ -770,6 +848,32 @@
           ],
           "answer": 2,
           "why": "Canteen cost follows the number of employees."
+        },
+        {
+          "q": "Budgeted overhead is ₹6,00,000 for 30,000 machine hours. Actual overhead is ₹6,40,000 for 31,000 hours. Overhead is",
+          "options": [
+            "under-absorbed by ₹20,000",
+            "fully absorbed",
+            "over-absorbed by ₹40,000",
+            "over-absorbed by ₹20,000",
+            "under-absorbed by ₹40,000"
+          ],
+          "answer": 0,
+          "why": "The rate is ₹20, so ₹6,20,000 was absorbed against ₹6,40,000 spent.",
+          "x": 1
+        },
+        {
+          "q": "Stores serves Production A, Production B and Maintenance. Maintenance also serves Stores. Which method recognises services in both directions?",
+          "options": [
+            "Allocation by machine hours",
+            "Step-ladder",
+            "Primary distribution",
+            "Simultaneous equation or repeated distribution",
+            "Direct distribution"
+          ],
+          "answer": 3,
+          "why": "The step method passes costs one way only. The direct method ignores services between service departments.",
+          "x": 1
         }
       ],
       "example": {
@@ -946,6 +1050,32 @@
           ],
           "answer": 1,
           "why": "Separate sheets per customer order belong to job costing."
+        },
+        {
+          "q": "Demand is 8,000 parts a year, set-up cost is ₹200 a batch and holding cost is ₹2 a part a year. How many batches a year minimise cost?",
+          "options": [
+            "4",
+            "2",
+            "12.65",
+            "10",
+            "6.32"
+          ],
+          "answer": 4,
+          "why": "EBQ = √(2 × 8,000 × 200 / 2) = 1,265 parts. 8,000 / 1,265 = 6.32 batches.",
+          "x": 1
+        },
+        {
+          "q": "A printer takes an order for 5,000 wedding cards designed for one customer. Normal spoilage of 5% arises in every such job. How is the spoilage treated?",
+          "options": [
+            "Charged only to this customer",
+            "Credited to the job",
+            "Spread over the good units of all jobs through overhead",
+            "Charged to costing profit and loss",
+            "Ignored, because it has no cost"
+          ],
+          "answer": 2,
+          "why": "Spoilage that is normal to the process is an overhead of all jobs. Abnormal spoilage goes to costing profit and loss.",
+          "x": 1
         }
       ],
       "example": {
@@ -1116,6 +1246,32 @@
           ],
           "answer": 2,
           "why": "The contractee is the customer; the contractor does the work."
+        },
+        {
+          "q": "Work certified is ₹50 lakh, uncertified work is ₹5 lakh and cost to date is ₹43 lakh. The contract price is ₹80 lakh and 80% of certified work has been received. By the traditional rule, profit taken to P&L is",
+          "options": [
+            "₹12 lakh",
+            "₹4 lakh",
+            "₹9.6 lakh",
+            "₹6.4 lakh",
+            "₹8 lakh"
+          ],
+          "answer": 3,
+          "why": "Notional profit = 50 + 5 − 43 = ₹12 lakh. At 62.5% complete, take 2/3 × 12 × 80% = ₹6.4 lakh.",
+          "x": 1
+        },
+        {
+          "q": "A contract has an escalation clause for steel above 5%. Steel worth ₹20 lakh at base price rises 12%, and the contractor also uses 10% more steel than planned. What can be claimed if the clause covers only the price rise above 5% on planned quantity?",
+          "options": [
+            "₹3.4 lakh",
+            "₹2.4 lakh",
+            "₹1.4 lakh",
+            "₹4.64 lakh",
+            "₹1.54 lakh"
+          ],
+          "answer": 2,
+          "why": "The claim is 7% of ₹20 lakh. Extra usage is the contractor's own inefficiency.",
+          "x": 1
         }
       ],
       "example": {
@@ -1298,6 +1454,32 @@
           ],
           "answer": 0,
           "why": "Unrealised profit in stock must be removed for the balance sheet."
+        },
+        {
+          "q": "Input is 1,000 units at ₹20, other costs are ₹4,300, normal loss is 10% with scrap at ₹2 a unit, and output is 880 units. What is the value of abnormal loss?",
+          "options": [
+            "₹486 approximately",
+            "₹536 approximately",
+            "₹2,680 approximately",
+            "₹400 approximately",
+            "₹40"
+          ],
+          "answer": 1,
+          "why": "(20,000 + 4,300 − 200) / 900 = ₹26.78 a unit. The abnormal loss is 20 units, or about ₹536.",
+          "x": 1
+        },
+        {
+          "q": "Opening WIP is 200 units, 40% complete. 1,000 units were completed in all and closing WIP is 300 units, 50% complete. Equivalent units for conversion under FIFO are",
+          "options": [
+            "1,070",
+            "950",
+            "1,150",
+            "1,300",
+            "1,030"
+          ],
+          "answer": 0,
+          "why": "Opening work finished 200 × 60% = 120, started and finished 800, closing 150. The total is 1,070. Weighted average gives 1,150.",
+          "x": 1
         }
       ],
       "example": {
@@ -1475,6 +1657,32 @@
           ],
           "answer": 1,
           "why": "Costs after split-off belong to specific products."
+        },
+        {
+          "q": "Joint cost is ₹60,000. A yields 400 kg at ₹150 and B yields 600 kg at ₹100 at split-off. How much joint cost does B bear under the sales value and the physical unit methods?",
+          "options": [
+            "₹36,000 and ₹30,000",
+            "₹36,000 and ₹24,000",
+            "₹24,000 and ₹36,000",
+            "₹30,000 and ₹24,000",
+            "₹30,000 and ₹36,000"
+          ],
+          "answer": 4,
+          "why": "Sales values are equal at ₹60,000 each, so half. By weight B is 60%.",
+          "x": 1
+        },
+        {
+          "q": "Product X sells for ₹80 at split-off. With ₹25 of further cost it sells for ₹100. ₹60 of joint cost was allocated to it. What should be done?",
+          "options": [
+            "Stop making X",
+            "Sell at split-off, as processing loses ₹65",
+            "Process, as profit rises to ₹15",
+            "Sell at split-off, as processing loses ₹5 a unit",
+            "Process, as ₹100 is above total cost"
+          ],
+          "answer": 3,
+          "why": "Extra revenue of ₹20 is less than extra cost of ₹25. The joint cost does not affect the decision.",
+          "x": 1
         }
       ],
       "example": {
@@ -1667,6 +1875,32 @@
           ],
           "answer": 0,
           "why": "Return loads add tonne-km at little extra cost, so cost per unit falls."
+        },
+        {
+          "q": "A truck carries 10 tonnes for 50 km and returns with 4 tonnes. What are absolute and commercial tonne-km?",
+          "options": [
+            "700 and 1,400",
+            "1,000 and 700",
+            "700 and 700",
+            "500 and 700",
+            "700 and 500"
+          ],
+          "answer": 2,
+          "why": "Absolute = 10 × 50 + 4 × 50 = 700. Commercial = average load 7 × total distance 100 = 700. They match because the legs are equal.",
+          "x": 1
+        },
+        {
+          "q": "A 200-seat theatre runs 2 shows a day for 25 days at 80% occupancy. Total cost is ₹12,00,000 and profit is 25% of takings. What is the ticket price?",
+          "options": [
+            "₹200",
+            "₹250",
+            "₹187.50",
+            "₹160",
+            "₹150"
+          ],
+          "answer": 0,
+          "why": "Seats sold = 200 × 2 × 25 × 0.8 = 8,000. Cost is ₹150 a seat, and 150 / 0.75 = ₹200.",
+          "x": 1
         }
       ],
       "example": {
@@ -1878,6 +2112,32 @@
           ],
           "answer": 3,
           "why": "Operating leverage is 2.67; 2.67 × 6%."
+        },
+        {
+          "q": "Sales are ₹10,00,000, the P/V ratio is 40% and fixed cost is ₹2,40,000. The price is cut 10% with no change in volume. What is the new break-even sales value?",
+          "options": [
+            "₹8,00,000",
+            "₹7,20,000",
+            "₹7,50,000",
+            "₹6,60,000",
+            "₹6,00,000"
+          ],
+          "answer": 1,
+          "why": "Sales become ₹9,00,000 with variable cost still ₹6,00,000, so P/V is 33.33%. 2,40,000 / 0.3333 = ₹7,20,000.",
+          "x": 1
+        },
+        {
+          "q": "Product P gives a contribution of ₹60 and uses 3 machine hours. Q gives ₹50 and uses 2 hours. R gives ₹36 and uses 1.2 hours. Machine hours are scarce. What is the order of preference?",
+          "options": [
+            "Q, R, P",
+            "R, P, Q",
+            "P, R, Q",
+            "P, Q, R",
+            "R, Q, P"
+          ],
+          "answer": 4,
+          "why": "Contribution per hour is ₹30 for R, ₹25 for Q and ₹20 for P.",
+          "x": 1
         }
       ],
       "example": {
@@ -2078,6 +2338,32 @@
           ],
           "answer": 2,
           "why": "Ideal standards assume perfect conditions with no losses."
+        },
+        {
+          "q": "Standard: 5 kg at ₹10 for a unit. Actual: 1,000 units used 5,200 kg costing ₹49,400. What are the price and usage variances?",
+          "options": [
+            "₹600 F and ₹2,000 A",
+            "₹2,600 A and ₹2,000 F",
+            "₹2,600 F and ₹2,000 A",
+            "₹2,600 F and ₹1,900 A",
+            "₹2,500 F and ₹1,900 A"
+          ],
+          "answer": 2,
+          "why": "The actual price is ₹9.50. Price = 5,200 × 0.50 = ₹2,600 F. Usage = (5,000 − 5,200) × 10 = ₹2,000 A. The net is ₹600 F.",
+          "x": 1
+        },
+        {
+          "q": "A buyer switches to a cheaper, lower-grade material. Which pattern of variances is most likely?",
+          "options": [
+            "Favourable price, adverse usage and adverse labour efficiency",
+            "Favourable price with no effect elsewhere",
+            "Adverse price and adverse usage only",
+            "Favourable price, favourable usage and adverse labour rate",
+            "Adverse price, favourable usage and favourable labour efficiency"
+          ],
+          "answer": 0,
+          "why": "Poor material causes more waste and slower work. Variances should be read together, not one by one.",
+          "x": 1
         }
       ],
       "example": {
@@ -2298,6 +2584,32 @@
           ],
           "answer": 0,
           "why": "TPM is linked with Seiichi Nakajima. Crosby is known for zero defects."
+        },
+        {
+          "q": "A cell works 460 minutes a day after breaks and customers want 230 units a day. One station takes 2.4 minutes a unit. What follows?",
+          "options": [
+            "Takt time is 0.5 minutes, so output is ahead of demand",
+            "Takt time cannot be found without cycle time",
+            "Takt time is 2 minutes, so the station has spare time",
+            "Takt time is 2 minutes, so the station is a bottleneck",
+            "Takt time is 2.4 minutes, so the line is balanced"
+          ],
+          "answer": 3,
+          "why": "460 / 230 = 2 minutes. A 2.4-minute station cannot keep pace with demand.",
+          "x": 1
+        },
+        {
+          "q": "Match: (P) SMED (Q) Poka-yoke (R) Kanban (S) Jidoka. (1) Pull signal (2) Stop when a defect appears (3) Fast changeover (4) Mistake-proofing",
+          "options": [
+            "P-4, Q-3, R-1, S-2",
+            "P-3, Q-4, R-1, S-2",
+            "P-2, Q-4, R-1, S-3",
+            "P-3, Q-2, R-1, S-4",
+            "P-1, Q-4, R-3, S-2"
+          ],
+          "answer": 1,
+          "why": "Poka-yoke prevents the error. Jidoka stops the process once a problem is detected.",
+          "x": 1
         }
       ],
       "example": {

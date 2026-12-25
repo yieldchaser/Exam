@@ -404,6 +404,32 @@
           "answer": 4,
           "why": "Ind AS 10 covers events after the reporting period; inventories are Ind AS 2.",
           "was": 0
+        },
+        {
+          "q": "A firm changes its inventory formula from FIFO to weighted average, and separately cuts the estimated life of a machine from 10 to 7 years. How are they treated under Ind AS 8?",
+          "options": [
+            "Formula: prospective; life: retrospective",
+            "Formula: retrospective policy change; life: prospective estimate change",
+            "Both are prior period errors",
+            "Both are applied prospectively",
+            "Both are applied retrospectively"
+          ],
+          "answer": 1,
+          "why": "The cost formula is an accounting policy. Useful life is an estimate, so only current and future years change.",
+          "x": 1
+        },
+        {
+          "q": "Consider:\n1. Prudence allows a reserve to be created by understating assets.\n2. Substance over form supports recognising a leased asset in the lessee's books.\n3. Under accrual, an advance received from a customer is income on receipt.\nWhich are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1 only",
+            "2 only"
+          ],
+          "answer": 4,
+          "why": "Prudence does not permit hidden reserves. An advance is a liability until the goods or services are supplied.",
+          "x": 1
         }
       ],
       "example": {
@@ -585,6 +611,32 @@
           "answer": 4,
           "why": "It belongs to applicants and is adjusted against later dues if the terms allow.",
           "was": 2
+        },
+        {
+          "q": "200 shares of ₹10 issued at par are forfeited for non-payment of the ₹3 final call. 150 of them are reissued at ₹8 fully paid. How much goes to Capital Reserve?",
+          "options": [
+            "₹1,100",
+            "₹300",
+            "₹750",
+            "₹1,050",
+            "₹1,400"
+          ],
+          "answer": 2,
+          "why": "₹7 a share was forfeited. On 150 shares that is ₹1,050, less the ₹2 reissue discount of ₹300, giving ₹750.",
+          "x": 1
+        },
+        {
+          "q": "Which entry on forfeiting shares that were issued at a premium is right when the premium had already been received?",
+          "options": [
+            "Securities Premium is not debited",
+            "Securities Premium is credited",
+            "The premium is refunded to the defaulter",
+            "Securities Premium is debited in full",
+            "The premium moves to Capital Reserve at once"
+          ],
+          "answer": 0,
+          "why": "A premium already collected stays in the account under Section 52. It is debited only when it was due but unpaid.",
+          "x": 1
         }
       ],
       "example": {
@@ -782,6 +834,32 @@
           ],
           "answer": 3,
           "why": "Bonus shares bring in no money, so they are treated as always outstanding."
+        },
+        {
+          "q": "Paid-up capital is ₹50 crore, free reserves with securities premium are ₹30 crore and debt is ₹120 crore. The buyback is made at the maximum 25%. Is the debt-equity test met?",
+          "options": [
+            "No, the ratio rises to 2.4:1",
+            "Yes, the ratio is 1.5:1",
+            "No, the ratio is 3:1",
+            "Yes, 120 against 60 is exactly 2:1",
+            "The test applies only to listed companies"
+          ],
+          "answer": 3,
+          "why": "25% of ₹80 crore is ₹20 crore, leaving ₹60 crore. ₹120 crore of debt against ₹60 crore is 2:1, which is allowed.",
+          "x": 1
+        },
+        {
+          "q": "A share trades at ₹240. The company offers 1 right share for every 3 held at ₹200. What are the ex-rights price and the value of a right per existing share?",
+          "options": [
+            "₹230 and ₹30",
+            "₹230 and ₹10",
+            "₹210 and ₹10",
+            "₹220 and ₹20",
+            "₹200 and ₹40"
+          ],
+          "answer": 1,
+          "why": "(3 × 240 + 200) / 4 = ₹230. The right on each old share is 240 − 230 = ₹10.",
+          "x": 1
         }
       ],
       "example": {
@@ -964,6 +1042,32 @@
           ],
           "answer": 1,
           "why": "It is a capital profit on redemption, so textbooks transfer it to capital reserve."
+        },
+        {
+          "q": "₹10 lakh of 9% debentures are issued at a 5% discount and are redeemable at a 10% premium. What is the total loss on issue of debentures?",
+          "options": [
+            "₹90,000",
+            "₹1,40,000",
+            "₹1,00,000",
+            "₹50,000",
+            "₹1,50,000"
+          ],
+          "answer": 4,
+          "why": "The discount of ₹50,000 plus the redemption premium of ₹1,00,000 are both recorded as loss on issue.",
+          "x": 1
+        },
+        {
+          "q": "An unlisted manufacturing company has ₹80 crore of debentures outstanding, of which ₹20 crore mature next financial year. What is required?",
+          "options": [
+            "DRR of ₹8 crore and investment of ₹3 crore by 30 April",
+            "DRR of ₹2 crore and investment of ₹3 crore",
+            "No DRR, but investment of ₹3 crore",
+            "DRR of ₹8 crore and investment of ₹12 crore",
+            "DRR of ₹20 crore and investment of ₹12 crore"
+          ],
+          "answer": 0,
+          "why": "DRR is 10% of outstanding debentures (₹80 crore). The 15% investment is on the amount maturing in the year (₹20 crore).",
+          "x": 1
         }
       ],
       "example": {
@@ -1156,6 +1260,32 @@
           "answer": 4,
           "why": "The charge itself is non-cash. Only its tax effect moves cash, and through tax rules at that.",
           "was": 1
+        },
+        {
+          "q": "A machine costing ₹10,00,000 has a 10-year life, no residual value and SLM. At the start of year 5 the remaining life is revised to 4 years. What is the charge for year 5?",
+          "options": [
+            "₹1,66,667",
+            "₹1,00,000",
+            "₹1,50,000",
+            "₹1,20,000",
+            "₹2,50,000"
+          ],
+          "answer": 2,
+          "why": "Four years at ₹1,00,000 leave ₹6,00,000. Spread over 4 years that is ₹1,50,000. Earlier years are not restated.",
+          "x": 1
+        },
+        {
+          "q": "An asset is bought for ₹8,00,000 and depreciated at 25% WDV. It is sold at the end of year 2 for ₹5,00,000 after that year's depreciation. What is the result?",
+          "options": [
+            "Loss of ₹1,00,000",
+            "Neither profit nor loss",
+            "Profit of ₹1,00,000",
+            "Profit of ₹50,000",
+            "Loss of ₹50,000"
+          ],
+          "answer": 3,
+          "why": "8,00,000 × 0.75 × 0.75 = ₹4,50,000 book value, against ₹5,00,000 received.",
+          "x": 1
         }
       ],
       "example": {
@@ -1337,6 +1467,32 @@
           ],
           "answer": 2,
           "why": "Ind AS 2 requires reversal when NRV recovers, up to the original write-down."
+        },
+        {
+          "q": "Raw material cost ₹500 and its replacement cost is ₹440. The finished product costs ₹900 to make and sells for ₹960 after selling costs. At what value is the raw material carried?",
+          "options": [
+            "₹470",
+            "₹460",
+            "₹560",
+            "₹500",
+            "₹440"
+          ],
+          "answer": 3,
+          "why": "Materials are not written down if the finished goods will be sold at or above cost.",
+          "x": 1
+        },
+        {
+          "q": "Opening stock is 100 units at ₹10, then 200 units are bought at ₹13. 150 units are sold. By how much does FIFO profit exceed weighted average profit?",
+          "options": [
+            "₹200",
+            "Nil",
+            "₹150",
+            "₹50",
+            "₹300"
+          ],
+          "answer": 2,
+          "why": "FIFO cost is 1,000 + 50 × 13 = ₹1,650. The average is ₹12, so the cost is ₹1,800. The gap is ₹150.",
+          "x": 1
         }
       ],
       "example": {
@@ -1357,7 +1513,8 @@
         "An item is current if it is due within the operating cycle or 12 months, is held for trading, or is cash. If the cycle cannot be identified, assume 12 months.",
         "Trade receivables on an 18-month cycle are current even if due after 12 months.",
         "Contingent liabilities and commitments go in the notes, not on the face. Proposed dividend is also only disclosed in the notes.",
-        "Since 1 April 2021, current maturities of long-term borrowings sit under short-term borrowings."
+        "Since 1 April 2021, current maturities of long-term borrowings sit under short-term borrowings.",
+        "Covenant breach: if a loan becomes payable on demand by the year end, it is current for periods starting on or after 1 April 2026, even if the lender agrees after the year end not to call it. Up to FY 2025–26 such a waiver kept it non-current (Ind AS 1, para 74 and 139U)."
       ],
       "numbers": [
         [
@@ -1414,6 +1571,11 @@
           "Presentation from FY 2027–28",
           "Ind AS 118 replaces Ind AS 1; Schedule III still prescribes the format",
           "Ind AS 118"
+        ],
+        [
+          "Covenant breach waived after year end, before approval",
+          "Non-current up to FY 2025–26; current from FY 2026–27",
+          "Ind AS 1, para 74"
         ]
       ],
       "traps": [
@@ -1432,6 +1594,10 @@
         [
           "Schedule III overrides accounting standards",
           "The standards and the Act prevail over the Schedule."
+        ],
+        [
+          "A waiver after the year end always keeps the loan non-current",
+          "Only up to FY 2025–26. From FY 2026–27 the right to defer must exist at the year end itself."
         ]
       ],
       "mcqs": [
@@ -1544,6 +1710,32 @@
           ],
           "answer": 2,
           "why": "Finance costs cover interest and other borrowing costs."
+        },
+        {
+          "q": "A company on Ind AS breaches a loan covenant in March, so a 5-year loan becomes payable on demand. In April, before the accounts are approved, the lender agrees not to demand payment. How is the loan shown for years ended 31 March 2026 and 31 March 2027, on these same facts?",
+          "options": [
+            "Current in both years",
+            "Non-current in both years",
+            "Current in 2026 and non-current in 2027",
+            "A contingent liability in both years",
+            "Non-current in 2026 and current in 2027"
+          ],
+          "answer": 4,
+          "why": "The 2025 amendment kept India's relief only up to FY 2025–26. For periods from 1 April 2026, a waiver after the year end is a non-adjusting event and the loan is current.",
+          "x": 1
+        },
+        {
+          "q": "Which set belongs wholly under 'Other current liabilities' or 'Short-term provisions', not 'Trade payables'?",
+          "options": [
+            "Creditors for goods, bills payable and TDS payable",
+            "Income received in advance, TDS payable and provision for bonus",
+            "Creditors for goods, provision for tax and overdraft",
+            "Creditors for services, unpaid dividend and bills payable",
+            "Bills payable, bank overdraft and advance from customers"
+          ],
+          "answer": 1,
+          "why": "Trade payables cover goods and services bought in the ordinary course. A bank overdraft is a short-term borrowing.",
+          "x": 1
         }
       ],
       "example": {
@@ -1753,6 +1945,32 @@
           "answer": 4,
           "why": "Once control exists, a change in stake is an equity transaction, so it is financing.",
           "was": 3
+        },
+        {
+          "q": "Profit before tax is ₹500, depreciation ₹80, profit on sale of land ₹60, interest expense ₹40, rise in receivables ₹30 and tax paid ₹100. What is operating cash flow for a manufacturer that shows interest as financing?",
+          "options": [
+            "₹430",
+            "₹390",
+            "₹530",
+            "₹550",
+            "₹490"
+          ],
+          "answer": 0,
+          "why": "500 + 80 − 60 + 40 − 30 − 100 = ₹430.",
+          "x": 1
+        },
+        {
+          "q": "Which event changes neither operating, investing nor financing cash flow?",
+          "options": [
+            "Selling treasury bills held for 200 days",
+            "Converting debentures into equity shares",
+            "Repaying the principal part of a lease",
+            "Paying interest on a term loan",
+            "Collecting an old debtor"
+          ],
+          "answer": 1,
+          "why": "A non-cash conversion is disclosed separately and left out of the cash flow statement.",
+          "x": 1
         }
       ],
       "example": {
@@ -1934,6 +2152,32 @@
           ],
           "answer": 1,
           "why": "A non-current liability falls and a current asset falls."
+        },
+        {
+          "q": "Net profit is ₹3,00,000 after depreciation of ₹50,000, goodwill written off of ₹20,000 and a ₹40,000 profit on sale of plant. Funds from operations are",
+          "options": [
+            "₹4,10,000",
+            "₹3,70,000",
+            "₹2,70,000",
+            "₹3,30,000",
+            "₹3,50,000"
+          ],
+          "answer": 3,
+          "why": "Add back the non-fund charges and remove the capital profit: 3,00,000 + 50,000 + 20,000 − 40,000.",
+          "x": 1
+        },
+        {
+          "q": "Which of these is a source of funds in a fund flow statement but has no effect on cash at that time?",
+          "options": [
+            "Buying stock for cash",
+            "Collecting from debtors",
+            "Selling old machinery on credit",
+            "Paying creditors",
+            "Taking a bank overdraft to pay creditors"
+          ],
+          "answer": 2,
+          "why": "A credit sale of a fixed asset raises receivables, so working capital rises without cash. The others only shift items within current accounts.",
+          "x": 1
         }
       ],
       "example": {
@@ -2140,6 +2384,32 @@
           ],
           "answer": 3,
           "why": "A high proprietary ratio means owners fund more of the assets."
+        },
+        {
+          "q": "The current ratio is 1.6. The company pays ₹10 lakh of creditors in cash. What happens to the current ratio and to working capital?",
+          "options": [
+            "Both rise",
+            "Neither changes",
+            "Both fall",
+            "The ratio falls and working capital is unchanged",
+            "The ratio rises and working capital is unchanged"
+          ],
+          "answer": 4,
+          "why": "Equal cuts to both sides raise a ratio above 1. The difference stays the same.",
+          "x": 1
+        },
+        {
+          "q": "Current ratio is 2.5, quick ratio is 1.5 and current liabilities are ₹4,00,000. There are no prepaid expenses. If annual cost of goods sold is ₹24,00,000, inventory turnover on closing stock is",
+          "options": [
+            "6 times",
+            "1.5 times",
+            "2.4 times",
+            "4 times",
+            "10 times"
+          ],
+          "answer": 0,
+          "why": "Inventory = (2.5 − 1.5) × 4,00,000 = ₹4,00,000. 24,00,000 / 4,00,000 = 6.",
+          "x": 1
         }
       ],
       "example": {
@@ -2335,6 +2605,32 @@
           ],
           "answer": 3,
           "why": "Otherwise interest takes away more than the borrowed money earns."
+        },
+        {
+          "q": "Net margin is 5%, asset turnover is 2 and debt funds 60% of total assets. What is ROE?",
+          "options": [
+            "6%",
+            "25%",
+            "16.7%",
+            "30%",
+            "10%"
+          ],
+          "answer": 1,
+          "why": "Equity is 40% of assets, so the multiplier is 2.5. 5% × 2 × 2.5 = 25%.",
+          "x": 1
+        },
+        {
+          "q": "Two firms have the same ROE of 18%. Firm A has a margin of 9% and a multiplier of 1; Firm B has a margin of 3% and a multiplier of 3. Which reading is right?",
+          "options": [
+            "B's asset turnover is 6",
+            "A turns assets over faster than B",
+            "A has more debt than B",
+            "Both turn assets over 2 times, but B relies on debt",
+            "B is more profitable on sales"
+          ],
+          "answer": 3,
+          "why": "18 / (9 × 1) = 2 and 18 / (3 × 3) = 2. B reaches the same ROE through leverage.",
+          "x": 1
         }
       ],
       "example": {
@@ -2521,6 +2817,32 @@
           ],
           "answer": 0,
           "why": "Assurance-type warranties are not separate obligations."
+        },
+        {
+          "q": "A phone with a 12-month service plan is sold for ₹24,000. Alone, the phone sells for ₹20,000 and the plan for ₹10,000. How much revenue is recognised when the phone is handed over?",
+          "options": [
+            "₹24,000",
+            "₹20,000",
+            "₹12,000",
+            "₹14,000",
+            "₹16,000"
+          ],
+          "answer": 4,
+          "why": "Allocate by stand-alone prices: 24,000 × 20,000 / 30,000 = ₹16,000. The rest is spread over 12 months.",
+          "x": 1
+        },
+        {
+          "q": "A travel site sells hotel rooms and keeps a 12% commission. The hotel sets the price and is responsible for the stay. On a ₹10,000 booking the site recognises",
+          "options": [
+            "₹10,000, because it collects the full amount",
+            "₹8,800, the share due to the hotel",
+            "₹1,200, because it is an agent",
+            "Nothing until the hotel is paid",
+            "₹10,000 with ₹8,800 as expense, because it is a principal"
+          ],
+          "answer": 2,
+          "why": "The site does not control the room before it passes to the guest, so it reports only the commission.",
+          "x": 1
         }
       ],
       "example": {
@@ -2700,6 +3022,32 @@
           ],
           "answer": 1,
           "why": "Carve-outs and carve-ins mean Ind AS and IFRS statements can differ."
+        },
+        {
+          "q": "Consider:\n1. A quoted price for a similar asset in an active market is Level 2.\n2. A discounted cash flow value based on the company's own forecasts is Level 3.\n3. Level 1 prices are adjusted for the size of the holding.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "1 and 3 only",
+            "1 only",
+            "1, 2 and 3",
+            "2 and 3 only"
+          ],
+          "answer": 0,
+          "why": "Ind AS 113 does not allow a blockage adjustment to a Level 1 price.",
+          "x": 1
+        },
+        {
+          "q": "An unlisted company with net worth of ₹300 crore is the parent of a company with net worth of ₹90 crore. Which statement on Ind AS is right?",
+          "options": [
+            "Neither must, as both are unlisted",
+            "Only the parent must apply it",
+            "The subsidiary may apply it only after listing",
+            "Both must apply it, the second because of its parent",
+            "Only the subsidiary must apply it"
+          ],
+          "answer": 3,
+          "why": "Unlisted companies at ₹250 crore or more are covered, and so are their holding, subsidiary, joint venture and associate companies.",
+          "x": 1
         }
       ],
       "example": {
@@ -2891,6 +3239,32 @@
           ],
           "answer": 1,
           "why": "The rate is the one implicit in the lease, or the lessee's incremental borrowing rate."
+        },
+        {
+          "q": "A lawyer says a claim of ₹50 lakh will probably succeed against the company, and separately that the company will probably win ₹30 lakh from a supplier. The right treatment is to",
+          "options": [
+            "disclose both without provision",
+            "ignore both until the court decides",
+            "provide ₹20 lakh net",
+            "provide ₹50 lakh and recognise ₹30 lakh as an asset",
+            "provide ₹50 lakh and only disclose the ₹30 lakh"
+          ],
+          "answer": 4,
+          "why": "A probable outflow is provided for. A probable inflow is a contingent asset, which is disclosed until it is virtually certain.",
+          "x": 1
+        },
+        {
+          "q": "Accounts show depreciation of ₹60 lakh and the tax return allows ₹100 lakh. The tax rate is 25%. What arises?",
+          "options": [
+            "A deferred tax asset of ₹25 lakh",
+            "A deferred tax liability of ₹10 lakh",
+            "No deferred tax, as the difference is permanent",
+            "A deferred tax asset of ₹10 lakh",
+            "A deferred tax liability of ₹40 lakh"
+          ],
+          "answer": 1,
+          "why": "Tax is lower now and higher later on a ₹40 lakh temporary difference: 40 × 25% = ₹10 lakh.",
+          "x": 1
         }
       ],
       "example": {

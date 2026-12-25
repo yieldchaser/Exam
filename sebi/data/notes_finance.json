@@ -235,9 +235,14 @@
           "PFRDA, Dec 2025"
         ],
         [
-          "NPS early exit",
-          "At least 80% annuity",
-          "PFRDA"
+          "NPS early exit (before 15 years or age 60, non-government)",
+          "At least 80% annuity; up to ₹5 lakh can be taken in full; the old 5-year lock-in is gone",
+          "PFRDA, Reg 4(1)(b)"
+        ],
+        [
+          "NPS joined at age 60 or later",
+          "Up to ₹12 lakh in full; above it, at least 20% annuity",
+          "PFRDA, Reg 4(1)(e)"
         ],
         [
           "FDI in insurance companies",
@@ -270,6 +275,10 @@
         [
           "PFRDA regulates EPFO",
           "EPFO works under the Labour Ministry and its own Act."
+        ],
+        [
+          "The ₹8 lakh full-withdrawal limit covers early exit too",
+          "It is for normal exit. For early exit the limit is ₹5 lakh."
         ]
       ],
       "mcqs": [
@@ -394,6 +403,32 @@
           ],
           "answer": 0,
           "why": "PFRDA regulates the NPS. EPF is run by EPFO under the Labour Ministry."
+        },
+        {
+          "q": "Match the matter with the body that handles it first: (P) A disputed SEBI penalty order (Q) A pension fund's registration (R) Coordination on systemic risk among regulators",
+          "options": [
+            "P-SAT, Q-EPFO, R-RBI",
+            "P-NCLAT, Q-IRDAI, R-RBI",
+            "P-High Court, Q-SEBI, R-FSDC",
+            "P-SAT, Q-PFRDA, R-FSDC",
+            "P-Supreme Court, Q-PFRDA, R-SEBI"
+          ],
+          "answer": 3,
+          "why": "SEBI orders go to the Securities Appellate Tribunal. FSDC is chaired by the Finance Minister.",
+          "x": 1
+        },
+        {
+          "q": "Two private-sector NPS subscribers, both aged 40, leave after 9 years. A has ₹4.8 lakh and B has ₹7.5 lakh. What is the most each can take as a lump sum?",
+          "options": [
+            "A ₹4.8 lakh, B ₹7.5 lakh",
+            "A ₹0.96 lakh, B ₹1.5 lakh",
+            "A ₹4.8 lakh, B ₹6 lakh",
+            "Neither can exit before 15 years",
+            "A ₹4.8 lakh, B ₹1.5 lakh"
+          ],
+          "answer": 4,
+          "why": "This is early exit: at least 80% goes to an annuity unless the corpus is ₹5 lakh or less. The ₹8 lakh limit is for normal exit.",
+          "x": 1
         }
       ],
       "example": {
@@ -574,6 +609,32 @@
           ],
           "answer": 0,
           "why": "Three are external members appointed by the Central Government."
+        },
+        {
+          "q": "Banks are short of funds and have used their repo limit. A bank then dips into its SLR securities for overnight money. Which facility is it using, and where does the rate sit?",
+          "options": [
+            "CRR, which carries no rate",
+            "MSF, at the top of the LAF corridor",
+            "Repo, at the middle of the corridor",
+            "Open market operations, at the market rate",
+            "SDF, at the floor of the corridor"
+          ],
+          "answer": 1,
+          "why": "MSF lets a bank borrow overnight against securities within its SLR up to a limit, at 25 bps above repo.",
+          "x": 1
+        },
+        {
+          "q": "RBI sells dollars worth ₹20,000 crore and buys government bonds worth ₹15,000 crore. What is the net effect on banking system liquidity?",
+          "options": [
+            "It falls by ₹5,000 crore",
+            "It rises by ₹15,000 crore",
+            "It rises by ₹5,000 crore",
+            "It does not change",
+            "It falls by ₹35,000 crore"
+          ],
+          "answer": 0,
+          "why": "Selling dollars takes rupees out. Buying bonds puts rupees in.",
+          "x": 1
         }
       ],
       "example": {
@@ -769,6 +830,32 @@
           ],
           "answer": 2,
           "why": "Orders are pooled at one price, which limits last-minute manipulation."
+        },
+        {
+          "q": "In a book-built IPO with a band of ₹95 to ₹100, 10 lakh shares are on offer. Bids are 4 lakh at ₹100, 5 lakh at ₹98 and 6 lakh at ₹96. What is the cut-off price?",
+          "options": [
+            "₹100",
+            "₹95",
+            "₹96",
+            "₹98",
+            "₹97"
+          ],
+          "answer": 2,
+          "why": "Demand adds up to 4 lakh, then 9 lakh, then 15 lakh. The full issue is covered only at ₹96.",
+          "x": 1
+        },
+        {
+          "q": "A promoter sells existing shares in an IPO and the company issues none. Which statement is right?",
+          "options": [
+            "Existing holders have a right to subscribe first",
+            "The company's net worth rises",
+            "Earnings per share are diluted",
+            "The company receives nothing and its share capital does not change",
+            "It is a further public offer"
+          ],
+          "answer": 3,
+          "why": "An offer for sale moves shares between holders, so the money goes to the seller.",
+          "x": 1
         }
       ],
       "example": {
@@ -951,6 +1038,32 @@
           "answer": 4,
           "why": "The seller of securities receives cash, so it is the borrower.",
           "was": 1
+        },
+        {
+          "q": "A 91-day T-bill with face value ₹100 is bought at ₹98.50. What is the annualised yield on a 365-day year?",
+          "options": [
+            "5.85%",
+            "6.11%",
+            "6.60%",
+            "6.02%",
+            "1.52%"
+          ],
+          "answer": 1,
+          "why": "(1.50 / 98.50) × (365 / 91) = 6.11%. Dividing by 100 instead of the price gives 6.02%.",
+          "x": 1
+        },
+        {
+          "q": "Bank A borrows for 10 days without collateral. A manufacturer raises 90-day unsecured money. A bank raises 6-month deposits that can be traded. These are, in order",
+          "options": [
+            "call money, certificate of deposit, commercial paper",
+            "notice money, certificate of deposit, commercial paper",
+            "term money, commercial paper, T-bill",
+            "TREPS, commercial paper, certificate of deposit",
+            "notice money, commercial paper, certificate of deposit"
+          ],
+          "answer": 4,
+          "why": "Call is overnight, notice is 2 to 14 days and term is beyond 14 days.",
+          "x": 1
         }
       ],
       "example": {
@@ -1126,6 +1239,32 @@
           ],
           "answer": 2,
           "why": "Early redemption at the investor's choice is a puttable bond."
+        },
+        {
+          "q": "A bond has a Macaulay duration of 5.25 years and a yield of 5% paid annually. The yield rises by 40 bps. What is the approximate price change?",
+          "options": [
+            "A fall of 2.0%",
+            "A fall of 2.1%",
+            "A fall of 0.4%",
+            "A fall of 5.0%",
+            "A rise of 2.0%"
+          ],
+          "answer": 0,
+          "why": "Modified duration = 5.25 / 1.05 = 5. The price change is −5 × 0.40%.",
+          "x": 1
+        },
+        {
+          "q": "Rates are expected to fall sharply. Which bond should gain most in price?",
+          "options": [
+            "Floating rate bond",
+            "5-year zero-coupon bond",
+            "20-year zero-coupon bond",
+            "5-year 9% coupon bond",
+            "20-year 9% coupon bond"
+          ],
+          "answer": 2,
+          "why": "Duration rises with maturity and falls with coupon, and a zero's duration equals its maturity.",
+          "x": 1
         }
       ],
       "example": {
@@ -1314,6 +1453,32 @@
           ],
           "answer": 0,
           "why": "It can happen when holding the asset now has extra value."
+        },
+        {
+          "q": "An investor buys a ₹500 call for ₹20 and sells a ₹540 call for ₹8 on the same share and expiry. What are the maximum profit and the break-even price?",
+          "options": [
+            "Unlimited and ₹512",
+            "₹12 and ₹512",
+            "₹28 and ₹528",
+            "₹40 and ₹520",
+            "₹28 and ₹512"
+          ],
+          "answer": 4,
+          "why": "Net cost is ₹12. The most the spread can earn is 40 − 12 = ₹28. Break-even is 500 + 12.",
+          "x": 1
+        },
+        {
+          "q": "A share is at ₹200 and a one-year ₹200 put costs ₹10. The interest rate is 5.26%, so the present value of ₹200 is ₹190. There is no dividend. What call price prevents arbitrage?",
+          "options": [
+            "₹0",
+            "₹10",
+            "₹20",
+            "₹30",
+            "₹190"
+          ],
+          "answer": 2,
+          "why": "C = P + S − PV(K) = 10 + 200 − 190 = ₹20.",
+          "x": 1
         }
       ],
       "example": {
@@ -1489,6 +1654,32 @@
           ],
           "answer": 3,
           "why": "BoP records FLOWS over a period. The stock is the International Investment Position."
+        },
+        {
+          "q": "Spot is ₹85 a dollar. One-year interest is 6% in India and 4% in the US. What is the forward rate under covered interest parity?",
+          "options": [
+            "₹83.40",
+            "₹85.00",
+            "₹86.70",
+            "₹86.63",
+            "₹90.10"
+          ],
+          "answer": 3,
+          "why": "85 × 1.06 / 1.04 = ₹86.63. The currency with higher interest trades at a forward discount.",
+          "x": 1
+        },
+        {
+          "q": "India's NEER is unchanged while its inflation runs above that of its trading partners. What happens to REER and to export competitiveness?",
+          "options": [
+            "REER rises and competitiveness weakens",
+            "REER is unchanged and competitiveness weakens",
+            "REER rises and competitiveness improves",
+            "Both are unchanged",
+            "REER falls and competitiveness improves"
+          ],
+          "answer": 0,
+          "why": "REER adjusts NEER for relative prices. Higher home prices mean real appreciation.",
+          "x": 1
         }
       ],
       "example": {
@@ -1691,6 +1882,32 @@
           ],
           "answer": 2,
           "why": "LCR handles the 30-day horizon."
+        },
+        {
+          "q": "A bank has risk-weighted assets of ₹1,000 crore, CET1 of ₹75 crore, additional Tier 1 of ₹15 crore and Tier 2 of ₹25 crore. By RBI norms, which is right?",
+          "options": [
+            "It fails the 7% Tier 1 norm",
+            "It meets CET1 of 5.5% but falls short of 8% with the conservation buffer",
+            "It fails the 9% total capital norm",
+            "It fails the 5.5% CET1 norm",
+            "It meets every requirement including the buffer"
+          ],
+          "answer": 1,
+          "why": "CET1 is 7.5%, Tier 1 is 9% and total capital is 11.5%. The buffer of 2.5% must be held in CET1, making 8%.",
+          "x": 1
+        },
+        {
+          "q": "A loan became overdue on 1 April 2025 and stayed unpaid. When does it become an NPA, and when does it move to doubtful?",
+          "options": [
+            "After 90 days overdue; after 24 months as substandard",
+            "At once; after 12 months",
+            "After 60 days overdue; after 12 months as substandard",
+            "After 90 days overdue; after 12 months as substandard",
+            "After 180 days overdue; after 90 days as substandard"
+          ],
+          "answer": 3,
+          "why": "SMA-0, 1 and 2 cover the first 90 days. An account is doubtful once it has been substandard for 12 months.",
+          "x": 1
         }
       ],
       "example": {
@@ -1881,6 +2098,32 @@
           ],
           "answer": 3,
           "why": "It must also meet a 9% CET1 requirement."
+        },
+        {
+          "q": "A company has total assets of ₹1,000 crore, financial assets of ₹700 crore, gross income of ₹100 crore and income from financial assets of ₹45 crore. Is it an NBFC by principal business?",
+          "options": [
+            "Yes, because its assets are above ₹500 crore",
+            "Yes, because either test is enough",
+            "Yes, because it passes the asset test",
+            "No, because it fails both tests",
+            "No, because it fails the income test"
+          ],
+          "answer": 4,
+          "why": "Both must exceed 50%. Assets are 70% but income is only 45%.",
+          "x": 1
+        },
+        {
+          "q": "Which statement separates an NBFC from a bank correctly?",
+          "options": [
+            "Its depositors are covered by DICGC",
+            "It cannot lend to the public",
+            "It cannot accept demand deposits or issue cheques drawn on itself",
+            "It cannot raise any deposit",
+            "It is not regulated by RBI"
+          ],
+          "answer": 2,
+          "why": "Some NBFCs may take term deposits with RBI's permission, but no NBFC can take demand deposits.",
+          "x": 1
         }
       ],
       "example": {
@@ -2072,6 +2315,32 @@
           ],
           "answer": 3,
           "why": "Day-end NAV dealing describes ordinary index funds."
+        },
+        {
+          "q": "A fund with ₹800 crore of assets borrows to take long and short positions in listed shares and derivatives. It is open to investors with at least ₹1 crore. What is it?",
+          "options": [
+            "Category III AIF",
+            "Category I AIF",
+            "Category II AIF",
+            "Mutual fund",
+            "InvIT"
+          ],
+          "answer": 0,
+          "why": "Category III may use leverage and complex trading. Category II may not, apart from short-term operational needs.",
+          "x": 1
+        },
+        {
+          "q": "An open-ended scheme has investments of ₹480 crore, receivables of ₹30 crore, liabilities of ₹10 crore and 20 crore units. What is NAV, and what does a 1% exit load do to the redemption price?",
+          "options": [
+            "₹24 and ₹23.76",
+            "₹25 and ₹24.75",
+            "₹25 and ₹25",
+            "₹25 and ₹25.25",
+            "₹25.50 and ₹25.25"
+          ],
+          "answer": 1,
+          "why": "(480 + 30 − 10) / 20 = ₹25. An exit load is deducted from NAV.",
+          "x": 1
         }
       ],
       "example": {
@@ -2297,6 +2566,32 @@
           ],
           "answer": 1,
           "why": "Anyone with access to UPSI, such as a banker or auditor, can be an insider."
+        },
+        {
+          "q": "An investor holding 24% of the voting rights of a listed company agrees to buy 2% more. What must follow under the Takeover Regulations?",
+          "options": [
+            "Disclosure only",
+            "An open offer for all remaining shares",
+            "An open offer for at least 26% of the total shares",
+            "An open offer for at least 10%",
+            "No offer, as creeping acquisition of 5% is allowed"
+          ],
+          "answer": 2,
+          "why": "Crossing 25% triggers an open offer for at least 26%. The 5% creeping route is for those already at 25% or more.",
+          "x": 1
+        },
+        {
+          "q": "A company secretary learns of a merger before it is announced and tells a cousin, who buys shares. Which statement under the insider trading rules is right?",
+          "options": [
+            "Only the secretary is liable, as the cousin is not an employee",
+            "Both are liable: one for passing on the information, the other for trading on it",
+            "The cousin is liable only if a profit was made",
+            "Only the cousin is liable, as only the cousin traded",
+            "Neither is liable, as the merger may fail"
+          ],
+          "answer": 1,
+          "why": "Anyone who holds unpublished price-sensitive information is an insider. Passing it on without a legitimate purpose is itself a breach.",
+          "x": 1
         }
       ],
       "example": {
@@ -2475,6 +2770,32 @@
           ],
           "answer": 3,
           "why": "The cap keeps credit risk with the regulated lender."
+        },
+        {
+          "q": "Match: (P) Moves consented financial data between institutions (Q) A direct liability of RBI in digital form (R) An open network for buying and selling goods",
+          "options": [
+            "P-Account Aggregator, Q-UPI Lite, R-OCEN",
+            "P-DigiLocker, Q-prepaid wallet, R-ONDC",
+            "P-OCEN, Q-UPI, R-ONDC",
+            "P-ONDC, Q-e₹, R-Account Aggregator",
+            "P-Account Aggregator, Q-e₹, R-ONDC"
+          ],
+          "answer": 4,
+          "why": "The Account Aggregator moves data but cannot read or store it. e₹ is central bank money, while a UPI balance is a claim on a commercial bank.",
+          "x": 1
+        },
+        {
+          "q": "A lending app's default guarantee to its bank partner is capped at what share of the loan portfolio, and who may receive the borrower's repayments?",
+          "options": [
+            "20%, and the regulated lender's own account",
+            "There is no cap, and either account",
+            "5%, and the app's pool account",
+            "5%, and the regulated lender's own account",
+            "10%, and the app's pool account"
+          ],
+          "answer": 3,
+          "why": "RBI's digital lending rules cap the default loss guarantee at 5% and need money to flow directly between borrower and lender.",
+          "x": 1
         }
       ],
       "example": {
@@ -2668,6 +2989,32 @@
           ],
           "answer": 3,
           "why": "The sponsor bank holds more than the state."
+        },
+        {
+          "q": "A domestic bank has ANBC of ₹1,000 crore. It has lent ₹170 crore to agriculture, ₹80 crore to micro enterprises, ₹120 crore to weaker sections and ₹410 crore to the priority sector in all. Which target is missed?",
+          "options": [
+            "Agriculture",
+            "The overall target",
+            "Weaker sections",
+            "Micro enterprises",
+            "None"
+          ],
+          "answer": 0,
+          "why": "Targets are 18%, 7.5%, 12% and 40%. Agriculture is at 17%. The bank can buy PSL certificates to cover the gap.",
+          "x": 1
+        },
+        {
+          "q": "A household of four earns ₹2.8 lakh a year. It already repays ₹9,000 a month on loans. What further monthly repayment can a lender allow under the microfinance rules?",
+          "options": [
+            "None, as income is above the limit",
+            "About ₹11,667",
+            "About ₹14,000",
+            "About ₹5,000",
+            "About ₹2,667"
+          ],
+          "answer": 4,
+          "why": "Income is within ₹3 lakh. Total repayments are capped at 50% of monthly income: 23,333 / 2 = ₹11,667, less ₹9,000.",
+          "x": 1
         }
       ],
       "example": {
@@ -2847,6 +3194,32 @@
           ],
           "answer": 3,
           "why": "From October 2024 until this change they were treated as dividend."
+        },
+        {
+          "q": "Listed shares held for 14 months are sold at a gain of ₹3,25,000. Securities transaction tax was paid. There is no other gain. What is the capital gains tax before cess?",
+          "options": [
+            "₹25,000",
+            "₹65,000",
+            "₹20,000",
+            "₹32,500",
+            "₹40,625"
+          ],
+          "answer": 0,
+          "why": "Long-term gain above ₹1.25 lakh is taxed at 12.5%: 2,00,000 × 12.5%.",
+          "x": 1
+        },
+        {
+          "q": "In the GST Council all states support a proposal and the Centre opposes it. What is the result?",
+          "options": [
+            "It is sent to Parliament",
+            "It passes if half the members are present",
+            "It fails only if a state also opposes it",
+            "It fails, as the states hold only two-thirds of the votes",
+            "It passes, as the states have a majority"
+          ],
+          "answer": 3,
+          "why": "The Centre has one-third of the weight and the states two-thirds. A decision needs three-fourths.",
+          "x": 1
         }
       ],
       "example": {
@@ -3035,6 +3408,32 @@
           ],
           "answer": 0,
           "why": "It subtracts grants, so it is equal to or lower than the revenue deficit."
+        },
+        {
+          "q": "In ₹ lakh crore: revenue receipts 30, non-debt capital receipts 1, revenue expenditure 37, capital expenditure 10, interest 12. What are the fiscal and primary deficits?",
+          "options": [
+            "16 and 28",
+            "16 and 4",
+            "7 and −5",
+            "15 and 3",
+            "17 and 5"
+          ],
+          "answer": 1,
+          "why": "47 − 31 = 16. Primary deficit = 16 − 12 = 4.",
+          "x": 1
+        },
+        {
+          "q": "Prices of imported oil jump, so CPI rises quickly while the GDP deflator barely moves. Why?",
+          "options": [
+            "The deflator uses a fixed basket",
+            "CPI leaves out fuel",
+            "The deflator covers only goods produced at home",
+            "CPI uses current year weights",
+            "The deflator covers only services"
+          ],
+          "answer": 2,
+          "why": "Imports are in the consumer basket but not in GDP. The deflator's weights change each year, while CPI's basket is fixed.",
+          "x": 1
         }
       ],
       "example": {
@@ -3230,6 +3629,32 @@
           ],
           "answer": 3,
           "why": "It says how fast money returns, not how much is earned."
+        },
+        {
+          "q": "Project X costs ₹100 and returns ₹130 after 1 year. Project Y costs ₹1,000 and returns ₹1,200 after 1 year. Capital costs 10% and only one can be taken. Which should be chosen?",
+          "options": [
+            "Y, as its NPV of ₹90.9 is higher",
+            "X, as its IRR of 30% is higher",
+            "Y, as its IRR is higher",
+            "Either, as both have a positive NPV",
+            "X, as its profitability index is higher"
+          ],
+          "answer": 0,
+          "why": "X has NPV of ₹18.2. For mutually exclusive projects of different size, NPV decides.",
+          "x": 1
+        },
+        {
+          "q": "The risk-free rate is 6%, market return is 13%, beta is 1.2, pre-tax debt costs 10%, tax is 25% and debt to equity is 1:1. What is WACC?",
+          "options": [
+            "12.20%",
+            "11.70%",
+            "9.60%",
+            "14.40%",
+            "10.95%"
+          ],
+          "answer": 4,
+          "why": "Ke = 6 + 1.2 × 7 = 14.4%. Kd after tax = 7.5%. The average is 10.95%.",
+          "x": 1
         }
       ],
       "example": {

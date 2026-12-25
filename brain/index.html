@@ -68,7 +68,7 @@
     background: #ffffff; overflow: hidden; user-select: none;
   }
   @media(max-width:640px) { .canvas-box { height: 460px; } }
-  @media(max-width:640px) { body.sebi-mode .btn, body.sebi-mode .pill, body.sebi-mode .m-btn { min-height: 40px; min-width: 40px; } body.sebi-mode .search-in { font-size: 16px; } }
+  @media(max-width:640px) { body.sebi-mode .btn, body.sebi-mode .pill, body.sebi-mode .m-btn { min-height: 40px; min-width: 40px; } body.sebi-mode .search-in { font-size: 16px; } body.sebi-mode .legend-strip { right: 10px; } }
   .canvas-tools {
     position: absolute; top: 10px; left: 10px; z-index: 10; display: flex; gap: 4px; background: #fdfcf9; border: 1px solid #d6d1c7; border-radius: 8px; padding: 4px;
   }
@@ -242,9 +242,9 @@
           anchors,
           summary: ch.label || '',
           blueprint: isEng
-            ? '18 min RC (40m) → 18 min Précis (30m, 1/3rd ±10% words + title) → 19 min Essay (30m, 250–300w) → 5 min Proofread · Keep spellcheck off and avoid Space+Enter.'
+            ? '18 min RC (40m) → 18 min Précis (30m, 30–36% of the passage + title) → 19 min Essay (30m, 250–270w) → 5 min Proofread · Keep spellcheck off and avoid Space+Enter.'
             : (isInt
-              ? '15% Final Merit · Psychometric + SEBI board defense grounded in Finance, Companies Act, and Indian capital markets.'
+              ? '15% of the final score. The panel tests clear reasoning on markets, SEBI\'s recent decisions, your degree and your motives. Practise aloud, then check the points in the SEBI Hub.'
               : 'Bounded 6-Pillar MCQ (100 Qs, -0.25 neg) · Lock Tier S concepts + numerical formulas + Companies Act day/penalty traps.'),
           dossierUrl: dUrl,
           arenaPrompt: `[SEBI ${ch.pillar || ''}] ${ch.short_label || ch.label}`,
@@ -257,6 +257,7 @@
         paper: 'SEBI',
         core: true,
         yield: 45,
+        merit: br.merit,
         quota: br.meta || `${kids.length} topics`,
         children: kids
       });
@@ -388,7 +389,11 @@
     return node.children.some(c => nodeMatchesFilter(c)) || check(node);
   }
 
+  // SEBI mode on a phone: an indented outline, so no label runs off the canvas or over another.
+  const outline = () => activeExam === 'sebi' && document.getElementById('canvasBox').getBoundingClientRect().width < 600;
+
   function layoutTree() {
+    const flat = outline();
     posMap = {};
     const visibleEdges = [];
     let leafY = 0;
@@ -397,15 +402,18 @@
 
     function walk(node, depth) {
       if (!nodeMatchesFilter(node)) return null;
+      const row = flat ? leafY++ * Y_STEP : 0;
       const kids = expanded.has(node.id) ? (node.children || []).map(c => walk(c, depth + 1)).filter(Boolean) : [];
       let y;
-      if (kids.length) {
+      if (flat) {
+        y = row;
+      } else if (kids.length) {
         y = (kids[0].y + kids[kids.length - 1].y) / 2;
       } else {
         y = leafY * Y_STEP;
         leafY++;
       }
-      const x = DEPTH_X[depth] ?? (depth * 270);
+      const x = flat ? depth * 34 : (DEPTH_X[depth] ?? (depth * 270));
       const item = { node, x, y, depth, kids };
       posMap[node.id] = item;
       kids.forEach(k => visibleEdges.push({ from: item, to: k }));
@@ -424,6 +432,18 @@
     const pts = Object.values(posMap);
     if (!pts.length) return;
     const box = document.getElementById('canvasBox').getBoundingClientRect();
+    if (outline()) {
+      // Fit the width, start under the toolbar, and keep the branch just opened in view.
+      const right = Math.max(...pts.map(p => p.x + 24 + outlineLabel(p.node).length * 6.6)), sel = posMap[selectedId];
+      scale = Math.min(1.1, Math.max(0.7, (box.width - 28) / (right + 12)));
+      const top = pts[0].y, bottom = Math.max(...pts.map(p => p.y)), room = box.height - 125;
+      tx = 14 + 12 * scale;
+      ty = 80 - top * scale;
+      if ((bottom - top) * scale > room && sel && sel.depth > 0) ty = Math.max(80 + room - bottom * scale, 80 - sel.y * scale);
+      const g = document.getElementById('vp');
+      if (g) g.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
+      return;
+    }
     const w = box.width || 720, h = box.height || 640;
     let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
     pts.forEach(p => {
@@ -439,6 +459,11 @@
     const vp = document.getElementById('vp');
     if (vp) vp.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
   }
+
+  const outlineLabel = nd => {
+    const l = nd.label.replace(/Ch [IVX]+ \((Sec [^)]+)\):/, '$1:');
+    return l.length > 46 ? l.slice(0, 45).trimEnd() + '…' : l;
+  };
 
   function renderSynLayer() {
     const sl = document.getElementById('synLayer');
@@ -460,11 +485,12 @@
   }
 
   function renderTree() {
-    const branchEdges = layoutTree();
+    const branchEdges = layoutTree(), flat = outline();
     let out = `<g id="vp" transform="translate(${tx},${ty}) scale(${scale})">`;
     branchEdges.forEach(e => {
       const mx = (e.from.x + e.to.x) / 2;
-      out += `<path d="M${e.from.x},${e.from.y} C${mx},${e.from.y} ${mx},${e.to.y} ${e.to.x},${e.to.y}" fill="none" stroke="#d6d1c7" stroke-width="1.4"/>`;
+      const d = flat ? `V${e.to.y} H${e.to.x}` : `C${mx},${e.from.y} ${mx},${e.to.y} ${e.to.x},${e.to.y}`;
+      out += `<path d="M${e.from.x},${e.from.y} ${d}" fill="none" stroke="#d6d1c7" stroke-width="1.4"/>`;
     });
     out += `<g id="synLayer"></g>`;
 
@@ -476,11 +502,11 @@
       const isSel = nd.id === selectedId;
       const dash = nd.core === false ? 'stroke-dasharray="3 2"' : '';
       const hasHiddenKids = nd.children && nd.children.length && !expanded.has(nd.id);
-      const shortLbl = nd.label;
+      const shortLbl = flat ? outlineLabel(nd) : nd.label;
       const safeLbl = shortLbl.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
       // Root label placed centered ABOVE circle so Bezier connectors never strike through it
-      const textEl = p.depth === 0
+      const textEl = p.depth === 0 && !flat
         ? `<text x="${p.x}" y="${p.y - r - 10}" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">${safeLbl}</text>`
         : `<text x="${p.x + r + 6}" y="${p.y + 4}" font-size="11.5" font-weight="${isSel || p.depth <= 1 ? 700 : 500}" fill="#141414">${safeLbl}</text>`;
 
@@ -589,7 +615,7 @@
     const p = posMap[id];
     if (p) {
       const box = document.getElementById('canvasBox').getBoundingClientRect();
-      tx = box.width * 0.32 - p.x * scale;
+      tx = outline() ? 14 + 12 * scale : box.width * 0.32 - p.x * scale;
       ty = box.height * 0.5 - p.y * scale;
       renderTree();
     }
@@ -620,7 +646,7 @@
   function getBrainTextbooks(nd, crumbs) {
     if (activeExam === 'sebi') {
       const sOut = [['SEBI 6-Pillar Study Vault PDF', '../sebi/docs/03_SEBI_Paper2_6_Pillar_Master_Study_Vault.pdf']];
-      if ((nd.label || '').toLowerCase().includes('english') || String(nd.id || '').startsWith('ENG')) {
+      if ((nd.label || '').toLowerCase().includes('phase 2 english') || String(nd.id || '').startsWith('ENG')) {
         sOut.push(['Phase 2 English Syntax Engine PDF', '../sebi/docs/04_SEBI_Phase2_Descriptive_English_Syntax_Engine.pdf']);
       } else {
         sOut.push(['SEBI Quant Audit v1–v5 PDF', '../sebi/docs/01_SEBI_Quant_Audit_v1_to_v5_Master_Report.pdf']);
@@ -679,6 +705,13 @@
     return `<div class="sec-box"><div class="sec-lbl">PRIMARY TEXTBOOK SOURCES</div><div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">${out.map(([l, u]) => `<a class="btn" style="text-decoration:none;font-size:11px;padding:4px 8px;" href="${u}" ${u.endsWith('.pdf') ? 'target="_blank" rel="noopener"' : ''}>${l} &rarr;</a>`).join('')}</div></div>`;
   }
 
+  // SEBI mode only: how much of the final score a branch carries.
+  function meritHtml(nd) {
+    if (activeExam !== 'sebi') return '';
+    if (nd.id !== 'ROOT') return nd.merit ? `<div class="sec-box"><div class="sec-lbl">SHARE OF FINAL SCORE: ${nd.merit.share}</div><div style="font-size:12.5px;">${nd.merit.note}</div></div>` : '';
+    return `<div class="sec-box"><div class="sec-lbl">WHAT DECIDES YOUR FINAL RANK</div>${TREE.children.filter(c => c.merit).map(c => `<div style="display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:2px 0;"><span>${c.label.split(' · ')[0].replace(/ \(\d+\)$/, '')}</span><strong>${c.merit.share.replace('about ', '~')}</strong></div>`).join('')}<div style="font-size:12px;color:#57534e;margin-top:6px;">Phase 1 is qualifying only and adds nothing. Paper 2 is fixed at 56.67% in all; its split by pillar is the average of the last two papers.</div></div>`;
+  }
+
   function renderInspector(id) {
     const nd = BY_ID[id];
     if (!nd) return;
@@ -731,7 +764,7 @@
         <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
         <div class="ins-title">${nd.label}</div>
         ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
-        ${rollupHtml}
+        ${meritHtml(nd)}${rollupHtml}
         ${tbHtml}
         <div class="act-row">
           <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
@@ -750,7 +783,6 @@
     const stickyActions = nd.dossierUrl ? (activeExam === 'sebi' ? `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
         <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">${nd.dossierUrl.includes('#topic=') ? 'Open Study Notes &amp; MCQs' : 'Open in SEBI Hub'} &rarr;</a>
-        <a class="act-link" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="../sebi/#arena">Descriptive Typing Arena &rarr;</a>
       </div>` : `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
         <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
@@ -789,7 +821,7 @@
         ${anchorsHtml}
         ${nd.summary ? `<div style="margin-top:6px;color:#3f3d38;">${String(nd.summary).replace(/</g,'&lt;')}</div>` : ''}
       </div>
-      ${nd.blueprint ? `<div class="sec-box"><div class="sec-lbl">ANSWER-WRITING BLUEPRINT</div><div>${nd.blueprint}</div></div>` : ''}
+      ${nd.blueprint ? `<div class="sec-box"><div class="sec-lbl">${activeExam === 'sebi' ? 'HOW IT IS TESTED' : 'ANSWER-WRITING BLUEPRINT'}</div><div>${nd.blueprint}</div></div>` : ''}
       ${masteryHtml}
       ${tbHtml}
       ${bridgesHtml}

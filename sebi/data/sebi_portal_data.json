@@ -2334,49 +2334,73 @@
   "arena_prompts": [
     {
       "id": "ENG-01",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2025-26 PYQ",
       "prompt": "Quick commerce in India: Sustainable retail revolution or unsustainable unit-economics trap?",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "Quick commerce: revolution or trap?",
+      "model_title": "Speed Needs Sound Economics",
+      "model": "Quick commerce promises groceries in ten minutes, and urban India has accepted the promise with enthusiasm. Whether it is a revolution or a trap depends on a plain question: can each order pay for itself?\n\nThe case for the model is real. Dense cities allow small dark stores to serve thousands of homes within a short radius. Customers save time, small brands reach buyers without fighting for shelf space, and delivery work offers quick entry into paid employment. As baskets grow and platforms earn from advertising, the cost of each trip is spread more widely.\n\nYet the weaknesses are equally clear. Rent, riders and wastage are heavy costs, and low-value baskets rarely cover them. Discounts funded by investors can hide this for years. Neighbourhood shops, which cannot sell below cost, lose customers. Riders carry the pressure of speed, often without adequate social security. Outside large cities, demand may be too thin to support the network.\n\nThe answer lies in discipline, not prohibition. Platforms should be judged on profit per order, not on order growth. Competition authorities must watch for predatory pricing and unfair treatment of sellers. The labour codes' provisions for gig workers need full implementation, and delivery promises should never reward unsafe driving. Kirana stores can join the system as local fulfilment partners rather than stand as its victims.\n\nQuick commerce is therefore neither miracle nor mirage. It is a useful service that suits particular places and products. If it learns to earn from efficiency instead of subsidy, it will endure. If it does not, the fastest delivery in the market will be its own decline.",
+      "model_words": 267
     },
     {
       "id": "ENG-02",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2025-26 PYQ",
       "prompt": "Role of social media in modern democratic elections: Democratizing voice or amplifying polarization?",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "Social media in elections",
+      "model_title": "Many Voices, Louder Divides",
+      "model": "Elections were once fought in maidans and newspapers. Today they are fought equally on the mobile screen. Social media has widened democratic participation, but it has also sharpened division, and its value depends on the rules that surround it.\n\nIts democratic gains deserve recognition. A first-time candidate can reach voters without a large budget or a friendly editor. Citizens can question leaders directly, record misconduct and organise around local problems. Election authorities use the same platforms to promote voter registration and correct rumours. For young voters and marginalised groups, the entry barrier to public debate has never been lower.\n\nThe dangers are just as visible. Algorithms reward attention, and anger attracts more attention than reason. Users are shown opinions they already hold, so disagreement turns into hostility. Fabricated videos can travel widely before a correction appears. Paid promotion may be disguised as ordinary opinion, which weakens spending limits and hides the true speaker. When voters cannot agree on facts, elections lose their purpose.\n\nReform should therefore target conduct, not speech. Platforms must label political advertisements, disclose who paid for them and act quickly on proven falsehoods. Synthetic content should carry a clear mark. The Election Commission needs technical capacity to match the speed of digital campaigns, and orders to remove content should be open to review. Above all, media literacy must become part of ordinary education.\n\nSocial media is an amplifier: it strengthens whatever a society feeds into it. Transparent rules and alert citizens can make it carry many voices. Without them, it will simply make the loudest voice louder, and democracy will be poorer for the noise.",
+      "model_words": 268
     },
     {
       "id": "ENG-03",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2024 PYQ",
       "prompt": "ESG compliance norms: Regulatory burden or long-term value catalyst for Indian corporates?",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "ESG norms: burden or value?",
+      "model_title": "From Compliance Cost to Lasting Capital",
+      "model": "Environmental, social and governance norms ask companies to report on more than profit. Many Indian firms see another form to fill. Wise ones see a measure of how well they will survive.\n\nThe burden should not be denied. Collecting data on emissions, water, safety and suppliers demands systems, staff and outside assurance. Large listed companies can absorb the expense. Smaller suppliers, asked for the same data by their customers, often cannot. Different rating methods may judge one company in opposite ways, which breeds confusion and tempts some firms to polish reports rather than practices.\n\nHowever, the benefits compound with time. Efficient use of energy and water lowers costs. Safe workplaces retain skilled workers. Sound boards detect trouble before it becomes scandal, and lenders price that confidence. Exporters face growing demands for carbon data from foreign markets, so early preparation protects revenue. Investors with long horizons increasingly prefer companies whose risks are visible.\n\nRegulation should make this value easier to reach. SEBI's Business Responsibility and Sustainability Reporting framework, with a core set of measurable indicators, moves in the right direction. Obligations should widen in stages, according to size and impact. Common definitions would make comparison honest, and shared digital tools would help smaller suppliers. Strict penalties for false green claims are essential, because one exposed deception harms every sincere firm.\n\nESG norms are thus a cost in the first year and an asset in the tenth. They burden companies that treat disclosure as decoration, and they reward those that treat it as management. Indian companies seeking patient capital should choose the second path before the market chooses for them.",
+      "model_words": 268
     },
     {
       "id": "ENG-04",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2024 PYQ",
       "prompt": "Artificial Intelligence and human workers: Augmentation frontier or structural displacement?",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "AI and human workers",
+      "model_title": "Tools for Workers, Not Replacements",
+      "model": "Every powerful technology has raised the fear that human labour will become unnecessary. Artificial intelligence renews that fear because it touches not only muscle but judgement. The likely outcome is neither mass unemployment nor painless progress, but a difficult rearrangement of work.\n\nAugmentation is already visible. Software can read scans, draft documents and detect unusual payments, leaving professionals to decide, explain and care. A small business can obtain advice that once required a large office. In India, where doctors, teachers and judges are few for the population they serve, such assistance could extend good service to neglected regions.\n\nDisplacement is real as well. Routine tasks in customer support, data entry and basic coding are easiest to automate, and these jobs have been the first step into the middle class for many graduates. Gains may flow to those who own the technology, while the cost falls on workers with little time or money to retrain. New jobs may arise, but not always in the same town or for the same people.\n\nPolicy must therefore reduce the gap between the two. Education should value reasoning, communication and practical digital skill over memorised procedure. Employers who automate should share the responsibility for retraining. Portable social security would protect workers as they move between jobs. Decisions that affect livelihoods, such as hiring or credit, should remain open to human review.\n\nArtificial intelligence will not decide the future of work by itself. Institutions will. If we invest in people as seriously as we invest in machines, the technology will enlarge human ability. If we neglect them, it will enlarge only inequality.",
+      "model_words": 266
     },
     {
       "id": "ENG-05",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2026-27 Forecast",
       "prompt": "Finfluencers and retail investor protection: Balancing digital literacy with regulatory guardrails.",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "Finfluencers and investor protection",
+      "model_title": "Teach Freely, Advise Responsibly",
+      "model": "A generation of Indians has learnt about investing from short videos rather than from bankers. Financial influencers have made markets less intimidating. They have also made poor advice easier to spread. Regulation must preserve the first effect and restrain the second.\n\nThe contribution of honest creators is significant. They explain compounding, insurance and mutual funds in regional languages and without jargon. Many small savers would never have opened an account without such encouragement. Formal financial education has not matched this reach.\n\nThe harm begins when education becomes disguised advice. A confident stranger may recommend a share he already owns, hide a payment from a promoter or display profits that never existed. Followers bear the loss, while the influencer keeps the fee. New investors, drawn towards derivatives by such claims, are the least able to judge the risk.\n\nSEBI has drawn a sensible line. Anyone who gives investment advice or recommendations must be registered, and regulated entities may not associate with unregistered persons who do so. Genuine education remains free, provided it does not use recent prices to signal a trade. Three further steps would help. Paid promotions should be disclosed prominently. Platforms should verify registration before accepting financial advertisements and remove repeat offenders. Investors need a simple way to check credentials and report fraud.\n\nThe aim is not to silence creators but to make them answerable for their influence. Literacy without protection leaves savers exposed, while protection without literacy leaves them dependent. A market that values both will turn curious viewers into confident investors, and trust, once earned, will be the best advertisement of all.",
+      "model_words": 265
     },
     {
       "id": "ENG-06",
-      "type": "Essay (250-270w, 30m)",
+      "type": "Essay (250–270 words, 30 marks)",
       "year": "2026-27 Forecast",
       "prompt": "T+0 settlement and algorithmic trading: Are Indian capital markets outpacing retail risk literacy?",
-      "kind": "essay"
+      "kind": "essay",
+      "topic": "T+0 settlement and algo trading",
+      "model_title": "Faster Markets, Wiser Investors",
+      "model": "Indian markets have become remarkably fast. Shares settle in one day, an optional same-day cycle has been introduced, and algorithms place orders within fractions of a second. The infrastructure is a national achievement. The understanding of the ordinary investor has not moved at the same speed.\n\nSpeed brings genuine benefits. Quicker settlement releases funds sooner and reduces the risk that a party fails before delivery. Automated trading can narrow price gaps and add liquidity. Access through a mobile phone has brought millions of households into the formal market, widening ownership of Indian enterprise.\n\nThe same speed magnifies mistakes. A retail trader who acts on impulse can now lose money faster and more often. SEBI's own studies have found that about nine in ten individual traders in equity derivatives lose money. An algorithm sold with promises of steady profit may conceal its assumptions, and few buyers know which questions to ask. Technology has lowered the cost of trading, but not the cost of error.\n\nThe remedy is to pair innovation with safeguards. Same-day settlement should expand only as systems prove reliable. Retail algorithms need to be identifiable, with brokers responsible for what they offer. Risk disclosures should be short, personal and shown before the trade, not buried in documents. Suitability checks for complex products, along with practical education in schools and workplaces, would strengthen judgement.\n\nIndian markets have not moved too far; investor education has moved too little. Slowing the machine would waste a hard-won advantage. Preparing the driver is the better course, for a fast market is safe only when those who enter it know when to stop.",
+      "model_words": 268
     },
     {
       "id": "ENG-07",
-      "type": "Précis (30-36% + Title, 30m)",
+      "type": "Précis (30–36% + title, 30 marks)",
       "year": "2025-26 PYQ",
       "prompt": "Write a précis of the 491-word passage below on the US–China tariff truce and supply chain realignment in 148–176 words (30–36%), with a crisp title.",
       "source_words": 491,
@@ -2384,11 +2408,12 @@
       "passage": "When Washington and Beijing agreed to a tariff truce in late 2025, markets treated the news as the end of a quarrel. Boardrooms did not. A truce postpones a tariff; it does not abolish the possibility of one. For a firm deciding where to build a factory that must run for twenty years, a pause that lasts a few months at a time is not certainty but a reminder of its absence. The subsequent extension of the arrangement has not altered that calculation, because each extension also sets a new date on which the bargain may lapse.\n\nThis explains why supply chains have continued to move even while tariffs have stood still. Companies speak of a \"China plus one\" strategy, under which existing Chinese plants are retained but fresh capacity is placed elsewhere. Vietnam, Mexico and India have been the most visible beneficiaries. Yet the shift is easily exaggerated. Much of what is assembled in these countries still relies on Chinese components, machinery and processed minerals. The final label changes; the dependence often does not. Economists therefore describe the process as a lengthening of supply chains rather than their relocation.\n\nCritical minerals show the limits of diversification most clearly. China dominates the refining of rare earths, which are essential to electric motors, wind turbines and defence equipment. Mines can be opened in other countries, but refining demands capital, technical skill and a tolerance for pollution that few governments possess. Control over such a narrow passage gives Beijing a lever as potent as any tariff, and it was this leverage, as much as commercial goodwill, that brought both sides to the table.\n\nThe costs of this uncertainty are not borne equally. Large multinationals can duplicate suppliers, hold extra stock and hire advisers to track changing rules. Smaller exporters cannot. For them, duplication raises unit costs, while inventories tie up scarce working capital. Consumers eventually pay as well, since a system built for resilience is seldom as cheap as one built purely for efficiency. Central banks must then decide whether the resulting price pressure is a passing disturbance or a lasting feature of a divided trading order.\n\nFor India, the moment offers opportunity without any guarantee. A large domestic market, a young workforce and production-linked incentives have drawn electronics assembly to its shores. But investors compare countries on more prosaic grounds: the reliability of power, the speed of ports, the predictability of taxes and the ease of importing the parts from which exports are made. High duties on components may protect a few domestic producers while discouraging the very assemblers who could create jobs at scale. Trade agreements with major markets, stable rules and patient investment in component making would do more than slogans to convert diverted orders into permanent industry. A truce between two giants gives others time. Whether that time is used to build capability, or merely to celebrate a rival's difficulty, will decide who gains when the next deadline arrives.",
       "model_title": "A Truce Buys Time, Not Certainty",
       "model": "The US–China tariff truce of late 2025 delayed conflict without ending it, and every extension merely creates a new deadline. Firms planning long-lived factories have therefore continued to diversify, retaining Chinese plants while adding capacity in countries such as Vietnam, Mexico and India. However, these locations still depend on Chinese inputs, so supply chains have lengthened rather than relocated. Rare-earth refining, which China dominates and others find difficult to replicate, gives Beijing leverage comparable to tariffs.\n\nSuch uncertainty burdens smaller exporters and consumers most, because resilience costs more than efficiency, and it complicates the task of central banks. India can benefit from its market, workforce and incentives, but investors also seek dependable power, quick ports, predictable taxes and cheap components. High input duties may repel assemblers. Stable rules, trade agreements and component manufacturing would turn diverted orders into lasting industry. The eventual winners will be those who use the pause to build capability.",
-      "model_words": 153
+      "model_words": 153,
+      "topic": "US–China tariff truce and supply chains"
     },
     {
       "id": "ENG-08",
-      "type": "Précis (30-36% + Title, 30m)",
+      "type": "Précis (30–36% + title, 30 marks)",
       "year": "2024 PYQ",
       "prompt": "Write a précis of the 488-word passage below on the regulation and taxation of online gaming in India in 147–175 words (30–36%), with a crisp title.",
       "source_words": 488,
@@ -2396,11 +2421,12 @@
       "passage": "Few industries in India have grown as quickly, or unsettled policymakers as deeply, as online gaming. Cheap data, inexpensive smartphones and instant digital payments turned a niche pastime into a mass habit within a decade. The sector promised jobs for designers and programmers, attracted foreign capital and gave advertisers a young audience. It also brought complaints of addiction, ruined savings and, in the most distressing cases, suicide. The regulatory question was never whether games should exist, but what the State should do when entertainment begins to resemble a wager.\n\nFor years the answer turned on a legal distinction between games of skill and games of chance. Courts had long held that contests dominated by skill were not gambling, and platforms offering rummy or fantasy sports relied on that protection. The distinction was elegant in a courtroom but clumsy in practice. A player who loses a month's salary on a game of skill is no less poor than one who loses it on dice. States legislated in different directions, so that an application lawful in one could be banned in its neighbour, and operators, players and police were left equally confused.\n\nTaxation added a second layer of dispute. The industry argued that tax should fall on the platform's fee, which was its true revenue. The government chose instead to tax the full value of deposits at the highest rate, first at 28 per cent and later at 40 per cent. Supporters saw a legitimate charge on a harmful activity, akin to that on tobacco. Critics warned that taxing deposits rather than earnings would destroy compliant firms while leaving offshore websites, which pay nothing, untouched.\n\nIn 2025 Parliament cut through the debate. The Promotion and Regulation of Online Gaming Act prohibits online games played for money, whether they rest on skill or chance, along with their advertising and the processing of related payments. At the same time it recognises e-sports and online social games as activities to be encouraged. The law thus replaces a test based on the nature of the game with one based on the presence of a stake. It has been challenged in court by those who consider a complete ban disproportionate.\n\nThe law's success will depend less on its text than on its enforcement. Prohibition is simple to announce and difficult to police when servers sit abroad and payments can be disguised. If determined players merely migrate to unregulated sites, the State will have surrendered both revenue and oversight without reducing harm. Blocking illegal platforms, alerting banks to suspicious transfers and offering treatment for addiction are therefore as important as the ban itself. Equally, genuine game developers need clear and speedy classification, so that investment in harmless entertainment is not frightened away by association. A sound policy would protect the vulnerable without punishing the creative, and would measure its achievement not by the number of applications removed but by the number of households spared from ruin.",
       "model_title": "Online Gaming: From Skill Test to Stake Test",
       "model": "Online gaming in India grew rapidly on cheap data and digital payments, bringing jobs and investment but also addiction and financial ruin. Regulation once rested on separating skill from chance, a distinction that ignored players' losses and produced conflicting State laws. Taxation was equally contested: the government taxed full deposits, eventually at 40 per cent, while the industry wanted only platform fees taxed, warning that compliant firms would suffer and offshore sites would escape.\n\nThe 2025 Act ended this debate by banning all money games, together with their advertising and payments, while encouraging e-sports and social games. The presence of a stake, not the type of game, is now decisive, although critics have challenged the ban as disproportionate. Its success depends on enforcement, since players may shift to foreign platforms. Blocking such sites, monitoring payments, treating addiction and classifying legitimate games promptly are essential. The true measure of success is the number of households protected, not applications removed.",
-      "model_words": 158
+      "model_words": 158,
+      "topic": "Online gaming: regulation and tax"
     },
     {
       "id": "ENG-09",
-      "type": "RC (5 Qs, 40m)",
+      "type": "Reading (5 questions, 40 marks)",
       "year": "2025-26 PYQ",
       "prompt": "AI data centres and freshwater stress: read the passage and answer all 5 questions in 2–3 sentences each, in your own words.",
       "kind": "rc",
@@ -2427,11 +2453,12 @@
           "q": "What does the author mean by saying that India's lesson is \"one of sequence\"?",
           "a": "India should set its water standards before data centres are built, so that the rules influence how they are designed. Rules introduced later would mostly lead to legal disputes. Waiting would allow computing to compete with drinking water by default."
         }
-      ]
+      ],
+      "topic": "AI data centres and freshwater stress"
     },
     {
       "id": "ENG-10",
-      "type": "RC (5 Qs, 40m)",
+      "type": "Reading (5 questions, 40 marks)",
       "year": "2024 PYQ",
       "prompt": "Influencer marketing and consumer trust: read the passage and answer all 5 questions in 2–3 sentences each, in your own words.",
       "kind": "rc",
@@ -2458,7 +2485,8 @@
           "q": "How does the author counter the claim that regulation threatens creativity?",
           "a": "The author argues that the business depends on audience trust, which all creators share. One creator's deception makes viewers doubt the rest. Punishing concealment therefore protects the industry's most valuable asset instead of weakening it."
         }
-      ]
+      ],
+      "topic": "Influencer marketing and consumer trust"
     }
   ],
   "vacancy_formula_and_forecast": {
@@ -3178,5 +3206,47 @@
         "100%"
       ]
     ]
-  }
+  },
+  "interview_prep": [
+    [
+      "Why SEBI, and why not an engineering job?",
+      "One honest turning point, then what SEBI does that appeals to you (protecting investors, developing and regulating markets), then a skill you bring. No criticism of engineering."
+    ],
+    [
+      "Why SEBI over RBI or the civil services?",
+      "Name the difference in mandate. If you are preparing for others, say so calmly and explain what draws you here. Panels notice a rehearsed denial."
+    ],
+    [
+      "What are SEBI's three functions, and can they conflict?",
+      "Protective, developmental and regulatory. Example: weekly options add volume but most individual traders lose money, so growth and protection pull apart."
+    ],
+    [
+      "Is SEBI over-regulating the market?",
+      "Take a position. Weigh compliance cost against investor harm, then suggest a test: consult, measure and review each rule."
+    ],
+    [
+      "Explain one recent SEBI reform and one flaw in it.",
+      "Pick one you know deeply. Say the problem, the rule, who gains, who pays, and one change you would make."
+    ],
+    [
+      "Should retail investors be kept out of F&O?",
+      "Cite the loss data, then separate a ban from suitability checks, position limits and clearer risk disclosure."
+    ],
+    [
+      "A listed firm's profit is rising but its operating cash flow is falling. What do you check?",
+      "Receivables, inventory, revenue recognition, related-party sales and one-off income. Link the balance sheet, P&L and cash flow."
+    ],
+    [
+      "Your senior asks you to go slow on a case involving an influential person. What do you do?",
+      "Record facts, seek the instruction in writing, use the reporting line and vigilance route. Stay firm on the duty and polite to the person."
+    ],
+    [
+      "Tell us about a failure.",
+      "A real one, your part in it, and what you now do differently. It should agree with your psychometric answers."
+    ],
+    [
+      "You will be posted anywhere and moved between departments. Is that fine?",
+      "A plain yes if it is true, with one reason. Do not bargain."
+    ]
+  ]
 }

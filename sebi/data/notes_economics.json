@@ -185,6 +185,32 @@
           "answer": 4,
           "why": "A change in own price is a movement along the curve.",
           "was": 1
+        },
+        {
+          "q": "Price rises from ₹20 to ₹24 and quantity falls from 100 to 90. Using the initial values, what is elasticity and what happens to total revenue?",
+          "options": [
+            "2, and revenue rises",
+            "0.5, and revenue rises",
+            "1, and revenue does not change",
+            "2, and revenue falls",
+            "0.5, and revenue falls"
+          ],
+          "answer": 1,
+          "why": "10% / 20% = 0.5. Revenue goes from ₹2,000 to ₹2,160.",
+          "x": 1
+        },
+        {
+          "q": "Income falls by 10%. Sales of good A rise by 5% and sales of good B fall by 20%. The goods are, in order",
+          "options": [
+            "luxury and inferior",
+            "normal and luxury",
+            "inferior and necessity",
+            "inferior and luxury",
+            "Giffen and inferior"
+          ],
+          "answer": 3,
+          "why": "Income elasticity is −0.5 for A and +2 for B. A Giffen good is defined by its own price, not by income alone.",
+          "x": 1
         }
       ],
       "example": {
@@ -372,6 +398,32 @@
           ],
           "answer": 3,
           "why": "Revealed preference is Samuelson's idea."
+        },
+        {
+          "q": "A consumer has MUx of 40, MUy of 30, Px of ₹10 and Py of ₹5. What should they do?",
+          "options": [
+            "Buy less of both",
+            "Change nothing, as utility is maximised",
+            "Buy only X, as its marginal utility is higher",
+            "Buy more X and less Y",
+            "Buy more Y and less X"
+          ],
+          "answer": 4,
+          "why": "X gives 4 utils a rupee and Y gives 6. Spending shifts to Y until the ratios are equal.",
+          "x": 1
+        },
+        {
+          "q": "The price of X falls. The substitution effect raises demand by 8 units and the income effect lowers it by 3. X is",
+          "options": [
+            "inferior but not Giffen",
+            "a normal good",
+            "a Giffen good",
+            "a Veblen good",
+            "a luxury"
+          ],
+          "answer": 0,
+          "why": "A negative income effect makes it inferior. It would be Giffen only if that effect were larger than the substitution effect.",
+          "x": 1
         }
       ],
       "example": {
@@ -541,6 +593,32 @@
           "answer": 4,
           "why": "Including opportunity cost is what makes it different.",
           "was": 0
+        },
+        {
+          "q": "Total cost is 200 + 10Q + 2Q². At what output is average cost lowest?",
+          "options": [
+            "100",
+            "20",
+            "10",
+            "5",
+            "50"
+          ],
+          "answer": 2,
+          "why": "AC = 200/Q + 10 + 2Q. Its lowest point is where 200/Q² = 2, so Q = 10, where MC = 50 = AC.",
+          "x": 1
+        },
+        {
+          "q": "Price is ₹40, average variable cost is ₹35, average total cost is ₹48 and output is 100 units. What should a competitive firm do in the short run?",
+          "options": [
+            "Produce and earn ₹500 profit",
+            "Keep producing and accept a loss of ₹800",
+            "Leave the industry at once",
+            "Shut down, as it is making a loss",
+            "Shut down, as fixed cost is not covered"
+          ],
+          "answer": 1,
+          "why": "Price covers AVC, so producing loses ₹800 while closing loses the fixed cost of ₹1,300.",
+          "x": 1
         }
       ],
       "example": {
@@ -733,6 +811,32 @@
           ],
           "answer": 1,
           "why": "It is a prisoner's dilemma."
+        },
+        {
+          "q": "A monopolist faces P = 100 − 2Q and has a constant marginal cost of ₹20. What are its price and output?",
+          "options": [
+            "₹50 and 25",
+            "₹60 and 40",
+            "₹20 and 40",
+            "₹80 and 10",
+            "₹60 and 20"
+          ],
+          "answer": 4,
+          "why": "MR = 100 − 4Q = 20, so Q = 20 and P = ₹60. ₹20 and 40 is the competitive outcome.",
+          "x": 1
+        },
+        {
+          "q": "An oligopolist on a kinked demand curve sees marginal cost rise, but still within the gap in its MR curve. What happens?",
+          "options": [
+            "Price rises and output falls",
+            "The firm leaves the cartel",
+            "Price stays and output falls",
+            "Price and output both stay the same",
+            "Price falls to protect share"
+          ],
+          "answer": 3,
+          "why": "MR has a vertical gap at the kink. Any MC inside it gives the same profit-maximising point.",
+          "x": 1
         }
       ],
       "example": {
@@ -914,6 +1018,32 @@
           ],
           "answer": 0,
           "why": "2024 is the CPI base."
+        },
+        {
+          "q": "GDP at market price is 1,000, net factor income from abroad is −20, depreciation is 80, indirect taxes are 120 and subsidies are 30. What is national income?",
+          "options": [
+            "810",
+            "900",
+            "780",
+            "830",
+            "870"
+          ],
+          "answer": 0,
+          "why": "1,000 − 20 − 80 − (120 − 30) = 810, which is NNP at factor cost.",
+          "x": 1
+        },
+        {
+          "q": "Nominal GDP grows from 200 to 231 while the deflator moves from 100 to 110. What is real growth?",
+          "options": [
+            "10%",
+            "15.5%",
+            "5%",
+            "21%",
+            "5.5%"
+          ],
+          "answer": 2,
+          "why": "231 / 1.10 = 210, against 200. Subtracting rates (15.5 − 10) is only an approximation.",
+          "x": 1
         }
       ],
       "example": {
@@ -1091,6 +1221,32 @@
           ],
           "answer": 2,
           "why": "Effective demand is Keynes's central idea."
+        },
+        {
+          "q": "MPC is 0.8. The government raises spending by ₹100 and taxes by ₹100. By how much does output change in the simple Keynesian model?",
+          "options": [
+            "₹900",
+            "₹0",
+            "₹400",
+            "₹100",
+            "₹500"
+          ],
+          "answer": 3,
+          "why": "The spending multiplier is 5 and the tax multiplier is −4, so the net is 1.",
+          "x": 1
+        },
+        {
+          "q": "Everyone decides to save more at every income while investment is fixed. What happens in the simple Keynesian model?",
+          "options": [
+            "Interest rates fall and restore income",
+            "Saving rises by the multiplier",
+            "Income and saving both rise",
+            "Income falls and total saving rises",
+            "Income falls and total saving is unchanged"
+          ],
+          "answer": 4,
+          "why": "Saving must equal fixed investment, so income falls until it does. This is the paradox of thrift.",
+          "x": 1
         }
       ],
       "example": {
@@ -1288,6 +1444,32 @@
           ],
           "answer": 1,
           "why": "LM covers the money market."
+        },
+        {
+          "q": "Investment does not respond to the interest rate at all. What follows for policy?",
+          "options": [
+            "IS is vertical, so there is full crowding out",
+            "LM is horizontal, so both policies fail",
+            "IS is vertical, so fiscal policy works fully and monetary policy fails",
+            "LM is vertical, so monetary policy works fully",
+            "IS is horizontal, so fiscal policy fails"
+          ],
+          "answer": 2,
+          "why": "With no interest response there is nothing to crowd out, and cheaper money raises no spending.",
+          "x": 1
+        },
+        {
+          "q": "The government raises spending and the central bank keeps the interest rate unchanged. In IS–LM terms the central bank must",
+          "options": [
+            "raise the reserve ratio",
+            "raise money supply, so LM shifts right and nothing is crowded out",
+            "shift the IS curve back",
+            "leave money supply alone",
+            "cut money supply, so LM shifts left"
+          ],
+          "answer": 1,
+          "why": "Without accommodation the rate would rise. Extra money keeps it level and output rises by the full multiplier.",
+          "x": 1
         }
       ],
       "example": {
@@ -1469,6 +1651,32 @@
           ],
           "answer": 3,
           "why": "Expected return is above the cost of funds."
+        },
+        {
+          "q": "A firm's shares and debt are worth ₹450 crore and its assets would cost ₹500 crore to replace. What does Tobin's q suggest?",
+          "options": [
+            "q is 0.9, so buying existing capacity is cheaper than building",
+            "q is 1.11, so it is overvalued",
+            "q is 1.11, so the firm should expand",
+            "q cannot be used when there is debt",
+            "q is 0.9, so new investment adds value"
+          ],
+          "answer": 0,
+          "why": "Below 1, the market values capital at less than its replacement cost.",
+          "x": 1
+        },
+        {
+          "q": "Workers get a one-time bonus. Another group gets a permanent pay rise of the same yearly amount. What does Friedman's theory predict?",
+          "options": [
+            "Neither changes consumption",
+            "The permanent rise lifts consumption much more",
+            "The bonus lifts consumption more",
+            "Both lift consumption equally",
+            "Consumption rises only when wealth is run down"
+          ],
+          "answer": 1,
+          "why": "Consumption follows permanent income, so most of a windfall is saved.",
+          "x": 1
         }
       ],
       "example": {
@@ -1649,6 +1857,32 @@
           ],
           "answer": 0,
           "why": "The Cambridge version came from Marshall and Pigou."
+        },
+        {
+          "q": "Currency to deposit ratio is 0.2 and reserve to deposit ratio is 0.1. The central bank adds ₹300 crore of high-powered money. By how much can money supply rise?",
+          "options": [
+            "₹1,500 crore",
+            "₹3,000 crore",
+            "₹1,000 crore",
+            "₹1,200 crore",
+            "₹900 crore"
+          ],
+          "answer": 3,
+          "why": "(1 + 0.2) / (0.2 + 0.1) = 4. Using 1/r = 10 ignores the cash people hold.",
+          "x": 1
+        },
+        {
+          "q": "A depositor moves ₹1 lakh from a savings account's demand portion into a fixed deposit. What happens at once?",
+          "options": [
+            "M1 falls and M3 is unchanged",
+            "M1 is unchanged and M3 rises",
+            "Neither M1 nor M3 changes",
+            "M0 falls",
+            "M1 and M3 both fall"
+          ],
+          "answer": 0,
+          "why": "Demand deposits are in M1 and M3. Time deposits are in M3 only.",
+          "x": 1
         }
       ],
       "example": {
@@ -1840,6 +2074,32 @@
           ],
           "answer": 0,
           "why": "That describes demand-pull inflation."
+        },
+        {
+          "q": "A government keeps unemployment below NAIRU through repeated stimulus. What does the expectations-augmented Phillips curve predict?",
+          "options": [
+            "Inflation settles at a higher but stable rate",
+            "Unemployment stays low with no cost",
+            "Inflation falls to its earlier level",
+            "The long-run curve becomes flat",
+            "Inflation keeps accelerating as expectations catch up"
+          ],
+          "answer": 4,
+          "why": "The short-run curve shifts up each time expected inflation rises. In the long run there is no trade-off.",
+          "x": 1
+        },
+        {
+          "q": "Disinflation from 9% to 5% costs 8 percentage points of a year's GDP. What is the sacrifice ratio?",
+          "options": [
+            "8",
+            "0.5",
+            "2",
+            "32",
+            "4"
+          ],
+          "answer": 2,
+          "why": "8 / 4 = 2 points of output for each point of inflation removed.",
+          "x": 1
         }
       ],
       "example": {
@@ -2019,6 +2279,32 @@
           "answer": 4,
           "why": "Hayek's is a monetary over-investment theory. Pigou stressed psychology.",
           "was": 2
+        },
+        {
+          "q": "Unemployment is still rising, but new factory orders and share prices have been going up for three months. What is the best reading?",
+          "options": [
+            "Recovery may have begun, because unemployment lags",
+            "Orders are a lagging indicator, so they show past growth",
+            "The economy is at a peak",
+            "The signals conflict, so nothing can be said",
+            "The recession is deepening, because unemployment leads"
+          ],
+          "answer": 0,
+          "why": "Orders and share prices are leading indicators. Unemployment is a lagging one.",
+          "x": 1
+        },
+        {
+          "q": "The required capital-output ratio is 3. Demand grows by 20 in one year and by 20 again the next. By the simple accelerator, net investment in the second year is",
+          "options": [
+            "40, the total rise in demand",
+            "60, the same as in the first",
+            "120, double the first",
+            "20, equal to the rise in demand",
+            "Zero, as growth did not speed up"
+          ],
+          "answer": 1,
+          "why": "Net investment is 3 × the change in output. It grows only if demand growth itself speeds up.",
+          "x": 1
         }
       ],
       "example": {
@@ -2198,6 +2484,32 @@
           ],
           "answer": 1,
           "why": "Overshooting is Dornbusch's."
+        },
+        {
+          "q": "A country fixes its exchange rate and allows free capital flows. Its central bank tries to raise output by expanding money. What results in the Mundell–Fleming model?",
+          "options": [
+            "Interest rates stay lower for good",
+            "The currency appreciates and exports fall",
+            "Reserves fall and money supply returns to where it was",
+            "Output rises and the currency depreciates",
+            "Output rises with no effect on reserves"
+          ],
+          "answer": 2,
+          "why": "Capital leaves, the bank sells reserves to hold the peg, and that undoes the expansion.",
+          "x": 1
+        },
+        {
+          "q": "Export demand elasticity is 0.3 and import demand elasticity is 0.5. The currency is devalued. What happens to the trade balance?",
+          "options": [
+            "It improves only in the short run",
+            "It does not change",
+            "It worsens, as their product is less than 1",
+            "It worsens, as the elasticities add up to less than 1",
+            "It improves, as exports become cheaper"
+          ],
+          "answer": 3,
+          "why": "The Marshall–Lerner condition needs a sum above 1. Over time elasticities rise, which gives the J-curve.",
+          "x": 1
         }
       ],
       "example": {
@@ -2382,6 +2694,32 @@
           ],
           "answer": 0,
           "why": "Commons are rival, which is why they get exhausted."
+        },
+        {
+          "q": "A factory's pollution costs neighbours ₹50 a unit. Private marginal cost is ₹200 and demand is P = 400 − Q. What tax brings the socially best output, and what is that output?",
+          "options": [
+            "₹25 and 175",
+            "₹100 and 100",
+            "₹200 and 150",
+            "₹50 and 200",
+            "₹50 and 150"
+          ],
+          "answer": 4,
+          "why": "Social marginal cost is ₹250, so 400 − Q = 250. Without a tax, output is 200.",
+          "x": 1
+        },
+        {
+          "q": "Match: (P) Fish in the open sea (Q) Subscription television (R) National defence",
+          "options": [
+            "P common resource, Q club good, R public good",
+            "P common resource, Q private good, R club good",
+            "P private good, Q common resource, R public good",
+            "P club good, Q public good, R common resource",
+            "P public good, Q club good, R common resource"
+          ],
+          "answer": 0,
+          "why": "Fish are rival but not excludable. Subscription television is excludable but not rival.",
+          "x": 1
         }
       ],
       "example": {
@@ -2566,6 +2904,32 @@
           ],
           "answer": 3,
           "why": "IDA belongs to the World Bank."
+        },
+        {
+          "q": "A country draws on its reserve tranche at the IMF. Another takes money under an Extended Fund Facility. How do they differ?",
+          "options": [
+            "Both are loans with conditions",
+            "The second is a grant",
+            "The first is its own reserve asset with no conditions; the second is a loan with structural conditions",
+            "The first is paid only in SDRs and never repaid",
+            "The first needs World Bank approval"
+          ],
+          "answer": 2,
+          "why": "The reserve tranche is part of a member's reserves. The EFF is for longer balance of payments problems.",
+          "x": 1
+        },
+        {
+          "q": "Which WTO support is in the Green Box?",
+          "options": [
+            "Export subsidies",
+            "Payments tied to output with production limits",
+            "Input subsidies for fertiliser to all farmers",
+            "Price support for wheat",
+            "Income support not linked to production or prices"
+          ],
+          "answer": 4,
+          "why": "Green Box support causes little or no trade distortion. Payments under production-limiting schemes are Blue Box, and price support is Amber Box.",
+          "x": 1
         }
       ],
       "example": {

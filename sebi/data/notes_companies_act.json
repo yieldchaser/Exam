@@ -152,6 +152,32 @@
           "answer": 4,
           "why": "Sec 24 names issue, transfer and non-payment of dividend. The Explanation leaves return of allotment and preference redemption with others.",
           "was": 3
+        },
+        {
+          "q": "A company files a shelf prospectus on 1 June 2026 and makes its first offer on 10 June 2026. It plans a third offer on 5 June 2027. Which is right?",
+          "options": [
+            "A fresh prospectus is needed for every offer",
+            "The offer can go ahead with an information memorandum filed before it",
+            "An information memorandum is needed only for the first offer",
+            "The validity is two years from filing",
+            "The validity ended on 31 May 2027"
+          ],
+          "answer": 1,
+          "why": "Section 31: a shelf prospectus is valid for up to one year from the opening of the first offer, so until 9 June 2027. Each later offer needs only an information memorandum.",
+          "x": 1
+        },
+        {
+          "q": "Consider:\n1. A red herring prospectus must be filed with the Registrar at least 3 days before the offer opens.\n2. It may leave out the price or the quantum of securities.\n3. It carries lighter obligations than a prospectus.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "1 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "2 and 3 only"
+          ],
+          "answer": 0,
+          "why": "Section 32 gives a red herring prospectus the same obligations as a prospectus.",
+          "x": 1
         }
       ],
       "traps": [
@@ -343,6 +369,32 @@
           ],
           "answer": 2,
           "why": "With intent to defraud, Sec 35(3) makes liability personal and unlimited."
+        },
+        {
+          "q": "A company privately places shares with 150 employees under an ESOP scheme, 40 qualified institutional buyers and 180 other persons in one financial year. Is the 200-person cap broken?",
+          "options": [
+            "Yes, the cap is 50 persons",
+            "Yes, 370 persons were offered shares",
+            "No, only the 180 others are counted",
+            "No, the cap applies per month",
+            "Yes, because 220 excludes only employees"
+          ],
+          "answer": 2,
+          "why": "Section 42 leaves out QIBs and employees offered securities under a Section 62(1)(b) scheme.",
+          "x": 1
+        },
+        {
+          "q": "In a private placement, money is received on 1 March and no shares are allotted. By what date must it be repaid, and what follows if it is not?",
+          "options": [
+            "Within 30 days, then 12% interest from receipt",
+            "Within 60 days, then 15% interest from receipt",
+            "Within 60 days, with no interest",
+            "Within 15 days of receipt, then 18% interest",
+            "Within 15 days after 60 days pass, then 12% interest from the 60th day"
+          ],
+          "answer": 4,
+          "why": "Section 42(6): allot in 60 days, or refund within the next 15. Default brings 12% a year from the end of the sixtieth day.",
+          "x": 1
         }
       ],
       "traps": [
@@ -530,6 +582,32 @@
           ],
           "answer": 1,
           "why": "Rule 4 was relaxed in 2019 from 26% to 74%, and the base is voting power."
+        },
+        {
+          "q": "Which use of the securities premium account is NOT allowed by Section 52?",
+          "options": [
+            "Writing off preliminary expenses",
+            "Funding a buyback under Section 68",
+            "Paying the premium on redemption of debentures",
+            "Paying a final dividend in cash",
+            "Issuing fully paid bonus shares"
+          ],
+          "answer": 3,
+          "why": "Section 52 lists five uses, and dividend is not among them.",
+          "x": 1
+        },
+        {
+          "q": "A company with paid-up equity of ₹100 crore issues sweat equity of ₹12 crore this year, never having issued any before. It is not a start-up. Is this within the limits in the Rules?",
+          "options": [
+            "Yes, because the yearly cap is 15% of paid-up equity or ₹5 crore, whichever is higher",
+            "No, because the cap is ₹5 crore",
+            "No, because sweat equity may be issued only after 5 years",
+            "No, because the yearly cap is 10%",
+            "Yes, because there is no cap"
+          ],
+          "answer": 0,
+          "why": "₹15 crore is the yearly limit here. The overall ceiling is 25% of paid-up equity, or 50% for a start-up for 10 years.",
+          "x": 1
         }
       ],
       "traps": [
@@ -747,6 +825,32 @@
           "answer": 4,
           "why": "Sec 66 does not apply to a buyback under Sec 68.",
           "was": 3
+        },
+        {
+          "q": "Shares are transferred by an instrument dated 1 May that reaches the company on 20 May. By what date must the certificate be delivered, and what is the last date by which the instrument could have been lodged?",
+          "options": [
+            "20 July and 30 June",
+            "20 November and 30 June",
+            "19 June and 31 July",
+            "20 June and 30 June",
+            "1 June and 31 May"
+          ],
+          "answer": 3,
+          "why": "Section 56: lodge within 60 days of execution, and deliver within one month of receipt.",
+          "x": 1
+        },
+        {
+          "q": "Which statement on Sections 62, 63 and 66 is INCORRECT?",
+          "options": [
+            "A capital reduction needs a special resolution and Tribunal confirmation",
+            "No reduction is allowed while deposits or interest on them are in arrears",
+            "A preferential issue needs a special resolution",
+            "Bonus shares cannot come from a revaluation reserve",
+            "Bonus shares may be issued in place of dividend"
+          ],
+          "answer": 4,
+          "why": "Section 63(3) says bonus shares shall not be issued in lieu of dividend.",
+          "x": 1
         }
       ],
       "traps": [
@@ -966,6 +1070,32 @@
           "answer": 4,
           "why": "Sec 68(2)(d) counts secured and unsecured debt.",
           "was": 1
+        },
+        {
+          "q": "Paid-up capital is ₹60 crore and free reserves with securities premium are ₹40 crore. The board alone wants to approve a buyback of ₹12 crore. Is this possible?",
+          "options": [
+            "Yes, the board may approve up to 15%",
+            "Yes, if the shares are bought from employees",
+            "No, the board's limit is 10%, so a special resolution is needed",
+            "Yes, the board may approve up to 25%",
+            "No, an NCLT order is needed"
+          ],
+          "answer": 2,
+          "why": "10% of ₹100 crore is ₹10 crore. Between 10% and 25% needs a special resolution.",
+          "x": 1
+        },
+        {
+          "q": "A buyback was completed on 1 August 2026. Which act breaks Section 68?",
+          "options": [
+            "Making another buyback offer in September 2027",
+            "Issuing the same kind of shares for cash in December 2026",
+            "Issuing bonus shares in October 2026",
+            "Converting existing warrants in November 2026",
+            "Destroying the certificates on 6 August 2026"
+          ],
+          "answer": 1,
+          "why": "No fresh issue of the same kind is allowed for 6 months, except bonus shares and subsisting obligations. The next offer needs a one-year gap.",
+          "x": 1
         }
       ],
       "traps": [
@@ -1163,6 +1293,32 @@
           ],
           "answer": 0,
           "why": "Sec 127 proviso (c). Lack of cash is not a listed excuse."
+        },
+        {
+          "q": "A dividend is declared on 1 September. When must it be deposited, paid and, if unclaimed, moved to the unpaid dividend account?",
+          "options": [
+            "6 September; 1 October; 1 November",
+            "8 September; 1 October; 31 October",
+            "1 September; 8 September; 1 October",
+            "6 September; 1 October; 8 October",
+            "6 September; 31 October; 7 November"
+          ],
+          "answer": 3,
+          "why": "5 days to deposit, 30 days to pay, then 7 more days to transfer the unpaid amount.",
+          "x": 1
+        },
+        {
+          "q": "A company has a loss up to the end of the last quarter of the current year. Its dividends for the last three years were 10%, 14% and 12%. What is the highest rate of interim dividend?",
+          "options": [
+            "18%",
+            "10%",
+            "No interim dividend is possible",
+            "14%",
+            "12%"
+          ],
+          "answer": 4,
+          "why": "Section 123(3) caps it at the average of the three preceding years.",
+          "x": 1
         }
       ],
       "traps": [
@@ -1375,6 +1531,32 @@
           ],
           "answer": 2,
           "why": "Sec 139(5). Sixty days is for the FIRST auditor."
+        },
+        {
+          "q": "An audit firm finishes two 5-year terms in a listed company in 2026. A partner then leaves and joins another firm. Which statement is right?",
+          "options": [
+            "The first firm must wait 5 years, and a firm sharing a common partner on that date is also barred",
+            "The first firm may return after 3 years",
+            "The firm may take a third term by special resolution",
+            "Only the signing partner is barred",
+            "The bar applies for 10 years"
+          ],
+          "answer": 0,
+          "why": "Section 139(2) sets a 5-year cooling-off. It also bars a firm that had a common partner with the outgoing firm when its term expired.",
+          "x": 1
+        },
+        {
+          "q": "Consider:\n1. The first auditor of a non-government company is appointed by the board within 30 days of registration.\n2. A casual vacancy caused by resignation needs approval at a general meeting within 3 months.\n3. An auditor can be removed before the term ends by an ordinary resolution.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 only",
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 and 3 only"
+          ],
+          "answer": 2,
+          "why": "Early removal needs a special resolution and prior approval of the Central Government under Section 140.",
+          "x": 1
         }
       ],
       "traps": [
@@ -1572,6 +1754,32 @@
           ],
           "answer": 1,
           "why": "Sec 143(6)."
+        },
+        {
+          "q": "An auditor finds a fraud of ₹60 lakh by an officer of a company. What must the auditor do?",
+          "options": [
+            "Report it to the Registrar within 15 days",
+            "Report it to the audit committee or board within 2 days, for disclosure in the Board's report",
+            "Report it to SEBI at once",
+            "Mention it only in the next audit report",
+            "Report it to the Central Government within 60 days"
+          ],
+          "answer": 1,
+          "why": "Only frauds of ₹1 crore or more go to the Central Government. Smaller ones go to the committee or board within 2 days.",
+          "x": 1
+        },
+        {
+          "q": "A statutory auditor of a company is offered four jobs there. Which one does Section 144 allow?",
+          "options": [
+            "Investment banking services",
+            "Internal audit",
+            "Actuarial services",
+            "Designing the financial information system",
+            "Certifying a statement required under another law"
+          ],
+          "answer": 4,
+          "why": "Certification is an attest function. The other four are named as prohibited services.",
+          "x": 1
         }
       ],
       "traps": [
@@ -1774,6 +1982,32 @@
           ],
           "answer": 3,
           "why": "Sec 149(10)."
+        },
+        {
+          "q": "A listed company has 11 directors and a non-executive chair who is not a promoter. What is the least number of independent directors under Section 149(4)?",
+          "options": [
+            "5",
+            "4",
+            "3",
+            "6",
+            "2"
+          ],
+          "answer": 1,
+          "why": "One-third of 11 is 3.67, and a fraction is rounded up to one.",
+          "x": 1
+        },
+        {
+          "q": "Consider:\n1. An independent director may serve two terms of up to 5 years, the second by special resolution.\n2. After that a 3-year gap is needed.\n3. During the gap the person may be linked with the company in another capacity.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "2 only",
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 only"
+          ],
+          "answer": 0,
+          "why": "Section 149(11) bars any association with the company, direct or indirect, during the 3 years.",
+          "x": 1
         }
       ],
       "traps": [
@@ -1959,6 +2193,32 @@
           ],
           "answer": 2,
           "why": "The proviso to Sec 160(1) exempts independent directors."
+        },
+        {
+          "q": "A public company has 12 directors, of whom 3 are independent. The articles are silent. How many are liable to retire by rotation, and how many retire at the next AGM?",
+          "options": [
+            "8 and 3",
+            "8 and 2",
+            "6 and 2",
+            "6 and 3",
+            "9 and 3"
+          ],
+          "answer": 2,
+          "why": "Independent directors are left out: two-thirds of 9 is 6, and one-third of 6 is 2.",
+          "x": 1
+        },
+        {
+          "q": "A director obtains a DIN and is then appointed in a company. Who tells whom, and by when?",
+          "options": [
+            "The director tells the Registrar within 15 days; the company tells the Tribunal",
+            "The company tells the director within 15 days; the director tells the Registrar within 1 month",
+            "The director tells the company within 15 days; the company tells the Registrar within 30 days",
+            "The director tells the company within 1 month; the company tells the Registrar within 15 days",
+            "The company tells SEBI within 1 month"
+          ],
+          "answer": 3,
+          "why": "Sections 156 and 157 give one month for the first step and 15 days for the second.",
+          "x": 1
         }
       ],
       "traps": [
@@ -2183,6 +2443,32 @@
           ],
           "answer": 1,
           "why": "Sec 168(2): the later of receipt and the date stated."
+        },
+        {
+          "q": "A person is a director of 18 companies, 9 of them public and 1 a private company that is a subsidiary of a public company. How many more public companies may the person join?",
+          "options": [
+            "None",
+            "10",
+            "2",
+            "11",
+            "1"
+          ],
+          "answer": 0,
+          "why": "A private subsidiary of a public company counts as public, so the public limit of 10 is already reached.",
+          "x": 1
+        },
+        {
+          "q": "A company has not filed its annual returns for three continuous years. What happens to a director who was on its board during the default?",
+          "options": [
+            "They vacate office only in the defaulting company",
+            "They are fined but may be appointed elsewhere",
+            "They are barred for 3 years from listed companies only",
+            "Nothing, unless they are convicted",
+            "They cannot be reappointed there or appointed in any other company for 5 years"
+          ],
+          "answer": 4,
+          "why": "Section 164(2) applies for five years. Under Section 167 the office is vacated in all companies other than the one in default.",
+          "x": 1
         }
       ],
       "traps": [
@@ -2374,6 +2660,32 @@
           ],
           "answer": 3,
           "why": "Both limits must be met together. ₹4 crore and ₹40 crore were the 2022 limits."
+        },
+        {
+          "q": "A board has 15 directors and 10 of them are interested in an item. What is the quorum for that item?",
+          "options": [
+            "8 directors, a majority of the board",
+            "The non-interested directors present, being at least 2",
+            "All 5 non-interested directors",
+            "The item must go to the shareholders",
+            "5 directors, including interested ones"
+          ],
+          "answer": 1,
+          "why": "When two-thirds or more are interested, Section 174(3) makes the non-interested directors who are present the quorum, with a minimum of two.",
+          "x": 1
+        },
+        {
+          "q": "The last board meeting was on 10 January. What is the latest date for the next one, and what notice is needed?",
+          "options": [
+            "30 April, with at least 7 days' notice",
+            "10 July, with at least 21 days' notice",
+            "10 April, with at least 14 days' notice",
+            "10 May, with at least 7 days' notice",
+            "31 May, with at least 7 days' notice"
+          ],
+          "answer": 3,
+          "why": "The gap may not exceed 120 days. In a non-leap year 10 January + 120 days is 10 May.",
+          "x": 1
         }
       ],
       "traps": [
@@ -2640,6 +2952,32 @@
           ],
           "answer": 0,
           "why": "Services limit is 10% of turnover (₹50 crore). Property limit is 10% of net worth (₹20 crore)."
+        },
+        {
+          "q": "A company has paid-up capital of ₹50 crore, free reserves of ₹70 crore and securities premium of ₹20 crore. Up to what amount may the board make loans and investments under Section 186 without a special resolution?",
+          "options": [
+            "₹70 crore",
+            "₹140 crore",
+            "₹90 crore",
+            "₹84 crore",
+            "₹72 crore"
+          ],
+          "answer": 2,
+          "why": "60% of ₹140 crore is ₹84 crore. 100% of free reserves and premium is ₹90 crore. The higher applies.",
+          "x": 1
+        },
+        {
+          "q": "Which transaction needs neither board nor shareholder approval under Section 188?",
+          "options": [
+            "Leasing a building to a director's firm outside ordinary business",
+            "Underwriting of the company's shares by a related party on special terms",
+            "A sale to a related party in the ordinary course of business at arm's length",
+            "A sale to a director's relative below market price",
+            "Appointing a director's son to an office of profit"
+          ],
+          "answer": 2,
+          "why": "Section 188 exempts deals that are both in the ordinary course and at arm's length. The audit committee's role under Section 177 is separate.",
+          "x": 1
         }
       ],
       "traps": [
@@ -2834,6 +3172,32 @@
           ],
           "answer": 1,
           "why": "Sec 425 is contempt. The Supreme Court appeal is Sec 423."
+        },
+        {
+          "q": "An NCLT order is made available on 1 April. A party appeals to NCLAT on 10 June with a good reason for the delay. Can the appeal be heard?",
+          "options": [
+            "No, the limit is 60 days",
+            "Yes, 70 days is within 45 days plus a further 45",
+            "Yes, there is no time limit with sufficient cause",
+            "No, the limit is 45 days in every case",
+            "Yes, but only the Supreme Court can condone the delay"
+          ],
+          "answer": 1,
+          "why": "Section 421 allows 45 days and up to 45 more for sufficient cause. 1 April to 10 June is 70 days.",
+          "x": 1
+        },
+        {
+          "q": "Consider:\n1. NCLT may rectify a mistake apparent from the record within 2 years of the order.\n2. It may do so even after an appeal has been filed against that order.\n3. An appeal from NCLAT goes to the Supreme Court on a question of law.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "3 only",
+            "1 and 2 only",
+            "1 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 3,
+          "why": "Section 420(2) does not allow rectification once an appeal has been preferred.",
+          "x": 1
         }
       ],
       "traps": [

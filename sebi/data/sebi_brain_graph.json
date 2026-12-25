@@ -9,7 +9,7 @@
   "branches": [
     {
       "id": "sebi-acc",
-      "label": "Commerce & Accountancy (14)",
+      "label": "Commerce & Accountancy (14) · ~8.2% merit",
       "meta": "12–17% P2 | Days 9–16 · 57h",
       "color": "#1E3A8A",
       "children": [
@@ -195,11 +195,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=ACC-14"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 8.2%",
+        "note": "17 of 100 Paper 2 questions in 2024 and 12 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-mgt",
-      "label": "Management (14)",
+      "label": "Management (14) · ~10.8% merit",
       "meta": "18–20% P2 | Days 33–35 · 25h Psych Synergy",
       "color": "#0D9488",
       "children": [
@@ -385,11 +389,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=MGT-14"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 10.8%",
+        "note": "18 of 100 Paper 2 questions in 2024 and 20 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-fin",
-      "label": "Finance (16)",
+      "label": "Finance (16) · ~13.9% merit",
       "meta": "18–31% P2 (Surge!) | Days 22–27 · 46h",
       "color": "#2563EB",
       "children": [
@@ -601,11 +609,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=FIN-16"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 13.9%",
+        "note": "18 of 100 Paper 2 questions in 2024 and 31 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-eco",
-      "label": "Economics (14)",
+      "label": "Economics (14) · ~7.4% merit",
       "meta": "10–16% P2 | Days 28–32 · 35h UPSC Synergy",
       "color": "#D97706",
       "children": [
@@ -791,11 +803,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=ECO-14"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 7.4%",
+        "note": "16 of 100 Paper 2 questions in 2024 and 10 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-cst",
-      "label": "Costing (12)",
+      "label": "Costing (12) · ~7.9% merit",
       "meta": "12–16% P2 | Days 17–21 · 42h Mech Synergy",
       "color": "#7C3AED",
       "children": [
@@ -955,11 +971,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=CST-12"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 7.9%",
+        "note": "12 of 100 Paper 2 questions in 2024 and 16 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-act",
-      "label": "Companies Act 2013 (14)",
+      "label": "Companies Act 2013 (14) · ~8.5% merit",
       "meta": "11–19% P2 | Days 1–8 · 60h, 7 Chapters",
       "color": "#DC2626",
       "children": [
@@ -1145,11 +1165,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#topic=ACT-14"
         }
-      ]
+      ],
+      "merit": {
+        "share": "about 8.5%",
+        "note": "19 of 100 Paper 2 questions in 2024 and 11 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
+      }
     },
     {
       "id": "sebi-eng",
-      "label": "Phase 2 English (28.33% Merit)",
+      "label": "Phase 2 English · 28.33% merit",
       "meta": "18m RC + 18m Précis + 19m Essay + 5m Proofread | 60 min Typed",
       "color": "#0F766E",
       "children": [
@@ -1168,7 +1192,7 @@
         },
         {
           "id": "ENG-ES",
-          "label": "ENG-ES Essay 4-Block PESTLE Engine (30m, 19 min, 250–300w)",
+          "label": "ENG-ES Essay 4-Block PESTLE Engine (30m, 19 min, 250–270w)",
           "short_label": "Essay 30m Engine",
           "pillar": "Descriptive English",
           "tier": "S",
@@ -1181,7 +1205,7 @@
         },
         {
           "id": "ENG-PR",
-          "label": "ENG-PR Précis 1/3rd Compression + Title (30m, 18 min, 1/3rd ±10%w)",
+          "label": "ENG-PR Précis One-Third Compression + Title (30m, 18 min, 30–36%)",
           "short_label": "Précis 30m Engine",
           "pillar": "Descriptive English",
           "tier": "S",
@@ -1205,11 +1229,15 @@
           "mastery_level": 0,
           "vault_jump": "../sebi/#arena"
         }
-      ]
+      ],
+      "merit": {
+        "share": "28.33%",
+        "note": "Fixed: one-third of the 85% given to Phase 2. Each English mark is worth 0.28 of a final mark."
+      }
     },
     {
       "id": "sebi-int",
-      "label": "Phase 3 Interview & Psychometric (15%)",
+      "label": "Phase 3 Interview & Psychometric · 15% merit",
       "meta": "1 Int Mark = 1.76 P2 Marks | Top-10 UR Median 11.50/15 (11.00–13.50)",
       "color": "#475569",
       "children": [
@@ -1224,7 +1252,7 @@
           "q_type": "Interview",
           "key_hook": "Psychometric sheet sits in front of 3–5 panel; maintain ethical & leadership consistency.",
           "mastery_level": 0,
-          "vault_jump": "../sebi/#strategy"
+          "vault_jump": "../sebi/#interview"
         },
         {
           "id": "INT-NAR",
@@ -1237,7 +1265,7 @@
           "q_type": "Interview",
           "key_hook": "Frame Mech as quantitative systems thinking + Lean/Costing + retail investor protection passion.",
           "mastery_level": 0,
-          "vault_jump": "../sebi/#strategy"
+          "vault_jump": "../sebi/#interview"
         },
         {
           "id": "INT-REG",
@@ -1250,9 +1278,13 @@
           "q_type": "Interview",
           "key_hook": "Know 5 live SEBI circulars + basic Balance Sheet/P&L/Cash Flow linkages.",
           "mastery_level": 0,
-          "vault_jump": "../sebi/#strategy"
+          "vault_jump": "../sebi/#interview"
         }
-      ]
+      ],
+      "merit": {
+        "share": "15%",
+        "note": "Fixed. Each interview mark out of 15 is one final mark, equal to 1.76 marks in Paper 2 or 3.5 in English."
+      }
     }
   ],
   "synapse_bridges": [
@@ -1319,7 +1351,7 @@
     {
       "from": "ENG-ES",
       "to": "UPSC:Essay-Playbook",
-      "label": "250–300w PESTLE-Micro Engine <-> UPSC Essay 4 Syntax Engines",
+      "label": "250–270w PESTLE-Micro Engine <-> UPSC Essay 4 Syntax Engines",
       "type": "cross-exam"
     },
     {

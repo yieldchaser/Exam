@@ -172,6 +172,9 @@
   .plan-row.now { border-color: var(--ok); background: #f0fdf4; }
   .stage-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; margin-bottom: 10px; }
   .stage { border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; background: var(--surface); font-size: 11.5px; }
+  .stage-grid.one { grid-template-columns: 1fr; }
+  .btn:disabled:not(.mcq-o) { opacity: .5; cursor: default; }
+  .btn[hidden] { display: none; }
   .stage strong { display: block; font-size: 12.5px; }
   .stage.on { border-color: var(--primary); background: #fff; box-shadow: inset 0 0 0 1px var(--primary); }
   .stage.done { opacity: .55; }
@@ -206,7 +209,7 @@
     .m-btn { flex: 1; width: auto; min-width: 36px; height: 44px; font-size: 14px; }
     .slider-box input[type="range"] { height: 34px; }
     .trap-row { padding: 12px 10px; }
-    .stage-grid { grid-template-columns: 1fr 1fr; }
+    .stage-grid:not(.one) { grid-template-columns: 1fr 1fr; }
     .plan-row { grid-template-columns: minmax(0,1fr) auto; gap: 4px 10px; }
     .plan-row > div:nth-child(2), .plan-row > .p-prog { grid-column: 1 / -1; order: 1; }
     table.stack thead { display: none; }
@@ -253,7 +256,7 @@
   }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
-  #radar, #pyqPapers { scroll-margin-top: 64px; }
+  #radar, #pyqPapers, #interviewPrep, #mistakeVault, #p1Sim { scroll-margin-top: 64px; }
   .rad-h { font-size: 15px; margin: 18px 0 6px; }
   .rad-h:first-child { margin-top: 0; }
   .rad-y { font-size: 12.5px; font-weight: 400; color: var(--muted); }
@@ -556,18 +559,21 @@
     </div>
     <div class="card">
       <div class="card-title">Phase 2 Descriptive English Typing Arena (60 Min &middot; 28.33% Merit)</div>
-      <div class="card-sub">Practice one task, or the staged 60-minute protocol. Essay: aim for 250–270 words, never above 300. Pr&eacute;cis: 30–36% of the passage, with a crisp title. If the paper prints a tighter limit, follow the paper.</div>
+      <div class="card-sub">Pick one task, or all three in stages. Each visit opens a random question you have not written on yet, unless you typed something in the last 3 hours. Essay: aim for 250–270 words, never above 300. Pr&eacute;cis: 30–36% of the passage, with a crisp title. If the paper prints a tighter limit, follow the paper.</div>
       <div class="seg-row" id="arModes"></div>
       <div class="stage-grid" id="arStages"></div>
+      <p class="sub" id="arNote" style="margin-bottom:10px;"></p>
       <div class="filter-row">
-        <select class="sel-in" id="arPromptSel" style="flex:1;min-width:0;width:100%;"></select>
+        <select class="sel-in" id="arPromptSel" aria-label="Question" style="flex:1 1 240px;min-width:0;"></select>
+        <button class="btn" id="arNew">New question</button>
         <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
-          <input type="checkbox" id="arBugMode" checked /> IBPS UI Bug Mode
+          <input type="checkbox" id="arBugMode" checked /> IBPS quirks
         </label>
         <label style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:6px 10px;background:var(--surface);">
           <input type="checkbox" id="arExamType" checked /> Exam typing (spellcheck off)
         </label>
       </div>
+      <p class="sub" style="margin-bottom:10px;">IBPS quirks copies two faults of the real box: the mouse wheel does nothing over it, and a space before Enter gets a warning.</p>
       <div class="card soft" style="padding:12px 14px;margin-bottom:10px;">
         <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
           <span class="badge" id="arType">--</span>
@@ -581,7 +587,9 @@
           <span class="badge" id="arTimer" style="font-size:13px;padding:5px 11px;font-variant-numeric:tabular-nums;">--</span>
           <button class="btn sm primary" id="arStart">Start</button>
           <button class="btn sm" id="arPause">Pause</button>
-          <button class="btn sm" id="arReset">Reset</button>
+          <button class="btn sm" id="arReset">Reset timer</button>
+          <button class="btn sm" id="arNext">Next stage</button>
+          <button class="btn sm" id="arClear">Clear text</button>
         </div>
         <div style="display:flex;gap:8px;align-items:center;">
           <span class="badge" id="arWords">0 words</span>
@@ -631,6 +639,12 @@
       <div class="card-title">&ldquo;Not in the SOP&rdquo; Hidden Traps Checklist</div>
       <div class="card-sub" id="trapCount"></div>
       <div id="trapList"></div>
+    </div>
+
+    <div class="card" id="interviewPrep">
+      <div class="card-title">Interview: 15% of the Final Score</div>
+      <div class="card-sub">One interview mark out of 15 equals 1.76 marks in Paper 2. The top 10 UR candidates had a median of 11.50, from 11.00 to 13.50. The psychometric test is not scored for merit, but the panel can read it, so answer it honestly and consistently. These are likely questions written for this site, not a record of past interviews. Say each answer aloud in under 90 seconds before you open the points.</div>
+      <div id="intList"></div>
     </div>
 
     <div class="card">
@@ -903,7 +917,8 @@
       const cut = PORTAL.quant_audit.ur_cutoffs.final[yr];
       vh += `<tr><td><strong>${esc(yr)}</strong></td>${pq.map((q,i) => `<td>${q} <span style="color:var(--muted);">(${nm[i]})</span></td>`).join('')}<td><strong>${totQ}</strong></td><td><strong>${totN} (${pct}%)</strong></td><td>${cut}</td></tr>`;
     });
-    vh += '</tbody>';
+    const share = pillars.map((_, i) => (pyq['2024'][i] + pyq['2025-26'][i]) / 2 * 0.85 * 2 / 3);
+    vh += `<tr><td><strong>Share of final score</strong></td>${share.map(x => `<td><strong>~${x.toFixed(1)}%</strong></td>`).join('')}<td><strong>56.67%</strong></td><td>--</td><td>--</td></tr></tbody>`;
     document.getElementById('tblVolatility').innerHTML = vh;
 
     let oh = '<thead><tr><th>Strategy</th><th>Hours</th><th>Avg P2</th><th>Avg Final</th><th>Worst Margin</th><th>Cycles Cleared</th></tr></thead><tbody>';
@@ -985,7 +1000,7 @@
           ${hasNotes(t.id) ? `<button class="t-open" data-study="${esc(t.id)}" aria-haspopup="dialog">
             <span class="t-title">${esc(t.title)}</span>
             <span class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</span>
-            <span class="t-go">Open notes and trap MCQs${mcqBest(t.id)}</span>
+            <span class="t-go">Open notes and questions${mcqBest(t.id)}</span>
           </button>` : `<div class="t-title">${esc(t.title)}</div>
           <div class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</div>`}
         </div>
@@ -1250,17 +1265,27 @@
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
       ${n.example ? `<h3>Worked example</h3><div class="ex"><strong>${esc(n.example.q)}</strong><ol>${n.example.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(n.example.ans)}</strong></div>` : ''}
-      <h3>Trap MCQs</h3><div id="drMcqs"></div>
+      <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones test one fact or trap each. The last two are exam level.</p><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
+      <div id="drPyq"></div>
       <h3>Mastery</h3><div class="m-row" id="drMastery"></div>
       <p class="sub" style="margin-top:20px;">${esc(d.meta.basis)} Checked on ${esc(d.meta.checked_on)}.</p>`;
     startMcqs(n);
+    renderDrPyq(drTid);
     renderDrMastery();
     setBar('<button class="btn" data-sgo="-1">Back</button><button class="btn" data-ssave>Save</button><button class="btn primary" data-sgo="1">Next question</button>');
   }
+  // The real recalled questions on this topic, answered in place and logged like the PYQ Vault.
+  function renderDrPyq(tid) {
+    loadPyq().then(d => {
+      const box = document.getElementById('drPyq'), l = d.items.filter(x => x.topic === tid);
+      if (!box || drTid !== tid) return;
+      box.innerHTML = `<h3>Real questions from past papers (${l.length})</h3>` + (l.length ? l.map(x => pyqCard(d, x, false)).join('') : '<p class="sub">No recalled question on this topic in the PYQ Vault. SEBI does not publish its papers, so this does not mean it was never asked.</p>');
+    }).catch(() => {});
+  }
   function startMcqs(n) {
     drPicks = n.mcqs.map(() => null);
-    document.getElementById('drMcqs').innerHTML = n.mcqs.map((m, i) => `<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(m.q)}</div>${m.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>${saveBtn(drTid + ':' + i)}</div>`).join('');
+    document.getElementById('drMcqs').innerHTML = n.mcqs.map((m, i) => `${m.x && !(n.mcqs[i - 1] || {}).x ? '<h3>Exam level</h3>' : ''}<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(m.q)}</div>${m.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>${saveBtn(drTid + ':' + i)}</div>`).join('');
     document.getElementById('drScore').textContent = '';
     drCur = -1;
   }
@@ -1403,7 +1428,8 @@
     if (drill.running) cbtClick(e);
   }
   // --- PAPER 2 FULL MOCK: 100 questions drawn from the six notes files ---
-  const MOCK_MIX = { FIN: ['Finance', 25], ACC: ['Commerce', 18], ACT: ['Companies Act', 17], CST: ['Costing', 15], ECO: ['Economics', 13], MGT: ['Management', 12] };
+  // Average of the 2024 and 2025–26 papers, the two with all 100 questions on record.
+  const MOCK_MIX = { FIN: ['Finance', 25], MGT: ['Management', 19], ACT: ['Companies Act', 15], ACC: ['Commerce', 14], CST: ['Costing', 14], ECO: ['Economics', 13] };
   const MOCK_PACES = { 90: '90 min (official)', 40: '40 min (turbo)' }, mockMin = a => MOCK_PACES[a && a.min] ? a.min : 40, UR_MEDIAN = 78.5, P2_TARGET = 80;
   const loadAllNotes = () => Promise.all(Object.keys(MOCK_MIX).map(k => loadNotes(k).then(d => [k, d.topics]))).then(Object.fromEntries);
   const mockHistory = () => (Array.isArray(state.mock.history) ? state.mock.history : []).filter(h => isObj(h) && Number.isFinite(h.score) && Number.isFinite(h.at));
@@ -1580,17 +1606,28 @@
   const simPassage = c => `<strong style="font-size:15px;">${esc(c.prompt)}</strong>${c.passage ? `<div class="passage" style="margin-top:10px;">${c.passage.split('\n\n').map(x => `<p>${esc(x)}</p>`).join('')}${c.qa ? `<ol>${c.qa.map(x => `<li>${esc(x.q)}</li>`).join('')}</ol>` : ''}</div>` : ''}`;
   function renderSim() {
     const a = simActive(), h = Array.isArray(state.sim.history) ? state.sim.history : [], left = a ? Math.ceil((a.at + SIM_MIN * 60000 - Date.now()) / 60000) : 0;
-    document.getElementById('simBody').innerHTML = `<button class="btn primary" data-sim style="min-height:48px;">${!a ? 'Set up a 60-min sim' : left > 0 ? `Resume sim (${left} min left)` : 'See your last sim'}</button>${h.slice(-3).reverse().map(x => `<div class="mk-row"><span><strong>${mockDate(x.at)}</strong><br>${Object.keys(SIM_T).map(k => `${SIM_T[k]} ${x.words[k]}w`).join(' · ')}</span></div>`).join('')}`;
+    document.getElementById('simBody').innerHTML = `<button class="btn primary" data-sim style="min-height:48px;">${!a ? 'Set up a 60-min sim' : left > 0 ? `Resume sim (${left} min left)` : 'See your last sim'}</button>${h.slice(-3).reverse().map(x => `<div class="mk-row"><span><strong>${mockDate(x.at)}</strong><br>${Object.keys(SIM_T).map(k => `${SIM_T[k]} ${x.words[k]}w`).join(' · ')}</span>${isObj(x.text) && Object.keys(SIM_T).every(k => prompt(x.ids[k])) ? `<button class="btn" data-sim-review="${x.at}">Review</button>` : ''}</div>`).join('')}`;
   }
-  document.getElementById('simBody').addEventListener('click', e => { if (e.target.closest('[data-sim]')) openSim(); });
+  document.getElementById('simBody').addEventListener('click', e => {
+    const v = e.target.closest('[data-sim-review]');
+    if (v) {
+      const x = state.sim.history.find(h => h.at === Number(v.dataset.simReview));
+      if (!x) return;
+      resetModes();
+      sim = { running: false, task: 'rc' };
+      frame('Phase 2 Paper 1', 'Sim review', '', 'wide');
+      showSim(x, x.words);
+    } else if (e.target.closest('[data-sim]')) openSim();
+  });
   function openSim() {
     resetModes();
     sim = { running: false, task: 'rc' };
     frame('Phase 2 Paper 1', 'Full sim', `<div class="dq-time" id="simTime" role="timer">${clock(SIM_MIN * 60)}</div>`, 'wide');
     const a = simActive();
     if (a) { runSim(a); return; }
-    const pickOne = k => { const l = PORTAL.arena_prompts.filter(p => p.kind === k); return `<label style="display:block;font-size:13px;font-weight:700;margin-bottom:10px;">${SIM_T[k]}<select class="sel-in" data-simsel="${k}" style="display:block;width:100%;margin-top:4px;">${shuffle(l.slice()).map(p => `<option value="${esc(p.id)}">${esc(p.prompt.slice(0, 90))}</option>`).join('')}</select></label>`; };
-    document.getElementById('drBody').innerHTML = `<h3>Three tasks, 60 minutes</h3><p style="font-size:14px;margin-bottom:12px;">A random set is chosen for you. Change any task below. A sound split is 18 minutes on reading, 18 on the précis, 19 on the essay and 5 to proofread.</p>${Object.keys(SIM_T).map(pickOne).join('')}<button class="btn primary" data-simstart style="min-height:48px;">Start the clock</button>`;
+    const past = (Array.isArray(state.sim.history) ? state.sim.history : []).filter(x => isObj(x.ids)), simSeen = id => past.filter(x => Object.values(x.ids).includes(id)).length;
+    const pickOne = k => { const l = PORTAL.arena_prompts.filter(p => p.kind === k); return `<label style="display:block;font-size:13px;font-weight:700;margin-bottom:10px;">${SIM_T[k]}<select class="sel-in" data-simsel="${k}" style="display:block;width:100%;margin-top:4px;">${shuffle(l.slice()).sort((a, b) => simSeen(a.id) - simSeen(b.id)).map(p => `<option value="${esc(p.id)}">${esc(p.topic)}${simSeen(p.id) ? ' (done before)' : ''}</option>`).join('')}</select></label>`; };
+    document.getElementById('drBody').innerHTML = `<h3>Three tasks, 60 minutes</h3><p style="font-size:14px;margin-bottom:12px;">A random set is chosen for you, with questions you have not met in an earlier sim first. Change any task below. A sound split is 18 minutes on reading, 18 on the précis, 19 on the essay and 5 to proofread.</p>${Object.keys(SIM_T).map(pickOne).join('')}<button class="btn primary" data-simstart style="min-height:48px;">Start the clock</button>`;
   }
   function runSim(a) {
     Object.assign(sim, { a, running: true, end: a.at + SIM_MIN * 60000 });
@@ -1636,12 +1673,15 @@
     setBar('');
     const a = sim.a, words = {};
     Object.keys(SIM_T).forEach(k => { words[k] = wordsIn(a.text[k]); });
-    commit(s => { s.sim = Object.assign({}, s.sim, { active: null, history: (Array.isArray(s.sim.history) ? s.sim.history : []).concat({ at: a.at, ids: a.ids, words }).slice(-20) }); });
+    commit(s => { s.sim = Object.assign({}, s.sim, { active: null, history: (Array.isArray(s.sim.history) ? s.sim.history : []).concat({ at: a.at, ids: a.ids, words, text: a.text }).slice(-20).map((x, i, l) => i < l.length - 3 ? Object.assign({}, x, { text: undefined }) : x) }); });
+    showSim(a, words, timeUp);
+  }
+  function showSim(a, words, timeUp) {
     const paras = x => x.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('');
-    document.getElementById('drBody').innerHTML = `<h3 id="simDone" tabindex="-1">${timeUp ? 'Time is up. ' : ''}Sim submitted</h3><p style="font-size:14px;margin-bottom:12px;">The word check is automatic. Quality is not scored: compare your answer with the model and copy out anything you want to keep, because only the word counts are stored.</p>` + Object.keys(SIM_T).map(k => {
+    document.getElementById('drBody').innerHTML = `<h3 id="simDone" tabindex="-1">${timeUp ? 'Time is up. ' : ''}Sim of ${mockDate(a.at)}</h3><p style="font-size:14px;margin-bottom:12px;">The word check is automatic. Quality is not scored: compare your answers with the models. You can find your text again under this card for your last three sims.</p>` + Object.keys(SIM_T).map(k => {
       const c = prompt(a.ids[k]), b = band(c, words[k]);
       return `<h3>${SIM_T[k]}</h3><p style="margin-bottom:8px;"><span class="badge ${b.c}">${words[k]} words${words[k] ? ' · ' + b.m : ''}</span> <span class="badge">Zone: ${b.t}</span></p><details class="model"><summary>Your answer</summary><div class="model-in" style="white-space:pre-wrap;">${esc(a.text[k] || 'Nothing typed.')}</div></details>` +
-        (c.model ? `<details class="model"><summary>Model précis (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}</div></details>` : c.qa ? `<details class="model"><summary>Model answers</summary><div class="model-in">${c.qa.map(x => `<p><strong>${esc(x.q)}</strong><br>${esc(x.a)}</p>`).join('')}</div></details>` : '<p class="sub" style="margin-top:8px;">Check: a clear stand in the first paragraph, two sides argued with a fact each, a way forward, and no new point at the end.</p>');
+        (c.model ? `<details class="model"><summary>Model ${c.kind === 'essay' ? 'essay' : 'précis'} (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}</div></details>` : c.qa ? `<details class="model"><summary>Model answers</summary><div class="model-in">${c.qa.map(x => `<p><strong>${esc(x.q)}</strong><br>${esc(x.a)}</p>`).join('')}</div></details>` : '<p class="sub" style="margin-top:8px;">Check: a clear stand in the first paragraph, two sides argued with a fact each, a way forward, and no new point at the end.</p>');
     }).join('');
     drawer.scrollTop = 0;
     document.getElementById('simDone').focus({ preventScroll: true });
@@ -1685,26 +1725,26 @@
     pyqShown = shown;
     document.getElementById('pyqCount').textContent = `${shown} of ${items.length} questions · ${items.filter(x => isObj(state.pyq[x.id])).length} attempted, ${items.filter(x => isObj(state.pyq[x.id]) && state.pyq[x.id].ok).length} right last time`;
   }
+  const pyqCard = (d, x, link) => `<div class="mcq" data-pyq="${esc(x.id)}"><div class="seg-row"><span class="badge top10">${esc(x.label)}</span><span class="badge">${esc(x.phase)}</span><span class="badge">${esc(x.pillar)}</span></div><div class="mcq-q">${esc(x.q)}</div>${x.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;">${saveBtn(x.id)}${link ? `<a class="mq-save" style="display:inline-flex;align-items:center;" href="${x.topic === 'P1' ? '#p1' : '#topic=' + esc(x.topic)}">${x.topic === 'P1' ? 'Open the speed drills' : 'Open ' + esc(x.topic) + ' notes'}</a>` : ''}<a class="mq-save" style="display:inline-flex;align-items:center;" href="${esc(d.meta.sources[x.src].url)}" target="_blank" rel="noopener">Source: ${esc(d.meta.sources[x.src].name)}</a></div></div>`;
   function renderPyq() {
     PYQ.then(d => {
       const v = id => document.getElementById(id).value, hit = (id, x) => v(id) === 'ALL' || v(id) === x;
       const l = d.items.filter(x => hit('pqLabel', x.label) && hit('pqPhase', x.phase) && hit('pqPillar', x.pillar));
       pyqTally(d.items, l.length);
-      document.getElementById('pyqList').innerHTML = l.map(x => `<div class="mcq" data-pyq="${esc(x.id)}"><div class="seg-row"><span class="badge top10">${esc(x.label)}</span><span class="badge">${esc(x.phase)}</span><span class="badge">${esc(x.pillar)}</span></div><div class="mcq-q">${esc(x.q)}</div>${x.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;">${saveBtn(x.id)}<a class="mq-save" style="display:inline-flex;align-items:center;" href="${x.topic === 'P1' ? '#p1' : '#topic=' + esc(x.topic)}">${x.topic === 'P1' ? 'Open the speed drills' : 'Open ' + esc(x.topic) + ' notes'}</a><a class="mq-save" style="display:inline-flex;align-items:center;" href="${esc(d.meta.sources[x.src].url)}" target="_blank" rel="noopener">Source: ${esc(d.meta.sources[x.src].name)}</a></div></div>`).join('') || '<p>No questions match these filters.</p>';
+      document.getElementById('pyqList').innerHTML = l.map(x => pyqCard(d, x, true)).join('') || '<p>No questions match these filters.</p>';
     });
   }
   document.getElementById('pyqFilters').addEventListener('change', renderPyq);
-  document.getElementById('pyqList').addEventListener('click', async e => {
-    const o = e.target.closest('.mcq-o');
-    if (!o) return;
+  document.getElementById('pyqList').addEventListener('click', e => { const o = e.target.closest('.mcq-o'); if (o) pyqPick(o); });
+  async function pyqPick(o) {
     const box = o.closest('.mcq'), q = (await loadPyq()).items.find(x => x.id === box.dataset.pyq), j = Number(o.dataset.o), ok = j === q.answer;
     if (box.querySelector('.right')) return;
     paintAnswer(box, q, j);
     commit(s => { s.pyq[q.id] = { ok, at: Date.now() }; if (!ok) logWrong(s, q.id, 'PYQ Vault'); });
-    pyqTally((await loadPyq()).items);
+    if (pyqReady) pyqTally((await loadPyq()).items);
     refreshSaves();
-  });
+  }
 
   // --- TIMED CYCLE PAPERS: the exam screen over one cycle of the PYQ Vault ---
   const CYCLES = { '2025–26': 'Exam held Jan–Feb 2026', '2024': 'Exam held 2024', '2022': 'Exam held 2022', '2020–21': '2020 cycle, exam held Jan–Feb 2021' };
@@ -1963,6 +2003,7 @@
       return;
     }
     const opt = e.target.closest('.mcq-o'), again = e.target.closest('[data-again]');
+    if (opt && opt.closest('[data-pyq]')) { pyqPick(opt); return; }
     if (!opt && !again) return;
     const tid = drTid, qs = (await NOTES[pillarKey(tid)]).topics[tid];
     if (drTid !== tid) return;
@@ -2003,6 +2044,7 @@
     document.querySelectorAll('#tab-fsrs [data-rate]').forEach(btn => {
       btn.addEventListener('click', () => {
         if (!fcQueue.length) return;
+        if (!fcRevealed) { fcRevealed = true; renderFsrsCard(); showToast('Check the answer, then rate it'); return; }
         const card = fcQueue[fcPos % fcQueue.length];
         const days = Number(btn.dataset.rate);
         commit(s => {
@@ -2068,14 +2110,32 @@
   }
 
   // --- TAB 4: DESCRIPTIVE ENGLISH ARENA ---
-  // Protocol = the four stages back to back; a drill = one stage on its own.
+  // Full = the four stages back to back on one clock; otherwise one task on its own.
   let arMode = 'full', arStage = 0, arSec = 0, arInt = null, arEnd = 0;
-  let arCurrent = null;
+  // arIds = the question chosen for each task; arProof = which answer is open in the proofread stage.
+  let arCurrent = null, arIds = {}, arProof = 'rc';
+  const protoStages = () => PORTAL.sprint_2026_27.english_protocol;
+  const arKind = () => protoStages()[arStage].kind === 'proof' ? arProof : protoStages()[arStage].kind;
+  const arDraft = id => { const d = state.arenaDrafts[id]; return isObj(d) && String(d.text || '').trim() ? d : null; };
+  // A random question you have not written on; once all have text, the one left alone longest.
+  function arPick(kind) {
+    const l = PORTAL.arena_prompts.filter(p => p.kind === kind && p.id !== arIds[kind]), fresh = shuffle(l.filter(p => !arDraft(p.id)));
+    return (fresh[0] || l.sort((a, b) => (Number(arDraft(a.id).updatedAt) || 0) - (Number(arDraft(b.id).updatedAt) || 0))[0]).id;
+  }
   function initArena() {
-    const sel = document.getElementById('arPromptSel');
-    sel.innerHTML = PORTAL.arena_prompts.map(p => `<option value="${esc(p.id)}">${esc(p.id)} · ${esc(p.type)} — ${esc(p.prompt.slice(0,55))}${p.prompt.length>55?'...':''}</option>`).join('');
-    sel.addEventListener('change', loadArenaPrompt);
-    loadArenaPrompt();
+    ['rc', 'precis', 'essay'].forEach(k => { arIds[k] = arPick(k); });
+    // Text typed in the last 3 hours is work in progress, so open that instead.
+    const last = PORTAL.arena_prompts.filter(p => arDraft(p.id)).sort((a, b) => arDraft(b.id).updatedAt - arDraft(a.id).updatedAt)[0];
+    if (last && Date.now() - arDraft(last.id).updatedAt < 3 * 3600000) {
+      arIds[last.kind] = last.id;
+      arMode = String(protoStages().findIndex(s => s.kind === last.kind));
+    }
+    document.getElementById('arPromptSel').addEventListener('change', e => {
+      const c = prompt(e.target.value);
+      if (protoStages()[arStage].kind === 'proof') arProof = c.kind; else arIds[c.kind] = c.id;
+      loadArenaPrompt();
+    });
+    document.getElementById('arNew').addEventListener('click', () => { const k = arKind(); arIds[k] = arPick(k); loadArenaPrompt(); });
 
     const ta = document.getElementById('arTextarea');
     document.getElementById('arExamType').addEventListener('change', e => {
@@ -2086,9 +2146,9 @@
     });
     ta.addEventListener('input', () => {
       updateArenaWords();
-      if (arCurrent) {
-        commit(s => { s.arenaDrafts[arCurrent.id] = { text: ta.value, updatedAt: Date.now() }; });
-      }
+      if (!/ \n/.test(ta.value)) document.getElementById('arBugWarn').style.display = 'none';
+      const id = arCurrent.id;
+      commit(s => { if (ta.value) s.arenaDrafts[id] = { text: ta.value, updatedAt: Date.now() }; else delete s.arenaDrafts[id]; });
     });
     ta.addEventListener('keydown', e => {
       if (!document.getElementById('arBugMode').checked) return;
@@ -2104,13 +2164,15 @@
         e.preventDefault();
       }
     }, { passive: false });
+    document.getElementById('arBugMode').addEventListener('change', () => { document.getElementById('arBugWarn').style.display = 'none'; });
 
-    document.getElementById('arModes').innerHTML = [['full', 'Staged 60-min protocol']]
-      .concat(protoStages().map((s, i) => [String(i), `${s.label} · ${s.mins}m`]).slice(0, 3))
+    document.getElementById('arModes').innerHTML = [['full', 'All three tasks · 60 min']]
+      .concat(protoStages().map((s, i) => [String(i), `${s.label} only · ${s.mins} min`]).slice(0, 3))
       .map(([k, l]) => `<button class="btn sm" data-mode="${k}">${esc(l)}</button>`).join('');
     document.getElementById('arModes').addEventListener('click', e => {
       const b = e.target.closest('[data-mode]');
-      if (!b) return;
+      if (!b || b.dataset.mode === arMode) return;
+      if (arInt && !confirm('The clock is running. Stop it and switch? Your text is saved.')) return;
       arMode = b.dataset.mode;
       resetArTimer();
     });
@@ -2119,21 +2181,34 @@
       if (arSec <= 0) resetArTimer();
       arEnd = Date.now() + arSec * 1000;
       arInt = setInterval(tickArena, 250);
+      fmtArTimer();
     });
-    document.getElementById('arPause').addEventListener('click', () => { if (arInt) { tickArena(); stopArena(); } });
-    document.getElementById('arReset').addEventListener('click', () => {
-      resetArTimer();
-      document.getElementById('arBugWarn').style.display = 'none';
+    document.getElementById('arPause').addEventListener('click', () => { if (arInt) { tickArena(); stopArena(); fmtArTimer(); } });
+    document.getElementById('arReset').addEventListener('click', resetArTimer);
+    // Finishing a stage early carries the spare time into the next one.
+    document.getElementById('arNext').addEventListener('click', () => {
+      if (arMode !== 'full' || arStage >= protoStages().length - 1) return;
+      arStage++;
+      if (arInt) { arEnd += protoStages()[arStage].mins * 60000; tickArena(); } else arSec += protoStages()[arStage].mins * 60;
+      arProof = 'rc';
+      loadArenaPrompt();
+      renderStages();
+      fmtArTimer();
+    });
+    document.getElementById('arClear').addEventListener('click', () => {
+      if (!ta.value || !confirm('Delete your text for this question? This cannot be undone.')) return;
+      commit(s => { delete s.arenaDrafts[arCurrent.id]; });
+      loadArenaPrompt();
     });
     resetArTimer();
   }
-  function protoStages() { return PORTAL.sprint_2026_27.english_protocol; }
   function stopArena() { clearInterval(arInt); arInt = null; }
   function resetArTimer() {
     stopArena();
     arStage = arMode === 'full' ? 0 : Number(arMode);
     arSec = protoStages()[arStage].mins * 60;
-    showStagePrompt();
+    arProof = 'rc';
+    loadArenaPrompt();
     renderStages();
     fmtArTimer();
   }
@@ -2148,52 +2223,51 @@
       moved = true;
     }
     arSec = Math.max(0, left);
+    if (left <= 0) stopArena();
+    if (moved) { arProof = 'rc'; loadArenaPrompt(); }
+    if (moved || left <= 0) renderStages();
     fmtArTimer();
-    if (left <= 0) {
-      stopArena();
-      renderStages();
-      showToast(arMode === 'full' ? '60-minute protocol complete. Hands off.' : 'Time. Hands off.');
-    } else if (moved) {
-      showStagePrompt();
-      renderStages();
-      showToast(`Stop. Next: ${protoStages()[arStage].label}, ${protoStages()[arStage].mins} min`);
-    }
-  }
-  function showStagePrompt() {
-    const kind = protoStages()[arStage].kind;
-    if (kind === 'proof' || (arCurrent && arCurrent.kind === kind)) return;
-    const next = PORTAL.arena_prompts.find(p => p.kind === kind);
-    if (!next) return;
-    document.getElementById('arPromptSel').value = next.id;
-    loadArenaPrompt();
+    if (left <= 0) showToast(arMode === 'full' ? '60 minutes are up. Hands off.' : 'Time. Hands off.');
+    else if (moved) showToast(`Stop. Next: ${protoStages()[arStage].label}, ${protoStages()[arStage].mins} min`);
   }
   function renderStages() {
+    const full = arMode === 'full', st = protoStages();
     document.querySelectorAll('#arModes [data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === arMode)));
-    document.getElementById('arStages').innerHTML = protoStages().map((s, i) => {
-      const cls = i === arStage ? ' on' : (arMode === 'full' && i < arStage ? ' done' : '');
-      return `<div class="stage${cls}"><strong>${esc(s.label)}</strong>${s.mins} min${s.marks ? ` · ${s.marks} marks` : ''}<br>${esc(s.rule)}</div>`;
-    }).join('');
+    const box = document.getElementById('arStages');
+    box.classList.toggle('one', !full);
+    box.innerHTML = st.map((s, i) => !full && i !== arStage ? '' : `<div class="stage${i === arStage ? ' on' : i < arStage ? ' done' : ''}"><strong>${full ? i + 1 + '. ' : ''}${esc(s.label)}</strong>${s.mins} min${s.marks ? ` · ${s.marks} marks` : ''}<br>${esc(s.rule)}</div>`).join('');
+    document.getElementById('arNext').hidden = !full || arStage >= st.length - 1;
   }
   function fmtArTimer() {
-    const m = Math.floor(arSec / 60), s = arSec % 60;
-    document.getElementById('arTimer').textContent = `${protoStages()[arStage].label} ${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    const st = protoStages(), full = arMode === 'full', later = full ? st.slice(arStage + 1).reduce((a, s) => a + s.mins * 60, 0) : 0;
+    document.getElementById('arTimer').textContent = `${st[arStage].label} ${clock(arSec)}`;
+    document.getElementById('arNote').textContent = full
+      ? `Stage ${arStage + 1} of ${st.length}. ${clock(arSec + later)} left in all. The next task opens by itself when a stage ends.${st[arStage].kind === 'proof' ? ' Pick each of your three answers from the list to check it.' : ''}`
+      : 'One task on its own. The clock stops when its time is up.';
+    const s = document.getElementById('arStart');
+    s.disabled = !!arInt;
+    s.textContent = arInt ? 'Running' : arSec > 0 && arSec < st[arStage].mins * 60 ? 'Resume' : 'Start';
+    document.getElementById('arPause').disabled = !arInt;
   }
   function loadArenaPrompt() {
-    const id = document.getElementById('arPromptSel').value;
-    arCurrent = PORTAL.arena_prompts.find(p => p.id === id) || PORTAL.arena_prompts[0];
-    if (!arCurrent) return;
-    document.getElementById('arType').textContent = arCurrent.type;
-    document.getElementById('arYear').textContent = arCurrent.year;
-    document.getElementById('arPromptText').textContent = arCurrent.prompt;
+    const kind = arKind(), proof = protoStages()[arStage].kind === 'proof';
+    const c = arCurrent = prompt(arIds[kind]);
+    const list = proof ? ['rc', 'precis', 'essay'].map(k => prompt(arIds[k])) : PORTAL.arena_prompts.filter(p => p.kind === kind);
+    const sel = document.getElementById('arPromptSel');
+    sel.innerHTML = list.map(p => `<option value="${esc(p.id)}">${arDraft(p.id) ? 'Saved text: ' : ''}${esc(p.topic)}</option>`).join('');
+    sel.value = c.id;
+    document.getElementById('arNew').hidden = proof;
+    document.getElementById('arType').textContent = c.type;
+    document.getElementById('arYear').textContent = c.year;
+    document.getElementById('arPromptText').textContent = c.prompt;
     const paras = x => x.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('');
-    const c = arCurrent;
     document.getElementById('arPassage').innerHTML = !c.passage ? '' :
       `<div class="sub" style="font-family:inherit;margin-bottom:8px;">Practice passage written for this theme, not the official exam text · ${c.source_words} words</div>${paras(c.passage)}` +
       (c.qa ? `<strong>Questions</strong><ol>${c.qa.map(x => `<li>${esc(x.q)}</li>`).join('')}</ol>` : '');
     document.getElementById('arModel').innerHTML = c.model
-      ? `<details class="model"><summary>Show model précis (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}<p class="sub">${c.model_words} words from ${c.source_words}, or ${(c.model_words / c.source_words * 100).toFixed(1)}%. The title is not counted.</p></div></details>`
+      ? `<details class="model"><summary>Show model ${c.kind === 'essay' ? 'essay' : 'précis'} (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}${c.kind === 'precis' ? `<p class="sub">${c.model_words} words from ${c.source_words}, or ${(c.model_words / c.source_words * 100).toFixed(1)}%. The title is not counted.</p>` : '<p class="sub">A practice model, not an official answer. It shows structure and length.</p>'}</div></details>`
       : (c.qa || []).map((x, i) => `<details class="model"><summary>Show model answer ${i + 1}</summary><div class="model-in"><p><strong>${esc(x.q)}</strong></p><p>${esc(x.a)}</p></div></details>`).join('');
-    const draft = state.arenaDrafts[arCurrent.id];
+    const draft = arDraft(c.id);
     document.getElementById('arTextarea').value = draft ? draft.text : '';
     document.getElementById('arBugWarn').style.display = 'none';
     updateArenaWords();
@@ -2230,11 +2304,13 @@
   document.getElementById('p1List').addEventListener('click', e => {
     const b = e.target.closest('[data-p1]');
     if (!b) return;
-    const d = Number(b.dataset.d), id = b.dataset.p1, day = todayKey();
+    const d = Number(b.dataset.d), id = b.dataset.p1;
     commit(s => {
       const sess = Object.assign({}, isObj(s.phase1.sessions) ? s.phase1.sessions : {});
       const days = Object.assign({}, isObj(s.phase1.days) ? s.phase1.days : {});
       sess[id] = Math.max(0, (Number(sess[id]) || 0) + d);
+      // Undoing with nothing logged today takes the drill off the last logged day.
+      const day = d < 0 && !days[todayKey()] ? Object.keys(days).sort().pop() || todayKey() : todayKey();
       days[day] = Math.max(0, (Number(days[day]) || 0) + d);
       if (!days[day]) delete days[day];
       s.phase1 = Object.assign({}, s.phase1, { sessions: sess, days });
@@ -2281,6 +2357,7 @@
   });
   function renderStrategy() {
     const sp = PORTAL.sprint_2026_27;
+    document.getElementById('intList').innerHTML = PORTAL.interview_prep.map(([q, a]) => `<details class="model"><summary>${esc(q)}</summary><div class="model-in"><p>${esc(a)}</p></div></details>`).join('');
     renderPlan();
     renderTraps();
     setTable('tblPay', ['Component', 'Amount', 'Note'], sp.pay.rows);
@@ -2416,6 +2493,11 @@
     if (card) {
       switchTab('arena', false);
       setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
+      return;
+    }
+    if (tabPart === 'interview') {
+      switchTab('strategy', false);
+      setTimeout(() => document.getElementById('interviewPrep').scrollIntoView({ block: 'start' }), 60);
       return;
     }
     if (tabPart === 'radar' || tabPart === 'papers') {
