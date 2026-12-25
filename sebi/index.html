@@ -304,7 +304,43 @@
   .dq-time { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
   .dq-time.low { color: var(--accent); }
   .dq-chart { display: block; width: 100%; max-width: 520px; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin-bottom: 10px; }
-  #p1Drills { scroll-margin-top: 70px; }
+  #p1Drills, #p1FullMocks { scroll-margin-top: 70px; }
+  .p1-rules { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; font-size: 12px; }
+  .p1-sweet { border: 1px solid var(--primary); border-radius: 8px; background: #f5f8fc; padding: 10px 12px; font-size: 12.5px; line-height: 1.5; margin-bottom: 12px; }
+  .p1-sweet .p1-note { display: block; margin-top: 4px; color: var(--accent); font-weight: 600; font-size: 12px; }
+  .p1-mock-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .p1-mock-card { border: 1px solid var(--border); border-radius: 9px; background: var(--surface); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .p1-mock-card strong { font-family: Georgia, serif; font-size: 15px; }
+  .p1-mock-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); min-height: 22px; }
+  .p1-mock-card .btn { width: 100%; min-height: 44px; margin-top: auto; }
+  .p1-gen-box { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .p1-gen-box h4 { font-family: Georgia, serif; font-size: 15px; margin-bottom: 3px; }
+  .p1-gen-box .btn { min-height: 44px; }
+  .cbt-secs { display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 4px; margin-bottom: 10px; }
+  .cbt-secs::-webkit-scrollbar { display: none; }
+  .cbt-secs .btn { flex: 0 0 auto; min-height: 44px; white-space: nowrap; }
+  .cbt-q.num-opts .mcq-o::before { color: var(--primary); font-variant-numeric: tabular-nums; margin-right: 2px; }
+  .p1-ctx { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 10px 12px; margin-bottom: 12px; font-size: 13.5px; line-height: 1.55; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .p1-ctx-t { font-size: 12.5px; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+  .p1-ctx p { margin-bottom: 8px; } .p1-ctx p:last-child { margin-bottom: 0; }
+  .p1-ctx ul, .p1-ctx ol { padding-left: 20px; margin: 6px 0; }
+  .p1-ctx table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 12.5px; }
+  .p1-ctx th, .p1-ctx td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
+  .p1-ctx th { background: var(--primary); color: #fff; font-weight: 600; }
+  .p1-ctx svg { display: block; max-width: 100%; height: auto; margin: 6px 0; }
+  .p1-sol { border: 1px solid var(--ok); border-radius: 8px; background: #f0fdf4; padding: 10px 12px; margin: 10px 0 14px; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+  .p1-sol-t { font-size: 12px; font-weight: 700; color: var(--ok); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px; }
+  .p1-tbl-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0 12px; }
+  .p1-tbl-wrap table { min-width: 420px; margin: 0; }
+  .badge.sink { background: #fdf4f0; border-color: var(--accent); color: var(--accent); }
+  .p1-ts-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+  .p1-ts-list .btn { min-height: 44px; font-variant-numeric: tabular-nums; }
+  .p1-q-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 12px; color: var(--muted); }
+  .p1-sec-head { font-family: Georgia, serif; font-size: 16px; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+  .p1-cutoff-note { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); padding: 9px 12px; font-size: 12.5px; margin: 8px 0 12px; }
+  .p1-res-box { border: 1px solid var(--border); border-radius: 9px; background: var(--surface); padding: 12px 14px; margin-bottom: 12px; }
+  .p1-res-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .p1-res-top h3 { margin: 0 !important; font-size: 20px; font-variant-numeric: tabular-nums; }
   .passage { font-family: Georgia, serif; font-size: 15px; line-height: 1.65; margin-top: 10px; }
   .passage p { margin-bottom: 10px; }
   .passage ol { padding-left: 22px; } .passage ol li { margin-bottom: 8px; }
@@ -389,6 +425,7 @@
     font-size: 12px; font-weight: 600; z-index: 90; display: none; max-width: calc(100vw - 24px); text-align: center;
   }
 </style>
+<script src="./data/p1_quant_gen.js" defer></script>
 </head>
 <body>
 <div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #d6d1c7;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
@@ -653,11 +690,36 @@
       <div id="p1List"></div>
     </div>
 
+    <div class="card" id="p1FullMocks">
+      <div class="card-title">Full-Length 80-Q Phase 1 Paper 1 Mocks</div>
+      <div class="card-sub">Three standalone full-length papers modelled on the Phase 1 Paper 1 pattern (English, Quant, Reasoning, GA). Phase 1 only qualifies, so train for pace, calm skips and accuracy.</div>
+      <div class="p1-rules">
+        <span class="badge">80 Qs &middot; 100 Marks &middot; 60 Min</span>
+        <span class="badge">+1.25 right / &minus;0.3125 wrong</span>
+        <span class="badge">Zero sectional cutoffs</span>
+        <span class="badge ok">30/100 Pass</span>
+        <span class="badge top10">45/100 Safe</span>
+      </div>
+      <div class="p1-sweet">
+        <strong>Sweet-Spot Guide:</strong> 46–48 attempts @ 80% accuracy = <strong>99.95% pass odds</strong>. Skip slow 4&times;2 puzzles on the first pass; flag anything over 90s as a Time Sink.
+        <span class="p1-note">Note: Jan–Mar 2027 current affairs must be reviewed separately before the live exam.</span>
+      </div>
+      <div id="p1FullBody"></div>
+    </div>
+
     <div class="card" id="p1Drills">
       <div class="card-title">Phase 1 Speed Drills</div>
       <div class="card-sub">5 sets of 20 questions: arithmetic and approximation, wrong number series, data interpretation, and one puzzle. Wrong answers cost a quarter mark. The answer key opens when you finish.</div>
       <div class="seg-row" id="p1Pace"></div>
       <div class="seg-row" id="p1DrillBtns" style="margin-bottom:0;"></div>
+      <div class="p1-gen-box" id="p1GenBox">
+        <h4>Fresh Random Drill (Procedural Quant)</h4>
+        <div class="card-sub" style="margin-bottom:8px;">Endless freshly generated Series, Approximations, Arithmetic &amp; dynamic Data Table DI at 45s/Q pace. Misses save snapshots to your Mistake Vault with step-by-step shortcut tricks.</div>
+        <div class="seg-row" style="margin-bottom:0;">
+          <button class="btn primary" data-p1gen="10" aria-haspopup="dialog">New Random Set (10 Qs &middot; 7m30s)</button>
+          <button class="btn" data-p1gen="20" aria-haspopup="dialog">New Random Set (20 Qs &middot; 15m)</button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -803,7 +865,7 @@
     const pick = k => isObj(raw[k]) ? raw[k] : {};
     const out = Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
-      phase1: pick('phase1'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
+      phase1: pick('phase1'), p1Full: pick('p1Full'), p1GenSnap: pick('p1GenSnap'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
       mistakes: pick('mistakes'), pyq: pick('pyq'), pyqPaper: pick('pyqPaper'), sim: pick('sim'), focus: raw.focus === true,
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
@@ -1103,15 +1165,20 @@
     const b = drawer.querySelector('[data-focus]');
     if (b) b.setAttribute('aria-pressed', on);
   }
-  function resetModes() { drill = mock = redo = sim = paper = null; drTid = null; }
+  function resetModes() { drill = mock = redo = sim = paper = p1f = p1g = null; drTid = null; }
 
   // --- MISTAKES: one store for drawers, drills, PYQs and mocks ---
-  // Keys: FIN-01:3 (topic question), P1-2:7 (drill question), PYQ-012.
-  const keyKind = k => /^P1-\d/.test(k) ? 'drill' : /^PYQ/.test(k) ? 'pyq' : 'topic';
+  // Keys: FIN-01:3 (topic question), P1-2:7 (drill question), P1M1:12 (P1 full mock), P1GEN:id (procedural quant), PYQ-012.
+  const keyKind = k => /^P1M\d+:\d+$/.test(k) ? 'p1full' : /^P1GEN:/.test(k) ? 'p1gen' : /^P1-\d/.test(k) ? 'drill' : /^PYQ/.test(k) ? 'pyq' : 'topic';
   function logWrong(s, key, src) {
     const o = isObj(s.mistakes[key]) ? s.mistakes[key] : {};
     s.mistakes[key] = { n: (Number(o.n) || 0) + 1, ok: 0, src, at: Date.now() };
   }
+  const p1GenSnapOf = q => ({ q: q.q, options: q.options.slice(), answer: q.answer, why: q.why || '', ctx: q.ctx || '', sec: q.sec || 'Quant', cat: q.cat || 'Speed' });
+  const pruneGenSnap = s => {
+    if (!isObj(s.p1GenSnap)) return;
+    Object.keys(s.p1GenSnap).forEach(id => { if (!('P1GEN:' + id in s.mistakes)) delete s.p1GenSnap[id]; });
+  };
   const saveBtn = key => { const on = key in state.mistakes; return `<button class="mq-save" data-save="${esc(key)}" aria-pressed="${on}">${on ? '★ In Mistake Vault' : '☆ Save to Mistake Vault'}</button>`; };
   function refreshSaves() {
     document.querySelectorAll('[data-save]').forEach(b => {
@@ -1122,26 +1189,51 @@
     renderMistakes();
   }
   function toggleSave(key) {
-    commit(s => { if (key in s.mistakes) delete s.mistakes[key]; else s.mistakes[key] = { n: 0, ok: 0, src: 'Saved by you', at: Date.now() }; });
+    commit(s => {
+      if (key in s.mistakes) {
+        delete s.mistakes[key];
+        if (keyKind(key) === 'p1gen') delete s.p1GenSnap[key.slice(6)];
+      } else {
+        s.mistakes[key] = { n: 0, ok: 0, src: 'Saved by you', at: Date.now() };
+        if (keyKind(key) === 'p1gen' && p1g && Array.isArray(p1g.qs)) {
+          const id = key.slice(6), q = p1g.qs.find(x => x.id === id);
+          if (q) s.p1GenSnap[id] = p1GenSnapOf(q);
+        }
+      }
+    });
     refreshSaves();
   }
   document.addEventListener('click', e => { const b = e.target.closest('[data-save]'); if (b) toggleSave(b.dataset.save); });
   function renderMistakes() {
     const ks = Object.keys(state.mistakes), once = ks.filter(k => state.mistakes[k] && state.mistakes[k].ok === 1).length;
     const n = t => ks.filter(k => keyKind(k) === t).length;
+    const p1N = n('drill') + n('p1full') + n('p1gen');
     document.getElementById('mvN').textContent = ks.length;
     document.getElementById('mvBody').innerHTML = ks.length
-      ? `<button class="btn accent" data-redo style="min-height:48px;font-size:14px;">Re-drill my ${ks.length} mistake${ks.length > 1 ? 's' : ''}</button><p class="sub" style="margin-top:8px;">${n('topic')} Paper 2, ${n('drill')} Phase 1, ${n('pyq')} PYQ. ${once} need one more right answer.</p>`
+      ? `<button class="btn accent" data-redo style="min-height:48px;font-size:14px;">Re-drill my ${ks.length} mistake${ks.length > 1 ? 's' : ''}</button><p class="sub" style="margin-top:8px;">${n('topic')} Paper 2, ${p1N} Phase 1, ${n('pyq')} PYQ. ${once} need one more right answer.</p>`
       : '<p style="font-size:13.5px;">Empty. Nothing to kill yet.</p>';
   }
   document.getElementById('mvBody').addEventListener('click', e => { if (e.target.closest('[data-redo]')) openRedo(); });
   async function findQ(key) {
-    if (keyKind(key) === 'pyq') {
+    const kind = keyKind(key);
+    if (kind === 'pyq') {
       const q = (await loadPyq()).items.find(x => x.id === key);
       return q && { q, tag: `${q.label} · ${q.pillar}`, topic: q.topic === 'P1' ? '' : q.topic };
     }
+    if (kind === 'p1gen') {
+      const snap = state.p1GenSnap[key.slice(6)];
+      return isObj(snap) && Array.isArray(snap.options) && { q: snap, ctx: snap.ctx ? `<div class="p1-ctx">${snap.ctx}</div>` : '', tag: `Procedural Quant · ${snap.cat || 'Speed'}` };
+    }
     const [id, i] = key.split(':');
-    if (keyKind(key) === 'drill') {
+    if (kind === 'p1full') {
+      const d = await loadP1Full();
+      const mk = d.mocks.find(x => x.id === id);
+      const q = mk && mk.questions[Number(i)];
+      if (!q) return null;
+      const cx = q.ctxKey && mk.contexts && mk.contexts[q.ctxKey];
+      return { q, ctx: cx ? `<div class="p1-ctx"><div class="p1-ctx-t">${esc(cx.title || '')}</div>${cx.html || ''}</div>` : '', tag: `${mk.title} · ${q.sec}` };
+    }
+    if (kind === 'drill') {
       const st = (await loadDrills()).sets.find(x => x.id === id);
       return st && drillQs(st)[i] && { q: drillQs(st)[i], ctx: drillCtx(st, Number(i)), tag: `Phase 1 drill, set ${DRILL_SETS.indexOf(id) + 1}` };
     }
@@ -1189,7 +1281,7 @@
       if (!right) { logWrong(s, x.key, isObj(s.mistakes[x.key]) ? s.mistakes[x.key].src : 'Re-drill'); return; }
       const m = isObj(s.mistakes[x.key]) ? s.mistakes[x.key] : null;
       if (!m) return;
-      if ((Number(m.ok) || 0) + 1 >= 2) { delete s.mistakes[x.key]; done = true; } else s.mistakes[x.key] = Object.assign({}, m, { ok: 1 });
+      if ((Number(m.ok) || 0) + 1 >= 2) { delete s.mistakes[x.key]; if (keyKind(x.key) === 'p1gen') delete s.p1GenSnap[x.key.slice(6)]; done = true; } else s.mistakes[x.key] = Object.assign({}, m, { ok: 1 });
     });
     paintAnswer(box, x.q, j);
     box.querySelector('.mcq-why').insertAdjacentHTML('beforeend', ` <strong>${done ? 'Killed.' : right ? 'One more right answer clears it.' : 'Count reset to 0.'}</strong>`);
@@ -1202,7 +1294,7 @@
     if (e.target.closest('[data-rretry]')) { openRedo(); return; }
     if (e.target.closest('[data-rnext]')) { redoNext(); return; }
     if (e.target.closest('[data-rdrop]')) {
-      commit(s => { delete s.mistakes[redo.list[redo.i].key]; });
+      commit(s => { const k = redo.list[redo.i].key; delete s.mistakes[k]; if (keyKind(k) === 'p1gen') delete s.p1GenSnap[k.slice(6)]; });
       renderMistakes(); showToast('Dismissed'); redoNext();
       return;
     }
@@ -1220,22 +1312,38 @@
   }
 
   // --- EXAM SCREEN: one question at a time, shared by the mock and the drills ---
-  // c = { n, q(i), ctx(i), label(i), picks, marks, seen, cur, save(), submit() }
+  // c = { n, q(i), ctx(i), label(i), picks, marks, seen, cur, sections?, numOpts?, secs?, save(), submit() }
   let cbt = null;
   const cbtState = i => cbt.marks[i] ? (cbt.picks[i] === null ? 'mk' : 'am') : cbt.picks[i] !== null ? 'an' : cbt.seen[i] ? 'na' : 'nv';
+  function cbtFlushTime() {
+    if (!cbt || !Array.isArray(cbt.secs) || !cbt._qStart) return;
+    const dt = Math.max(0, (Date.now() - cbt._qStart) / 1000);
+    cbt.secs[cbt.cur] = Number(((Number(cbt.secs[cbt.cur]) || 0) + dt).toFixed(1));
+    cbt._qStart = Date.now();
+  }
   function cbtRun(c) {
     cbt = c;
     c.saved = c.picks.slice();
-    document.getElementById('drBody').innerHTML = '<div class="cbt"><div class="cbt-q" id="cbtQ"></div><div class="cbt-pal" id="cbtPal"></div></div>';
+    c._qStart = Date.now();
+    document.getElementById('drBody').innerHTML = `<div class="cbt"><div class="cbt-q${c.numOpts ? ' num-opts' : ''}" id="cbtQ"></div><div class="cbt-pal" id="cbtPal"></div></div>`;
     setBar('<button class="btn" data-cpal id="cbtCount"></button><button class="btn" data-cclear>Clear Response</button><button class="btn" data-cmark>Mark for Review &amp; Next</button><button class="btn primary" data-cnext>Save &amp; Next</button>', 'four');
-    cbtShow(c.cur || 0);
+    cbtShow(c.cur || 0, true);
   }
-  function cbtShow(i) {
+  function cbtSecBar(i) {
+    if (!Array.isArray(cbt.sections) || !cbt.sections.length) return '';
+    return `<div class="cbt-secs" role="tablist" aria-label="Sections">${cbt.sections.map(s => {
+      const on = i >= s.start && i < s.start + s.count;
+      return `<button class="btn sm" data-csec="${s.start}" aria-pressed="${on}">${esc(s.name)} ${s.count}</button>`;
+    }).join('')}</div>`;
+  }
+  function cbtShow(i, initial) {
+    if (!initial) cbtFlushTime();
     const q = cbt.q(i);
     cbt.cur = i;
+    cbt._qStart = Date.now();
     cbt.seen[i] = true;
     drawer.classList.remove('pal');
-    document.getElementById('cbtQ').innerHTML = `<p class="sub" style="margin-bottom:10px;">${esc(cbt.label(i))}</p>${cbt.ctx(i)}
+    document.getElementById('cbtQ').innerHTML = `${cbtSecBar(i)}<p class="sub" style="margin-bottom:10px;">${esc(cbt.label(i))}</p>${cbt.ctx(i)}
       <div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}</div>
       ${i === cbt.n - 1 ? '<button class="btn accent" data-csubmit style="width:100%;min-height:48px;margin-top:8px;">Submit test</button>' : ''}`;
     drawer.scrollTop = 0;
@@ -1256,6 +1364,7 @@
   // Save & Next or Mark for Review & Next does not save the answer.
   function cbtPick(j) {
     if (j !== null && j >= cbt.q(cbt.cur).options.length) return;
+    cbtFlushTime();
     if (j !== null && cbt.picks[cbt.cur] === j) j = null;
     cbt.picks[cbt.cur] = j;
     if (j === null) cbt.saved[cbt.cur] = null;
@@ -1273,14 +1382,16 @@
   // Save & Next takes a question out of review, as in the real test.
   function cbtNext() { cbtKeep(); cbt.marks[cbt.cur] = false; cbtGo(1); }
   function cbtSubmit() {
+    cbtFlushTime();
     cbtDrop();
     cbtPaint();
     const c = cbt, no = c.picks.filter(p => p === null).length, mk = c.marks.filter(Boolean).length;
-    if (confirm(`Submit now? ${c.n - no} answered, ${no} not answered, ${mk} marked for review.`) && cbt === c) c.submit();
+    if (confirm(`Submit now? ${c.n - no} answered, ${no} not answered, ${mk} marked for review.`) && cbt === c) { cbtFlushTime(); c.submit(); }
   }
   function cbtClick(e) {
-    const o = e.target.closest('.mcq-o'), jump = e.target.closest('[data-jump]');
+    const o = e.target.closest('.mcq-o'), jump = e.target.closest('[data-jump]'), sec = e.target.closest('[data-csec]');
     if (o) cbtPick(Number(o.dataset.o));
+    else if (sec) { cbtDrop(); cbtShow(Number(sec.dataset.csec)); }
     else if (jump) { cbtDrop(); cbtShow(Number(jump.dataset.jump)); }
     else if (e.target.closest('[data-cnext]')) cbtNext();
     else if (e.target.closest('[data-cmark]')) cbtMark();
@@ -1361,7 +1472,336 @@
   });
   // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
   const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
-  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null, paper = null;
+  let DRILLS = null, drill = null, mock = null, mockBack = null, redo = null, sim = null, paper = null, p1f = null, p1g = null, P1FULL = null;
+  const fmtScore = v => {
+    const r = Math.round(v * 10000) / 10000;
+    return Number.isInteger(r) ? String(r) : String(r).replace(/\.?0+$/, '');
+  };
+  const p1Tier = score => score >= 45 ? { cls: 'top10', label: 'Safe (≥45)' } : score >= 30 ? { cls: 'ok', label: 'Pass (≥30)' } : { cls: 'below', label: 'Below Pass (<30)' };
+  const P1_META = [
+    { id: 'P1M1', title: 'Mock 1', sub: 'Capital Markets & Monetary Policy' },
+    { id: 'P1M2', title: 'Mock 2', sub: 'Banking, Insurance & Macro' },
+    { id: 'P1M3', title: 'Mock 3', sub: 'Digital Finance & Fintech' }
+  ];
+  const loadP1Full = () => P1FULL = P1FULL || fetch('./data/p1_full_mocks.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch(err => { P1FULL = null; throw err; });
+  const p1FullHistory = () => (Array.isArray(state.p1Full.history) ? state.p1Full.history : []).filter(h => isObj(h) && Number.isFinite(h.score) && Number.isFinite(h.at) && typeof h.mockId === 'string');
+  const p1FullActive = () => {
+    const a = state.p1Full.active;
+    return isObj(a) && Number.isFinite(a.at) && typeof a.mockId === 'string' && Array.isArray(a.picks) && a.picks.length === 80 ? a : null;
+  };
+  function renderP1FullCard() {
+    const box = document.getElementById('p1FullBody');
+    if (!box) return;
+    const a = p1FullActive(), h = p1FullHistory();
+    const cards = P1_META.map(m => {
+      const runs = h.filter(x => x.mockId === m.id);
+      const best = runs.length ? Math.max(...runs.map(x => x.score)) : null;
+      const tier = best !== null ? p1Tier(best) : null;
+      const isAct = a && a.mockId === m.id;
+      const left = isAct ? Math.ceil((a.at + (Number(a.min) || 60) * 60000 - Date.now()) / 60000) : 0;
+      const btnLbl = isAct ? (left > 0 ? `Resume ${m.title} (${left}m left)` : `Finish ${m.title}`) : `Start ${m.title}`;
+      return `<div class="p1-mock-card">
+        <strong>${m.title}</strong>
+        <span class="sub">${esc(m.sub)}</span>
+        <div class="p1-mock-meta">${best !== null ? `Best <strong>${fmtScore(best)}/100</strong> <span class="badge ${tier.cls}">${tier.label}</span>` : 'Not attempted yet'}</div>
+        <button class="btn${isAct ? ' accent' : ' primary'}" data-p1full="${m.id}" aria-haspopup="dialog">${btnLbl}</button>
+      </div>`;
+    }).join('');
+    const hist = h.length ? `<div style="margin-top:12px;"><strong style="font-size:13px;">Recent Phase 1 full mocks (${h.length})</strong>${h.slice(-5).reverse().map(x => {
+      const t = p1Tier(x.score), lbl = (P1_META.find(m => m.id === x.mockId) || {}).title || x.mockId;
+      return `<div class="mk-row"><span><strong>${esc(lbl)}: ${fmtScore(x.score)}/100</strong> <span class="badge ${t.cls}" style="margin-left:4px;">${t.label}</span><br>${mockDate(x.at)} · ${x.right}R / ${x.wrong}W · ${(Number(x.sinks) || 0)} time sink${x.sinks === 1 ? '' : 's'}</span>${Array.isArray(x.picks) ? `<button class="btn" data-p1f-review="${x.at}">Review</button>` : ''}</div>`;
+    }).join('')}</div>` : '';
+    box.innerHTML = `<div class="p1-mock-grid">${cards}</div>${hist}`;
+  }
+  document.getElementById('p1FullMocks').addEventListener('click', e => {
+    const rev = e.target.closest('[data-p1f-review]');
+    if (rev) { showP1FullResult(Number(rev.dataset.p1fReview)); return; }
+    const b = e.target.closest('[data-p1full]');
+    if (b) openP1Full(b.dataset.p1full);
+  });
+  function openP1Full(mockId) {
+    resetModes();
+    const me = p1f = { mockId, running: false, open: () => openP1Full(mockId) };
+    frame('Phase 1 Paper 1', (P1_META.find(m => m.id === mockId) || {}).title || mockId, '<div class="dq-time" id="p1fTime" role="timer">60:00</div>', 'wide');
+    loadP1Full().then(d => {
+      if (p1f !== me) return;
+      const mk = d.mocks.find(x => x.id === mockId);
+      if (!mk) { document.getElementById('drBody').innerHTML = '<p>Mock not found.</p>'; return; }
+      me.data = d;
+      me.mk = mk;
+      const a = p1FullActive();
+      if (a && a.mockId === mockId) {
+        if (a.at + (Number(a.min) || mk.minutes || 60) * 60000 <= Date.now()) {
+          Object.assign(me, { at: a.at, min: Number(a.min) || mk.minutes || 60, picks: a.picks.slice(), secs: Array.isArray(a.secs) && a.secs.length === mk.questions.length ? a.secs.slice() : Array(mk.questions.length).fill(0), running: false });
+          finishP1Full(true);
+          return;
+        }
+        runP1Full(a);
+        return;
+      }
+      const otherNote = a ? `<div class="alert-box"><strong>In-progress run found:</strong> Starting ${esc(mk.title)} will replace your unfinished ${(P1_META.find(m => m.id === a.mockId) || {}).title || a.mockId} run.</div>` : '';
+      document.getElementById('drBody').innerHTML = `${otherNote}
+        <h3>${esc(mk.title)} &mdash; ${esc(mk.subtitle || '')}</h3>
+        <div class="p1-rules" style="margin-top:8px;"><span class="badge">${mk.questions.length} Qs &middot; 100 Marks &middot; ${mk.minutes || 60} Min</span><span class="badge">+1.25 right / &minus;0.3125 wrong</span><span class="badge">Zero sectional cutoffs</span><span class="badge ok">30 Pass</span><span class="badge top10">45 Safe</span></div>
+        <p style="font-size:14px;margin:10px 0;">Sections: ${mk.sections.map(s => `${esc(s.name)} (${s.count})`).join(' · ')}. You can switch sections freely using the tabs at the top of the question screen. Answers count only after Save &amp; Next or Mark for Review &amp; Next.</p>
+        <div class="p1-sweet"><strong>Sweet-Spot:</strong> 46–48 attempts @ 80% accuracy = 99.95% pass odds. Any question taking &gt;90 seconds is flagged as a Time Sink on results.<span class="p1-note">${esc((d.meta && d.meta.gaNote) || 'Note: Jan–Mar 2027 current affairs must be reviewed separately before the live exam.')}</span></div>
+        <button class="btn primary" data-p1fstart style="min-height:48px;margin-top:4px;">Start ${esc(mk.title)} (${mk.minutes || 60} min)</button>`;
+    }).catch(err => {
+      if (p1f === me) document.getElementById('drBody').innerHTML = `<p>Could not load Phase 1 mocks (${esc(err.message)}). Check your connection.</p><button class="btn" data-p1fretry style="margin-top:10px;">Try again</button>`;
+    });
+  }
+  function p1CtxHtml(mk, q) {
+    if (!q.ctxKey || !mk.contexts || !mk.contexts[q.ctxKey]) return '';
+    const cx = mk.contexts[q.ctxKey];
+    return `<div class="p1-ctx"><div class="p1-ctx-t">${esc(cx.title || '')}</div>${cx.html || ''}</div>`;
+  }
+  function runP1Full(a) {
+    const mk = p1f.mk, n = mk.questions.length;
+    const list = (k, def) => Array.isArray(a[k]) && a[k].length === n ? a[k].slice() : Array(n).fill(def);
+    Object.assign(p1f, { at: a.at, min: Number(a.min) || mk.minutes || 60, picks: a.picks.slice(), secs: list('secs', 0), end: a.at + (Number(a.min) || mk.minutes || 60) * 60000, running: true });
+    const { at, picks, secs, mockId } = p1f, marks = list('marks', false), seen = list('seen', false);
+    frame.timer = p1f.timer = setInterval(tickP1Full, 250);
+    cbtRun({
+      n, sections: mk.sections, numOpts: true, secs,
+      q: i => mk.questions[i],
+      ctx: i => p1CtxHtml(mk, mk.questions[i]),
+      label: i => `${mk.questions[i].sec}${mk.questions[i].sub ? ' · ' + mk.questions[i].sub : ''} · +1.25 / −0.3125`,
+      picks, marks, seen, cur: Number.isInteger(a.cur) && a.cur < n ? Math.max(0, a.cur) : 0,
+      save() {
+        const cur = this.cur;
+        commit(s => {
+          if (isObj(s.p1Full.active) && s.p1Full.active.at === at && s.p1Full.active.mockId === mockId) {
+            s.p1Full = Object.assign({}, s.p1Full, { active: Object.assign({}, s.p1Full.active, { picks: picks.slice(), marks: marks.slice(), seen: seen.slice(), secs: secs.slice(), cur }) });
+          }
+        });
+      },
+      submit: () => finishP1Full(false)
+    });
+    tickP1Full();
+  }
+  function tickP1Full() {
+    if (!p1f || !p1f.running) return;
+    const left = Math.max(0, Math.ceil((p1f.end - Date.now()) / 1000)), el = document.getElementById('p1fTime');
+    if (!el) return;
+    el.textContent = clock(left);
+    el.classList.toggle('low', left <= 300);
+    if (!left) finishP1Full(true);
+  }
+  function finishP1Full(timeUp) {
+    cbtFlushTime();
+    clearInterval(p1f.timer);
+    p1f.running = false;
+    const { mk, picks, secs, at, mockId } = p1f;
+    const pr = Number(mk.marksPerRight) || 1.25, nw = Number(mk.negPerWrong) || 0.3125;
+    let right = 0, wrong = 0, sinks = 0;
+    const secStats = {};
+    mk.sections.forEach(s => { secStats[s.name] = { att: 0, right: 0, wrong: 0, sinks: 0, marks: 0 }; });
+    mk.questions.forEach((q, i) => {
+      const st = secStats[q.sec] = secStats[q.sec] || { att: 0, right: 0, wrong: 0, sinks: 0, marks: 0 };
+      if ((Number(secs[i]) || 0) > 90) { sinks++; st.sinks++; }
+      if (picks[i] === null) return;
+      st.att++;
+      if (picks[i] === q.answer) { right++; st.right++; st.marks += pr; }
+      else { wrong++; st.wrong++; st.marks -= nw; }
+    });
+    const score = Number((right * pr - wrong * nw).toFixed(4));
+    commit(s => {
+      mk.questions.forEach((q, i) => { if (picks[i] !== null && picks[i] !== q.answer) logWrong(s, `${mockId}:${i}`, mk.title || 'Phase 1 Full Mock'); });
+      const h = (Array.isArray(s.p1Full.history) ? s.p1Full.history : []).filter(x => isObj(x) && x.at !== at);
+      h.push({ mockId, at, min: p1f.min, score, right, wrong, sinks, timeUp, secStats, picks: picks.slice(), secs: secs.slice() });
+      s.p1Full = Object.assign({}, s.p1Full, { active: null, history: h.slice(-50).map((x, i, all) => i < all.length - 5 ? Object.assign({}, x, { picks: undefined, secs: undefined }) : x) });
+    });
+    showP1FullResult(at);
+  }
+  function showP1FullResult(at, scroll) {
+    resetModes();
+    const h = p1FullHistory().find(x => x.at === at);
+    if (!h || !Array.isArray(h.picks)) { renderP1FullCard(); return; }
+    const me = p1f = { mockId: h.mockId, running: false, at, open: () => showP1FullResult(at) };
+    frame('Phase 1 Paper 1', `${(P1_META.find(m => m.id === h.mockId) || {}).title || h.mockId} result`, '');
+    loadP1Full().then(d => {
+      if (p1f !== me) return;
+      const mk = d.mocks.find(x => x.id === h.mockId);
+      if (!mk) return;
+      const secs = Array.isArray(h.secs) && h.secs.length === mk.questions.length ? h.secs : Array(mk.questions.length).fill(0);
+      const pr = Number(mk.marksPerRight) || 1.25, nw = Number(mk.negPerWrong) || 0.3125;
+      const t = p1Tier(h.score), skipped = mk.questions.length - h.right - h.wrong;
+      const sinkIdx = secs.map((s, i) => Number(s) > 90 ? [i, Math.round(Number(s))] : null).filter(Boolean);
+      const secRows = mk.sections.map(s => {
+        let att = 0, r = 0, w = 0, sk = 0;
+        for (let i = s.start; i < s.start + s.count; i++) {
+          const q = mk.questions[i], p = h.picks[i];
+          if ((Number(secs[i]) || 0) > 90) sk++;
+          if (p === null || p === undefined) continue;
+          att++;
+          if (p === q.answer) r++; else w++;
+        }
+        return `<tr><td><strong>${esc(s.name)}</strong></td><td>${att}/${s.count}</td><td>${r}</td><td>${w}</td><td>${sk ? `<span class="badge sink">${sk}</span>` : '0'}</td><td><strong>${fmtScore(r * pr - w * nw)}</strong></td></tr>`;
+      }).join('');
+      const sinkHtml = sinkIdx.length
+        ? `<h3>Time Sinks (&gt;90s): ${sinkIdx.length}</h3><p class="sub" style="margin-bottom:4px;">Tap any question below to inspect it directly in the answer key.</p><div class="p1-ts-list">${sinkIdx.map(([i, s]) => `<button class="btn sm" data-p1fjump="${i}">Q${i + 1} · ${s}s (${esc(mk.questions[i].sec)})</button>`).join('')}</div>`
+        : '';
+      const shownCtx = new Set();
+      const keyHtml = mk.sections.map(s => {
+        let out = `<h3 class="p1-sec-head">${esc(s.name)} (${s.count} Qs)</h3>`;
+        for (let i = s.start; i < s.start + s.count; i++) {
+          const q = mk.questions[i], p = h.picks[i], sec = Math.round(Number(secs[i]) || 0), isSink = (Number(secs[i]) || 0) > 90;
+          if (q.ctxKey && !shownCtx.has(q.ctxKey) && mk.contexts && mk.contexts[q.ctxKey]) {
+            shownCtx.add(q.ctxKey);
+            const cx = mk.contexts[q.ctxKey];
+            out += p1CtxHtml(mk, q);
+            if (cx.solutionHtml) out += `<div class="p1-sol"><div class="p1-sol-t">Final arrangement</div>${cx.solutionHtml}</div>`;
+          }
+          out += `<div class="mcq" id="p1mQ-${i}"><div class="p1-q-meta"><span>Q${i + 1}${q.sub ? ' · ' + esc(q.sub) : ''}</span>${sec ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${sec}s)` : `${sec}s`}</span>` : ''}${q.hard ? '<span class="badge sel">Skip-train</span>' : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${p === null || p === undefined ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn(mk.id + ':' + i)}</div>`;
+        }
+        return out;
+      }).join('');
+      document.getElementById('drBody').innerHTML = `
+        <div class="p1-res-box" id="p1fResult" tabindex="-1">
+          <div class="p1-res-top"><h3>${h.timeUp ? 'Time is up. ' : ''}Score ${fmtScore(h.score)}/100</h3><span class="badge ${t.cls}">${t.label}</span>${sinkIdx.length ? `<span class="badge sink">${sinkIdx.length} Time Sink${sinkIdx.length === 1 ? '' : 's'}</span>` : ''}</div>
+          <p style="font-size:14px;">${h.right} right, ${h.wrong} wrong, ${skipped} skipped. Negative penalty: &minus;${fmtScore(h.wrong * nw)}.${h.wrong ? ' Wrong answers were added to your Mistake Vault.' : ''}</p>
+        </div>
+        <div class="p1-cutoff-note"><strong>Zero sectional cutoffs:</strong> only your combined Paper 1 score (30/100 pass bar, 45/100 safe buffer) and aggregate Phase 1 score (80/200 with Paper 2) count.</div>
+        <h3>Section-wise breakdown</h3>
+        <div class="p1-tbl-wrap"><table class="keep"><thead><tr><th>Section</th><th>Attempt</th><th>Right</th><th>Wrong</th><th>Time Sinks</th><th>Marks</th></tr></thead><tbody>${secRows}</tbody></table></div>
+        ${sinkHtml}
+        <p class="sub" style="margin-bottom:8px;">${esc((d.meta && d.meta.gaNote) || 'Note: Jan–Mar 2027 current affairs must be reviewed separately before the live exam.')}</p>
+        ${keyHtml}
+        <button class="btn" data-p1fagain style="width:100%;min-height:48px;margin-top:8px;">Retake ${esc(mk.title)}</button>`;
+      drawer.scrollTop = scroll || 0;
+      if (!scroll) document.getElementById('p1fResult').focus({ preventScroll: true });
+    }).catch(err => {
+      if (p1f === me) document.getElementById('drBody').innerHTML = `<p>Could not load mock result (${esc(err.message)}).</p><button class="btn" data-p1fretry style="margin-top:10px;">Try again</button>`;
+    });
+  }
+  const leaveP1Full = () => {
+    if (!p1f || !p1f.running) return true;
+    if (!confirm('Close this Phase 1 mock? Your answers and per-question times are saved and you can resume, but the clock keeps running.')) return false;
+    cbtFlushTime();
+    if (cbt && typeof cbt.save === 'function') cbt.save();
+    return true;
+  };
+  function p1FullClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveP1Full()) drawer.close(); return; }
+    if (e.target.closest('[data-p1fretry]')) { p1f.open(); return; }
+    if (e.target.closest('[data-p1fagain]')) { openP1Full(p1f.mockId); return; }
+    const jmp = e.target.closest('[data-p1fjump]');
+    if (jmp) {
+      const el = document.getElementById('p1mQ-' + jmp.dataset.p1fjump);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    if (e.target.closest('[data-p1fstart]')) {
+      const mk = p1f.mk, n = mk.questions.length;
+      const a = { mockId: mk.id, at: Date.now(), min: mk.minutes || 60, picks: Array(n).fill(null), marks: Array(n).fill(false), seen: Array(n).fill(false), secs: Array(n).fill(0), cur: 0 };
+      commit(s => { s.p1Full = Object.assign({}, s.p1Full, { active: a }); });
+      runP1Full(a);
+      return;
+    }
+    if (p1f.running) cbtClick(e);
+  }
+
+  // --- FRESH RANDOM DRILL: procedural Quant speed generator ---
+  function loadQuantGen() {
+    if (window.P1_QUANT_GEN && typeof window.P1_QUANT_GEN.generateSet === 'function') return Promise.resolve(window.P1_QUANT_GEN);
+    return new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = './data/p1_quant_gen.js';
+      s.onload = () => window.P1_QUANT_GEN && typeof window.P1_QUANT_GEN.generateSet === 'function' ? res(window.P1_QUANT_GEN) : rej(new Error('Generator unavailable'));
+      s.onerror = () => rej(new Error('Failed to load p1_quant_gen.js'));
+      document.head.appendChild(s);
+    });
+  }
+  document.getElementById('p1GenBox').addEventListener('click', e => {
+    const b = e.target.closest('[data-p1gen]');
+    if (b) openP1Gen(Number(b.dataset.p1gen));
+  });
+  function openP1Gen(count) {
+    resetModes();
+    const n = count === 10 ? 10 : 20, secTotal = n * 45;
+    const me = p1g = { count: n, secTotal, qs: [], picks: [], secs: [], end: 0, timer: null, running: false };
+    frame('Procedural Quant', `Fresh ${n}-Q Set`, `<div class="dq-time" id="p1gTime" role="timer">${clock(secTotal)}</div>`, 'wide');
+    loadQuantGen().then(gen => {
+      if (p1g !== me) return;
+      const raw = gen.generateSet(n);
+      const qs = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.questions) ? raw.questions : []);
+      if (!qs.length) throw new Error('Empty question set');
+      me.qs = qs;
+      me.picks = qs.map(() => null);
+      me.secs = qs.map(() => 0);
+      me.end = Date.now() + secTotal * 1000;
+      me.running = true;
+      frame.timer = me.timer = setInterval(tickP1Gen, 250);
+      cbtRun({
+        n: qs.length, numOpts: true, secs: me.secs,
+        q: i => qs[i],
+        ctx: i => qs[i].ctx ? `<div class="p1-ctx">${qs[i].ctx}</div>` : '',
+        label: i => `Procedural Quant · ${qs[i].cat || 'Speed'} · 45s/Q pace`,
+        picks: me.picks, marks: qs.map(() => false), seen: qs.map(() => false),
+        save() {},
+        submit: () => finishP1Gen(false)
+      });
+      tickP1Gen();
+    }).catch(err => {
+      if (p1g === me) document.getElementById('drBody').innerHTML = `<p>Could not start procedural drill (${esc(err.message)}).</p><button class="btn" data-p1gretry style="margin-top:10px;">Try again</button>`;
+    });
+  }
+  function tickP1Gen() {
+    if (!p1g || !p1g.running) return;
+    const left = Math.max(0, Math.ceil((p1g.end - Date.now()) / 1000)), el = document.getElementById('p1gTime');
+    if (!el) return;
+    el.textContent = clock(left);
+    el.classList.toggle('low', left <= 60);
+    if (!left) finishP1Gen(true);
+  }
+  function finishP1Gen(timeUp) {
+    cbtFlushTime();
+    clearInterval(p1g.timer);
+    p1g.running = false;
+    const { qs, picks, secs, count } = p1g;
+    let right = 0, wrong = 0;
+    const sinkIdx = [];
+    qs.forEach((q, i) => {
+      if ((Number(secs[i]) || 0) > 90) sinkIdx.push([i, Math.round(Number(secs[i]))]);
+      if (picks[i] === q.answer) right++; else if (picks[i] !== null) wrong++;
+    });
+    commit(s => {
+      qs.forEach((q, i) => {
+        if (picks[i] !== null && picks[i] !== q.answer) {
+          logWrong(s, `P1GEN:${q.id}`, 'Procedural Quant');
+          s.p1GenSnap[q.id] = p1GenSnapOf(q);
+        }
+      });
+      pruneGenSnap(s);
+    });
+    cbt = null;
+    setBar('');
+    drawer.classList.remove('pal', 'wide');
+    const score = fmtScore(right - wrong * 0.25);
+    const sinkHtml = sinkIdx.length ? `<div class="p1-ts-list">${sinkIdx.map(([i, s]) => `<button class="btn sm" data-p1gjump="${i}">Q${i + 1} · ${s}s</button>`).join('')}</div>` : '';
+    const body = qs.map((q, i) => {
+      const p = picks[i], s = Math.round(Number(secs[i]) || 0), isSink = (Number(secs[i]) || 0) > 90;
+      const showCtx = q.ctx && (i === 0 || qs[i - 1].ctx !== q.ctx);
+      return `${showCtx ? `<div class="p1-ctx">${q.ctx}</div>` : ''}<div class="mcq" id="p1gQ-${i}"><div class="p1-q-meta"><span>Q${i + 1} · ${esc(q.cat || 'Quant')}</span>${s ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${s}s)` : `${s}s`}</span>` : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}</div><div class="mcq-why"><strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn('P1GEN:' + q.id)}</div>`;
+    }).join('');
+    document.getElementById('drBody').innerHTML = `<div class="p1-res-box" id="p1gResult" tabindex="-1"><div class="p1-res-top"><h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/${qs.length}</h3>${sinkIdx.length ? `<span class="badge sink">${sinkIdx.length} Time Sink${sinkIdx.length === 1 ? '' : 's'}</span>` : ''}</div><p style="font-size:14px;">${right} right, ${wrong} wrong, ${qs.length - right - wrong} skipped (&minus;0.25 neg).${wrong ? ' Wrong answers and snapshots saved to your Mistake Vault.' : ''} Step-by-step shortcuts are below.</p></div>${sinkHtml}${body}<button class="btn primary" data-p1gretry style="width:100%;min-height:48px;margin-top:8px;">New Random Set (${count} Qs)</button>`;
+    drawer.scrollTop = 0;
+    document.getElementById('p1gResult').focus({ preventScroll: true });
+    renderMistakes();
+  }
+  const leaveP1Gen = () => !p1g || !p1g.running || confirm('Leave this procedural drill? Your progress will be lost.');
+  function p1GenClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveP1Gen()) drawer.close(); return; }
+    if (e.target.closest('[data-p1gretry]')) { openP1Gen(p1g.count); return; }
+    const jmp = e.target.closest('[data-p1gjump]');
+    if (jmp) {
+      const el = document.getElementById('p1gQ-' + jmp.dataset.p1gjump);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    if (p1g.running) cbtClick(e);
+  }
   const PACES = { exam: { min: 15, label: '15 min (Exam Pace — 45s/Q)', best: 'best15' }, turbo: { min: 10, label: '10 min (Turbo — 30s/Q)', best: 'best' } };
   const pace = () => PACES[state.phase1.pace] ? state.phase1.pace : 'exam';
   const clock = sec => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
@@ -2010,7 +2450,7 @@
     } else return;
     e.preventDefault();
   });
-  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim() || !leavePaper()) e.preventDefault(); });
+  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock() || !leaveSim() || !leavePaper() || !leaveP1Full() || !leaveP1Gen()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
     mockBack = null;
@@ -2021,6 +2461,21 @@
     if (paper) { paper = null; renderPapers(); renderPyq(); document.querySelector('[data-paper]')?.focus({ preventScroll: true }); return; }
     if (sim) { sim = null; renderSim(); document.querySelector('[data-sim]')?.focus({ preventScroll: true }); return; }
     if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
+    if (p1f) {
+      const id = p1f.mockId;
+      clearInterval(p1f.timer);
+      p1f = null;
+      renderP1FullCard();
+      document.querySelector(`[data-p1full="${id}"]`)?.focus({ preventScroll: true });
+      return;
+    }
+    if (p1g) {
+      const cnt = p1g.count;
+      clearInterval(p1g.timer);
+      p1g = null;
+      document.querySelector(`[data-p1gen="${cnt}"]`)?.focus({ preventScroll: true });
+      return;
+    }
     if (mock) {
       clearInterval(mock.timer);
       mock = null;
@@ -2084,6 +2539,8 @@
     if (redo) { redoClick(e); return; }
     if (sim) { simClick(e); return; }
     if (mock) { mockClick(e); return; }
+    if (p1f) { p1FullClick(e); return; }
+    if (p1g) { p1GenClick(e); return; }
     if (drill) { drillClick(e); return; }
     if (e.target.closest('[data-mback]')) { (mockBack.paper ? showPaperResult : showMockResult)(mockBack.at, mockBack.top); return; }
     if (paper) { paperClick(e); return; }
@@ -2553,6 +3010,7 @@
     renderVault();
     renderFsrs();
     renderPhase1();
+    renderP1FullCard();
     renderMockCard();
     renderMistakes();
     renderSim();
@@ -2580,7 +3038,7 @@
     // #topic=FIN-01 opens that topic's study drawer.
     if (raw.startsWith('topic=')) {
       const tid = decodeURIComponent(raw.slice(6));
-      if ((drill && drill.running) || (mock && mock.running) || (sim && sim.running) || (paper && paper.running)) { showToast('Finish or close the running test first'); return; }
+      if ((drill && drill.running) || (mock && mock.running) || (sim && sim.running) || (paper && paper.running) || (p1f && p1f.running) || (p1g && p1g.running)) { showToast('Finish or close the running test first'); return; }
       if (!PORTAL.micro_topics_84.some(t => t.id === tid)) { switchTab('vault', false); showToast('Topic not found'); return; }
       showTopicCard(tid, true); // no smooth scroll: it would keep moving behind the open drawer
       mockBack = null;
@@ -2588,7 +3046,7 @@
       return;
     }
     const [tabPart, qPart] = raw.split('?');
-    const card = { p1: 'p1Drills', p2: 'p2Mock', mistakes: 'mistakeVault', sim: 'p1Sim' }[tabPart];
+    const card = { p1: 'p1FullMocks', p1drills: 'p1Drills', p2: 'p2Mock', mistakes: 'mistakeVault', sim: 'p1Sim' }[tabPart];
     if (card) {
       switchTab('arena', false);
       setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
@@ -2641,6 +3099,7 @@
       renderFsrs();
       initArena();
       renderPhase1();
+      renderP1FullCard();
       renderMockCard();
       renderMistakes();
       renderSim();
