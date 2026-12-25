@@ -30,7 +30,9 @@
         "IFSCA is the single regulator for IFSCs such as GIFT City. Inside an IFSC it uses the powers of RBI, SEBI, IRDAI and PFRDA.",
         "FSDC is chaired by the Finance Minister and is non-statutory. Its sub-committee is chaired by the RBI Governor.",
         "Housing finance companies are REGULATED by RBI since August 2019. NHB still supervises and refinances them.",
-        "PFRDA wildcard: NPS money can stay invested up to age 85. After the December 2025 change, a non-government subscriber needs only 20% in an annuity at normal exit; a government subscriber needs 40%."
+        "PFRDA wildcard, NPS exit rules amended in December 2025. A non-government subscriber with more than ₹12 lakh can take up to 80% as a lump sum and must put at least 20% in an annuity. This replaced 60/40, which still applies to government subscribers.",
+        "NPS normal exit for non-government subscribers now comes at 15 years of subscription or age 60, whichever is earlier (a scheme may set a longer period). Money can stay invested up to age 85, raised from 75.",
+        "NPS tax gap: only 60% of the corpus is tax-free as a lump sum. The part between 60% and 80% has no clear exemption, so treat it as taxable. The rule was Sec 10(12A) of the 1961 Act and is now in Schedule II of the Income-tax Act, 2025."
       ],
       "numbers": [
         [
@@ -54,12 +56,22 @@
           "DICGC"
         ],
         [
-          "NPS corpus up to ₹8 lakh at exit",
-          "100% can be withdrawn",
+          "NPS corpus up to ₹8 lakh (non-government, normal exit)",
+          "100% lump sum allowed; the limit was ₹5 lakh",
           "PFRDA, Dec 2025"
         ],
         [
-          "NPS early exit (before 60 or 15 years)",
+          "NPS corpus above ₹8 lakh, up to ₹12 lakh",
+          "Up to ₹6 lakh lump sum; balance by systematic unit redemption (SUR) over at least 6 years, or annuity",
+          "PFRDA, Dec 2025"
+        ],
+        [
+          "NPS corpus above ₹12 lakh",
+          "Up to 80% lump sum; at least 20% annuity",
+          "PFRDA, Dec 2025"
+        ],
+        [
+          "NPS early exit",
           "At least 80% annuity",
           "PFRDA"
         ],
@@ -86,6 +98,10 @@
         [
           "The Securities Markets Code is in force",
           "It was still a Bill when checked. Answer from the SEBI Act, SCRA and Depositories Act."
+        ],
+        [
+          "The full 80% NPS lump sum is tax-free",
+          "The exit rule moved to 80%. The tax exemption stayed at 60%."
         ],
         [
           "PFRDA regulates EPFO",
@@ -116,7 +132,7 @@
           "why": "Regulation of HFCs moved from NHB to RBI in August 2019."
         },
         {
-          "q": "Under rules amended in December 2025, a non-government NPS subscriber with a large corpus must, at normal exit, buy an annuity with at least",
+          "q": "Under rules amended in December 2025, a non-government NPS subscriber with a corpus of ₹20 lakh must, at normal exit, buy an annuity with at least",
           "options": [
             "20%",
             "80%",
@@ -168,17 +184,39 @@
             "70"
           ],
           "answer": 2,
-          "why": "Sixty is the usual exit age, not the outer limit."
+          "why": "The limit was 75 before the December 2025 amendment."
+        },
+        {
+          "q": "A non-government NPS subscriber exits normally with a corpus of ₹10 lakh. The highest lump sum allowed is",
+          "options": [
+            "₹8 lakh",
+            "₹6 lakh",
+            "₹2 lakh",
+            "₹10 lakh"
+          ],
+          "answer": 1,
+          "why": "Between ₹8 lakh and ₹12 lakh the cap is ₹6 lakh. The 80% rule starts above ₹12 lakh."
+        },
+        {
+          "q": "Consider NPS normal exit for a non-government subscriber under the current rules:\n1. A corpus of ₹8 lakh can be withdrawn in full.\n2. Exit is possible after 15 years of subscription, even before age 60.\n3. The whole 80% lump sum is exempt from income tax.\nWhich are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 and 3 only"
+          ],
+          "answer": 1,
+          "why": "The tax exemption covers only 60% of the corpus."
         },
         {
           "q": "Which pairing is INCORRECT?",
           "options": [
-            "IRDAI: insurance",
             "PFRDA: Employees' Provident Fund",
+            "SEBI: mutual funds",
             "RBI: payment systems",
-            "SEBI: mutual funds"
+            "IRDAI: insurance"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "PFRDA regulates the NPS. EPF is run by EPFO under the Labour Ministry."
         }
       ]
@@ -258,66 +296,66 @@
           "q": "After the 4 December 2026 policy, the SDF and MSF rates were",
           "options": [
             "6.25% and 5.75%",
-            "5.75% and 6.25%",
             "6.00% and 6.25%",
-            "5.50% and 6.50%"
+            "5.50% and 6.50%",
+            "5.75% and 6.25%"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Each sits 25 bps from the repo rate of 6.00%."
         },
         {
           "q": "Which statement on SDF is INCORRECT?",
           "options": [
-            "It needs RBI to give government securities as collateral",
-            "It absorbs surplus liquidity",
             "It was introduced as the floor in April 2022",
+            "It absorbs surplus liquidity",
+            "It needs RBI to give government securities as collateral",
             "It is the floor of the LAF corridor"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Absorbing money without collateral is its main feature."
         },
         {
           "q": "RBI must explain its failure to the Government if average inflation is outside the band for",
           "options": [
-            "4 consecutive quarters",
             "3 consecutive months",
             "2 consecutive quarters",
-            "3 consecutive quarters"
+            "3 consecutive quarters",
+            "4 consecutive quarters"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "The band is 2% to 6%."
         },
         {
           "q": "A bank's NDTL is ₹10,000 crore. A 50 bps cut in CRR frees",
           "options": [
-            "₹100 crore",
-            "₹5 crore",
             "₹50 crore",
-            "₹500 crore"
+            "₹500 crore",
+            "₹100 crore",
+            "₹5 crore"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "0.5% of ₹10,000 crore."
         },
         {
           "q": "Consider:\n1. CRR balances earn no interest.\n2. SLR may be held in gold.\n3. SLR is kept with RBI.\nWhich are correct?",
           "options": [
+            "2 and 3 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "1 and 2 only",
-            "2 and 3 only"
+            "1 and 2 only"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "Banks hold SLR assets themselves."
         },
         {
           "q": "RBI buys long-dated bonds and sells short-dated ones at the same time. The aim is to",
           "options": [
+            "absorb foreign inflows",
             "lower long-term yields without changing total liquidity much",
             "raise the CRR",
-            "raise long-term yields",
-            "absorb foreign inflows"
+            "raise long-term yields"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "This is Operation Twist."
         },
         {
@@ -334,12 +372,12 @@
         {
           "q": "Which is INCORRECT about the MPC?",
           "options": [
-            "Three members are named by the Government",
             "All six members are RBI officials",
-            "The Governor has a casting vote",
-            "It decides the policy repo rate"
+            "Three members are named by the Government",
+            "It decides the policy repo rate",
+            "The Governor has a casting vote"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Three are external members appointed by the Central Government."
         }
       ]
@@ -433,43 +471,43 @@
         {
           "q": "A price band has a floor of ₹200. The highest permitted cap is",
           "options": [
-            "₹220",
             "₹210",
-            "₹250",
-            "₹240"
+            "₹240",
+            "₹220",
+            "₹250"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "The cap can be at most 120% of the floor."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "An offer for sale increases the company's paid-up capital",
+            "An FPO is made by a listed company",
             "ASBA keeps funds in the investor's account",
-            "A QIP is sold only to qualified institutional buyers",
-            "An FPO is made by a listed company"
+            "An offer for sale increases the company's paid-up capital",
+            "A QIP is sold only to qualified institutional buyers"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "In an OFS existing shareholders sell, so capital is unchanged."
         },
         {
           "q": "A company with post-issue capital of ₹20,000 crore must offer the public at least",
           "options": [
             "2.5%",
-            "10%",
             "8%",
-            "25%"
+            "25%",
+            "10%"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Since March 2026 the ₹4,000 to ₹50,000 crore band needs 10%."
         },
         {
           "q": "Consider:\n1. Anchor investors are QIBs.\n2. All anchor shares are locked in for 30 days only.\n3. Anchor allotment is made before the issue opens.\nWhich are correct?",
           "options": [
+            "1, 2 and 3",
             "1 and 2 only",
-            "2 and 3 only",
             "1 and 3 only",
-            "1, 2 and 3"
+            "2 and 3 only"
           ],
           "answer": 2,
           "why": "Half the anchor shares are locked in for 90 days."
@@ -477,45 +515,45 @@
         {
           "q": "An issuer that does not meet the profitability test may use book building if it allots to QIBs at least",
           "options": [
-            "35%",
             "60%",
-            "50%",
-            "75%"
+            "75%",
+            "35%",
+            "50%"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "Failing that, the application money must be refunded."
         },
         {
           "q": "The green shoe option is used to",
           "options": [
-            "speed up settlement",
-            "reserve shares for employees",
             "stabilise the price after listing",
-            "give retail investors a discount"
+            "give retail investors a discount",
+            "reserve shares for employees",
+            "speed up settlement"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "It allows an over-allotment of up to 15%."
         },
         {
           "q": "Which pairing is INCORRECT?",
           "options": [
-            "Depositories: NSDL and CDSL",
             "T+3: normal secondary market settlement",
-            "QIP: placement by a listed company",
-            "ASBA: funds blocked in the bank account"
+            "Depositories: NSDL and CDSL",
+            "ASBA: funds blocked in the bank account",
+            "QIP: placement by a listed company"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Trades settle on T+1. T+3 is the IPO listing timeline."
         },
         {
           "q": "Closing auction in the cash market is meant to",
           "options": [
-            "find a fair closing price for the stock",
-            "let companies issue new shares",
             "settle trades on the same day",
+            "let companies issue new shares",
+            "find a fair closing price for the stock",
             "replace the pre-open session"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Orders are pooled at one price, which limits last-minute manipulation."
         }
       ]
@@ -588,31 +626,31 @@
         {
           "q": "A 91-day T-Bill is bought at ₹98. Its annualised yield is about",
           "options": [
-            "8.19%",
             "2.04%",
             "8.02%",
-            "7.50%"
+            "7.50%",
+            "8.19%"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "(2 ÷ 98) × (365 ÷ 91)."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "T-Bills carry no coupon",
             "T-Bills are sold at a discount",
             "State governments issue 91-day T-Bills",
-            "T-Bills are part of the money market"
+            "T-Bills are part of the money market",
+            "T-Bills carry no coupon"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Only the Central Government issues T-Bills. States issue longer-dated securities."
         },
         {
           "q": "Money lent for 10 days between banks without collateral is",
           "options": [
-            "term money",
-            "call money",
             "a repo",
+            "call money",
+            "term money",
             "notice money"
           ],
           "answer": 3,
@@ -621,10 +659,10 @@
         {
           "q": "Commercial Paper is best described as",
           "options": [
-            "a bank deposit receipt",
+            "a secured bank loan",
             "an unsecured short-term promissory note",
-            "a government security",
-            "a secured bank loan"
+            "a bank deposit receipt",
+            "a government security"
           ],
           "answer": 1,
           "why": "That is why a minimum credit rating is needed."
@@ -632,32 +670,32 @@
         {
           "q": "Consider:\n1. A CD can be issued by a bank.\n2. A CP can be issued by a company.\n3. Both may be issued for 5 years.\nWhich are correct?",
           "options": [
-            "1, 2 and 3",
-            "1 and 3 only",
             "2 and 3 only",
-            "1 and 2 only"
+            "1 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "Both are short term. Only AIFIs may issue CDs of up to 3 years."
         },
         {
           "q": "In TREPS, the third party that manages collateral and settlement is",
           "options": [
-            "NSDL",
             "CCIL",
             "SEBI",
+            "NSDL",
             "NPCI"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Clearing Corporation of India is also the central counterparty."
         },
         {
           "q": "Cash Management Bills differ from T-Bills mainly because they",
           "options": [
-            "are issued by states",
             "pay a coupon",
+            "are not tradable",
             "mature in less than 91 days",
-            "are not tradable"
+            "are issued by states"
           ],
           "answer": 2,
           "why": "They bridge temporary cash mismatches of the Centre."
@@ -665,12 +703,12 @@
         {
           "q": "Which is INCORRECT about a repo deal?",
           "options": [
-            "The party selling securities is the lender of cash",
             "It works like a collateralised loan",
+            "The party selling securities is the lender of cash",
             "The repurchase price is higher than the sale price",
             "The same deal is a reverse repo for the other side"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The seller of securities receives cash, so it is the borrower."
         }
       ]
@@ -744,34 +782,34 @@
         {
           "q": "A bond has Macaulay duration of 4.2 years and a yield of 5% a year. If yield rises by 0.5 percentage points, price changes by about",
           "options": [
-            "−2.1%",
+            "+2%",
             "−4%",
-            "−2%",
-            "+2%"
+            "−2.1%",
+            "−2%"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "Modified duration is 4.2 ÷ 1.05 = 4; −4 × 0.5%."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "A higher yield reduces duration",
             "A higher coupon increases duration",
-            "Longer maturity usually increases duration",
-            "A zero-coupon bond's duration equals its maturity"
+            "A higher yield reduces duration",
+            "A zero-coupon bond's duration equals its maturity",
+            "Longer maturity usually increases duration"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Bigger early cash flows shorten duration."
         },
         {
           "q": "A 2-year zero-coupon bond with face value ₹1,000 yields 10%. Its price is about",
           "options": [
             "₹909",
+            "₹826",
             "₹900",
-            "₹800",
-            "₹826"
+            "₹800"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "1,000 ÷ 1.21."
         },
         {
@@ -779,8 +817,8 @@
           "options": [
             "coupon rate < current yield < YTM",
             "current yield < coupon rate < YTM",
-            "coupon rate < YTM < current yield",
-            "YTM < current yield < coupon rate"
+            "YTM < current yield < coupon rate",
+            "coupon rate < YTM < current yield"
           ],
           "answer": 0,
           "why": "YTM also includes the gain as price rises to par."
@@ -788,31 +826,31 @@
         {
           "q": "Consider:\n1. An inverted yield curve has short rates above long rates.\n2. Expectations theory reads it as a sign that rates will fall.\n3. Liquidity preference theory explains why curves usually slope downward.\nWhich are correct?",
           "options": [
-            "2 and 3 only",
-            "1 and 2 only",
+            "1 and 3 only",
             "1, 2 and 3",
-            "1 and 3 only"
+            "2 and 3 only",
+            "1 and 2 only"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Liquidity preference explains the normal upward slope."
         },
         {
           "q": "The lowest investment-grade rating is",
           "options": [
-            "BBB−",
             "A−",
-            "BB+",
-            "BBB+"
+            "BBB+",
+            "BBB−",
+            "BB+"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "BB+ and below are speculative."
         },
         {
           "q": "A bond with an ₹8 coupon trades at ₹95. Its current yield is about",
           "options": [
+            "8.95%",
             "8.00%",
             "7.60%",
-            "8.95%",
             "8.42%"
           ],
           "answer": 3,
@@ -821,10 +859,10 @@
         {
           "q": "Which is INCORRECT about a callable bond?",
           "options": [
+            "The issuer usually calls it when rates fall",
             "It offers a higher yield than a similar plain bond",
-            "Its price rise is limited when rates fall",
             "The investor can force early redemption",
-            "The issuer usually calls it when rates fall"
+            "Its price rise is limited when rates fall"
           ],
           "answer": 2,
           "why": "Early redemption at the investor's choice is a puttable bond."
@@ -901,32 +939,32 @@
         {
           "q": "A call with strike ₹100 is bought for ₹5. At expiry the share is ₹112. Net profit is",
           "options": [
-            "₹5",
+            "₹7",
             "₹12",
             "₹17",
-            "₹7"
+            "₹5"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "(112 − 100) − 5."
         },
         {
           "q": "Spot ₹105, present value of strike ₹100, call price ₹10. The put price by parity is",
           "options": [
             "₹15",
-            "₹10",
             "₹5",
-            "₹0"
+            "₹0",
+            "₹10"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "P = C + PV(K) − S = 10 + 100 − 105."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
             "A forward contract is marked to market daily by the exchange",
+            "A clearing corporation guarantees futures trades",
             "Futures have standard lot sizes",
-            "Futures require margin",
-            "A clearing corporation guarantees futures trades"
+            "Futures require margin"
           ],
           "answer": 0,
           "why": "Forwards are private deals with no exchange."
@@ -934,43 +972,43 @@
         {
           "q": "The writer of an uncovered call faces",
           "options": [
-            "limited loss and unlimited gain",
-            "unlimited loss and limited gain",
             "unlimited loss and unlimited gain",
-            "limited loss and limited gain"
+            "limited loss and unlimited gain",
+            "limited loss and limited gain",
+            "unlimited loss and limited gain"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "The most the writer can earn is the premium."
         },
         {
           "q": "Consider, for a call option:\n1. Its price rises with volatility.\n2. Its price falls as the strike rises.\n3. Time decay helps the buyer.\nWhich are correct?",
           "options": [
-            "1 and 2 only",
+            "1, 2 and 3",
             "2 and 3 only",
-            "1 and 3 only",
-            "1, 2 and 3"
+            "1 and 2 only",
+            "1 and 3 only"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Theta works against the buyer."
         },
         {
           "q": "A put with strike ₹200 is bought for ₹12. The break-even price is",
           "options": [
             "₹176",
-            "₹212",
+            "₹188",
             "₹200",
-            "₹188"
+            "₹212"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "Strike less premium."
         },
         {
           "q": "Which is INCORRECT about the index derivative rules in India?",
           "options": [
             "Option buyers pay the premium upfront",
-            "Contract value must be at least ₹15 lakh at introduction",
+            "Index options are cash settled",
             "Each exchange may run weekly expiries on every index",
-            "Index options are cash settled"
+            "Contract value must be at least ₹15 lakh at introduction"
           ],
           "answer": 2,
           "why": "Only one benchmark index per exchange may have weekly expiry."
@@ -989,12 +1027,12 @@
         {
           "q": "Futures price is below spot price. The market is in",
           "options": [
-            "arbitrage",
-            "contango",
             "backwardation",
-            "convergence"
+            "contango",
+            "convergence",
+            "arbitrage"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "It can happen when holding the asset now has extra value."
         }
       ]
@@ -1068,89 +1106,89 @@
         {
           "q": "Spot is ₹80 a dollar. One-year rates are 8% in India and 4% in the US. The parity forward rate is about",
           "options": [
+            "₹77.04",
             "₹80.00",
-            "₹83.08",
             "₹84.00",
-            "₹77.04"
+            "₹83.08"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "80 × 1.08 ÷ 1.04."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "A rise in REER makes exports more competitive",
             "REER adjusts for inflation differences",
             "NEER is trade weighted",
-            "REER can rise even if NEER is flat"
+            "REER can rise even if NEER is flat",
+            "A rise in REER makes exports more competitive"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "A higher REER means domestic goods have become costlier."
         },
         {
           "q": "Money sent home by Indians working abroad is recorded under",
           "options": [
             "the capital account",
-            "errors and omissions",
             "foreign direct investment",
-            "secondary income in the current account"
+            "secondary income in the current account",
+            "errors and omissions"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "It is a transfer with nothing given in return."
         },
         {
           "q": "Under the FEMA rules of February 2026, eligible borrowers can raise ECB under the automatic route up to",
           "options": [
-            "USD 750 million a year",
-            "USD 2,50,000 a year",
+            "the higher of USD 1 billion or 300% of net worth",
             "USD 500 million in total",
-            "the higher of USD 1 billion or 300% of net worth"
+            "USD 2,50,000 a year",
+            "USD 750 million a year"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "The earlier annual cap of USD 750 million was dropped."
         },
         {
           "q": "Consider:\n1. A foreign investor holding 12% of a listed company is treated as FDI.\n2. LRS is open to partnership firms.\n3. FEMA offences are civil in nature.\nWhich are correct?",
           "options": [
-            "1 and 2 only",
-            "2 and 3 only",
+            "1, 2 and 3",
             "1 and 3 only",
-            "1, 2 and 3"
+            "2 and 3 only",
+            "1 and 2 only"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "LRS covers resident individuals only."
         },
         {
           "q": "If Indian interest rates are higher than US rates, the rupee in the forward market will normally trade at",
           "options": [
-            "a discount to spot",
+            "a premium to spot",
             "a rate fixed by RBI",
-            "the same rate as spot",
-            "a premium to spot"
+            "a discount to spot",
+            "the same rate as spot"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Otherwise investors could earn a riskless profit."
         },
         {
           "q": "Under a managed float, the central bank",
           "options": [
-            "uses only capital controls",
             "steps in to curb excess volatility",
             "never intervenes",
+            "uses only capital controls",
             "fixes the rate permanently"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "India is generally described this way."
         },
         {
           "q": "Which is INCORRECT?",
           "options": [
+            "Services exports are in the current account",
             "A trade deficit can exist with a current account surplus",
             "Portfolio flows are in the financial account",
-            "The Balance of Payments shows a stock of assets on a date",
-            "Services exports are in the current account"
+            "The Balance of Payments shows a stock of assets on a date"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "BoP records FLOWS over a period. The stock is the International Investment Position."
         }
       ]
@@ -1239,32 +1277,32 @@
         {
           "q": "A bank has eligible capital of ₹90 crore and risk-weighted assets of ₹800 crore. Its CRAR is",
           "options": [
+            "9.00%",
             "11.25%",
-            "10.11%",
             "8.89%",
-            "9.00%"
+            "10.11%"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "90 ÷ 800. This is just below 11.5% including the buffer."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
             "CET1 minimum in India is 5.5%",
-            "India's minimum CRAR is above the Basel minimum",
             "LCR uses a 30-day stress period",
-            "The capital conservation buffer can be met with Tier 2 bonds"
+            "The capital conservation buffer can be met with Tier 2 bonds",
+            "India's minimum CRAR is above the Basel minimum"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "The buffer must be common equity."
         },
         {
           "q": "A loan overdue for 45 days is classified as",
           "options": [
-            "SMA-0",
-            "SMA-1",
             "NPA",
-            "SMA-2"
+            "SMA-1",
+            "SMA-2",
+            "SMA-0"
           ],
           "answer": 1,
           "why": "SMA-1 covers 31 to 60 days."
@@ -1272,23 +1310,23 @@
         {
           "q": "Consider, for commercial banks:\n1. ECL provisioning starts on 1 April 2027.\n2. ECL ends the 90-day NPA norm.\n3. Stage 1 assets carry a 12-month expected loss.\nWhich are correct?",
           "options": [
+            "1 and 3 only",
             "2 and 3 only",
             "1, 2 and 3",
-            "1 and 3 only",
             "1 and 2 only"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "RBI has kept the 90-day norm."
         },
         {
           "q": "Under the current PCA framework for banks, which is NOT a trigger?",
           "options": [
-            "Leverage ratio",
-            "Return on assets",
+            "Capital ratio",
             "Net NPA ratio",
-            "Capital ratio"
+            "Leverage ratio",
+            "Return on assets"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Profitability was removed in the 2021 revision."
         },
         {
@@ -1296,8 +1334,8 @@
           "options": [
             "doubtful",
             "a loss asset",
-            "special mention",
-            "substandard"
+            "substandard",
+            "special mention"
           ],
           "answer": 0,
           "why": "It stays substandard only up to 12 months."
@@ -1305,9 +1343,9 @@
         {
           "q": "The leverage ratio was added to Basel III mainly because",
           "options": [
+            "deposits were uninsured",
             "banks held too much gold",
             "LCR was too strict",
-            "deposits were uninsured",
             "risk weights can understate true risk"
           ],
           "answer": 3,
@@ -1316,23 +1354,23 @@
         {
           "q": "Which is INCORRECT about AT1 bonds?",
           "options": [
+            "They count towards Tier 1 capital",
             "They have a fixed maturity of 5 years",
             "Coupon payment can be skipped",
-            "They can be written down or converted",
-            "They count towards Tier 1 capital"
+            "They can be written down or converted"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "AT1 bonds are perpetual, though the issuer may hold a call option."
         },
         {
           "q": "NSFR is designed to reduce",
           "options": [
-            "cyber risk",
-            "credit risk of large borrowers",
             "foreign exchange exposure",
-            "over-reliance on short-term funding over a one-year horizon"
+            "credit risk of large borrowers",
+            "over-reliance on short-term funding over a one-year horizon",
+            "cyber risk"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "LCR handles the 30-day horizon."
         }
       ]
@@ -1422,64 +1460,64 @@
           "q": "A company has 55% of its assets in financial assets, and 45% of its gross income comes from them. Under the principal business test it is",
           "options": [
             "a core investment company",
-            "not an NBFC",
+            "an NBFC",
             "a Middle Layer NBFC",
-            "an NBFC"
+            "not an NBFC"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Both conditions must be above 50%."
         },
         {
           "q": "From June 2026 an NBFC enters the Upper Layer when its assets reach",
           "options": [
-            "₹1,000 crore",
-            "₹50,000 crore",
             "₹1,00,000 crore",
-            "₹2,50,000 crore"
+            "₹50,000 crore",
+            "₹2,50,000 crore",
+            "₹1,000 crore"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "₹1,000 crore is the Middle Layer line for non-deposit NBFCs."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
             "Some NBFCs may accept term deposits",
-            "NBFCs can lend and invest",
             "NBFCs are registered under the RBI Act",
-            "NBFCs can accept savings deposits repayable on demand"
+            "NBFCs can accept savings deposits repayable on demand",
+            "NBFCs can lend and invest"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "Demand deposits are only for banks."
         },
         {
           "q": "Consider:\n1. All deposit-taking NBFCs are at least in the Middle Layer.\n2. The Top Layer should ideally be empty.\n3. NBFC deposits are insured up to ₹5 lakh.\nWhich are correct?",
           "options": [
-            "1 and 2 only",
-            "1 and 3 only",
             "1, 2 and 3",
-            "2 and 3 only"
+            "1 and 2 only",
+            "2 and 3 only",
+            "1 and 3 only"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "DICGC cover is for bank deposits."
         },
         {
           "q": "An NBFC-MFI must hold microfinance loans of at least this share of its total assets:",
           "options": [
-            "50%",
-            "85%",
             "60%",
-            "75%"
+            "75%",
+            "85%",
+            "50%"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "Cut from 75% in June 2025."
         },
         {
           "q": "Which is INCORRECT about a microfinance loan?",
           "options": [
-            "There is no RBI ceiling on the interest rate",
+            "Annual household income is up to ₹3 lakh",
             "It must be backed by gold",
             "Repayments are capped at 50% of household income",
-            "Annual household income is up to ₹3 lakh"
+            "There is no RBI ceiling on the interest rate"
           ],
           "answer": 1,
           "why": "Microfinance loans are collateral-free."
@@ -1487,23 +1525,23 @@
         {
           "q": "An investment company with assets of ₹600 crore uses no public funds and has no customer interface. From 1 July 2026 it",
           "options": [
-            "need not register with RBI",
             "must join the Middle Layer",
             "must list its shares",
+            "need not register with RBI",
             "must become a bank"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "The exemption applies below ₹1,000 crore of assets."
         },
         {
           "q": "An NBFC placed in the Upper Layer must",
           "options": [
-            "convert into a bank",
-            "list its shares within 3 years",
             "stop taking bank loans",
-            "hold a CRR"
+            "convert into a bank",
+            "hold a CRR",
+            "list its shares within 3 years"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "It must also meet a 9% CET1 requirement."
         }
       ]
@@ -1593,20 +1631,20 @@
         {
           "q": "An SM REIT scheme must have assets of",
           "options": [
-            "₹25 crore to below ₹250 crore",
-            "₹500 crore or more",
             "₹50 crore to below ₹500 crore",
-            "₹100 crore to below ₹1,000 crore"
+            "₹100 crore to below ₹1,000 crore",
+            "₹25 crore to below ₹250 crore",
+            "₹500 crore or more"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "₹500 crore and above is a regular REIT."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "Infrastructure funds are Category I",
-            "Category III AIFs may use leverage",
             "Private equity funds are Category II",
+            "Category III AIFs may use leverage",
+            "Infrastructure funds are Category I",
             "Category II AIFs may use leverage like hedge funds"
           ],
           "answer": 3,
@@ -1615,67 +1653,67 @@
         {
           "q": "A large value fund for accredited investors now needs a minimum of",
           "options": [
-            "₹25 crore per investor",
             "₹10 crore per investor",
+            "₹25 crore per investor",
             "₹70 crore per investor",
             "₹1 crore per investor"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The third AIF amendment of 2025 cut it."
         },
         {
           "q": "Consider:\n1. A REIT must distribute at least 90% of net distributable cash flow.\n2. An SM REIT must have at least 200 unitholders.\n3. An SM REIT may put 20% in under-construction property.\nWhich are correct?",
           "options": [
-            "1, 2 and 3",
-            "1 and 3 only",
             "2 and 3 only",
-            "1 and 2 only"
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "SM REITs need at least 95% in completed, revenue-generating assets."
         },
         {
           "q": "Fund assets are ₹110 crore, liabilities ₹10 crore and units 5 crore. NAV per unit is",
           "options": [
-            "₹18",
             "₹20",
+            "₹18",
             "₹22",
             "₹24"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "(110 − 10) ÷ 5."
         },
         {
           "q": "In a mutual fund, investors' interests are watched over mainly by the",
           "options": [
             "registrar",
-            "broker",
             "trustees",
+            "broker",
             "sponsor"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "The AMC manages money under their oversight."
         },
         {
           "q": "From 1 January 2026, for mutual fund investment limits, REIT units are treated as",
           "options": [
-            "equity-related instruments",
             "money market instruments",
             "debt instruments",
+            "equity-related instruments",
             "commodities"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "InvIT units remain hybrid."
         },
         {
           "q": "Which is INCORRECT about ETFs?",
           "options": [
             "Many track an index",
-            "They can only be bought from the AMC at day-end NAV",
             "Their price can differ from NAV",
-            "They trade on stock exchanges"
+            "They trade on stock exchanges",
+            "They can only be bought from the AMC at day-end NAV"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Day-end NAV dealing describes ordinary index funds."
         }
       ]
@@ -1776,9 +1814,9 @@
           "q": "A listed company's plant is hit by a fire caused by a neighbour. Under LODR Regulation 30, the disclosure time limit for an event not arising from within the company is",
           "options": [
             "48 hours",
-            "12 hours",
+            "30 minutes",
             "24 hours",
-            "30 minutes"
+            "12 hours"
           ],
           "answer": 2,
           "why": "Twelve hours is for events arising from within the company."
@@ -1786,9 +1824,9 @@
         {
           "q": "Which statement on SAST is INCORRECT?",
           "options": [
+            "Holding 25% triggers an open offer",
             "Gaining control triggers an open offer",
             "Creeping acquisition is limited to 5% in a financial year",
-            "Holding 25% triggers an open offer",
             "An open offer must be for at least 20% of shares"
           ],
           "answer": 3,
@@ -1797,32 +1835,32 @@
         {
           "q": "Educational content on stock markets may now use price data that is at least",
           "options": [
-            "6 months old",
-            "1 day old",
+            "3 months old",
             "30 days old",
-            "3 months old"
+            "6 months old",
+            "1 day old"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "SEBI cut the lag from three months in 2026."
         },
         {
           "q": "Consider:\n1. Each retail algo order must carry an identifier.\n2. The broker is responsible for algos offered through it.\n3. Every retail algo must be registered, whatever its speed.\nWhich are correct?",
           "options": [
+            "1 and 2 only",
             "1 and 3 only",
             "2 and 3 only",
-            "1, 2 and 3",
-            "1 and 2 only"
+            "1, 2 and 3"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "Self-made algos within 10 orders per second need no separate registration."
         },
         {
           "q": "The trading window for insiders reopens after results are made public in",
           "options": [
-            "24 hours",
+            "7 days",
             "48 hours",
-            "2 hours",
-            "7 days"
+            "24 hours",
+            "2 hours"
           ],
           "answer": 1,
           "why": "It closes from the end of the quarter."
@@ -1831,9 +1869,9 @@
           "q": "A board meeting ends at 5:30 pm, after trading hours, and approves a bonus issue. Disclosure is due within",
           "options": [
             "3 hours",
-            "30 minutes",
+            "24 hours",
             "12 hours",
-            "24 hours"
+            "30 minutes"
           ],
           "answer": 0,
           "why": "Thirty minutes applies if the meeting ends during trading hours or shortly before trading begins."
@@ -1841,23 +1879,23 @@
         {
           "q": "Which is INCORRECT about minimum public shareholding after March 2026?",
           "options": [
-            "Large companies get longer to reach 25%",
-            "The 25% requirement has been abolished",
             "Very large companies can list with a smaller public offer",
-            "A company with post-issue capital up to ₹1,600 crore must offer 25%"
+            "A company with post-issue capital up to ₹1,600 crore must offer 25%",
+            "The 25% requirement has been abolished",
+            "Large companies get longer to reach 25%"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "Only the entry level and time allowed were relaxed."
         },
         {
           "q": "An investor holding 30% buys 4% in May and 2% more in December of the same financial year. The investor",
           "options": [
-            "must make an open offer",
+            "needs only a disclosure",
             "must sell the extra 1%",
             "can wait until 35%",
-            "needs only a disclosure"
+            "must make an open offer"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "The total of 6% crosses the 5% creeping limit."
         },
         {
@@ -1874,12 +1912,12 @@
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "Possession of UPSI can make a person an insider",
             "UPSI is information likely to affect price once public",
+            "A person who is not an employee can never be an insider",
             "A trading plan is a permitted route for insiders",
-            "A person who is not an employee can never be an insider"
+            "Possession of UPSI can make a person an insider"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "Anyone with access to UPSI, such as a banker or auditor, can be an insider."
         }
       ]
@@ -1958,89 +1996,89 @@
         {
           "q": "The digital rupee is a liability of",
           "options": [
-            "commercial banks",
-            "the Finance Ministry",
             "the RBI",
-            "NPCI"
+            "NPCI",
+            "commercial banks",
+            "the Finance Ministry"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "A bank balance used through UPI is the bank's liability."
         },
         {
           "q": "Which statement on account aggregators is INCORRECT?",
           "options": [
             "They connect data providers and users",
-            "They can store and sell customer data",
+            "They need customer consent",
             "They are licensed as NBFCs by RBI",
-            "They need customer consent"
+            "They can store and sell customer data"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "They are data-blind and only transfer encrypted information."
         },
         {
           "q": "Since 1 April 2026, a domestic digital payment normally needs",
           "options": [
-            "two different factors, one of them dynamic",
             "a biometric only",
             "one OTP only",
+            "two different factors, one of them dynamic",
             "a physical signature"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Factors are something you know, have or are."
         },
         {
           "q": "Consider:\n1. UPI Lite works without a PIN for small payments.\n2. UPI 123Pay is meant for feature phones.\n3. UPI is operated by SEBI.\nWhich are correct?",
           "options": [
-            "1, 2 and 3",
-            "1 and 3 only",
             "2 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 and 3 only"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "NPCI operates UPI under RBI oversight."
         },
         {
           "q": "A platform that lets MSMEs sell their unpaid invoices to financiers by auction is",
           "options": [
+            "OCEN",
             "PIDF",
             "ONDC",
-            "TReDS",
-            "OCEN"
+            "TReDS"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "It speeds up cash for small suppliers."
         },
         {
           "q": "Under RBI's digital lending rules, a loan must be",
           "options": [
-            "given only in cash",
             "paid directly into the borrower's bank account",
-            "kept in a wallet of the lending app",
-            "routed through the app's own account"
+            "routed through the app's own account",
+            "given only in cash",
+            "kept in a wallet of the lending app"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "This stops outside apps from handling the money."
         },
         {
           "q": "Which is INCORRECT about a regulatory sandbox?",
           "options": [
-            "It helps regulators learn",
+            "It gives permanent exemption from all rules",
             "Tests involve limited users",
             "It lets firms test products live",
-            "It gives permanent exemption from all rules"
+            "It helps regulators learn"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "Relaxations are limited and temporary."
         },
         {
           "q": "A fintech gives a lender a default loss guarantee. RBI caps it at this share of the loan portfolio:",
           "options": [
-            "5%",
             "10%",
             "20%",
-            "50%"
+            "50%",
+            "5%"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "The cap keeps credit risk with the regulated lender."
         }
       ]
@@ -2134,67 +2172,67 @@
         {
           "q": "Total priority sector target for a small finance bank is",
           "options": [
-            "60% of ANBC",
             "40% of ANBC",
+            "60% of ANBC",
             "75% of ANBC",
             "50% of ANBC"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Reduced from 75% with effect from 2025–26."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "Shortfall can be placed in RIDF",
             "Agriculture target is 18%",
-            "Weaker sections target is 12%",
-            "A PSLC transfers credit risk to the buyer"
+            "Shortfall can be placed in RIDF",
+            "A PSLC transfers credit risk to the buyer",
+            "Weaker sections target is 12%"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "Loans stay on the seller's books."
         },
         {
           "q": "A bank's ANBC is ₹1,000 crore. Its small and marginal farmer target is",
           "options": [
             "₹75 crore",
-            "₹100 crore",
             "₹180 crore",
-            "₹120 crore"
+            "₹120 crore",
+            "₹100 crore"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "10% of ANBC, within the 18% for agriculture."
         },
         {
           "q": "Which scheme gives LIFE cover of ₹2 lakh for ₹436 a year?",
           "options": [
-            "Atal Pension Yojana",
-            "PM Suraksha Bima Yojana",
+            "PM Jan Dhan Yojana",
             "PM Jeevan Jyoti Bima Yojana",
-            "PM Jan Dhan Yojana"
+            "Atal Pension Yojana",
+            "PM Suraksha Bima Yojana"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Suraksha Bima covers accidents only, for ₹20."
         },
         {
           "q": "Consider:\n1. In RBI's Financial Inclusion Index, usage has the highest weight.\n2. The index uses 2017 as its base year.\n3. It covers banking, investment, insurance, postal and pension data.\nWhich are correct?",
           "options": [
-            "2 and 3 only",
+            "1 and 3 only",
             "1 and 2 only",
             "1, 2 and 3",
-            "1 and 3 only"
+            "2 and 3 only"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "The index has no base year."
         },
         {
           "q": "The SHG–bank linkage programme was started by",
           "options": [
+            "SIDBI",
             "RBI's MPC",
             "NABARD",
-            "SEBI",
-            "SIDBI"
+            "SEBI"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "The pilot began in 1992."
         },
         {
@@ -2211,12 +2249,12 @@
         {
           "q": "The shareholding of an RRB between Centre, sponsor bank and state is",
           "options": [
-            "50 : 15 : 35",
             "51 : 34 : 15",
-            "50 : 35 : 15",
-            "35 : 50 : 15"
+            "50 : 15 : 35",
+            "35 : 50 : 15",
+            "50 : 35 : 15"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "The sponsor bank holds more than the state."
         }
       ]
@@ -2295,30 +2333,30 @@
         {
           "q": "An investor has long-term gains of ₹3.25 lakh on listed shares in the year. Tax before cess is",
           "options": [
-            "₹25,000",
-            "₹40,625",
             "₹20,000",
+            "₹40,625",
+            "₹25,000",
             "₹65,000"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "(3.25 − 1.25) lakh × 12.5%."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
-            "Cess is outside the divisible pool",
-            "The award period is 2026–31",
             "Contribution to GDP is a new criterion",
-            "The 16th Finance Commission raised states' share to 50%"
+            "The 16th Finance Commission raised states' share to 50%",
+            "The award period is 2026–31",
+            "Cess is outside the divisible pool"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "The share stays at 41%. Some states had asked for 50%."
         },
         {
           "q": "STT on the sale of an option from 1 April 2026 is charged on",
           "options": [
-            "the contract value, at 0.1%",
             "the strike price, at 0.05%",
+            "the contract value, at 0.1%",
             "the premium, at 0.15%",
             "the profit, at 20%"
           ],
@@ -2328,56 +2366,56 @@
         {
           "q": "Consider, on GST voting:\n1. The Centre has one-third weight.\n2. Decisions need a simple majority.\n3. The Union Finance Minister chairs the Council.\nWhich are correct?",
           "options": [
-            "2 and 3 only",
             "1 and 3 only",
+            "1, 2 and 3",
             "1 and 2 only",
-            "1, 2 and 3"
+            "2 and 3 only"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Three-fourths of weighted votes of members present are needed."
         },
         {
           "q": "Tax before cess on a resident's normal income of ₹16 lakh in the new regime, FY 2026–27, is",
           "options": [
-            "₹2,40,000",
+            "₹1,80,000",
             "₹60,000",
-            "₹1,20,000",
-            "₹1,80,000"
+            "₹2,40,000",
+            "₹1,20,000"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "4 lakh at 5%, 4 lakh at 10% and 4 lakh at 15%."
         },
         {
           "q": "In the 16th Finance Commission formula, the highest weight goes to",
           "options": [
+            "area",
             "income distance",
             "contribution to GDP",
-            "population",
-            "area"
+            "population"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "It has 42.5%, against 17.5% for population."
         },
         {
           "q": "Which is INCORRECT about GST in 2026?",
           "options": [
+            "There is a standard 12% slab",
             "It is levied on supply",
             "Tax goes to the state where goods are consumed",
-            "There is a 40% rate for select goods",
-            "There is a standard 12% slab"
+            "There is a 40% rate for select goods"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "The 12% and 28% slabs ended on 22 September 2025."
         },
         {
           "q": "Buyback proceeds received by shareholders are, after Budget 2026, taxed as",
           "options": [
-            "business income of the company",
-            "capital gains",
             "exempt income",
-            "dividend"
+            "business income of the company",
+            "dividend",
+            "capital gains"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "From October 2024 until this change they were treated as dividend."
         }
       ]
@@ -2465,89 +2503,89 @@
         {
           "q": "Fiscal deficit is ₹16 lakh crore and interest payments are ₹12 lakh crore. Primary deficit is",
           "options": [
-            "₹4 lakh crore",
             "₹12 lakh crore",
+            "₹4 lakh crore",
             "₹16 lakh crore",
             "₹28 lakh crore"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Fiscal deficit less interest."
         },
         {
           "q": "Which statement is INCORRECT?",
           "options": [
             "Interest paid is revenue expenditure",
-            "Market borrowing is a debt capital receipt",
             "Disinvestment proceeds are non-debt capital receipts",
-            "Disinvestment proceeds reduce the revenue deficit"
+            "Disinvestment proceeds reduce the revenue deficit",
+            "Market borrowing is a debt capital receipt"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "They are capital receipts, so the revenue deficit is untouched."
         },
         {
           "q": "In India's CPI series with base 2024, the weight of food and beverages is about",
           "options": [
             "24.38%",
-            "36.75%",
+            "45.86%",
             "54.18%",
-            "45.86%"
+            "36.75%"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "45.86% belonged to the 2012 series."
         },
         {
           "q": "Consider:\n1. WPI now has base 2022–23.\n2. GDP deflator excludes imported goods.\n3. CPI is released by RBI.\nWhich are correct?",
           "options": [
+            "1 and 2 only",
             "1, 2 and 3",
             "1 and 3 only",
-            "1 and 2 only",
             "2 and 3 only"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "The National Statistics Office releases CPI."
         },
         {
           "q": "Nominal GDP is ₹330 lakh crore and real GDP ₹300 lakh crore. The deflator is",
           "options": [
             "130",
-            "90.9",
             "100",
-            "110"
+            "110",
+            "90.9"
           ],
-          "answer": 3,
+          "answer": 2,
           "why": "330 ÷ 300 × 100."
         },
         {
           "q": "Budget 2026–27 set the fiscal deficit at",
           "options": [
+            "4.9% of GDP",
             "4.3% of GDP",
             "5.6% of GDP",
-            "4.9% of GDP",
             "3.0% of GDP"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "It followed a revised 4.4% for 2025–26."
         },
         {
           "q": "Core inflation leaves out",
           "options": [
             "housing",
-            "imported goods",
             "food and fuel",
+            "imported goods",
             "services"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "These are the most volatile parts."
         },
         {
           "q": "Which is INCORRECT about the effective revenue deficit?",
           "options": [
-            "It removes grants for creating capital assets",
             "It is always higher than the revenue deficit",
-            "It helps show true consumption spending",
-            "It was introduced in Budget 2011–12"
+            "It was introduced in Budget 2011–12",
+            "It removes grants for creating capital assets",
+            "It helps show true consumption spending"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "It subtracts grants, so it is equal to or lower than the revenue deficit."
         }
       ]
@@ -2630,23 +2668,23 @@
         {
           "q": "Risk-free rate 6%, market return 12%, beta 1.2. Cost of equity is",
           "options": [
+            "12.0%",
             "14.4%",
             "13.2%",
-            "12.0%",
             "20.4%"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "6 + 1.2 × (12 − 6)."
         },
         {
           "q": "Equity 60% at 15%, debt 40% at 10% before tax, tax rate 25%. WACC is",
           "options": [
-            "12%",
             "12.5%",
+            "11%",
             "13%",
-            "11%"
+            "12%"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "0.6 × 15 + 0.4 × 7.5."
         },
         {
@@ -2663,67 +2701,67 @@
         {
           "q": "Outlay ₹1,000 now, one inflow of ₹1,320 after 2 years. At 10%, NPV is about",
           "options": [
-            "₹120",
-            "₹200",
             "₹320",
-            "₹91"
+            "₹91",
+            "₹120",
+            "₹200"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "1,320 ÷ 1.21 = 1,090.9."
         },
         {
           "q": "Consider:\n1. Beta measures systematic risk.\n2. Diversification removes systematic risk.\n3. The market portfolio has a beta of 1.\nWhich are correct?",
           "options": [
-            "1, 2 and 3",
-            "2 and 3 only",
             "1 and 3 only",
-            "1 and 2 only"
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "Diversification removes only unsystematic risk."
         },
         {
           "q": "Tobin's q is 1.4. The theory suggests a firm should",
           "options": [
             "sell its assets",
-            "invest in new capital",
+            "stop issuing shares",
             "buy other firms instead of building",
-            "stop issuing shares"
+            "invest in new capital"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "The market values its capital above what it costs to replace."
         },
         {
           "q": "The dividend expected next year is ₹5, the price ₹100, and growth 6%. Cost of equity is",
           "options": [
-            "11%",
-            "6%",
+            "5%",
             "11.3%",
-            "5%"
+            "11%",
+            "6%"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "5 ÷ 100 + 6%. The dividend given is already D₁."
         },
         {
           "q": "Which cash flow should be LEFT OUT when evaluating a project?",
           "options": [
-            "Release of working capital at the end",
             "Tax saved on depreciation",
-            "Rent lost by using own building",
-            "Market survey fee already paid"
+            "Market survey fee already paid",
+            "Release of working capital at the end",
+            "Rent lost by using own building"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "It is a sunk cost."
         },
         {
           "q": "Which is INCORRECT about payback period?",
           "options": [
-            "It ignores cash flows after payback",
+            "It favours liquidity",
             "It is easy to calculate",
-            "It measures total profitability",
-            "It favours liquidity"
+            "It ignores cash flows after payback",
+            "It measures total profitability"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "It says how fast money returns, not how much is earned."
         }
       ]

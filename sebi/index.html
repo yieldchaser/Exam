@@ -241,7 +241,21 @@
   .dr-body table { font-size: 13px; table-layout: fixed; border: 1px solid var(--border); }
   .dr-body th, .dr-body td { white-space: normal; overflow-wrap: anywhere; }
   .dr-body th:nth-child(1) { width: 33%; } .dr-body th:nth-child(3) { width: 29%; }
-  @media (max-width: 480px) { .dr-body th, .dr-body td { padding: 8px 6px; hyphens: auto; } .dr-body td { font-size: 12.5px; } }
+  @media (max-width: 480px) { .dr-body th, .dr-body td { padding: 8px 6px; -webkit-hyphens: auto; hyphens: auto; } .dr-body td { font-size: 12.5px; } }
+  /* Narrow phones: one table row becomes a stacked block, so long words are never split. */
+  @media (max-width: 380px) {
+    .dr-body table:not(.keep) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .dr-body table:not(.keep), .dr-body table:not(.keep) tbody, .dr-body table:not(.keep) tr, .dr-body table:not(.keep) td { display: block; width: auto; }
+    .dr-body table:not(.keep) tr { padding: 9px 10px; border-top: 1px solid var(--border); }
+    .dr-body table:not(.keep) tr:first-child { border-top: 0; }
+    .dr-body table:not(.keep) td, .dr-body table:not(.keep) tr:nth-child(even) td { padding: 1px 0; border: 0; background: none; font-size: 13.5px; -webkit-hyphens: manual; hyphens: manual; }
+    .dr-body table:not(.keep) td:nth-child(3) { color: var(--muted); font-size: 12.5px; }
+  }
+  .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
+  .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
+  .mk-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--border); font-size: 13px; }
+  @media (max-width: 380px) { .dr-head { gap: 8px; padding-left: 12px; padding-right: 12px; } .dr-head .btn { padding-left: 10px; padding-right: 10px; } }
+  #p2Mock { scroll-margin-top: 70px; }
   .mcq { border: 1px solid var(--border); border-radius: 9px; padding: 12px; margin-bottom: 10px; }
   .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; }
   .mcq-o {
@@ -502,6 +516,12 @@
       <div id="arModel"></div>
     </div>
 
+    <div class="card" id="p2Mock">
+      <div class="card-title">Paper 2 Full Mock (100 Qs &middot; 40 min &middot; &minus;0.25 neg)</div>
+      <div class="card-sub">Draws from all 84 topics: Finance 25, Commerce 18, Companies Act 17, Costing 15, Economics 13, Management 12. Questions you have not met in an earlier mock come first. Answers save as you go, so you can resume if the page closes, but the clock keeps running.</div>
+      <div id="p2MockBody"></div>
+    </div>
+
     <div class="card">
       <div class="card-title">Phase 1 Speed Rebuild Tracker</div>
       <div class="card-sub">30 minutes a day. Phase 1 carries 0% final weight, so the aim is to pass, not to score. Pass bars: Paper 1 at 30/100, Paper 2 at 40/100, <strong>and 80/200 in aggregate</strong>. Scoring only 30 + 40 would fail the aggregate.</div>
@@ -511,7 +531,8 @@
 
     <div class="card" id="p1Drills">
       <div class="card-title">Phase 1 Speed Drills</div>
-      <div class="card-sub">5 sets of 20 questions in 10 minutes: quadratics and approximation, wrong number series, data interpretation, and one puzzle. That is 30 seconds a question, tighter than the real paper. Wrong answers cost a quarter mark. The answer key opens when you finish.</div>
+      <div class="card-sub">5 sets of 20 questions: arithmetic and approximation, wrong number series, data interpretation, and one puzzle. Wrong answers cost a quarter mark. The answer key opens when you finish.</div>
+      <div class="seg-row" id="p1Pace"></div>
       <div class="seg-row" id="p1DrillBtns" style="margin-bottom:0;"></div>
     </div>
   </section>
@@ -617,7 +638,7 @@
     const pick = k => isObj(raw[k]) ? raw[k] : {};
     return Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
-      phase1: pick('phase1'), traps: pick('traps'), mcq: pick('mcq'),
+      phase1: pick('phase1'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
@@ -878,18 +899,20 @@
   const pillarKey = tid => tid.split('-')[0];
   const hasNotes = tid => pillarKey(tid) in NOTE_FILES;
   const mcqBest = tid => { const b = state.mcq[tid]; return isObj(b) && Number(b.total) ? ` · Best ${Number(b.best) || 0}/${Number(b.total)}` : ''; };
+  function loadNotes(key) {
+    return NOTES[key] = NOTES[key] || fetch(`./data/${NOTE_FILES[key]}.json`, { cache: 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch(err => { delete NOTES[key]; throw err; });
+  }
   function openStudy(tid) {
+    drill = mock = null;
     drTid = tid; drPicks = [];
     const t = PORTAL.micro_topics_84.find(x => x.id === tid);
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${esc(tid)}</div><h2 id="drTitle">${esc(t.title)}</h2></div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading notes…</div>`;
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${esc(tid)}</div><h2 id="drTitle">${esc(t.title)}</h2></div><button class="btn" data-close autofocus>Close</button></div>${mockBack ? '<div style="padding:12px 16px 0;"><button class="btn" data-mback>&larr; Back to mock result</button></div>' : ''}<div class="dr-body" id="drBody">Loading notes…</div>`;
     if (!drawer.open) drawer.showModal();
     document.body.style.overflow = 'hidden';
     drawer.scrollTop = 0;
-    const key = pillarKey(tid);
-    NOTES[key] = NOTES[key] || fetch(`./data/${NOTE_FILES[key]}.json`, { cache: 'no-cache' })
-      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
-    NOTES[key].then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
-      delete NOTES[key];
+    loadNotes(pillarKey(tid)).then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
       const body = document.getElementById('drBody');
       if (body && drTid === tid) body.innerHTML = `<p>Could not load the notes (${esc(err.message)}). Check your connection.</p><button class="btn" data-retry style="margin-top:10px;">Try again</button>`;
     });
@@ -926,11 +949,21 @@
   });
   // --- PHASE 1 SPEED DRILLS: timed, in the same drawer ---
   const DRILL_SETS = ['P1-1', 'P1-2', 'P1-3', 'P1-4', 'P1-5'];
-  let DRILLS = null, drill = null;
+  let DRILLS = null, drill = null, mock = null, mockBack = null;
+  const PACES = { exam: { min: 15, label: '15 min (Exam Pace — 45s/Q)', best: 'best15' }, turbo: { min: 10, label: '10 min (Turbo — 30s/Q)', best: 'best' } };
+  const pace = () => PACES[state.phase1.pace] ? state.phase1.pace : 'exam';
+  const clock = sec => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+  document.getElementById('p1Pace').addEventListener('click', e => {
+    const b = e.target.closest('[data-pace]');
+    if (!b) return;
+    commit(s => { s.phase1 = Object.assign({}, s.phase1, { pace: b.dataset.pace }); });
+    renderDrillBtns();
+  });
   function renderDrillBtns() {
+    document.getElementById('p1Pace').innerHTML = Object.entries(PACES).map(([k, p]) => `<button class="btn" data-pace="${k}" aria-pressed="${k === pace()}">${p.label}</button>`).join('');
     const log = isObj(state.phase1.drills) ? state.phase1.drills : {};
     document.getElementById('p1DrillBtns').innerHTML = DRILL_SETS.map((id, i) => {
-      const b = isObj(log[id]) ? ` · Best ${esc(Number(log[id].best) || 0)}/20` : '';
+      const v = isObj(log[id]) ? log[id][PACES[pace()].best] : null, b = Number.isFinite(v) ? ` · Best ${v}/20` : '';
       return `<button class="btn" data-drill="${id}" aria-haspopup="dialog">Set ${i + 1}${b}</button>`;
     }).join('');
   }
@@ -939,9 +972,9 @@
     if (b) openDrill(b.dataset.drill);
   });
   function openDrill(id) {
-    const me = drill = { id, set: null, qs: [], picks: [], end: 0, timer: null, running: false };
+    const me = drill = { id, pace: pace(), set: null, qs: [], picks: [], end: 0, timer: null, running: false };
     drTid = null;
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Phase 1 speed drill</div><h2 id="drTitle">Set ${DRILL_SETS.indexOf(id) + 1}</h2></div><div class="dq-time" id="dqTime" role="timer">10:00</div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading drill…</div>`;
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Phase 1 speed drill</div><h2 id="drTitle">Set ${DRILL_SETS.indexOf(id) + 1}</h2></div><div class="dq-time" id="dqTime" role="timer">${clock(PACES[me.pace].min * 60)}</div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading drill…</div>`;
     if (!drawer.open) drawer.showModal();
     document.body.style.overflow = 'hidden';
     drawer.scrollTop = 0;
@@ -950,9 +983,9 @@
     DRILLS.then(d => {
       if (drill !== me) return;
       const st = me.set = d.sets.find(x => x.id === id);
-      me.qs = [...st.quad, ...st.series, ...st.di.questions, ...st.puzzle.questions];
+      me.qs = [...st.arith, ...st.series, ...st.di.questions, ...st.puzzle.questions];
       me.picks = me.qs.map(() => null);
-      document.getElementById('drBody').innerHTML = `<h3>20 questions, 10 minutes</h3><p>${esc(st.tip)}</p><button class="btn primary" data-dstart style="margin:14px 0;">Start the clock</button><p class="sub">${esc(d.meta.basis)}</p>`;
+      document.getElementById('drBody').innerHTML = `<h3>20 questions, ${PACES[me.pace].min} minutes</h3><p>${esc(st.tip)}</p><button class="btn primary" data-dstart style="margin:14px 0;">Start the clock</button><p class="sub">${esc(d.meta.basis)}</p>`;
     }).catch(err => {
       DRILLS = null;
       if (drill === me) document.getElementById('drBody').innerHTML = `<p>Could not load the drill (${esc(err.message)}). Check your connection.</p><button class="btn" data-dretry style="margin-top:10px;">Try again</button>`;
@@ -980,13 +1013,13 @@
       return `<div class="mcq" data-i="${k}"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div><div class="mcq-why"></div></div>`;
     }).join('');
     document.getElementById('drBody').innerHTML = `<div id="dqResult" tabindex="-1"></div>
-      <h3>Quadratics and approximation</h3>${block(st.quad)}
+      <h3>Arithmetic and approximation</h3>${block(st.arith)}
       <h3>Wrong number series</h3><p class="sub" style="margin-bottom:8px;">Find the number that breaks the pattern.</p>${block(st.series)}
       <h3>Data interpretation</h3><p style="font-size:14px;margin-bottom:10px;">${esc(st.di.intro)}</p>${st.di.chart ? lineChart(st.di.chart) : ''}${block(st.di.questions)}
       <h3>Puzzle</h3><p style="font-size:14px;margin-bottom:8px;">${esc(st.puzzle.intro)}</p><ul style="margin-bottom:10px;">${st.puzzle.clues.map(c => `<li>${esc(c)}</li>`).join('')}</ul>${block(st.puzzle.questions)}
       <div id="dqSolution"></div>
       <button class="btn primary" data-dfinish style="width:100%;min-height:48px;">Finish and see answers</button>`;
-    drill.end = Date.now() + st.minutes * 60000;
+    drill.end = Date.now() + PACES[drill.pace].min * 60000;
     drill.running = true;
     drill.timer = setInterval(tickDrill, 250);
     drawer.scrollTop = 0;
@@ -995,7 +1028,7 @@
   function tickDrill() {
     if (!drill || !drill.running) return;
     const left = Math.max(0, Math.ceil((drill.end - Date.now()) / 1000)), el = document.getElementById('dqTime');
-    el.textContent = `${String(Math.floor(left / 60)).padStart(2, '0')}:${String(left % 60).padStart(2, '0')}`;
+    el.textContent = clock(left);
     el.classList.toggle('low', left <= 60);
     if (!left) finishDrill(true);
   }
@@ -1017,13 +1050,13 @@
     });
     const score = right - wrong * 0.25;
     const so = set.puzzle.solution;
-    document.getElementById('dqSolution').innerHTML = `<h3>Final arrangement</h3><table style="margin-bottom:14px;"><thead><tr>${so.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${so.rows.map(w => `<tr>${w.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-    document.getElementById('dqResult').innerHTML = `<h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/20</h3><p style="font-size:14px;">${right} right, ${wrong} wrong, ${20 - right - wrong} skipped. Quadratics and approximation ${sec[0]}/5, series ${sec[1]}/5, data ${sec[2]}/5, puzzle ${sec[3]}/5. Short tricks are under each question.</p>`;
+    document.getElementById('dqSolution').innerHTML = `<h3>Final arrangement</h3><table class="keep" style="margin-bottom:14px;"><thead><tr>${so.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${so.rows.map(w => `<tr>${w.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    document.getElementById('dqResult').innerHTML = `<h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/20</h3><p style="font-size:14px;">${right} right, ${wrong} wrong, ${20 - right - wrong} skipped. Arithmetic and approximation ${sec[0]}/5, series ${sec[1]}/5, data ${sec[2]}/5, puzzle ${sec[3]}/5. Short tricks are under each question.</p>`;
     drawer.querySelector('[data-dfinish]').outerHTML = `<button class="btn" data-dagain style="width:100%;min-height:48px;">Try this set again</button>`;
     commit(s => {
       const log = Object.assign({}, isObj(s.phase1.drills) ? s.phase1.drills : {});
-      const prev = isObj(log[id]) ? Number(log[id].best) : NaN;
-      log[id] = { best: Number.isFinite(prev) ? Math.max(prev, score) : score, last: score, at: Date.now() };
+      const key = PACES[drill.pace].best, old = isObj(log[id]) ? log[id] : {};
+      log[id] = Object.assign({}, old, { [key]: Number.isFinite(old[key]) ? Math.max(old[key], score) : score, last: score, at: Date.now() });
       s.phase1 = Object.assign({}, s.phase1, { drills: log });
     });
     drawer.scrollTop = 0;
@@ -1044,9 +1077,193 @@
       b.setAttribute('aria-pressed', drill.picks[i] === k);
     });
   }
-  drawer.addEventListener('cancel', e => { if (!leaveDrill()) e.preventDefault(); });
+  // --- PAPER 2 FULL MOCK: 100 questions drawn from the six notes files ---
+  const MOCK_MIX = { FIN: ['Finance', 25], ACC: ['Commerce', 18], ACT: ['Companies Act', 17], CST: ['Costing', 15], ECO: ['Economics', 13], MGT: ['Management', 12] };
+  const MOCK_MIN = 40, UR_MEDIAN = 78.5, P2_TARGET = 80;
+  const loadAllNotes = () => Promise.all(Object.keys(MOCK_MIX).map(k => loadNotes(k).then(d => [k, d.topics]))).then(Object.fromEntries);
+  const mockHistory = () => (Array.isArray(state.mock.history) ? state.mock.history : []).filter(h => isObj(h) && Number.isFinite(h.score) && Number.isFinite(h.at));
+  const mockActive = () => {
+    const a = state.mock.active;
+    return isObj(a) && Number.isFinite(a.at) && Array.isArray(a.items) && Array.isArray(a.picks) && a.items.length === 100 && a.picks.length === 100 ? a : null;
+  };
+  const gapText = (score, bar) => score >= bar ? `${score - bar} above` : `${bar - score} short`;
+  const mockDate = at => new Date(at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+  function shuffle(a) {
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  function renderMockCard() {
+    const a = mockActive(), h = mockHistory();
+    const left = a ? Math.ceil((a.at + MOCK_MIN * 60000 - Date.now()) / 60000) : 0;
+    document.getElementById('p2MockBody').innerHTML = `
+      <button class="btn primary" data-mock-open style="min-height:44px;">${!a ? 'Start a full mock' : left > 0 ? `Resume mock (${left} min left)` : 'See the result of your last mock'}</button>
+      ${h.length ? `<div style="margin-top:12px;"><strong style="font-size:13px;">Mock history · ${h.length} taken · Best ${Math.max(...h.map(x => x.score))}/100</strong>${h.slice(-5).reverse().map(x => `
+        <div class="mk-row"><span><strong>${x.score}/100</strong> on ${mockDate(x.at)}<br>${gapText(x.score, UR_MEDIAN)} vs Top-10 median</span>${Array.isArray(x.log) ? `<button class="btn" data-mock-review="${x.at}">Review</button>` : ''}</div>`).join('')}</div>` : ''}`;
+  }
+  document.getElementById('p2MockBody').addEventListener('click', e => {
+    const v = e.target.closest('[data-mock-review]');
+    if (v) showMockResult(Number(v.dataset.mockReview));
+    else if (e.target.closest('[data-mock-open]')) openMock();
+  });
+  // Spread each pillar over its topics, unseen questions first, with Tier S slightly favoured.
+  function drawMock(N) {
+    const tier = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.tier === 'S' ? 0 : t.tier === 'A' ? 0.25 : 0.5]));
+    const used = Object.assign({}, isObj(state.mock.used) ? state.mock.used : {}), items = [];
+    Object.entries(MOCK_MIX).forEach(([k, [, n]]) => {
+      const rows = Object.entries(N[k]).map(([t, d]) => {
+        const seen = new Set(Array.isArray(used[t]) ? used[t] : []), all = shuffle(d.mcqs.map((_, i) => i));
+        const fresh = all.filter(i => !seen.has(i));
+        return { t, n: 0, fresh: fresh.length, q: fresh.concat(all.filter(i => seen.has(i))) };
+      });
+      const recycle = rows.reduce((a, x) => a + x.fresh, 0) <= n, got = [];
+      for (let c = 0; c < n; c++) {
+        const rank = new Map(rows.map(x => [x, Math.random() + tier[x.t]]));
+        const x = rows.filter(y => y.q.length).sort((a, b) => (b.fresh > 0) - (a.fresh > 0) || a.n - b.n || rank.get(a) - rank.get(b))[0];
+        got.push([x.t, x.q.shift()]); x.n++; x.fresh--;
+      }
+      if (recycle) rows.forEach(x => { delete used[x.t]; });
+      got.forEach(([t, i]) => { used[t] = (Array.isArray(used[t]) ? used[t] : []).concat(i); });
+      items.push(...got);
+    });
+    return { items: shuffle(items), used };
+  }
+  function mockFrame(title, right) {
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">Paper 2</div><h2 id="drTitle">${title}</h2></div>${right}<button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading questions…</div>`;
+    if (!drawer.open) drawer.showModal();
+    document.body.style.overflow = 'hidden';
+    drawer.scrollTop = 0;
+  }
+  function mockFail(me, err) {
+    if (mock === me) document.getElementById('drBody').innerHTML = `<p>Could not load the questions (${esc(err.message)}). Check your connection.</p><button class="btn" data-mretry style="margin-top:10px;">Try again</button>`;
+  }
+  function openMock() {
+    drill = drTid = null;
+    const me = mock = { running: false, open: openMock };
+    mockFrame('Mock', `<div class="dq-time" id="mkTime" role="timer">${clock(MOCK_MIN * 60)}</div>`);
+    loadAllNotes().then(N => {
+      if (mock !== me) return;
+      me.N = N;
+      const a = mockActive();
+      if (a && a.items.every(x => Array.isArray(x) && MOCK_MIX[pillarKey(String(x[0]))] && N[pillarKey(x[0])][x[0]] && N[pillarKey(x[0])][x[0]].mcqs[x[1]])) { runMock(a); return; }
+      document.getElementById('drBody').innerHTML = `<h3>100 questions, 40 minutes</h3><p style="font-size:14px;">+1 for a right answer, &minus;0.25 for a wrong one, 0 if skipped. That is 24 seconds a question. Top-10 UR median: ${UR_MEDIAN}. Your target: ${P2_TARGET}.</p><button class="btn primary" data-mstart style="margin:14px 0;min-height:44px;">Start the clock</button><p class="sub">These are the same questions as the study drawers, so a score on topics you have just drilled will run high. SEBI's own paper will be less familiar.</p>`;
+    }).catch(err => mockFail(me, err));
+  }
+  const mockQ = (N, x) => N[pillarKey(x[0])][x[0]].mcqs[x[1]];
+  function runMock(a) {
+    Object.assign(mock, { at: a.at, items: a.items, picks: a.picks.slice(), end: a.at + MOCK_MIN * 60000, running: true });
+    document.getElementById('drBody').innerHTML = mock.items.map((x, k) => {
+      const q = mockQ(mock.N, x);
+      return `<div class="mcq" data-i="${k}"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${mock.picks[k] === j ? ' sel' : ''}" data-o="${j}" aria-pressed="${mock.picks[k] === j}">${esc(o)}</button>`).join('')}</div>`;
+    }).join('') + '<button class="btn primary" data-mfinish style="width:100%;min-height:48px;">Submit mock</button>';
+    drawer.querySelector('[data-close]').insertAdjacentHTML('beforebegin', '<button class="btn" data-mnext id="mkNext" aria-label="Go to the next unanswered question"></button>');
+    mockProgress();
+    drawer.scrollTop = 0;
+    mock.timer = setInterval(tickMock, 250);
+    tickMock();
+  }
+  function mockProgress() {
+    document.getElementById('mkNext').textContent = `${mock.picks.filter(p => p !== null).length}/100 · Next`;
+  }
+  function tickMock() {
+    if (!mock || !mock.running) return;
+    const left = Math.max(0, Math.ceil((mock.end - Date.now()) / 1000)), el = document.getElementById('mkTime');
+    el.textContent = clock(left);
+    el.classList.toggle('low', left <= 300);
+    if (!left) finishMock(true);
+  }
+  function finishMock(timeUp) {
+    clearInterval(mock.timer);
+    mock.running = false;
+    const { N, items, picks, at } = mock, p = {};
+    let right = 0, wrong = 0;
+    Object.keys(MOCK_MIX).forEach(k => { p[k] = [0, 0, 0]; }); // right, tried, asked
+    items.forEach((x, i) => {
+      const c = p[pillarKey(x[0])];
+      c[2]++;
+      if (picks[i] === null) return;
+      c[1]++;
+      if (picks[i] === mockQ(N, x).answer) { right++; c[0]++; } else wrong++;
+    });
+    commit(s => {
+      const h = (Array.isArray(s.mock.history) ? s.mock.history : []).filter(x => isObj(x) && x.at !== at);
+      h.push({ at, score: right - wrong * 0.25, right, wrong, timeUp, p, log: items.map((x, i) => [x[0], x[1], picks[i]]) });
+      // Full answers stay for the last 5 mocks; scores stay for the last 50.
+      s.mock = Object.assign({}, s.mock, { active: null, history: h.slice(-50).map((x, i, all) => i < all.length - 5 ? Object.assign({}, x, { log: undefined }) : x) });
+    });
+    showMockResult(at);
+  }
+  function showMockResult(at, scroll) {
+    drill = drTid = mockBack = null;
+    const me = mock = { running: false, at, open: () => showMockResult(at) }, h = mockHistory().find(x => x.at === at);
+    if (!h || !Array.isArray(h.log)) { mock = null; renderMockCard(); return; }
+    mockFrame('Mock result', '');
+    loadAllNotes().then(N => {
+      if (mock !== me) return;
+      const title = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.title])), miss = {};
+      const rows = h.log.filter(x => N[pillarKey(x[0])] && N[pillarKey(x[0])][x[0]] && mockQ(N, x));
+      rows.forEach(x => { if (x[2] !== mockQ(N, x).answer) miss[x[0]] = (miss[x[0]] || 0) + 1; });
+      const missed = Object.entries(miss).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+      const skipped = 100 - h.right - h.wrong;
+      const tbl = (cols, body) => `<table class="keep"><thead><tr>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${body.map(w => `<tr>${w.map((c, i) => `<td>${i ? c : `<strong>${c}</strong>`}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      document.getElementById('drBody').innerHTML = `
+        <div id="mkResult" tabindex="-1"><h3>${h.timeUp ? 'Time is up. ' : ''}Score ${h.score}/100</h3><p style="font-size:14px;margin-bottom:12px;">${h.right} right, ${h.wrong} wrong, ${skipped} skipped. Wrong answers cost you ${h.wrong * 0.25} marks.</p></div>
+        ${tbl(['Paper 2 bar', 'Marks', 'You'], [['Top-10 UR median', UR_MEDIAN, gapText(h.score, UR_MEDIAN)], ['Your target', P2_TARGET, gapText(h.score, P2_TARGET)]])}
+        <h3>Accuracy by pillar</h3>${tbl(['Pillar', 'Right', 'Accuracy'], Object.entries(MOCK_MIX).map(([k, [name]]) => { const [r, t, n] = h.p[k]; return [name, `${r}/${n}`, t ? `${Math.round(r * 100 / t)}% of ${t} tried` : 'None tried']; }))}
+        <h3>Topics to study (${missed.length})</h3>${missed.length ? missed.map(([t, n]) => `<button class="btn mk-topic" data-mstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${n} missed</span></button>`).join('') : '<p style="font-size:14px;">None. Every answer was right.</p>'}
+        <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${x[2] === null ? 'Skipped.' : x[2] === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)} (${x[0]})</div></div>`; }).join('')}`;
+      drawer.scrollTop = scroll || 0;
+      if (!scroll) document.getElementById('mkResult').focus({ preventScroll: true });
+    }).catch(err => mockFail(me, err));
+  }
+  const leaveMock = () => !mock || !mock.running || confirm('Close the mock? Your answers are saved and you can resume, but the clock keeps running.');
+  function mockClick(e) {
+    if (e.target.closest('[data-close]') || e.target === drawer) { if (leaveMock()) drawer.close(); return; }
+    if (e.target.closest('[data-mretry]')) { mock.open(); return; }
+    if (e.target.closest('[data-mstart]')) {
+      const a = Object.assign({ at: Date.now(), picks: Array(100).fill(null) }, drawMock(mock.N)), used = a.used;
+      delete a.used;
+      commit(s => { s.mock = Object.assign({}, s.mock, { active: a, used }); });
+      runMock(a);
+      return;
+    }
+    const st = e.target.closest('[data-mstudy]');
+    if (st) { mockBack = { at: mock.at, top: drawer.scrollTop }; openStudy(st.dataset.mstudy); return; }
+    if (!mock.running) return;
+    if (e.target.closest('[data-mfinish]')) {
+      const n = mock.picks.filter(p => p === null).length;
+      if (!n || confirm(`Submit now? ${n} question${n > 1 ? 's are' : ' is'} unanswered.`)) { if (mock.running) finishMock(false); }
+      return;
+    }
+    if (e.target.closest('[data-mnext]')) {
+      // Start below the sticky header and wrap round to the top.
+      const top = drawer.querySelector('.dr-head').getBoundingClientRect().bottom, open = [...drawer.querySelectorAll('.mcq')].filter((_, k) => mock.picks[k] === null);
+      const next = open.find(b => b.getBoundingClientRect().top > top + 20) || open[0] || drawer.querySelector('[data-mfinish]');
+      drawer.scrollTop += next.getBoundingClientRect().top - top - 10;
+      return;
+    }
+    const o = e.target.closest('.mcq-o');
+    if (!o) return;
+    const box = o.closest('.mcq'), i = Number(box.dataset.i), j = Number(o.dataset.o), { at, picks } = mock;
+    picks[i] = picks[i] === j ? null : j;
+    box.querySelectorAll('.mcq-o').forEach((b, k) => {
+      b.classList.toggle('sel', picks[i] === k);
+      b.setAttribute('aria-pressed', picks[i] === k);
+    });
+    mockProgress();
+    commit(s => { if (isObj(s.mock.active) && s.mock.active.at === at) s.mock = Object.assign({}, s.mock, { active: Object.assign({}, s.mock.active, { picks: picks.slice() }) }); });
+  }
+  drawer.addEventListener('cancel', e => { if (!leaveDrill() || !leaveMock()) e.preventDefault(); });
   drawer.addEventListener('close', () => {
     document.body.style.overflow = '';
+    mockBack = null;
+    if (location.hash.startsWith('#topic=')) history.replaceState(null, '', '#vault');
+    if (mock) {
+      clearInterval(mock.timer);
+      mock = null;
+      renderMockCard();
+      document.querySelector('[data-mock-open]').focus({ preventScroll: true });
+      return;
+    }
     if (drill) {
       const id = drill.id;
       clearInterval(drill.timer);
@@ -1062,7 +1279,9 @@
     if (back) back.focus({ preventScroll: true });
   });
   drawer.addEventListener('click', async e => {
+    if (mock) { mockClick(e); return; }
     if (drill) { drillClick(e); return; }
+    if (e.target.closest('[data-mback]')) { showMockResult(mockBack.at, mockBack.top); return; }
     if (e.target === drawer || e.target.closest('[data-close]')) { drawer.close(); return; }
     if (e.target.closest('[data-retry]')) { openStudy(drTid); return; }
     const m = e.target.closest('[data-dlvl]');
@@ -1474,7 +1693,7 @@
       try {
         const parsed = JSON.parse(r.result);
         // A stray JSON file must not wipe saved progress.
-        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
+        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq','mock'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
         const next = normState(parsed);
         commit(s => { Object.keys(s).forEach(k => delete s[k]); Object.assign(s, next); });
         renderFromState();
@@ -1493,6 +1712,7 @@
     renderVault();
     renderFsrs();
     renderPhase1();
+    renderMockCard();
     renderPlan();
     renderTraps();
   }
@@ -1512,10 +1732,21 @@
   function applyHash() {
     const raw = (window.location.hash || '').replace(/^#/, '');
     if (!raw) return;
+    // #topic=FIN-01 opens that topic's study drawer.
+    if (raw.startsWith('topic=')) {
+      const tid = decodeURIComponent(raw.slice(6));
+      if ((drill && drill.running) || (mock && mock.running)) { showToast('Finish or close the running test first'); return; }
+      if (!PORTAL.micro_topics_84.some(t => t.id === tid)) { switchTab('vault', false); showToast('Topic not found'); return; }
+      showTopicCard(tid, true); // no smooth scroll: it would keep moving behind the open drawer
+      mockBack = null;
+      openStudy(tid);
+      return;
+    }
     const [tabPart, qPart] = raw.split('?');
-    if (tabPart === 'p1') {
+    const card = { p1: 'p1Drills', p2: 'p2Mock' }[tabPart];
+    if (card) {
       switchTab('arena', false);
-      setTimeout(() => document.getElementById('p1Drills').scrollIntoView({ block: 'start' }), 60);
+      setTimeout(() => document.getElementById(card).scrollIntoView({ block: 'start' }), 60);
       return;
     }
     if (['audit','vault','fsrs','arena','strategy'].includes(tabPart)) {
@@ -1524,17 +1755,20 @@
     if (qPart) {
       const qp = new URLSearchParams(qPart);
       const tid = qp.get('topic');
-      if (tid) {
-        highlightTopicId = tid;
-        // A filter left on from earlier would hide the linked topic.
-        document.getElementById('vSearch').value = '';
-        ['vPillar','vTier','vOverlap'].forEach(id => { document.getElementById(id).value = 'ALL'; });
-        switchTab('vault', false);
-        renderVault();
-        const el = document.getElementById('topic-' + tid);
-        if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
-      }
+      if (tid) showTopicCard(tid);
     }
+  }
+  function showTopicCard(tid, instant) {
+    highlightTopicId = tid;
+    // A filter left on from earlier would hide the linked topic.
+    document.getElementById('vSearch').value = '';
+    ['vPillar','vTier','vOverlap'].forEach(id => { document.getElementById(id).value = 'ALL'; });
+    switchTab('vault', false);
+    renderVault();
+    const el = document.getElementById('topic-' + tid);
+    if (!el) return;
+    if (instant) el.scrollIntoView({ block: 'center' });
+    else setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
   }
 
   const bar = document.querySelector('.suite-bar'), here = bar.querySelector('a[href="./"]');
@@ -1552,6 +1786,7 @@
       renderFsrs();
       initArena();
       renderPhase1();
+      renderMockCard();
       renderStrategy();
       labelTables();
       applyHash();

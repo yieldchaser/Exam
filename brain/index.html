@@ -224,7 +224,7 @@
         const isInt = String(ch.id || '').startsWith('INT');
         const dUrl = ch.vault_jump
           ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
-          : (isEng ? '../sebi/#arena' : (isInt ? '../sebi/#strategy' : `../sebi/#vault?topic=${encodeURIComponent(ch.id)}`));
+          : (isEng ? '../sebi/#arena' : (isInt ? '../sebi/#strategy' : `../sebi/#topic=${encodeURIComponent(ch.id)}`));
         const anchors = [];
         if (ch.key_hook) anchors.push(ch.key_hook);
         if (ch.upsc_overlap && ch.upsc_overlap !== 'None') anchors.push(`Cross-Exam Overlap: ${ch.upsc_overlap}`);
@@ -749,7 +749,7 @@
 
     const stickyActions = nd.dossierUrl ? (activeExam === 'sebi' ? `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
-        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open in SEBI Hub &rarr;</a>
+        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">${nd.dossierUrl.includes('#topic=') ? 'Open Study Notes &amp; MCQs' : 'Open in SEBI Hub'} &rarr;</a>
         <a class="act-link" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="../sebi/#arena">Descriptive Typing Arena &rarr;</a>
       </div>` : `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">

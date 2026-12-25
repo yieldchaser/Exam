@@ -711,7 +711,7 @@
       "upsc_overlap": "None",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "Matching, Going Concern, Accrual, Conservatism, Materiality; Ind AS 1, 2, 7, 16, 115",
+      "key_hook": "Matching, Going Concern, Accrual, Conservatism, Materiality; Ind AS 1, 2, 7, 16, 115; Ind AS 118 replaces Ind AS 1 from FY 2027–28",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -777,7 +777,7 @@
       "upsc_overlap": "None",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "Current vs Non-Current operating cycle (12m default); Contingent liabilities in Notes",
+      "key_hook": "Current vs Non-Current operating cycle (12m default); Contingent liabilities in Notes; Ind AS 118 replaces Ind AS 1 from FY 2027–28",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1019,7 +1019,7 @@
       "upsc_overlap": "UPSC-Econ",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996; PFRDA wildcard: NPS upper age 85, annuity floor 20% (non-govt)",
+      "key_hook": "FSDC (FM chairs, RBI Gov heads sub-committee); SEBI Act 1992, SCRA 1956, Depositories Act 1996; NPS exit (non-govt, Dec 2025): >₹12L = 80% lump sum + 20% annuity, ≤₹8L = 100%, stay to age 85",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1030,7 +1030,7 @@
       "upsc_overlap": "UPSC-Econ",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "MPC 6 members (3 RBI + 3 Govt, 4% +/-2% CPI); SDF has no collateral; MSF = Repo + 25 bps",
+      "key_hook": "Repo 6.00%, SDF 5.75%, MSF 6.25% (4 Dec 2026); MPC 6 members (3 RBI + 3 Govt, 4% +/-2% CPI); SDF has no collateral; MSF = Repo + 25 bps",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1129,7 +1129,7 @@
       "upsc_overlap": "None",
       "type": "Conceptual",
       "tier": "S",
-      "key_hook": "2025-26 31% Finance surge driver: last 6-9 mo SEBI circulars on LODR, ICDR, PIT, SAST, SM-REITs, T+0, Finfluencers, Algo/F&O; plus SCORES 2.0, SMART ODR, UPI block ASBA",
+      "key_hook": "2025-26 31% Finance surge driver: last 6-9 mo SEBI circulars on LODR, ICDR, PIT, SAST, SM-REITs, T+0, Finfluencers (price data lag now 30 days, was 3 months), Algo/F&O; plus SCORES 2.0, SMART ODR, UPI block ASBA",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -2082,8 +2082,8 @@
       "id": "FC-65",
       "pillar": "Finance",
       "topic": "FIN-01",
-      "q": "PFRDA: NPS upper age, and minimum annuity for non-government vs government subscribers?",
-      "a": "May stay invested up to age 85. At normal exit, at least 20% into annuity for non-government and 40% for government subscribers (December 2025 amendment)."
+      "q": "NPS normal exit for a non-government subscriber: what can be taken as a lump sum at each corpus size, and up to what age can the money stay invested?",
+      "a": "Up to ₹8 lakh: 100%. Above ₹8 lakh to ₹12 lakh: ₹6 lakh, balance by SUR or annuity. Above ₹12 lakh: 80%, with at least 20% in an annuity (government: 60/40). Only 60% is tax-free. Normal exit at 15 years or age 60. Can stay to 85."
     },
     {
       "id": "FC-66",
@@ -3008,7 +3008,7 @@
           ],
           [
             "T02",
-            "PFRDA NPS exit age: this surfaced in SEBI's official Feb 2026 handout. Current rule: stay invested up to 85. Mandatory annuity is 20% for non-government subscribers and 40% for government (Dec 2025 amendment)."
+            "PFRDA NPS exit age: this surfaced in SEBI's official Feb 2026 handout. Current rule (Dec 2025 amendment): stay invested up to 85, not 75. Non-government corpus above ₹12 lakh: 80% lump sum + 20% annuity; up to ₹8 lakh: 100%. Government stays at 60/40. Tax exemption still covers only 60%."
           ],
           [
             "T03",
