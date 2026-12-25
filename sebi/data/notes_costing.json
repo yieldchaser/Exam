@@ -235,6 +235,14 @@
     "CST-02": {
       "title": "Material Costing (EOQ, Reorder/Min/Max Stock Levels, ABC Analysis, VED)",
       "plain": "Order too often and you pay for many orders; order too much and you pay to store it. This topic finds the balance, and the stock level at which to reorder.",
+      "lesson": [
+        "Holding stock costs money (space, interest, damage). Ordering costs money too (paperwork, transport). Big orders cut one and raise the other.",
+        "Economic order quantity (EOQ) is where the two are equal and their total is lowest: √(2AO ÷ C). A = yearly use, O = cost per order, C = cost of holding one unit for a year.",
+        "Example: A 10,000, O ₹50, C ₹4. EOQ = √2,50,000 = 500. That is 20 orders costing 1,000 and an average stock of 250 costing 1,000.",
+        "When to order? Reorder level = maximum use × maximum lead time. Using 100 a day at most, with delivery in 10 days at most: order at 1,000 units.",
+        "Minimum level = reorder level − average use × average lead time. Maximum level = reorder level + order quantity − minimum use × minimum lead time.",
+        "ABC control: a few items (A) hold most of the value, so watch them closely. VED ranks by how vital the item is; FSN by how fast it moves."
+      ],
       "notes": [
         "EOQ balances ordering cost and carrying cost. At EOQ the two annual totals are equal and their sum is lowest.",
         "EOQ assumes steady known demand, constant price, constant costs per order and per unit, and no stock-outs. Purchase price itself is not in the formula.",
@@ -444,6 +452,19 @@
           "answer": 4,
           "why": "Reorder level = 200 × 6 = 1,200. Maximum = 1,200 + 900 − 100 × 4 = 1,700.",
           "x": 1
+        },
+        {
+          "q": "Yearly use is 10,000 units, an order costs ₹50, holding costs ₹4 a unit a year and the price is ₹40. The supplier offers 1% off for orders of 1,000. Holding cost stays the same. What should the firm do?",
+          "options": [
+            "Take it: it saves ₹3,500 a year",
+            "Take it: it saves ₹4,000 a year",
+            "Refuse: it costs ₹500 more a year",
+            "Refuse: EOQ of 500 is always cheapest",
+            "Take it: it saves ₹4,500 a year"
+          ],
+          "answer": 0,
+          "why": "At 500: 1,000 + 1,000 = 2,000. At 1,000: 500 + 2,000 = 2,500. Extra 500 against a price saving of 10,000 × 0.40 = 4,000.",
+          "x": 1
         }
       ],
       "example": {
@@ -459,6 +480,14 @@
     "CST-03": {
       "title": "Labour Costing (Halsey, Rowan, Taylor Differential Piece Rate, Labour Turnover)",
       "plain": "Pay by the hour and workers may slow down; pay by the piece and quality may drop. Bonus plans share the value of time saved between worker and firm.",
+      "lesson": [
+        "Workers can be paid by time (safe, but slow workers earn the same) or by piece (fast, but quality may drop). Incentive plans mix the two.",
+        "All the plans start with a standard time. Finish a 10-hour job in 6 hours and you have saved 4.",
+        "Halsey: time wages + 50% of the time saved. At ₹50 an hour: 300 + ½ × 4 × 50 = ₹400.",
+        "Rowan: time wages + (time saved ÷ standard time) × time wages: 300 + 4/10 × 300 = ₹420.",
+        "The two are equal when exactly half the time is saved. Before that Rowan pays more; after that Halsey pays more.",
+        "Idle time: normal idle time (tea breaks) goes into cost. Abnormal idle time (strike, power cut) goes to costing profit and loss."
+      ],
       "notes": [
         "Halsey pays 50% of time saved. Rowan pays time wages × (time saved ÷ standard time).",
         "Halsey and Rowan bonuses are EQUAL when time taken is 50% of standard. Rowan pays more when less than half the time is saved; Halsey pays more beyond that.",
@@ -656,6 +685,19 @@
           "answer": 1,
           "why": "Rowan pays T/S of the time saved and Halsey pays 1/2. They meet at T = S/2, and T/S falls below 1/2 after that.",
           "x": 1
+        },
+        {
+          "q": "Standard time is 10 hours and the rate ₹50 an hour. Under which saving would Halsey (50%) and Rowan pay the same bonus, and how much is it?",
+          "options": [
+            "5 hours saved; ₹250",
+            "5 hours saved; ₹125",
+            "4 hours saved; ₹100",
+            "6 hours saved; ₹150",
+            "They are never equal"
+          ],
+          "answer": 1,
+          "why": "Halsey: ½ × 5 × 50 = 125. Rowan: 5/10 × (5 × 50) = 125.",
+          "x": 1
         }
       ],
       "example": {
@@ -671,6 +713,14 @@
     "CST-04": {
       "title": "Overheads Allocation, Apportionment & Absorption (Under/Over Absorption)",
       "plain": "Rent and power cannot be traced to one product, so they must be shared out fairly. You estimate a rate at the start of the year, charge it as you go, and correct the gap at the end.",
+      "lesson": [
+        "Direct cost can be traced to one product: its wood, its carpenter. Overhead cannot: factory rent, the supervisor, power. It still has to be shared out.",
+        "Step 1, allocate: a cost that belongs to one department goes there whole.",
+        "Step 2, apportion: a shared cost is split on a fair basis. Rent by floor area, canteen by number of workers, power by machine hours.",
+        "Step 3: service departments (stores, maintenance) make nothing, so pass their cost on to production departments.",
+        "Step 4, absorb: charge it to products at a rate set in advance. Overhead ₹2,00,000 ÷ 10,000 machine hours = ₹20 an hour. A job using 3 hours takes ₹60.",
+        "At year end, actual differs. Charged less than actual is under-absorption; charged more is over-absorption. If the cause is abnormal, send it to costing profit and loss."
+      ],
       "notes": [
         "Allocation charges a WHOLE overhead to one department. Apportionment splits a shared one. Absorption charges it to products.",
         "Primary distribution spreads overhead over all departments. Secondary distribution moves service department cost to production departments.",
@@ -878,6 +928,19 @@
           ],
           "answer": 3,
           "why": "The step method passes costs one way only. The direct method ignores services between service departments.",
+          "x": 1
+        },
+        {
+          "q": "Overhead of ₹60,000 was under-absorbed because a genuine rise in wages was missed in the rate. Output was 8,000 units sold, 1,500 in finished stock and work in progress equal to 500 units. How much is added to closing stocks?",
+          "options": [
+            "₹60,000",
+            "₹9,000",
+            "₹12,000",
+            "₹48,000",
+            "Nil, all goes to costing profit and loss"
+          ],
+          "answer": 2,
+          "why": "Not abnormal, so use a supplementary rate: 60,000 ÷ 10,000 = ₹6. Stocks take 2,000 × 6.",
           "x": 1
         }
       ],
@@ -1097,6 +1160,14 @@
     "CST-06": {
       "title": "Contract Costing (Notional Profit, Escalation Clause, Work Certified)",
       "plain": "A bridge takes years, so waiting until the end to show profit would mislead. This topic decides how much profit to show on work done so far, with a cushion for what may still go wrong.",
+      "lesson": [
+        "A contract is one big job at the customer's site, such as a bridge, often running over several years. Each contract gets its own account.",
+        "An engineer checks progress and certifies work. 'Work certified' is valued at the contract price; 'uncertified' work is at cost.",
+        "The customer pays most of the certified value and keeps back some as retention money until the job proves sound.",
+        "Notional profit = certified + uncertified − cost to date. Certified 60, uncertified 5, cost 50: 15.",
+        "The job is not finished, so the textbook method is cautious. Below 25% complete: take no profit. From 25% to below 50%: ⅓. From 50%: ⅔. Each is then multiplied by cash received ÷ work certified.",
+        "A loss is different: take all of it at once. An escalation clause lets the price rise if material or labour rates rise beyond a set limit. It does not cover the contractor's own waste."
+      ],
       "notes": [
         "Contract costing is job costing on a large scale. Work is done at the customer's site, so most costs are DIRECT.",
         "Notional profit = value of work certified + cost of work uncertified − total cost to date.",
@@ -1279,6 +1350,19 @@
           "answer": 2,
           "why": "The claim is 7% of ₹20 lakh. Extra usage is the contractor's own inefficiency.",
           "x": 1
+        },
+        {
+          "q": "A contract is priced at ₹50 lakh. Cost to date is ₹30 lakh and ₹24 lakh more is needed to finish. How much loss is recognised now?",
+          "options": [
+            "₹2.22 lakh, in proportion to cost",
+            "₹2.67 lakh, being two-thirds",
+            "Nil, until the contract ends",
+            "₹4 lakh, the whole expected loss",
+            "₹1.33 lakh, being one-third"
+          ],
+          "answer": 3,
+          "why": "Total cost 54 against a price of 50. Expected losses are recognised in full at once; the one-third and two-thirds rules are only for profit.",
+          "x": 1
         }
       ],
       "example": {
@@ -1294,6 +1378,14 @@
     "CST-07": {
       "title": "Process Costing (Normal Loss, Abnormal Loss/Gain, Equivalent Production — FIFO/Avg)",
       "plain": "In oil or paint you cannot track one unit, so the cost of each stage is averaged over what comes out. Some loss is expected and good units bear it; any extra loss is shown separately.",
+      "lesson": [
+        "Think of sugar or paint: identical units flow through stages. You cannot cost one unit, so take process cost ÷ units.",
+        "Some input always vanishes (steam, dust). This normal loss is part of the job, so good units carry it. Put in 1,000 units, lose 100, cost ₹18,000 after scrap: 18,000 ÷ 900 = ₹20 each.",
+        "Lose more than normal, and the extra units are abnormal loss. Value them at the same ₹20 and send them to costing profit and loss, less any scrap money. Lose less than normal: abnormal gain.",
+        "At month end some units are half done. Convert them: 200 units that are 40% done equal 80 finished units. These are equivalent units.",
+        "Do it separately for material and for labour and overhead (conversion). Material often goes in at the start, so it is 100% done even when conversion is 40%.",
+        "Then: cost per equivalent unit × equivalent units = value of finished goods and of work in progress."
+      ],
       "notes": [
         "Process costing averages cost over identical units in continuous flow. Output of one process is input to the next.",
         "Normal loss is expected. Good units absorb its cost, and only its scrap value is credited to the process.",
@@ -1488,6 +1580,19 @@
           "answer": 0,
           "why": "Opening work finished 200 × 60% = 120, started and finished 800, closing 150. The total is 1,070. Weighted average gives 1,150.",
           "x": 1
+        },
+        {
+          "q": "800 units are completed and 200 are in closing work in progress: 100% complete for material, 40% for conversion. There is no opening stock or loss. Material cost ₹50,000 and conversion ₹88,000. What is closing work in progress worth?",
+          "options": [
+            "₹27,600",
+            "₹11,040",
+            "₹30,000",
+            "₹12,000",
+            "₹18,000"
+          ],
+          "answer": 4,
+          "why": "Material: 50,000 ÷ 1,000 = 50. Conversion: 88,000 ÷ 880 = 100. So 200 × 50 + 80 × 100.",
+          "x": 1
         }
       ],
       "example": {
@@ -1503,6 +1608,14 @@
     "CST-08": {
       "title": "Joint Products & By-Products (Split-off Point, NRV, Physical Units Method)",
       "plain": "One process sometimes gives several products, as crude oil gives petrol and diesel. Cost before they separate must be split by some rule, but that split should never decide whether to process one of them further.",
+      "lesson": [
+        "Some processes give several products at once. Refine crude oil and you get petrol and diesel together. You cannot make only one.",
+        "The point where they become separate is split-off. Cost before it is joint cost. Cost after it belongs to each product.",
+        "Joint products each have real value (petrol, diesel). A by-product is a small extra (molasses from sugar).",
+        "Joint cost is shared by weight, by sales value at split-off or by net realisable value (final price − further cost).",
+        "Should you process further? Compare only what changes: extra revenue against extra cost. Joint cost is already spent either way, so ignore it.",
+        "By-product: take its net value off the joint cost. Joint cost 1,00,000, by-product nets 8,000: the main product carries 92,000."
+      ],
       "notes": [
         "Joint products have comparable, significant value. A by-product has minor value and comes out incidentally.",
         "Joint cost is incurred up to the split-off point. Its allocation is for stock valuation, NOT for decisions.",
@@ -1691,6 +1804,19 @@
           ],
           "answer": 3,
           "why": "Extra revenue of ₹20 is less than extra cost of ₹25. The joint cost does not affect the decision.",
+          "x": 1
+        },
+        {
+          "q": "Joint cost is ₹1,00,000 for 4,000 units of the main product. A by-product sells for ₹12,000 after ₹3,000 of further processing and ₹1,000 of selling cost. What is the main product's cost per unit?",
+          "options": [
+            "₹23",
+            "₹22",
+            "₹25",
+            "₹22.75",
+            "₹24"
+          ],
+          "answer": 0,
+          "why": "By-product net value = 12,000 − 3,000 − 1,000 = 8,000. (1,00,000 − 8,000) ÷ 4,000.",
           "x": 1
         }
       ],
@@ -1925,6 +2051,14 @@
     "CST-10": {
       "title": "Marginal Costing & CVP Analysis (Contribution, P/V Ratio, BEP, Margin of Safety)",
       "plain": "Each unit sold adds its price less its variable cost; that contribution first pays off fixed cost and then becomes profit. Break-even is the point where fixed cost has just been covered.",
+      "lesson": [
+        "Split costs in two. Variable cost changes with output (material). Fixed cost does not, in the short run (rent).",
+        "Contribution = price − variable cost. Sell at ₹100 with ₹60 of variable cost: each unit gives ₹40 towards fixed cost, then towards profit.",
+        "Break-even is where contribution just covers fixed cost: 2,00,000 ÷ 40 = 5,000 units. After that, each unit adds ₹40 of profit.",
+        "P/V ratio = contribution ÷ sales = 40%. Break-even in rupees = fixed cost ÷ P/V ratio = ₹5,00,000.",
+        "Margin of safety = actual sales − break-even sales. Profit = margin of safety × P/V ratio. At ₹8,00,000 of sales: 3,00,000 × 40% = ₹1,20,000.",
+        "Decisions: accept a one-off order if price beats variable cost and there is spare capacity. If one resource is short, rank products by contribution per unit of THAT resource."
+      ],
       "figs": [
         {
           "title": "Break-even chart (price ₹100, variable cost ₹60, fixed cost ₹2 lakh)",
@@ -2156,6 +2290,19 @@
           "answer": 4,
           "why": "Contribution per hour is ₹30 for R, ₹25 for Q and ₹20 for P.",
           "x": 1
+        },
+        {
+          "q": "Margin of safety is 37.5% of sales, break-even sales are ₹5,00,000 and the P/V ratio is 40%. What is the profit?",
+          "options": [
+            "₹75,000",
+            "₹1,20,000",
+            "₹2,00,000",
+            "₹3,20,000",
+            "₹3,00,000"
+          ],
+          "answer": 1,
+          "why": "Break-even is 62.5% of sales, so sales = 8,00,000. Margin of safety 3,00,000 × 40%.",
+          "x": 1
         }
       ],
       "example": {
@@ -2171,6 +2318,14 @@
     "CST-11": {
       "title": "Standard Costing & Variance Analysis (Material, Labour, Overhead, Sales Variances)",
       "plain": "Decide in advance what a unit should cost, compare it with what it did cost, and trace the gap to price, usage or time. A budget does the same job for the whole firm.",
+      "lesson": [
+        "Set a standard first: a chair should take 2 kg of wood at ₹10. Then compare with what happened. The gap is a variance.",
+        "First, adjust the standard to ACTUAL output. You made 100 chairs, so you should have used 200 kg, whatever the plan said.",
+        "Now ask two questions. Did we pay the wrong price? (standard price − actual price) × actual quantity. Did we use the wrong amount? (standard quantity − actual quantity) × standard price.",
+        "Used 210 kg at ₹9: price (10 − 9) × 210 = 210 good. Usage (200 − 210) × 10 = 100 bad. Net 110 good.",
+        "Labour works the same way with hours: rate, efficiency and idle time. Overhead splits into spending and volume.",
+        "Favourable (F) raises profit; adverse (A) cuts it. Always check that the parts add up to the total: it catches most slips."
+      ],
       "figs": [
         {
           "title": "Variance tree",
@@ -2429,6 +2584,19 @@
           ],
           "answer": 3,
           "why": "Flexed cost = 2,00,000 + 8,000 × ₹30 = ₹4,40,000. The ₹40,000 saving against the fixed budget comes only from lower output.",
+          "x": 1
+        },
+        {
+          "q": "Standard labour is 3 hours a unit at ₹50. For 100 units the firm paid for 320 hours at ₹48, of which 10 were idle. What are the efficiency and idle time variances?",
+          "options": [
+            "₹1,000 adverse; ₹500 adverse",
+            "₹480 adverse; ₹480 adverse",
+            "₹500 adverse; ₹500 adverse",
+            "₹500 favourable; ₹500 adverse",
+            "₹1,000 adverse; nil"
+          ],
+          "answer": 2,
+          "why": "Efficiency = (300 − 310 worked) × 50. Idle = 10 × 50. With rate 2 × 320 = 640 F, the total is 360 A, which matches 15,000 − 15,360.",
           "x": 1
         }
       ],

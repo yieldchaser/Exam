@@ -227,6 +227,14 @@
     "ACC-01": {
       "title": "Accounting as a Financial Information System & Accounting Standards (Ind AS / AS)",
       "plain": "Accounting turns every business event into numbers, recorded twice: once for what came in and once for where it came from. Standards make every company record the same event the same way, so their accounts can be compared.",
+      "lesson": [
+        "Every deal has two sides. Buy a ₹5,000 table for cash: you gain a table and lose cash. Accounting records both, and that is double entry.",
+        "Everything fits one equation: Assets = Liabilities + Equity. Start with ₹1,00,000 of your own money: cash 1,00,000 = equity 1,00,000. Borrow ₹40,000: cash 1,40,000 = loan 40,000 + equity 1,00,000.",
+        "Debit and credit just mean left and right. Assets and expenses go UP on the debit side. Liabilities, equity and income go UP on the credit side.",
+        "The path of an entry: voucher, journal (diary of entries), ledger (one page per account), trial balance (list of all balances), then the final accounts.",
+        "The trial balance checks only that debits equal credits. If you forget an entry completely, or use the wrong account on the right side, it still agrees.",
+        "Accrual rule: record income when earned and expense when incurred, not when cash moves. March rent paid in April is still a March expense."
+      ],
       "figs": [
         {
           "title": "The accounting equation, debit and credit",
@@ -481,6 +489,19 @@
           "answer": 0,
           "why": "Both errors keep debits equal to credits. Repairs left out of expense add ₹20,000 to profit and the missing sale takes away ₹5,000.",
           "x": 1
+        },
+        {
+          "q": "Rent of ₹12,000 is paid by cheque. The bank account is credited correctly, but the rent account is also credited by mistake. What does the trial balance show?",
+          "options": [
+            "Credits exceed debits by ₹24,000",
+            "Credits exceed debits by ₹12,000",
+            "Debits exceed credits by ₹24,000",
+            "Debits exceed credits by ₹12,000",
+            "It agrees, as both accounts were used"
+          ],
+          "answer": 0,
+          "why": "A missing debit of 12,000 and an extra credit of 12,000 make a gap of twice the amount.",
+          "x": 1
         }
       ],
       "example": {
@@ -495,6 +516,14 @@
     "ACC-02": {
       "title": "Accounting for Share Capital (Issue, Forfeiture, Reissue, Calls-in-Arrears)",
       "plain": "A company raises money by selling shares, and buyers often pay in stages: on application, on allotment and on later calls. If someone stops paying, the company cancels the shares (forfeiture), keeps the money received and may sell the shares again.",
+      "lesson": [
+        "A share has a face value, say ₹10. Sold at ₹12, the extra ₹2 is securities premium, kept in a separate reserve.",
+        "Money can come in stages: ₹3 on application, ₹5 on allotment (with the premium) and ₹4 on final call. Together: ₹12.",
+        "Capital has levels. Authorised is the legal maximum, issued is what was offered, subscribed is what people took, called-up is what was asked for, paid-up is what arrived.",
+        "If a holder does not pay the last ₹4, the company can forfeit the share. It cancels ₹10 of capital and keeps the ₹6 of face value already paid.",
+        "It can resell the forfeited share cheaply. The discount is met from the ₹6 it kept, so it can never exceed ₹6.",
+        "Resold at ₹7, the discount is ₹3. The company is ₹6 − ₹3 = ₹3 better off. That gain is capital in nature, so it goes to Capital Reserve, not to profit."
+      ],
       "notes": [
         "Order of entries: application, allotment, calls. Calls unpaid are deducted from subscribed capital; calls in advance are a liability, not share capital.",
         "On forfeiture, debit Share Capital with the amount CALLED up and credit Forfeited Shares with the amount RECEIVED, excluding premium.",
@@ -689,6 +718,19 @@
           "answer": 0,
           "why": "A premium already collected stays in the account under Section 52. It is debited only when it was due but unpaid.",
           "x": 1
+        },
+        {
+          "q": "200 shares of ₹10, issued at a ₹2 premium, are forfeited for not paying the final call of ₹4. The premium had been received. 150 of them are reissued as fully paid at ₹7. How much goes to Capital Reserve?",
+          "options": [
+            "₹750",
+            "₹450",
+            "₹900",
+            "₹600",
+            "₹300"
+          ],
+          "answer": 1,
+          "why": "Forfeited 6 × 150 = 900, less discount 3 × 150 = 450. The premium and the 50 unsold shares stay out.",
+          "x": 1
         }
       ],
       "example": {
@@ -704,6 +746,14 @@
     "ACC-03": {
       "title": "Bonus Shares, Rights Issue, ESOP & Buyback of Shares",
       "plain": "A bonus issue gives free shares, a rights issue offers new shares to existing owners at a set price, ESOPs pay staff in shares, and a buyback returns cash by cancelling shares. The accounting question is always the same: which reserve goes down, and does cash move?",
+      "lesson": [
+        "Bonus: the company turns its own reserves into free shares. You held 100 shares and get 100 more, but the company is worth the same, so each share is worth about half. No cash moves.",
+        "Rights: existing holders are offered new shares first, usually below market price. Cash does come in.",
+        "Rights example: 4 old shares at ₹100 and 1 new at ₹75 make 5 shares worth ₹475, so each is worth ₹95. That is the ex-rights price.",
+        "ESOP: employees get the option to buy shares later at a fixed price. It is pay in another form, so its fair value is an expense over the years they must stay (the vesting period).",
+        "Buyback: the company buys its own shares and cancels them. Cash and equity both fall.",
+        "Lenders lose some cushion when capital is cancelled. So the law makes the company lock the face value of those shares in a Capital Redemption Reserve, which cannot be paid out as dividend."
+      ],
       "notes": [
         "Bonus shares capitalise reserves. Total equity, assets and cash do not change; reserves fall and share capital rises.",
         "Sources for bonus: free reserves, securities premium and capital redemption reserve (CRR). Revaluation reserve is barred, and bonus cannot be given in lieu of dividend.",
@@ -913,6 +963,19 @@
           "answer": 1,
           "why": "(3 × 240 + 200) / 4 = ₹230. The right on each old share is 240 − 230 = ₹10.",
           "x": 1
+        },
+        {
+          "q": "A company buys back 10,000 shares of ₹10 at ₹50 each out of free reserves. How much must it transfer to Capital Redemption Reserve?",
+          "options": [
+            "₹5,00,000",
+            "₹4,00,000",
+            "₹1,00,000",
+            "₹50,000",
+            "Nil, as no fresh issue was made"
+          ],
+          "answer": 2,
+          "why": "CRR replaces the NOMINAL capital cancelled: 10,000 × 10. The ₹4,00,000 premium is charged to securities premium or free reserves.",
+          "x": 1
         }
       ],
       "example": {
@@ -928,6 +991,14 @@
     "ACC-04": {
       "title": "Issue & Redemption of Debentures (DRR, DRI, Sinking Fund)",
       "plain": "A debenture is a loan split into small units that many investors can buy. The company pays fixed interest, repays on a set date, and may have to set profit aside beforehand so that the money is there.",
+      "lesson": [
+        "A debenture is a loan cut into small pieces. The holder is a lender: fixed interest, a repayment date and no vote.",
+        "It can be issued at par (₹100), at a discount (₹95) or at a premium (₹105). Interest is always worked out on the ₹100 face value.",
+        "It may also be repaid at a premium, say ₹110. That extra ₹10 is a known cost from day one, so it is booked at issue as a loss and as a liability.",
+        "Loss on issue = discount given + premium promised. Issued at 95, repayable at 110: 5 + 10 = ₹15 a debenture.",
+        "Some companies must hold back profit so they can repay. This Debenture Redemption Reserve (DRR) only stops dividends; it is not cash.",
+        "So a second rule asks for real money too: 15% of the debentures maturing in the year must be put in safe deposits or securities."
+      ],
       "notes": [
         "Debentures are debt. Interest is a charge against profit, payable even in a loss, and allowed for tax. Dividend is an appropriation.",
         "Debentures may be issued at a discount; Sec 53 bars only discounted shares. They can never carry voting rights (Sec 71(2)).",
@@ -1122,6 +1193,19 @@
           "answer": 0,
           "why": "DRR is 10% of outstanding debentures (₹80 crore). The 15% investment is on the amount maturing in the year (₹20 crore).",
           "x": 1
+        },
+        {
+          "q": "An unlisted manufacturing company has ₹50 lakh of debentures, all maturing this year at a 5% premium. What are the minimum DRR and the minimum deposit or investment?",
+          "options": [
+            "DRR ₹12.5 lakh; investment ₹7.5 lakh",
+            "DRR ₹7.5 lakh; investment ₹5 lakh",
+            "DRR nil; investment ₹7.5 lakh",
+            "DRR ₹5 lakh; investment ₹7.5 lakh",
+            "DRR ₹5.25 lakh; investment ₹7.88 lakh"
+          ],
+          "answer": 3,
+          "why": "10% and 15% of the debentures themselves, not of the amount with premium. The old 25% DRR ended in 2019.",
+          "x": 1
         }
       ],
       "example": {
@@ -1137,6 +1221,14 @@
     "ACC-05": {
       "title": "Accounting for Depreciation (SLM, WDV, Change in Method)",
       "plain": "A machine bought for ₹10 lakh is used for years, so its cost is spread over those years instead of hitting one year's profit. Depreciation is that yearly share; no cash leaves when it is recorded.",
+      "lesson": [
+        "A ₹10 lakh machine used for 10 years should not hit one year's profit. Depreciation spreads its cost over its life. No cash leaves when you record it.",
+        "Straight line (SLM): (cost − residual value) ÷ life. Cost 10,00,000, residual 1,00,000, 9 years: ₹1,00,000 every year.",
+        "Written down value (WDV): a fixed % of what is left. At 20%: 2,00,000, then 20% of 8,00,000 = 1,60,000, and so on. High early, low later.",
+        "Cost means everything needed to make it ready: price, freight, installation and testing. Leave out GST you can claim back and staff training.",
+        "If you now think the machine will last longer or shorter, spread the REMAINING amount over the REMAINING life. Do not touch past years.",
+        "If parts have clearly different lives, depreciate each part on its own. If the machine's recoverable value falls below its book value, write it down (impairment)."
+      ],
       "notes": [
         "Depreciation allocates the depreciable amount (cost − residual value) over useful life. It does not measure the fall in market value.",
         "It starts when the asset is AVAILABLE for use, not when first used, and does not stop because the asset is idle.",
@@ -1361,6 +1453,19 @@
           "answer": 2,
           "why": "10,00,000 + 30,000 + 50,000 + 40,000. Creditable GST and training are left out.",
           "x": 1
+        },
+        {
+          "q": "An aircraft costs ₹100 crore, of which the engines are ₹40 crore. The engines last 10 years and the rest 20 years, with no residual value. What is the yearly straight-line charge under Ind AS 16?",
+          "options": [
+            "₹7 crore",
+            "₹5 crore",
+            "₹10 crore",
+            "₹6.67 crore",
+            "₹4 crore"
+          ],
+          "answer": 0,
+          "why": "Component approach: 40 ÷ 10 + 60 ÷ 20 = 4 + 3.",
+          "x": 1
         }
       ],
       "example": {
@@ -1375,6 +1480,14 @@
     "ACC-06": {
       "title": "Inventory Valuation (FIFO, LIFO, Weighted Avg, NRV — Ind AS 2)",
       "plain": "Unsold goods are an asset, and their value decides how much cost is charged against this year's sales. Value them too high and profit is overstated, so the rule takes the lower of what they cost and what they will fetch.",
+      "lesson": [
+        "Goods unsold at year end are an asset. Their value decides profit: cost of goods sold = opening stock + purchases − closing stock. Higher closing stock means higher profit.",
+        "If you bought 100 units at ₹10 and 100 at ₹12, which ones did you sell? FIFO says the oldest first. Weighted average says each cost ₹11.",
+        "When prices rise, FIFO leaves the newer, dearer units in stock. So stock and profit are higher than under weighted average.",
+        "Never show stock above what it will bring in. Net realisable value (NRV) = selling price − cost to finish − cost to sell. Use the lower of cost and NRV.",
+        "Example: cost ₹12, will sell for ₹13 after spending ₹2.50. NRV is ₹10.50, so value it at ₹10.50 and take the ₹1.50 loss now.",
+        "For goods you make, cost includes a share of factory overhead at NORMAL output. Rent for an idle factory is a loss of the year, not part of stock."
+      ],
       "notes": [
         "Measure at the lower of cost and net realisable value (NRV), normally item by item. NRV = estimated selling price − costs to complete − costs to sell.",
         "Cost includes purchase price, non-refundable duties, freight and conversion costs. Refundable GST and trade discounts are left out.",
@@ -1569,6 +1682,19 @@
           "answer": 2,
           "why": "FIFO cost is 1,000 + 50 × 13 = ₹1,650. The average is ₹12, so the cost is ₹1,800. The gap is ₹150.",
           "x": 1
+        },
+        {
+          "q": "Fixed factory overhead is ₹6,00,000 and normal output 60,000 units. Only 40,000 units are made. Variable production cost is ₹30 a unit. What is the cost of 5,000 units in closing stock?",
+          "options": [
+            "₹2,25,000",
+            "₹2,00,000",
+            "₹1,50,000",
+            "₹2,50,000",
+            "₹1,75,000"
+          ],
+          "answer": 1,
+          "why": "Absorb at normal capacity: 6,00,000 ÷ 60,000 = ₹10. So 5,000 × 40. Using actual output gives the wrong 2,25,000.",
+          "x": 1
         }
       ],
       "example": {
@@ -1584,6 +1710,14 @@
     "ACC-07": {
       "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
       "plain": "The balance sheet shows what a company owns and owes on one day; the profit and loss statement shows what it earned over the year. Schedule III is the fixed layout that says which line each item goes on.",
+      "lesson": [
+        "The balance sheet is a photo on one day: what the company owns, and who funded it. The profit and loss statement is a film of the year: income minus expenses.",
+        "Schedule III fixes the layout. Division I is for AS companies, Division II for Ind AS companies, Division III for NBFCs on Ind AS.",
+        "The main skill is sorting items into current and non-current. Current means due or realised within 12 months, or within the operating cycle if that is longer.",
+        "Operating cycle = time from buying material to collecting cash from customers. A shipbuilder's may be 2 years, so its 18-month stock is still current.",
+        "A term loan is split: the part due in the next 12 months is current (shown under short-term borrowings), the rest is non-current.",
+        "Losses do not appear as an asset. They are deducted from reserves, even if the total turns negative."
+      ],
       "notes": [
         "Schedule III has three divisions: I for companies on AS, II for Ind AS companies, III for NBFCs on Ind AS. The format is vertical.",
         "Division I starts with Equity and Liabilities. Division II starts with Assets. Division III uses financial and non-financial heads, not current and non-current.",
@@ -1813,6 +1947,19 @@
           "answer": 1,
           "why": "Trade payables cover goods and services bought in the ordinary course. A bank overdraft is a short-term borrowing.",
           "x": 1
+        },
+        {
+          "q": "A company's operating cycle is 15 months. It owes a supplier for raw material, due in 14 months, and a bank loan for a new office, due in one payment in 14 months. How are they classified?",
+          "options": [
+            "Both current",
+            "Both non-current",
+            "Supplier current, loan non-current",
+            "Supplier non-current, loan current",
+            "Both current, as each falls within the operating cycle"
+          ],
+          "answer": 2,
+          "why": "Only items settled in the normal operating cycle use the 15-month test. The loan is not one, so the 12-month test applies.",
+          "x": 1
         }
       ],
       "example": {
@@ -1828,6 +1975,14 @@
     "ACC-08": {
       "title": "Cash Flow Statement (AS 3 / Ind AS 7 — Operating, Investing, Financing)",
       "plain": "Profit is not cash: a sale on credit adds to profit today but brings money later. This statement shows where cash really came from and went, sorted into running the business, buying assets and raising money.",
+      "lesson": [
+        "A shop sells ₹100 on credit. Profit goes up by 100 but cash by zero. This statement explains why profit and cash differ.",
+        "Three boxes. Operating: day-to-day business. Investing: buying and selling long-term assets. Financing: money from and to owners and lenders.",
+        "To get operating cash from profit, first undo items that moved no cash. Add back depreciation: it cut profit but no money left.",
+        "Then take out items that belong in other boxes. Add back interest expense; deduct gain on sale of a machine.",
+        "Then adjust working capital. Debtors UP means customers have not paid yet: deduct. Creditors UP means you have not paid yet: add. Stock UP: deduct.",
+        "Last, deduct tax paid. In investing, show the full sale price of the machine, not the gain. To find what was bought: closing + depreciation + book value sold − opening."
+      ],
       "figs": [
         {
           "title": "Where each cash flow goes (non-financial company)",
@@ -2056,6 +2211,19 @@
           "answer": 1,
           "why": "A non-cash conversion is disclosed separately and left out of the cash flow statement.",
           "x": 1
+        },
+        {
+          "q": "Plant (net) was ₹500 lakh at the start and ₹620 lakh at the end. Depreciation was ₹70 lakh. Plant with a book value of ₹40 lakh was sold for ₹52 lakh. What is the net cash used in investing?",
+          "options": [
+            "₹230 lakh",
+            "₹190 lakh",
+            "₹138 lakh",
+            "₹178 lakh",
+            "₹120 lakh"
+          ],
+          "answer": 3,
+          "why": "Purchases = 620 + 70 + 40 − 500 = 230. Less sale proceeds 52.",
+          "x": 1
         }
       ],
       "example": {
@@ -2071,6 +2239,14 @@
     "ACC-09": {
       "title": "Fund Flow Statement & Working Capital Changes",
       "plain": "This older statement explains why working capital, the money tied up in day-to-day running, rose or fell over a year. Only a deal between a long-term item and a short-term item changes it.",
+      "lesson": [
+        "Here 'funds' means working capital: current assets minus current liabilities. The statement explains why it changed over the year.",
+        "Key test: does the deal touch one current item and one non-current item? If yes, funds move. Issue shares for cash: yes. Collect from a debtor: no, both are current.",
+        "Sources: funds from operations, issue of shares or debentures, long-term loans, sale of fixed assets.",
+        "Uses: buying fixed assets, repaying long-term loans, paying dividend or tax. Total sources − total uses = rise in working capital.",
+        "Funds from operations = net profit + depreciation, amortisation and losses on assets − gains on assets. These items changed profit without touching working capital.",
+        "Difference from cash flow: a credit sale raises funds (debtors rise) but brings no cash. Fund flow is not required by law; cash flow is."
+      ],
       "notes": [
         "\"Funds\" here means working capital: current assets − current liabilities. A flow occurs only when one side is current and the other is non-current.",
         "Both accounts current, or both non-current, means no flow of funds.",
@@ -2264,6 +2440,19 @@
           "answer": 2,
           "why": "A credit sale of a fixed asset raises receivables, so working capital rises without cash. The others only shift items within current accounts.",
           "x": 1
+        },
+        {
+          "q": "Current assets rose from ₹8 lakh to ₹9.5 lakh and current liabilities from ₹3 lakh to ₹4 lakh. Funds from operations were ₹2.5 lakh and long-term funds of ₹6 lakh were raised. How much was applied to long-term uses?",
+          "options": [
+            "₹8.5 lakh",
+            "₹9 lakh",
+            "₹7 lakh",
+            "₹6 lakh",
+            "₹8 lakh"
+          ],
+          "answer": 4,
+          "why": "Working capital rose by 5.5 − 5 = 0.5. Uses = 2.5 + 6 − 0.5.",
+          "x": 1
         }
       ],
       "example": {
@@ -2279,6 +2468,14 @@
     "ACC-10": {
       "title": "Ratio Analysis — Liquidity & Solvency Ratios",
       "plain": "Liquidity ratios ask whether the firm can pay this year's bills. Solvency ratios ask whether it can carry its long-term debt.",
+      "lesson": [
+        "A ratio compares two numbers so firms of any size can be judged. Liquidity asks: can it pay bills soon? Solvency asks: can it survive its long-term debt?",
+        "Current ratio = current assets ÷ current liabilities. 200 ÷ 100 = 2 means ₹2 of short-term assets for each ₹1 due. About 2 is the textbook ideal.",
+        "Quick ratio leaves out stock and prepaid expenses, because they are slow to turn into cash. About 1 is the ideal.",
+        "Debt-equity = long-term debt ÷ shareholders' funds. Interest cover = profit before interest and tax ÷ interest.",
+        "To see the effect of a deal, use easy numbers. Assets 200, liabilities 100, pay a ₹50 creditor: 150 ÷ 50 = 3. The ratio rose.",
+        "But start below 1 and the same payment lowers it: 80 ÷ 100 = 0.8, pay 20, now 60 ÷ 80 = 0.75. Above 1 it rises, below 1 it falls, at 1 it stays."
+      ],
       "notes": [
         "Current ratio = current assets ÷ current liabilities. Quick ratio removes inventory and prepaid expenses.",
         "If the ratio is above 1, an equal cut in both sides RAISES it and an equal rise LOWERS it. Below 1, the effect reverses.",
@@ -2498,6 +2695,19 @@
           "answer": 0,
           "why": "Inventory = (2.5 − 1.5) × 4,00,000 = ₹4,00,000. 24,00,000 / 4,00,000 = 6.",
           "x": 1
+        },
+        {
+          "q": "The current ratio is 2.5, the quick ratio 1.5 and current liabilities ₹4 lakh, with no prepaid expenses. Cost of goods sold is ₹24 lakh. What is inventory turnover on closing stock?",
+          "options": [
+            "6 times",
+            "4 times",
+            "2.4 times",
+            "10 times",
+            "15 times"
+          ],
+          "answer": 0,
+          "why": "Stock = (2.5 − 1.5) × 4 = ₹4 lakh. 24 ÷ 4 = 6.",
+          "x": 1
         }
       ],
       "example": {
@@ -2512,6 +2722,14 @@
     "ACC-11": {
       "title": "Ratio Analysis — Profitability, Turnover & Valuation Ratios",
       "plain": "These ratios ask three things: how much profit each rupee earns, how fast assets turn into sales, and how the market prices the share. Always check that the top and bottom of the ratio belong together.",
+      "lesson": [
+        "Profitability ratios ask how much you keep. Net margin = net profit ÷ sales. Selling 100 and keeping 8 is 8%.",
+        "Turnover ratios ask how hard assets work. Debtors turnover = credit sales ÷ average debtors. If it is 12 times a year, customers take about 1 month to pay.",
+        "Return on equity (ROE) = net profit ÷ shareholders' funds. DuPont splits it: margin × asset turnover × (assets ÷ equity).",
+        "So a high ROE can come from good margins, fast sales or simply more debt. The third one is riskier.",
+        "Per-share ratios: EPS = (net profit − preference dividend) ÷ number of equity shares. P/E = price ÷ EPS: how many rupees people pay for ₹1 of profit.",
+        "Payout = dividend per share ÷ EPS. What is kept is the retention ratio, and growth ≈ retention × ROE."
+      ],
       "notes": [
         "DuPont: ROE = net margin × asset turnover × equity multiplier. ROE can rise purely from more leverage.",
         "ROCE = EBIT ÷ capital employed. It ignores how the firm is financed, so it suits comparisons across capital structures.",
@@ -2720,6 +2938,19 @@
           "answer": 3,
           "why": "18 / (9 × 1) = 2 and 18 / (3 × 3) = 2. B reaches the same ROE through leverage.",
           "x": 1
+        },
+        {
+          "q": "Net profit is ₹50 crore, preference dividend ₹5 crore and there are 10 crore equity shares. The price is ₹90 and the equity dividend ₹1.80 a share. What are the P/E and the payout ratio?",
+          "options": [
+            "18 and 36%",
+            "20 and 40%",
+            "20 and 36%",
+            "18 and 40%",
+            "50 and 40%"
+          ],
+          "answer": 1,
+          "why": "EPS = 45 ÷ 10 = 4.50. P/E = 90 ÷ 4.5; payout = 1.8 ÷ 4.5. Forgetting the preference dividend gives 18 and 36%.",
+          "x": 1
         }
       ],
       "example": {
@@ -2735,6 +2966,14 @@
     "ACC-12": {
       "title": "Accounting for Revenue Recognition (Ind AS 115 5-Step Model)",
       "plain": "The question is when a sale counts as earned: on signing, on delivery or bit by bit. The answer is when the customer gets control of what was promised, even if cash comes earlier or later.",
+      "lesson": [
+        "The question is when you may say 'we earned it'. Answer: when the customer gets CONTROL of the goods or service, not when cash comes.",
+        "Five steps: find the contract, list the separate promises, set the price, split the price among the promises, book each part when that promise is met.",
+        "Phone plus 1-year service: two promises. The phone's share is booked today; the service share is spread over 12 months.",
+        "The split uses stand-alone prices. Phone 12,000 and plan 3,000 alone, sold together for 12,000: phone 12,000 × 12 ÷ 15 = 9,600, plan 2,400.",
+        "Some promises are met over time, such as building on the customer's land. Then book a share of revenue as work progresses, often cost to date ÷ total expected cost.",
+        "Principal or agent: if you control the goods before passing them on, book the full price. If you only arrange the sale, book just your commission."
+      ],
       "notes": [
         "Five steps: identify the contract; identify performance obligations; set the transaction price; allocate it; recognise revenue when CONTROL passes.",
         "AS 9 looks at transfer of risks and rewards. Ind AS 115 looks at transfer of control.",
@@ -2933,6 +3172,19 @@
           "answer": 2,
           "why": "The site does not control the room before it passes to the guest, so it reports only the commission.",
           "x": 1
+        },
+        {
+          "q": "A ₹100 lakh building contract is recognised over time by the cost method. Expected total cost is ₹80 lakh, excluding waste. Cost to date is ₹36 lakh, including ₹4 lakh of material spoiled by the contractor's mistake. What revenue is recognised to date?",
+          "options": [
+            "₹45 lakh",
+            "₹36 lakh",
+            "₹40 lakh",
+            "₹50 lakh",
+            "₹32 lakh"
+          ],
+          "answer": 2,
+          "why": "Waste shows no progress, so leave it out: 32 ÷ 80 = 40% of 100. The ₹4 lakh is an expense.",
+          "x": 1
         }
       ],
       "example": {
@@ -2948,6 +3200,14 @@
     "ACC-13": {
       "title": "IFRS Convergence, Ind AS Road Map & Conceptual Framework",
       "plain": "IFRS is the global rulebook; Ind AS is India's version of it, with a few changes. Bigger companies had to move first, and smaller ones still use the older AS.",
+      "lesson": [
+        "IFRS are the world's common accounting rules. India did not adopt them word for word. It converged: it wrote Ind AS, close to IFRS with a few changes (carve-outs).",
+        "So India has two sets. Ind AS is for listed and large companies. The older AS is for the rest.",
+        "Who must use Ind AS: listed companies, unlisted ones with net worth of ₹250 crore or more, and their parent, subsidiaries, associates and joint ventures. Once in, you cannot go back.",
+        "The Conceptual Framework explains the ideas behind the rules. Information must be relevant and faithfully represented; these are the two fundamental qualities.",
+        "Fair value is the price you would get in an orderly sale today. Level 1: quoted price for the same item. Level 2: other market data. Level 3: your own estimates.",
+        "Investments go into three boxes: amortised cost, fair value through OCI (gains go to equity) and fair value through profit or loss. Which box depends on why you hold it and what cash it pays."
+      ],
       "notes": [
         "India has CONVERGED with IFRS, not adopted it. Ind AS contain carve-outs from the IFRS text.",
         "MCA road map: Phase I from 1 April 2016, Phase II from 1 April 2017. Net worth is tested on a stand-alone basis, first as at 31 March 2014.",
@@ -3178,6 +3438,19 @@
           "answer": 4,
           "why": "The creditor is a monetary item and moves to the closing rate. The machine is non-monetary and stays at the transaction rate.",
           "x": 1
+        },
+        {
+          "q": "A company buys shares for ₹100 lakh and irrevocably elects fair value through OCI under Ind AS 109. They are worth ₹130 lakh at year end and are sold next year for ₹150 lakh. What gain goes to profit or loss on the sale?",
+          "options": [
+            "₹50 lakh",
+            "₹20 lakh",
+            "₹30 lakh",
+            "Nil",
+            "₹150 lakh"
+          ],
+          "answer": 3,
+          "why": "For equity shares under this election, gains are never recycled to profit or loss. Only dividends go there.",
+          "x": 1
         }
       ],
       "example": {
@@ -3193,6 +3466,14 @@
     "ACC-14": {
       "title": "Accounting for Leases, Taxes & Provisions (Ind AS 116, 12, 37)",
       "plain": "All three topics put hidden obligations into the accounts: rent you are committed to, tax you will pay later, and costs that are likely but uncertain. The test is whether a present obligation already exists.",
+      "lesson": [
+        "Lease: you rent an office for 3 years. Ind AS 116 says you control an asset and owe a debt, so both go on the balance sheet.",
+        "Debt = present value of the rents. Rent 1,00,000 for 3 years at 10%: 90,909 + 82,645 + 75,131 = about ₹2,48,685. Then book depreciation and interest, not rent.",
+        "Deferred tax: the tax office and your books use different rules. If tax allows more depreciation now, you pay less now and more later. That 'later' is a deferred tax liability.",
+        "Amount = timing gap × tax rate. Gap ₹40 lakh at 25% = ₹10 lakh.",
+        "Provision: a real obligation from a past event, a payment that is more likely than not, and an amount you can estimate. All three: book it.",
+        "Only possible, or cannot be measured: contingent liability, just disclose. Remote: say nothing. A likely gain is only disclosed until it is virtually certain."
+      ],
       "notes": [
         "Ind AS 116: a LESSEE records a right-of-use asset and a lease liability for nearly all leases. A LESSOR still separates finance and operating leases.",
         "Lessee exemptions: lease term of 12 months or less with no purchase option, and low-value assets.",
@@ -3395,6 +3676,19 @@
           ],
           "answer": 1,
           "why": "Tax is lower now and higher later on a ₹40 lakh temporary difference: 40 × 25% = ₹10 lakh.",
+          "x": 1
+        },
+        {
+          "q": "A firm sells 1,000 machines with a warranty. Experience shows 75% need no repair, 20% need a ₹500 repair and 5% need a ₹4,000 repair. What provision is made under Ind AS 37?",
+          "options": [
+            "Nil, as most machines need no repair",
+            "₹1,00,000",
+            "₹2,00,000",
+            "₹45,00,000",
+            "₹3,00,000"
+          ],
+          "answer": 4,
+          "why": "For many similar items use expected value: 1,000 × (0.20 × 500 + 0.05 × 4,000) = 1,000 × 300.",
           "x": 1
         }
       ],

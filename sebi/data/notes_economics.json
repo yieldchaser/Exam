@@ -880,6 +880,14 @@
     "ECO-05": {
       "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
       "plain": "National income adds up everything a country produces in a year. The different names (GDP, GNP, NNP) only change whose output counts and whether wear and tear and taxes are taken out.",
+      "lesson": [
+        "GDP is the value of all final goods and services made inside a country in a year. Count the bread, not also the flour in it.",
+        "Three ways give the same answer: add value at each stage, add incomes (wages, rent, interest, profit), or add spending (C + I + G + exports − imports).",
+        "Gross to Net: subtract depreciation, the wear on machines.",
+        "Domestic to National: add net factor income from abroad (income our residents earn abroad − income foreigners earn here).",
+        "Market price to factor cost: subtract indirect taxes and add subsidies.",
+        "Real GDP uses base-year prices, so it shows real growth. Nominal uses today's prices. GDP deflator = nominal ÷ real × 100. Leave out transfers (pensions), used goods and share trading."
+      ],
       "notes": [
         "GDP is final output produced WITHIN the country. GNP adds net factor income from abroad.",
         "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
@@ -1073,6 +1081,19 @@
           "answer": 2,
           "why": "231 / 1.10 = 210, against 200. Subtracting rates (15.5 − 10) is only an approximation.",
           "x": 1
+        },
+        {
+          "q": "GDP at market price is 500, depreciation 50, net factor income from abroad −10 and net indirect taxes 40. What is national income (NNP at factor cost)?",
+          "options": [
+            "420",
+            "400",
+            "410",
+            "480",
+            "500"
+          ],
+          "answer": 1,
+          "why": "500 − 50 − 10 − 40. The −10 is added as a negative number; missing its sign gives 420.",
+          "x": 1
         }
       ],
       "example": {
@@ -1088,6 +1109,14 @@
     "ECO-06": {
       "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
       "plain": "Classical economists trusted markets to bring back full employment. Keynes said spending can stay too low for years, so the Government may have to step in, and each rupee it spends is re-spent several times.",
+      "lesson": [
+        "Classical view: prices and wages adjust quickly, so the economy returns to full employment by itself. Supply creates its own demand (Say's law).",
+        "Keynes, after the 1930s: wages do not fall easily, and people may simply not spend. Output then settles where demand is, even with many jobless.",
+        "Marginal propensity to consume (MPC) is the part of an extra rupee that is spent. If it is 0.8, then 80 paise is spent and 20 paise saved.",
+        "Multiplier: the government spends 100, someone earns 100 and spends 80, the next spends 64, and so on. Total = 1 ÷ (1 − 0.8) = 5 times.",
+        "Leaks shrink it. With an income tax rate t: 1 ÷ (1 − MPC × (1 − t)).",
+        "Paradox of thrift: if everyone saves more at once, incomes fall and total saving may not rise. In a slump, Keynes wants the government to spend."
+      ],
       "notes": [
         "Classical: Say's law, flexible wages and prices, full employment, vertical aggregate supply. Money affects only prices.",
         "Keynes: effective demand decides output; wages are sticky; equilibrium can sit below full employment.",
@@ -1277,6 +1306,19 @@
           "answer": 4,
           "why": "Saving must equal fixed investment, so income falls until it does. This is the paradox of thrift.",
           "x": 1
+        },
+        {
+          "q": "Output is 500 below full employment. MPC is 0.75 and the income tax rate is 20%. How much extra government spending closes the gap, with prices unchanged?",
+          "options": [
+            "125",
+            "500",
+            "250",
+            "200",
+            "100"
+          ],
+          "answer": 3,
+          "why": "Multiplier = 1 ÷ (1 − 0.75 × 0.8) = 2.5. 500 ÷ 2.5. Ignoring tax gives 125.",
+          "x": 1
         }
       ],
       "example": {
@@ -1292,6 +1334,14 @@
     "ECO-07": {
       "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
       "plain": "IS shows where spending matches output; LM shows where money demand matches money supply. Where they cross gives income and the interest rate, so you can see what tax, spending or money changes do.",
+      "lesson": [
+        "This model finds the income (Y) and interest rate (r) at which both the goods market and the money market are in balance.",
+        "IS curve (goods): a lower interest rate means more investment and so more income. It slopes down.",
+        "LM curve (money): with higher income people need more money. The supply is fixed, so the interest rate rises. It slopes up.",
+        "Fiscal push (more spending) moves IS right: income and the rate both rise. The higher rate cuts private investment. That is crowding out.",
+        "Monetary push (more money) moves LM right: income rises and the rate falls.",
+        "Extremes. Liquidity trap: LM is flat, more money does nothing, fiscal policy works fully. Vertical LM (classical): fiscal policy only crowds out, monetary policy works fully. Vertical IS: monetary policy fails."
+      ],
       "figs": [
         {
           "title": "Fiscal expansion: partial crowding out",
@@ -1512,6 +1562,19 @@
           ],
           "answer": 1,
           "why": "Without accommodation the rate would rise. Extra money keeps it level and output rises by the full multiplier.",
+          "x": 1
+        },
+        {
+          "q": "A fiscal expansion moves the IS curve right by 120, but income rises by only 80. What explains the gap, and how could the central bank remove it?",
+          "options": [
+            "Crowding out of 40; buy bonds",
+            "Crowding out of 40; sell bonds",
+            "Crowding out of 80; buy bonds",
+            "A liquidity trap; buy bonds",
+            "Leakage through saving; raise CRR"
+          ],
+          "answer": 0,
+          "why": "The higher rate cut income by 40. Buying bonds moves LM right and stops the rate rising. In a trap there would be no crowding out.",
           "x": 1
         }
       ],
@@ -1736,6 +1799,14 @@
     "ECO-09": {
       "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
       "plain": "Banks lend out part of each deposit, and that loan becomes another deposit, so a little central bank money supports much more. The multiplier measures how much.",
+      "lesson": [
+        "Money is what people accept for payment: cash plus bank deposits. RBI money (M0) is cash plus what banks keep with the RBI. Broad money (M3) adds all bank deposits.",
+        "Banks create money. Deposit ₹100, the bank keeps ₹10 and lends ₹90. That ₹90 is deposited again, ₹81 is lent, and so on.",
+        "With only reserves, the multiplier = 1 ÷ reserve ratio. At 10% it is 10.",
+        "People also hold cash, which leaves the chain. Then multiplier = (1 + c) ÷ (c + r), where c = cash ÷ deposits and r = reserves ÷ deposits.",
+        "Example: c 0.20, r 0.05: 1.20 ÷ 0.25 = 4.8. ₹1,000 of new RBI money becomes ₹4,800.",
+        "Why hold money? Keynes: for daily needs, for safety, and to wait for better bond prices. The last depends on the interest rate: low rates, more cash held."
+      ],
       "notes": [
         "RBI's reserve money M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
         "M1 is narrow money; M3 is broad money. Liquidity falls from M1 to M4.",
@@ -1927,6 +1998,19 @@
           ],
           "answer": 0,
           "why": "Demand deposits are in M1 and M3. Time deposits are in M3 only.",
+          "x": 1
+        },
+        {
+          "q": "The cash-deposit ratio is 0.20 and the reserve ratio 0.05. Fear of bank failures pushes the cash-deposit ratio to 0.35. What happens to the money multiplier?",
+          "options": [
+            "It rises from 4.8 to about 5.4",
+            "It falls from 4.8 to about 3.4",
+            "It falls from 20 to about 2.9",
+            "It stays at 20",
+            "It falls from 4 to 2.5"
+          ],
+          "answer": 1,
+          "why": "(1.20 ÷ 0.25) = 4.8 becomes 1.35 ÷ 0.40 = 3.375. More cash outside banks means less lending.",
           "x": 1
         }
       ],
@@ -2374,6 +2458,14 @@
     "ECO-12": {
       "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
       "plain": "A country cannot fix its exchange rate, let capital move freely and set its own interest rate all at once; it must give one up. Most open-economy questions follow from that.",
+      "lesson": [
+        "The balance of payments records all dealings with the rest of the world in a year.",
+        "Current account: goods, services, income and gifts sent home (remittances). Capital and financial account: investments and loans.",
+        "If you buy more from abroad than you sell, the current account is in deficit. Foreign investment or loans must pay for it, or reserves fall. So the whole account always balances.",
+        "Purchasing power parity (PPP): the currency of the country with higher inflation loses value. 6% here and 2% there: the rupee weakens about 4% a year.",
+        "A weaker currency helps the trade balance only if demand reacts enough: export and import elasticities must add up to more than 1 (Marshall-Lerner). At first the balance can get worse (J-curve).",
+        "Impossible trinity: a country cannot have a fixed exchange rate, free capital flows and its own interest rate policy together. Pick two."
+      ],
       "notes": [
         "Impossible Trinity: a country can have only TWO of a fixed exchange rate, free capital movement and an independent monetary policy.",
         "Mundell-Fleming with perfect capital mobility: under a FIXED rate, fiscal policy works and monetary policy fails. Under a FLOATING rate it is the reverse.",
@@ -2564,6 +2656,19 @@
           ],
           "answer": 3,
           "why": "The Marshall–Lerner condition needs a sum above 1. Over time elasticities rise, which gives the J-curve.",
+          "x": 1
+        },
+        {
+          "q": "A country has a current account deficit of $60 billion, a capital and financial account surplus (excluding reserves) of $45 billion and errors and omissions of +$5 billion. What happens to its reserves?",
+          "options": [
+            "They rise by $10 billion",
+            "They fall by $15 billion",
+            "They fall by $10 billion",
+            "They fall by $20 billion",
+            "They do not change, as the account must balance"
+          ],
+          "answer": 2,
+          "why": "−60 + 45 + 5 = −10. The account balances BECAUSE reserves fund the gap.",
           "x": 1
         }
       ],

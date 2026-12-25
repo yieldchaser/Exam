@@ -271,6 +271,10 @@
   .fig .fh { fill: var(--fline); stroke: none; } .fig .dot { fill: var(--fink); stroke: var(--fbg); stroke-width: 1.5; }
   .fig figcaption { padding: 9px 12px 11px; border-top: 1px solid var(--fgrid); font-size: 13px; line-height: 1.5; }
   .fig-t { font-size: 14px; font-weight: 700; margin: 14px 0 6px; }
+  .lesson { margin-top: 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px; line-height: 1.55; }
+  .lesson summary { padding: 12px; min-height: 44px; font-weight: 700; cursor: pointer; }
+  .lesson ol { margin: 0; padding: 0 12px 12px 32px; }
+  .lesson li { margin-bottom: 8px; overflow-wrap: anywhere; }
   .plain { border-left: 3px solid var(--primary); background: var(--surface); padding: 10px 12px; font-size: 14px; line-height: 1.55; border-radius: 0 6px 6px 0; }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
@@ -1283,6 +1287,7 @@
     const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => r.length > 2 ? `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>` : `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>`;
     document.getElementById('drBody').innerHTML = `
       <h3>In plain English</h3><p class="plain">${esc(n.plain)}</p>
+      ${n.lesson ? `<details class="lesson"><summary>New to this topic? Learn it step by step</summary><ol>${n.lesson.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>` : ''}
       ${n.figs ? `<h3>Diagram${n.figs.length > 1 ? 's' : ''}</h3>${n.figs.map(figure).join('')}` : ''}
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
@@ -1478,24 +1483,28 @@
     if (v) showMockResult(Number(v.dataset.mockReview));
     else if (e.target.closest('[data-mock-open]')) openMock();
   });
-  // Spread each pillar over its topics, unseen questions first, with Tier S slightly favoured.
+  // Spread each pillar over its topics. Two in three questions are exam level, unseen ones first, Tier S slightly favoured.
   function drawMock(N) {
     const tier = Object.fromEntries(PORTAL.micro_topics_84.map(t => [t.id, t.tier === 'S' ? 0 : t.tier === 'A' ? 0.25 : 0.5]));
     const used = Object.assign({}, isObj(state.mock.used) ? state.mock.used : {}), items = [];
     Object.entries(MOCK_MIX).forEach(([k, [, n]]) => {
       const rows = Object.entries(N[k]).map(([t, d]) => {
-        const seen = new Set(Array.isArray(used[t]) ? used[t] : []), all = shuffle(d.mcqs.map((_, i) => i));
-        const fresh = all.filter(i => !seen.has(i));
-        return { t, n: 0, fresh: fresh.length, q: fresh.concat(all.filter(i => seen.has(i))) };
+        const seen = new Set(Array.isArray(used[t]) ? used[t] : []);
+        const pool = x => { const all = shuffle(d.mcqs.map((_, i) => i).filter(i => !!d.mcqs[i].x === x)), fresh = all.filter(i => !seen.has(i)); return { q: fresh.concat(all.filter(i => seen.has(i))), fresh: fresh.length }; };
+        return { t, n: 0, hard: pool(true), easy: pool(false) };
       });
-      const recycle = rows.reduce((a, x) => a + x.fresh, 0) <= n, got = [];
+      const got = [];
       for (let c = 0; c < n; c++) {
-        const rank = new Map(rows.map(x => [x, Math.random() + tier[x.t]]));
-        const x = rows.filter(y => y.q.length).sort((a, b) => (b.fresh > 0) - (a.fresh > 0) || a.n - b.n || rank.get(a) - rank.get(b))[0];
-        got.push([x.t, x.q.shift()]); x.n++; x.fresh--;
+        const lv = c % 3 === 2 ? 'easy' : 'hard', rank = new Map(rows.map(x => [x, Math.random() + tier[x.t]]));
+        const x = rows.filter(y => y[lv].q.length).sort((a, b) => (b[lv].fresh > 0) - (a[lv].fresh > 0) || a.n - b.n || rank.get(a) - rank.get(b))[0];
+        got.push([x.t, x[lv].q.shift()]); x.n++; x[lv].fresh--;
       }
-      if (recycle) rows.forEach(x => { delete used[x.t]; });
-      got.forEach(([t, i]) => { used[t] = (Array.isArray(used[t]) ? used[t] : []).concat(i); });
+      // Once a pillar runs out of unseen questions at a level, start that level again.
+      ['hard', 'easy'].forEach(lv => {
+        if (rows.some(x => x[lv].fresh > 0)) return;
+        rows.forEach(x => { if (Array.isArray(used[x.t])) used[x.t] = used[x.t].filter(i => !!(N[k][x.t].mcqs[i] || {}).x !== (lv === 'hard')); });
+      });
+      got.forEach(([t, i]) => { const u = Array.isArray(used[t]) ? used[t] : []; used[t] = u.includes(i) ? u : u.concat(i); });
       items.push(...got);
     });
     return { items: shuffle(items), used };

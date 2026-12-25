@@ -445,6 +445,14 @@
     "FIN-02": {
       "title": "RBI Functions, Monetary Policy Instruments (Repo, SDF, MSF, CRR, SLR, OMO, LTRO)",
       "plain": "RBI steers the price of overnight money between banks, and other interest rates follow. Repo is the main rate; the other tools add or drain money to keep the market close to it.",
+      "lesson": [
+        "The RBI controls how costly and how plentiful money is. Its main job here is keeping CPI inflation near 4%, within 2% to 6%.",
+        "Banks short of cash borrow overnight from the RBI at the repo rate, giving government bonds as security. A higher repo makes loans dearer and slows spending.",
+        "Banks with extra cash can park it with the RBI at the SDF rate, slightly below repo, with no bonds given in return. That is the floor.",
+        "In an emergency, banks borrow at the MSF rate, slightly above repo, and may dip into their SLR bonds. That is the ceiling. Overnight rates move between the two.",
+        "CRR is cash kept with the RBI, earning nothing. SLR is the share kept in safe assets such as government bonds. Raising CRR locks money up.",
+        "Open market operations: the RBI buys bonds to put money in, and sells bonds to take money out. The six-member Monetary Policy Committee sets the repo rate; the Governor has a casting vote."
+      ],
       "figs": [
         {
           "title": "Policy corridor after the 4 December 2026 policy",
@@ -643,6 +651,19 @@
           ],
           "answer": 0,
           "why": "Selling dollars takes rupees out. Buying bonds puts rupees in.",
+          "x": 1
+        },
+        {
+          "q": "The overnight call rate has stayed close to the SDF rate for a month. What does this suggest, and which RBI step would push it back towards repo?",
+          "options": [
+            "Surplus liquidity; sell bonds in the open market",
+            "Surplus liquidity; buy bonds in the open market",
+            "Tight liquidity; buy bonds in the open market",
+            "Tight liquidity; sell bonds in the open market",
+            "Surplus liquidity; cut CRR"
+          ],
+          "answer": 0,
+          "why": "At the floor, banks have more cash than they need. Absorbing it lifts the rate. Buying bonds or cutting CRR adds still more cash.",
           "x": 1
         }
       ],
@@ -1090,6 +1111,14 @@
     "FIN-05": {
       "title": "Bond Valuation, Yield Curve, Duration & Credit Ratings",
       "plain": "A bond pays fixed amounts, so when market interest rates rise, its older, lower payments are worth less and the price falls. Duration measures how strongly the price reacts.",
+      "lesson": [
+        "A bond is a loan you can trade. Face ₹1,000 with a 10% coupon pays ₹100 a year, then ₹1,000 at the end. These payments never change.",
+        "Money later is worth less than money now. At 10%, ₹110 next year is worth ₹100 today. A bond's price is all its payments, each brought back to today.",
+        "If new bonds pay 12%, nobody gives ₹1,000 for your 10% bond. Its price drops to about ₹952. So when yields rise, prices fall.",
+        "Yield to maturity (YTM) is the return if you buy today and hold to the end. Coupon below YTM: price below face (discount). Coupon above YTM: price above face (premium).",
+        "Duration is the average wait for your money. The longer the wait, the more the price reacts to rates.",
+        "Rule of use: % price change ≈ − modified duration × change in yield. Modified duration 5, yield up 1%: price falls about 5%. Convexity makes real falls slightly smaller and real gains slightly bigger."
+      ],
       "figs": [
         {
           "title": "Price against yield: 20-year, 10% bond, face ₹100",
@@ -1284,6 +1313,19 @@
           "answer": 2,
           "why": "Duration rises with maturity and falls with coupon, and a zero's duration equals its maturity.",
           "x": 1
+        },
+        {
+          "q": "A bond has a modified duration of 5. Its yield falls from 7.40% to 7.00%. What happens to its price?",
+          "options": [
+            "Rises by exactly 2%",
+            "Rises by slightly more than 2%",
+            "Rises by slightly less than 2%",
+            "Rises by about 20%",
+            "Falls by about 2%"
+          ],
+          "answer": 1,
+          "why": "5 × 0.40 = 2%, and convexity adds a little when yields fall.",
+          "x": 1
         }
       ],
       "example": {
@@ -1299,6 +1341,14 @@
     "FIN-06": {
       "title": "Derivatives — Forwards, Futures, Options (Call/Put Payoffs) & Swaps",
       "plain": "A derivative is a contract whose value comes from something else, such as a share or an index. Futures bind both sides; an option gives its buyer a choice, for a fee called the premium.",
+      "lesson": [
+        "A derivative is a contract whose value depends on something else: a share, an index, a currency.",
+        "Forward: you agree today to buy wheat in 3 months at ₹30. Both sides are bound. Futures are the same idea on an exchange, with gains and losses settled daily.",
+        "Swap: two parties exchange payments. I pay you fixed interest, you pay me floating.",
+        "Option: one side pays a premium for a CHOICE. A call is the right to buy, a put the right to sell, at a fixed strike price.",
+        "Call with strike 100 bought for 5: if the share ends at 112 you gain 12 − 5 = 7. If it ends at 90, walk away and lose only 5. Break-even is 105.",
+        "The seller (writer) keeps the premium but must deliver if asked, so the risk sits there. Hedging: own a share and buy a put, and your loss is capped, like insurance."
+      ],
       "figs": [
         {
           "title": "Profit at expiry: strike ₹100, call ₹5, put ₹3",
@@ -1506,6 +1556,19 @@
           "answer": 2,
           "why": "C = P + S − PV(K) = 10 + 200 − 190 = ₹20.",
           "x": 1
+        },
+        {
+          "q": "An investor holds a share bought at ₹200 and buys a put with strike ₹190 for ₹6. What are the maximum loss and the break-even price at expiry?",
+          "options": [
+            "₹6 loss; break-even ₹206",
+            "₹10 loss; break-even ₹200",
+            "₹16 loss; break-even ₹206",
+            "₹16 loss; break-even ₹196",
+            "₹194 loss; break-even ₹206"
+          ],
+          "answer": 2,
+          "why": "The put guarantees ₹190: loss 10 + 6 premium. The share must rise by the ₹6 premium to break even.",
+          "x": 1
         }
       ],
       "example": {
@@ -1521,6 +1584,14 @@
     "FIN-07": {
       "title": "Forex Market, Exchange Rate Regimes, NEER/REER, FEMA & Balance of Payments",
       "plain": "An exchange rate is the price of one currency in another, moved by trade, capital flows and interest rates. The balance of payments is the country's record of all those flows.",
+      "lesson": [
+        "An exchange rate is the price of one currency in another. ₹84 per dollar rising to ₹86 means the rupee got weaker (depreciated): it takes more rupees to buy a dollar.",
+        "A dealer quotes two prices, 84.00/84.10. The dealer buys dollars at 84.00 and sells at 84.10. You always get the worse side.",
+        "Spot is for now; forward is for later. The currency with the higher interest rate trades at a forward discount, otherwise there would be free profit.",
+        "Forward = spot × (1 + home rate) ÷ (1 + foreign rate). 84 × 1.07 ÷ 1.04 = ₹86.42.",
+        "NEER is the rupee against a basket of currencies. REER adjusts it for inflation. REER above 100 suggests exports have become less competitive than in the base year.",
+        "FEMA 1999 governs foreign exchange. Current account deals (trade, travel) are generally free; capital account deals (assets, loans) are regulated."
+      ],
       "notes": [
         "Appreciation: the rupee buys more dollars. Devaluation is an official cut in a fixed rate; depreciation is a market fall.",
         "NEER is a trade-weighted average of nominal rates. REER adjusts it for relative inflation. RBI's main series uses 40 currencies with base 2015–16.",
@@ -1708,6 +1779,19 @@
           "answer": 0,
           "why": "REER adjusts NEER for relative prices. Higher home prices mean real appreciation.",
           "x": 1
+        },
+        {
+          "q": "A bank quotes USD/INR 84.00/84.10 and EUR/USD 1.1000/1.1010. A company must buy euros with rupees. What rate does it pay?",
+          "options": [
+            "₹92.40",
+            "₹92.51",
+            "₹92.48",
+            "₹92.59",
+            "₹76.39"
+          ],
+          "answer": 3,
+          "why": "It buys dollars at 84.10, then euros at 1.1010: 84.10 × 1.1010 = 92.59. The customer pays the ask side both times.",
+          "x": 1
         }
       ],
       "example": {
@@ -1723,6 +1807,14 @@
     "FIN-08": {
       "title": "Banking Regulation, Basel III Norms, NPA Classification & PCA Framework",
       "plain": "Banks lend other people's money, so they must keep some of their owners' money to absorb losses. Riskier loans need more capital, and loans unpaid for over 90 days are marked bad.",
+      "lesson": [
+        "A bank lends mostly other people's money. If loans go bad, the owners' money (capital) must absorb the loss before depositors suffer.",
+        "So rules demand capital in line with risk. Each asset gets a risk weight: government bonds 0%, a normal company loan around 100%.",
+        "Capital ratio (CRAR) = capital ÷ risk-weighted assets. India's minimum is 9%, plus a 2.5% buffer, 11.5% in all.",
+        "Capital has layers. CET1 (equity and reserves) is the best. Additional Tier 1 is perpetual bonds. Tier 2 is long-term debt.",
+        "A loan unpaid for more than 90 days is a non-performing asset (NPA). It then ages: sub-standard for up to 12 months, then doubtful, then loss.",
+        "The bank sets aside profit against it, called a provision. The older and less secured the loan, the more it sets aside. A weak bank comes under Prompt Corrective Action, which limits its lending and dividends."
+      ],
       "notes": [
         "Basel III pillars: minimum capital, supervisory review, market discipline. India asks for 9% total capital against 8% globally.",
         "CET1 is the best quality: common equity and retained earnings. AT1 bonds are perpetual and can be written off. Tier 2 includes subordinated debt.",
@@ -1936,6 +2028,19 @@
           ],
           "answer": 3,
           "why": "SMA-0, 1 and 2 cover the first 90 days. An account is doubtful once it has been substandard for 12 months.",
+          "x": 1
+        },
+        {
+          "q": "A ₹100 crore loan has been 'doubtful' for less than one year. Security is worth ₹60 crore. What provision applies under the norms in force in FY 2026–27?",
+          "options": [
+            "₹25 crore",
+            "₹40 crore",
+            "₹15 crore",
+            "₹64 crore",
+            "₹55 crore"
+          ],
+          "answer": 4,
+          "why": "100% of the unsecured 40, plus 25% of the secured 60 = 40 + 15.",
           "x": 1
         }
       ],
@@ -3530,6 +3635,14 @@
     "FIN-16": {
       "title": "Capital Budgeting (NPV, IRR, Payback, PI) & Cost of Capital (WACC, CAPM)",
       "plain": "Money next year is worth less than money today, so future inflows are cut down before being compared with the cost. A project is worth doing if it earns more than its funds cost.",
+      "lesson": [
+        "Should a firm spend ₹1,000 now to get ₹500 a year for 3 years? You cannot just add 1,500, because later money is worth less.",
+        "Bring each inflow back to today at the firm's cost of money, 10%: 454.5 + 413.2 + 375.7 = 1,243.4. Minus 1,000 gives a net present value (NPV) of +₹243. Positive means go.",
+        "IRR is the rate at which NPV becomes zero. Accept if IRR beats the cost of capital. If NPV and IRR rank two rival projects differently, trust NPV.",
+        "Payback = years to recover the outlay (2 years here). Simple, but it ignores what comes later. Profitability index = present value of inflows ÷ outlay.",
+        "Cost of capital (WACC) is the weighted average of what owners and lenders want. Debt is taken after tax, because interest saves tax: 10% × (1 − 0.25) = 7.5%.",
+        "What owners want comes from CAPM: risk-free rate + beta × (market return − risk-free rate). 6 + 1.2 × (13 − 6) = 14.4%. Beta above 1 means riskier than the market."
+      ],
       "notes": [
         "NPV is the present value of inflows less outlay. Accept if above zero. It adds up across projects and assumes reinvestment at the cost of capital.",
         "IRR is the rate at which NPV is zero. It assumes reinvestment at the IRR and can give several answers when cash flows change sign more than once.",
@@ -3770,6 +3883,19 @@
           ],
           "answer": 3,
           "why": "Under HAM the Government collects the toll and pays annuities, so the private partner carries no traffic risk.",
+          "x": 1
+        },
+        {
+          "q": "A firm has ₹300 crore. Projects, none divisible: A costs 200 (NPV 60), B costs 100 (NPV 35), C costs 200 (NPV 58), D costs 100 (NPV 20). Which choice is best?",
+          "options": [
+            "A and B",
+            "B and C",
+            "A and D",
+            "B and D",
+            "A only"
+          ],
+          "answer": 0,
+          "why": "With limited money, pick the affordable set with the highest total NPV: A + B = 95, B + C = 93, A + D = 80, B + D = 55.",
           "x": 1
         }
       ],
