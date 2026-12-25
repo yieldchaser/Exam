@@ -327,6 +327,21 @@
   .dr-bar .btn { min-height: 48px; }
   .drawer.wide { width: min(1180px, 100vw); }
   .drawer.focus { width: 100vw; border: 0; }
+  .dr-grip { display: none; }
+  @media (min-width: 720px) {
+    .drawer:not(.focus):not(.wide) { width: clamp(480px, var(--dr-w, 680px), 96vw); }
+    .drawer[open]:not(.focus):not(.wide) .dr-grip {
+      display: block; position: fixed; top: 0; bottom: 0;
+      right: calc(clamp(480px, var(--dr-w, 680px), 96vw) - 5px);
+      width: 10px; z-index: 5; cursor: col-resize; touch-action: none; user-select: none;
+    }
+    .dr-grip::before {
+      content: ""; position: absolute; top: 50%; left: 50%; width: 2px; height: 40px;
+      transform: translate(-50%, -50%); border-radius: 2px; background: var(--border); opacity: 0; transition: opacity .15s;
+    }
+    .dr-grip:hover::before, .dr-grip.dragging::before { opacity: 1; background: var(--muted); }
+    .drawer.resizing { user-select: none; }
+  }
   .drawer.focus .dr-head { padding-top: calc(6px + env(safe-area-inset-top)); padding-bottom: 6px; align-items: center; }
   .drawer.focus .kicker, .drawer.focus .dr-body > .sub { display: none; }
   .drawer.focus:not(.wide) .dr-body { max-width: 860px; margin: 0 auto; }
@@ -786,13 +801,16 @@
       if (Number.isFinite(n)) mastery[k] = Math.min(5, Math.max(0, n));
     });
     const pick = k => isObj(raw[k]) ? raw[k] : {};
-    return Object.assign({}, raw, {
+    const out = Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
       phase1: pick('phase1'), mock: pick('mock'), traps: pick('traps'), mcq: pick('mcq'),
       mistakes: pick('mistakes'), pyq: pick('pyq'), pyqPaper: pick('pyqPaper'), sim: pick('sim'), focus: raw.focus === true,
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
+    const dw = Number(raw.drawerW);
+    if (Number.isFinite(dw) && dw >= 480) out.drawerW = Math.round(dw); else delete out.drawerW;
+    return out;
   }
   function loadState() {
     try { return normState(JSON.parse(localStorage.getItem(STORE_KEY) || '{}')); }
@@ -1059,12 +1077,18 @@
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .catch(err => { delete NOTES[key]; throw err; });
   }
+  const drClamp = w => Math.min(Math.round(window.innerWidth * 0.96), Math.max(480, Math.round(w)));
+  function applyDrawerW(w) {
+    if (Number.isFinite(w) && w >= 480) drawer.style.setProperty('--dr-w', drClamp(w) + 'px');
+    else drawer.style.removeProperty('--dr-w');
+  }
   // Every drawer screen starts here. 'wide' is the exam layout.
   function frame(kick, title, right, cls) {
     clearInterval(frame.timer);
     cbt = null;
     drawer.className = 'drawer' + (cls ? ' ' + cls : '') + (state.focus ? ' focus' : '');
-    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${kick}</div><h2 id="drTitle">${title}</h2></div>${right || ''}<button class="btn" data-focus aria-pressed="${state.focus}">Focus</button><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading…</div>`;
+    applyDrawerW(state.drawerW);
+    drawer.innerHTML = `<div class="dr-grip" data-grip title="Drag to resize · Double-click to reset"></div><div class="dr-head"><div><div class="kicker">${kick}</div><h2 id="drTitle">${title}</h2></div>${right || ''}<button class="btn" data-focus aria-pressed="${state.focus}" title="Expand to full page (Esc to exit)">Focus</button><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading…</div>`;
     if (!drawer.open) drawer.showModal();
     document.body.style.overflow = 'hidden';
     drawer.scrollTop = 0;
@@ -2018,7 +2042,43 @@
     const back = document.querySelector(`[data-study="${tid}"]`);
     if (back) back.focus({ preventScroll: true });
   });
+  let drDrag = null;
+  drawer.addEventListener('pointerdown', e => {
+    const g = e.target.closest('[data-grip]');
+    if (!g || e.button !== 0 || window.innerWidth < 720 || drawer.classList.contains('focus') || drawer.classList.contains('wide')) return;
+    e.preventDefault();
+    g.setPointerCapture(e.pointerId);
+    g.classList.add('dragging');
+    drawer.classList.add('resizing');
+    const startW = Math.round(drawer.getBoundingClientRect().width);
+    drDrag = { id: e.pointerId, g, startW, w: startW, moved: false };
+  });
+  drawer.addEventListener('pointermove', e => {
+    if (!drDrag || e.pointerId !== drDrag.id) return;
+    const w = drClamp(window.innerWidth - e.clientX);
+    if (Math.abs(w - drDrag.startW) >= 2) drDrag.moved = true;
+    drDrag.w = w;
+    drawer.style.setProperty('--dr-w', w + 'px');
+  });
+  function endDrDrag(e) {
+    if (!drDrag || e.pointerId !== drDrag.id) return;
+    const { g, w, id, moved } = drDrag;
+    drDrag = null;
+    if (g.hasPointerCapture(id)) g.releasePointerCapture(id);
+    g.classList.remove('dragging');
+    drawer.classList.remove('resizing');
+    if (e.type === 'pointerup' && moved) commit(s => { s.drawerW = w; });
+  }
+  drawer.addEventListener('pointerup', endDrDrag);
+  drawer.addEventListener('pointercancel', endDrDrag);
+  drawer.addEventListener('dblclick', e => {
+    if (!e.target.closest('[data-grip]')) return;
+    e.preventDefault();
+    drawer.style.removeProperty('--dr-w');
+    commit(s => { delete s.drawerW; });
+  });
   drawer.addEventListener('click', async e => {
+    if (e.target.closest('[data-grip]')) return;
     if (e.target.closest('[data-focus]')) { setFocus(!state.focus); return; }
     if (e.target.closest('[data-save]')) return;
     if (redo) { redoClick(e); return; }
@@ -2497,6 +2557,7 @@
     renderMistakes();
     renderSim();
     if (pyqReady && !drawer.open) { renderPyq(); renderPapers(); }
+    applyDrawerW(state.drawerW);
     renderPlan();
     renderTraps();
   }
