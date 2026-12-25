@@ -10,7 +10,7 @@
     {
       "id": "sebi-acc",
       "label": "Commerce & Accountancy (14)",
-      "meta": "12–17% P2 | Days 9–16 · 60h",
+      "meta": "12–17% P2 | Days 9–16 · 57h",
       "color": "#1E3A8A",
       "children": [
         {
@@ -61,7 +61,7 @@
           "is_high_roi": false,
           "upsc_overlap": "None",
           "q_type": "Hybrid",
-          "key_hook": "Sec 71; DRR 10% for unlisted NBFC/HFC/others as applicable; DRI 15% by April 30",
+          "key_hook": "Sec 71; no DRR for listed cos, NBFCs, HFCs; 10% DRR for other unlisted cos (Rule 18, 2019); DRI 15% by April 30",
           "mastery_level": 0,
           "vault_jump": "../sebi/#vault?topic=ACC-04"
         },
@@ -390,7 +390,7 @@
     {
       "id": "sebi-fin",
       "label": "Finance (16)",
-      "meta": "18–31% P2 (Surge!) | Days 23–27 · 40h",
+      "meta": "18–31% P2 (Surge!) | Days 22–27 · 46h",
       "color": "#2563EB",
       "children": [
         {
@@ -796,7 +796,7 @@
     {
       "id": "sebi-cst",
       "label": "Costing (12)",
-      "meta": "12–16% P2 | Days 17–22 · 45h Mech Synergy",
+      "meta": "12–16% P2 | Days 17–21 · 42h Mech Synergy",
       "color": "#7C3AED",
       "children": [
         {
@@ -1063,7 +1063,7 @@
           "is_high_roi": true,
           "upsc_overlap": "None",
           "q_type": "Statutory",
-          "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144 9 prohibited services; Sec 148 Cost Audit",
+          "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144: 8 named prohibited services + any prescribed; Sec 148 Cost Audit",
           "mastery_level": 0,
           "vault_jump": "../sebi/#vault?topic=ACT-08"
         },

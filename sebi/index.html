@@ -218,6 +218,45 @@
     table.stack td:first-child, table.stack tr:nth-child(even) td:first-child { padding-left: 10px; font-size: 14px; }
     table.stack td:first-child::before { content: none; }
   }
+  .t-open { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .t-open > span { display: block; }
+  .t-open .t-go { margin-top: 8px; font-size: 12px; font-weight: 700; color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+  .drawer {
+    position: fixed; inset: 0 0 0 auto; margin: 0; width: min(680px, 100vw); max-width: none; height: 100vh; height: 100dvh; max-height: none;
+    border: 0; border-left: 1px solid var(--border); padding: 0; background: #fff; color: var(--ink);
+    overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain;
+  }
+  .drawer::backdrop { background: rgba(20,20,20,.45); }
+  .dr-head {
+    position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    padding: 12px 16px; padding-top: calc(12px + env(safe-area-inset-top)); background: #fff; border-bottom: 1px solid var(--border);
+  }
+  .dr-head h2 { font-family: Georgia, serif; font-size: 16px; line-height: 1.3; }
+  .dr-head .btn { flex: 0 0 auto; }
+  .dr-body { padding: 14px 16px calc(32px + env(safe-area-inset-bottom)); }
+  .dr-body h3 { font-family: Georgia, serif; font-size: 16px; margin: 20px 0 8px; }
+  .dr-body h3:first-child { margin-top: 0; }
+  .dr-body ul { padding-left: 18px; font-size: 14px; }
+  .dr-body li { margin-bottom: 7px; }
+  .dr-body table { font-size: 13px; table-layout: fixed; border: 1px solid var(--border); }
+  .dr-body th, .dr-body td { white-space: normal; overflow-wrap: anywhere; }
+  .dr-body th:nth-child(1) { width: 38%; } .dr-body th:nth-child(3) { width: 21%; }
+  .mcq { border: 1px solid var(--border); border-radius: 9px; padding: 12px; margin-bottom: 10px; }
+  .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; }
+  .mcq-o {
+    display: block; width: 100%; min-height: 44px; padding: 9px 12px; margin-bottom: 6px; border: 1px solid var(--border); border-radius: 7px;
+    background: #fff; color: var(--ink); font: inherit; font-size: 14px; text-align: left; cursor: pointer;
+  }
+  .mcq-o:disabled { cursor: default; opacity: 1; color: var(--ink); }
+  .mcq-o.right { border-color: var(--ok); background: #f0fdf4; font-weight: 700; }
+  .mcq-o.wrong { border-color: var(--accent); background: #fdf4f0; }
+  .mcq-why { font-size: 13px; padding-top: 4px; }
+  .passage { font-family: Georgia, serif; font-size: 15px; line-height: 1.65; margin-top: 10px; }
+  .passage p { margin-bottom: 10px; }
+  .passage ol { padding-left: 22px; } .passage ol li { margin-bottom: 8px; }
+  .model { border: 1px solid var(--border); border-radius: 8px; margin-top: 10px; background: #fff; }
+  .model summary { padding: 12px 14px; min-height: 44px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .model-in { padding: 0 14px 12px; font-size: 14px; } .model-in p { margin-bottom: 9px; }
   .toast {
     position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
     background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px;
@@ -244,7 +283,7 @@
     <div>
       <div class="kicker">SEBI Grade A (General Stream) &middot; Active Primary Sprint 2026&ndash;27</div>
       <h1>SEBI Grade A Quant Conquest Hub</h1>
-      <div class="sub">Target: Top-10 UR rank &middot; Sprint starts 26 Dec 2026 &middot; 84 Paper 2 topics, 24 recall cards, timed typing arena</div>
+      <div class="sub">Target: Top-10 UR rank &middot; Sprint starts 26 Dec 2026 &middot; 84 Paper 2 topics, 100 recall cards, timed typing arena</div>
     </div>
     <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
       <span class="badge ok">&#10003; ELIGIBILITY VERIFIED CLEARED</span>
@@ -259,7 +298,7 @@
   <div class="tab-bar" role="tablist">
     <button class="tab-btn active" data-tab="audit">1. Quant Audit &amp; Simulator</button>
     <button class="tab-btn" data-tab="vault">2. 84-Topic Syllabus Grid</button>
-    <button class="tab-btn" data-tab="fsrs">3. 24-Card Recall Deck</button>
+    <button class="tab-btn" data-tab="fsrs">3. 100-Card Recall Deck</button>
     <button class="tab-btn" data-tab="arena">4. Typing Arena &amp; Phase 1</button>
     <button class="tab-btn" data-tab="strategy">5. Sprint Roadmap &amp; Docs</button>
   </div>
@@ -381,12 +420,12 @@
     </div>
   </section>
 
-  <!-- TAB 3: 24-CARD RECALL DECK -->
+  <!-- TAB 3: 100-CARD RECALL DECK -->
   <section class="tab-panel" id="tab-fsrs">
     <div class="kpi-grid">
-      <div class="kpi"><div class="kpi-lbl">Due Today</div><div class="kpi-val" id="fcDue">24</div><div class="kpi-sub">Cards needing recall</div></div>
+      <div class="kpi"><div class="kpi-lbl">Due Today</div><div class="kpi-val" id="fcDue">100</div><div class="kpi-sub">Cards needing recall</div></div>
       <div class="kpi"><div class="kpi-lbl">Reviewed</div><div class="kpi-val" id="fcRev">0</div><div class="kpi-sub">Total scheduled cards</div></div>
-      <div class="kpi"><div class="kpi-lbl">Deck Size</div><div class="kpi-val" id="fcTotal">24</div><div class="kpi-sub">Companies Act &amp; Core Formulas</div></div>
+      <div class="kpi"><div class="kpi-lbl">Deck Size</div><div class="kpi-val" id="fcTotal">100</div><div class="kpi-sub">All 56 Tier S topics covered</div></div>
     </div>
     <div class="card">
       <div class="filter-row" style="justify-content:space-between;">
@@ -397,7 +436,7 @@
           </label>
         </div>
         <div style="display:flex;gap:6px;align-items:center;">
-          <span class="badge" id="fcIdxLbl">Card 1 / 24</span>
+          <span class="badge" id="fcIdxLbl">Card 1 / 100</span>
           <button class="btn sm" id="fcResetDeck">Reset Deck</button>
         </div>
       </div>
@@ -434,6 +473,7 @@
           <span class="badge" id="arYear">--</span>
         </div>
         <div id="arPromptText" style="font-family:Georgia,serif;font-size:15px;font-weight:700;"></div>
+        <div class="passage" id="arPassage"></div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
         <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
@@ -451,6 +491,7 @@
         <strong>IBPS UI Bug Warning:</strong> Detected <code>Space + Enter</code> (or trailing space before newline). In the live IBPS console this can swallow words or jump cursor focus — avoid trailing spaces before pressing Enter!
       </div>
       <textarea class="arena-ta" id="arTextarea" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing your timed response here (spellcheck disabled, draft auto-saved locally)..."></textarea>
+      <div id="arModel"></div>
     </div>
 
     <div class="card">
@@ -540,6 +581,7 @@
     </div>
   </section>
 </div>
+<dialog class="drawer" id="drawer" aria-labelledby="drTitle"></dialog>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -560,7 +602,7 @@
     const pick = k => isObj(raw[k]) ? raw[k] : {};
     return Object.assign({}, raw, {
       mastery, fsrs: pick('fsrs'), arenaDrafts: pick('arenaDrafts'),
-      phase1: pick('phase1'), traps: pick('traps'),
+      phase1: pick('phase1'), traps: pick('traps'), mcq: pick('mcq'),
       planMode: raw.planMode === 'turbo' ? 'turbo' : 'standard',
       updatedAt: Number(raw.updatedAt) || 0
     });
@@ -787,8 +829,12 @@
               ${ovBadge}
             </div>
           </div>
-          <div class="t-title">${esc(t.title)}</div>
-          <div class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</div>
+          ${hasNotes(t.id) ? `<button class="t-open" data-study="${esc(t.id)}" aria-haspopup="dialog">
+            <span class="t-title">${esc(t.title)}</span>
+            <span class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</span>
+            <span class="t-go">Open notes and trap MCQs${mcqBest(t.id)}</span>
+          </button>` : `<div class="t-title">${esc(t.title)}</div>
+          <div class="t-hook" style="margin-top:5px;">${esc(t.key_hook)}</div>`}
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;border-top:1px solid var(--border);padding-top:8px;">
           <div class="m-row">
@@ -809,7 +855,93 @@
     });
   }
 
-  // --- TAB 3: 24-CARD RECALL DECK ---
+  // --- STUDY DRAWER: notes load on first open, never with the page ---
+  const drawer = document.getElementById('drawer');
+  let NOTES = null, drTid = null, drPicks = [];
+  const hasNotes = tid => tid.startsWith('ACT-');
+  const mcqBest = tid => { const b = state.mcq[tid]; return isObj(b) && Number(b.total) ? ` · Best ${Number(b.best) || 0}/${Number(b.total)}` : ''; };
+  function openStudy(tid) {
+    drTid = tid; drPicks = [];
+    const t = PORTAL.micro_topics_84.find(x => x.id === tid);
+    drawer.innerHTML = `<div class="dr-head"><div><div class="kicker">${esc(tid)}</div><h2 id="drTitle">${esc(t.title)}</h2></div><button class="btn" data-close autofocus>Close</button></div><div class="dr-body" id="drBody">Loading notes…</div>`;
+    if (!drawer.open) drawer.showModal();
+    document.body.style.overflow = 'hidden';
+    drawer.scrollTop = 0;
+    NOTES = NOTES || fetch('./data/notes_companies_act.json', { cache: 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    NOTES.then(d => { if (drTid === tid) renderStudy(d); }).catch(err => {
+      NOTES = null;
+      const body = document.getElementById('drBody');
+      if (body && drTid === tid) body.innerHTML = `<p>Could not load the notes (${esc(err.message)}). Check your connection.</p><button class="btn" data-retry style="margin-top:10px;">Try again</button>`;
+    });
+  }
+  function renderStudy(d) {
+    const n = d.topics[drTid];
+    const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table>`;
+    document.getElementById('drBody').innerHTML = `
+      <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <h3>Numbers to memorise</h3>${tbl(['What', 'Limit', 'Section'], n.numbers)}
+      <h3>Penalties</h3>${tbl(['Default', 'Consequence', 'Section'], n.penalties)}
+      <h3>Trap MCQs</h3><div id="drMcqs"></div>
+      <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
+      <h3>Mastery</h3><div class="m-row" id="drMastery"></div>
+      <p class="sub" style="margin-top:20px;">${esc(d.meta.basis)} Checked on ${esc(d.meta.checked_on)}.</p>`;
+    startMcqs(n);
+    renderDrMastery();
+  }
+  function startMcqs(n) {
+    drPicks = n.mcqs.map(() => null);
+    document.getElementById('drMcqs').innerHTML = n.mcqs.map((m, i) => `<div class="mcq" data-i="${i}"><div class="mcq-q">${i + 1}. ${esc(m.q)}</div>${m.options.map((o, j) => `<button class="mcq-o" data-o="${j}">${esc(o)}</button>`).join('')}<div class="mcq-why" aria-live="polite"></div></div>`).join('');
+    document.getElementById('drScore').textContent = '';
+  }
+  function renderDrMastery() {
+    const lvl = Number(state.mastery[drTid]) || 0;
+    document.getElementById('drMastery').innerHTML = [0,1,2,3,4,5].map(k => `<button class="m-btn${lvl === k ? ' active' + (k === 5 ? ' lvl5' : (k <= 2 ? ' lvl-low' : '')) : ''}" data-dlvl="${k}" aria-label="${esc(drTid)} mastery level ${k}">${k}</button>`).join('');
+  }
+  document.getElementById('vGrid').addEventListener('click', e => {
+    const b = e.target.closest('[data-study]');
+    if (b) openStudy(b.dataset.study);
+  });
+  drawer.addEventListener('close', () => {
+    document.body.style.overflow = '';
+    const tid = drTid;
+    drTid = null;
+    renderVault();
+    const back = document.querySelector(`[data-study="${tid}"]`);
+    if (back) back.focus({ preventScroll: true });
+  });
+  drawer.addEventListener('click', async e => {
+    if (e.target === drawer || e.target.closest('[data-close]')) { drawer.close(); return; }
+    if (e.target.closest('[data-retry]')) { openStudy(drTid); return; }
+    const m = e.target.closest('[data-dlvl]');
+    if (m) {
+      commit(s => { s.mastery[drTid] = Number(m.dataset.dlvl); });
+      updateHeaderMastery(); renderDrMastery(); renderPlan();
+      return;
+    }
+    const opt = e.target.closest('.mcq-o'), again = e.target.closest('[data-again]');
+    if (!opt && !again) return;
+    const tid = drTid, qs = (await NOTES).topics[tid];
+    if (drTid !== tid) return;
+    if (again) { startMcqs(qs); document.getElementById('drMcqs').scrollIntoView({ block: 'start' }); return; }
+    const box = opt.closest('.mcq'), i = Number(box.dataset.i), q = qs.mcqs[i], pick = Number(opt.dataset.o);
+    if (drPicks[i] !== null) return;
+    drPicks[i] = pick;
+    box.querySelectorAll('.mcq-o').forEach((b, j) => {
+      b.disabled = true;
+      if (j === q.answer) b.classList.add('right'); else if (j === pick) b.classList.add('wrong');
+    });
+    box.querySelector('.mcq-why').innerHTML = `<strong>${pick === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+    const done = drPicks.filter(x => x !== null).length, right = drPicks.filter((x, k) => x === qs.mcqs[k].answer).length;
+    const finished = done === qs.mcqs.length;
+    document.getElementById('drScore').innerHTML = `Score ${right}/${done}${finished ? ' <button class="btn" data-again style="margin-left:8px;">Try again</button>' : ''}`;
+    if (finished) commit(s => {
+      const prev = isObj(s.mcq[tid]) ? Number(s.mcq[tid].best) || 0 : 0;
+      s.mcq[tid] = { best: Math.max(prev, right), total: qs.mcqs.length, at: Date.now() };
+    });
+  });
+
+  // --- TAB 3: 100-CARD RECALL DECK ---
   let fcQueue = [];
   let fcPos = 0;
   let fcRevealed = false;
@@ -887,7 +1019,7 @@
     const c = fcQueue[fcPos];
     const sched = state.fsrs[c.id];
     document.getElementById('fcIdxLbl').textContent = `Card ${fcPos + 1} / ${fcQueue.length}`;
-    document.getElementById('fcMeta').textContent = `${c.id} · ${c.pillar}${sched ? ' · Last: ' + sched.interval + 'd' : ' · New'}`;
+    document.getElementById('fcMeta').textContent = `${c.id} · ${c.topic} · ${c.pillar}${sched ? ' · Last: ' + sched.interval + 'd' : ' · New'}`;
     document.getElementById('fcText').textContent = fcRevealed ? c.a : c.q;
     document.getElementById('fcHint').textContent = fcRevealed ? 'Answer shown — rate recall below' : 'Tap the card (or press Space) to reveal the answer';
     box.classList.toggle('revealed', fcRevealed);
@@ -1005,6 +1137,14 @@
     document.getElementById('arType').textContent = arCurrent.type;
     document.getElementById('arYear').textContent = arCurrent.year;
     document.getElementById('arPromptText').textContent = arCurrent.prompt;
+    const paras = x => x.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('');
+    const c = arCurrent;
+    document.getElementById('arPassage').innerHTML = !c.passage ? '' :
+      `<div class="sub" style="font-family:inherit;margin-bottom:8px;">Practice passage written for this theme, not the official exam text · ${c.source_words} words</div>${paras(c.passage)}` +
+      (c.qa ? `<strong>Questions</strong><ol>${c.qa.map(x => `<li>${esc(x.q)}</li>`).join('')}</ol>` : '');
+    document.getElementById('arModel').innerHTML = c.model
+      ? `<details class="model"><summary>Show model précis (${c.model_words} words)</summary><div class="model-in"><p><strong>${esc(c.model_title)}</strong></p>${paras(c.model)}<p class="sub">${c.model_words} words from ${c.source_words}, or ${(c.model_words / c.source_words * 100).toFixed(1)}%. The title is not counted.</p></div></details>`
+      : (c.qa || []).map((x, i) => `<details class="model"><summary>Show model answer ${i + 1}</summary><div class="model-in"><p><strong>${esc(x.q)}</strong></p><p>${esc(x.a)}</p></div></details>`).join('');
     const draft = state.arenaDrafts[arCurrent.id];
     document.getElementById('arTextarea').value = draft ? draft.text : '';
     document.getElementById('arBugWarn').style.display = 'none';
@@ -1181,7 +1321,7 @@
       try {
         const parsed = JSON.parse(r.result);
         // A stray JSON file must not wipe saved progress.
-        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
+        if (!isObj(parsed) || !['mastery','fsrs','arenaDrafts','phase1','traps','mcq'].some(k => isObj(parsed[k]))) throw new Error('not a SEBI backup');
         const next = normState(parsed);
         commit(s => { Object.keys(s).forEach(k => delete s[k]); Object.assign(s, next); });
         renderFromState();

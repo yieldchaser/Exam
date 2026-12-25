@@ -744,7 +744,7 @@
       "upsc_overlap": "None",
       "type": "Hybrid",
       "tier": "A",
-      "key_hook": "Sec 71; DRR 10% for unlisted NBFC/HFC/others as applicable; DRI 15% by April 30",
+      "key_hook": "Sec 71; no DRR for listed cos, NBFCs, HFCs; 10% DRR for other unlisted cos (Rule 18, 2019); DRI 15% by April 30",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1558,7 +1558,7 @@
       "upsc_overlap": "None",
       "type": "Statutory",
       "tier": "S",
-      "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144 9 prohibited services; Sec 148 Cost Audit",
+      "key_hook": "Sec 143(12) fraud >=₹1 Cr report to CG within 60d (Board 2d -> 45d reply -> 15d CG); Sec 144: 8 named prohibited services + any prescribed; Sec 148 Cost Audit",
       "status": "Not Started",
       "fsrs_interval_days": 0
     },
@@ -1634,145 +1634,701 @@
       "id": "FC-01",
       "pillar": "Companies Act 2013",
       "q": "Sec 123–124: Exact day limits for Dividend bank deposit, payment, unpaid transfer, and IEPF transfer?",
-      "a": "5 days (separate scheduled bank) -> 30 days (payment) -> 7 days (Unpaid Dividend A/c) -> 7 years (IEPF). Default penalty u/s 127: 18% p.a. simple interest + up to 2 yrs imprisonment."
+      "a": "5 days (separate scheduled bank) -> 30 days (payment) -> 7 days (Unpaid Dividend A/c) -> 7 years (IEPF). Default penalty u/s 127: 18% p.a. simple interest + up to 2 yrs imprisonment.",
+      "topic": "ACT-06"
     },
     {
       "id": "FC-02",
       "pillar": "Companies Act 2013",
       "q": "Sec 68 Buyback: Board vs Special Resolution limits, post-buyback D/E ratio, and extinguishment window?",
-      "a": "<=10% (Paid-up Equity + Free Reserves) via Board Res; <=25% (Total Paid-up + Free Reserves) via Special Res. Post-buyback Debt/Equity <= 2:1. Extinguish certificates within 7 days; 1-yr cooling off."
+      "a": "<=10% (Paid-up Equity + Free Reserves) via Board Res; <=25% (Total Paid-up + Free Reserves) via Special Res. Post-buyback Debt/Equity <= 2:1. Extinguish certificates within 7 days; 1-yr cooling off.",
+      "topic": "ACT-05"
     },
     {
       "id": "FC-03",
       "pillar": "Companies Act 2013",
       "q": "Sec 42 Private Placement: Max offerees, allotment deadline, and refund interest?",
-      "a": "Max 200 persons in a FY (excluding QIBs & ESOPs); allot within 60 days of receipt of application money; else refund within 15 days, failing which 12% p.a. interest from 60th day."
+      "a": "Max 200 persons in a FY (excluding QIBs & ESOPs); allot within 60 days of receipt of application money; else refund within 15 days, failing which 12% p.a. interest from 60th day.",
+      "topic": "ACT-02"
     },
     {
       "id": "FC-04",
       "pillar": "Companies Act 2013",
       "q": "Sec 149 Independent Director & Sec 151 Small Shareholders' Director tenure rules?",
-      "a": "ID: max 2 consecutive terms of 5 yrs each + 3-yr cooling off; 1/3rd of listed board. SSD: elected by 1,000 or 1/10th small shareholders (<=₹20,000 nominal value), max 3 yrs, non-rotational, max 2 cos."
+      "a": "ID: max 2 consecutive terms of 5 yrs each + 3-yr cooling off; 1/3rd of listed board. SSD: elected by 1,000 or 1/10th small shareholders (<=₹20,000 nominal value), max 3 yrs, non-rotational, max 2 cos.",
+      "topic": "ACT-09"
     },
     {
       "id": "FC-05",
       "pillar": "Companies Act 2013",
       "q": "Sec 173 & 174 Board Meeting cadence, notice, and quorum?",
-      "a": "First BM within 30d of incorporation; min 4/yr; max 120d gap; min 7 days written notice. Quorum: 1/3rd of total strength or 2 directors, whichever is higher."
+      "a": "First BM within 30d of incorporation; min 4/yr; max 120d gap; min 7 days written notice. Quorum: 1/3rd of total strength or 2 directors, whichever is higher.",
+      "topic": "ACT-12"
     },
     {
       "id": "FC-06",
       "pillar": "Companies Act 2013",
       "q": "Sec 177 Audit Committee vs Sec 178 NRC composition?",
-      "a": "Audit Comm: min 3 directors with Independent Directors forming majority. NRC: min 3 Non-Executive Directors with at least 1/2 Independent Directors."
+      "a": "Audit Comm: min 3 directors with Independent Directors forming majority. NRC: min 3 Non-Executive Directors with at least 1/2 Independent Directors.",
+      "topic": "ACT-13"
     },
     {
       "id": "FC-07",
       "pillar": "Companies Act 2013",
       "q": "Sec 420–423 NCLT/NCLAT/SC appeal & rectification timelines?",
-      "a": "Sec 420 NCLT rectification: 2 yrs. Sec 421 Appeal to NCLAT: 45d (+45d condonation). Sec 423 Appeal to Supreme Court (question of law): 60d (+60d condonation)."
+      "a": "Sec 420 NCLT rectification: 2 yrs. Sec 421 Appeal to NCLAT: 45d (+45d condonation). Sec 423 Appeal to Supreme Court (question of law): 60d (+60d condonation).",
+      "topic": "ACT-14"
     },
     {
       "id": "FC-08",
       "pillar": "Companies Act 2013",
       "q": "Sec 139 Auditor Rotation & Sec 143(12) Fraud Reporting threshold?",
-      "a": "Individual: 1 term of 5 yrs; Firm: 2 terms of 5 yrs; 5-yr cooling off. Fraud >= ₹1 Cr: report to Board within 2d, await reply 45d, report to Central Govt within 15d (max 60d)."
+      "a": "Individual: 1 term of 5 yrs; Firm: 2 terms of 5 yrs; 5-yr cooling off. Fraud >= ₹1 Cr: report to Board within 2d, await reply 45d, report to Central Govt within 15d (max 60d).",
+      "topic": "ACT-07"
     },
     {
       "id": "FC-09",
       "pillar": "Commerce & Accountancy",
       "q": "DuPont ROE 3-Factor Formula & Ind AS 2 Inventory rule?",
-      "a": "ROE = Net Profit Margin × Asset Turnover × Equity Multiplier. Ind AS 2: Lower of Cost or NRV; LIFO strictly prohibited."
+      "a": "ROE = Net Profit Margin × Asset Turnover × Equity Multiplier. Ind AS 2: Lower of Cost or NRV; LIFO strictly prohibited.",
+      "topic": "ACC-11"
     },
     {
       "id": "FC-10",
       "pillar": "Commerce & Accountancy",
       "q": "Ind AS 7 Cash Flow Classification for Non-Financial Enterprises: Interest Paid, Dividend Paid, Interest Received?",
-      "a": "Interest Paid = Financing; Dividend Paid = Financing; Interest & Dividend Received = Investing. (For Financial Enterprises: Interest paid/received & Dividend received = Operating)."
+      "a": "Interest Paid = Financing; Dividend Paid = Financing; Interest & Dividend Received = Investing. (For Financial Enterprises: Interest paid/received & Dividend received = Operating).",
+      "topic": "ACC-08"
     },
     {
       "id": "FC-11",
       "pillar": "Commerce & Accountancy",
       "q": "Sec 52: 5 permissible uses of Securities Premium Account?",
-      "a": "(1) Fully paid bonus shares, (2) Write off preliminary expenses, (3) Write off issue expenses/commission/discount on shares/debentures, (4) Premium on redemption of pref shares/debentures, (5) Buyback u/s 68."
+      "a": "(1) Fully paid bonus shares, (2) Write off preliminary expenses, (3) Write off issue expenses/commission/discount on shares/debentures, (4) Premium on redemption of pref shares/debentures, (5) Buyback u/s 68.",
+      "topic": "ACT-03"
     },
     {
       "id": "FC-12",
       "pillar": "Costing",
       "q": "EOQ, Reorder Level, and Halsey vs Rowan Bonus Plan?",
-      "a": "EOQ = sqrt(2AO/C); ROL = Max Usage × Max Lead Time. Halsey = T*R + 0.5*(S-T)*R; Rowan = T*R + (T/S)*(S-T)*R (Rowan > Halsey when Time Saved < 50% of Std Time)."
+      "a": "EOQ = sqrt(2AO/C); ROL = Max Usage × Max Lead Time. Halsey = T*R + 0.5*(S-T)*R; Rowan = T*R + (T/S)*(S-T)*R (Rowan > Halsey when Time Saved < 50% of Std Time).",
+      "topic": "CST-02"
     },
     {
       "id": "FC-13",
       "pillar": "Costing",
       "q": "CVP Core Identities: P/V Ratio, BEP, Margin of Safety, and Angle of Incidence?",
-      "a": "P/V = Contribution/Sales = dProfit/dSales; BEP(₹) = FC / (P/V); MoS = Profit / (P/V). High Angle of Incidence + High MoS = strong monopoly/profitability."
+      "a": "P/V = Contribution/Sales = dProfit/dSales; BEP(₹) = FC / (P/V); MoS = Profit / (P/V). High Angle of Incidence + High MoS = strong monopoly/profitability.",
+      "topic": "CST-10"
     },
     {
       "id": "FC-14",
       "pillar": "Costing",
       "q": "5S Japanese Terms & Six Sigma Defect Rate?",
-      "a": "Seiri (Sort), Seiton (Set in order), Seiso (Shine), Seiketsu (Standardize), Shitsuke (Sustain). Six Sigma = 3.4 defects per million opportunities (DPMO), DMAIC."
+      "a": "Seiri (Sort), Seiton (Set in order), Seiso (Shine), Seiketsu (Standardize), Shitsuke (Sustain). Six Sigma = 3.4 defects per million opportunities (DPMO), DMAIC.",
+      "topic": "CST-12"
     },
     {
       "id": "FC-15",
       "pillar": "Finance",
       "q": "Basel III India Capital Adequacy & Liquidity Ratios?",
-      "a": "Min CRAR 9% (Tier 1 >=7%, CET1 >=5.5%) + CCB 2.5% = 11.5% total. LCR >= 100% (30-day stress HQLA); NSFR >= 100% (1-yr stable funding)."
+      "a": "Min CRAR 9% (Tier 1 >=7%, CET1 >=5.5%) + CCB 2.5% = 11.5% total. LCR >= 100% (30-day stress HQLA); NSFR >= 100% (1-yr stable funding).",
+      "topic": "FIN-08"
     },
     {
       "id": "FC-16",
       "pillar": "Finance",
       "q": "Put-Call Parity & Modified Duration Formula?",
-      "a": "C + PV(K) = P + S (European options). Modified Duration = Macaulay Duration / (1 + y/k); approx % price change = -ModDur × dYield."
+      "a": "C + PV(K) = P + S (European options). Modified Duration = Macaulay Duration / (1 + y/k); approx % price change = -ModDur × dYield.",
+      "topic": "FIN-06"
     },
     {
       "id": "FC-17",
       "pillar": "Finance",
       "q": "NBFC Principal Business Criteria (50-50 Test) & 4 Scale-Based Layers?",
-      "a": "Financial assets > 50% of total assets AND income from financial assets > 50% of gross income. Layers: Base (NBFC-BL), Middle (ML), Upper (UL), Top (TL)."
+      "a": "Financial assets > 50% of total assets AND income from financial assets > 50% of gross income. Layers: Base (NBFC-BL), Middle (ML), Upper (UL), Top (TL).",
+      "topic": "FIN-09"
     },
     {
       "id": "FC-18",
       "pillar": "Finance",
       "q": "REITs vs InvITs vs AIFs minimum thresholds?",
-      "a": "REIT: >=80% completed rent-generating assets, distribute >=90% NDCF. AIF (Cat I/II/III): min investment ₹1 Cr (₹25L employees/directors)."
+      "a": "REIT: >=80% completed rent-generating assets, distribute >=90% NDCF. AIF (Cat I/II/III): min investment ₹1 Cr (₹25L employees/directors).",
+      "topic": "FIN-10"
     },
     {
       "id": "FC-19",
       "pillar": "Management",
       "q": "Blake-Mouton Managerial Grid 5 Coordinates?",
-      "a": "(1,1) Impoverished, (1,9) Country Club, (9,1) Authority-Compliance, (5,5) Middle-of-the-Road, (9,9) Team Management."
+      "a": "(1,1) Impoverished, (1,9) Country Club, (9,1) Authority-Compliance, (5,5) Middle-of-the-Road, (9,9) Team Management.",
+      "topic": "MGT-07"
     },
     {
       "id": "FC-20",
       "pillar": "Management",
       "q": "Vroom Expectancy vs Herzberg Two-Factor vs Alderfer ERG?",
-      "a": "Vroom: M = V × E × I. Herzberg: Hygiene prevents dissatisfaction (pay, policy); Motivators drive satisfaction (achievement, growth). Alderfer adds Frustration-Regression."
+      "a": "Vroom: M = V × E × I. Herzberg: Hygiene prevents dissatisfaction (pay, policy); Motivators drive satisfaction (achievement, growth). Alderfer adds Frustration-Regression.",
+      "topic": "MGT-04"
     },
     {
       "id": "FC-21",
       "pillar": "Management",
       "q": "Mintzberg's 10 Managerial Roles (3 Groups)?",
-      "a": "Interpersonal (Figurehead, Leader, Liaison); Informational (Monitor, Disseminator, Spokesperson); Decisional (Entrepreneur, Disturbance Handler, Resource Allocator, Negotiator)."
+      "a": "Interpersonal (Figurehead, Leader, Liaison); Informational (Monitor, Disseminator, Spokesperson); Decisional (Entrepreneur, Disturbance Handler, Resource Allocator, Negotiator).",
+      "topic": "MGT-01"
     },
     {
       "id": "FC-22",
       "pillar": "Economics",
       "q": "IS-LM Liquidity Trap vs Classical Case Policy Effectiveness?",
-      "a": "Liquidity Trap (horizontal LM): Monetary policy ineffective, Fiscal policy maximally effective (zero crowding out). Classical (vertical LM): Fiscal policy fully crowds out, Monetary maximally effective."
+      "a": "Liquidity Trap (horizontal LM): Monetary policy ineffective, Fiscal policy maximally effective (zero crowding out). Classical (vertical LM): Fiscal policy fully crowds out, Monetary maximally effective.",
+      "topic": "ECO-07"
     },
     {
       "id": "FC-23",
       "pillar": "Economics",
       "q": "Keynesian Spending Multiplier vs Tax Multiplier vs Balanced Budget Multiplier?",
-      "a": "Spending k = 1/(1-MPC); Tax kt = -MPC/(1-MPC); Balanced Budget (dG = dT) = +1."
+      "a": "Spending k = 1/(1-MPC); Tax kt = -MPC/(1-MPC); Balanced Budget (dG = dT) = +1.",
+      "topic": "ECO-06"
     },
     {
       "id": "FC-24",
       "pillar": "Economics",
       "q": "Monopoly Lerner Index & Mundell-Fleming Impossible Trinity?",
-      "a": "Lerner Index L = (P-MC)/P = 1/|Ed|. Impossible Trinity: Cannot simultaneously hold Fixed FX, Free Capital Mobility, and Independent Monetary Policy."
+      "a": "Lerner Index L = (P-MC)/P = 1/|Ed|. Impossible Trinity: Cannot simultaneously hold Fixed FX, Free Capital Mobility, and Independent Monetary Policy.",
+      "topic": "ECO-04"
+    },
+    {
+      "id": "FC-25",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-01",
+      "q": "Shelf prospectus (Sec 31) vs red herring prospectus (Sec 32): validity and filing time?",
+      "a": "Shelf: valid up to 1 year from the opening of the first offer; file an information memorandum before each later offer. RHP: file with the RoC at least 3 days before the subscription list opens; it omits complete price or quantum."
+    },
+    {
+      "id": "FC-26",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-01",
+      "q": "Sec 26: how long after RoC delivery can a prospectus be issued, and what is the fine for breach?",
+      "a": "Not more than 90 days after a copy is delivered to the RoC. Breach: fine of ₹50,000 to ₹3 lakh on the company and on anyone knowingly party. Imprisonment was removed in 2020."
+    },
+    {
+      "id": "FC-27",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-02",
+      "q": "Prospectus mis-statement: Sec 34 vs Sec 35 vs Sec 36?",
+      "a": "34 = criminal liability, punished under Sec 447. 35 = civil liability to compensate subscribers who suffered loss (experts are covered). 36 = fraudulently inducing persons to invest, also under Sec 447."
+    },
+    {
+      "id": "FC-28",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-02",
+      "q": "Sec 39: minimum application money, minimum-subscription window and default penalty?",
+      "a": "At least 5% of nominal value (or as SEBI specifies). Stated minimum must come in within 30 days of the prospectus. Penalty: ₹1,000 a day or ₹1 lakh, whichever is less. The 90% figure comes from SEBI ICDR, not from Sec 39."
+    },
+    {
+      "id": "FC-29",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-02",
+      "q": "Sec 42: filing deadline for the return of allotment, and the two penalties?",
+      "a": "File PAS-3 within 15 days of allotment; money cannot be used until it is filed. Late filing: ₹1,000 a day, max ₹25 lakh. Offer in breach: up to the amount raised or ₹2 crore, whichever is lower, plus refund within 30 days of the order."
+    },
+    {
+      "id": "FC-30",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-03",
+      "q": "Sec 53: consequence of issuing shares at a discount, and the two exceptions?",
+      "a": "Issue is void. Penalty up to the amount raised or ₹5 lakh, whichever is less, plus refund with 12% interest. Exceptions: sweat equity (Sec 54) and conversion of debt under a statutory resolution plan or RBI-guided restructuring (Sec 53(2A))."
+    },
+    {
+      "id": "FC-31",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-04",
+      "q": "Sec 62 rights issue: current offer window and notice period?",
+      "a": "The Act says 15 to 30 days, or fewer days if prescribed. Rule 12A sets the floor at 7 days, so the window is 7 to 30 days. Send the notice at least 3 days before the issue opens."
+    },
+    {
+      "id": "FC-32",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-04",
+      "q": "Sec 56: time limits for delivering security certificates, and the penalty?",
+      "a": "Subscribers: 2 months from incorporation. Allotment of shares: 2 months. Transfer or transmission: 1 month. Debentures: 6 months. Penalty: ₹50,000 on the company and on every officer in default."
+    },
+    {
+      "id": "FC-33",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-04",
+      "q": "Sec 63 bonus issue: three permitted sources and two absolute bars?",
+      "a": "Free reserves, securities premium, capital redemption reserve. Bars: no capitalisation of revaluation reserves, and no bonus in lieu of dividend. Partly paid shares must first be made fully paid."
+    },
+    {
+      "id": "FC-34",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-04",
+      "q": "Sec 66 capital reduction: approval route and objection period?",
+      "a": "Special resolution plus confirmation by the Tribunal. Government, RoC, SEBI (if listed) and creditors get 3 months; silence means no objection. Barred while deposits or their interest are in arrears."
+    },
+    {
+      "id": "FC-35",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-05",
+      "q": "Sec 68: how long is the bar on a fresh issue after buyback, vs the gap between buybacks?",
+      "a": "6 months on a further issue of the same kind (bonus and existing obligations are exempt). 1 year between the close of one buyback offer and the next offer. Do not swap these two."
+    },
+    {
+      "id": "FC-36",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-05",
+      "q": "Sec 71: when is a debenture trustee compulsory, and can debentures carry votes?",
+      "a": "When the prospectus or offer goes to the public or to more than 500 members. Debentures can never carry voting rights. Convertible debentures need a special resolution."
+    },
+    {
+      "id": "FC-37",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-06",
+      "q": "Sec 124(3) vs Sec 127: which interest rate applies to which default?",
+      "a": "12% p.a. for not transferring to the Unpaid Dividend Account (Sec 124). 18% p.a. simple interest for not paying the declared dividend within 30 days (Sec 127)."
+    },
+    {
+      "id": "FC-38",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-07",
+      "q": "Sec 140: removing an auditor vs an auditor resigning?",
+      "a": "Removal before term: special resolution AND prior approval of the Central Government. Resignation: auditor files ADT-3 within 30 days. Default: ₹50,000 or the audit fee, whichever is less, plus ₹500 a day up to ₹2 lakh."
+    },
+    {
+      "id": "FC-39",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-08",
+      "q": "Sec 144: which services can a statutory auditor never provide?",
+      "a": "Eight named: accounting/bookkeeping, internal audit, financial information system design, actuarial, investment advisory, investment banking, outsourced financial services, management services. Plus any other prescribed. Tax work is not on the list."
+    },
+    {
+      "id": "FC-40",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-08",
+      "q": "Sec 143(15): penalty when an auditor fails to report fraud?",
+      "a": "₹5 lakh for a listed company, ₹1 lakh for any other company."
+    },
+    {
+      "id": "FC-41",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-11",
+      "q": "Sec 165: maximum directorships and the penalty for exceeding them?",
+      "a": "20 companies, of which at most 10 public (private holding/subsidiary companies of a public company count as public). Dormant companies are excluded. Penalty: ₹2,000 a day, max ₹2 lakh."
+    },
+    {
+      "id": "FC-42",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-11",
+      "q": "Sec 164(2): which company defaults disqualify its directors, and for how long?",
+      "a": "No financial statements or annual returns for 3 continuous financial years, or failure for 1 year or more to repay deposits, redeem debentures or pay declared dividend. Barred for 5 years. New appointees get 6 months' relief."
+    },
+    {
+      "id": "FC-43",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-11",
+      "q": "Sec 169: resolution needed to remove a director, and the independent-director exception?",
+      "a": "Ordinary resolution with special notice and a hearing. An independent director in a second term needs a special resolution. Tribunal appointees (Sec 242) cannot be removed this way."
+    },
+    {
+      "id": "FC-44",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-13",
+      "q": "Sec 186: loan and investment ceiling without a special resolution?",
+      "a": "Higher of 60% of (paid-up capital + free reserves + securities premium) or 100% of (free reserves + securities premium). Maximum 2 layers of investment companies. Loan rate cannot be below the matching G-Sec yield."
+    },
+    {
+      "id": "FC-45",
+      "pillar": "Companies Act 2013",
+      "topic": "ACT-13",
+      "q": "Sec 135 CSR: three triggers, spend, and the unspent-money deadlines?",
+      "a": "Net worth ≥ ₹500 cr, turnover ≥ ₹1,000 cr or net profit ≥ ₹5 cr. Spend 2% of the 3-year average net profit. Unspent: ongoing project within 30 days to a special account; otherwise within 6 months to a Schedule VII fund."
+    },
+    {
+      "id": "FC-46",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-01",
+      "q": "AS vs Ind AS number pairs: inventories, cash flow, PPE, revenue, impairment, leases?",
+      "a": "Inventories AS 2 / Ind AS 2. Cash flow AS 3 / Ind AS 7. PPE AS 10 / Ind AS 16. Revenue AS 9 / Ind AS 115. Impairment AS 28 / Ind AS 36. Leases AS 19 / Ind AS 116."
+    },
+    {
+      "id": "FC-47",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-01",
+      "q": "Ind AS 115: the five steps of revenue recognition?",
+      "a": "(1) Identify the contract. (2) Identify performance obligations. (3) Determine the transaction price. (4) Allocate it to the obligations. (5) Recognise revenue as each obligation is satisfied."
+    },
+    {
+      "id": "FC-48",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-02",
+      "q": "Forfeiture and reissue: maximum reissue discount, and what goes to Capital Reserve?",
+      "a": "Maximum discount = amount forfeited on those shares. Capital Reserve = forfeited amount on the reissued shares minus the reissue discount. Balance on shares not reissued stays in Share Forfeiture."
+    },
+    {
+      "id": "FC-49",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-02",
+      "q": "Table F interest rates on calls in arrears and calls in advance?",
+      "a": "Calls in arrears: up to 10% p.a. Calls in advance: up to 12% p.a. Calls in advance carry no voting rights and are shown as a liability, not as share capital."
+    },
+    {
+      "id": "FC-50",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-03",
+      "q": "Theoretical ex-rights price and value of a right: formulas?",
+      "a": "Ex-rights price = (N × cum-rights price + R × issue price) ÷ (N + R). Value of right = cum-rights price − ex-rights price. N = shares held, R = rights shares offered."
+    },
+    {
+      "id": "FC-51",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-03",
+      "q": "Journal effect of buying back shares out of free reserves (Sec 69)?",
+      "a": "Transfer a sum equal to the NOMINAL value of the shares bought back to Capital Redemption Reserve. CRR can be used only to issue fully paid bonus shares."
+    },
+    {
+      "id": "FC-52",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-07",
+      "q": "Schedule III: order of heads on the equity and liabilities side (Division I)?",
+      "a": "Shareholders' Funds → Share Application Money Pending Allotment → Non-Current Liabilities → Current Liabilities. Provision for tax is a short-term provision; proposed dividend is only disclosed in notes."
+    },
+    {
+      "id": "FC-53",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-07",
+      "q": "Schedule III: when is an item current?",
+      "a": "Expected to be realised or settled within the operating cycle or within 12 months of the reporting date, or held for trading. If the operating cycle cannot be identified, assume 12 months."
+    },
+    {
+      "id": "FC-54",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-08",
+      "q": "Indirect method: how are a rise in debtors, a rise in creditors and profit on sale of a machine treated?",
+      "a": "Rise in debtors: subtract. Rise in creditors: add. Profit on sale: subtract from operating profit, and show the full sale proceeds under Investing."
+    },
+    {
+      "id": "FC-55",
+      "pillar": "Commerce & Accountancy",
+      "topic": "ACC-10",
+      "q": "If the current ratio is 2:1, what does paying a current liability in cash do to it? And if it is below 1?",
+      "a": "Above 1, the ratio rises. Below 1, it falls. At exactly 1 it does not change. Working capital is unchanged in all three cases."
+    },
+    {
+      "id": "FC-56",
+      "pillar": "Costing",
+      "topic": "CST-01",
+      "q": "Cost sheet ladder from prime cost to cost of sales?",
+      "a": "Prime cost + factory overheads (± WIP) = works cost. Works cost + production administration = cost of production. ± finished stock = cost of goods sold. + selling and distribution = cost of sales."
+    },
+    {
+      "id": "FC-57",
+      "pillar": "Costing",
+      "topic": "CST-02",
+      "q": "Maximum, minimum and average stock levels?",
+      "a": "Max = reorder level + reorder quantity − (min usage × min lead time). Min = reorder level − (normal usage × normal lead time). Average = min level + ½ reorder quantity."
+    },
+    {
+      "id": "FC-58",
+      "pillar": "Costing",
+      "topic": "CST-07",
+      "q": "Process costing: abnormal loss cost per unit, and where does it go?",
+      "a": "(Total process cost − scrap value of normal loss) ÷ (input − normal loss units). Valued like good output and charged to Costing P&L net of its scrap. Normal loss is absorbed by good units."
+    },
+    {
+      "id": "FC-59",
+      "pillar": "Costing",
+      "topic": "CST-10",
+      "q": "Limiting factor and shutdown point: decision rules?",
+      "a": "Rank products by contribution per unit of the limiting factor, not per unit sold. Shutdown point (units) = (fixed cost − unavoidable fixed cost at shutdown) ÷ contribution per unit."
+    },
+    {
+      "id": "FC-60",
+      "pillar": "Costing",
+      "topic": "CST-11",
+      "q": "Material variances: price, usage, mix and yield identities?",
+      "a": "Price = AQ × (SP − AP). Usage = SP × (SQ − AQ). Cost = price + usage. Usage = mix + yield. A positive result is favourable."
+    },
+    {
+      "id": "FC-61",
+      "pillar": "Costing",
+      "topic": "CST-11",
+      "q": "Labour variances: rate, efficiency and idle time?",
+      "a": "Rate = actual hours paid × (SR − AR). Efficiency = SR × (standard hours − actual hours worked). Idle time = idle hours × SR, always adverse. The three add up to the cost variance."
+    },
+    {
+      "id": "FC-62",
+      "pillar": "Costing",
+      "topic": "CST-12",
+      "q": "Seven wastes of Lean (TIMWOOD), and the eighth?",
+      "a": "Transport, Inventory, Motion, Waiting, Overproduction, Overprocessing, Defects. Eighth: unused talent. Taiichi Ohno called overproduction the worst. Muda = waste, Mura = unevenness, Muri = overburden."
+    },
+    {
+      "id": "FC-63",
+      "pillar": "Costing",
+      "topic": "CST-12",
+      "q": "Kaizen vs Kaikaku vs BPR, Poka-Yoke, Jidoka and Heijunka?",
+      "a": "Kaizen: small continuous steps. Kaikaku: radical change. BPR: radical redesign (Hammer & Champy). Poka-Yoke: mistake-proofing (Shingo). Jidoka: automation that stops on a defect. Heijunka: level scheduling."
+    },
+    {
+      "id": "FC-64",
+      "pillar": "Finance",
+      "topic": "FIN-01",
+      "q": "FSDC: who chairs the Council and who chairs its Sub-Committee?",
+      "a": "Council: Union Finance Minister. Sub-Committee: RBI Governor. It is a non-statutory body set up in 2010."
+    },
+    {
+      "id": "FC-65",
+      "pillar": "Finance",
+      "topic": "FIN-01",
+      "q": "PFRDA: NPS upper age, and minimum annuity for non-government vs government subscribers?",
+      "a": "May stay invested up to age 85. At normal exit, at least 20% into annuity for non-government and 40% for government subscribers (December 2025 amendment)."
+    },
+    {
+      "id": "FC-66",
+      "pillar": "Finance",
+      "topic": "FIN-01",
+      "q": "SEBI appeals: where, and within how many days?",
+      "a": "Securities Appellate Tribunal within 45 days of receiving the order (Sec 15T, SEBI Act). Then the Supreme Court on a question of law within 60 days (Sec 15Z)."
+    },
+    {
+      "id": "FC-67",
+      "pillar": "Finance",
+      "topic": "FIN-02",
+      "q": "LAF corridor: position of SDF, repo and MSF, and which needs collateral?",
+      "a": "SDF = repo − 25 bps (floor, no collateral). Repo = policy rate. MSF = repo + 25 bps (ceiling, banks may dip into SLR). The SDF replaced the fixed reverse repo as the floor in April 2022."
+    },
+    {
+      "id": "FC-68",
+      "pillar": "Finance",
+      "topic": "FIN-02",
+      "q": "Inflation target now in force, and when has the MPC failed?",
+      "a": "CPI 4% ±2%, renewed for 1 April 2026 to 31 March 2031. Failure = average inflation outside 2–6% for 3 consecutive quarters; RBI must then report to the Government."
+    },
+    {
+      "id": "FC-69",
+      "pillar": "Finance",
+      "topic": "FIN-03",
+      "q": "ICDR: how long are anchor investors locked in, and what is the promoter lock-in?",
+      "a": "Anchor: 50% of shares for 30 days and the rest for 90 days from allotment. Promoters: minimum 20% contribution locked for 18 months (3 years if the issue is mainly for capital expenditure)."
+    },
+    {
+      "id": "FC-70",
+      "pillar": "Finance",
+      "topic": "FIN-03",
+      "q": "T+0 settlement: who can use it?",
+      "a": "Optional and alongside T+1. Started on 25 stocks in March 2024 and was extended in phases to the top 500 by market capitalisation from 31 January 2025."
+    },
+    {
+      "id": "FC-71",
+      "pillar": "Finance",
+      "topic": "FIN-03",
+      "q": "Block deal window: current minimum size and price band?",
+      "a": "₹25 crore minimum (earlier ₹10 crore) and ±3% of the reference price (earlier ±1%), effective 7 December 2025. Delivery is compulsory."
+    },
+    {
+      "id": "FC-72",
+      "pillar": "Finance",
+      "topic": "FIN-04",
+      "q": "Call, notice and term money; T-Bill tenors; and TREPS?",
+      "a": "Call: overnight. Notice: 2 to 14 days. Term: 15 days to 1 year. T-Bills: 91, 182, 364 days, zero coupon. TREPS: triparty repo with CCIL as the third party."
+    },
+    {
+      "id": "FC-73",
+      "pillar": "Finance",
+      "topic": "FIN-05",
+      "q": "Bond price-yield rules: coupon vs YTM, and the duration of a zero-coupon bond?",
+      "a": "Coupon > YTM: premium. Coupon < YTM: discount. A zero-coupon bond's Macaulay duration equals its maturity. Duration rises with maturity and falls with a higher coupon or yield."
+    },
+    {
+      "id": "FC-74",
+      "pillar": "Finance",
+      "topic": "FIN-10",
+      "q": "SM REIT vs REIT: asset size and minimum investment?",
+      "a": "SM REIT scheme: assets of ₹50 crore to below ₹500 crore, at least 200 unitholders, minimum ₹10 lakh each. Regular REIT: assets of ₹500 crore or more and an offer of at least ₹250 crore."
+    },
+    {
+      "id": "FC-75",
+      "pillar": "Finance",
+      "topic": "FIN-10",
+      "q": "SEBI (Mutual Funds) Regulations 2026: what replaced the old expense ratio?",
+      "a": "In force from 1 April 2026, replacing the 1996 regulations. Total expense = Base Expense Ratio + brokerage + statutory levies. Brokerage cap: 6 bps cash, 2 bps derivatives."
+    },
+    {
+      "id": "FC-76",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "LODR Reg 30: disclosure deadlines for material events?",
+      "a": "30 minutes from the close of a board meeting that took the decision (3 hours if it ends after trading hours). 12 hours if the event arises within the company. 24 hours if it arises outside."
+    },
+    {
+      "id": "FC-77",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "SAST: open-offer trigger, creeping limit and offer size?",
+      "a": "Trigger: 25% of voting rights. Creeping: more than 5% in a financial year for holders between 25% and 75%. Offer size: at least 26%. Acquiring control triggers an offer at any holding."
+    },
+    {
+      "id": "FC-78",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "PIT: when does the trading window close and reopen around results?",
+      "a": "Closes from the end of the quarter and reopens 48 hours after the results are made public. Trading plans remain a permitted route. Trap: inside the IFSC, IFSCA's own market-abuse rules have applied since September 2026, not SEBI's 2015 regulations."
+    },
+    {
+      "id": "FC-79",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "Retail algo trading: threshold for separate strategy registration?",
+      "a": "Up to 10 orders per second per exchange or segment needs no separate registration. Above it, register the algo with the exchange through the broker. Static IP is needed; the broker is the principal."
+    },
+    {
+      "id": "FC-80",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "Index derivatives curbs since 20 November 2024?",
+      "a": "Minimum contract value ₹15 lakh at introduction. Weekly expiry on only one benchmark per exchange. Extra 2% extreme loss margin on short options on expiry day. Position limits monitored intraday."
+    },
+    {
+      "id": "FC-81",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "SEBI board, 22 December 2026: SME IPO and AIF decisions (approved; check whether notified)?",
+      "a": "SME IPO minimum application cut from ₹2 lakh to ₹1 lakh. AIF investor consent set at a uniform 75% by value (earlier two-thirds). Board approval is not law until the amendment is notified."
+    },
+    {
+      "id": "FC-82",
+      "pillar": "Finance",
+      "topic": "FIN-11",
+      "q": "LODR material related-party test after the Fifth Amendment of 2025?",
+      "a": "Scale-based on turnover instead of the old \"₹1,000 crore or 10% of turnover, whichever is lower\". Ceiling of ₹5,000 crore for companies with turnover above ₹40,000 crore."
+    },
+    {
+      "id": "FC-83",
+      "pillar": "Finance",
+      "topic": "FIN-12",
+      "q": "CBDC vs UPI, and what does an Account Aggregator do?",
+      "a": "CBDC (e₹) is legal tender and a direct liability of the RBI. UPI moves bank deposits. An Account Aggregator is an NBFC that passes on financial data with consent; it cannot store, read or use it."
+    },
+    {
+      "id": "FC-84",
+      "pillar": "Finance",
+      "topic": "FIN-14",
+      "q": "Equity capital gains and STT rates after Budget 2026?",
+      "a": "LTCG 12.5% above ₹1.25 lakh, STCG 20% (both unchanged). STT on futures 0.05% and on option premium 0.15% from 1 April 2026. Buyback proceeds are taxed as capital gains."
+    },
+    {
+      "id": "FC-85",
+      "pillar": "Finance",
+      "topic": "FIN-15",
+      "q": "Revenue, effective revenue, fiscal and primary deficit?",
+      "a": "Revenue deficit = revenue expenditure − revenue receipts. Effective RD = RD − grants for creating capital assets. Fiscal deficit = total expenditure − non-debt receipts. Primary deficit = FD − interest payments."
+    },
+    {
+      "id": "FC-86",
+      "pillar": "Finance",
+      "topic": "FIN-15",
+      "q": "CPI vs WPI vs GDP deflator: coverage?",
+      "a": "CPI: retail goods and services, includes indirect taxes, base now 2024. WPI: wholesale goods only, no services or indirect taxes. Deflator: all domestic output, current weights, excludes imports."
+    },
+    {
+      "id": "FC-87",
+      "pillar": "Economics",
+      "topic": "ECO-01",
+      "q": "Giffen vs Veblen vs inferior goods?",
+      "a": "Giffen: inferior good whose income effect outweighs substitution, so demand rises with price. Veblen: bought for status. All Giffen goods are inferior; most inferior goods are not Giffen."
+    },
+    {
+      "id": "FC-88",
+      "pillar": "Economics",
+      "topic": "ECO-04",
+      "q": "Kinked demand curve: elasticity above and below the kink, and the result?",
+      "a": "Elastic above (rivals ignore a rise), inelastic below (rivals match a cut). MR has a vertical gap at the kink, so modest cost changes leave price unchanged. Explains rigidity, not how the price was set."
+    },
+    {
+      "id": "FC-89",
+      "pillar": "Economics",
+      "topic": "ECO-05",
+      "q": "From GDP at market price to national income?",
+      "a": "GDP(MP) − depreciation = NDP(MP). + net factor income from abroad = NNP(MP). − net indirect taxes = NNP(FC) = national income. Transfer payments and second-hand sales are excluded."
+    },
+    {
+      "id": "FC-90",
+      "pillar": "Economics",
+      "topic": "ECO-08",
+      "q": "Tobin's q: formula and investment rule?",
+      "a": "q = market value of the firm ÷ replacement cost of its assets. q above 1: invest. q below 1: cheaper to buy an existing firm than to build. Marginal q, not average q, drives the decision."
+    },
+    {
+      "id": "FC-91",
+      "pillar": "Economics",
+      "topic": "ECO-09",
+      "q": "M1 and M3 in India, and the money multiplier?",
+      "a": "M1 = currency with public + demand deposits + other deposits with RBI. M3 = M1 + time deposits with banks. Multiplier = (1 + c) ÷ (c + r), where c = currency-deposit ratio, r = reserve ratio."
+    },
+    {
+      "id": "FC-92",
+      "pillar": "Economics",
+      "topic": "ECO-10",
+      "q": "Short-run vs long-run Phillips curve, and who added expectations?",
+      "a": "Short run: downward trade-off. Long run: vertical at the natural rate, so no lasting trade-off. Expectations added by Friedman and Phelps. An adverse supply shock shifts the short-run curve right (stagflation)."
+    },
+    {
+      "id": "FC-93",
+      "pillar": "Economics",
+      "topic": "ECO-12",
+      "q": "Marshall-Lerner condition and the J-curve?",
+      "a": "Depreciation improves the trade balance only if export and import demand elasticities (absolute values) add up to more than 1. J-curve: the balance worsens first because volumes adjust slowly."
+    },
+    {
+      "id": "FC-94",
+      "pillar": "Management",
+      "topic": "MGT-02",
+      "q": "Graicunas formula for total relationships, and the value for n = 4?",
+      "a": "n × (2^(n−1) + n − 1). For n = 4: 4 × (8 + 3) = 44. Direct group and cross relationships rise far faster than headcount."
+    },
+    {
+      "id": "FC-95",
+      "pillar": "Management",
+      "topic": "MGT-05",
+      "q": "Vroom, Adams and Locke: the core claim of each?",
+      "a": "Vroom: effort = Expectancy × Instrumentality × Valence; any zero makes it zero. Adams: people compare their output/input ratio with others. Locke: specific, difficult, accepted goals with feedback raise performance."
+    },
+    {
+      "id": "FC-96",
+      "pillar": "Management",
+      "topic": "MGT-08",
+      "q": "Fiedler's contingency model: LPC score and when each leader does best?",
+      "a": "High LPC = relationship-oriented, best in moderately favourable situations. Low LPC = task-oriented, best in very favourable or very unfavourable ones. Style is fixed, so change the situation."
+    },
+    {
+      "id": "FC-97",
+      "pillar": "Management",
+      "topic": "MGT-08",
+      "q": "Hersey-Blanchard styles matched to follower readiness?",
+      "a": "R1 unable, unwilling: S1 Telling. R2 unable, willing: S2 Selling. R3 able, unwilling: S3 Participating. R4 able, willing: S4 Delegating."
+    },
+    {
+      "id": "FC-98",
+      "pillar": "Management",
+      "topic": "MGT-10",
+      "q": "Communication networks: fastest for simple tasks, highest satisfaction?",
+      "a": "Wheel: fastest and most accurate for simple tasks, central leader. All-channel or circle: highest member satisfaction. Chain: formal hierarchy. Grapevine: the cluster chain is the most common (Keith Davis)."
+    },
+    {
+      "id": "FC-99",
+      "pillar": "Management",
+      "topic": "MGT-12",
+      "q": "Lewin, Kotter and Schein in one line each?",
+      "a": "Lewin: unfreeze, change, refreeze. Kotter: 8 steps, starting with urgency and ending with anchoring in culture. Schein: artefacts, espoused values, basic underlying assumptions (deepest)."
+    },
+    {
+      "id": "FC-100",
+      "pillar": "Management",
+      "topic": "MGT-14",
+      "q": "Agency, stewardship and stakeholder theories?",
+      "a": "Agency (Jensen & Meckling): managers may serve themselves, so monitor them. Stewardship (Donaldson & Davis): managers act as trustworthy stewards. Stakeholder (Freeman): duties go beyond shareholders."
     }
   ],
   "arena_prompts": [
@@ -1822,31 +2378,87 @@
       "id": "ENG-07",
       "type": "Précis (1/3rd ±10% + Title, 30m)",
       "year": "2025-26 PYQ",
-      "prompt": "Summarize a 450-word macroeconomic passage on US–China tariff truces and global supply chain realignment in 135–165 words (one-third ±10%) with a crisp title.",
-      "source_words": 450,
-      "kind": "precis"
+      "prompt": "Write a précis of the 491-word passage below on the US–China tariff truce and supply chain realignment in 148–180 words (one-third ±10%), with a crisp title.",
+      "source_words": 491,
+      "kind": "precis",
+      "passage": "When Washington and Beijing agreed to a tariff truce in late 2025, markets treated the news as the end of a quarrel. Boardrooms did not. A truce postpones a tariff; it does not abolish the possibility of one. For a firm deciding where to build a factory that must run for twenty years, a pause that lasts a few months at a time is not certainty but a reminder of its absence. The subsequent extension of the arrangement has not altered that calculation, because each extension also sets a new date on which the bargain may lapse.\n\nThis explains why supply chains have continued to move even while tariffs have stood still. Companies speak of a \"China plus one\" strategy, under which existing Chinese plants are retained but fresh capacity is placed elsewhere. Vietnam, Mexico and India have been the most visible beneficiaries. Yet the shift is easily exaggerated. Much of what is assembled in these countries still relies on Chinese components, machinery and processed minerals. The final label changes; the dependence often does not. Economists therefore describe the process as a lengthening of supply chains rather than their relocation.\n\nCritical minerals show the limits of diversification most clearly. China dominates the refining of rare earths, which are essential to electric motors, wind turbines and defence equipment. Mines can be opened in other countries, but refining demands capital, technical skill and a tolerance for pollution that few governments possess. Control over such a narrow passage gives Beijing a lever as potent as any tariff, and it was this leverage, as much as commercial goodwill, that brought both sides to the table.\n\nThe costs of this uncertainty are not borne equally. Large multinationals can duplicate suppliers, hold extra stock and hire advisers to track changing rules. Smaller exporters cannot. For them, duplication raises unit costs, while inventories tie up scarce working capital. Consumers eventually pay as well, since a system built for resilience is seldom as cheap as one built purely for efficiency. Central banks must then decide whether the resulting price pressure is a passing disturbance or a lasting feature of a divided trading order.\n\nFor India, the moment offers opportunity without any guarantee. A large domestic market, a young workforce and production-linked incentives have drawn electronics assembly to its shores. But investors compare countries on more prosaic grounds: the reliability of power, the speed of ports, the predictability of taxes and the ease of importing the parts from which exports are made. High duties on components may protect a few domestic producers while discouraging the very assemblers who could create jobs at scale. Trade agreements with major markets, stable rules and patient investment in component making would do more than slogans to convert diverted orders into permanent industry. A truce between two giants gives others time. Whether that time is used to build capability, or merely to celebrate a rival's difficulty, will decide who gains when the next deadline arrives.",
+      "model_title": "A Truce Buys Time, Not Certainty",
+      "model": "The US–China tariff truce of late 2025 delayed conflict without ending it, and every extension merely creates a new deadline. Firms planning long-lived factories have therefore continued to diversify, retaining Chinese plants while adding capacity in countries such as Vietnam, Mexico and India. However, these locations still depend on Chinese inputs, so supply chains have lengthened rather than relocated. Rare-earth refining, which China dominates and others find difficult to replicate, gives Beijing leverage comparable to tariffs.\n\nSuch uncertainty burdens smaller exporters and consumers most, because resilience costs more than efficiency, and it complicates the task of central banks. India can benefit from its market, workforce and incentives, but investors also seek dependable power, quick ports, predictable taxes and cheap components. High input duties may repel assemblers. Stable rules, trade agreements and component manufacturing would turn diverted orders into lasting industry. The eventual winners will be those who use the pause to build capability.",
+      "model_words": 153
     },
     {
       "id": "ENG-08",
       "type": "Précis (1/3rd ±10% + Title, 30m)",
       "year": "2024 PYQ",
-      "prompt": "Summarize a 450-word passage on India's online gaming industry regulation and taxation in 135–165 words (one-third ±10%) with a crisp title.",
-      "source_words": 450,
-      "kind": "precis"
+      "prompt": "Write a précis of the 488-word passage below on the regulation and taxation of online gaming in India in 147–178 words (one-third ±10%), with a crisp title.",
+      "source_words": 488,
+      "kind": "precis",
+      "passage": "Few industries in India have grown as quickly, or unsettled policymakers as deeply, as online gaming. Cheap data, inexpensive smartphones and instant digital payments turned a niche pastime into a mass habit within a decade. The sector promised jobs for designers and programmers, attracted foreign capital and gave advertisers a young audience. It also brought complaints of addiction, ruined savings and, in the most distressing cases, suicide. The regulatory question was never whether games should exist, but what the State should do when entertainment begins to resemble a wager.\n\nFor years the answer turned on a legal distinction between games of skill and games of chance. Courts had long held that contests dominated by skill were not gambling, and platforms offering rummy or fantasy sports relied on that protection. The distinction was elegant in a courtroom but clumsy in practice. A player who loses a month's salary on a game of skill is no less poor than one who loses it on dice. States legislated in different directions, so that an application lawful in one could be banned in its neighbour, and operators, players and police were left equally confused.\n\nTaxation added a second layer of dispute. The industry argued that tax should fall on the platform's fee, which was its true revenue. The government chose instead to tax the full value of deposits at the highest rate, first at 28 per cent and later at 40 per cent. Supporters saw a legitimate charge on a harmful activity, akin to that on tobacco. Critics warned that taxing deposits rather than earnings would destroy compliant firms while leaving offshore websites, which pay nothing, untouched.\n\nIn 2025 Parliament cut through the debate. The Promotion and Regulation of Online Gaming Act prohibits online games played for money, whether they rest on skill or chance, along with their advertising and the processing of related payments. At the same time it recognises e-sports and online social games as activities to be encouraged. The law thus replaces a test based on the nature of the game with one based on the presence of a stake. It has been challenged in court by those who consider a complete ban disproportionate.\n\nThe law's success will depend less on its text than on its enforcement. Prohibition is simple to announce and difficult to police when servers sit abroad and payments can be disguised. If determined players merely migrate to unregulated sites, the State will have surrendered both revenue and oversight without reducing harm. Blocking illegal platforms, alerting banks to suspicious transfers and offering treatment for addiction are therefore as important as the ban itself. Equally, genuine game developers need clear and speedy classification, so that investment in harmless entertainment is not frightened away by association. A sound policy would protect the vulnerable without punishing the creative, and would measure its achievement not by the number of applications removed but by the number of households spared from ruin.",
+      "model_title": "Online Gaming: From Skill Test to Stake Test",
+      "model": "Online gaming in India grew rapidly on cheap data and digital payments, bringing jobs and investment but also addiction and financial ruin. Regulation once rested on separating skill from chance, a distinction that ignored players' losses and produced conflicting State laws. Taxation was equally contested: the government taxed full deposits, eventually at 40 per cent, while the industry wanted only platform fees taxed, warning that compliant firms would suffer and offshore sites would escape.\n\nThe 2025 Act ended this debate by banning all money games, together with their advertising and payments, while encouraging e-sports and social games. The presence of a stake, not the type of game, is now decisive, although critics have challenged the ban as disproportionate. Its success depends on enforcement, since players may shift to foreign platforms. Blocking such sites, monitoring payments, treating addiction and classifying legitimate games promptly are essential. The true measure of success is the number of households protected, not applications removed.",
+      "model_words": 158
     },
     {
       "id": "ENG-09",
       "type": "RC (5 Qs, 40m)",
       "year": "2025-26 PYQ",
-      "prompt": "AI data center expansion and freshwater stress: Extract 5 direct, evidence-anchored typed answers in 2–3 sentences each.",
-      "kind": "rc"
+      "prompt": "AI data centres and freshwater stress: read the passage and answer all 5 questions in 2–3 sentences each, in your own words.",
+      "kind": "rc",
+      "passage": "The cloud is a misleading metaphor. It suggests something weightless, yet every question put to an artificial intelligence system is answered inside a building filled with hot machinery. The servers that train and run large models consume electricity on an industrial scale, and nearly all of that electricity ends up as heat. Removing the heat is where water enters the story. Many data centres rely on evaporative cooling, in which water absorbs heat and escapes into the air as vapour. Unlike water used in a household, most of which returns to a drain and can be treated, evaporated water is lost to the local basin.\n\nOperators defend the technique because it saves power. Cooling with air alone, or with chillers that recirculate the same water, reduces water consumption but generally requires more electricity. A company that boasts of its low energy use may therefore be spending water to achieve it, and one that advertises water savings may be burning more fuel. Moreover, power stations themselves often need water for cooling, so a facility that draws little from the tap may still have a considerable indirect footprint. A single headline figure, whether for energy or for water, conceals this exchange.\n\nLocation matters more than totals. Measured against agriculture, the industry's national water use is modest, and its representatives are quick to say so. But rivers and aquifers are local. Data centres cluster where land is cheap, power is reliable, taxes are lenient and fibre networks are dense, and some of these places are already dry. A demand that would pass unnoticed beside a great river can strain a town dependent on falling groundwater, particularly in summer, when cooling needs and household needs reach their peak together.\n\nThe conflict is sharpened by secrecy. Local governments, eager for investment, have at times signed agreements that prevent them from disclosing how much water a proposed facility will use. Residents then learn of the commitment only after construction begins. Secrecy allows rumour to replace evidence and turns a technical question, which engineers could address, into a political one, which they cannot.\n\nPractical remedies exist. Treated wastewater can replace drinking water in cooling towers. Closed-loop and liquid cooling systems sharply reduce evaporation. Computing tasks that are not urgent, such as the training of models, can be shifted to cooler hours or cooler regions. None is free, and firms will not adopt them uniformly while water remains cheaper than the equipment that saves it. Regulators can alter that calculation by pricing water according to local scarcity, by requiring facilities to publish both direct and indirect consumption, and by making approval conditional on the state of the basin.\n\nFor India, which is courting data centres while many of its cities face seasonal shortages, the lesson is one of sequence. Standards set before the investment arrives will shape its design; standards imposed afterwards will merely provoke litigation. The digital economy need not compete with the drinking tap, but by default it will.",
+      "source_words": 493,
+      "qa": [
+        {
+          "q": "Why does the author call the cloud \"a misleading metaphor\"?",
+          "a": "The word suggests something without physical weight. In reality, AI services run in buildings full of servers that use very large amounts of power and, through cooling, water. The metaphor therefore hides a real material cost."
+        },
+        {
+          "q": "How does evaporative cooling differ from household water use in its effect on the local basin?",
+          "a": "Most household water goes down a drain and can be treated and used again. Water used in evaporative cooling escapes as vapour, so the area it was drawn from loses it."
+        },
+        {
+          "q": "Explain the trade-off that makes a single energy or water figure unreliable.",
+          "a": "Cooling methods that save water usually need more electricity, while those that save electricity often use more water. Power generation may also need water, which adds an indirect footprint. One figure on its own can therefore make a facility look more efficient than it is."
+        },
+        {
+          "q": "Why, according to the passage, is the industry's modest share of national water use an inadequate defence?",
+          "a": "Water stress is felt locally, not nationally. Data centres often gather in places that are already dry, where even moderate demand can strain groundwater. The pressure is worst in summer, when cooling and household needs peak together."
+        },
+        {
+          "q": "What does the author mean by saying that India's lesson is \"one of sequence\"?",
+          "a": "India should set its water standards before data centres are built, so that the rules influence how they are designed. Rules introduced later would mostly lead to legal disputes. Waiting would allow computing to compete with drinking water by default."
+        }
+      ]
     },
     {
       "id": "ENG-10",
       "type": "RC (5 Qs, 40m)",
       "year": "2024 PYQ",
-      "prompt": "Influencer marketing regulation and consumer trust: Answer 5 comprehension questions concisely without lifting verbatim paragraphs.",
-      "kind": "rc"
+      "prompt": "Influencer marketing and consumer trust: read the passage and answer all 5 questions in 2–3 sentences each, in your own words.",
+      "kind": "rc",
+      "passage": "Advertising once announced itself. A hoarding, a jingle or a page in a magazine was plainly an attempt to sell, and the public discounted it accordingly. Influencer marketing works by removing that signal. The person recommending a face cream or a trading course appears not as a salesman but as a friend, speaking from a bedroom rather than a studio. Followers have watched this person cook, travel and grieve. By the time a product appears, trust has already been earned, and it is this trust, rather than screen time, that the brand is purchasing.\n\nThere is nothing inherently dishonest in the exchange. Small businesses that could never afford television can reach precisely the customers they need, and creators from modest towns have built livelihoods that traditional media would have denied them. The difficulty begins when payment is concealed. A viewer who knows that a review was paid for can adjust her judgement; a viewer who does not is deprived of that opportunity. The harm lies less in the advertisement than in the disguise.\n\nIndian regulators have responded chiefly through disclosure. Guidelines issued by consumer authorities require influencers to reveal any material connection with a brand, whether that connection takes the form of money, free products, discounts or family ties. The disclosure must be prominent and in simple language, not buried among a cluster of hashtags or hidden behind a link. Those who recommend health or financial products face stricter expectations, because bad advice in these fields damages more than a wardrobe. The securities regulator has gone further by barring the intermediaries it regulates from associating with unregistered persons who offer investment advice or promise returns.\n\nYet disclosure has limits. Research on advertising has long suggested that people notice a label without changing their behaviour, and some even regard candour as evidence of honesty, trusting the speaker more after the admission. Labels also do nothing about false claims: a paid promotion that is properly disclosed may still be untrue. Enforcement, meanwhile, struggles with numbers. A regulator can pursue a celebrity with millions of followers, but it cannot easily watch thousands of minor accounts whose combined audience is larger still, and whose posts may vanish within a day.\n\nResponsibility must therefore be shared. Brands choose whom to pay and can insist on truthful scripts and visible labels as a condition of contract. Platforms possess the data to detect undisclosed promotions and could make labelling automatic rather than optional. Creators, for their part, have a commercial reason to be careful, since an audience that feels deceived seldom returns. Consumers too must learn that familiarity is not expertise and that a pleasant manner is no substitute for a qualification.\n\nThe industry often describes regulation as a threat to creativity. It is not. Influencer marketing sells borrowed credibility, and credibility is a common resource: each deception by one creator makes audiences a little more suspicious of all. Rules that punish concealment do not weaken the business. They protect the only asset it really has.",
+      "source_words": 499,
+      "qa": [
+        {
+          "q": "What signal does influencer marketing remove, and why does this matter?",
+          "a": "Traditional advertisements were clearly recognisable as attempts to sell, so people treated them with caution. Influencers look like trusted friends, which hides the commercial motive. Viewers therefore lower their guard."
+        },
+        {
+          "q": "Why does the author locate the harm in \"the disguise\" rather than in the advertisement?",
+          "a": "Paid promotion is not wrong in itself and can help small businesses and creators. It becomes harmful when the payment is hidden, because viewers can no longer judge the recommendation with that interest in mind."
+        },
+        {
+          "q": "Why are health and financial influencers held to stricter standards?",
+          "a": "Poor advice in these areas can injure a person's health or savings, which is far more serious than a disappointing purchase. For the same reason, the securities regulator bars its regulated intermediaries from associating with unregistered people who give investment advice or promise returns."
+        },
+        {
+          "q": "State two limits of disclosure as a regulatory tool.",
+          "a": "First, viewers may see a label and still not change their behaviour, and some trust the speaker more for being open. Second, a label does not make a claim true. Enforcement is also difficult, because there are thousands of small accounts and their posts may soon disappear."
+        },
+        {
+          "q": "How does the author counter the claim that regulation threatens creativity?",
+          "a": "The author argues that the business depends on audience trust, which all creators share. One creator's deception makes viewers doubt the rest. Punishing concealment therefore protects the industry's most valuable asset instead of weakening it."
+        }
+      ]
     }
   ],
   "vacancy_formula_and_forecast": {
@@ -2019,7 +2631,7 @@
             "label": "Commerce & Accountancy",
             "day_from": 9,
             "day_to": 16,
-            "hours": 60,
+            "hours": 57,
             "topics": [
               "ACC-01",
               "ACC-02",
@@ -2041,8 +2653,8 @@
             "id": "CST",
             "label": "Costing",
             "day_from": 17,
-            "day_to": 22,
-            "hours": 45,
+            "day_to": 21,
+            "hours": 42,
             "topics": [
               "CST-01",
               "CST-02",
@@ -2060,10 +2672,10 @@
           },
           {
             "id": "FIN",
-            "label": "Finance",
-            "day_from": 23,
+            "label": "Finance (incl. 6h on SEBI circulars, FIN-11)",
+            "day_from": 22,
             "day_to": 27,
-            "hours": 40,
+            "hours": 46,
             "topics": [
               "FIN-01",
               "FIN-02",
@@ -2170,7 +2782,7 @@
             "label": "Commerce & Accountancy (S+A)",
             "day_from": 7,
             "day_to": 11,
-            "hours": 47,
+            "hours": 44,
             "topics": [
               "ACC-01",
               "ACC-02",
@@ -2189,8 +2801,8 @@
             "id": "CST",
             "label": "Costing (S+A)",
             "day_from": 12,
-            "day_to": 15,
-            "hours": 34,
+            "day_to": 14,
+            "hours": 31,
             "topics": [
               "CST-01",
               "CST-02",
@@ -2205,10 +2817,10 @@
           },
           {
             "id": "FIN",
-            "label": "Finance",
-            "day_from": 16,
+            "label": "Finance (incl. 6h on SEBI circulars, FIN-11)",
+            "day_from": 15,
             "day_to": 19,
-            "hours": 40,
+            "hours": 46,
             "topics": [
               "FIN-01",
               "FIN-02",
@@ -2556,7 +3168,7 @@
       [
         "Sep 2027 – Feb 2028",
         "UPSC Optional, GS4, Essay, Prelims base",
-        "24-card deck only if not yet selected",
+        "100-card deck only if not yet selected",
         "Primary"
       ],
       [
