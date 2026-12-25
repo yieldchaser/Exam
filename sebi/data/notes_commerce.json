@@ -226,13 +226,47 @@
   "topics": {
     "ACC-01": {
       "title": "Accounting as a Financial Information System & Accounting Standards (Ind AS / AS)",
+      "plain": "Accounting turns every business event into numbers, recorded twice: once for what came in and once for where it came from. Standards make every company record the same event the same way, so their accounts can be compared.",
+      "figs": [
+        {
+          "title": "The accounting equation, debit and credit",
+          "svg": "<svg viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Accounting equation: assets equal liabilities plus equity. Assets and expenses rise on the debit side. Liabilities, equity and income rise on the credit side.\"><rect class=\"bx b1\" x=\"4\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"50\" y=\"30\" class=\"b\" text-anchor=\"middle\">Assets</text><text x=\"50\" y=\"48\" class=\"s\" text-anchor=\"middle\">what it owns</text><rect class=\"bx b2\" x=\"116\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"162\" y=\"30\" class=\"b\" text-anchor=\"middle\">Liabilities</text><text x=\"162\" y=\"48\" class=\"s\" text-anchor=\"middle\">owed to others</text><rect class=\"bx b2\" x=\"224\" y=\"10\" width=\"92\" height=\"48\" rx=\"4\"/><text x=\"270\" y=\"30\" class=\"b\" text-anchor=\"middle\">Equity</text><text x=\"270\" y=\"48\" class=\"s\" text-anchor=\"middle\">owners&#x27; share</text><text x=\"106\" y=\"39\" class=\"b\" text-anchor=\"middle\">=</text><text x=\"216\" y=\"39\" class=\"b\" text-anchor=\"middle\">+</text><rect class=\"bx b1\" x=\"4\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"80\" y=\"91\" class=\"b\" text-anchor=\"middle\">Debit side</text><text x=\"80\" y=\"110\" text-anchor=\"middle\">raises assets</text><text x=\"80\" y=\"128\" text-anchor=\"middle\">and expenses</text><rect class=\"bx b2\" x=\"164\" y=\"72\" width=\"152\" height=\"68\" rx=\"4\"/><text x=\"240\" y=\"91\" class=\"b\" text-anchor=\"middle\">Credit side</text><text x=\"240\" y=\"110\" text-anchor=\"middle\">raises liabilities,</text><text x=\"240\" y=\"128\" text-anchor=\"middle\">equity and income</text></svg>",
+          "cap": "Every entry has equal debits and credits, so the equation always holds. Buying goods on credit for ₹500 raises an asset (stock) and a liability (creditor) by ₹500.",
+          "table": {
+            "cols": [
+              "Account",
+              "Debit",
+              "Credit"
+            ],
+            "rows": [
+              [
+                "Personal (people, banks, firms)",
+                "The receiver",
+                "The giver"
+              ],
+              [
+                "Real (assets, cash, goods)",
+                "What comes in",
+                "What goes out"
+              ],
+              [
+                "Nominal (expenses, income)",
+                "Expenses and losses",
+                "Incomes and gains"
+              ]
+            ]
+          }
+        }
+      ],
       "notes": [
         "AS 1 names three fundamental accounting assumptions: going concern, consistency and accrual. They are disclosed only if they are NOT followed.",
         "The Conceptual Framework has two fundamental qualities (relevance, faithful representation) and four enhancing ones (comparability, verifiability, timeliness, understandability).",
         "Materiality is an entity-specific part of relevance. It has no fixed percentage in the standard.",
         "Matching sets expenses against the revenue they help earn. Prudence provides for expected losses but does not allow hidden reserves.",
         "Ind AS 8: a change in policy is retrospective, a change in estimate is prospective, and a material prior-period error is corrected by restating comparatives.",
-        "Ind AS 118 was notified in December 2026 and replaces Ind AS 1 for years beginning on or after 1 April 2027. Ind AS 1 still governs FY 2026–27 accounts."
+        "Ind AS 118 was notified in December 2026 and replaces Ind AS 1 for years beginning on or after 1 April 2027. Ind AS 1 still governs FY 2026–27 accounts.",
+        "Accounting as an information system: events are the input, recording and summarising (journal, ledger, trial balance) the process, and financial statements the output for owners, lenders, tax offices and regulators.",
+        "A trial balance checks only that debits equal credits. It does not catch an entry left out, posted twice, or posted to the wrong account on the right side."
       ],
       "numbers": [
         [
@@ -292,6 +326,10 @@
         [
           "\"Extraordinary items\" under Ind AS",
           "Not allowed anywhere, in the statements or the notes. AS 5 still permits them."
+        ],
+        [
+          "A matching trial balance proves there are no errors",
+          "Omission, principle, compensating and wrong-account errors still leave it balanced."
         ]
       ],
       "mcqs": [
@@ -430,6 +468,19 @@
           "answer": 4,
           "why": "Prudence does not permit hidden reserves. An advance is a liability until the goods or services are supplied.",
           "x": 1
+        },
+        {
+          "q": "A clerk records machinery repairs of ₹20,000 as a purchase of machinery, and leaves out a credit sale of ₹5,000 entirely. What happens to the trial balance and to profit?",
+          "options": [
+            "It still agrees; profit is overstated by ₹15,000",
+            "It still agrees; profit is overstated by ₹25,000",
+            "It differs by ₹20,000; profit is overstated by ₹15,000",
+            "It differs by ₹25,000; profit is unchanged",
+            "It still agrees; profit is understated by ₹15,000"
+          ],
+          "answer": 0,
+          "why": "Both errors keep debits equal to credits. Repairs left out of expense add ₹20,000 to profit and the missing sale takes away ₹5,000.",
+          "x": 1
         }
       ],
       "example": {
@@ -443,6 +494,7 @@
     },
     "ACC-02": {
       "title": "Accounting for Share Capital (Issue, Forfeiture, Reissue, Calls-in-Arrears)",
+      "plain": "A company raises money by selling shares, and buyers often pay in stages: on application, on allotment and on later calls. If someone stops paying, the company cancels the shares (forfeiture), keeps the money received and may sell the shares again.",
       "notes": [
         "Order of entries: application, allotment, calls. Calls unpaid are deducted from subscribed capital; calls in advance are a liability, not share capital.",
         "On forfeiture, debit Share Capital with the amount CALLED up and credit Forfeited Shares with the amount RECEIVED, excluding premium.",
@@ -651,6 +703,7 @@
     },
     "ACC-03": {
       "title": "Bonus Shares, Rights Issue, ESOP & Buyback of Shares",
+      "plain": "A bonus issue gives free shares, a rights issue offers new shares to existing owners at a set price, ESOPs pay staff in shares, and a buyback returns cash by cancelling shares. The accounting question is always the same: which reserve goes down, and does cash move?",
       "notes": [
         "Bonus shares capitalise reserves. Total equity, assets and cash do not change; reserves fall and share capital rises.",
         "Sources for bonus: free reserves, securities premium and capital redemption reserve (CRR). Revaluation reserve is barred, and bonus cannot be given in lieu of dividend.",
@@ -874,6 +927,7 @@
     },
     "ACC-04": {
       "title": "Issue & Redemption of Debentures (DRR, DRI, Sinking Fund)",
+      "plain": "A debenture is a loan split into small units that many investors can buy. The company pays fixed interest, repays on a set date, and may have to set profit aside beforehand so that the money is there.",
       "notes": [
         "Debentures are debt. Interest is a charge against profit, payable even in a loss, and allowed for tax. Dividend is an appropriation.",
         "Debentures may be issued at a discount; Sec 53 bars only discounted shares. They can never carry voting rights (Sec 71(2)).",
@@ -1082,13 +1136,16 @@
     },
     "ACC-05": {
       "title": "Accounting for Depreciation (SLM, WDV, Change in Method)",
+      "plain": "A machine bought for ₹10 lakh is used for years, so its cost is spread over those years instead of hitting one year's profit. Depreciation is that yearly share; no cash leaves when it is recorded.",
       "notes": [
         "Depreciation allocates the depreciable amount (cost − residual value) over useful life. It does not measure the fall in market value.",
         "It starts when the asset is AVAILABLE for use, not when first used, and does not stop because the asset is idle.",
         "A change in method, life or residual value is a change in estimate and is applied prospectively. The old rule in AS 6 required retrospective recalculation.",
         "Significant parts with different lives are depreciated separately (component accounting).",
         "SLM gives an equal charge; WDV gives a falling charge and never reaches zero. SLM shows higher profit in early years.",
-        "Revenue-based depreciation is not allowed for PPE. Units of production is allowed because it follows use, not revenue."
+        "Revenue-based depreciation is not allowed for PPE. Units of production is allowed because it follows use, not revenue.",
+        "Cost of a fixed asset = purchase price + non-refundable taxes − discounts + costs directly needed to make it ready (delivery, site work, installation, testing) + estimated dismantling cost. Staff training, general administration and launch costs are expenses.",
+        "Later spending is added to the asset only if it brings future benefit beyond day-to-day servicing. Ordinary repairs are expensed."
       ],
       "numbers": [
         [
@@ -1130,6 +1187,11 @@
           "Held-for-sale assets",
           "Depreciation stops",
           "Ind AS 105"
+        ],
+        [
+          "Borrowing cost on a qualifying asset",
+          "Capitalised until the asset is ready for use",
+          "Ind AS 23 / AS 16"
         ]
       ],
       "traps": [
@@ -1286,6 +1348,19 @@
           "answer": 3,
           "why": "8,00,000 × 0.75 × 0.75 = ₹4,50,000 book value, against ₹5,00,000 received.",
           "x": 1
+        },
+        {
+          "q": "A machine is priced at ₹10,00,000 before GST of ₹1,80,000, for which input credit is available. Freight is ₹30,000, installation ₹50,000, operator training ₹20,000 and the present value of dismantling cost ₹40,000. At what cost is it recorded?",
+          "options": [
+            "₹10,80,000",
+            "₹11,40,000",
+            "₹11,20,000",
+            "₹13,00,000",
+            "₹13,20,000"
+          ],
+          "answer": 2,
+          "why": "10,00,000 + 30,000 + 50,000 + 40,000. Creditable GST and training are left out.",
+          "x": 1
         }
       ],
       "example": {
@@ -1299,6 +1374,7 @@
     },
     "ACC-06": {
       "title": "Inventory Valuation (FIFO, LIFO, Weighted Avg, NRV — Ind AS 2)",
+      "plain": "Unsold goods are an asset, and their value decides how much cost is charged against this year's sales. Value them too high and profit is overstated, so the rule takes the lower of what they cost and what they will fetch.",
       "notes": [
         "Measure at the lower of cost and net realisable value (NRV), normally item by item. NRV = estimated selling price − costs to complete − costs to sell.",
         "Cost includes purchase price, non-refundable duties, freight and conversion costs. Refundable GST and trade discounts are left out.",
@@ -1507,6 +1583,7 @@
     },
     "ACC-07": {
       "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
+      "plain": "The balance sheet shows what a company owns and owes on one day; the profit and loss statement shows what it earned over the year. Schedule III is the fixed layout that says which line each item goes on.",
       "notes": [
         "Schedule III has three divisions: I for companies on AS, II for Ind AS companies, III for NBFCs on Ind AS. The format is vertical.",
         "Division I starts with Equity and Liabilities. Division II starts with Assets. Division III uses financial and non-financial heads, not current and non-current.",
@@ -1750,6 +1827,14 @@
     },
     "ACC-08": {
       "title": "Cash Flow Statement (AS 3 / Ind AS 7 — Operating, Investing, Financing)",
+      "plain": "Profit is not cash: a sale on credit adds to profit today but brings money later. This statement shows where cash really came from and went, sorted into running the business, buying assets and raising money.",
+      "figs": [
+        {
+          "title": "Where each cash flow goes (non-financial company)",
+          "svg": "<svg viewBox=\"0 0 320 300\" role=\"img\" aria-label=\"Cash flow map for a non-financial company: operating, investing and financing flows add up to the change in cash.\"><rect class=\"bx b1\" x=\"4\" y=\"8\" width=\"280\" height=\"64\" rx=\"4\"/><text x=\"14\" y=\"27\" class=\"b\">Operating</text><text x=\"14\" y=\"46\">In: cash from customers</text><text x=\"14\" y=\"63\">Out: suppliers, staff, tax</text><path class=\"ar\" d=\"M284 40L302 40\"/><rect class=\"bx b2\" x=\"4\" y=\"84\" width=\"280\" height=\"64\" rx=\"4\"/><text x=\"14\" y=\"103\" class=\"b\">Investing</text><text x=\"14\" y=\"122\">In: asset sales, interest, dividends</text><text x=\"14\" y=\"139\">Out: machines, investments, loans</text><path class=\"ar\" d=\"M284 116L302 116\"/><rect class=\"bx b3\" x=\"4\" y=\"160\" width=\"280\" height=\"64\" rx=\"4\"/><text x=\"14\" y=\"179\" class=\"b\">Financing</text><text x=\"14\" y=\"198\">In: share issue, new borrowing</text><text x=\"14\" y=\"215\">Out: loans, interest, dividend, leases</text><path class=\"ar\" d=\"M284 192L302 192\"/><path class=\"ar\" d=\"M302 40L302 240\"/><path class=\"ar\" d=\"M302 236L302 245\"/><path class=\"fh\" d=\"M302 250L298 242L306 242Z\"/><rect class=\"bx\" x=\"4\" y=\"250\" width=\"312\" height=\"42\" rx=\"4\"/><text x=\"160\" y=\"268\" class=\"b\" text-anchor=\"middle\">Net change in cash</text><text x=\"160\" y=\"285\" text-anchor=\"middle\">+ opening cash = closing cash</text></svg>",
+          "cap": "For a bank or NBFC, interest paid and interest and dividends received move to operating; dividend paid stays in financing. From FY 2027–28, Ind AS 118 makes the indirect method start from operating profit."
+        }
+      ],
       "notes": [
         "Cash equivalents are short-term, highly liquid investments with little risk of value change, normally maturing within 3 months of ACQUISITION. Equity shares do not qualify.",
         "Indirect method: profit before tax + non-cash items − non-operating income + finance cost ± working capital changes − tax paid.",
@@ -1985,6 +2070,7 @@
     },
     "ACC-09": {
       "title": "Fund Flow Statement & Working Capital Changes",
+      "plain": "This older statement explains why working capital, the money tied up in day-to-day running, rose or fell over a year. Only a deal between a long-term item and a short-term item changes it.",
       "notes": [
         "\"Funds\" here means working capital: current assets − current liabilities. A flow occurs only when one side is current and the other is non-current.",
         "Both accounts current, or both non-current, means no flow of funds.",
@@ -2192,13 +2278,15 @@
     },
     "ACC-10": {
       "title": "Ratio Analysis — Liquidity & Solvency Ratios",
+      "plain": "Liquidity ratios ask whether the firm can pay this year's bills. Solvency ratios ask whether it can carry its long-term debt.",
       "notes": [
         "Current ratio = current assets ÷ current liabilities. Quick ratio removes inventory and prepaid expenses.",
         "If the ratio is above 1, an equal cut in both sides RAISES it and an equal rise LOWERS it. Below 1, the effect reverses.",
         "Debt-equity = total or long-term debt ÷ shareholders' funds. Read the question's definition first.",
         "Interest coverage = EBIT ÷ interest. DSCR = cash available for debt service ÷ (interest + principal due).",
         "Proprietary ratio = shareholders' funds ÷ total assets. A high figure means less reliance on debt.",
-        "A high current ratio is not always good. It may reflect slow stock or uncollected debtors."
+        "A high current ratio is not always good. It may reflect slow stock or uncollected debtors.",
+        "Financial statement analysis has three basic tools. Horizontal (comparative) analysis compares years, vertical (common-size) analysis shows each item as a % of sales or of total assets, and trend analysis indexes several years to a base year of 100."
       ],
       "numbers": [
         [
@@ -2423,6 +2511,7 @@
     },
     "ACC-11": {
       "title": "Ratio Analysis — Profitability, Turnover & Valuation Ratios",
+      "plain": "These ratios ask three things: how much profit each rupee earns, how fast assets turn into sales, and how the market prices the share. Always check that the top and bottom of the ratio belong together.",
       "notes": [
         "DuPont: ROE = net margin × asset turnover × equity multiplier. ROE can rise purely from more leverage.",
         "ROCE = EBIT ÷ capital employed. It ignores how the firm is financed, so it suits comparisons across capital structures.",
@@ -2645,6 +2734,7 @@
     },
     "ACC-12": {
       "title": "Accounting for Revenue Recognition (Ind AS 115 5-Step Model)",
+      "plain": "The question is when a sale counts as earned: on signing, on delivery or bit by bit. The answer is when the customer gets control of what was promised, even if cash comes earlier or later.",
       "notes": [
         "Five steps: identify the contract; identify performance obligations; set the transaction price; allocate it; recognise revenue when CONTROL passes.",
         "AS 9 looks at transfer of risks and rewards. Ind AS 115 looks at transfer of control.",
@@ -2857,13 +2947,17 @@
     },
     "ACC-13": {
       "title": "IFRS Convergence, Ind AS Road Map & Conceptual Framework",
+      "plain": "IFRS is the global rulebook; Ind AS is India's version of it, with a few changes. Bigger companies had to move first, and smaller ones still use the older AS.",
       "notes": [
         "India has CONVERGED with IFRS, not adopted it. Ind AS contain carve-outs from the IFRS text.",
         "MCA road map: Phase I from 1 April 2016, Phase II from 1 April 2017. Net worth is tested on a stand-alone basis, first as at 31 March 2014.",
         "Once a company applies Ind AS it cannot go back, even if its net worth later falls. Its holding, subsidiary, joint venture and associate companies are covered too.",
         "Companies listed only on an SME exchange are not required to apply Ind AS. RBI has deferred Ind AS for banks.",
         "NFRA (Sec 132) replaced NACAS as the adviser on standards, and also monitors and disciplines auditors.",
-        "Fair value is an EXIT price in an orderly market transaction. It is not adjusted for transaction costs."
+        "Fair value is an EXIT price in an orderly market transaction. It is not adjusted for transaction costs.",
+        "Foreign currency deals: record at the rate on the transaction date. At year end restate MONETARY items (debtors, creditors, loans, cash) at the closing rate, with the difference in profit and loss. Non-monetary items held at cost, such as stock and machines, stay at the old rate.",
+        "Investments under AS 13: current ones at the lower of cost and fair value; long-term ones at cost, reduced only for a fall that is not temporary.",
+        "Investments under Ind AS 109: debt goes to amortised cost, FVOCI or FVTPL depending on the business model and whether cash flows are only principal and interest. Equity is at FVTPL unless the company chooses FVOCI at the start, a choice it cannot reverse."
       ],
       "numbers": [
         [
@@ -2905,6 +2999,21 @@
           "First-time adoption",
           "Opening balance sheet at the date of transition",
           "Ind AS 101"
+        ],
+        [
+          "Foreign exchange transactions",
+          "Monetary items at closing rate; difference in profit and loss",
+          "Ind AS 21 / AS 11"
+        ],
+        [
+          "Translating a foreign operation",
+          "Assets and liabilities at closing rate; income at transaction-date or average rate; difference in OCI",
+          "Ind AS 21"
+        ],
+        [
+          "Investments",
+          "AS: current or long-term. Ind AS: amortised cost, FVOCI or FVTPL",
+          "Ind AS 109 / AS 13"
         ]
       ],
       "traps": [
@@ -2923,6 +3032,14 @@
         [
           "Transport costs are ignored in fair value",
           "Transaction costs are ignored, but transport costs are counted if location is a characteristic of the asset."
+        ],
+        [
+          "Restate everything at the year-end exchange rate",
+          "Only monetary items. Stock and fixed assets held at cost keep the original rate."
+        ],
+        [
+          "FVOCI equity gains go to profit on sale",
+          "Never for equity chosen as FVOCI. For debt at FVOCI they do."
         ]
       ],
       "mcqs": [
@@ -3048,6 +3165,19 @@
           "answer": 3,
           "why": "Unlisted companies at ₹250 crore or more are covered, and so are their holding, subsidiary, joint venture and associate companies.",
           "x": 1
+        },
+        {
+          "q": "On 1 February a company imports a machine for $10,000 on credit when the rate is ₹83. On 31 March the rate is ₹85 and the bill is unpaid. Under Ind AS 21 (ignoring depreciation), the year-end accounts show",
+          "options": [
+            "Machine ₹8,50,000, creditor ₹8,50,000, no gain or loss",
+            "Machine ₹8,30,000, creditor ₹8,30,000, no gain or loss",
+            "Machine ₹8,30,000, creditor ₹8,50,000, loss ₹20,000 in OCI",
+            "Machine ₹8,50,000, creditor ₹8,30,000, gain ₹20,000 in profit and loss",
+            "Machine ₹8,30,000, creditor ₹8,50,000, loss ₹20,000 in profit and loss"
+          ],
+          "answer": 4,
+          "why": "The creditor is a monetary item and moves to the closing rate. The machine is non-monetary and stays at the transaction rate.",
+          "x": 1
         }
       ],
       "example": {
@@ -3062,6 +3192,7 @@
     },
     "ACC-14": {
       "title": "Accounting for Leases, Taxes & Provisions (Ind AS 116, 12, 37)",
+      "plain": "All three topics put hidden obligations into the accounts: rent you are committed to, tax you will pay later, and costs that are likely but uncertain. The test is whether a present obligation already exists.",
       "notes": [
         "Ind AS 116: a LESSEE records a right-of-use asset and a lease liability for nearly all leases. A LESSOR still separates finance and operating leases.",
         "Lessee exemptions: lease term of 12 months or less with no purchase option, and low-value assets.",

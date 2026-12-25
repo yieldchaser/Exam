@@ -24,6 +24,7 @@
   "topics": {
     "MGT-01": {
       "title": "Management: Nature, Scope, Fayol's 14 Principles & Mintzberg's 10 Roles",
+      "plain": "Management is getting work done through other people. Fayol listed what managers should follow; Mintzberg watched what they really do all day.",
       "notes": [
         "Management is both a science and an art. Effectiveness is doing the right things; efficiency is doing things right.",
         "Fayol's five functions: planning, organising, commanding, coordinating, controlling.",
@@ -216,6 +217,7 @@
     },
     "MGT-02": {
       "title": "Management Processes: Planning, Organizing, Staffing, Directing, Controlling",
+      "plain": "Managing is a loop: decide where to go, arrange people and resources, guide them, then check results and adjust. Each step feeds the next.",
       "notes": [
         "Planning comes first and controlling last, yet they are linked: control needs plans, and its feedback improves them.",
         "Plans: mission, objectives, strategies, policies (guides to thinking), procedures (steps), rules (no discretion), programmes, budgets.",
@@ -425,6 +427,7 @@
     },
     "MGT-03": {
       "title": "Evolution of Management Thought (Taylor, Weber, Hawthorne/Mayo, Systems)",
+      "plain": "Early thinkers treated work like a machine to be tuned. Later ones found that people and groups matter, and modern ones say the best way depends on the situation.",
       "notes": [
         "Order of schools: classical (Taylor, Fayol, Weber), then neo-classical or human relations (Mayo), then modern (systems, contingency).",
         "Taylor worked from the shop floor UP. Fayol worked from the top DOWN.",
@@ -634,6 +637,14 @@
     },
     "MGT-04": {
       "title": "Motivation — Content Theories (Maslow, Herzberg, Alderfer ERG, McClelland)",
+      "plain": "These theories list what people want from work, from pay and safety to growth. They differ on whether needs come in order and which ones really motivate.",
+      "figs": [
+        {
+          "title": "Maslow beside Herzberg",
+          "svg": "<svg viewBox=\"0 0 320 268\" role=\"img\" aria-label=\"Maslow&#x27;s five needs beside Herzberg&#x27;s two factors. The top two needs match motivators and the lower three match hygiene factors.\"><text x=\"88\" y=\"16\" class=\"b\" text-anchor=\"middle\">Maslow</text><text x=\"252\" y=\"16\" class=\"b\" text-anchor=\"middle\">Herzberg</text><rect class=\"bx b1\" x=\"27\" y=\"24\" width=\"122\" height=\"42\" rx=\"4\"/><text x=\"88\" y=\"49\" text-anchor=\"middle\">Self-actualisation</text><rect class=\"bx b1\" x=\"21\" y=\"72\" width=\"134\" height=\"42\" rx=\"4\"/><text x=\"88\" y=\"97\" text-anchor=\"middle\">Esteem</text><rect class=\"bx b2\" x=\"15\" y=\"120\" width=\"146\" height=\"42\" rx=\"4\"/><text x=\"88\" y=\"145\" text-anchor=\"middle\">Social</text><rect class=\"bx b2\" x=\"9\" y=\"168\" width=\"158\" height=\"42\" rx=\"4\"/><text x=\"88\" y=\"193\" text-anchor=\"middle\">Safety</text><rect class=\"bx b2\" x=\"3\" y=\"216\" width=\"170\" height=\"42\" rx=\"4\"/><text x=\"88\" y=\"241\" text-anchor=\"middle\">Physiological</text><rect class=\"bx b1\" x=\"188\" y=\"24\" width=\"128\" height=\"90\" rx=\"4\"/><text x=\"252\" y=\"43\" class=\"b\" text-anchor=\"middle\">Motivators</text><text x=\"252\" y=\"62\" class=\"s\" text-anchor=\"middle\">achievement, growth</text><text x=\"252\" y=\"79\" class=\"s\" text-anchor=\"middle\">recognition</text><text x=\"252\" y=\"96\" class=\"s\" text-anchor=\"middle\">the work itself</text><rect class=\"bx b2\" x=\"188\" y=\"120\" width=\"128\" height=\"138\" rx=\"4\"/><text x=\"252\" y=\"141\" class=\"b\" text-anchor=\"middle\">Hygiene factors</text><text x=\"252\" y=\"162\" class=\"s\" text-anchor=\"middle\">pay, job security</text><text x=\"252\" y=\"181\" class=\"s\" text-anchor=\"middle\">working conditions</text><text x=\"252\" y=\"200\" class=\"s\" text-anchor=\"middle\">company policy</text><text x=\"252\" y=\"219\" class=\"s\" text-anchor=\"middle\">supervision</text><text x=\"252\" y=\"238\" class=\"s\" text-anchor=\"middle\">relations at work</text></svg>",
+          "cap": "Motivators, when present, satisfy. Hygiene factors, when missing, dissatisfy; adding more does not motivate. The match is a common textbook comparison, not part of either theory."
+        }
+      ],
       "notes": [
         "Content theories ask WHAT motivates. Process theories ask HOW.",
         "Maslow: physiological, safety, social, esteem, self-actualisation. A satisfied need no longer motivates.",
@@ -833,6 +844,7 @@
     },
     "MGT-05": {
       "title": "Motivation — Process Theories (Vroom Expectancy, Adams Equity, Locke Goal, Porter-Lawler)",
+      "plain": "These theories explain how a person decides to put in effort. In short: can I do it, will it be rewarded, do I want that reward, and is it fair?",
       "notes": [
         "Vroom: motivation = expectancy × instrumentality × valence. If any one is zero, motivation is zero.",
         "Expectancy: effort leads to performance. Instrumentality: performance leads to reward. Valence: value of the reward.",
@@ -1036,13 +1048,15 @@
     },
     "MGT-06": {
       "title": "Morale, Incentives & Job Design (Hackman-Oldham Job Characteristics Model)",
+      "plain": "Morale is how a group feels about its work. Job design tries to raise motivation by changing the work itself, not only the pay.",
       "notes": [
         "Morale is a GROUP feeling of confidence and willingness. Motivation belongs to the individual. High morale does not always mean high output.",
         "Hackman-Oldham: five core dimensions lead to three psychological states, which lead to motivation and performance.",
         "Skill variety, task identity and task significance create MEANINGFULNESS. Autonomy creates RESPONSIBILITY. Feedback creates KNOWLEDGE OF RESULTS.",
         "Growth need strength moderates the model. People with low growth needs gain less.",
         "Enlargement adds tasks of the same level (horizontal). Enrichment adds planning and control (vertical). Rotation moves people between jobs.",
-        "Incentives can be individual (piece rate), group (Scanlon, Rucker, gainsharing) or firm-wide (profit sharing, ESOP)."
+        "Incentives can be individual (piece rate), group (Scanlon, Rucker, gainsharing) or firm-wide (profit sharing, ESOP).",
+        "Factors that raise or lower morale: the kind of work, supervision, pay seen as fair, co-workers, working conditions, trust in management and chances to grow. It is judged through surveys, absence, turnover and complaints."
       ],
       "numbers": [
         [
@@ -1236,13 +1250,23 @@
     },
     "MGT-07": {
       "title": "Leadership — Trait, Behavioral (Ohio, Michigan, Blake-Mouton Grid) & Styles",
+      "plain": "Early studies looked for born leaders; later ones looked at what leaders do. Most behaviour models use two scales: care for the task and care for people.",
+      "figs": [
+        {
+          "title": "Blake-Mouton managerial grid",
+          "svg": "<svg viewBox=\"0 0 320 268\" role=\"img\" aria-label=\"Blake-Mouton managerial grid. Concern for production is on the horizontal axis and concern for people on the vertical axis.\"><path class=\"gr\" d=\"M44 222L44 34\"/><path class=\"gr\" d=\"M44 222L296 222\"/><path class=\"gr\" d=\"M75.5 222L75.5 34\"/><path class=\"gr\" d=\"M44 198.5L296 198.5\"/><path class=\"gr\" d=\"M107 222L107 34\"/><path class=\"gr\" d=\"M44 175L296 175\"/><path class=\"gr\" d=\"M138.5 222L138.5 34\"/><path class=\"gr\" d=\"M44 151.5L296 151.5\"/><path class=\"gr\" d=\"M170 222L170 34\"/><path class=\"gr\" d=\"M44 128L296 128\"/><path class=\"gr\" d=\"M201.5 222L201.5 34\"/><path class=\"gr\" d=\"M44 104.5L296 104.5\"/><path class=\"gr\" d=\"M233 222L233 34\"/><path class=\"gr\" d=\"M44 81L296 81\"/><path class=\"gr\" d=\"M264.5 222L264.5 34\"/><path class=\"gr\" d=\"M44 57.5L296 57.5\"/><path class=\"gr\" d=\"M296 222L296 34\"/><path class=\"gr\" d=\"M44 34L296 34\"/><path class=\"ax\" d=\"M44 34L44 222L296 222\"/><text x=\"44\" y=\"240\" text-anchor=\"middle\">1</text><text x=\"33\" y=\"226\" text-anchor=\"middle\">1</text><text x=\"170\" y=\"240\" text-anchor=\"middle\">5</text><text x=\"33\" y=\"132\" text-anchor=\"middle\">5</text><text x=\"296\" y=\"240\" text-anchor=\"middle\">9</text><text x=\"33\" y=\"38\" text-anchor=\"middle\">9</text><text x=\"296\" y=\"258\" class=\"s\" text-anchor=\"end\">Concern for PRODUCTION (first number)</text><text x=\"24\" y=\"16\" class=\"s\">Concern for PEOPLE (second number)</text><circle class=\"dot\" cx=\"44\" cy=\"34\" r=\"4\"/><text x=\"53\" y=\"51\" class=\"b\">1,9 Country club</text><circle class=\"dot\" cx=\"296\" cy=\"34\" r=\"4\"/><text x=\"287\" y=\"51\" class=\"b\" text-anchor=\"end\">9,9 Team</text><circle class=\"dot\" cx=\"170\" cy=\"128\" r=\"4\"/><text x=\"170\" y=\"118\" class=\"b\" text-anchor=\"middle\">5,5 Middle of the road</text><circle class=\"dot\" cx=\"44\" cy=\"222\" r=\"4\"/><text x=\"53\" y=\"214\" class=\"b\">1,1 Impoverished</text><circle class=\"dot\" cx=\"296\" cy=\"222\" r=\"4\"/><text x=\"287\" y=\"214\" class=\"b\" text-anchor=\"end\">9,1 Task</text></svg>",
+          "cap": "The first number is always production. 9,1 is authority-compliance (all task); 1,9 is country club (all people); 9,9 is the ideal in this model."
+        }
+      ],
       "notes": [
         "Trait theory says leaders are born. Behavioural theory says leadership can be LEARNED. Contingency theory says it depends on the situation.",
         "Lewin, Lippitt and White: autocratic, democratic, laissez-faire.",
         "Ohio State: initiating structure and consideration are two INDEPENDENT dimensions, so a leader can be high on both.",
         "Michigan (Likert): employee-centred versus production-centred, at first seen as two ends of one line. Likert's Systems 1 to 4 run from exploitative autocratic to participative.",
         "Blake-Mouton grid: concern for production on the X axis, concern for people on the Y axis. The first number is PRODUCTION.",
-        "Tannenbaum and Schmidt: a continuum from boss-centred to subordinate-centred leadership."
+        "Tannenbaum and Schmidt: a continuum from boss-centred to subordinate-centred leadership.",
+        "Tasks of a leader: set direction, align people, motivate, build the team, represent the group and develop others.",
+        "Successful versus effective leader. In Hersey and Blanchard, a leader is successful if the job gets done, even through position power, and effective if people also do it willingly. In Luthans's study, successful managers (fast promotion) spent most time networking; effective ones (good, committed teams) on communication and human resource work."
       ],
       "numbers": [
         [
@@ -1284,6 +1308,11 @@
           "Ohio State",
           "Initiating structure, consideration",
           "LBDQ questionnaire"
+        ],
+        [
+          "Fred Luthans",
+          "Successful versus effective managers",
+          "Real Managers, 1988"
         ]
       ],
       "traps": [
@@ -1302,6 +1331,10 @@
         [
           "Laissez-faire is democratic",
           "Democratic leaders take part in decisions. Laissez-faire leaders stay away."
+        ],
+        [
+          "A successful leader is always an effective one",
+          "Success can come from position power or networking. Effectiveness needs willing, committed followers."
         ]
       ],
       "mcqs": [
@@ -1428,11 +1461,25 @@
           "answer": 1,
           "why": "Ohio State's initiating structure and consideration can both be high. Michigan first placed employee and production orientation at opposite ends.",
           "x": 1
+        },
+        {
+          "q": "In Fred Luthans's study of real managers, which activity contributed MOST to being a successful manager, and which LEAST to being an effective one?",
+          "options": [
+            "Communication for both",
+            "Networking; communication",
+            "Human resource management; networking",
+            "Networking for both",
+            "Traditional management; communication"
+          ],
+          "answer": 3,
+          "why": "Successful managers, those promoted fast, networked most. For effective managers networking contributed least; communication and human resource work contributed most.",
+          "x": 1
         }
       ]
     },
     "MGT-08": {
       "title": "Leadership — Contingency & Modern Theories (Fiedler, Hersey-Blanchard, Path-Goal, Transformational)",
+      "plain": "No one style works everywhere. These theories match the leader to the followers and the situation, or look at leaders who change what people value.",
       "notes": [
         "Fiedler: style is FIXED, so change the situation. A low LPC score means task-oriented; a high score means relationship-oriented.",
         "Fiedler: task-oriented leaders do best when the situation is very favourable or very unfavourable. Relationship-oriented leaders do best in between.",
@@ -1647,6 +1694,7 @@
     },
     "MGT-09": {
       "title": "Human Resource Development (HRD) Concept, Goals & TV Rao Framework",
+      "plain": "HRD treats people as something to build, not only to use. It covers training for today's job, development for tomorrow's, and the feedback in between.",
       "notes": [
         "HRD builds people's capability through planned learning. It is wider than training and sees employees as assets.",
         "Training is for the present job and is short term. Development is for future roles and is long term.",
@@ -1844,13 +1892,24 @@
     },
     "MGT-10": {
       "title": "Communication Process, Channels, Networks (Wheel/Chain/Y/Circle/All-Channel) & Grapevine",
+      "plain": "Communication works only if the receiver understands what the sender meant. The channel and the shape of the network decide how fast and how accurately that happens.",
+      "figs": [
+        {
+          "title": "The communication loop",
+          "svg": "<svg viewBox=\"0 0 320 222\" role=\"img\" aria-label=\"Communication loop: sender, encoding, channel, decoding, receiver and feedback, with noise possible at every stage.\"><rect class=\"bx b1\" x=\"4\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"51\" y=\"32\" class=\"b\" text-anchor=\"middle\">1 Sender</text><text x=\"51\" y=\"51\" class=\"s\" text-anchor=\"middle\">has an idea</text><rect class=\"bx b1\" x=\"113\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"160\" y=\"32\" class=\"b\" text-anchor=\"middle\">2 Encoding</text><text x=\"160\" y=\"51\" class=\"s\" text-anchor=\"middle\">words, signs</text><rect class=\"bx\" x=\"222\" y=\"10\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"269\" y=\"32\" class=\"b\" text-anchor=\"middle\">3 Channel</text><text x=\"269\" y=\"51\" class=\"s\" text-anchor=\"middle\">carries it</text><rect class=\"bx b2\" x=\"222\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"269\" y=\"182\" class=\"b\" text-anchor=\"middle\">4 Decoding</text><text x=\"269\" y=\"201\" class=\"s\" text-anchor=\"middle\">reads meaning</text><rect class=\"bx b2\" x=\"113\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"160\" y=\"182\" class=\"b\" text-anchor=\"middle\">5 Receiver</text><text x=\"160\" y=\"201\" class=\"s\" text-anchor=\"middle\">understands</text><rect class=\"bx\" x=\"4\" y=\"160\" width=\"94\" height=\"52\" rx=\"4\"/><text x=\"51\" y=\"182\" class=\"b\" text-anchor=\"middle\">6 Feedback</text><text x=\"51\" y=\"201\" class=\"s\" text-anchor=\"middle\">closes the loop</text><path class=\"ar\" d=\"M98 36L108 36\"/><path class=\"fh\" d=\"M113 36L105 40L105 32Z\"/><path class=\"ar\" d=\"M207 36L217 36\"/><path class=\"fh\" d=\"M222 36L214 40L214 32Z\"/><path class=\"ar\" d=\"M269 62L269 155\"/><path class=\"fh\" d=\"M269 160L265 152L273 152Z\"/><path class=\"ar\" d=\"M222 186L212 186\"/><path class=\"fh\" d=\"M207 186L215 182L215 190Z\"/><path class=\"ar\" d=\"M113 186L103 186\"/><path class=\"fh\" d=\"M98 186L106 182L106 190Z\"/><path class=\"ar\" d=\"M51 160L51 67\"/><path class=\"fh\" d=\"M51 62L55 70L47 70Z\"/><rect class=\"bx nz\" x=\"84\" y=\"84\" width=\"152\" height=\"54\" rx=\"4\"/><text x=\"160\" y=\"106\" class=\"b\" text-anchor=\"middle\">Noise</text><text x=\"160\" y=\"125\" class=\"s\" text-anchor=\"middle\">can enter at any stage</text></svg>",
+          "cap": "Without step 6 it is one-way communication. Encoding is the sender’s job and decoding is the receiver’s, which is a common swap in questions."
+        }
+      ],
       "notes": [
         "Process: sender, encoding, message, channel, decoding, receiver, feedback, with noise at every stage.",
         "Networks: WHEEL is fastest for simple tasks and most centralised. ALL-CHANNEL is best for complex tasks and satisfaction. CHAIN follows hierarchy.",
         "Grapevine (Keith Davis): single strand, gossip, probability, cluster. CLUSTER is the most common.",
         "The grapevine is informal, fast and selective. Davis found it largely accurate for non-controversial news. It cannot be removed, only used.",
         "Johari window: open (known to all), blind (known to others only), hidden (known to self only), unknown.",
-        "Media richness: face to face is richest. Use rich media for unclear or sensitive messages."
+        "Media richness: face to face is richest. Use rich media for unclear or sensitive messages.",
+        "Direction: downward (orders, feedback), upward (reports, grievances), lateral (same level) and diagonal (different level and department).",
+        "Oral is fast and gives feedback at once but leaves no record. Written is slower but permanent, and suits legal or complex matters.",
+        "Information technology (e-mail, video calls, shared workspaces, chat) cuts distance and cost and helps lateral contact. Its costs are overload, fewer non-verbal cues, security risk and always being on call."
       ],
       "numbers": [
         [
@@ -2040,6 +2099,19 @@
           "answer": 2,
           "why": "What others know and you do not is the blind area. Feedback shrinks it. Self-disclosure shrinks the hidden area.",
           "x": 1
+        },
+        {
+          "q": "A finance executive asks a production manager two levels senior, in another department, for cost data. This flow is",
+          "options": [
+            "Diagonal",
+            "Lateral",
+            "Upward",
+            "Downward",
+            "Grapevine"
+          ],
+          "answer": 0,
+          "why": "It crosses both level and department. Lateral communication stays at the same level.",
+          "x": 1
         }
       ],
       "example": {
@@ -2054,6 +2126,7 @@
     },
     "MGT-11": {
       "title": "Barriers to Communication & Active Listening / Non-Verbal Cues",
+      "plain": "Messages go wrong through words, emotions, rank or noise. Much of the meaning also comes from tone, face and distance, not only words.",
       "notes": [
         "Barriers: semantic (words, jargon), psychological (emotion, distrust, poor listening), organisational (rules, status, long chain), personal, and physical (noise, distance).",
         "Filtering: the SENDER changes the message to please the receiver. Selective perception: the RECEIVER hears what fits their views.",
@@ -2250,6 +2323,7 @@
     },
     "MGT-12": {
       "title": "Organizational Structure, Culture & Change Management (Lewin, Kotter)",
+      "plain": "Structure is who reports to whom; culture is how things are really done. Change fails when leaders alter the first and ignore the second.",
       "notes": [
         "Functional structure gives specialisation; divisional gives focus on products or regions; matrix has two bosses, so it breaks unity of command.",
         "Schein's three levels of culture: artefacts (visible), espoused values (stated), basic assumptions (deepest, taken for granted).",
@@ -2458,6 +2532,14 @@
     },
     "MGT-13": {
       "title": "Group Dynamics, Conflict Resolution (Thomas-Kilmann) & Emotional Intelligence (Goleman)",
+      "plain": "Groups go through a rough patch before they work well, and some conflict is useful. The skill lies in choosing how hard to push and how far to give way.",
+      "figs": [
+        {
+          "title": "Tuckman's stages of a group",
+          "svg": "<svg viewBox=\"0 0 320 262\" role=\"img\" aria-label=\"Tuckman&#x27;s five stages: forming, storming, norming, performing and adjourning.\"><rect class=\"bx\" x=\"4\" y=\"8\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"14\" y=\"25\" class=\"b\">1 Forming</text><text x=\"14\" y=\"41\" class=\"s\">polite, unsure, looks to leader</text><path class=\"ar\" d=\"M24 48L24 53\"/><path class=\"fh\" d=\"M24 58L20 50L28 50Z\"/><rect class=\"bx b2\" x=\"23\" y=\"58\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"33\" y=\"75\" class=\"b\">2 Storming</text><text x=\"33\" y=\"91\" class=\"s\">conflict over roles and power</text><path class=\"ar\" d=\"M43 98L43 103\"/><path class=\"fh\" d=\"M43 108L39 100L47 100Z\"/><rect class=\"bx\" x=\"42\" y=\"108\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"52\" y=\"125\" class=\"b\">3 Norming</text><text x=\"52\" y=\"141\" class=\"s\">rules and trust settle</text><path class=\"ar\" d=\"M62 148L62 153\"/><path class=\"fh\" d=\"M62 158L58 150L66 150Z\"/><rect class=\"bx b1\" x=\"61\" y=\"158\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"71\" y=\"175\" class=\"b\">4 Performing</text><text x=\"71\" y=\"191\" class=\"s\">focus on results</text><path class=\"ar\" d=\"M81 198L81 203\"/><path class=\"fh\" d=\"M81 208L77 200L85 200Z\"/><rect class=\"bx\" x=\"80\" y=\"208\" width=\"236\" height=\"40\" rx=\"4\"/><text x=\"90\" y=\"225\" class=\"b\">5 Adjourning</text><text x=\"90\" y=\"241\" class=\"s\">task over, group ends</text></svg>",
+          "cap": "Conflict peaks in storming. Adjourning was added in 1977; the 1965 model had four stages. A group can slip back a stage when members change."
+        }
+      ],
       "notes": [
         "Tuckman's stages: forming, storming, norming, performing, and adjourning (added in 1977).",
         "Groupthink (Irving Janis): the wish for agreement stops critical thinking. Social loafing: less effort in a group (Ringelmann effect).",
@@ -2665,6 +2747,7 @@
     },
     "MGT-14": {
       "title": "Corporate Governance, Business Ethics & Role of Manager in an Organization",
+      "plain": "Managers run companies with other people's money, so owners need checks on them. Governance is that set of checks: independent directors, audit, disclosure and ethics.",
       "notes": [
         "Governance rests on accountability, transparency, fairness and responsibility. Agency theory (Jensen and Meckling) studies managers acting against owners' interests.",
         "Indian committees: CII code (1998), Kumar Mangalam Birla (1999, led to Clause 49), Naresh Chandra (2002), Narayana Murthy (2003), J. J. Irani (2005), Uday Kotak (2017).",

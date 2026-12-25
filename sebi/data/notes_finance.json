@@ -188,6 +188,7 @@
   "topics": {
     "FIN-01": {
       "title": "Financial System Architecture & Regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA)",
+      "plain": "The financial system moves money from savers to those who can use it. Each regulator guards one part: RBI banks and money, SEBI securities markets, IRDAI insurance, PFRDA pensions and IFSCA the GIFT City centre.",
       "notes": [
         "RBI regulates banks, NBFCs, payments and money, forex and G-sec markets. SEBI regulates securities markets, including commodity derivatives since the Forward Markets Commission merged into it in September 2015.",
         "SEBI was set up in 1988 and became statutory in 1992. It has quasi-legislative, quasi-judicial and quasi-executive powers.",
@@ -443,6 +444,14 @@
     },
     "FIN-02": {
       "title": "RBI Functions, Monetary Policy Instruments (Repo, SDF, MSF, CRR, SLR, OMO, LTRO)",
+      "plain": "RBI steers the price of overnight money between banks, and other interest rates follow. Repo is the main rate; the other tools add or drain money to keep the market close to it.",
+      "figs": [
+        {
+          "title": "Policy corridor after the 4 December 2026 policy",
+          "svg": "<svg viewBox=\"0 0 320 214\" role=\"img\" aria-label=\"Monetary policy corridor. MSF 6.25 per cent is the ceiling, repo 6.00 per cent is in the middle and SDF 5.75 per cent is the floor.\"><rect class=\"f1\" x=\"96\" y=\"34\" width=\"126\" height=\"132\" rx=\"4\"/><path class=\"c2\" d=\"M96 34L222 34\"/><text x=\"88\" y=\"33\" class=\"b\" text-anchor=\"end\">MSF</text><text x=\"88\" y=\"49\" text-anchor=\"end\">6.25%</text><path class=\"c1\" d=\"M96 100L222 100\"/><text x=\"88\" y=\"99\" class=\"b\" text-anchor=\"end\">Repo</text><text x=\"88\" y=\"115\" text-anchor=\"end\">6.00%</text><path class=\"c2\" d=\"M96 166L222 166\"/><text x=\"88\" y=\"165\" class=\"b\" text-anchor=\"end\">SDF</text><text x=\"88\" y=\"181\" text-anchor=\"end\">5.75%</text><text x=\"230\" y=\"33\" class=\"b\">Ceiling</text><text x=\"230\" y=\"49\" class=\"s\">banks borrow</text><text x=\"230\" y=\"64\" class=\"s\">overnight</text><text x=\"230\" y=\"99\" class=\"b\">Policy rate</text><text x=\"230\" y=\"115\" class=\"s\">set by the MPC</text><text x=\"230\" y=\"165\" class=\"b\">Floor</text><text x=\"230\" y=\"181\" class=\"s\">banks park</text><text x=\"230\" y=\"196\" class=\"s\">spare cash</text><path class=\"c1 da\" d=\"M104 112L122 92L140 118L158 84L176 108L194 90L214 104\"/><text x=\"159\" y=\"58\" class=\"s\" text-anchor=\"middle\">Call rate should</text><text x=\"159\" y=\"74\" class=\"s\" text-anchor=\"middle\">stay in this band</text><text x=\"159\" y=\"143\" class=\"s\" text-anchor=\"middle\">25 bps each side</text></svg>",
+          "cap": "The dashed line is an illustration, not data. Bank Rate equals MSF. The fixed reverse repo still exists, but SDF is the floor. Rates will need updating after the next policy."
+        }
+      ],
       "notes": [
         "Rates after the 4 December 2026 policy: repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, CRR 3%, SLR 18%. The next policies fall before your exam, so update these.",
         "The MPC has 6 members, 3 from RBI and 3 appointed by the Government. The Governor has a casting vote in a tie.",
@@ -649,6 +658,7 @@
     },
     "FIN-03": {
       "title": "Primary & Secondary Capital Markets (IPO, FPO, OFS, QIP, ASBA, T+1/T+0 Settlement)",
+      "plain": "In the primary market a company sells new shares and receives the money. In the secondary market investors trade those shares among themselves and the company gets nothing.",
       "notes": [
         "Primary market: new money to the issuer. In an offer for sale (OFS), the money goes to the selling shareholders.",
         "Book building has a price band. The cap may be up to 120% of the floor and must be at least 105%.",
@@ -870,6 +880,7 @@
     },
     "FIN-04": {
       "title": "Money Market Instruments (T-Bills, CMB, Call/Notice/Term, CD, CP, TREPS, Repo)",
+      "plain": "Governments, banks and firms often need money for only days or months. The money market is where they borrow for up to one year, usually by selling a paper below face value and repaying the full amount.",
       "notes": [
         "Money market instruments mature within one year. They are for liquidity, not long-term capital.",
         "T-Bills are zero coupon, issued only by the Central Government at a discount. States do not issue them.",
@@ -1078,6 +1089,14 @@
     },
     "FIN-05": {
       "title": "Bond Valuation, Yield Curve, Duration & Credit Ratings",
+      "plain": "A bond pays fixed amounts, so when market interest rates rise, its older, lower payments are worth less and the price falls. Duration measures how strongly the price reacts.",
+      "figs": [
+        {
+          "title": "Price against yield: 20-year, 10% bond, face ₹100",
+          "svg": "<svg viewBox=\"0 0 320 244\" role=\"img\" aria-label=\"Price and yield of a 20-year 10 per cent bond. The curve is convex. The straight duration line touches it at a yield of 10 per cent and lies below it elsewhere.\"><path class=\"ax\" d=\"M42 28L42 208L306 208\"/><text x=\"306\" y=\"225\" class=\"s\" text-anchor=\"end\">Yield, %</text><text x=\"34\" y=\"21\" class=\"s\">Price, ₹</text><path class=\"c1\" d=\"M50.6 51.8L56.8 58.3L63.1 64.5L69.3 70.4L75.5 76L81.8 81.4L88 86.6L94.2 91.5L100.5 96.2L106.7 100.8L113 105.1L119.2 109.3L125.4 113.2L131.7 117L137.9 120.7L144.1 124.2L150.4 127.6L156.6 130.8L162.8 133.9L169.1 136.9L175.3 139.8L181.5 142.5L187.8 145.2L194 147.7L200.2 150.2L206.5 152.5L212.7 154.8L218.9 157L225.2 159.1L231.4 161.2L237.7 163.1L243.9 165L250.1 166.9L256.4 168.6L262.6 170.3L268.8 172L275.1 173.6L281.3 175.1L287.5 176.6L293.8 178L300 179.4\"/><path class=\"c2 da\" d=\"M63.5 88L291.4 193.6\"/><path class=\"gd\" d=\"M42 114.8L128 114.8\"/><path class=\"gd\" d=\"M128 114.8L128 208\"/><circle class=\"dot\" cx=\"128\" cy=\"114.8\" r=\"4\"/><text x=\"128\" y=\"224\" text-anchor=\"middle\">8</text><path class=\"gd\" d=\"M42 137.8L171 137.8\"/><path class=\"gd\" d=\"M171 137.8L171 208\"/><circle class=\"dot\" cx=\"171\" cy=\"137.8\" r=\"4\"/><text x=\"171\" y=\"224\" text-anchor=\"middle\">10</text><path class=\"gd\" d=\"M42 155.3L214 155.3\"/><path class=\"gd\" d=\"M214 155.3L214 208\"/><circle class=\"dot\" cx=\"214\" cy=\"155.3\" r=\"4\"/><text x=\"214\" y=\"224\" text-anchor=\"middle\">12</text><text x=\"38\" y=\"118.8\" text-anchor=\"end\">120</text><text x=\"38\" y=\"141.8\" text-anchor=\"end\">100</text><text x=\"38\" y=\"159.3\" text-anchor=\"end\">85</text><text x=\"89.3\" y=\"79.3\" class=\"b\">Actual price (convex)</text><text x=\"186\" y=\"119.1\" class=\"b\">Duration estimate</text><text x=\"186\" y=\"134.1\" class=\"s\">(straight line)</text></svg>",
+          "cap": "Yield down 2 points: price up ₹19.6. Yield up 2 points: price down only ₹14.9. That gap is convexity. Modified duration of 8.5 predicts ₹17.0 both ways, so it always understates the true price."
+        }
+      ],
       "notes": [
         "Price and yield move in opposite directions. The curve is convex, so a fall in yield raises price more than an equal rise cuts it.",
         "Coupon above YTM means a premium bond; coupon below YTM means a discount bond. Every bond moves towards par as maturity nears.",
@@ -1279,6 +1298,14 @@
     },
     "FIN-06": {
       "title": "Derivatives — Forwards, Futures, Options (Call/Put Payoffs) & Swaps",
+      "plain": "A derivative is a contract whose value comes from something else, such as a share or an index. Futures bind both sides; an option gives its buyer a choice, for a fee called the premium.",
+      "figs": [
+        {
+          "title": "Profit at expiry: strike ₹100, call ₹5, put ₹3",
+          "svg": "<svg viewBox=\"0 0 320 330\" role=\"img\" aria-label=\"Payoff at expiry for long call, short call, long put and short put with strike 100, call premium 5 and put premium 3.\"><text x=\"80\" y=\"13\" class=\"b\" text-anchor=\"middle\">Long call</text><path class=\"ax\" d=\"M16 72L148 72\"/><path class=\"gd\" d=\"M82 39.4L82 104.6\"/><path class=\"c1\" d=\"M16 87.5L82 87.5L148 41\"/><circle class=\"dot\" cx=\"104\" cy=\"72\" r=\"4\"/><text x=\"112\" y=\"87\">BE 105</text><text x=\"80\" y=\"124\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹5</text><text x=\"80\" y=\"140\" class=\"s\" text-anchor=\"middle\">Gain: no limit</text><text x=\"240\" y=\"13\" class=\"b\" text-anchor=\"middle\">Short call</text><path class=\"ax\" d=\"M176 72L308 72\"/><path class=\"gd\" d=\"M242 39.4L242 104.6\"/><path class=\"c2\" d=\"M176 56.5L242 56.5L308 103\"/><circle class=\"dot\" cx=\"264\" cy=\"72\" r=\"4\"/><text x=\"272\" y=\"65\">BE 105</text><text x=\"240\" y=\"124\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹5</text><text x=\"240\" y=\"140\" class=\"s\" text-anchor=\"middle\">Loss: no limit</text><text x=\"80\" y=\"178\" class=\"b\" text-anchor=\"middle\">Long put</text><path class=\"ax\" d=\"M16 237L148 237\"/><path class=\"gd\" d=\"M82 204.4L82 269.6\"/><path class=\"c1\" d=\"M16 199.8L82 246.3L148 246.3\"/><circle class=\"dot\" cx=\"68.8\" cy=\"237\" r=\"4\"/><text x=\"60.8\" y=\"252\" text-anchor=\"end\">BE 97</text><text x=\"80\" y=\"289\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹3</text><text x=\"80\" y=\"305\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹97</text><text x=\"240\" y=\"178\" class=\"b\" text-anchor=\"middle\">Short put</text><path class=\"ax\" d=\"M176 237L308 237\"/><path class=\"gd\" d=\"M242 204.4L242 269.6\"/><path class=\"c2\" d=\"M176 274.2L242 227.7L308 227.7\"/><circle class=\"dot\" cx=\"228.8\" cy=\"237\" r=\"4\"/><text x=\"220.8\" y=\"230\" text-anchor=\"end\">BE 97</text><text x=\"240\" y=\"289\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹3</text><text x=\"240\" y=\"305\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹97</text><path class=\"gd\" d=\"M160 6L160 316\"/><path class=\"gd\" d=\"M8 158L312 158\"/></svg>",
+          "cap": "Vertical dotted line = strike, dot = break-even (BE). Each short position is the mirror image of the long one: what one side gains, the other loses."
+        }
+      ],
       "notes": [
         "Forwards are private, customised and carry counterparty risk. Futures are exchange traded, standardised and marked to market daily.",
         "An option buyer's loss is limited to the premium. A call writer's loss can be unlimited.",
@@ -1493,6 +1520,7 @@
     },
     "FIN-07": {
       "title": "Forex Market, Exchange Rate Regimes, NEER/REER, FEMA & Balance of Payments",
+      "plain": "An exchange rate is the price of one currency in another, moved by trade, capital flows and interest rates. The balance of payments is the country's record of all those flows.",
       "notes": [
         "Appreciation: the rupee buys more dollars. Devaluation is an official cut in a fixed rate; depreciation is a market fall.",
         "NEER is a trade-weighted average of nominal rates. REER adjusts it for relative inflation. RBI's main series uses 40 currencies with base 2015–16.",
@@ -1694,6 +1722,7 @@
     },
     "FIN-08": {
       "title": "Banking Regulation, Basel III Norms, NPA Classification & PCA Framework",
+      "plain": "Banks lend other people's money, so they must keep some of their owners' money to absorb losses. Riskier loans need more capital, and loans unpaid for over 90 days are marked bad.",
       "notes": [
         "Basel III pillars: minimum capital, supervisory review, market discipline. India asks for 9% total capital against 8% globally.",
         "CET1 is the best quality: common equity and retained earnings. AT1 bonds are perpetual and can be written off. Tier 2 includes subordinated debt.",
@@ -1922,6 +1951,14 @@
     },
     "FIN-09": {
       "title": "Non-Banking Financial Companies (NBFCs — Scale-Based Regulation: Base/Middle/Upper/Top)",
+      "plain": "NBFCs lend like banks but cannot take demand deposits such as savings accounts. The bigger or riskier the company, the more rules it faces, which is what the four layers show.",
+      "figs": [
+        {
+          "title": "NBFC scale-based regulation",
+          "svg": "<svg viewBox=\"0 0 320 226\" role=\"img\" aria-label=\"Scale-based regulation of NBFCs in four layers: base, middle, upper and top.\"><rect class=\"bx\" x=\"94\" y=\"8\" width=\"132\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"27\" class=\"b\" text-anchor=\"middle\">Top Layer</text><text x=\"160\" y=\"44\" class=\"s\" text-anchor=\"middle\">kept empty</text><rect class=\"bx b2\" x=\"62\" y=\"58\" width=\"196\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"77\" class=\"b\" text-anchor=\"middle\">Upper Layer</text><text x=\"160\" y=\"94\" class=\"s\" text-anchor=\"middle\">assets ₹1 lakh crore or more</text><rect class=\"bx b3\" x=\"32\" y=\"108\" width=\"256\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"127\" class=\"b\" text-anchor=\"middle\">Middle Layer</text><text x=\"160\" y=\"144\" class=\"s\" text-anchor=\"middle\">all deposit-takers; others ₹1,000 crore+</text><rect class=\"bx b1\" x=\"4\" y=\"158\" width=\"312\" height=\"44\" rx=\"4\"/><text x=\"160\" y=\"177\" class=\"b\" text-anchor=\"middle\">Base Layer</text><text x=\"160\" y=\"194\" class=\"s\" text-anchor=\"middle\">non-deposit, below ₹1,000 crore</text><text x=\"160\" y=\"220\" class=\"s\" text-anchor=\"middle\">Higher layer = stricter rules</text></svg>",
+          "cap": "The Upper Layer test has been asset size since 24 June 2026; the old scoring method has gone. HFCs, IFCs and CICs start in the Middle Layer. P2P platforms and account aggregators stay in the Base Layer."
+        }
+      ],
       "notes": [
         "The 50-50 test decides whether a company is an NBFC: financial assets above 50% of total assets AND income from them above 50% of gross income. Both must hold.",
         "NBFCs cannot accept DEMAND deposits, issue cheques drawn on themselves, or offer deposit insurance. Only some may take term deposits.",
@@ -2138,6 +2175,7 @@
     },
     "FIN-10": {
       "title": "Mutual Funds, ETFs, REITs, InvITs, AIFs (Cat I/II/III) & SM-REITs",
+      "plain": "Each vehicle pools money from many investors and has a manager invest it. They differ in what they buy, who may invest and how much risk is allowed.",
       "notes": [
         "A mutual fund has a sponsor, a trust, trustees, an AMC and a custodian. The AMC manages; trustees protect unit holders.",
         "The SEBI (Mutual Funds) Regulations, 2026 replaced the 1996 rules from 1 April 2026.",
@@ -2145,7 +2183,8 @@
         "AIF Category I: start-ups, SMEs, social, infrastructure. Category II: private equity and debt funds. Category III: hedge funds, which may use leverage.",
         "ETFs trade on an exchange at market price through the day. Index funds deal at the day's closing NAV.",
         "For mutual funds, REIT units count as equity-related from 1 January 2026. InvIT units stay hybrid.",
-        "SEBI's board approved new Portfolio Managers Regulations on 24 September 2026. Check whether they have been notified."
+        "SEBI's board approved new Portfolio Managers Regulations on 24 September 2026. Check whether they have been notified.",
+        "Other sources of finance. Angel investors and venture capital: equity for young firms, high risk. Private equity: larger stakes in grown firms. Mezzanine: between debt and equity. Leasing and factoring: finance against assets and invoices. Peer-to-peer lending runs through NBFCs licensed by RBI; equity crowdfunding from the public is not allowed in India."
       ],
       "numbers": [
         [
@@ -2355,6 +2394,7 @@
     },
     "FIN-11": {
       "title": "Recent SEBI Regulatory Developments (LODR, ICDR, PIT, SAST, Finfluencers, Algo Trading)",
+      "plain": "SEBI's rulebooks answer different questions: what a listed company must tell (LODR), how to raise money (ICDR), who may not trade on secrets (PIT) and what a buyer of control must offer others (SAST). Find the question first, then recall the number.",
       "notes": [
         "LODR: listed companies disclose. ICDR: raising capital. PIT: insider trading. SAST: takeovers. Pick the regulation before the number.",
         "PIT: unpublished price sensitive information (UPSI) plus access makes an insider. The trading window opens 48 hours after results are public.",
@@ -2605,6 +2645,7 @@
     },
     "FIN-12": {
       "title": "FinTech, Digital Payments (UPI, CBDC e₹, Account Aggregator, ONDC, OCEN, Sandbox)",
+      "plain": "FinTech uses shared public systems, such as UPI, to make payments and lending quick and cheap. RBI's rules keep one idea in front: customers must know who holds their money and their data.",
       "notes": [
         "UPI is run by NPCI, a not-for-profit company promoted by banks and RBI. It moves money between bank accounts in real time.",
         "The digital rupee (e₹) is legal tender and a direct RBI liability. Wholesale pilot: 1 November 2022. Retail pilot: 1 December 2022.",
@@ -2809,6 +2850,7 @@
     },
     "FIN-13": {
       "title": "Financial Inclusion, Priority Sector Lending (PSL), Microfinance & Financial Literacy",
+      "plain": "Left alone, banks lend where it is easy and profitable. Priority sector rules make them lend a fixed share to farmers, tiny firms and weaker groups.",
       "notes": [
         "Priority sector targets use ANBC or the credit equivalent of off-balance-sheet exposure, whichever is higher.",
         "Shortfalls go to NABARD's RIDF and similar funds, or are covered by buying priority sector lending certificates (PSLCs). PSLCs do not transfer the loan or its risk.",
@@ -3029,13 +3071,15 @@
     },
     "FIN-14": {
       "title": "Direct & Indirect Taxes (Income Tax Slabs, LTCG/STCG, STT, GST Council, Finance Commission)",
+      "plain": "A direct tax falls on income and is paid by the person taxed; an indirect tax sits inside the price of goods and services. The Finance Commission then decides how the Centre shares its taxes with states.",
       "notes": [
         "Listed equity: long term means held over 12 months. LTCG 12.5% above ₹1.25 lakh a year, STCG 20%.",
         "Budget 2026 raised STT on derivatives from 1 April 2026 and moved buyback proceeds to capital gains tax in shareholders' hands.",
         "The Income-tax Act, 2025 applies from 1 April 2026. It uses a single \"tax year\".",
         "GST is destination based. Since 22 September 2025 the main rates are 5% and 18%, plus 40% on luxury and sin goods; 12% and 28% were scrapped.",
         "GST Council (Article 279A): the Centre has one-third of the votes, states two-thirds. A decision needs three-fourths of the weighted votes present.",
-        "The 16th Finance Commission (Arvind Panagariya) covers 2026–31. States' share stays at 41%. Cess and surcharge are not shared."
+        "The 16th Finance Commission (Arvind Panagariya) covers 2026–31. States' share stays at 41%. Cess and surcharge are not shared.",
+        "Non-tax revenue: interest on loans given, dividends and profits (including RBI's surplus), spectrum and licence fees, user charges and grants received. Borrowing, loan recoveries and disinvestment are CAPITAL receipts, not non-tax revenue."
       ],
       "numbers": [
         [
@@ -3095,6 +3139,10 @@
         [
           "States' 41% applies to all central revenue",
           "Only to the divisible pool, which leaves out cess and surcharge."
+        ],
+        [
+          "Disinvestment is non-tax revenue",
+          "It is a non-debt capital receipt. A dividend from the same company is non-tax revenue."
         ]
       ],
       "mcqs": [
@@ -3220,6 +3268,19 @@
           "answer": 3,
           "why": "The Centre has one-third of the weight and the states two-thirds. A decision needs three-fourths.",
           "x": 1
+        },
+        {
+          "q": "In a year the Centre receives (₹ crore): RBI surplus 200, disinvestment 50, spectrum fees 40, recovery of loans 30, interest from states 20, market borrowing 500. Non-tax revenue is",
+          "options": [
+            "310",
+            "260",
+            "340",
+            "240",
+            "840"
+          ],
+          "answer": 1,
+          "why": "200 + 40 + 20. Disinvestment, loan recovery and borrowing are capital receipts.",
+          "x": 1
         }
       ],
       "example": {
@@ -3234,6 +3295,7 @@
     },
     "FIN-15": {
       "title": "Inflation (CPI, WPI, Core, GDP Deflator) & Union Budget / Fiscal Indicators",
+      "plain": "Inflation measures how fast prices rise; deficits measure how far the Government spends beyond what it earns. Each index and each deficit leaves something different out, and that is what questions test.",
       "notes": [
         "CPI is the policy measure. The new series has base 2024 and a food and beverages weight of 36.75%, down from 45.86%.",
         "WPI has base 2022–23 since June 2026 and covers goods only. India also launched Producer Price Indices that month. GDP has base 2022–23 too.",
@@ -3448,13 +3510,16 @@
     },
     "FIN-16": {
       "title": "Capital Budgeting (NPV, IRR, Payback, PI) & Cost of Capital (WACC, CAPM)",
+      "plain": "Money next year is worth less than money today, so future inflows are cut down before being compared with the cost. A project is worth doing if it earns more than its funds cost.",
       "notes": [
         "NPV is the present value of inflows less outlay. Accept if above zero. It adds up across projects and assumes reinvestment at the cost of capital.",
         "IRR is the rate at which NPV is zero. It assumes reinvestment at the IRR and can give several answers when cash flows change sign more than once.",
         "If NPV and IRR disagree on mutually exclusive projects, follow NPV.",
         "Payback ignores the time value of money and later cash flows. Discounted payback fixes only the first flaw.",
         "WACC uses market-value weights and AFTER-TAX cost of debt. Preference dividend gives no tax saving.",
-        "CAPM prices only systematic risk, measured by beta. Specific risk can be diversified away."
+        "CAPM prices only systematic risk, measured by beta. Specific risk can be diversified away.",
+        "Social cost-benefit analysis judges a public project by its effect on everyone. It uses shadow prices where market prices mislead, counts externalities such as pollution, and ignores taxes and subsidies as mere transfers.",
+        "Public-private partnership (PPP) models differ by who bears demand risk. BOT-Toll: the private firm builds, collects tolls and bears traffic risk. BOT-Annuity: it gets fixed payments from Government. EPC: Government pays the full cost, so it is a contract, not a PPP in the strict sense."
       ],
       "numbers": [
         [
@@ -3496,6 +3561,21 @@
           "MM with tax",
           "Debt adds value equal to tax rate × debt",
           "1963"
+        ],
+        [
+          "Hybrid annuity model (HAM)",
+          "40% of cost paid during construction; 60% as annuities; Government keeps toll risk",
+          "NHAI"
+        ],
+        [
+          "Viability gap funding (VGF)",
+          "Up to 20% of project cost from the Centre, and up to 20% more from the sponsoring authority",
+          "2020 scheme; more for social sectors"
+        ],
+        [
+          "Toll-operate-transfer (TOT)",
+          "Upfront sum for the right to run a finished road",
+          "Monetises assets"
         ]
       ],
       "traps": [
@@ -3518,6 +3598,10 @@
         [
           "Market risk premium is Rm",
           "It is Rm − Rf. Read the question's wording."
+        ],
+        [
+          "Social and private profitability always agree",
+          "A polluting plant can have a positive private NPV and a negative social one."
         ]
       ],
       "mcqs": [
@@ -3654,6 +3738,19 @@
           ],
           "answer": 4,
           "why": "Ke = 6 + 1.2 × 7 = 14.4%. Kd after tax = 7.5%. The average is 10.95%.",
+          "x": 1
+        },
+        {
+          "q": "Consider road project models:\n1. Under BOT-Toll the private partner bears traffic risk.\n2. Under the hybrid annuity model the private partner collects and keeps the toll.\n3. Viability gap funding from the Centre is normally capped at 20% of project cost.\nWhich are correct?",
+          "options": [
+            "1 and 2 only",
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 3 only",
+            "1 only"
+          ],
+          "answer": 3,
+          "why": "Under HAM the Government collects the toll and pays annuities, so the private partner carries no traffic risk.",
           "x": 1
         }
       ],

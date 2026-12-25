@@ -24,6 +24,19 @@
   "topics": {
     "ECO-01": {
       "title": "Demand, Supply, Elasticity (Price, Income, Cross) & Consumer Surplus",
+      "plain": "Buyers buy less when price rises and sellers offer more; the market settles where the two match. Elasticity measures how strongly each side reacts.",
+      "figs": [
+        {
+          "title": "Consumer and producer surplus",
+          "svg": "<svg viewBox=\"0 0 320 232\" role=\"img\" aria-label=\"Demand and supply cross at equilibrium. Consumer surplus is the area below demand and above price. Producer surplus is the area above supply and below price.\"><path class=\"f1\" d=\"M42 36L42 116L162 116Z\"/><path class=\"f2\" d=\"M42 196L42 116L162 116Z\"/><path class=\"ax\" d=\"M42 26L42 196L300 196\"/><text x=\"300\" y=\"213\" class=\"s\" text-anchor=\"end\">Quantity</text><text x=\"34\" y=\"19\" class=\"s\">Price</text><path class=\"c1\" d=\"M42 36L267.6 186.4\"/><path class=\"c2\" d=\"M42 196L267.6 45.6\"/><path class=\"gd\" d=\"M42 116L162 116\"/><path class=\"gd\" d=\"M162 116L162 196\"/><circle class=\"dot\" cx=\"162\" cy=\"116\" r=\"4\"/><text x=\"49.2\" y=\"90.4\">Consumer</text><text x=\"49.2\" y=\"106.4\">surplus</text><text x=\"49.2\" y=\"133.6\">Producer</text><text x=\"49.2\" y=\"149.6\">surplus</text><text x=\"172\" y=\"120\" class=\"b\">Equilibrium</text><text x=\"267.6\" y=\"39.6\" class=\"b\" text-anchor=\"middle\">Supply</text><text x=\"265.6\" y=\"172\" class=\"b\">Demand</text><text x=\"34\" y=\"120\" text-anchor=\"middle\">P</text><text x=\"162\" y=\"212\" text-anchor=\"middle\">Q</text></svg>",
+          "cap": "Both surpluses are largest together at the free-market point. A tax, or a ceiling or floor that binds, cuts the quantity traded and loses part of them: deadweight loss."
+        },
+        {
+          "title": "Elasticity changes along a straight line",
+          "svg": "<svg viewBox=\"0 0 320 232\" role=\"img\" aria-label=\"Elasticity along a straight-line demand curve: above one in the upper half, one at the midpoint, below one in the lower half.\"><path class=\"ax\" d=\"M42 26L42 196L300 196\"/><text x=\"300\" y=\"213\" class=\"s\" text-anchor=\"end\">Quantity</text><text x=\"34\" y=\"19\" class=\"s\">Price</text><path class=\"c1\" d=\"M42 36L162 116\"/><path class=\"c2\" d=\"M162 116L282 196\"/><path class=\"gd\" d=\"M42 116L162 116\"/><path class=\"gd\" d=\"M162 116L162 196\"/><circle class=\"dot\" cx=\"162\" cy=\"116\" r=\"4\"/><text x=\"112\" y=\"58.4\" class=\"b\">Elastic (above 1)</text><text x=\"112\" y=\"74.4\" class=\"s\">price cut raises revenue</text><text x=\"172\" y=\"114\" class=\"b\">Elasticity = 1</text><text x=\"186\" y=\"130\" class=\"s\">revenue is highest</text><text x=\"156\" y=\"159.2\" class=\"b\" text-anchor=\"end\">Inelastic</text><text x=\"156\" y=\"175.2\" class=\"s\" text-anchor=\"end\">cut lowers revenue</text></svg>",
+          "cap": "The slope is the same everywhere, but elasticity is not. At any point it equals the lower segment ÷ the upper segment."
+        }
+      ],
       "notes": [
         "A price change moves you ALONG the demand curve. Income, tastes, and prices of other goods SHIFT it.",
         "Elastic demand (above 1): price and revenue move opposite ways. Inelastic (below 1): they move together. At 1, revenue is highest.",
@@ -225,6 +238,7 @@
     },
     "ECO-02": {
       "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
+      "plain": "People have limited money and many wants. This topic shows how they pick the best affordable mix, and how that mix changes when a price or income changes.",
       "notes": [
         "Cardinal utility (Marshall) measures utility in units. Ordinal utility (Hicks and Allen) only ranks bundles.",
         "Equilibrium with cardinal utility: MUx ÷ Px = MUy ÷ Py. With indifference curves: MRS = Px ÷ Py.",
@@ -437,6 +451,7 @@
     },
     "ECO-03": {
       "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
+      "plain": "Adding workers to a fixed factory helps at first, then helps less and less. That single fact gives cost curves their U shape.",
       "notes": [
         "Law of variable proportions is SHORT run: one input varies. Returns to scale is LONG run: all inputs vary.",
         "Stage II, from maximum average product to zero marginal product, is where a rational firm works.",
@@ -633,6 +648,19 @@
     },
     "ECO-04": {
       "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
+      "plain": "The fewer the rivals, the more a firm can set its own price. This topic runs from many tiny sellers with no power to a single seller with a lot.",
+      "figs": [
+        {
+          "title": "Perfect competition, long run",
+          "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Long-run equilibrium of a competitive firm: price equals marginal revenue, marginal cost and minimum average cost.\"><path class=\"ax\" d=\"M42 26L42 204L304 204\"/><text x=\"304\" y=\"221\" class=\"s\" text-anchor=\"end\">Quantity</text><text x=\"34\" y=\"19\" class=\"s\">Price, cost</text><path class=\"c1\" d=\"M68.2 50.4L73.6 70.2L78.9 83.8L84.3 93.5L89.6 100.6L95 106L100.3 110L105.7 113L111 115.3L116.3 117L121.7 118.3L127 119.1L132.4 119.7L137.7 119.9L143.1 120L148.4 119.9L153.8 119.6L159.1 119.2L164.4 118.6L169.8 118L175.1 117.2L180.5 116.4L185.8 115.5L191.2 114.6L196.5 113.5L201.8 112.5L207.2 111.4L212.5 110.2L217.9 109L223.2 107.8L228.6 106.5L233.9 105.2L239.2 103.9L244.6 102.5L249.9 101.2L255.3 99.8L260.6 98.4L266 96.9L271.3 95.5L276.7 94L282 92.6\"/><path class=\"c2\" d=\"M57 177.1L62 173.8L67 170.4L72 167L77 163.7L82 160.3L87 157L92 153.6L97 150.2L102 146.9L107 143.5L112 140.2L117 136.8L122 133.4L127 130.1L132 126.7L137 123.4L142 120L147 116.6L152 113.3L157 109.9L162 106.6L167 103.2L172 99.8L177 96.5L182 93.1L187 89.8L192 86.4L197 83L202 79.7L207 76.3L212 73L217 69.6L222 66.2L227 62.9L232 59.5L237 56.2L242 52.8L247 49.4L252 46.1L257 42.7\"/><path class=\"ax\" d=\"M42 120L282 120\"/><path class=\"gd\" d=\"M142 120L142 204\"/><circle class=\"dot\" cx=\"142\" cy=\"120\" r=\"4\"/><text x=\"261\" y=\"46.7\" class=\"b\">MC</text><text x=\"286\" y=\"89.3\" class=\"b\">AC</text><text x=\"287\" y=\"136\" class=\"b\" text-anchor=\"end\">P = MR = AR</text><text x=\"142\" y=\"220\" text-anchor=\"middle\">Q</text><text x=\"152\" y=\"162\" class=\"s\">Zero economic profit:</text><text x=\"152\" y=\"178\" class=\"s\">P = MC = lowest AC</text></svg>",
+          "cap": "Entry and exit push price down to the lowest point of average cost, so the firm is efficient both ways: P = MC and minimum AC."
+        },
+        {
+          "title": "Monopoly: P = 100 − 2Q, MC = ₹20",
+          "svg": "<svg viewBox=\"0 0 320 250\" role=\"img\" aria-label=\"Monopoly with demand P = 100 − 2Q and marginal cost 20. Marginal revenue equals marginal cost at 20 units, price is 60. The competitive output is 40 units. The triangle between is deadweight loss.\"><path class=\"f2\" d=\"M142 106.8L142 175.6L242 175.6Z\"/><path class=\"f1\" d=\"M42 106.8L142 106.8L142 175.6L42 175.6Z\"/><path class=\"ax\" d=\"M42 28L42 210L308 210\"/><text x=\"308\" y=\"227\" class=\"s\" text-anchor=\"end\">Quantity</text><text x=\"34\" y=\"21\" class=\"s\">Price</text><path class=\"c1\" d=\"M42 38L292 210\"/><path class=\"c1 da\" d=\"M42 38L167 210\"/><path class=\"c2\" d=\"M42 175.6L292 175.6\"/><path class=\"gd\" d=\"M42 106.8L142 106.8\"/><path class=\"gd\" d=\"M142 106.8L142 210\"/><path class=\"gd\" d=\"M242 175.6L242 210\"/><circle class=\"dot\" cx=\"142\" cy=\"106.8\" r=\"4\"/><circle class=\"dot\" cx=\"142\" cy=\"175.6\" r=\"4\"/><circle class=\"dot\" cx=\"242\" cy=\"175.6\" r=\"4\"/><text x=\"151\" y=\"103.8\" class=\"b\">Monopoly: Q 20, P ₹60</text><text x=\"192\" y=\"136\" class=\"b\">Demand</text><text x=\"294\" y=\"168.6\" class=\"b\" text-anchor=\"end\">MC ₹20</text><text x=\"84.5\" y=\"144.6\" text-anchor=\"middle\">Profit</text><text x=\"174.5\" y=\"165.3\" text-anchor=\"middle\">DWL</text><text x=\"99.5\" y=\"89.6\" class=\"b\" text-anchor=\"end\">MR</text><text x=\"142\" y=\"226\" text-anchor=\"middle\">20</text><text x=\"242\" y=\"226\" text-anchor=\"middle\">40</text><text x=\"34\" y=\"110.8\" text-anchor=\"middle\">60</text><text x=\"34\" y=\"179.6\" text-anchor=\"middle\">20</text><text x=\"242\" y=\"243\" class=\"s\" text-anchor=\"middle\">competitive output</text></svg>",
+          "cap": "Output is set where MR = MC, then price is read off the demand curve. Profit is 20 × 40 = ₹800. The deadweight loss is ½ × 20 × 40 = ₹400."
+        }
+      ],
       "notes": [
         "Every firm maximises profit where MR = MC, with MC rising. Under perfect competition price = MR = AR.",
         "Long run: perfect competition and monopolistic competition both earn zero economic profit. Only perfect competition reaches minimum average cost.",
@@ -851,6 +879,7 @@
     },
     "ECO-05": {
       "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
+      "plain": "National income adds up everything a country produces in a year. The different names (GDP, GNP, NNP) only change whose output counts and whether wear and tear and taxes are taken out.",
       "notes": [
         "GDP is final output produced WITHIN the country. GNP adds net factor income from abroad.",
         "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
@@ -1058,6 +1087,7 @@
     },
     "ECO-06": {
       "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
+      "plain": "Classical economists trusted markets to bring back full employment. Keynes said spending can stay too low for years, so the Government may have to step in, and each rupee it spends is re-spent several times.",
       "notes": [
         "Classical: Say's law, flexible wages and prices, full employment, vertical aggregate supply. Money affects only prices.",
         "Keynes: effective demand decides output; wages are sticky; equilibrium can sit below full employment.",
@@ -1261,6 +1291,19 @@
     },
     "ECO-07": {
       "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
+      "plain": "IS shows where spending matches output; LM shows where money demand matches money supply. Where they cross gives income and the interest rate, so you can see what tax, spending or money changes do.",
+      "figs": [
+        {
+          "title": "Fiscal expansion: partial crowding out",
+          "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"IS-LM with IS: Y = 1,000 − 20r and LM: Y = 400 + 40r. Fiscal expansion shifts IS right by 120. Income rises from 800 to 880 and the interest rate from 10 to 12 per cent.\"><path class=\"ax\" d=\"M42 28L42 206L306 206\"/><text x=\"306\" y=\"223\" class=\"s\" text-anchor=\"end\">Income (Y)</text><text x=\"34\" y=\"21\" class=\"s\">Interest rate, %</text><path class=\"c1\" d=\"M79.2 34.4L233 198.1\"/><path class=\"c1 da\" d=\"M153.6 34.4L290 179.6\"/><path class=\"c2\" d=\"M54.4 186.2L290 60.8\"/><path class=\"gd\" d=\"M42 126.8L166 126.8\"/><path class=\"gd\" d=\"M166 126.8L166 206\"/><circle class=\"dot\" cx=\"166\" cy=\"126.8\" r=\"4\"/><path class=\"gd\" d=\"M42 100.4L215.6 100.4\"/><path class=\"gd\" d=\"M215.6 100.4L215.6 206\"/><circle class=\"dot\" cx=\"215.6\" cy=\"100.4\" r=\"4\"/><text x=\"288\" y=\"53.8\" class=\"b\" text-anchor=\"middle\">LM</text><text x=\"249.7\" y=\"194.1\" class=\"b\" text-anchor=\"middle\">IS</text><text x=\"306\" y=\"158.5\" class=\"b\" text-anchor=\"end\">IS after</text><text x=\"166\" y=\"222\" text-anchor=\"middle\">800</text><text x=\"215.6\" y=\"222\" text-anchor=\"middle\">880</text><text x=\"33\" y=\"130.8\" text-anchor=\"middle\">10</text><text x=\"33\" y=\"104.4\" text-anchor=\"middle\">12</text><path class=\"ar\" d=\"M107.1 64.8L170.3 64.8\"/><path class=\"fh\" d=\"M175.3 64.8L167.3 68.8L167.3 60.8Z\"/><text x=\"197\" y=\"39.7\" class=\"s\" text-anchor=\"middle\">IS shifts by 120</text></svg>",
+          "cap": "IS moves right by 120, yet income rises by only 80. The other 40 is crowded out, because the interest rate rises from 10% to 12% and private investment falls."
+        },
+        {
+          "title": "LM has three ranges",
+          "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"LM curve with three ranges: horizontal in the liquidity trap, upward sloping in the middle and vertical in the classical range.\"><path class=\"ax\" d=\"M42 28L42 206L306 206\"/><text x=\"306\" y=\"223\" class=\"s\" text-anchor=\"end\">Income (Y)</text><text x=\"34\" y=\"21\" class=\"s\">Interest rate</text><path class=\"c2\" d=\"M42 168L130 168L143 167L156 163.9L169 158.8L182 151.7L195 142.5L208 131.3L221 118L234 102.7L243 82L248 60L249 32\"/><path class=\"c1\" d=\"M56 132L96 198\"/><path class=\"c1 da\" d=\"M88 132L128 198\"/><path class=\"ar\" d=\"M78 146L89 146\"/><path class=\"fh\" d=\"M94 146L86 150L86 142Z\"/><path class=\"c1\" d=\"M214 50L286 106\"/><path class=\"c1 da\" d=\"M222 30L296 88\"/><text x=\"50\" y=\"104\" class=\"s\">Liquidity trap: r fixed,</text><text x=\"50\" y=\"120\" class=\"s\">full effect on income</text><text x=\"212\" y=\"150\" class=\"s\">Classical:</text><text x=\"212\" y=\"166\" class=\"s\">only r rises</text><text x=\"256\" y=\"28\" class=\"b\">LM</text><text x=\"142\" y=\"192\" class=\"s\">IS shifts right</text><text x=\"160\" y=\"140\" class=\"s\">Normal</text></svg>",
+          "cap": "In the trap, monetary policy does nothing and fiscal policy has its full multiplier. In the vertical range it is the reverse. Blue lines are IS before (solid) and after (dashed) more government spending."
+        }
+      ],
       "notes": [
         "IS shows goods-market equilibrium and slopes DOWN. LM shows money-market equilibrium and slopes UP.",
         "Fiscal expansion moves IS right: income and interest rate both rise. Monetary expansion moves LM right (down): income rises and the rate falls.",
@@ -1484,6 +1527,7 @@
     },
     "ECO-08": {
       "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
+      "plain": "What makes people spend and firms invest? The theories differ on whether today's income, lifetime income, interest rates or share prices matter most.",
       "notes": [
         "Keynes (absolute income): consumption depends on CURRENT income, and APC falls as income rises.",
         "Duesenberry (relative income): people copy neighbours and defend past living standards, the ratchet effect.",
@@ -1691,6 +1735,7 @@
     },
     "ECO-09": {
       "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
+      "plain": "Banks lend out part of each deposit, and that loan becomes another deposit, so a little central bank money supports much more. The multiplier measures how much.",
       "notes": [
         "RBI's reserve money M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
         "M1 is narrow money; M3 is broad money. Liquidity falls from M1 to M4.",
@@ -1897,6 +1942,14 @@
     },
     "ECO-10": {
       "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
+      "plain": "In the short run, lower unemployment often comes with higher inflation. Once people expect that inflation, the gain in jobs disappears.",
+      "figs": [
+        {
+          "title": "Short-run trade-off, no long-run trade-off",
+          "svg": "<svg viewBox=\"0 0 320 244\" role=\"img\" aria-label=\"Short-run Phillips curves slope down. The long-run curve is vertical at the natural rate of 6 per cent.\"><path class=\"ax\" d=\"M42 28L42 208L306 208\"/><text x=\"306\" y=\"225\" class=\"s\" text-anchor=\"end\">Unemployment, %</text><text x=\"34\" y=\"21\" class=\"s\">Inflation, %</text><path class=\"c1\" d=\"M48.2 79.3L271.4 198.1\"/><path class=\"c1 da\" d=\"M66.8 56.2L271.4 165.1\"/><path class=\"c2\" d=\"M166 36.4L166 208\"/><circle class=\"dot\" cx=\"166\" cy=\"142\" r=\"4\"/><circle class=\"dot\" cx=\"104\" cy=\"109\" r=\"4\"/><circle class=\"dot\" cx=\"166\" cy=\"109\" r=\"4\"/><text x=\"160\" y=\"156\" class=\"b\" text-anchor=\"end\">A</text><text x=\"102\" y=\"100\" class=\"b\" text-anchor=\"middle\">B</text><text x=\"174\" y=\"106\" class=\"b\">C</text><text x=\"173\" y=\"43\">Long run: vertical</text><text x=\"173\" y=\"59.5\">at 6% (NAIRU)</text><text x=\"243.5\" y=\"143.6\" class=\"s\" text-anchor=\"middle\">expects 6%</text><text x=\"224.9\" y=\"193.2\" class=\"s\" text-anchor=\"middle\">expects 5%</text><path class=\"ar\" d=\"M153.6 126.4L120.8 108.9\"/><path class=\"fh\" d=\"M116.4 106.6L125.3 106.8L121.6 113.9Z\"/><path class=\"ar\" d=\"M113.3 109L154.8 109\"/><path class=\"fh\" d=\"M159.8 109L151.8 113L151.8 105Z\"/><text x=\"33\" y=\"146\" text-anchor=\"middle\">5</text><text x=\"33\" y=\"113\" text-anchor=\"middle\">6</text><text x=\"104\" y=\"224\" text-anchor=\"middle\">4</text><text x=\"166\" y=\"224\" text-anchor=\"middle\">6</text></svg>",
+          "cap": "Pushing unemployment to 4% raises inflation from 5% to 6% (A to B). Once people expect 6%, the short-run curve shifts up and unemployment returns to 6% with higher inflation (C)."
+        }
+      ],
       "notes": [
         "Demand-pull: too much spending. Cost-push: supply shock, shifting supply left; it causes stagflation, with prices and unemployment both up.",
         "Short-run Phillips curve slopes down: lower unemployment for higher inflation, for a GIVEN expected inflation.",
@@ -2114,6 +2167,7 @@
     },
     "ECO-11": {
       "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
+      "plain": "Economies grow in waves: boom, slowdown, slump and recovery. Some numbers turn before the economy does and some after, which is why the order matters.",
       "notes": [
         "Four phases: expansion, peak, contraction, trough. A common rule of thumb for recession is two straight quarters of falling real GDP.",
         "Leading indicators move before the economy, coincident ones with it, and lagging ones after it.",
@@ -2319,6 +2373,7 @@
     },
     "ECO-12": {
       "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
+      "plain": "A country cannot fix its exchange rate, let capital move freely and set its own interest rate all at once; it must give one up. Most open-economy questions follow from that.",
       "notes": [
         "Impossible Trinity: a country can have only TWO of a fixed exchange rate, free capital movement and an independent monetary policy.",
         "Mundell-Fleming with perfect capital mobility: under a FIXED rate, fiscal policy works and monetary policy fails. Under a FLOATING rate it is the reverse.",
@@ -2524,6 +2579,7 @@
     },
     "ECO-13": {
       "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
+      "plain": "Markets fail when costs or benefits fall on others, or when people can use something without paying. That is the case for taxes, subsidies and public provision.",
       "notes": [
         "Public goods are non-rival AND non-excludable, so people free ride. Defence is the standard example.",
         "Common resources are rival but non-excludable, so they get overused (tragedy of the commons). Club goods are the reverse.",
@@ -2734,6 +2790,7 @@
     },
     "ECO-14": {
       "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
+      "plain": "Reserves are a country's emergency stock of foreign money. The IMF helps in a payments crisis, the World Bank funds development, and the WTO sets trade rules.",
       "notes": [
         "India's reserves have four parts: foreign currency assets (the largest), gold, SDRs and the IMF reserve tranche position.",
         "SDR is a reserve asset, not a currency. Its basket is dollar, euro, renminbi, yen and pound.",

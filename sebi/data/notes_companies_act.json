@@ -7,13 +7,15 @@
   "topics": {
     "ACT-01": {
       "title": "Ch III (Sec 23–32): Prospectus, Shelf Prospectus (1 yr), Red Herring & Abridged Prospectus",
+      "plain": "When a company asks the public for money, it must first publish a prospectus: a document telling investors what they are buying and the risks. This part sets what it must contain and when it must be filed.",
       "notes": [
         "A public company can raise money by public offer (prospectus), private placement, rights issue or bonus issue. A private company cannot make a public offer (Sec 23).",
         "SEBI administers issue, transfer and non-payment of dividend for listed companies and those intending to list. The Central Government handles the rest (Sec 24).",
         "An offer for sale document is a deemed prospectus (Sec 25 and 28). Selling members reimburse the company's expenses.",
         "Changing the objects or contract terms in a prospectus needs a special resolution plus an exit offer to dissenting shareholders by promoters or controlling shareholders (Sec 27).",
         "A red herring prospectus lacks complete particulars of price or quantum but carries the same obligations as a prospectus (Sec 32).",
-        "Every public offer must be in demat form (Sec 29)."
+        "Every public offer must be in demat form (Sec 29).",
+        "Words used throughout this Act. Ordinary resolution: more votes for than against. Special resolution: votes for at least three times the votes against. Tribunal: NCLT. RoC: Registrar of Companies, where filings go. Articles: the company's own rulebook."
       ],
       "numbers": [
         [
@@ -209,13 +211,16 @@
     },
     "ACT-02": {
       "title": "Ch III (Sec 33–42): Civil/Criminal Liability, Minimum Subscription (90%), Private Placement (Sec 42)",
+      "plain": "If a prospectus misleads investors, the people behind it can be jailed, fined or made to pay. A company can also skip the public and offer securities to a short list of chosen people, which is called private placement.",
       "notes": [
         "Sec 34 is criminal, Sec 35 is civil, Sec 36 covers fraudulent inducement. Secs 34, 36 and 38 all lead to punishment under Sec 447 (fraud).",
         "An expert can be civilly liable under Sec 35, but a director who withdrew consent before issue escapes.",
         "Intent to defraud removes any limit on personal liability (Sec 35(3)).",
         "Sec 39 speaks only of the minimum amount STATED in the prospectus. The 90% minimum subscription comes from SEBI's ICDR Regulations.",
         "Private placement is to identified persons only, with no right of renunciation, no public advertising and no cash subscription (Sec 42).",
-        "Offering to more than the prescribed number makes it a deemed public offer."
+        "Offering to more than the prescribed number makes it a deemed public offer.",
+        "Anyone affected by a misleading prospectus, alone or as a group, may sue under Sec 34, 35 or 36 (Sec 37). Applying for shares in a false name leads to Sec 447, and the court may take back the gains and credit them to the IEPF (Sec 38).",
+        "A company may issue depository receipts abroad after a special resolution (Sec 41)."
       ],
       "numbers": [
         [
@@ -427,6 +432,7 @@
     },
     "ACT-03": {
       "title": "Ch IV (Sec 43–55): Kinds of Share Capital, DVR, Sweat Equity (Sec 54), Preference Shares (Sec 55)",
+      "plain": "Shares differ in voting power and in who gets paid first. Preference shares get a fixed dividend first but rarely vote; equity shares vote and take what is left.",
       "notes": [
         "Share capital is equity (with voting or differential rights) or preference (Sec 43). Ordinary equity cannot be converted into differential-rights equity or the reverse.",
         "Preference holders vote only on matters affecting them, on winding up and on capital repayment or reduction. If their dividend is unpaid for 2 years or more, they vote on everything (Sec 47).",
@@ -640,13 +646,15 @@
     },
     "ACT-04": {
       "title": "Ch IV (Sec 56–66): Transfer/Transmission, Further Issue/Rights (Sec 62), Bonus (Sec 63), Reduction (Sec 66)",
+      "plain": "This part covers what happens after shares exist: they are sold, inherited, added to or cancelled. Existing owners get first chance at new shares, so their stake is not diluted without their say.",
       "notes": [
         "Transfer is a voluntary act needing an instrument (SH-4). Transmission is by operation of law, such as death or insolvency, and needs no instrument (Sec 56).",
         "Shares of a public company are freely transferable, but a contract between holders on transfer is enforceable (Sec 58).",
         "Further shares may go to existing holders (rights), employees (ESOP, special resolution) or anyone else (special resolution plus registered valuer's report) (Sec 62).",
         "A rights offer includes the right to renounce unless the articles say otherwise.",
         "Bonus needs authority in the articles, a Board recommendation and general meeting approval. It cannot be in lieu of dividend, and there must be no default on deposits, debt securities or employee dues (Sec 63).",
-        "Capital reduction needs a special resolution and Tribunal confirmation. Buyback under Sec 68 is outside Sec 66."
+        "Capital reduction needs a special resolution and Tribunal confirmation. Buyback under Sec 68 is outside Sec 66.",
+        "Altering share capital (Sec 61) needs authority in the articles and a general meeting. It covers raising authorised capital, consolidating, sub-dividing and cancelling shares nobody has taken. That cancellation is NOT a reduction of capital. Consolidation that changes voting percentages needs the Tribunal."
       ],
       "numbers": [
         [
@@ -708,6 +716,11 @@
           "File reduction order with RoC",
           "30 days",
           "66(5)"
+        ],
+        [
+          "Posing as a shareholder",
+          "1 to 3 years' imprisonment and a fine of ₹1 lakh to ₹5 lakh",
+          "57"
         ]
       ],
       "penalties": [
@@ -851,6 +864,19 @@
           "answer": 4,
           "why": "Section 63(3) says bonus shares shall not be issued in lieu of dividend.",
           "x": 1
+        },
+        {
+          "q": "A company authorised by its articles wants to (P) split ₹10 shares into ₹2 shares, (Q) cancel shares that nobody has agreed to take, and (R) consolidate ₹1 shares into ₹100 shares, which will change voting percentages. Which need Tribunal approval?",
+          "options": [
+            "Q and R only",
+            "P, Q and R",
+            "Q only",
+            "None of them",
+            "R only"
+          ],
+          "answer": 4,
+          "why": "Sec 61: consolidation that changes voting percentages needs the Tribunal. Cancelling untaken shares is not a reduction of capital, so Sec 66 does not apply.",
+          "x": 1
         }
       ],
       "traps": [
@@ -882,6 +908,7 @@
     },
     "ACT-05": {
       "title": "Ch IV (Sec 67–72): Buyback of Securities (Sec 68) & Debentures (Sec 71)",
+      "plain": "In a buyback a company uses its own cash to buy and cancel its shares. That leaves less money for lenders, so the law limits how much, how often and from which source.",
       "notes": [
         "A public company cannot fund the purchase of its own or its holding company's shares (Sec 67). Banks in ordinary business, approved employee schemes and limited employee loans are exempt.",
         "Buyback sources: free reserves, securities premium, or proceeds of an issue of a DIFFERENT kind of security (Sec 68(1)).",
@@ -1128,6 +1155,7 @@
     },
     "ACT-06": {
       "title": "Ch VIII (Sec 123–127): Declaration & Payment of Dividend, Unpaid Account & IEPF",
+      "plain": "A dividend is profit paid out to shareholders. The law makes sure it comes from real profit, is paid quickly, and goes to a public fund if nobody claims it for seven years.",
       "notes": [
         "Dividend may come from current profits after depreciation, past undistributed profits after depreciation, or government money under a guarantee (Sec 123).",
         "Unrealised or notional gains, revaluation and fair-value changes are excluded from profit. Past losses and depreciation must first be set off.",
@@ -1351,6 +1379,7 @@
     },
     "ACT-07": {
       "title": "Ch X (Sec 139–142): Appointment, Rotation & Removal of Auditors",
+      "plain": "An auditor is an outside checker of the company's accounts. To keep that person independent, shareholders appoint them, they must rotate in larger companies, and removing them early is made hard.",
       "notes": [
         "The first auditor is appointed by the Board. Later auditors are appointed at the AGM and serve until the conclusion of the sixth AGM. Yearly ratification is no longer needed.",
         "Rotation binds listed companies and prescribed unlisted ones: public with paid-up capital of ₹10 crore or more, private with ₹50 crore or more, or borrowings/deposits of ₹50 crore or more. OPCs and small companies are outside.",
@@ -1589,6 +1618,7 @@
     },
     "ACT-08": {
       "title": "Ch X (Sec 143–148): Powers/Duties, Fraud Reporting (≥₹1 Cr), Prohibited Services (Sec 144) & Cost Audit",
+      "plain": "This part says what an auditor may inspect, what must be reported and which jobs are off limits. The idea is simple: nobody should check their own work, and big fraud must reach the Government.",
       "notes": [
         "The auditor has a right of access to books and vouchers at all times, including those of subsidiaries and associates for consolidation (Sec 143(1)).",
         "Fraud of ₹1 crore or more goes to the Central Government. Smaller fraud goes to the Board or Audit Committee within 2 days and is disclosed in the Board's report.",
@@ -1812,6 +1842,7 @@
     },
     "ACT-09": {
       "title": "Ch XI (Sec 149–151): Board Composition, Women Director, Independent Director & Small Shareholders' Director",
+      "plain": "Shareholders own the company, but directors run it. The law sets how many directors are needed and requires some independent outsiders, so that promoters do not decide everything alone.",
       "notes": [
         "Minimum directors: public 3, private 2, OPC 1. Maximum 15, and more by special resolution (Sec 149(1)).",
         "Every company needs at least one director who stayed in India for 182 days or more in the financial year.",
@@ -2039,6 +2070,7 @@
     },
     "ACT-10": {
       "title": "Ch XI (Sec 152–160): DIN (Sec 153–159), Rotational Directors (2/3rd & 1/3rd) & Casual Vacancy",
+      "plain": "Directors get a lifetime ID number (DIN), are elected by shareholders, and in public companies face re-election in turns. That regular vote is how owners keep control over the board.",
       "notes": [
         "Directors are appointed in general meeting unless the Act says otherwise. DIN, a declaration of no disqualification and consent are required (Sec 152).",
         "At least two-thirds of a public company's directors must be liable to retire by rotation, unless the articles make all retire. One-third of those retire at each AGM. Independent directors are not counted.",
@@ -2251,6 +2283,7 @@
     },
     "ACT-11": {
       "title": "Ch XI (Sec 161–172): Additional/Alternate/Nominee Director, Disqualifications (Sec 164), Max Directorships (Sec 165)",
+      "plain": "Some directors join between meetings, some stand in for others and some represent a lender. This part covers those entries, who is barred, how many boards one person may sit on, and how a director leaves.",
       "notes": [
         "Additional director: appointed by the Board if the articles allow, holds office until the next AGM or its due date. A person who lost a vote in general meeting cannot be appointed (Sec 161(1)).",
         "Alternate director: needs authority in the articles or a resolution. The original director must be away from India for at least 3 months. One alternate per person, and not someone already a director of the company.",
@@ -2500,6 +2533,7 @@
     },
     "ACT-12": {
       "title": "Ch XII (Sec 173–176): Board Meetings (4/yr, 120d gap, 7d notice) & Quorum (Sec 174)",
+      "plain": "Directors act together at meetings, not alone. The law fixes how often they meet, how much notice they get and how many must be present for a decision to count.",
       "notes": [
         "OPCs, small companies, dormant companies and start-up private companies need only one meeting in each half of the calendar year, at least 90 days apart (Sec 173(5)).",
         "Shorter notice is allowed for urgent business if at least one independent director, if any, is present. If absent, decisions are final only after ratification by an independent director.",
@@ -2718,6 +2752,7 @@
     },
     "ACT-13": {
       "title": "Ch XII (Sec 177–195): Audit Committee, NRC, SRC, CSR, Loans (Sec 185/186) & RPT (Sec 188)",
+      "plain": "Some decisions are risky because insiders may gain, such as loans to directors or deals with relatives. The law sends these to committees, the full board or the shareholders, and larger companies must also spend on social projects.",
       "notes": [
         "Audit Committee: at least 3 directors, independent directors in the majority. NRC: at least 3 NON-EXECUTIVE directors, at least half independent. The company chairperson may be a member of the NRC but not its chair.",
         "Apart from listed companies, both committees bind public companies with paid-up capital of ₹10 crore or more, turnover of ₹100 crore or more, or borrowings above ₹50 crore.",
@@ -2725,7 +2760,10 @@
         "Sec 185 bans loans to directors, their relatives, partners and firms. Loans to entities in which a director is interested need a special resolution and use in principal business.",
         "Related party deals need Board consent, and shareholder approval by ordinary resolution above Rule 15 limits. Ordinary-course, arm's-length deals are exempt (Sec 188).",
         "Political contributions: not by government companies or those under 3 years old. A Board resolution and disclosure are needed. In February 2024 the Supreme Court struck down the 2017 removal of the old profit-linked cap.",
-        "CSR is judged on the immediately preceding financial year."
+        "CSR is judged on the immediately preceding financial year.",
+        "Some powers can be used only by a resolution at a BOARD MEETING (Sec 179(3)): calls on shares, buyback, issuing securities, borrowing, investing, lending, approving accounts, diversifying, mergers and takeovers. Of these only borrowing, investing and lending can be delegated.",
+        "Vigil (whistle-blower) mechanism: listed companies, those accepting public deposits, and those with bank or public financial institution loans above ₹50 crore. It must protect users and give access to the Audit Committee chair in fit cases (Sec 177(9), (10)).",
+        "Non-cash deals to buy or sell assets with a director or connected person need prior approval in general meeting (Sec 192)."
       ],
       "numbers": [
         [
@@ -2978,6 +3016,19 @@
           "answer": 2,
           "why": "Section 188 exempts deals that are both in the ordinary course and at arm's length. The audit committee's role under Section 177 is separate.",
           "x": 1
+        },
+        {
+          "q": "Which power can a Board delegate to its managing director by a resolution passed at a meeting?",
+          "options": [
+            "Investing the company's funds",
+            "Making calls on unpaid shares",
+            "Approving the financial statements",
+            "Authorising a buyback",
+            "Approving a merger"
+          ],
+          "answer": 0,
+          "why": "Sec 179(3) lets the Board delegate only borrowing, investing and giving loans or guarantees.",
+          "x": 1
         }
       ],
       "traps": [
@@ -3010,6 +3061,7 @@
     },
     "ACT-14": {
       "title": "Ch XXVII (Sec 407–434): NCLT, NCLAT, Appeals, Rectification (2 yrs) & Supreme Court Appeal (60+60d)",
+      "plain": "NCLT is a special court for company disputes, so ordinary civil courts stay out. Appeals go to NCLAT and then, only on questions of law, to the Supreme Court.",
       "notes": [
         "NCLT is constituted under Sec 408 and NCLAT under Sec 410. NCLAT also hears appeals from NFRA orders and under the Competition Act.",
         "NCLT benches normally have two members, one Judicial and one Technical. The President may allow a single Judicial Member for some cases. The Principal Bench is at New Delhi (Sec 419).",

@@ -254,6 +254,24 @@
     .dr-body table:not(.keep) td, .dr-body table:not(.keep) tr:nth-child(even) td { padding: 1px 0; border: 0; background: none; font-size: 13.5px; -webkit-hyphens: manual; hyphens: manual; }
     .dr-body table:not(.keep) td:nth-child(3) { color: var(--muted); font-size: 12.5px; }
   }
+  /* Study diagrams: every colour is a token, so they follow a light or a dark surface. */
+  .fig { --f1: #2a62a6; --f2: #b4471b; --fbg: #fdfcf9; --fink: #141414; --fmut: #57534e; --fline: #8b857a; --fgrid: #d6d1c7;
+    max-width: 480px; margin: 0 0 14px; border: 1px solid var(--fgrid); border-radius: 10px; background: var(--fbg); color: var(--fink); overflow: hidden; }
+  @media print { .fig { break-inside: avoid; } }
+  .fig svg { display: block; width: 100%; height: auto; }
+  .fig text { font-size: 12.5px; fill: var(--fink); stroke: var(--fbg); stroke-width: 3px; paint-order: stroke; stroke-linejoin: round; }
+  .fig .bx ~ text { stroke: none; }
+  .fig .b { font-weight: 700; } .fig .s { font-size: 12px; fill: var(--fmut); }
+  .fig path, .fig rect { fill: none; stroke: var(--fline); stroke-width: 1.2; }
+  .fig .ax { stroke: var(--fink); } .fig .gd { stroke-dasharray: 2 3; } .fig .gr { stroke: var(--fgrid); stroke-width: 1; }
+  .fig .c1, .fig .c2 { stroke: var(--f1); stroke-width: 2.4; stroke-linejoin: round; } .fig .c2 { stroke: var(--f2); } .fig .da { stroke-dasharray: 6 4; }
+  .fig .f1, .fig .f2 { fill: var(--f1); fill-opacity: .16; stroke: none; } .fig .f2 { fill: var(--f2); }
+  .fig .bx { fill: var(--fbg); } .fig .b1 { fill: var(--f1); fill-opacity: .14; stroke: var(--f1); } .fig .b2 { fill: var(--f2); fill-opacity: .14; stroke: var(--f2); }
+  .fig .b3 { fill: var(--fline); fill-opacity: .16; } .fig .nz { stroke-dasharray: 5 4; }
+  .fig .fh { fill: var(--fline); stroke: none; } .fig .dot { fill: var(--fink); stroke: var(--fbg); stroke-width: 1.5; }
+  .fig figcaption { padding: 9px 12px 11px; border-top: 1px solid var(--fgrid); font-size: 13px; line-height: 1.5; }
+  .fig-t { font-size: 14px; font-weight: 700; margin: 14px 0 6px; }
+  .plain { border-left: 3px solid var(--primary); background: var(--surface); padding: 10px 12px; font-size: 14px; line-height: 1.55; border-radius: 0 6px 6px 0; }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
   #radar, #pyqPapers, #interviewPrep, #mistakeVault, #p1Sim { scroll-margin-top: 64px; }
@@ -1258,14 +1276,18 @@
     penalties: { title: 'Penalties', cols: ['Default', 'Consequence', 'Section'] },
     traps: { title: 'Trap box', cols: ['Trap', 'Right answer'] }
   };
+  // svg is our own markup from the notes file; everything else is escaped as text.
+  const figure = f => `<p class="fig-t">${esc(f.title)}</p><figure class="fig">${f.svg}<figcaption>${esc(f.cap)}</figcaption></figure>${f.table ? `<table class="keep"><thead><tr>${f.table.cols.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(r => `<tr>${r.map((x, i) => `<td>${i ? esc(x) : `<strong>${esc(x)}</strong>`}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}`;
   function renderStudy(d) {
     const n = d.topics[drTid];
     const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => r.length > 2 ? `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>` : `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>`;
     document.getElementById('drBody').innerHTML = `
+      <h3>In plain English</h3><p class="plain">${esc(n.plain)}</p>
+      ${n.figs ? `<h3>Diagram${n.figs.length > 1 ? 's' : ''}</h3>${n.figs.map(figure).join('')}` : ''}
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
       ${n.example ? `<h3>Worked example</h3><div class="ex"><strong>${esc(n.example.q)}</strong><ol>${n.example.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(n.example.ans)}</strong></div>` : ''}
-      <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones test one fact or trap each. The last two are exam level.</p><div id="drMcqs"></div>
+      <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones test one fact or trap each. The ones at the end are exam level.</p><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
       <div id="drPyq"></div>
       <h3>Mastery</h3><div class="m-row" id="drMastery"></div>

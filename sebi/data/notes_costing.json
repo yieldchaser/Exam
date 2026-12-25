@@ -24,13 +24,15 @@
   "topics": {
     "CST-01": {
       "title": "Overview of Cost & Management Accounting, Cost Classification & Cost Sheet",
+      "plain": "Financial accounting tells outsiders how the whole firm did; cost accounting tells managers what each product costs. A cost sheet builds that figure layer by layer, from raw material to sale.",
       "notes": [
         "Prime cost = direct material + direct labour + direct expenses. Add factory overhead for works cost, then production-related administration for cost of production.",
         "Cost of goods sold = cost of production + opening finished goods − closing finished goods. Add selling and distribution for cost of sales.",
         "Fixed cost is constant in TOTAL and falls per unit. Variable cost is constant PER UNIT and rises in total.",
         "Relevant costs are future costs that differ between options. Sunk cost is never relevant; opportunity cost is relevant though never recorded.",
         "Pure finance items stay out of a cost sheet: interest, dividend, income tax, donations, and profit or loss on asset sales.",
-        "Cost control keeps cost within a set standard. Cost reduction challenges the standard itself and is permanent."
+        "Cost control keeps cost within a set standard. Cost reduction challenges the standard itself and is permanent.",
+        "Three branches. Financial accounting: whole firm, for outsiders, required by law. Cost accounting: finds and controls the cost of products. Management accounting: uses both to plan and decide, looks ahead and has no fixed format."
       ],
       "numbers": [
         [
@@ -232,6 +234,7 @@
     },
     "CST-02": {
       "title": "Material Costing (EOQ, Reorder/Min/Max Stock Levels, ABC Analysis, VED)",
+      "plain": "Order too often and you pay for many orders; order too much and you pay to store it. This topic finds the balance, and the stock level at which to reorder.",
       "notes": [
         "EOQ balances ordering cost and carrying cost. At EOQ the two annual totals are equal and their sum is lowest.",
         "EOQ assumes steady known demand, constant price, constant costs per order and per unit, and no stock-outs. Purchase price itself is not in the formula.",
@@ -455,6 +458,7 @@
     },
     "CST-03": {
       "title": "Labour Costing (Halsey, Rowan, Taylor Differential Piece Rate, Labour Turnover)",
+      "plain": "Pay by the hour and workers may slow down; pay by the piece and quality may drop. Bonus plans share the value of time saved between worker and firm.",
       "notes": [
         "Halsey pays 50% of time saved. Rowan pays time wages × (time saved ÷ standard time).",
         "Halsey and Rowan bonuses are EQUAL when time taken is 50% of standard. Rowan pays more when less than half the time is saved; Halsey pays more beyond that.",
@@ -666,6 +670,7 @@
     },
     "CST-04": {
       "title": "Overheads Allocation, Apportionment & Absorption (Under/Over Absorption)",
+      "plain": "Rent and power cannot be traced to one product, so they must be shared out fairly. You estimate a rate at the start of the year, charge it as you go, and correct the gap at the end.",
       "notes": [
         "Allocation charges a WHOLE overhead to one department. Apportionment splits a shared one. Absorption charges it to products.",
         "Primary distribution spreads overhead over all departments. Secondary distribution moves service department cost to production departments.",
@@ -888,6 +893,7 @@
     },
     "CST-05": {
       "title": "Single/Output, Job & Batch Costing (EBQ)",
+      "plain": "Match the costing method to the work: one-off orders get a job sheet, groups of identical items get a batch cost, and one uniform product gets a simple average.",
       "notes": [
         "Job costing suits work done to a customer's order. Each job is a cost unit with its own cost sheet.",
         "Batch costing is job costing for a group of identical items. Cost per unit = batch cost ÷ good units.",
@@ -1090,6 +1096,7 @@
     },
     "CST-06": {
       "title": "Contract Costing (Notional Profit, Escalation Clause, Work Certified)",
+      "plain": "A bridge takes years, so waiting until the end to show profit would mislead. This topic decides how much profit to show on work done so far, with a cushion for what may still go wrong.",
       "notes": [
         "Contract costing is job costing on a large scale. Work is done at the customer's site, so most costs are DIRECT.",
         "Notional profit = value of work certified + cost of work uncertified − total cost to date.",
@@ -1286,6 +1293,7 @@
     },
     "CST-07": {
       "title": "Process Costing (Normal Loss, Abnormal Loss/Gain, Equivalent Production — FIFO/Avg)",
+      "plain": "In oil or paint you cannot track one unit, so the cost of each stage is averaged over what comes out. Some loss is expected and good units bear it; any extra loss is shown separately.",
       "notes": [
         "Process costing averages cost over identical units in continuous flow. Output of one process is input to the next.",
         "Normal loss is expected. Good units absorb its cost, and only its scrap value is credited to the process.",
@@ -1494,6 +1502,7 @@
     },
     "CST-08": {
       "title": "Joint Products & By-Products (Split-off Point, NRV, Physical Units Method)",
+      "plain": "One process sometimes gives several products, as crude oil gives petrol and diesel. Cost before they separate must be split by some rule, but that split should never decide whether to process one of them further.",
       "notes": [
         "Joint products have comparable, significant value. A by-product has minor value and comes out incidentally.",
         "Joint cost is incurred up to the split-off point. Its allocation is for stock valuation, NOT for decisions.",
@@ -1697,6 +1706,7 @@
     },
     "CST-09": {
       "title": "Service / Operating Costing (Transport, Hospital, Hotel, Power — Composite Units)",
+      "plain": "A bus company sells travel, not goods, so it needs a unit such as one passenger carried one kilometre. Cost per unit then depends mostly on how full the service runs.",
       "notes": [
         "Service costing finds the cost of a service unit. Most units are COMPOSITE, combining two measures, such as tonne-km.",
         "Absolute tonne-km adds load × distance for each leg. Commercial tonne-km = average load × total distance.",
@@ -1914,6 +1924,14 @@
     },
     "CST-10": {
       "title": "Marginal Costing & CVP Analysis (Contribution, P/V Ratio, BEP, Margin of Safety)",
+      "plain": "Each unit sold adds its price less its variable cost; that contribution first pays off fixed cost and then becomes profit. Break-even is the point where fixed cost has just been covered.",
+      "figs": [
+        {
+          "title": "Break-even chart (price ₹100, variable cost ₹60, fixed cost ₹2 lakh)",
+          "svg": "<svg viewBox=\"0 0 320 262\" role=\"img\" aria-label=\"Break-even chart. Fixed cost is 2 lakh rupees, price 100 and variable cost 60 a unit. Sales and total cost cross at 5,000 units. Sales of 8,000 units give a margin of safety of 3,000 units.\"><path class=\"f1\" d=\"M171 122L248.4 66.8L248.4 88.9Z\"/><path class=\"f2\" d=\"M42 214L42 177.2L171 122Z\"/><path class=\"ax\" d=\"M42 22L42 214L310 214\"/><text x=\"34\" y=\"15\" class=\"s\">₹ lakh</text><text x=\"310\" y=\"207\" class=\"s\" text-anchor=\"end\">Units sold</text><path class=\"gd\" d=\"M42 177.2L300 177.2\"/><path class=\"c1\" d=\"M42 214L300 30\"/><path class=\"c2\" d=\"M42 177.2L300 66.8\"/><path class=\"gd\" d=\"M171 214L171 122\"/><path class=\"gd\" d=\"M248.4 214L248.4 66.8\"/><circle class=\"dot\" cx=\"171\" cy=\"122\" r=\"4\"/><text x=\"266.5\" y=\"38.3\" class=\"b\" text-anchor=\"end\">Sales</text><text x=\"302\" y=\"105.4\" class=\"b\" text-anchor=\"end\">Total cost</text><text x=\"300\" y=\"172.2\" class=\"s\" text-anchor=\"end\">Fixed cost 2</text><text x=\"163\" y=\"114\" class=\"b\" text-anchor=\"end\">Break-even</text><text x=\"229.8\" y=\"92.2\" class=\"s\" text-anchor=\"middle\">Profit</text><text x=\"75.5\" y=\"181.8\" class=\"s\" text-anchor=\"middle\">Loss</text><text x=\"171\" y=\"229\" text-anchor=\"middle\">5,000</text><text x=\"242.4\" y=\"229\" text-anchor=\"middle\">8,000</text><rect class=\"bx b1\" x=\"171\" y=\"239\" width=\"77.4\" height=\"16\" rx=\"4\"/><text x=\"165\" y=\"251\" class=\"s\" text-anchor=\"end\">Margin of safety</text><text x=\"209.7\" y=\"251.5\" text-anchor=\"middle\">3,000</text></svg>",
+          "cap": "Break-even = 2,00,000 ÷ 40 = 5,000 units. At 8,000 units, profit is 3,000 × 40 = ₹1.2 lakh. A higher fixed cost lifts the cost line and moves break-even right; the slopes do not change."
+        }
+      ],
       "notes": [
         "Contribution = sales − variable cost = fixed cost + profit. P/V ratio = contribution ÷ sales, and it does not change with fixed cost or volume.",
         "Break-even is where contribution equals fixed cost. Margin of safety = actual sales − break-even sales = profit ÷ P/V ratio.",
@@ -2152,13 +2170,24 @@
     },
     "CST-11": {
       "title": "Standard Costing & Variance Analysis (Material, Labour, Overhead, Sales Variances)",
+      "plain": "Decide in advance what a unit should cost, compare it with what it did cost, and trace the gap to price, usage or time. A budget does the same job for the whole firm.",
+      "figs": [
+        {
+          "title": "Variance tree",
+          "svg": "<svg viewBox=\"0 0 320 376\" role=\"img\" aria-label=\"Standard costing variance tree for material, labour, variable overhead and fixed overhead.\"><rect class=\"bx b1\" x=\"4\" y=\"8\" width=\"312\" height=\"23\" rx=\"4\"/><text x=\"12\" y=\"24\" class=\"b\">Material cost</text><path class=\"ax\" d=\"M16 44L25 44\"/><text x=\"29\" y=\"48\">Price</text><text x=\"314\" y=\"48\" class=\"s\" text-anchor=\"end\">(SP − AP) × AQ</text><path class=\"ax\" d=\"M16 64L25 64\"/><text x=\"29\" y=\"68\">Usage</text><text x=\"314\" y=\"68\" class=\"s\" text-anchor=\"end\">(SQ − AQ) × SP</text><path class=\"ax\" d=\"M32 84L41 84\"/><text x=\"45\" y=\"88\">Mix + Yield</text><text x=\"314\" y=\"88\" class=\"s\" text-anchor=\"end\">split of usage</text><path class=\"ax\" d=\"M32 68L32 84\"/><path class=\"ax\" d=\"M16 31L16 64\"/><rect class=\"bx b1\" x=\"4\" y=\"100\" width=\"312\" height=\"23\" rx=\"4\"/><text x=\"12\" y=\"116\" class=\"b\">Labour cost</text><path class=\"ax\" d=\"M16 136L25 136\"/><text x=\"29\" y=\"140\">Rate</text><text x=\"314\" y=\"140\" class=\"s\" text-anchor=\"end\">(SR − AR) × hours paid</text><path class=\"ax\" d=\"M16 156L25 156\"/><text x=\"29\" y=\"160\">Efficiency</text><text x=\"314\" y=\"160\" class=\"s\" text-anchor=\"end\">(SH − worked) × SR</text><path class=\"ax\" d=\"M16 176L25 176\"/><text x=\"29\" y=\"180\">Idle time</text><text x=\"314\" y=\"180\" class=\"s\" text-anchor=\"end\">idle hours × SR</text><path class=\"ax\" d=\"M16 123L16 176\"/><rect class=\"bx b2\" x=\"4\" y=\"192\" width=\"312\" height=\"23\" rx=\"4\"/><text x=\"12\" y=\"208\" class=\"b\">Variable overhead</text><path class=\"ax\" d=\"M16 228L25 228\"/><text x=\"29\" y=\"232\">Expenditure</text><text x=\"314\" y=\"232\" class=\"s\" text-anchor=\"end\">(SR − AR) × hours</text><path class=\"ax\" d=\"M16 248L25 248\"/><text x=\"29\" y=\"252\">Efficiency</text><text x=\"314\" y=\"252\" class=\"s\" text-anchor=\"end\">(SH − actual) × SR</text><path class=\"ax\" d=\"M16 215L16 248\"/><rect class=\"bx b2\" x=\"4\" y=\"264\" width=\"312\" height=\"23\" rx=\"4\"/><text x=\"12\" y=\"280\" class=\"b\">Fixed overhead</text><path class=\"ax\" d=\"M16 300L25 300\"/><text x=\"29\" y=\"304\">Expenditure</text><text x=\"314\" y=\"304\" class=\"s\" text-anchor=\"end\">budgeted − actual</text><path class=\"ax\" d=\"M16 320L25 320\"/><text x=\"29\" y=\"324\">Volume</text><text x=\"314\" y=\"324\" class=\"s\" text-anchor=\"end\">absorbed − budgeted</text><path class=\"ax\" d=\"M32 340L41 340\"/><text x=\"45\" y=\"344\">Capacity</text><text x=\"314\" y=\"344\" class=\"s\" text-anchor=\"end\">(AH − BH) × SR</text><path class=\"ax\" d=\"M32 324L32 340\"/><path class=\"ax\" d=\"M32 360L41 360\"/><text x=\"45\" y=\"364\">Efficiency</text><text x=\"314\" y=\"364\" class=\"s\" text-anchor=\"end\">(SH − AH) × SR</text><path class=\"ax\" d=\"M32 344L32 360\"/><path class=\"ax\" d=\"M16 287L16 320\"/></svg>",
+          "cap": "S = standard, A = actual, B = budgeted; P = price, Q = quantity, R = rate, H = hours. SQ and SH are always for the ACTUAL output. The branches under each head add up to it. A positive result here is favourable."
+        }
+      ],
       "notes": [
         "A variance is favourable if it raises profit. Always compare the STANDARD COST OF ACTUAL OUTPUT with actual cost.",
         "Material cost variance = price variance + usage variance. Usage variance = mix variance + yield variance.",
         "Labour cost variance = rate + efficiency + idle time. Idle time variance is always adverse.",
         "Fixed overhead variance = expenditure + volume. Volume = capacity + efficiency (plus calendar, if days differ).",
         "Marginal costing has no fixed overhead VOLUME variance, because fixed cost is not absorbed.",
-        "Look at linked variances together. Cheap material can give a favourable price variance and an adverse usage variance."
+        "Look at linked variances together. Cheap material can give a favourable price variance and an adverse usage variance.",
+        "Budgetary control: set budgets, compare with actuals, act on the gaps. A fixed budget stays the same at any activity level. A flexible budget is recalculated for the actual level, so it is the fair one for judging performance.",
+        "Functional budgets (sales, production, materials, labour, cash) combine into the master budget: a budgeted profit statement and balance sheet. Start with the principal budget factor, the one that limits activity, usually sales.",
+        "Zero-based budgeting makes every activity justify its money from zero each year. A performance budget links spending to results."
       ],
       "numbers": [
         [
@@ -2205,6 +2234,26 @@
           "Sales volume (profit)",
           "(Actual − budgeted quantity) × standard profit",
           "Contribution if marginal"
+        ],
+        [
+          "Activity ratio",
+          "Standard hours for actual output ÷ budgeted hours × 100",
+          "= efficiency × capacity"
+        ],
+        [
+          "Efficiency ratio",
+          "Standard hours for actual output ÷ actual hours × 100",
+          "How well"
+        ],
+        [
+          "Capacity ratio",
+          "Actual hours ÷ budgeted hours × 100",
+          "How much"
+        ],
+        [
+          "Flexible budget cost",
+          "Fixed cost + variable cost per unit × actual units",
+          "Judge against this"
         ]
       ],
       "traps": [
@@ -2227,6 +2276,10 @@
         [
           "Actual output above budget gives an adverse volume variance",
           "It is favourable, since more fixed cost is absorbed."
+        ],
+        [
+          "Compare actual cost with the original fixed budget",
+          "Rework the budget for actual output first, or volume hides the real performance."
         ]
       ],
       "mcqs": [
@@ -2364,6 +2417,19 @@
           "answer": 0,
           "why": "Poor material causes more waste and slower work. Variances should be read together, not one by one.",
           "x": 1
+        },
+        {
+          "q": "The budget for 10,000 units is ₹5,00,000, of which ₹2,00,000 is fixed. The factory makes 8,000 units at a cost of ₹4,60,000. Against a flexible budget, cost control was",
+          "options": [
+            "Favourable by ₹40,000",
+            "Adverse by ₹60,000",
+            "Favourable by ₹20,000",
+            "Adverse by ₹20,000",
+            "Exactly on budget"
+          ],
+          "answer": 3,
+          "why": "Flexed cost = 2,00,000 + 8,000 × ₹30 = ₹4,40,000. The ₹40,000 saving against the fixed budget comes only from lower output.",
+          "x": 1
         }
       ],
       "example": {
@@ -2378,6 +2444,7 @@
     },
     "CST-12": {
       "title": "Lean System & Innovation (JIT, Kaizen, 5S, TPM, Six Sigma, BPR, Cellular Mfg, ABC Costing)",
+      "plain": "Lean means finding steps the customer would not pay for and removing them. The tools differ in what they attack: waste, variation, breakdowns or the whole process design.",
       "notes": [
         "Lean, from the Toyota Production System (Taiichi Ohno), means creating customer value with least waste. Its three enemies are Muda (waste), Mura (unevenness) and Muri (overburden).",
         "Eight wastes, TIMWOODS: transport, inventory, motion, waiting, overproduction, over-processing, defects, and unused skills. Ohno's original list had seven. He saw overproduction as the worst.",
@@ -2388,7 +2455,7 @@
         "Six Sigma (Motorola, Bill Smith, 1986) cuts VARIATION. DMAIC improves an existing process; DMADV designs a new one. Champions sponsor; Master Black Belts coach; Black Belts lead full time; Green Belts lead part time.",
         "BPR (Hammer and Champy) is fundamental rethinking and RADICAL redesign for dramatic gains. It starts from a clean sheet, is top-down and is risky.",
         "Activity-based costing (Cooper and Kaplan): resources → activities → products. Cost pools are traced by cost drivers at unit, batch, product and facility level.",
-        "Cellular manufacturing groups different machines into a cell for one family of parts. It cuts transport, waiting and WIP.",
+        "Cellular manufacturing groups different machines into a cell for one family of parts. It cuts transport, waiting and WIP. Inside it, one-piece flow moves one unit at a time to the next step instead of a batch, so faults show up at once.",
         "Related tools: poka-yoke (mistake-proofing) and SMED (set-up under 10 minutes), both Shigeo Shingo; jidoka (stop when a fault occurs); heijunka (level the load); value stream mapping."
       ],
       "numbers": [
