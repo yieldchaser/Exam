@@ -9,7 +9,7 @@
   "branches": [
     {
       "id": "sebi-acc",
-      "label": "Commerce & Accountancy (14) · ~8.2% merit",
+      "label": "Commerce & Accountancy (14) · ~8% merit",
       "meta": "12–17% P2 | Days 9–16 · 57h",
       "color": "#1E3A8A",
       "children": [
@@ -197,13 +197,13 @@
         }
       ],
       "merit": {
-        "share": "about 8.2%",
+        "share": "about 8%",
         "note": "17 of 100 Paper 2 questions in 2024 and 12 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
       }
     },
     {
       "id": "sebi-mgt",
-      "label": "Management (14) · ~10.8% merit",
+      "label": "Management (14) · ~11% merit",
       "meta": "18–20% P2 | Days 33–35 · 25h Psych Synergy",
       "color": "#0D9488",
       "children": [
@@ -391,13 +391,13 @@
         }
       ],
       "merit": {
-        "share": "about 10.8%",
+        "share": "about 11%",
         "note": "18 of 100 Paper 2 questions in 2024 and 20 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
       }
     },
     {
       "id": "sebi-fin",
-      "label": "Finance (16) · ~13.9% merit",
+      "label": "Finance (16) · ~14% merit",
       "meta": "18–31% P2 (Surge!) | Days 22–27 · 46h",
       "color": "#2563EB",
       "children": [
@@ -611,13 +611,13 @@
         }
       ],
       "merit": {
-        "share": "about 13.9%",
+        "share": "about 14%",
         "note": "18 of 100 Paper 2 questions in 2024 and 31 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
       }
     },
     {
       "id": "sebi-eco",
-      "label": "Economics (14) · ~7.4% merit",
+      "label": "Economics (14) · ~7.5% merit",
       "meta": "10–16% P2 | Days 28–32 · 35h UPSC Synergy",
       "color": "#D97706",
       "children": [
@@ -805,13 +805,13 @@
         }
       ],
       "merit": {
-        "share": "about 7.4%",
+        "share": "about 7.5%",
         "note": "16 of 100 Paper 2 questions in 2024 and 10 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
       }
     },
     {
       "id": "sebi-cst",
-      "label": "Costing (12) · ~7.9% merit",
+      "label": "Costing (12) · ~8% merit",
       "meta": "12–16% P2 | Days 17–21 · 42h Mech Synergy",
       "color": "#7C3AED",
       "children": [
@@ -973,7 +973,7 @@
         }
       ],
       "merit": {
-        "share": "about 7.9%",
+        "share": "about 8%",
         "note": "12 of 100 Paper 2 questions in 2024 and 16 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
       }
     },
@@ -1173,7 +1173,7 @@
     },
     {
       "id": "sebi-eng",
-      "label": "Phase 2 English · 28.33% merit",
+      "label": "Phase 2 English · ~28.5% merit",
       "meta": "18m RC + 18m Précis + 19m Essay + 5m Proofread | 60 min Typed",
       "color": "#0F766E",
       "children": [
@@ -1231,8 +1231,8 @@
         }
       ],
       "merit": {
-        "share": "28.33%",
-        "note": "Fixed: one-third of the 85% given to Phase 2. Each English mark is worth 0.28 of a final mark."
+        "share": "~28.5%",
+        "note": "Fixed: one-third of the 85% given to Phase 2 (28.33% exact). Each English mark is worth 0.28 of a final mark."
       }
     },
     {

@@ -940,7 +940,8 @@
       vh += `<tr><td><strong>${esc(yr)}</strong></td>${pq.map((q,i) => `<td>${q} <span style="color:var(--muted);">(${nm[i]})</span></td>`).join('')}<td><strong>${totQ}</strong></td><td><strong>${totN} (${pct}%)</strong></td><td>${cut}</td></tr>`;
     });
     const share = pillars.map((_, i) => (pyq['2024'][i] + pyq['2025-26'][i]) / 2 * 0.85 * 2 / 3);
-    vh += `<tr><td><strong>Share of final score</strong></td>${share.map(x => `<td><strong>~${x.toFixed(1)}%</strong></td>`).join('')}<td><strong>56.67%</strong></td><td>--</td><td>--</td></tr></tbody>`;
+    const r05 = x => { const v = Math.round(x * 2) / 2; return Number.isInteger(v) ? String(v) : v.toFixed(1); };
+    vh += `<tr><td><strong>Share of final score</strong></td>${share.map(x => `<td><strong>~${r05(x)}%</strong></td>`).join('')}<td><strong>56.67%</strong></td><td>--</td><td>--</td></tr></tbody>`;
     document.getElementById('tblVolatility').innerHTML = vh;
 
     let oh = '<thead><tr><th>Strategy</th><th>Hours</th><th>Avg P2</th><th>Avg Final</th><th>Worst Margin</th><th>Cycles Cleared</th></tr></thead><tbody>';
