@@ -24,7 +24,7 @@
   "topics": {
     "ECO-01": {
       "title": "Demand, Supply, Elasticity (Price, Income, Cross) & Consumer Surplus",
-      "plain": "Buyers buy less when price rises and sellers offer more; the market settles where the two match. Elasticity measures how strongly each side reacts.",
+      "plain": "Price acts as a traffic signal: buyers want less when it rises, sellers offer more, and the market clears where both plans agree. Elasticity measures how sharply quantity reacts to a percentage nudge in price or income, which decides who bears a tax and whether raising price grows or shrinks total revenue.",
       "lesson": [
         "Demand: when price rises, people buy less. Supply: when price rises, sellers offer more. They meet at the equilibrium price.",
         "A change in the good's OWN price moves you along the curve. A change in anything else (income, taste, other prices) shifts the whole curve.",
@@ -46,12 +46,12 @@
         }
       ],
       "notes": [
-        "A price change moves you ALONG the demand curve. Income, tastes, and prices of other goods SHIFT it.",
-        "Elastic demand (above 1): price and revenue move opposite ways. Inelastic (below 1): they move together. At 1, revenue is highest.",
-        "On a straight-line demand curve elasticity is 1 at the midpoint, above 1 in the upper half and below 1 in the lower half.",
-        "Giffen good: an inferior good whose income effect outweighs its substitution effect. Veblen good: bought more at a higher price for status.",
-        "Consumer surplus is willingness to pay less price paid. Producer surplus is price received less minimum acceptable price.",
-        "The side of the market that is LESS elastic bears more of a tax."
+        "Movement vs shift test: change in the good's OWN price moves you ALONG the existing curve; changes in income, tastes, expectations, population or other goods' prices SHIFT the entire curve.",
+        "Revenue rule from intuition: if buyers barely cut back (inelastic, |Ed| < 1), higher price wins and Total Revenue rises. If buyers flee (elastic, |Ed| > 1), higher price loses and TR falls. TR peaks at midpoint |Ed| = 1.",
+        "Linear demand geometry: slope (ΔP/ΔQ) stays constant everywhere, but elasticity falls steadily down the line — |Ed| = lower segment ÷ upper segment (>1 above midpoint, 1 at midpoint, <1 below).",
+        "Arc (midpoint) vs initial-value formula: use midpoint average ((Q1+Q2)/2 and (P1+P2)/2) whenever the question asks for 'arc' elasticity or gives a large move without saying 'initial/starting values'.",
+        "Giffen vs Veblen: a Giffen good is an INFERIOR good whose negative income effect swamps the substitution effect (demand slopes up). A Veblen good rises in demand at higher price purely for status signalling.",
+        "Consumer surplus (area below demand, above P) and producer surplus (area above supply, below P) peak together at free-market equilibrium. The LESS elastic side always bears the larger share of any per-unit tax."
       ],
       "numbers": [
         [
@@ -255,11 +255,52 @@
           "Revenue: 1,000 before, 840 after."
         ],
         "ans": "Demand is elastic, so the price rise cut revenue by ₹160."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Arc Price Elasticity & Total Revenue (Matches Quant Lab M8)",
+          "q": "Price rises from ₹100 to ₹110 and quantity demanded falls from 500 to 420 units. Compute arc (midpoint) price elasticity |Ed|, compare with the initial-value method, and check Total Revenue.",
+          "steps": [
+            "Arc %ΔQ = (420 − 500) ÷ [(500 + 420) ÷ 2] = −80 ÷ 460 = −17.39%.",
+            "Arc %ΔP = (110 − 100) ÷ [(100 + 110) ÷ 2] = +10 ÷ 105 = +9.52%.",
+            "Arc |Ed| = |−17.39% ÷ +9.52%| = 840 ÷ 460 = 1.83 (> 1 → Elastic). By contrast, initial-value elasticity gives (80 ÷ 500) ÷ (10 ÷ 100) = 1.60.",
+            "Total Revenue check: Before = ₹100 × 500 = ₹50,000; After = ₹110 × 420 = ₹46,200 (falls by ₹3,800, confirming elastic demand)."
+          ],
+          "ans": "Arc |Ed| = 1.83 (Elastic); Total Revenue falls from ₹50,000 to ₹46,200."
+        },
+        {
+          "title": "Variation 2 — Elasticity → Exact Total Revenue Change (Inelastic Check)",
+          "q": "Absolute price elasticity is |Ed| = 0.5. A seller raises price by 10%. Find the exact percentage change in Total Revenue (and compare with a quick approximation).",
+          "steps": [
+            "Quantity response: %ΔQ = −|Ed| × %ΔP = −0.5 × (+10%) = −5%.",
+            "Exact revenue factor: TR₂ ÷ TR₁ = (1 + 0.10) × (1 − 0.05) = 1.10 × 0.95 = 1.045.",
+            "Exact %ΔTR = (1.045 − 1) × 100 = +4.5% (slightly below the rough sum +10% − 5% = +5% because of the −0.5% cross term)."
+          ],
+          "ans": "Total Revenue rises by 4.5% (inelastic demand moves price and TR in the same direction)."
+        },
+        {
+          "title": "Variation 3 — Income & Cross Elasticity Classification",
+          "q": "Income falls by 10%: sales of Good A rise by 5% and sales of Good B fall by 20%. Separately, a 10% rise in tea price cuts sugar demand by 8%. Classify A, B, and tea–sugar.",
+          "steps": [
+            "Good A income elasticity: Ey = (+5%) ÷ (−10%) = −0.5 (< 0 → Inferior good).",
+            "Good B income elasticity: Ey = (−20%) ÷ (−10%) = +2.0 (> 1 → Luxury good).",
+            "Cross elasticity (sugar vs tea): Exy = (−8%) ÷ (+10%) = −0.8 (< 0 → Complements; positive sign would signal substitutes)."
+          ],
+          "ans": "A is inferior (−0.5), B is a luxury (+2.0), and tea & sugar are complements (−0.8)."
+        }
+      ],
+      "twists": [
+        "Arc vs point/initial base: ₹100→₹110 and 500→420 gives |Ed| = 1.83 using midpoint averages (arc), but 1.60 using starting values — always check which base the stem names.",
+        "Linear slope vs elasticity trap: equal slope never means equal elasticity; a straight-line demand curve runs from ∞ (top intercept) to 1 (midpoint) to 0 (bottom intercept).",
+        "Income elasticity cannot prove Giffen status: Ey < 0 only proves a good is INFERIOR. Giffen requires a positive own-price response where the income effect beats the substitution effect.",
+        "Exact vs rough TR math: a +10% price hike with −5% volume gives 1.10 × 0.95 = 1.045 (+4.5%), NOT +5.0% — options often plant both.",
+        "Double shift ambiguity: when BOTH demand and supply shift right, quantity definitely rises, while price depends on which shift is larger (demand bigger → P up; supply bigger → P down)."
+      ],
+      "labMod": "m8"
     },
     "ECO-02": {
       "title": "Consumer Behavior (Utility, Indifference Curves, Budget Line, MRS)",
-      "plain": "People have limited money and many wants. This topic shows how they pick the best affordable mix, and how that mix changes when a price or income changes.",
+      "plain": "Every rupee spent gives up a different good, so rational buyers stop reallocating only when the last rupee buys equal extra satisfaction everywhere. Indifference curves show the same idea without measuring happiness in numbers: stay on the highest curve your budget line can just touch.",
       "lesson": [
         "Each extra unit you consume gives less extra satisfaction: the first glass of water matters more than the fifth. This is diminishing marginal utility.",
         "With limited money, spend so that the last rupee gives the same satisfaction everywhere: MUx ÷ Px = MUy ÷ Py. If X gives more per rupee, buy more X.",
@@ -276,14 +317,13 @@
         }
       ],
       "notes": [
-        "Cardinal utility (Marshall) measures utility in units. Ordinal utility (Hicks and Allen) only ranks bundles.",
-        "Equilibrium with cardinal utility: MUx ÷ Px = MUy ÷ Py. With indifference curves: MRS = Px ÷ Py.",
-        "Indifference curves slope down, never cross, and are convex because MRS diminishes. Higher curves are better.",
-        "Price effect = substitution effect + income effect. The substitution effect always moves against the price change.",
-        "Hicks keeps the consumer on the same UTILITY. Slutsky keeps the original BUNDLE affordable, so it slightly over-compensates.",
-        "Revealed preference (Samuelson) infers preference from actual choices.",
-        "Marginal rate of substitution is how much of Y a person gives up for one more X at the same satisfaction. It equals MUx ÷ MUy.",
-        "For a normal good both effects raise demand when price falls. For an inferior good the income effect works against substitution, and for a Giffen good it wins."
+        "Cardinal (Marshall) measures utility in utils; ordinal (Hicks & Allen) only ranks bundles. Always compare marginal utility PER RUPEE (MUx/Px vs MUy/Py), never raw MUx vs MUy.",
+        "Decision rule when out of equilibrium: if MUx/Px > MUy/Py (or MRS > Px/Py), spend more on X and less on Y until diminishing marginal utility restores equality.",
+        "Indifference curve properties follow from logic: downward-sloping (more of both is better), never crossing (transitivity), convex to origin (diminishing MRS), higher curve = higher satisfaction.",
+        "Budget line mechanics: intercept on X-axis is Income ÷ Px, slope is −Px/Py. Doubling income AND all prices leaves the budget line completely unchanged (no money illusion).",
+        "Price effect = Substitution effect + Income effect. Substitution ALWAYS moves opposite to price change. Income effect adds to it for normal goods, partly offsets it for inferior goods, and overwhelms it for Giffen goods.",
+        "Hicks vs Slutsky compensation: Hicks adjusts income to keep the consumer on the SAME indifference curve (constant utility); Slutsky adjusts income to keep the ORIGINAL bundle just affordable (constant purchasing power, slight over-compensation).",
+        "Special shapes & revealed preference: straight-line ICs = perfect substitutes (constant MRS); L-shaped ICs = perfect complements (zero substitution). Samuelson's revealed preference infers ranking from observed choices alone."
       ],
       "numbers": [
         [
@@ -496,11 +536,52 @@
           "Budget: 2X + 4Y = 120, so 8Y = 120."
         ],
         "ans": "Y = 15, X = 30. Half the income goes on each good."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Equi-Marginal Rule (MUx/Px = MUy/Py) & Budget Intercept",
+          "q": "A consumer has ₹100 income, Px = ₹10, Py = ₹5, MUx = 40 utils and MUy = 30 utils. Find the X-intercept and decide how spending should shift.",
+          "steps": [
+            "X-intercept (all income on X): Income ÷ Px = 100 ÷ 10 = 10 units of X (Y-intercept would be 100 ÷ 5 = 20 units).",
+            "Compare marginal utility per rupee: MUx ÷ Px = 40 ÷ 10 = 4 utils/₹; MUy ÷ Py = 30 ÷ 5 = 6 utils/₹.",
+            "Because Y delivers 2 more utils per rupee than X, shift spending toward Y and away from X. As Y rises, MUy falls and MUx rises until MUx/Px = MUy/Py."
+          ],
+          "ans": "X-intercept = 10 units. Buy more Y and less X (do not chase raw MUx = 40 > MUy = 30)."
+        },
+        {
+          "title": "Variation 2 — Ordinal Tangency with Cobb-Douglas Utility (U = X × Y)",
+          "q": "Utility is U = X × Y, income is ₹240, Px = ₹4 and Py = ₹6. Find the utility-maximising bundle.",
+          "steps": [
+            "Compute MRS: MUx = Y and MUy = X, so MRS = MUx ÷ MUy = Y ÷ X.",
+            "Set tangency condition MRS = Px ÷ Py: Y ÷ X = 4 ÷ 6 = 2 ÷ 3 → 6Y = 4X.",
+            "Substitute 4X = 6Y into budget line 4X + 6Y = 240: 12Y = 240 → Y = 20.",
+            "Back-substitute: 4X = 6(20) = 120 → X = 30. Quick shortcut: for U = Xᵃ·Yᵇ, spend share a/(a+b) = 50% on each good (₹120 on X, ₹120 on Y)."
+          ],
+          "ans": "Optimal bundle is X = 30 units and Y = 20 units (U = 600)."
+        },
+        {
+          "title": "Variation 3 — Hicks/Slutsky Decomposition: Normal vs Inferior vs Giffen",
+          "q": "When Px falls, compare three goods: (A) SE = +6, IE = +3; (B) SE = +8, IE = −3; (C) SE = +4, IE = −7.",
+          "steps": [
+            "Substitution effect (SE) is always positive on a price fall (+6, +8, +4). Check the sign and size of the Income Effect (IE) next.",
+            "Good A: IE = +3 reinforces SE → total price effect = +9 (Normal good; demand rises strongly).",
+            "Good B: IE = −3 opposes SE, but |−3| < +8 → net effect = +5 (Inferior, NOT Giffen; demand still rises).",
+            "Good C: IE = −7 opposes SE and |−7| > +4 → net effect = −3 (Giffen good; demand falls when price drops)."
+          ],
+          "ans": "A = Normal (+9), B = Inferior non-Giffen (+5), C = Giffen (−3)."
+        }
+      ],
+      "twists": [
+        "Raw MU vs MU per rupee: examiners give MUx > MUy while Px is more than double Py so MUx/Px < MUy/Py — always divide by price before choosing.",
+        "Inferior ≠ Giffen in decomposition questions: a negative income effect only makes a good inferior; it becomes Giffen ONLY if |IE| > |SE|.",
+        "Nominal scaling illusion: doubling all prices AND income simultaneously rotates nothing and shifts nothing — the budget line stays put.",
+        "Hicks vs Slutsky phrasing: Hicks holds UTILITY constant (tangent to original IC); Slutsky holds the ORIGINAL BUNDLE affordable (pivot through original point).",
+        "Total Utility peak vs falling MU: diminishing marginal utility still pushes Total Utility UP as long as MU > 0; TU peaks only when MU = 0."
+      ]
     },
     "ECO-03": {
       "title": "Production & Cost Curves (Law of Variable Proportions, Returns to Scale, Isoquants)",
-      "plain": "Adding workers to a fixed factory helps at first, then helps less and less. That single fact gives cost curves their U shape.",
+      "plain": "In the short run, adding variable workers to a fixed factory first speeds up output (division of labour), then crowds the machines (diminishing returns). That single hump in productivity flips upside-down to create the U-shape of short-run cost curves.",
       "lesson": [
         "Short run: at least one input is fixed (the factory). Long run: everything can change.",
         "Add workers to one small kitchen. At first output jumps, then each new cook adds less, then they get in each other's way. These are the three stages of variable proportions.",
@@ -517,12 +598,12 @@
         }
       ],
       "notes": [
-        "Law of variable proportions is SHORT run: one input varies. Returns to scale is LONG run: all inputs vary.",
-        "Stage II, from maximum average product to zero marginal product, is where a rational firm works.",
-        "MC cuts both AVC and AC at their lowest points. AFC falls all the time and never touches zero.",
-        "Long-run average cost is the envelope of short-run curves. It falls with economies of scale and rises with diseconomies.",
-        "Shutdown: in the short run stop if price is below AVERAGE VARIABLE cost. In the long run exit if price is below average cost.",
-        "Economic profit deducts implicit cost too. Normal profit means zero economic profit."
+        "Time-horizon distinction: Law of Variable Proportions is SHORT RUN (one input fixed, others vary); Returns to Scale is LONG RUN (all inputs scaled proportionally). For Cobb-Douglas Q = A·Lᵃ·Kᵇ, add exponents (a+b > 1 IRS, = 1 CRS, < 1 DRS).",
+        "Three stages of production: Stage I ends where AP peaks (MP = AP); Stage II runs from max AP down to MP = 0 (max TP) — the ONLY rational operating stage; Stage III has negative MP (overcrowding).",
+        "Average–marginal tug-of-war: whether for product (MP vs AP) or cost (MC vs AC/AVC), the marginal curve pulls the average up when above it and down when below it — so marginal always crosses average at its exact turning point.",
+        "Fixed cost rule: AFC = TFC ÷ Q falls continuously (rectangular hyperbola) and approaches but NEVER reaches zero. Fixed cost does NOT affect MC at all, so the vertical gap between ATC and AVC equals AFC and shrinks as output rises.",
+        "Short-run shutdown vs long-run exit: keep running at a loss in the short run whenever P ≥ AVC (every rupee above AVC pays part of unavoidable fixed cost). Shut down if P < AVC. Exit in the long run if P < ATC.",
+        "Accounting vs economic profit: economic profit deducts BOTH explicit cash costs and implicit opportunity costs (owner's time, forgone capital return). Zero economic profit still means normal profit is earned."
       ],
       "numbers": [
         [
@@ -721,11 +802,53 @@
           "At Q = 10, average cost = marginal cost = ₹30."
         ],
         "ans": "Break-even price ₹30. Average variable cost is 10 + Q, so the firm keeps running at any price above ₹10."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — TP, MP, AP Pull Rule & Stage Identification",
+          "q": "Five workers produce 100 units. Hiring a 6th worker raises total output to 114 units. Compute AP₅, MP₆, and AP₆, and state the direction of AP and the production stage.",
+          "steps": [
+            "Initial average product: AP₅ = 100 ÷ 5 = 20 units/worker.",
+            "Marginal product of 6th worker: MP₆ = TP₆ − TP₅ = 114 − 100 = 14 units.",
+            "New average product: AP₆ = 114 ÷ 6 = 19 units/worker. Because MP₆ (14) < AP₅ (20), the marginal worker pulls the average down.",
+            "Since AP is falling while MP is still positive (14 > 0), total product is rising and the firm is operating in Stage II (rational zone)."
+          ],
+          "ans": "AP falls from 20 to 19 because MP = 14 is below AP; the firm is in Stage II."
+        },
+        {
+          "title": "Variation 2 — Minimum ATC & MC Intersection Math (Plus Discrete MC)",
+          "q": "A firm's total cost is TC = 200 + 10Q + 2Q². Find the output where ATC is minimised, verify MC = ATC there, and separately compute discrete MC when TC rises from ₹500 (at Q=10) to ₹530 (at Q=11).",
+          "steps": [
+            "Split TC: TFC = 200, TVC = 10Q + 2Q², so ATC = 200/Q + 10 + 2Q and AVC = 10 + 2Q.",
+            "Differentiate TC to get MC = 10 + 4Q (note fixed cost 200 vanishes from MC!).",
+            "Set MC = ATC (minimum ATC condition): 10 + 4Q = 200/Q + 10 + 2Q → 2Q = 200/Q → Q² = 100 → Q = 10 units.",
+            "Verify both at Q = 10: ATC = 20 + 10 + 20 = ₹50; MC = 10 + 40 = ₹50. (Discrete check: MC₁₁ = TC₁₁ − TC₁₀ = 530 − 500 = ₹30.)"
+          ],
+          "ans": "Minimum ATC occurs at Q = 10 units where ATC = MC = ₹50. Discrete MC₁₁ = ₹30."
+        },
+        {
+          "title": "Variation 3 — Short-Run Shutdown vs Produce-at-a-Loss Math",
+          "q": "A competitive firm sells 100 units at P = ₹40 while AVC = ₹35 and ATC = ₹48. Compare total loss if it keeps producing versus shutting down in the short run.",
+          "steps": [
+            "Recover fixed cost per unit: AFC = ATC − AVC = 48 − 35 = ₹13 → Total Fixed Cost (TFC) = ₹13 × 100 = ₹1,300.",
+            "If producing: Revenue = ₹40 × 100 = ₹4,000; Total Cost = ₹48 × 100 = ₹4,800 → Loss = ₹800.",
+            "If shutting down: Revenue = ₹0; Variable Cost = ₹0; but TFC of ₹1,300 is still owed → Loss = ₹1,300.",
+            "Decision check: P (₹40) > AVC (₹35), so producing contributes ₹5 × 100 = ₹500 toward fixed costs, cutting loss from ₹1,300 to ₹800."
+          ],
+          "ans": "Keep producing in the short run and accept the ₹800 loss (₹500 better than shutting down)."
+        }
+      ],
+      "twists": [
+        "MC rising ≠ AC rising: AC keeps falling even while MC climbs as long as MC stays BELOW AC. AC turns upward only AFTER MC crosses above it.",
+        "Diminishing returns ≠ negative output: when MP falls but stays positive, Total Product still rises at a slower pace. TP falls only in Stage III (MP < 0).",
+        "Short-run loss ≠ shutdown: compare P against AVC (NOT ATC). Fixed cost is sunk in the short run, so producing beats shutting down whenever P > AVC.",
+        "AFC asymptote trap: AFC = TFC/Q shrinks forever as Q grows, so ATC and AVC converge closer together — but AFC never hits zero.",
+        "Envelope curve tangency: the long-run average cost curve (LRAC) is tangent to each SRAC curve, touching the minimum point of ONLY the single SRAC at minimum efficient scale."
+      ]
     },
     "ECO-04": {
       "title": "Market Structures (Perfect Comp, Monopoly, Monopolistic, Oligopoly/Kinked Demand)",
-      "plain": "The fewer the rivals, the more a firm can set its own price. This topic runs from many tiny sellers with no power to a single seller with a lot.",
+      "plain": "Market structure determines how much price power a seller holds. With many rivals selling identical goods, price is forced down to marginal cost. As rivals disappear, the firm must cut price to sell more — so marginal revenue lags below price and society loses some mutually beneficial trades (deadweight loss).",
       "lesson": [
         "Markets differ by the number of sellers and how alike their goods are. That decides who sets the price.",
         "Every firm, in any market, earns the most where marginal revenue = marginal cost (MR = MC).",
@@ -752,12 +875,12 @@
         }
       ],
       "notes": [
-        "Every firm maximises profit where MR = MC, with MC rising. Under perfect competition price = MR = AR.",
-        "Long run: perfect competition and monopolistic competition both earn zero economic profit. Only perfect competition reaches minimum average cost.",
-        "Monopoly has no supply curve. It always works in the ELASTIC part of demand, because MR must be positive.",
-        "Kinked demand (Sweezy): rivals match price cuts but ignore rises. Demand is elastic above the kink, inelastic below, and MR has a GAP, so price stays rigid.",
-        "Cournot firms choose output, Bertrand firms choose price, and in Stackelberg one firm leads.",
-        "Price discrimination needs market power, separate markets, different elasticities and no resale."
+        "Universal profit rule: set MR = MC (with MC cutting MR from below). Then read price off the DEMAND (AR) curve — never set P = MC unless the firm is a perfect competitor.",
+        "Perfect vs Monopolistic competition in the long run: BOTH settle at zero economic profit (P = ATC). Only perfect competition produces at minimum ATC and P = MC; monopolistic competition keeps excess capacity with P > MC.",
+        "Monopoly pricing rule: MR = P(1 − 1/|Ed|), so monopoly ALWAYS operates in the elastic range (|Ed| > 1) where MR > 0, has NO supply curve, and sets markup according to the Lerner Index (P − MC)/P = 1/|Ed|.",
+        "Kinked demand curve (Sweezy oligopoly): rivals MATCH price cuts (steep/inelastic lower demand) and IGNORE price rises (flat/elastic upper demand). That creates a vertical GAP in MR at the current price — explaining price rigidity, not how price was first set.",
+        "Strategic oligopoly models: Cournot chooses quantities simultaneously, Bertrand chooses prices simultaneously (with identical goods, price crashes to MC even with 2 firms — Bertrand paradox), Stackelberg has a first-mover leader.",
+        "Price discrimination conditions & market concentration: requires market power, separable markets, DIFFERENT demand elasticities, and no arbitrage/resale. Herfindahl-Hirschman Index (HHI) sums squared percentage market shares (0 to 10,000)."
       ],
       "numbers": [
         [
@@ -978,11 +1101,51 @@
           "Under competition P = 20 and Q = 40."
         ],
         "ans": "Deadweight loss = ½ × 40 × 20 = ₹400."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Perfect Competition vs Monopoly Markup & Lerner Index",
+          "q": "Part A: A competitive firm faces P = ₹50, MC = 10 + 2Q, and ATC = ₹45 at optimal output. Part B: A monopolist has constant MC = ₹40 and faces demand elasticity Ed = −2. Part C: Find the Lerner index when P = ₹50, MC = ₹40.",
+          "steps": [
+            "Part A (PC): P = MC → 50 = 10 + 2Q → 2Q = 40 → Q = 20 units. Short-run profit = (P − ATC) × Q = (50 − 45) × 20 = ₹100.",
+            "Part B (Monopoly): Use MR = P(1 − 1/|Ed|) = MC → P(1 − 1/2) = 40 → 0.5P = 40 → P = ₹80 (double marginal cost!). Lerner check: (80 − 40) ÷ 80 = 0.50 = 1/2.",
+            "Part C (Lerner): L = (P − MC) ÷ P = (50 − 40) ÷ 50 = 0.20 (implies local |Ed| = 1 ÷ 0.20 = 5)."
+          ],
+          "ans": "PC: Q = 20, profit = ₹100. Monopoly: P = ₹80 (L = 0.50). When P = ₹50 & MC = ₹40, L = 0.20."
+        },
+        {
+          "title": "Variation 2 — Kinked Demand Curve & Vertical MR Gap",
+          "q": "An oligopolist faces a kink at P = ₹60, Q = 20: above the kink P = 80 − Q (elastic); below the kink P = 140 − 4Q (inelastic). Find the MR gap and test what happens if MC rises from ₹10 to ₹30.",
+          "steps": [
+            "Confirm kink point: upper P(20) = 80 − 20 = ₹60; lower P(20) = 140 − 4(20) = ₹60.",
+            "Double the slope of each linear segment to get MR: upper MR = 80 − 2Q; lower MR = 140 − 8Q.",
+            "Evaluate both MRs at Q = 20: upper MR = 80 − 40 = ₹40; lower MR = 140 − 160 = −₹20.",
+            "MR gap spans [−₹20, +₹40]. Both MC = ₹10 and MC = ₹30 pass strictly inside that vertical gap, so optimal Q stays 20 and P stays ₹60."
+          ],
+          "ans": "MR drops vertically from ₹40 to −₹20; raising MC from ₹10 to ₹30 leaves P = ₹60 and Q = 20 unchanged."
+        },
+        {
+          "title": "Variation 3 — Linear Monopoly Outcome & Herfindahl-Hirschman Index (HHI)",
+          "q": "A monopolist faces P = 100 − 2Q and constant MC = ₹20. Compare with competitive output. Separately, compute HHI for four firms holding 40%, 30%, 20% and 10% market shares.",
+          "steps": [
+            "Linear monopoly: TR = 100Q − 2Q² → MR = 100 − 4Q. Set MR = MC: 100 − 4Q = 20 → Q = 20 units, P = 100 − 40 = ₹60 (vs competitive P = ₹20, Q = 40).",
+            "Square each percentage share for HHI: 40² + 30² + 20² + 10² = 1,600 + 900 + 400 + 100 = 3,000.",
+            "Benchmark HHI: 0 approaches atomistic competition; 10,000 is pure monopoly (100²). HHI = 3,000 signals high concentration."
+          ],
+          "ans": "Monopoly: Q = 20, P = ₹60 (half competitive output). HHI = 3,000."
+        }
+      ],
+      "twists": [
+        "Reading P off MR instead of Demand: after solving MR = MC for Q, plug Q back into the DEMAND equation P(Q) — plugging into MR gives ₹20 instead of ₹60.",
+        "Inelastic monopoly trap: a monopolist can NEVER maximise profit where |Ed| < 1 because MR is negative (cutting output raises revenue AND cuts cost).",
+        "Kinked demand origin myth: Sweezy's model explains why an existing price stays RIGID when MC moves slightly; it does NOT explain how the ₹60 price was determined initially.",
+        "Monopolistic long-run efficiency: zero economic profit does NOT mean efficient — excess capacity persists because tangency occurs on the downward-sloping portion of ATC (P > MC).",
+        "Lerner index denominator: divide (P − MC) by PRICE, not by MC (a classic distractor gives (50−40)/40 = 0.25 instead of (50−40)/50 = 0.20)."
+      ]
     },
     "ECO-05": {
       "title": "National Income Accounting (GDP, GNP, NDP, NNP, Real vs Nominal, 3 Methods)",
-      "plain": "National income adds up everything a country produces in a year. The different names (GDP, GNP, NNP) only change whose output counts and whether wear and tear and taxes are taken out.",
+      "plain": "National income counts the market value of newly produced final goods and services once — no flour plus bread, no pensions, no used houses. All eight aggregates (GDP/GNP/NDP/NNP at Market Price or Factor Cost) are just three toggle switches away from one another.",
       "lesson": [
         "GDP is the value of all final goods and services made inside a country in a year. Count the bread, not also the flour in it.",
         "Three ways give the same answer: add value at each stage, add incomes (wages, rent, interest, profit), or add spending (C + I + G + exports − imports).",
@@ -999,13 +1162,13 @@
         }
       ],
       "notes": [
-        "GDP is final output produced WITHIN the country. GNP adds net factor income from abroad.",
-        "Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes (indirect taxes − subsidies).",
-        "National income = NNP at factor cost.",
-        "Left out: intermediate goods, second-hand sales, transfer payments, share trading and unpaid housework. Broker commission IS counted.",
-        "India's new GDP series uses base 2022–23, released on 27 February 2026. India's headline growth uses GDP at market prices; GVA is at basic prices.",
-        "Three methods give one GDP: production (value added), income (wages, rent, interest, profit, mixed income) and expenditure.",
-        "Use value ADDED, not value of output, to avoid counting intermediate goods twice."
+        "Three toggle switches (apply in any order): (1) Gross − Depreciation = Net; (2) Domestic + NFIA = National; (3) Market Price − Net Indirect Taxes (Indirect Taxes − Subsidies) = Factor Cost.",
+        "Three equivalent methods: Production (sum Value Added = output − intermediate inputs), Income (wages + rent + interest + profit + mixed income), and Expenditure (C + I + G + X − M).",
+        "India's headline growth uses GDP at market prices with base year 2022–23 (released 27 February 2026). Convert GVA at basic prices to GDP by adding product taxes and subtracting product subsidies.",
+        "Exclusion rule: omit intermediate goods, second-hand sales, pure transfer payments (pensions, scholarships), unpaid housework, and share trades. DO include current-year services like brokerage commissions and unsold inventory buildup.",
+        "Real vs Nominal GDP: Nominal uses current prices; Real strips out inflation via base-year prices (Real = Nominal ÷ Deflator × 100). Exact real growth is (1 + nominal) ÷ (1 + deflator inflation) − 1.",
+        "Value-added & stock rule: unsold goods added to inventory THIS year count as Investment (I) inside GDP — so total output equals final sales plus net change in stocks.",
+        "Household income bridge: National Income (NNP at FC) minus undistributed corporate profits, corporate tax and social security contributions, plus transfer payments = Personal Income; subtract personal direct taxes to get Personal Disposable Income (PDI)."
       ],
       "numbers": [
         [
@@ -1214,11 +1377,52 @@
           "Real GDP = 300 ÷ 120 × 100 = 250."
         ],
         "ans": "National income 240; real GDP 250."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Three Switches (GDP → NNP at FC) & GVA-to-GDP Bridge",
+          "q": "GDP at market price is 1,000, depreciation 80, net indirect taxes 60, and NFIA −20. Find NDP_MP, GNP_MP, NNP_MP and National Income (NNP_FC). Separately, GVA at basic prices is ₹280 L Cr, product taxes ₹30 L Cr, product subsidies ₹10 L Cr — find GDP.",
+          "steps": [
+            "Gross → Net: NDP_MP = 1,000 − 80 = 920.",
+            "Domestic → National: GNP_MP = 1,000 + (−20) = 980; NNP_MP = 920 + (−20) = 900.",
+            "Market Price → Factor Cost: NNP_FC (National Income) = 900 − 60 = 840.",
+            "India GVA → GDP bridge: GDP = GVA_BP + Product Taxes − Product Subsidies = 280 + 30 − 10 = ₹300 L Cr."
+          ],
+          "ans": "NDP_MP = 920, GNP_MP = 980, NNP_MP = 900, National Income (NNP_FC) = 840; GDP from GVA = ₹300 L Cr."
+        },
+        {
+          "title": "Variation 2 — Value Added (with Stock Change) & Exact GDP Deflator",
+          "q": "Farmer sells wheat ₹100 to miller; miller sells flour ₹160 to baker; baker sells bread ₹250 to households and holds ₹10 of flour left in stock. Find GDP contribution. Separately, Nominal GDP rises from 200 to 231 as deflator moves from 100 to 110 — find exact real growth.",
+          "steps": [
+            "Value Added check: Farmer = ₹100; Miller = 160 − 100 = ₹60; Baker = (250 + 10 closing stock) − 160 = ₹100. Sum = 100 + 60 + 100 = ₹260.",
+            "Final-output cross-check: final bread sales (₹250) + rise in inventory (₹10) = ₹260.",
+            "Deflator check: Real GDP₀ = 200 ÷ 1.00 = 200; Real GDP₁ = 231 ÷ 1.10 = 210.",
+            "Exact real growth = (210 − 200) ÷ 200 = +5.0% (note subtracting 15.5% − 10% = 5.5% overstates exact growth!)."
+          ],
+          "ans": "GDP contribution = ₹260; exact real GDP growth = 5.0%."
+        },
+        {
+          "title": "Variation 3 — National Income → Personal Disposable Income (PDI)",
+          "q": "National income is 1,000, undistributed corporate profit 120, corporate tax 80, social security contributions 50, transfer payments 90 and personal direct taxes 140. Compute Personal Income and PDI.",
+          "steps": [
+            "Start with National Income (earned) = 1,000. Remove income earned by corporations/funds that never reaches households: −120 − 80 − 50 = 750.",
+            "Add transfer payments received by households without producing current output: 750 + 90 = 840 (Personal Income).",
+            "Subtract personal direct taxes to find spendable/saveable income: 840 − 140 = 700 (Personal Disposable Income)."
+          ],
+          "ans": "Personal Income = 840; Personal Disposable Income (PDI) = 700."
+        }
+      ],
+      "twists": [
+        "NFIA sign for India: net factor income from abroad is NEGATIVE for India (foreign investors earn more in India than Indians remit from factor income abroad), so GNP < GDP.",
+        "Transfer payments vs G: government salaries buy services (IN G and GDP); pensions and farm cash transfers buy nothing (OUT of GDP, though IN Personal Income).",
+        "Imports cancel out: buying an imported car raises Consumption (+C) and raises Imports (+M), so C + I + G + X − M leaves domestic GDP completely unchanged.",
+        "Subtraction shortcut trap: when inflation or nominal growth is large (e.g., 15.5% nominal, 10% deflator), use (1 + nom)/(1 + π) − 1 rather than nom − π.",
+        "Old house vs broker fee: the resale price of an existing house is excluded, but the broker's current-year commission IS new output and enters GDP."
+      ]
     },
     "ECO-06": {
       "title": "Classical vs Keynesian Theory of Output & Employment (MPC, Multiplier, Paradox of Thrift)",
-      "plain": "Classical economists trusted markets to bring back full employment. Keynes said spending can stay too low for years, so the Government may have to step in, and each rupee it spends is re-spent several times.",
+      "plain": "Classical economists assume flexible wages keep everyone employed automatically (supply creates its own demand). Keynes argues sticky wages let spending fall short for years — and when government injects ₹1 of spending, each recipient re-spends a fraction (MPC), turning one injection into a much larger chain of income.",
       "lesson": [
         "Classical view: prices and wages adjust quickly, so the economy returns to full employment by itself. Supply creates its own demand (Say's law).",
         "Keynes, after the 1930s: wages do not fall easily, and people may simply not spend. Output then settles where demand is, even with many jobless.",
@@ -1235,14 +1439,14 @@
         }
       ],
       "notes": [
-        "Classical: Say's law, flexible wages and prices, full employment, vertical aggregate supply. Money affects only prices.",
-        "Keynes: effective demand decides output; wages are sticky; equilibrium can sit below full employment.",
-        "Multiplier = 1 ÷ (1 − MPC). A tax or import leakage makes it smaller.",
-        "Government spending has a bigger multiplier than an equal tax cut, because part of the tax cut is saved.",
-        "Paradox of thrift: if everyone tries to save more, income falls and total saving may not rise.",
-        "Inflationary gap: demand exceeds full-employment output. Deflationary gap: demand falls short.",
-        "Consumption function: C = a + bY. 'a' is spending at zero income and 'b' is MPC, between 0 and 1.",
-        "At equilibrium, planned spending equals output, and saving plus taxes plus imports equals investment plus government spending plus exports."
+        "Classical vs Keynesian baseline: Classical AS is vertical (Say's law, flexible wages, money moves only prices). Keynesian AS is flat in a slump (sticky wages, effective demand determines output and unemployment can persist).",
+        "Spending vs tax multiplier intuition: ₹1 of government spending buys ₹1 of output in round 1 before multiplying; ₹1 of tax cut loses MPS in round 1 to saving — so the lump-sum tax multiplier is always 1 smaller in magnitude and negative (−MPC/MPS).",
+        "Balanced-budget rule: raising G and lump-sum taxes by the same ₹X adds k·X and subtracts (k−1)·X, leaving net ΔY = +1·X (multiplier = 1).",
+        "Real-world leakages shrink the multiplier: income tax rate t leaves only (1 − t) disposable to spend, and import propensity m leaks demand abroad. Full formula: 1 ÷ [1 − MPC(1 − t) + m].",
+        "Consumption function C = a + bY: 'a' is autonomous spending at zero income; 'b' is MPC (0 < b < 1). Because of fixed 'a', APC = C/Y = a/Y + b falls as income rises while MPC stays constant.",
+        "Paradox of thrift: when all households try to save more at once while investment stays fixed, lower spending cuts total income until planned saving matches fixed investment again — leaving aggregate saving unchanged or lower.",
+        "Equilibrium condition in an open economy with government: Y = C + I + G + X − M, which is identically equal to leakages = injections (S + T + M = I + G + X).",
+        "Inflationary vs deflationary gap: close an output gap by dividing the GAP by the relevant multiplier (ΔG = Gap ÷ k), never by spending the full gap amount."
       ],
       "numbers": [
         [
@@ -1268,7 +1472,7 @@
         [
           "MPC + MPS",
           "1",
-          "Always"
+          "Every extra ₹1 of disposable income is either spent or saved"
         ],
         [
           "Classical aggregate supply",
@@ -1446,11 +1650,52 @@
           "Spending and tax both up by 100: 500 − 400 = ₹100 crore."
         ],
         "ans": "With a 25% income tax the multiplier drops to 1 ÷ (1 − 0.6) = 2.5."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Spending, Tax & Balanced-Budget Multipliers (Matches Quant Lab M8)",
+          "q": "With MPC = 0.75 (closed economy, lump-sum taxes), find the spending multiplier, tax multiplier, balanced-budget multiplier, and impact of a ₹100 Cr lump-sum tax hike.",
+          "steps": [
+            "MPS = 1 − MPC = 1 − 0.75 = 0.25.",
+            "Spending multiplier: k = 1 ÷ MPS = 1 ÷ 0.25 = 4.00x (each +₹100 Cr of G raises Y by ₹400 Cr).",
+            "Lump-sum tax multiplier: kT = −MPC ÷ MPS = −0.75 ÷ 0.25 = −3.00x (so a ₹100 Cr tax hike cuts Y by ₹300 Cr).",
+            "Balanced-budget multiplier: k + kT = 4.00 + (−3.00) = 1.00x (+₹100 Cr G & +₹100 Cr T together raise Y by ₹100 Cr)."
+          ],
+          "ans": "k = 4.00x, kT = −3.00x (tax hike ₹100 Cr → ΔY = −₹300 Cr), balanced-budget multiplier = 1.00x."
+        },
+        {
+          "title": "Variation 2 — Open-Economy Multiplier with Proportional Tax & Imports",
+          "q": "MPC = 0.80, proportional income tax rate t = 25%, and marginal propensity to import m = 0.10. Government spending increases by ₹150 Cr. Find the rise in equilibrium income.",
+          "steps": [
+            "Effective domestic re-spending fraction per ₹1 of income: MPC × (1 − t) − m = 0.80 × (1 − 0.25) − 0.10 = 0.60 − 0.10 = 0.50.",
+            "Open-economy multiplier: k_open = 1 ÷ (1 − 0.50) = 1 ÷ 0.50 = 2.00x (down sharply from 5.00x with no leakages!).",
+            "Equilibrium income change: ΔY = 2.00 × ₹150 Cr = ₹300 Cr."
+          ],
+          "ans": "Multiplier = 2.00x; income rises by ₹300 Cr."
+        },
+        {
+          "title": "Variation 3 — Closing a Deflationary Output Gap (With Proportional Tax)",
+          "q": "Actual output is 500 below full employment. MPC = 0.75 and income tax rate t = 20%. How much extra government spending closes the gap at fixed prices?",
+          "steps": [
+            "Include tax leakage in multiplier: k = 1 ÷ [1 − 0.75 × (1 − 0.20)] = 1 ÷ (1 − 0.60) = 1 ÷ 0.40 = 2.50x.",
+            "Required fiscal injection: ΔG = Output Gap ÷ k = 500 ÷ 2.50 = 200.",
+            "Common trap check: ignoring the 20% tax uses k = 4 and gives 500 ÷ 4 = 125 — leaving the gap under-filled!"
+          ],
+          "ans": "Extra government spending required = 200 (not 125)."
+        }
+      ],
+      "twists": [
+        "Tax multiplier −1 rule & sign: for MPC = 0.75, k = 4 and kT = −3 (always one smaller in absolute value, and negative for a tax HIKE). A tax cut gives +3, still smaller than G (+4).",
+        "Balanced budget ≠ zero impact: equal rises in G and lump-sum T still boost income by +1 × ΔG (under a proportional tax, the balanced-budget multiplier drops slightly below 1).",
+        "Proportional tax trap in gap questions: never default to 1/(1 − MPC) if an income tax rate t or import share m appears anywhere in the stem.",
+        "APC vs MPC distinction: at C = 50 + 0.8Y and Y = 500, C = 450 so APC = 0.90 while MPC = 0.80 — they match only when autonomous consumption a = 0.",
+        "Full-employment boundary: the Keynesian real-output multiplier works only with idle capacity; at full employment, extra spending drives prices up instead of real GDP."
+      ],
+      "labMod": "m8"
     },
     "ECO-07": {
       "title": "IS-LM Model & Monetary-Fiscal Policy Effectiveness (Crowding Out, Liquidity Trap)",
-      "plain": "IS shows where spending matches output; LM shows where money demand matches money supply. Where they cross gives income and the interest rate, so you can see what tax, spending or money changes do.",
+      "plain": "IS tracks the goods market (lower interest rates spur investment and output) and LM tracks the money market (higher output demands more cash, pushing rates up when money is fixed). Their crossing sets both Y and r together — showing immediately when fiscal policy crowds out private spending or when a liquidity trap neutralises monetary policy.",
       "lesson": [
         "This model finds the income (Y) and interest rate (r) at which both the goods market and the money market are in balance.",
         "IS curve (goods): a lower interest rate means more investment and so more income. It slopes down.",
@@ -1472,12 +1717,12 @@
         }
       ],
       "notes": [
-        "IS shows goods-market equilibrium and slopes DOWN. LM shows money-market equilibrium and slopes UP.",
-        "Fiscal expansion moves IS right: income and interest rate both rise. Monetary expansion moves LM right (down): income rises and the rate falls.",
-        "Liquidity trap: LM is HORIZONTAL. People hold any extra money, so monetary policy fails and fiscal policy has its full multiplier with no crowding out.",
-        "Classical range: LM is VERTICAL. Fiscal policy only raises interest rates (full crowding out); monetary policy is fully effective.",
-        "Monetary policy also fails if investment ignores interest rates (vertical IS).",
-        "Crowding out: higher rates from government borrowing reduce private investment."
+        "Curve slopes & equilibrium: IS slopes DOWN (goods market: lower r → higher I → higher Y); LM slopes UP (money market: higher Y → higher money demand → higher r). Points right of IS mean excess SUPPLY of goods; points right of LM mean excess DEMAND for money.",
+        "Policy shifts: Fiscal expansion (G↑ or T↓) shifts IS RIGHT → Y↑, r↑ (partial crowding out). Monetary expansion (M↑ or bond purchase) shifts LM RIGHT → Y↑, r↓. Higher price level P or higher money demand shifts LM LEFT.",
+        "Liquidity trap (horizontal LM): near zero/floor interest rates, people hoard extra cash willingly. Extra money supply does NOT lower r → monetary policy fails completely, while fiscal policy gets its FULL multiplier (zero crowding out).",
+        "Classical range (vertical LM): money demand ignores r (fixed velocity). Fiscal expansion pushes r straight up and crowds out private investment rupee-for-rupee (zero ΔY); monetary policy achieves maximum impact.",
+        "Vertical IS (interest-insensitive investment): cheaper money fails to trigger investment, so monetary policy fails while fiscal policy works with ZERO crowding out.",
+        "Policy-mix rule: pairing fiscal tightening (IS left) with monetary easing (LM right) DEFINITELY lowers the interest rate r, while the net effect on income Y depends on which shift is larger."
       ],
       "numbers": [
         [
@@ -1703,11 +1948,51 @@
           "Without a rise in r, income would reach 920."
         ],
         "ans": "Income rises by 80, not 120: crowding out costs 40."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — IS-LM Equilibrium & Monetary Expansion Shift",
+          "q": "Initially IS: Y = 900 − 25r and LM: Y = 300 + 25r. An open-market bond purchase shifts LM right by 100 to Y = 400 + 25r. Find initial and new (Y, r).",
+          "steps": [
+            "Initial equilibrium: 900 − 25r = 300 + 25r → 600 = 50r → r = 12%; Y = 900 − 25(12) = 600.",
+            "After LM shifts right: 900 − 25r = 400 + 25r → 500 = 50r → r = 10%.",
+            "Plug r = 10% back into either curve: Y = 900 − 25(10) = 650 (and 400 + 25(10) = 650)."
+          ],
+          "ans": "Moves from (Y = 600, r = 12%) to (Y = 650, r = 10%). Note income rose by only half the 100 LM shift."
+        },
+        {
+          "title": "Variation 2 — Fiscal Expansion, Crowding Out & Monetary Accommodation",
+          "q": "IS: Y = 1,000 − 20r and LM: Y = 400 + 40r. Fiscal expansion shifts IS right by 120 to Y = 1,120 − 20r. Measure crowding out and the bond purchase (LM shift) needed to prevent it.",
+          "steps": [
+            "Initial point: 1,000 − 20r = 400 + 40r → 600 = 60r → r = 10%, Y = 800.",
+            "After fiscal push: 1,120 − 20r = 400 + 40r → 720 = 60r → r = 12%, Y = 880.",
+            "Without rate rise (at r = 10%), IS₁ would give Y = 1,120 − 200 = 920. Actual Y = 880 → private investment crowded out = 920 − 880 = 40.",
+            "To hold r = 10% and reach Y = 920, RBI buys bonds to shift LM right by 120 (from 400 + 40r to 520 + 40r)."
+          ],
+          "ans": "Y rises by 80 (from 800 to 880), crowding out = 40. An LM shift of +120 eliminates crowding out."
+        },
+        {
+          "title": "Variation 3 — Boundary Cases: Liquidity Trap vs Classical Vertical LM",
+          "q": "Using the same IS shift (Y = 1,000 − 20r → 1,120 − 20r) starting at (Y = 800, r = 10%), compare fiscal impact under (a) Liquidity Trap (LM flat at r = 10%) vs (b) Classical Range (LM vertical at Y = 800).",
+          "steps": [
+            "(a) Liquidity trap: r cannot rise above 10%, so Y jumps straight along r = 10% from 800 to 1,120 − 20(10) = 920. ΔY = +120, crowding out = 0.",
+            "(b) Classical vertical LM: Y is locked at 800. Solve 1,120 − 20r = 800 → 20r = 320 → r = 16%. ΔY = 0, crowding out = 120 (complete).",
+            "Policy takeaway: monetary policy is powerless in the trap (and if IS is vertical), while fiscal policy is powerless when LM is vertical."
+          ],
+          "ans": "Trap: ΔY = +120, r = 10% (zero crowding out). Classical: ΔY = 0, r = 16% (full crowding out)."
+        }
+      ],
+      "twists": [
+        "Crowding-out direction trap: crowding out is ZERO (not maximum!) in a liquidity trap because r never rises; it is COMPLETE (100%) on the vertical classical LM.",
+        "Fiscal vs monetary rate effect: BOTH expansions raise output Y, but fiscal expansion RAISES r while monetary expansion LOWERS r.",
+        "Steep LM vs steep IS: a vertical LM cripples fiscal policy, whereas a vertical IS cripples monetary policy — examiners swap the two labels regularly.",
+        "Off-curve disequilibrium: a point to the RIGHT of IS has excess SUPPLY of goods (too much Y for that r); a point to the RIGHT of LM has excess DEMAND for money.",
+        "Mixed policy certainty: fiscal tightening + monetary easing guarantees r FALLS, while Y is ambiguous; reverse pair guarantees r RISES, Y ambiguous."
+      ]
     },
     "ECO-08": {
       "title": "Consumption & Investment Functions (Keynes AIH, Friedman PIH, Modigliani LCH, Tobin's q)",
-      "plain": "What makes people spend and firms invest? The theories differ on whether today's income, lifetime income, interest rates or share prices matter most.",
+      "plain": "Household spending depends on which income horizon people trust — today's paycheque (Keynes), typical lifetime earnings (Friedman/Modigliani), or keeping up with past peaks (Duesenberry). Firm investment hinges on whether expected return (MEC) clears the interest rate, or whether stock markets value assets above replacement cost (Tobin's q).",
       "lesson": [
         "What decides how much we spend? Keynes: today's income. As income rises, we spend more, but not all of the rise. So the share spent (APC) falls.",
         "Later data showed the share stays steady in the long run. Three theories explain this.",
@@ -1717,13 +2002,14 @@
         "Tobin's q = market value of the firm ÷ cost of replacing its assets. Above 1: building new is worthwhile. Accelerator: investment follows the CHANGE in demand."
       ],
       "notes": [
-        "Keynes (absolute income): consumption depends on CURRENT income, and APC falls as income rises.",
-        "Duesenberry (relative income): people copy neighbours and defend past living standards, the ratchet effect.",
-        "Friedman (permanent income): people spend from long-run expected income. Windfalls are mostly saved.",
-        "Modigliani (life cycle): borrow when young, save while working, dissave in retirement.",
-        "Keynes on investment: invest while the marginal efficiency of capital exceeds the interest rate.",
-        "Tobin's q = market value of installed capital ÷ replacement cost. Above 1, invest. In theory it is MARGINAL q that matters; what we observe is average q.",
-        "Permanent income and life cycle theories both explain Kuznets's finding: the average propensity to consume is stable in the long run though it falls across households at a point in time."
+        "Keynes Absolute Income Hypothesis (AIH): consumption moves with CURRENT disposable income (C = a + bY). Because autonomous spending 'a' is fixed, APC (= a/Y + b) falls as income rises while MPC (= b) stays constant.",
+        "Duesenberry Relative Income Hypothesis: spending tracks peers (demonstration effect) and resists falling when income drops, preserving past peak living standards (ratchet effect).",
+        "Friedman Permanent Income Hypothesis (PIH): households spend a steady fraction of long-run expected (permanent) income; transitory windfalls like a one-time bonus or lottery win are mostly saved.",
+        "Modigliani Life-Cycle Hypothesis (LCH): people smooth spending across life — borrowing when young, saving during peak earning years, and dissaving in retirement.",
+        "Kuznets puzzle solved: cross-section data shows richer households have lower APC (fits Keynes), yet long-run national APC stayed flat over decades — explained by both PIH and LCH because wealth and permanent income grow proportionally with aggregate income.",
+        "Keynesian MEC: invest whenever expected project return (marginal efficiency of capital, akin to IRR) exceeds the market interest rate.",
+        "Tobin's q = market value of installed capital ÷ replacement cost (q > 1: build new; q < 1: buy existing). Theory uses marginal q; data observes average q.",
+        "Simple accelerator principle: induced net investment = v × ΔY (depends on the CHANGE in demand, not its level). Even while output continues growing, slower growth causes net investment to fall."
       ],
       "numbers": [
         [
@@ -1932,11 +2218,50 @@
           "Tobin's q = 240 ÷ 200."
         ],
         "ans": "q = 1.2, above 1, so new investment adds value."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — APC, MPC, APS & MPS Along Keynes's Function",
+          "q": "Consumption is C = 100 + 0.8Y. Calculate C, APC, APS, MPC and MPS at Y = 500 and Y = 1,000.",
+          "steps": [
+            "At Y = 500: C = 100 + 0.8(500) = 500. Thus APC = 500 ÷ 500 = 1.00 and APS = 1 − 1.00 = 0.00 (saving S = 0).",
+            "At Y = 1,000: C = 100 + 0.8(1,000) = 900. Thus APC = 900 ÷ 1,000 = 0.90 and APS = 1 − 0.90 = 0.10 (saving S = 100).",
+            "Slope check: MPC = ΔC ÷ ΔY = (900 − 500) ÷ (1,000 − 500) = 0.80, and MPS = 1 − 0.80 = 0.20 (both constant everywhere!)."
+          ],
+          "ans": "APC falls from 1.00 to 0.90 (APS rises 0.00 → 0.10); MPC stays 0.80 (MPS stays 0.20)."
+        },
+        {
+          "title": "Variation 2 — Modigliani Life-Cycle Consumption vs Friedman PIH",
+          "q": "A 25-year-old has current wealth ₹100 L, expects ₹50 L/year for 20 remaining working years, and expects to live 40 more years (r = 0). Compute annual consumption under LCH, and contrast a one-time ₹10 L bonus vs a permanent ₹10 L/year raise under PIH.",
+          "steps": [
+            "Total lifetime resources (LCH) = Wealth + (Working years × Income) = 100 + (20 × 50) = ₹1,100 L.",
+            "Evenly smoothed annual consumption = ₹1,100 L ÷ 40 years left = ₹27.5 L/year (annual saving while working = ₹50 − ₹27.5 = ₹22.5 L).",
+            "PIH contrast: a permanent ₹10 L/year raise lifts permanent income by ₹10 L → annual spending rises sharply. A one-time ₹10 L bonus spreads across remaining lifetime (like wealth), so almost all of it is saved today."
+          ],
+          "ans": "LCH annual consumption = ₹27.5 L; under PIH, permanent raises lift spending far more than one-time bonuses."
+        },
+        {
+          "title": "Variation 3 — Tobin's q Valuation & Keynesian MEC Investment Rule",
+          "q": "Firm A has equity+debt market value ₹900 Cr and replacement cost ₹750 Cr. Firm B has market value ₹450 Cr and replacement cost ₹500 Cr. Separately, a project's MEC is 12% while market interest is 9%.",
+          "steps": [
+            "Firm A: q = Market Value ÷ Replacement Cost = 900 ÷ 750 = 1.20 (> 1 → stock market prices capacity above build cost → invest/build new).",
+            "Firm B: q = 450 ÷ 500 = 0.90 (< 1 → buying existing capacity via takeover is cheaper than building new plants).",
+            "MEC test: expected return (12%) > cost of funds (9%) → project adds value, so keep investing until MEC falls to 9%."
+          ],
+          "ans": "Firm A q = 1.20 (build new); Firm B q = 0.90 (acquire rather than build); MEC 12% > r 9% (invest more)."
+        }
+      ],
+      "twists": [
+        "Tobin's q numerator/denominator flip: q = MARKET value ÷ REPLACEMENT cost (NOT book value, and never replacement ÷ market). Falling share prices LOWER q.",
+        "Accelerator level vs change trap: if GDP stays high at ₹220 Cr with zero growth (ΔY = 0), induced net investment drops to ZERO — not to a peak.",
+        "Author-theory swap: Permanent Income = FRIEDMAN, Relative Income & ratchet = DUESENBERRY, Life Cycle = MODIGLIANI, Random Walk of Consumption = HALL.",
+        "Ratchet asymmetry: consumption climbs easily during booms and falls slowly during slumps — it does NOT work symmetrically in both directions.",
+        "Temporary tax cut puzzle: under PIH/LCH, a one-off rebate raises saving much more than spending, muting fiscal stimulus compared with Keynes's AIH."
+      ]
     },
     "ECO-09": {
       "title": "Money Supply (M0, M1, M2, M3, M4), Money Multiplier & Quantity Theory of Money",
-      "plain": "Banks lend out part of each deposit, and that loan becomes another deposit, so a little central bank money supports much more. The multiplier measures how much.",
+      "plain": "Central bank reserve money (M0) is only the seed. Every rupee deposited lets a bank hold a small fraction as reserves and lend out the rest, which becomes another bank's deposit. Cash hoarded outside banks and higher reserve ratios leak out of that loop and shrink the money multiplier.",
       "lesson": [
         "Money is what people accept for payment: cash plus bank deposits. RBI money (M0) is cash plus what banks keep with the RBI. Broad money (M3) adds all bank deposits.",
         "Banks create money. Deposit ₹100, the bank keeps ₹10 and lends ₹90. That ₹90 is deposited again, ₹81 is lent, and so on.",
@@ -1946,12 +2271,13 @@
         "Why hold money? Keynes: for daily needs, for safety, and to wait for better bond prices. The last depends on the interest rate: low rates, more cash held."
       ],
       "notes": [
-        "RBI's reserve money M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
-        "M1 is narrow money; M3 is broad money. Liquidity falls from M1 to M4.",
-        "The multiplier rises when people hold less cash and banks hold fewer reserves.",
-        "Fisher: MV = PT, with V and T stable, so prices follow money. Cambridge: M = kPY, where k = 1 ÷ V.",
-        "Keynes: money is demanded for transactions, precaution (both on income) and speculation (on the interest rate).",
-        "Friedman restated the quantity theory as a stable demand for money and called inflation \"always and everywhere a monetary phenomenon\"."
+        "RBI's reserve money (M0) = currency in circulation + bankers' deposits with RBI + other deposits with RBI. It is the monetary base, NOT part of M3.",
+        "Liquidity falls M1 → M4: M1 = currency with public + demand deposits + other RBI deposits; M2 = M1 + PO savings; M3 = M1 + bank time deposits; M4 = M3 + all PO deposits (excl. NSCs).",
+        "Interbank exclusion rule: money supply counts ONLY claims held by the public. Exclude interbank deposits everywhere to avoid double counting bank-to-bank balances.",
+        "Money multiplier intuition: (1 + c) ÷ (c + r), where c = currency/deposit ratio and r = reserves/deposit ratio. Both higher cash preference (c↑) and higher CRR/excess reserves (r↑) drain deposits and lower m.",
+        "Switching accounts effect: shifting ₹1 lakh from a demand deposit (or cash) to a fixed/time deposit cuts M1 immediately, raises time deposits equally, and leaves M3 UNCHANGED on day one.",
+        "Quantity Theory of Money: Fisher's MV = PT (growth rule %M + %V ≈ %P + %Y) links excess money growth directly to inflation when velocity V is stable. Cambridge cash-balance M = kPY (Marshall/Pigou) sets k = 1 ÷ V.",
+        "Keynes's liquidity preference: transactions and precautionary cash demand rise with INCOME; speculative demand varies inversely with the INTEREST rate (at very low rates, bond prices look high, so people wait in cash)."
       ],
       "numbers": [
         [
@@ -2160,11 +2486,53 @@
           "%M + %V = %P + %Y, so 10 + 0 = %P + 6."
         ],
         "ans": "Money supply ₹400; inflation about 4%."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Money Multiplier & Broad Money M3 (Matches Quant Lab M8)",
+          "q": "Public currency-to-deposit ratio c = 0.15, bank reserve-to-deposit ratio r = 0.05, and reserve money M0 = ₹48 L Cr. Compute money multiplier m and broad money M3. Also show what happens if bank panic lifts c from 0.20 to 0.35 (with r = 0.05).",
+          "steps": [
+            "M8 baseline: m = (1 + c) ÷ (c + r) = (1 + 0.15) ÷ (0.15 + 0.05) = 1.15 ÷ 0.20 = 5.75x.",
+            "Broad money: M3 = m × M0 = 5.75 × ₹48 L Cr = ₹276.00 L Cr.",
+            "Panic check (r = 0.05): before panic, m = 1.20 ÷ 0.25 = 4.80x; after c spikes to 0.35, m = 1.35 ÷ 0.40 = 3.375x (about 3.4x) — hoarding cash destroys credit creation!"
+          ],
+          "ans": "M8 baseline: m = 5.75x, M3 = ₹276.00 L Cr. Panic shock cuts m from 4.80x to 3.38x."
+        },
+        {
+          "title": "Variation 2 — M1, M2, M3 & M4 Assembly (Excluding Interbank Deposits)",
+          "q": "Currency with public ₹200, demand deposits ₹100, other deposits with RBI ₹10, bank time deposits ₹500, post office savings ₹40, other post office deposits (excl. NSCs) ₹20, and interbank deposits ₹60. Compute M1, M2, M3 and M4.",
+          "steps": [
+            "Immediately drop interbank deposits (₹60) — they sit inside the banking system, not with the public.",
+            "M1 (narrow money) = 200 + 100 + 10 = ₹310.",
+            "M2 = M1 + PO savings = 310 + 40 = ₹350.",
+            "M3 (broad money) = M1 + bank time deposits = 310 + 500 = ₹810 (note PO savings are NOT inside M3!).",
+            "M4 (widest) = M3 + all PO deposits (excl. NSCs) = 810 + 40 + 20 = ₹870."
+          ],
+          "ans": "M1 = ₹310, M2 = ₹350, M3 = ₹810, M4 = ₹870 (₹60 interbank excluded throughout)."
+        },
+        {
+          "title": "Variation 3 — Quantity Theory of Money (MV = PY) Inflation Forecast",
+          "q": "Money supply M grows 12%, real output Y grows 7%, and velocity V stays constant. Find approximate and exact inflation under QTM.",
+          "steps": [
+            "Growth-rate form of MV = PY: %M + %V = %P + %Y.",
+            "Approximate inflation: %P ≈ 12% + 0% − 7% = 5.0%.",
+            "Exact Fisher check: 1 + π = (1 + %M) ÷ (1 + %Y) = 1.12 ÷ 1.07 = 1.0467 → π = 4.67%."
+          ],
+          "ans": "Inflation is about 5% (exact: 4.67%)."
+        }
+      ],
+      "twists": [
+        "Interbank deposit distractor: including ₹60 interbank shifts M1/M3/M4 to ₹370/₹870/₹930 — a guaranteed wrong-option trap in RBI/SEBI MCQs.",
+        "PO savings inside M3 trap: M3 builds from M1 (NOT from M2!), so post office savings deposits belong in M2 and M4 only.",
+        "M0 vs M3 & CRR cut: M0 is NOT a subset of M3 because bank reserves sit inside M0 only. Cutting CRR raises the MULTIPLIER (m), not high-powered money (M0).",
+        "Time-deposit transfer: moving cash or demand-deposit money into a fixed deposit shrinks M1 but keeps M3 unchanged initially.",
+        "Equation attribution trap: MV = PT is Irving FISHER; M = kPY (cash-balance approach) is Cambridge (MARSHALL & PIGOU); square-root transactions demand is BAUMOL."
+      ],
+      "labMod": "m8"
     },
     "ECO-10": {
       "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
-      "plain": "In the short run, lower unemployment often comes with higher inflation. Once people expect that inflation, the gain in jobs disappears.",
+      "plain": "In the short run, surprise demand lets policymakers trade slightly higher inflation for fewer jobless workers. Once households catch on and expect higher inflation, wage demands adjust and unemployment snaps back to its natural rate (NAIRU) — leaving only higher prices.",
       "lesson": [
         "Two sources of inflation. Demand-pull: too much money chasing too few goods. Cost-push: oil or wages become dearer.",
         "Phillips saw that when unemployment was low, wages rose fast. So it looked like a menu: accept some inflation to get more jobs.",
@@ -2181,12 +2549,12 @@
         }
       ],
       "notes": [
-        "Demand-pull: too much spending. Cost-push: supply shock, shifting supply left; it causes stagflation, with prices and unemployment both up.",
-        "Short-run Phillips curve slopes down: lower unemployment for higher inflation, for a GIVEN expected inflation.",
-        "Long run: VERTICAL at the natural rate (NAIRU). Any inflation rate fits, so there is no lasting trade-off (Friedman and Phelps).",
-        "When expected inflation rises the short-run curve shifts UP. Trying to hold unemployment below the natural rate gives accelerating inflation.",
-        "Adaptive expectations look back. Rational expectations look forward, so announced policy may have no real effect.",
-        "Disinflation: inflation is falling but positive. Deflation: prices are falling. Reflation: raising prices back towards trend."
+        "Demand-pull vs cost-push: excess spending pulls demand right (prices and output up together); supply shocks like oil spikes shift aggregate supply left, creating stagflation (inflation and unemployment BOTH up).",
+        "SRPC vs LRPC: the short-run Phillips curve slopes down for a FIXED expected inflation (πe). The long-run curve (Friedman & Phelps) is VERTICAL at NAIRU — frictional and structural unemployment remain, zero lasting trade-off.",
+        "Expectations-augmented rule: π = πe − b(u − uₙ). Demand expansion moves you ALONG the SRPC; a rise in expected inflation or an oil shock SHIFTS the entire SRPC upward.",
+        "Trying to stay below NAIRU: holding u < uₙ permanently forces π > πe every year, so expectations chase actual inflation upward and inflation accelerates endlessly.",
+        "Exact vs approximate Fisher equation: (1 + i) = (1 + r)(1 + π) gives real rate r = (1 + i)/(1 + π) − 1. Use i − π only as a rough mental check when inflation is tiny.",
+        "Disinflation, deflation & rational expectations: disinflation slows positive inflation (e.g., 8% → 4%); deflation means falling prices (< 0%). Under rational expectations, credible disinflation reduces the sacrifice ratio (% of annual GDP lost per 1 pp drop in inflation)."
       ],
       "numbers": [
         [
@@ -2406,11 +2774,50 @@
           "At u = 6, inflation would have stayed at 5%."
         ],
         "ans": "Holding unemployment below the natural rate adds 1 point of inflation every year."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Exact vs Approximate Fisher Equation (High-Inflation Case)",
+          "q": "The nominal interest rate is 21% and inflation is 10%. Compute the real interest rate using both the exact Fisher equation and the rough approximation.",
+          "steps": [
+            "Exact Fisher identity: (1 + i) = (1 + r) × (1 + π) → (1 + r) = 1.21 ÷ 1.10 = 1.10.",
+            "Subtract 1: exact real interest rate r = 0.10 = 10.0%.",
+            "Rough approximation: i − π = 21% − 10% = 11.0% — overstates the exact real rate by a full 1.0 percentage point!"
+          ],
+          "ans": "Exact real interest rate = 10.0% (not 11.0%)."
+        },
+        {
+          "title": "Variation 2 — SRPC Accelerating/Falling Inflation & Sacrifice Ratio",
+          "q": "Using π = πe − 0.5(u − 5): expected inflation is 6%, NAIRU is 5%, and unemployment sits at 7%. Compute inflation for Year 1 and Year 2 (adaptive expectations). Separately, cutting inflation from 9% to 5% costs 8% of one year's GDP — find the sacrifice ratio.",
+          "steps": [
+            "Year 1: π₁ = 6 − 0.5 × (7 − 5) = 6 − 1 = 5.0%.",
+            "Adaptive expectations update πe₂ = π₁ = 5.0%. Year 2: π₂ = 5 − 0.5 × (7 − 5) = 4.0% (keeps falling while u > NAIRU!).",
+            "Sacrifice ratio = Cumulative % GDP lost ÷ percentage points of inflation reduced = 8% ÷ (9 − 5) = 8 ÷ 4 = 2.0."
+          ],
+          "ans": "Year 1 = 5.0%, Year 2 = 4.0% (keeps disinflating while u = 7% > 5%); sacrifice ratio = 2.0."
+        },
+        {
+          "title": "Variation 3 — Oil-Shock Stagflation & Central Bank Tightening Cost",
+          "q": "Starting at NAIRU (u = 5%, π = πe = 5%), an oil shock adds +3 pp to the SRPC: π = πe − 0.5(u − 5) + 3. Show the stagflation jump if output is protected, versus the unemployment cost if the central bank refuses to let inflation rise above 5%.",
+          "steps": [
+            "If the bank accommodates (keeps u = 5%): inflation jumps immediately from 5% to 5 + 3 = 8% (higher inflation with stalled growth).",
+            "If the bank tightens aggressively to hold π = 5%: solve 5 = 5 − 0.5(u − 5) + 3 → 0.5(u − 5) = 3 → u = 11%.",
+            "That jump from 5% to 11% unemployment illustrates why cost-push shocks force a painful short-run trade-off along the shifted SRPC."
+          ],
+          "ans": "Holding π = 5% pushes unemployment from 5% to 11% (above NAIRU); accommodating pushes inflation to 8%."
+        }
+      ],
+      "twists": [
+        "Exact vs rough Fisher trap: with i = 21% and π = 10%, subtracting gives 11% while exact division (1.21/1.10 − 1) gives 10.0% — always divide when π is high.",
+        "Original Phillips curve variable: A. W. Phillips (1958) plotted WAGE inflation vs unemployment, NOT CPI price inflation.",
+        "Disinflation vs deflation: falling inflation rate (say 7% → 4%) is DISINFLATION (prices still rise!); negative inflation (falling price level) is DEFLATION.",
+        "Shift vs movement along SRPC: demand stimulus slides ALONG a fixed SRPC; higher expected inflation or an oil shock SHIFTS the whole SRPC upward.",
+        "NAIRU misconception: NAIRU is NOT 0% unemployment — it equals frictional plus structural unemployment (cyclical unemployment = 0)."
+      ]
     },
     "ECO-11": {
       "title": "Business Cycles (Phases, Theories, Leading/Lagging Indicators)",
-      "plain": "Economies grow in waves: boom, slowdown, slump and recovery. Some numbers turn before the economy does and some after, which is why the order matters.",
+      "plain": "Economies expand and contract around a rising trend rather than climbing in a straight line. Because investment reacts to the SPEED of demand growth rather than its level, even a gentle slowdown can knock down capital spending while different indicators turn before, with, or after the cycle.",
       "lesson": [
         "Economies do not grow in a straight line. They go through expansion, peak, contraction and trough, then recover.",
         "Slowdown: growth is still positive but lower. Recession: output falls, by the common rule for two quarters in a row. Depression: a deep, long recession.",
@@ -2427,12 +2834,13 @@
         }
       ],
       "notes": [
-        "Four phases: expansion, peak, contraction, trough. A common rule of thumb for recession is two straight quarters of falling real GDP.",
-        "Leading indicators move before the economy, coincident ones with it, and lagging ones after it.",
-        "An inverted yield curve (short rates above long rates) often leads a recession.",
-        "Theories: Hawtrey (monetary), Hayek (over-investment through cheap credit), Schumpeter (innovation), Keynes (marginal efficiency of capital), Samuelson and Hicks (multiplier with accelerator).",
-        "Real business cycle theory blames technology and supply shocks and sees no need for demand management.",
-        "Automatic stabilisers, such as progressive tax and jobless benefits, work without new decisions."
+        "Four phases & definitions: expansion → peak → contraction → trough. A technical recession means two consecutive quarters of negative real GDP growth; a mere drop from 7% to 4% growth is a SLOWDOWN, not a recession.",
+        "Indicator timing rule: LEADING indicators turn before output (share prices, new factory orders, building permits, yield-curve slope); COINCIDENT move alongside (GDP, IIP, sales); LAGGING confirm after (unemployment rate, CPI, outstanding loans).",
+        "Yield curve & PMI reading: an inverted yield curve (short rates above long rates) typically precedes recession. PMI compares against 50: falling from 56 to 53 is still EXPANSION (just slower); below 50 is contraction.",
+        "Monetary & innovation cycle theories: Hawtrey (bank credit swings), Hayek (over-investment from cheap credit), and Schumpeter (waves of innovation).",
+        "Demand & supply cycle theories: Keynes (MEC / animal spirits), Samuelson & Hicks (multiplier-accelerator), and Kydland & Prescott (real tech shocks).",
+        "Named cycle lengths: Kitchin (~3–5 yrs, inventories), Juglar (~7–11 yrs, fixed capital investment), Kuznets (~15–25 yrs, construction/building), Kondratieff (~45–60 yrs, long tech waves).",
+        "Automatic stabilisers & sensitivity: progressive taxes and unemployment benefits cushion swings automatically without new legislation. Consumer durables (cars) and capital goods slump hardest; food and medicines stay steady."
       ],
       "numbers": [
         [
@@ -2640,11 +3048,51 @@
           "PMI at 48 is still contraction, only slower. At 51 activity is expanding."
         ],
         "ans": "Recovery starts in the fourth quarter, when output is still below its peak."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Simple Accelerator: Constant vs Slowing Growth",
+          "q": "The capital-output ratio (v) is 3. Demand grows by 20 in Year 1, by 20 again in Year 2, and by only 10 in Year 3. Compute induced net investment in all three years.",
+          "steps": [
+            "Accelerator formula: Net Investment (It) = v × ΔYt = 3 × change in output.",
+            "Year 1: I₁ = 3 × 20 = 60.",
+            "Year 2: I₂ = 3 × 20 = 60 — same as Year 1 (it does NOT double; growth did not speed up!).",
+            "Year 3: I₃ = 3 × 10 = 30 — demand is still growing, yet net investment gets cut in HALF!"
+          ],
+          "ans": "Net investment is 60 (Yr 1), 60 (Yr 2), and 30 (Yr 3). Investment drops whenever growth slows."
+        },
+        {
+          "title": "Variation 2 — Diagnosing a Slowdown vs Technical Recession",
+          "q": "Quarterly real GDP growth prints 7.5%, 6.0%, 4.5% and 3.8%. Separately, manufacturing PMI moves 56 → 53 → 48 → 51. Classify both sequences.",
+          "steps": [
+            "GDP growth sequence: every reading is positive (+7.5% down to +3.8%), so output is STILL rising — this is a SLOWDOWN, NOT a recession (no negative quarters).",
+            "Because ΔY is shrinking each quarter, the accelerator warns that private capital investment can actually FALL during this slowdown.",
+            "PMI sequence: 56 and 53 are both above 50 (expansion, slowing); 48 drops below 50 (contraction); 51 crosses back above 50 (recovery begins)."
+          ],
+          "ans": "GDP = slowdown with falling accelerator investment; PMI = slower expansion → contraction (48) → expansion (51)."
+        },
+        {
+          "title": "Variation 3 — Reconciling Leading vs Lagging Indicators at a Turning Point",
+          "q": "The headline unemployment rate has ticked up for two straight months, yet new factory orders, building permits and equity indices have climbed for three straight months. What phase is emerging?",
+          "steps": [
+            "Classify each series by turning order: new orders, building permits and share prices are LEADING indicators (turn BEFORE the trough).",
+            "Unemployment rate is a LAGGING indicator — firms stop cutting and start hiring only after orders recover sustainably.",
+            "Read the leading cluster ahead of the lagging one: rising orders and equities point to an approaching trough / early recovery."
+          ],
+          "ans": "Early recovery may be underway; rising unemployment simply lags the turn."
+        }
+      ],
+      "twists": [
+        "Unemployment is LAGGING, not leading: firms hire/fire slowly after sales turn — only initial jobless claims (not the unemployment rate) act as a leading hint.",
+        "PMI 56 → 53 trap: any reading above 50 signals month-over-month expansion; a drop from 56 to 53 means SLOWER growth, not contraction.",
+        "Accelerator growth-rate trap: constant growth (+20 then +20) keeps net investment FLAT (60 then 60), NOT rising — only accelerating growth pushes net investment higher.",
+        "Hayek vs Pigou attribution: Hayek's cycle theory is monetary OVER-INVESTMENT from cheap credit, whereas psychological optimism/pessimism belongs to Pigou.",
+        "Kondratieff duration swap: Kondratieff waves span 45–60 years (long technology waves), NOT 3–5 years (that is the Kitchin inventory cycle)."
+      ]
     },
     "ECO-12": {
       "title": "Balance of Payments, Exchange Rate Theories (PPP, Mundell-Fleming Impossible Trinity)",
-      "plain": "A country cannot fix its exchange rate, let capital move freely and set its own interest rate all at once; it must give one up. Most open-economy questions follow from that.",
+      "plain": "The Balance of Payments always sums to zero because any current-account gap must be financed by foreign capital flows or reserve sales. Over longer horizons, relative inflation guides exchange rates (PPP), while the Impossible Trinity forces every central bank to pick at most two of fixed rates, free capital, and independent rates.",
       "lesson": [
         "The balance of payments records all dealings with the rest of the world in a year.",
         "Current account: goods, services, income and gifts sent home (remittances). Capital and financial account: investments and loans.",
@@ -2666,12 +3114,13 @@
         }
       ],
       "notes": [
-        "Impossible Trinity: a country can have only TWO of a fixed exchange rate, free capital movement and an independent monetary policy.",
-        "Mundell-Fleming with perfect capital mobility: under a FIXED rate, fiscal policy works and monetary policy fails. Under a FLOATING rate it is the reverse.",
-        "Why: fiscal expansion raises interest rates and draws capital in. With a float the currency rises and net exports fall; with a peg the central bank must add money.",
-        "Absolute PPP: exchange rate = ratio of price levels. Relative PPP: % change in the rate = inflation difference.",
-        "Devaluation helps the trade balance only if export and import demand elasticities add up to more than 1 (Marshall-Lerner).",
-        "J-curve: the balance worsens first, since volumes take time to respond."
+        "BoP identity: Current Account (goods, services, income, remittances) + Capital & Financial Account (excl. reserves) + Errors & Omissions = Change in Official Reserves (+ means reserves rise; − means central bank sold reserves to plug the gap).",
+        "Impossible Trinity (Mundell-Fleming): pick ANY TWO of (1) Fixed exchange rate, (2) Free capital mobility, (3) Independent monetary policy. Euro/Hong Kong pick 1+2; US/UK pick 2+3; India sits in the middle with a managed float and partly open capital account.",
+        "Fixed rate + free capital (Mundell-Fleming): fiscal policy works strongly (central bank adds money to defend peg); monetary policy fails (reserves leak out).",
+        "Floating rate + free capital: monetary policy works strongly (depreciation boosts net exports); fiscal policy fails (appreciation crowds out net exports).",
+        "PPP benchmarks: Absolute PPP implies E_PPP = Home price ÷ Foreign price (higher market ₹/$ than PPP means the rupee is UNDERVALUED). Relative PPP gives %ΔE ≈ Home inflation − Foreign inflation (high-inflation currency weakens).",
+        "Marshall-Lerner & J-curve: devaluation improves the trade balance in the long run ONLY if |ε_export| + |ε_import| > 1. Initially, signed contracts make imports costlier before volumes adjust, producing a short-term dip (J-curve).",
+        "Overshooting & Dutch disease: Dornbusch overshooting happens because sticky goods prices force fast exchange rates to jump past their long-run level. Dutch disease occurs when a resource boom causes REAL APPRECIATION that hurts manufacturing."
       ],
       "numbers": [
         [
@@ -2879,11 +3328,50 @@
           "Marshall-Lerner: 0.7 + 0.5 = 1.2, above 1."
         ],
         "ans": "The weaker rupee improves the trade balance in time, after a J-curve dip."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Balance of Payments Accounting & Reserve Change",
+          "q": "A country runs a current account deficit of $60B, a capital & financial account surplus (excl. reserves) of $45B, and errors & omissions of +$5B. Find the change in official forex reserves.",
+          "steps": [
+            "Sum autonomous BoP items: −$60B (CA) + $45B (KFA excl. reserves) + $5B (E&O) = −$10B overall balance.",
+            "Because overall BoP is −$10B, the central bank must supply $10B from its stock of forex reserves to clear the market.",
+            "Accounting check: −60 + 45 + 5 + 10 (drawdown entry) = 0 — the BoP balances precisely because reserves moved!"
+          ],
+          "ans": "Official forex reserves fall by $10 billion."
+        },
+        {
+          "title": "Variation 2 — Absolute & Relative PPP Exchange Rate Valuation",
+          "q": "Part A (Absolute PPP): A burger costs ₹200 in India and $5 in the US; market rate is ₹85/$. Is the rupee over- or undervalued? Part B (Relative PPP): Starting from ₹84/$, India inflation is 6% and US inflation is 2% — predict the new rate.",
+          "steps": [
+            "Part A: Implied PPP rate = ₹200 ÷ $5 = ₹40/$. Since market rate ₹85/$ requires MORE rupees per dollar than ₹40/$, the rupee buys less internationally than at home → UNDERVALUED (by ~52.9% = 40/85 − 1).",
+            "Part B (Exact Relative PPP): E₁ = E₀ × (1 + π_home) ÷ (1 + π_foreign) = 84 × (1.06 ÷ 1.02) = ₹87.29/$.",
+            "Quick gap check: 84 × (1 + 0.06 − 0.02) = ₹87.36/$ (depreciation ≈ +4% inflation gap)."
+          ],
+          "ans": "Rupee is undervalued at ₹85/$ (PPP = ₹40/$). Relative PPP pushes ₹84/$ to ₹87.29/$."
+        },
+        {
+          "title": "Variation 3 — Marshall-Lerner Test & Mundell-Fleming Policy Choice",
+          "q": "Export demand elasticity is 0.3 and import demand elasticity is 0.5. Will devaluation help the trade balance? Separately, under fixed rates with open capital, a central bank expands money — what happens?",
+          "steps": [
+            "Marshall-Lerner check (ADD, never multiply!): |εx| + |εm| = 0.3 + 0.5 = 0.8 (< 1.0). Because combined volume reaction falls short of 1, devaluation WORSENS the trade balance.",
+            "Mundell-Fleming fixed rate + free capital: higher money pushes r down → capital rushes out → rupee faces downward pressure.",
+            "To defend the peg, the central bank sells forex reserves and buys back domestic currency — shrinking M back to start, with Y unchanged and reserves lower."
+          ],
+          "ans": "Sum 0.8 < 1 → devaluation worsens trade balance. Fixed-rate monetary expansion drains reserves with zero output gain."
+        }
+      ],
+      "twists": [
+        "PPP appreciation/depreciation flip: higher home inflation ALWAYS WEAKENS the home currency (₹/$ rises from 84 to 87.29). If market ₹/$ exceeds PPP ₹/$, home currency is UNDERVALUED (not overvalued).",
+        "Marshall-Lerner sum vs product: ADD absolute elasticities (0.3 + 0.5 = 0.8), never multiply them — and remember the threshold is strictly > 1.",
+        "BoP 'always balances' trap: autonomous items rarely sum to zero; the overall BoP balances only AFTER adding the central bank's reserve change.",
+        "Fixed vs floating Mundell-Fleming swap: monetary policy dominates under FLOATING rates; fiscal policy dominates under FIXED rates (with perfect capital mobility).",
+        "Dutch disease direction: Dutch disease stems from REAL APPRECIATION (resource boom inflows push currency up), hurting non-resource exports — NOT depreciation."
+      ]
     },
     "ECO-13": {
       "title": "Public Finance, Fiscal Policy, Laffer Curve & Public Goods / Market Failures",
-      "plain": "Markets fail when costs or benefits fall on others, or when people can use something without paying. That is the case for taxes, subsidies and public provision.",
+      "plain": "Governments step in when markets under-provide shared goods (free riders), over-produce harmful side effects (pollution), or face hidden information. In budget accounting, three deficits slice the gap differently: revenue deficit tracks consumption shortfall, fiscal deficit tracks total borrowing, and primary deficit strips out past interest.",
       "lesson": [
         "Markets usually work, but sometimes fail. Then the government has a reason to step in.",
         "Public goods (defence): one person's use does not reduce another's, and you cannot keep anyone out. So nobody wants to pay: the free rider problem.",
@@ -2900,12 +3388,12 @@
         }
       ],
       "notes": [
-        "Public goods are non-rival AND non-excludable, so people free ride. Defence is the standard example.",
-        "Common resources are rival but non-excludable, so they get overused (tragedy of the commons). Club goods are the reverse.",
-        "Negative externality: social cost exceeds private cost, so the market produces too MUCH. A Pigouvian tax equal to the marginal external cost fixes it.",
-        "Coase: with clear property rights and no bargaining cost, private parties reach the efficient result whoever holds the right.",
-        "Adverse selection is hidden information BEFORE a deal. Moral hazard is hidden action AFTER it.",
-        "Laffer curve: beyond some tax rate, higher rates bring in less revenue."
+        "Union Budget deficits (exact ladder): Revenue Deficit (RD) = Revenue Exp − Revenue Receipts; Fiscal Deficit (FD) = Total Exp (Rev + Cap) − Non-Debt Receipts (Rev Rec + NDCR); Primary Deficit (PD) = FD − Interest Payments (shows current-year borrowing excluding legacy debt cost).",
+        "Goods 2×2 matrix: Public (non-rival, non-excludable → defence; free-rider problem), Club (non-rival, excludable → pay TV), Common resource (rival, non-excludable → ocean fish; tragedy of the commons), Private (rival, excludable → food).",
+        "Efficient public-good provision (Samuelson): everyone consumes the SAME quantity, so add individual marginal benefits VERTICALLY (ΣMB = MC) — unlike private goods where you sum quantities horizontally.",
+        "Externalities & Coase: negative externality makes Social MC > Private MC (market over-produces); tax it by the external damage (Pigouvian tax). Coase theorem says low bargaining cost + clear property rights yield the efficient outcome regardless of who holds the right.",
+        "Hidden information: Adverse selection happens BEFORE the contract (high-risk buyers sign up quietly — Akerlof's lemons); moral hazard happens AFTER the contract (insured people take extra risk).",
+        "Laffer curve, buoyancy & debt math: tax revenue is zero at 0% and 100%, peaking at some t* (cutting tax raises revenue ONLY if starting above t*). Tax buoyancy includes policy/rate changes; tax elasticity strips them out."
       ],
       "numbers": [
         [
@@ -3118,11 +3606,53 @@
           "Buoyancy = 12 ÷ 10 = 1.2."
         ],
         "ans": "Efficient supply is 6 units, where the users value the last unit at 4 and 2, together 6."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Union Budget Deficits: RD, FD & PD (Matches Quant Lab M8)",
+          "q": "Revenue receipts = ₹31.0 L Cr, non-debt capital receipts (NDCR) = ₹0.8 L Cr, revenue expenditure = ₹37.0 L Cr, capital expenditure = ₹11.1 L Cr, and interest payments (inside rev exp) = ₹11.6 L Cr. Compute RD, FD and PD.",
+          "steps": [
+            "Revenue Deficit (RD) = Revenue Exp − Revenue Receipts = 37.0 − 31.0 = ₹6.00 L Cr.",
+            "Total Expenditure = 37.0 + 11.1 = ₹48.1 L Cr; Total Non-Debt Receipts = 31.0 + 0.8 = ₹31.8 L Cr.",
+            "Fiscal Deficit (FD) = 48.1 − 31.8 = ₹16.30 L Cr (total fresh borrowing needed this year).",
+            "Primary Deficit (PD) = FD − Interest Payments = 16.30 − 11.6 = ₹4.70 L Cr (borrowing excluding legacy interest)."
+          ],
+          "ans": "RD = ₹6.00 L Cr, FD = ₹16.30 L Cr, PD = ₹4.70 L Cr."
+        },
+        {
+          "title": "Variation 2 — Public Good Vertical Sum (Samuelson) & Pigouvian Tax",
+          "q": "Part A: Three residents value one extra unit of a park at ₹30, ₹20 and ₹10 — what is the max efficient MC? Part B: Factory smoke costs neighbours ₹50/unit; private MC = ₹200 and demand is P = 400 − Q. Find the optimal Pigouvian tax and output.",
+          "steps": [
+            "Part A (Samuelson rule): park is non-rival, so all three enjoy the same unit. Add marginal benefits VERTICALLY: 30 + 20 + 10 = ₹60. Expand while MC < ₹60.",
+            "Part B (No tax equilibrium): market sets Private MC = P → 200 = 400 − Q → Q_market = 200 units (too high!).",
+            "Internalise externality: Social MC = Private MC + External Cost = 200 + 50 = ₹250. Optimal Pigouvian tax = ₹50/unit.",
+            "Socially best output: 250 = 400 − Q → Q_social = 150 units (cuts output by 50)."
+          ],
+          "ans": "Park expansion justified up to MC = ₹60. Optimal Pigouvian tax = ₹50/unit, cutting output from 200 to 150."
+        },
+        {
+          "title": "Variation 3 — Laffer Curve Revenue Check & Debt-to-GDP Approximation",
+          "q": "Part A: If revenue follows R(t) = 100·t·(1 − t), test cutting tax rate from 70% to 50% vs 50% to 30%. Part B: Debt is 80% of GDP, nominal interest i = 7%, nominal growth g = 10%, and primary deficit = 1% of GDP — compute Δ(Debt/GDP).",
+          "steps": [
+            "Part A (Laffer): R(70%) = 100(0.7)(0.3) = 21; R(50% peak t*) = 100(0.5)(0.5) = 25; R(30%) = 100(0.3)(0.7) = 21. Cutting 70% → 50% raises revenue (+4), while cutting below t* (50% → 30%) loses revenue (−4).",
+            "Part B (Debt dynamics): Δ(D/Y) ≈ (i − g) × (D/Y) + Primary Deficit.",
+            "Plug values (in percentage points of GDP): (0.07 − 0.10) × 80 + 1.0 = −2.4 + 1.0 = −1.4 percentage points."
+          ],
+          "ans": "Laffer cut helps only above t* (70%→50%). Debt/GDP ratio falls by about 1.4 percentage points (80% → 78.6%)."
+        }
+      ],
+      "twists": [
+        "RD vs FD vs PD confusion: RD excludes capital expenditure; FD equals total borrowing (incl. capex); PD subtracts INTEREST payments from FD — never from RD.",
+        "Public provision ≠ public good: government-supplied food or fuel is rival and excludable (private good). Only non-rival + non-excludable goods qualify as pure public goods.",
+        "Adverse selection vs moral hazard timing: hiding smoking BEFORE buying insurance is adverse selection; leaving the car unlocked AFTER buying theft insurance is moral hazard.",
+        "Laffer curve universal cut claim: cutting tax rates lifts revenue ONLY if the economy starts to the RIGHT of t* (which need not sit at 50%).",
+        "Tax buoyancy vs elasticity: buoyancy = %Δrevenue ÷ %ΔGDP WITH policy/rate changes included; elasticity strips out discretionary rate/base changes."
+      ],
+      "labMod": "m8"
     },
     "ECO-14": {
       "title": "Foreign Exchange Reserves, Sovereign Debt & International Economic Institutions (IMF/WB/WTO)",
-      "plain": "Reserves are a country's emergency stock of foreign money. The IMF helps in a payments crisis, the World Bank funds development, and the WTO sets trade rules.",
+      "plain": "Forex reserves act as a country's shock absorber against sudden capital outflows or import surges, tested by months of import cover and short-term external debt. Globally, three institutions split roles cleanly: IMF handles payments crises, World Bank funds long-term development, and WTO polices trade rules.",
       "lesson": [
         "Reserves are the country's emergency savings in foreign money. They consist of foreign currency assets, gold, SDRs and the reserve position at the IMF.",
         "How many are enough? Import cover = reserves ÷ monthly imports. Also compare with short-term foreign debt.",
@@ -3132,12 +3662,13 @@
         "Farm subsidies: Green Box is allowed without limit, Amber Box is capped, Blue Box is tied to limits on production."
       ],
       "notes": [
-        "India's reserves have four parts: foreign currency assets (the largest), gold, SDRs and the IMF reserve tranche position.",
-        "SDR is a reserve asset, not a currency. Its basket is dollar, euro, renminbi, yen and pound.",
-        "IMF lends for balance of payments problems. The World Bank lends for development. IMF quotas decide subscription, votes and access.",
-        "The World Bank Group has five arms: IBRD, IDA, IFC, MIGA and ICSID. India is not a member of ICSID.",
-        "WTO (1995) succeeded GATT (1947). Decisions are by consensus. Its Appellate Body has not worked since December 2019.",
-        "Farm subsidies at the WTO: amber distorts trade and is capped, blue is tied to production limits, green has little or no distortion and no cap."
+        "Four parts of India's forex reserves (largest to smallest conceptually): Foreign Currency Assets (FCA — dominant share), Gold, Special Drawing Rights (SDRs), and Reserve Tranche Position (RTP) at the IMF (own reserve asset, no policy conditions).",
+        "Adequacy benchmarks: Import cover = Reserves ÷ monthly imports (3 months is the classic floor). Greenspan-Guidotti rule = Reserves ÷ short-term external debt maturing within 1 year ≥ 1.0x (equivalently ST debt/reserves ≤ 100%). External debt excludes equity FDI.",
+        "IMF lends for BoP crises (SBA = short-term; EFF = structural). Quotas drive subscriptions, votes and access.",
+        "SDR is a reserve asset (not retail currency), valued on 5 currencies: USD, EUR, CNY, JPY and GBP.",
+        "World Bank Group (5 arms): IBRD (middle-income sovereign loans), IDA (concessional loans/grants to poorest), IFC (private-sector arm), MIGA (political risk insurance), ICSID (investor-state dispute arbitration — India is NOT a member).",
+        "WTO rules (1995, replaced GATT 1947; consensus decisions): Most Favoured Nation (MFN = treat all trading partners equally; FTAs allowed as exception) vs National Treatment (treat imported goods like domestic goods AFTER customs entry). Appellate Body stalled since Dec 2019.",
+        "WTO farm subsidy boxes: Green Box (minimal distortion, e.g., decoupled income support — NO cap), Blue Box (payments tied to production-limiting schemes), Amber Box (price/input support — trade-distorting, capped; de minimis 10% developing / 5% developed)."
       ],
       "numbers": [
         [
@@ -3350,7 +3881,46 @@
           "Greenspan-Guidotti: 700 ÷ 300 = 2.3 times."
         ],
         "ans": "Both tests are met: the usual floors are 3 months and 1 time. (Figures are illustrative.)"
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Forex Reserves Adequacy (Import Cover & Short-Term Debt Ratio)",
+          "q": "A country holds $720B of forex reserves, imports $80B per month, and owes $144B in short-term external debt (due within 12 months). Compute import cover, ST-debt-to-reserves %, and the Greenspan-Guidotti ratio.",
+          "steps": [
+            "Import cover = Reserves ÷ monthly imports = $720B ÷ $80B = 9.0 months (well above the 3-month rule of thumb).",
+            "Short-term debt to reserves ratio = ($144B ÷ $720B) × 100 = 20.0% (lower is safer!).",
+            "Greenspan-Guidotti ratio (inverse) = $720B ÷ $144B = 5.0x (comfortably clears the ≥ 1.0x safety floor)."
+          ],
+          "ans": "Import cover = 9 months; ST debt/reserves = 20% (Greenspan-Guidotti = 5.0x)."
+        },
+        {
+          "title": "Variation 2 — IMF SDR Basket Weights (2022 Review) & RTP vs EFF",
+          "q": "Verify the IMF SDR currency weights (2022 review) sum to 100%, identify excluded major currencies, and distinguish drawing the Reserve Tranche Position (RTP) from an Extended Fund Facility (EFF) loan.",
+          "steps": [
+            "Add the five SDR weights: USD 43.38% + EUR 29.31% + CNY 12.28% + JPY 7.59% + GBP 7.44% = 100.00%.",
+            "Check exclusion traps: Swiss franc (CHF), Canadian dollar, Australian dollar and Indian rupee are NOT in the SDR basket.",
+            "IMF access contrast: drawing RTP taps a member's OWN reserve asset (part of forex reserves, unconditional); EFF is a conditional longer-term loan for structural BoP adjustments."
+          ],
+          "ans": "Weights total 100.00% (USD largest at 43.38%); RTP = own reserve, EFF = conditional BoP loan."
+        },
+        {
+          "title": "Variation 3 — Sovereign Debt Sustainability (r − g): Approximate vs Exact",
+          "q": "Sovereign debt is 80% of GDP, nominal interest rate i = 8%, nominal GDP growth g = 6%, and the government runs a primary deficit of 1% of GDP (primary balance PB = −1%). Find the change in Debt/GDP (approx and exact) and the primary surplus needed to stabilise Debt/GDP at 80%.",
+          "steps": [
+            "Approximate rule: Δd ≈ (i − g)·d − PB = (0.08 − 0.06) × 80 − (−1.0) = +1.6 + 1.0 = +2.6 percentage points (unstable — debt rises to ~82.6%).",
+            "Exact formula: d₁ = [(1 + i) ÷ (1 + g)]·d₀ − PB = (1.08 ÷ 1.06) × 80 + 1.0 = 81.51 + 1.0 = 82.51% (Δd = +2.51 pp).",
+            "Debt-stabilising primary surplus (set d₁ = d₀): PB* = [(i − g) ÷ (1 + g)] × d₀ = (0.02 ÷ 1.06) × 80 = +1.51% of GDP surplus."
+          ],
+          "ans": "Debt ratio climbs by ~+2.6 pp (exact +2.51 pp) because r > g; stabilising at 80% requires a +1.51% primary surplus."
+        }
+      ],
+      "twists": [
+        "Ratio flip on ST debt adequacy: ST debt ÷ reserves (20%, LOWER is safer) is the inverse of Greenspan-Guidotti reserves ÷ ST debt (5.0x, HIGHER is safer) — check which goes on top.",
+        "External debt ≠ all foreign capital: equity FDI and portfolio equity are NOT external debt because they carry no fixed repayment obligation.",
+        "ICSID & WTO voting traps: India is NOT a member of ICSID (World Bank's 5th arm). WTO operates by consensus (one member, one vote), NOT quota-weighted voting like the IMF.",
+        "IMF vs World Bank mandate swap: IMF provides BoP crisis financing (short/medium term); World Bank (IBRD/IDA) finances long-term infrastructure & development projects.",
+        "MFN vs National Treatment & SDR spendability: MFN compares foreign countries with each other; NT compares imports with local goods post-entry. SDRs cannot buy goods directly — only central banks/approved holders transact them."
+      ]
     }
   }
 }

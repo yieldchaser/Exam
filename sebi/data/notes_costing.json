@@ -24,7 +24,7 @@
   "topics": {
     "CST-01": {
       "title": "Overview of Cost & Management Accounting, Cost Classification & Cost Sheet",
-      "plain": "Financial accounting tells outsiders how the whole firm did; cost accounting tells managers what each product costs. A cost sheet builds that figure layer by layer, from raw material to sale.",
+      "plain": "Financial accounts show outsiders how the whole firm performed; cost accounts tell managers what each product costs so they can price and control it. Always build the cost sheet strictly bottom-up: Prime → Works → Production → COGS → Cost of Sales → Sales, keeping every pure financial or abnormal item out.",
       "lesson": [
         "Financial accounts tell outsiders how the year went. Cost accounts tell managers what each product costs, so they can price and control it.",
         "Sort costs by link: direct (traced to the product) or indirect (overhead). Sort by behaviour: fixed, variable or semi-variable.",
@@ -47,7 +47,7 @@
         "Relevant costs are future costs that differ between options. Sunk cost is never relevant; opportunity cost is relevant though never recorded.",
         "Pure finance items stay out of a cost sheet: interest, dividend, income tax, donations, and profit or loss on asset sales.",
         "Cost control keeps cost within a set standard. Cost reduction challenges the standard itself and is permanent.",
-        "Three branches. Financial accounting: whole firm, for outsiders, required by law. Cost accounting: finds and controls the cost of products. Management accounting: uses both to plan and decide, looks ahead and has no fixed format."
+        "Three branches — audience & rule: Financial (outsiders, whole firm, mandatory format, past); Cost (managers, per-product cost & control, internal format); Management (managers, forward-looking decisions, combines both with no fixed format)."
       ],
       "numbers": [
         [
@@ -258,11 +258,53 @@
           "Cost of sales = 123."
         ],
         "ans": "Sales = 123 ÷ 0.8 = ₹1,53,750 (not 123 × 1.2)."
-      }
+      },
+      "labMod": "m5",
+      "examples": [
+        {
+          "title": "Variation 1 — Full Cost Sheet Ladder (Tab 8 M5 Match)",
+          "q": "Direct materials ₹4,50,000, direct labour ₹2,00,000, direct expenses ₹50,000, factory overhead ₹1,50,000, production admin overhead ₹80,000, and selling & distribution overhead ₹70,000. Build the cost sheet ladder.",
+          "steps": [
+            "Prime Cost = DM ₹4,50,000 + DL ₹2,00,000 + Direct Exp ₹50,000 = ₹7,00,000.",
+            "Works / Factory Cost = Prime ₹7,00,000 + Factory OH ₹1,50,000 = ₹8,50,000.",
+            "Cost of Production (COP) = Works ₹8,50,000 + Prod. Admin OH ₹80,000 = ₹9,30,000.",
+            "Cost of Sales (Total Cost) = COP ₹9,30,000 + S&D OH ₹70,000 = ₹10,00,000."
+          ],
+          "ans": "Prime ₹7,00,000 → Works ₹8,50,000 → COP ₹9,30,000 → Cost of Sales ₹10,00,000 (exact Tab 8 M5 baseline)."
+        },
+        {
+          "title": "Variation 2 — WIP & Finished Goods Inventory Adjustment + Margin Base",
+          "q": "In ₹ lakh: Op RM 20, Purchases 100, Carriage inward 5, Cl RM 30; DL 40, Direct exp 5; Factory OH 25, Op WIP 10, Cl WIP 15; Prod admin 10; Op FG 20, Cl FG 15; S&D OH 15. Target profit is 20% on SALES. Find Sales.",
+          "steps": [
+            "RM consumed = 20 + 100 + 5 − 30 = ₹95 L. Prime Cost = 95 + 40 + 5 = ₹140 L.",
+            "Works Cost = 140 + 25 + Op WIP 10 − Cl WIP 15 = ₹160 L. COP = 160 + 10 = ₹170 L.",
+            "COGS = COP 170 + Op FG 20 − Cl FG 15 = ₹175 L. Cost of Sales = 175 + 15 = ₹190 L.",
+            "20% profit on SALES ⇒ Cost is 80% of Sales: Sales = ₹190 L ÷ 0.80 = ₹237.50 L (profit ₹47.50 L = 25% on cost)."
+          ],
+          "ans": "Sales = ₹237.50 lakh (never multiply ₹190 L × 1.20 = ₹228 L — that yields only 16.67% on sales!)."
+        },
+        {
+          "title": "Variation 3 — High-Low Fixed/Variable Split & Excluded Financial Items",
+          "q": "Total factory cost is ₹50,000 at 1,000 units and ₹65,000 at 1,500 units. Trial balance also shows bank loan interest ₹12,000, equity dividend ₹8,000, and charitable donation ₹5,000. Find fixed cost included in the cost sheet.",
+          "steps": [
+            "Exclude interest, dividend, and donations — ₹25,000 of pure finance/appropriation items never enter a cost sheet.",
+            "Variable cost/unit (High-Low) = (₹65,000 − ₹50,000) ÷ (1,500 − 1,000) = ₹15,000 ÷ 500 = ₹30/unit.",
+            "Fixed Cost = ₹50,000 − (1,000 × ₹30) = ₹20,000 (cross-check: ₹65,000 − 1,500 × ₹30 = ₹20,000)."
+          ],
+          "ans": "Fixed cost = ₹20,000; VC = ₹30/unit; all ₹25,000 of non-cost items excluded."
+        }
+      ],
+      "twists": [
+        "Excluded items NEVER enter a cost sheet: loan interest, dividends, income tax, donations, bad debts/goodwill write-off, asset sale P/L, and abnormal losses.",
+        "Profit-base swap: 25% on cost = 20% on sales. Profit on sales → Sales = Cost ÷ (1 − r); profit on cost → Sales = Cost × (1 + r).",
+        "Carriage inward enters Raw Material Consumed (Prime Cost); carriage outward is Distribution OH (added only after COGS).",
+        "Adjust WIP at Works Cost and Finished Goods at COGS — both follow (+ Opening − Closing).",
+        "Relevant-cost trap: book value of an old machine is sunk (ignore), whereas rent forgone on idle space is an opportunity cost (include)."
+      ]
     },
     "CST-02": {
       "title": "Material Costing (EOQ, Reorder/Min/Max Stock Levels, ABC Analysis, VED)",
-      "plain": "Order too often and you pay for many orders; order too much and you pay to store it. This topic finds the balance, and the stock level at which to reorder.",
+      "plain": "Inventory costs pull in opposite directions: small frequent orders inflate ordering cost, while huge orders inflate storage and capital-lockup cost. EOQ pins down the exact order size where annual ordering equals annual carrying cost; reorder levels tell you when to place that order so you never run out.",
       "lesson": [
         "Holding stock costs money (space, interest, damage). Ordering costs money too (paperwork, transport). Big orders cut one and raise the other.",
         "Economic order quantity (EOQ) is where the two are equal and their total is lowest: √(2AO ÷ C). A = yearly use, O = cost per order, C = cost of holding one unit for a year.",
@@ -510,11 +552,52 @@
           "Minimum = 600 − 40 × 8 = 280. Maximum = 600 + 1,000 − 20 × 6 = 1,480."
         ],
         "ans": "10 orders a year; ordering cost ₹2,000 equals carrying cost ₹2,000."
-      }
+      },
+      "labMod": "m5",
+      "examples": [
+        {
+          "title": "Variation 1 — EOQ & Optimal Total Cost (Tab 8 M5 Match)",
+          "q": "Annual demand A = 24,000 units, ordering cost O = ₹300 per order, annual carrying cost C = ₹16 per unit. Compute EOQ and minimum combined ordering + carrying cost.",
+          "steps": [
+            "EOQ = √(2 × A × O ÷ C) = √(2 × 24,000 × 300 ÷ 16) = √9,00,000 = 948.68 units (≈ 949 units).",
+            "Orders per year = 24,000 ÷ 948.6833 = 25.30 orders → Annual ordering cost = ₹7,589.47.",
+            "Average stock = 948.6833 ÷ 2 = 474.34 units → Annual carrying cost = ₹7,589.47 (exact equality at EOQ)."
+          ],
+          "ans": "EOQ = 948.68 units (exact Tab 8 M5 default); total relevant cost = √(2AOC) = ₹15,178.93 (1p rounding from parts)."
+        },
+        {
+          "title": "Variation 2 — Reorder, Minimum, Maximum & Average Stock Levels",
+          "q": "Weekly usage is 100 to 200 units (avg 150) and lead time is 4 to 6 weeks (avg 5). Reorder quantity (ROQ) is 900 units. Find all four stock levels.",
+          "steps": [
+            "Reorder Level (ROL) = Max usage × Max lead time = 200 × 6 = 1,200 units.",
+            "Minimum Level = ROL − (Avg usage × Avg lead time) = 1,200 − (150 × 5) = 450 units.",
+            "Maximum Level = ROL + ROQ − (Min usage × Min lead time) = 1,200 + 900 − (100 × 4) = 1,700 units.",
+            "Average Stock = (Min + Max) ÷ 2 = (450 + 1,700) ÷ 2 = 1,075 units (alt. textbook formula: Min + ½ROQ = 900)."
+          ],
+          "ans": "ROL 1,200 | Min 450 | Max 1,700 | Avg 1,075 units (or 900 via Min + ½ROQ)."
+        },
+        {
+          "title": "Variation 3 — Quantity Discount Trade-Off & ABC Classification",
+          "q": "(a) Demand 10,000 u/yr, O = ₹50, C = ₹4/u/yr, price ₹40. Supplier offers 1% off for orders of 1,000 units (C stays ₹4). Accept? (b) Classify items: X (1,000 u × ₹700), Y (2,000 u × ₹100), Z (5,000 u × ₹20).",
+          "steps": [
+            "(a) At EOQ = √(2×10,000×50÷4) = 500 u: Ord + Carry = ₹1,000 + ₹1,000 = ₹2,000. At Q = 1,000 u: Ord = 10×50 = ₹500, Carry = 500×4 = ₹2,000 → Total = ₹2,500 (+₹500 extra).",
+            "(a) Annual purchase discount saved = 10,000 × (1% × ₹40) = ₹4,000. Net annual saving = ₹4,000 − ₹500 = ₹3,500.",
+            "(b) Annual usage values (total ₹10,00,000): X = ₹7,00,000 (70% value, 12.5% qty → Class A); Y = ₹2,00,000 (20% value, 25% qty → Class B); Z = ₹1,00,000 (10% value, 62.5% qty → Class C)."
+          ],
+          "ans": "(a) Accept discount: saves ₹3,500/yr. (b) Class A = X, Class B = Y, Class C = Z."
+        }
+      ],
+      "twists": [
+        "Carrying cost as a %: multiply by unit price FIRST (C = % × P); in discount questions recompute C on the lower price unless told holding cost stays constant.",
+        "Square-root trap: demand ×4 only DOUBLES EOQ (×2); doubling demand raises EOQ by ~41.4% (√2). Reverse-engineered Qs solve C = 2AO ÷ EOQ².",
+        "Stock-level mnemonic: ROL = Max × Max; Min = ROL − (Avg × Avg); Max = ROL + ROQ − (Min × Min).",
+        "Classification swap: ABC = annual usage VALUE (not unit price — that is HML); VED = criticality; FSN = movement speed; ABC ≠ Activity-Based Costing.",
+        "Discount trap: compare TOTAL annual cost (Purchase + Ordering + Carrying) — never reject a discount just because Q > EOQ."
+      ]
     },
     "CST-03": {
       "title": "Labour Costing (Halsey, Rowan, Taylor Differential Piece Rate, Labour Turnover)",
-      "plain": "Pay by the hour and workers may slow down; pay by the piece and quality may drop. Bonus plans share the value of time saved between worker and firm.",
+      "plain": "Time wages guarantee safety but reward slowness; piece rates reward speed but risk quality and exhaustion. Incentive plans share time-saved gains between worker and firm — remember the 50% time-saved crossover between Halsey and Rowan, and always check whether expansion hires belong in turnover.",
       "lesson": [
         "Workers can be paid by time (safe, but slow workers earn the same) or by piece (fast, but quality may drop). Incentive plans mix the two.",
         "All the plans start with a standard time. Finish a 10-hour job in 6 hours and you have saved 4.",
@@ -536,7 +619,7 @@
         "Taylor uses two piece rates and no guaranteed wage: 80% of the normal rate below standard and 120% at or above. Halsey and Rowan guarantee time wages.",
         "Time keeping records attendance for wages. Time booking records time on each job for costing.",
         "Normal idle time is part of labour cost or overhead. Abnormal idle time (strike, power failure) goes to costing profit and loss.",
-        "Overtime premium is charged to the job if the customer asked for speed; to factory overhead if it is due to general pressure; to costing profit and loss if the cause is abnormal."
+        "Overtime premium decision rule: (1) Customer-requested rush delivery → charge directly to that JOB; (2) General workload pressure → Factory OH; (3) Abnormal cause (flood, strike, breakdown) → Costing P&L."
       ],
       "numbers": [
         [
@@ -763,11 +846,51 @@
           "Rowan = 300 + (4 ÷ 10) × 300 = ₹420."
         ],
         "ans": "Rowan pays ₹20 more, because less than half the time was saved."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Halsey 50% vs Rowan & Exact Crossover Point",
+          "q": "Standard time S = 10 hrs, hourly rate R = ₹100. Compare worker earnings under Halsey (50%) and Rowan for T = 8 hrs (2 saved), T = 5 hrs (5 saved), and T = 3 hrs (7 saved).",
+          "steps": [
+            "Formula: Halsey bonus = 0.5 × (S − T) × R; Rowan bonus = [(S − T) ÷ S] × T × R = (T ÷ S) × (S − T) × R.",
+            "At T = 8 hrs (T/S = 0.8 > 0.5): Wages ₹800; Halsey bonus = ₹100 (total ₹900); Rowan bonus = 0.8 × 2 × 100 = ₹160 (total ₹960 → Rowan +₹60).",
+            "At T = 5 hrs (T/S = 0.5 exact): Wages ₹500; Halsey = ₹250 (total ₹750); Rowan = 0.5 × 5 × 100 = ₹250 (total ₹750 → EQUAL, Rowan peak bonus!).",
+            "At T = 3 hrs (T/S = 0.3 < 0.5): Wages ₹300; Halsey = ₹350 (total ₹650); Rowan = 0.3 × 7 × 100 = ₹210 (total ₹510 → Halsey +₹140)."
+          ],
+          "ans": "Rowan > Halsey when T > S/2; Equal at T = S/2 (50% saved); Halsey > Rowan when T < S/2."
+        },
+        {
+          "title": "Variation 2 — Taylor's Differential Piece-Rate Plan",
+          "q": "Standard output is 20 units/day and normal piece rate is ₹50/unit. Below standard pays 80% of normal rate; at-or-above standard pays 120%. Compute daily pay for Worker A (18 units) and Worker B (22 units).",
+          "steps": [
+            "Below-standard rate = 80% × ₹50 = ₹40/unit; At-or-above rate = 120% × ₹50 = ₹60/unit (no guaranteed time wage!).",
+            "Worker A (18 < 20 units, below standard): 18 × ₹40 = ₹720.",
+            "Worker B (22 ≥ 20 units, above standard): 22 × ₹60 = ₹1,320."
+          ],
+          "ans": "Worker A = ₹720; Worker B = ₹1,320 (22.2% more output earns 83.3% more pay)."
+        },
+        {
+          "title": "Variation 3 — Labour Turnover (Separation, Replacement & Flux)",
+          "q": "Opening workers = 190, closing = 210. During the period, 10 left and 30 joined (8 as replacements, 22 for expansion). Compute all labour turnover rates.",
+          "steps": [
+            "Average workforce = (190 + 210) ÷ 2 = 200 workers.",
+            "Separation rate = (10 ÷ 200) × 100 = 5%. Replacement rate = (8 ÷ 200) × 100 = 4% (expansion hires excluded!).",
+            "Narrow Flux (Sep + Rep) = (10 + 8) ÷ 200 × 100 = 9%. Broad Flux (Sep + All joiners) = (10 + 30) ÷ 200 × 100 = 20%."
+          ],
+          "ans": "Sep 5% | Rep 4% | Narrow Flux 9% | Broad Flux 20% — always match the question's stated flux formula."
+        }
+      ],
+      "twists": [
+        "Rowan bonus does NOT rise forever — it peaks at T = S/2 (50% saved) and falls back toward zero as time taken approaches 0.",
+        "Taylor's plan offers NO guaranteed time wage (unlike Halsey, Rowan, Gantt Task, and Emerson); Merrick uses 3 piece rates (100% / 110% / 120%).",
+        "Expansion hires NEVER count as replacements; read wording carefully to pick Narrow Flux (Sep + Rep) vs Broad Flux (Sep + All Joiners).",
+        "Overtime premium: customer rush → Job; general pressure → Factory OH; abnormal cause → Costing P&L.",
+        "Turnover cost trap: recruitment, training, scrap, and accidents are replacement costs; medical, welfare, and good wages are preventive costs."
+      ]
     },
     "CST-04": {
       "title": "Overheads Allocation, Apportionment & Absorption (Under/Over Absorption)",
-      "plain": "Rent and power cannot be traced to one product, so they must be shared out fairly. You estimate a rate at the start of the year, charge it as you go, and correct the gap at the end.",
+      "plain": "Shared factory costs (rent, power, maintenance) cannot be traced to one unit, so follow the 4-step pipeline: Allocate whole items → Apportion shared items → Re-apportion service depts → Absorb into products using a predetermined rate. Remember: set the rate on BUDGET, absorb on ACTUAL, and fix the gap at year end.",
       "lesson": [
         "Direct cost can be traced to one product: its wood, its carpenter. Overhead cannot: factory rent, the supervisor, power. It still has to be shared out.",
         "Step 1, allocate: a cost that belongs to one department goes there whole.",
@@ -1007,11 +1130,51 @@
           "Actual is higher than absorbed."
         ],
         "ans": "Under-absorbed by ₹8,000."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Secondary OH Distribution (Simultaneous Equations)",
+          "q": "Primary totals: Prod A ₹40,000, Prod B ₹30,000, Service S1 ₹9,500, Service S2 ₹3,000. S1 serves A 50%, B 30%, S2 20%; S2 serves A 45%, B 45%, S1 10%. Find total OH of A and B.",
+          "steps": [
+            "Set reciprocal equations: S1 = 9,500 + 0.10 S2; S2 = 3,000 + 0.20 S1.",
+            "Substitute S2 into S1: S1 = 9,500 + 0.10(3,000 + 0.20 S1) = 9,800 + 0.02 S1 → 0.98 S1 = 9,800 ⇒ S1 = ₹10,000.",
+            "Then S2 = 3,000 + 0.20(10,000) = ₹5,000.",
+            "Apportion to A & B: A = 40,000 + (50%×10,000) + (45%×5,000) = ₹47,250; B = 30,000 + (30%×10,000) + (45%×5,000) = ₹35,250."
+          ],
+          "ans": "Prod A = ₹47,250; Prod B = ₹35,250 (check total: ₹47,250 + ₹35,250 = ₹82,500 = primary sum!)."
+        },
+        {
+          "title": "Variation 2 — Machine Hour Rate (MHR)",
+          "q": "Annual standing charges ₹24,000; machine cost ₹1,00,000, scrap ₹10,000, life 10 yrs; annual repairs ₹4,000. Power uses 10 kWh/hr at ₹6/kWh. Annual effective running hours = 2,000 (after normal maintenance). Compute MHR.",
+          "steps": [
+            "Annual fixed/standing + machine depreciation + repairs = ₹24,000 + (₹1,00,000 − ₹10,000)÷10 + ₹4,000 = ₹24,000 + ₹9,000 + ₹4,000 = ₹37,000.",
+            "Hourly fixed/semi-variable charge = ₹37,000 ÷ 2,000 effective hrs = ₹18.50/hr.",
+            "Hourly variable power cost = 10 kWh × ₹6 = ₹60.00/hr."
+          ],
+          "ans": "Machine Hour Rate = ₹18.50 + ₹60.00 = ₹78.50 per effective machine hour."
+        },
+        {
+          "title": "Variation 3 — Under/Over Absorption & Supplementary Rate",
+          "q": "(a) Budget: OH ₹2,00,000 for 10,000 hrs. Actual: OH ₹2,05,000 for 9,500 hrs. (b) Separately, ₹60,000 is under-absorbed due to a genuine wage hike across 8,000 units sold, 1,500 FG, and 500 eq. WIP units.",
+          "steps": [
+            "(a) Predetermined rate = ₹2,00,000 ÷ 10,000 = ₹20/hr. Absorbed = 9,500 ACTUAL hrs × ₹20 = ₹1,90,000.",
+            "(a) Actual ₹2,05,000 − Absorbed ₹1,90,000 = ₹15,000 under-absorbed (cost understated).",
+            "(b) Not abnormal → Supplementary rate = ₹60,000 ÷ (8,000 + 1,500 + 500) = ₹6/unit. COGS +₹48,000; closing FG + WIP = 2,000 × ₹6 = +₹12,000."
+          ],
+          "ans": "(a) Under-absorbed by ₹15,000. (b) ₹12,000 added to closing stocks; ₹48,000 to COGS."
+        }
+      ],
+      "twists": [
+        "Rate uses BUDGETED base; absorption uses ACTUAL base — multiplying the rate by budgeted hours is the #1 exam trap.",
+        "Secondary distribution methods: Direct ignores inter-service; Step-ladder is ONE-WAY only; Simultaneous equations & Repeated distribution capture BOTH directions identically.",
+        "Disposition rule: abnormal cause (long strike/fire) → Costing P&L; genuine rate error → Supplementary rate (split over COGS, FG, WIP); seasonal → Carry forward.",
+        "Apportionment basis traps: Canteen/supervision = number of employees (NOT floor area); Rent/building insurance = floor area; Power = HP × hrs or kWh; Lighting = light points.",
+        "Use EFFECTIVE machine hours (net of normal set-up/maintenance) in MHR; abnormal idle capacity goes to Costing P&L."
+      ]
     },
     "CST-05": {
       "title": "Single/Output, Job & Batch Costing (EBQ)",
-      "plain": "Match the costing method to the work: one-off orders get a job sheet, groups of identical items get a batch cost, and one uniform product gets a simple average.",
+      "plain": "Pick the costing method by how work flows: one uniform product gets Output costing, each custom order gets a Job sheet, and a group of identical units gets Batch costing. Batch size trades set-up cost against holding cost via EBQ — the exact factory twin of EOQ.",
       "lesson": [
         "How you find cost depends on how you make things. One identical product (bricks): total cost ÷ units. This is unit costing.",
         "Each order different (printing, repairs): keep a separate cost sheet for every job. This is job costing.",
@@ -1230,11 +1393,49 @@
           "Set-up cost = 20 × 100 = ₹2,000; carrying cost = 1,000 × 2 = ₹2,000."
         ],
         "ans": "Make 20 batches of 2,000 units."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Economic Batch Quantity (EBQ) & Optimal Batches/Yr",
+          "q": "Annual demand is 8,000 parts, set-up cost is ₹200 per batch, and annual holding cost is ₹2 per part. Find EBQ and optimal number of batches per year.",
+          "steps": [
+            "EBQ = √(2 × D × S ÷ C) = √(2 × 8,000 × 200 ÷ 2) = √16,00,000 = 1,264.91 parts (≈ 1,265).",
+            "Optimal batches/year = 8,000 ÷ 1,264.91 = 6.32 batches.",
+            "Check equality: set-up = 6.3246 × ₹200 = ₹1,264.91; carrying = (1,264.91 ÷ 2) × ₹2 = ₹1,264.91."
+          ],
+          "ans": "EBQ = 1,265 parts; 6.32 batches/year minimise total set-up + carrying cost."
+        },
+        {
+          "title": "Variation 2 — Job Costing Quotation with Profit on Selling Price",
+          "q": "For Job #42: DM ₹3,500, DL ₹2,500, Direct exp ₹500. Factory OH is absorbed at 60% of direct labour. Quote a price earning 20% profit on SELLING PRICE.",
+          "steps": [
+            "Prime Cost = ₹3,500 + ₹2,500 + ₹500 = ₹6,500.",
+            "Factory OH = 60% × ₹2,500 = ₹1,500 → Total Job Cost = ₹6,500 + ₹1,500 = ₹8,000.",
+            "20% profit on selling price ⇒ Cost = 80% of Quote: Price = ₹8,000 ÷ (1 − 0.20) = ₹10,000 (profit ₹2,000 = 25% on cost)."
+          ],
+          "ans": "Quote ₹10,000 (not ₹8,000 × 1.20 = ₹9,600!)."
+        },
+        {
+          "title": "Variation 3 — Batch Cost per Good Unit with Normal Rejection",
+          "q": "A batch starts with 1,200 units. Material and processing cost ₹40 per unit started, and set-up costs ₹9,000. Normal rejection is 5% with nil scrap value. Find cost per good unit.",
+          "steps": [
+            "Total batch cost = (1,200 × ₹40) + ₹9,000 = ₹48,000 + ₹9,000 = ₹57,000.",
+            "Good units = 1,200 × (1 − 0.05) = 1,140 units (60 normally rejected).",
+            "Cost per good unit = ₹57,000 ÷ 1,140 = ₹50.00 (good units absorb normal rejects)."
+          ],
+          "ans": "₹50.00 per good unit (dividing by 1,200 started wrongly gives ₹47.50)."
+        }
+      ],
+      "twists": [
+        "EBQ swaps ordering cost for set-up cost in the EOQ formula; at EBQ, total set-up cost equals total carrying cost.",
+        "Profit-base trap: always divide by (1 − r) when margin is quoted on selling/contract price; 20% on sales = 25% on cost.",
+        "Normal spoilage/rejection raises cost per GOOD unit (divide by good units); abnormal spoilage goes to Costing P&L.",
+        "Method match: printing/ship repair/custom furniture → Job; medicines/garments/biscuits/spare parts → Batch; bricks/cement → Output; oil/chemicals → Process."
+      ]
     },
     "CST-06": {
       "title": "Contract Costing (Notional Profit, Escalation Clause, Work Certified)",
-      "plain": "A bridge takes years, so waiting until the end to show profit would mislead. This topic decides how much profit to show on work done so far, with a cushion for what may still go wrong.",
+      "plain": "Long-term site projects (bridges, highways) span years, so waiting until completion hides results. Compute Notional Profit from certified + uncertified work minus cost to date, then recognise only a cautious slice (0 / ⅓ / ⅔ × cash ratio) — while recognising any expected LOSS 100% immediately.",
       "lesson": [
         "A contract is one big job at the customer's site, such as a bridge, often running over several years. Each contract gets its own account.",
         "An engineer checks progress and certifies work. 'Work certified' is valued at the contract price; 'uncertified' work is at cost.",
@@ -1448,11 +1649,50 @@
           "Profit taken = ⅔ × 15 × 48 ÷ 60 = ₹8 lakh."
         ],
         "ans": "₹8 lakh to profit; ₹7 lakh held in reserve."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Notional Profit & Traditional ⅓ / ⅔ Recognition",
+          "q": "Contract price ₹80 lakh, work certified ₹50 lakh, work uncertified (at cost) ₹5 lakh, cost to date ₹43 lakh. Cash received is 80% of certified work (₹40 lakh). Find profit credited to P&L.",
+          "steps": [
+            "Notional Profit = Work Certified ₹50 L + Uncertified ₹5 L − Cost to date ₹43 L = ₹12 lakh.",
+            "Stage of completion = Work Certified ÷ Contract Price = ₹50 L ÷ ₹80 L = 62.5% (falls in 50% to <90% band → use ⅔).",
+            "Profit to P&L = ⅔ × ₹12 L × (Cash ₹40 L ÷ Certified ₹50 L) = ⅔ × 12 × 0.80 = ₹6.4 lakh; balance ₹5.6 L stays in reserve."
+          ],
+          "ans": "₹6.4 lakh credited to P&L (below 25% = Nil; 25% to <50% = ⅓ × NP × Cash/Cert)."
+        },
+        {
+          "title": "Variation 2 — Escalation Clause Claim",
+          "q": "A contract includes an escalation clause for steel price rises above 5% on planned quantity. Planned steel at base price is ₹20 lakh. Market price rises 12%, and the contractor also uses 10% extra steel due to wastage. Compute the claim.",
+          "steps": [
+            "Excess price rise above threshold = 12% − 5% = 7%.",
+            "Apply 7% only to PLANNED quantity value (₹20 lakh): 7% × ₹20 L = ₹1.40 lakh.",
+            "Ignore the extra 10% usage — quantity wastage is the contractor's own inefficiency, never reimbursed."
+          ],
+          "ans": "Claimable escalation = ₹1.40 lakh."
+        },
+        {
+          "title": "Variation 3 — Full Expected Loss Provision",
+          "q": "Contract price ₹50 lakh. Cost incurred to date is ₹30 lakh and ₹24 lakh more is estimated to complete the project. How much loss is recognised now?",
+          "steps": [
+            "Estimated total cost = ₹30 L + ₹24 L = ₹54 lakh.",
+            "Expected total loss = Contract Price ₹50 L − Total Cost ₹54 L = −₹4 lakh.",
+            "Prudence rule: ⅓ and ⅔ apply ONLY to profits; expected losses are recognised IN FULL at once regardless of stage."
+          ],
+          "ans": "Recognise ₹4 lakh loss immediately."
+        }
+      ],
+      "twists": [
+        "Completion % uses Work Certified ÷ Contract Price — NEVER Cash Received ÷ Contract Price.",
+        "Valuation rule: Work Certified is at CONTRACT PRICE; Work Uncertified is ALWAYS at COST.",
+        "Asymmetry trap: profits are deferred via ⅓ or ⅔ × cash ratio; expected LOSSES are charged 100% immediately at any completion stage.",
+        "Escalation clause covers ONLY input price rise above the threshold on planned/standard quantity — never extra quantity wasted by the contractor.",
+        "Role swap: Contractee = customer; Contractor = builder. Note: ⅓/⅔ rules are textbook costing rules (AS 7 / Ind AS 115 uses % of completion)."
+      ]
     },
     "CST-07": {
       "title": "Process Costing (Normal Loss, Abnormal Loss/Gain, Equivalent Production — FIFO/Avg)",
-      "plain": "In oil or paint you cannot track one unit, so the cost of each stage is averaged over what comes out. Some loss is expected and good units bear it; any extra loss is shown separately.",
+      "plain": "In continuous manufacturing (oil, chemicals, sugar), identical units flow through stages so cost is averaged per good unit. Normal loss is absorbed by good units (net of scrap); abnormal loss or gain is pulled out at the good-unit rate; half-done WIP is converted into equivalent whole units before dividing.",
       "lesson": [
         "Think of sugar or paint: identical units flow through stages. You cannot cost one unit, so take process cost ÷ units.",
         "Some input always vanishes (steam, dust). This normal loss is part of the job, so good units carry it. Put in 1,000 units, lose 100, cost ₹18,000 after scrap: 18,000 ÷ 900 = ₹20 each.",
@@ -1685,11 +1925,52 @@
           "Less scrap 20 × 10 = ₹200."
         ],
         "ans": "₹200 goes to costing profit and loss."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Normal Loss, Abnormal Loss & Abnormal Gain",
+          "q": "Input 1,000 units at ₹20 + other process costs ₹4,300 (total ₹24,300). Normal loss is 10% with scrap value ₹2/unit. Find cost/unit, plus net P&L impact for (a) output 880 units and (b) output 910 units.",
+          "steps": [
+            "Normal loss = 100 units (scrap = ₹200); Expected good output = 900 units.",
+            "Good-unit cost = (₹24,300 − ₹200) ÷ 900 = ₹24,100 ÷ 900 = ₹26.78/unit (exact 24,100/900).",
+            "(a) Output 880 → Abnormal loss = 20 units × ₹26.7778 = ₹535.56 (≈₹536); less scrap ₹40 = ₹495.56 net charge to Costing P&L.",
+            "(b) Output 910 → Abnormal gain = 10 units × ₹26.7778 = ₹267.78; less lost scrap ₹20 = ₹247.78 net gain to Costing P&L."
+          ],
+          "ans": "Good-unit cost ₹26.78 | Abn. loss ₹535.56 gross (₹495.56 net) | Abn. gain ₹267.78 gross (₹247.78 net)."
+        },
+        {
+          "title": "Variation 2 — Equivalent Production: FIFO vs Weighted Average",
+          "q": "Opening WIP = 200 units (40% complete for conversion). Total completed & transferred = 1,000 units. Closing WIP = 300 units (50% complete). Compare equivalent units under FIFO vs Weighted Average.",
+          "steps": [
+            "Weighted Average = Completed + (Closing WIP × %) = 1,000 + (300 × 50%) = 1,150 eq. units (ignores opening %).",
+            "FIFO splits completed into Opening finished (200 × 60% = 120) + Started & finished (1,000 − 200 = 800) + Closing (150).",
+            "FIFO total = 120 + 800 + 150 = 1,070 eq. units (shortcut: Weighted Avg 1,150 − Opening done last period 200×40% = 1,070)."
+          ],
+          "ans": "FIFO = 1,070 equivalent units; Weighted Average = 1,150 equivalent units."
+        },
+        {
+          "title": "Variation 3 — Closing WIP Valuation & Inter-Process Profit Reserve",
+          "q": "(a) No opening WIP/loss. 800 units completed, 200 in closing WIP (100% material, 40% conversion). Material ₹50,000, Conversion ₹88,000. Value closing WIP. (b) Process I transfers cost ₹1,00,000 + ₹20,000 profit to Process II; 25% of Process II stays in closing stock.",
+          "steps": [
+            "(a) Material eq. units = 800 + 200 = 1,000 → ₹50,000 ÷ 1,000 = ₹50/unit.",
+            "(a) Conversion eq. units = 800 + (200 × 40%) = 880 → ₹88,000 ÷ 880 = ₹100/unit.",
+            "(a) Closing WIP value = (200 × ₹50) + (80 × ₹100) = ₹10,000 + ₹8,000 = ₹18,000.",
+            "(b) Inter-process profit benchmarks Process I vs market, but unrealised profit in closing stock must be eliminated: Reserve = 25% × ₹20,000 = ₹5,000."
+          ],
+          "ans": "(a) Closing WIP = ₹18,000. (b) Unrealised stock reserve = ₹5,000 deducted on balance sheet."
+        }
+      ],
+      "twists": [
+        "Normal loss never hits P&L: deduct its scrap from cost and its units from denominator so good units carry the net loss.",
+        "Netting scrap on BOTH sides: abnormal loss net = units × (good-unit cost − scrap/u); abnormal gain net = units × (good-unit cost − lost scrap/u).",
+        "Shortcut: FIFO eq. units = Weighted Avg eq. units − (Opening WIP × % done last period). If Opening WIP = 0, both give identical answers.",
+        "Transferred-in cost from the preceding process is ALWAYS 100% complete in the next process — never multiply by WIP %.",
+        "Inter-process profit helps judge each process independently, but unrealised profit in closing stock MUST be reversed in final accounts."
+      ]
     },
     "CST-08": {
       "title": "Joint Products & By-Products (Split-off Point, NRV, Physical Units Method)",
-      "plain": "One process sometimes gives several products, as crude oil gives petrol and diesel. Cost before they separate must be split by some rule, but that split should never decide whether to process one of them further.",
+      "plain": "When one raw material splits into multiple products at split-off (crude oil → petrol + diesel), pre-split joint costs are split purely for stock valuation. Never use that split to decide whether to process further — compare ONLY extra revenue against extra post-split-off cost.",
       "lesson": [
         "Some processes give several products at once. Refine crude oil and you get petrol and diesel together. You cannot make only one.",
         "The point where they become separate is split-off. Cost before it is joint cost. Cost after it belongs to each product.",
@@ -1704,7 +1985,7 @@
         "Process further only if extra revenue exceeds extra cost after split-off. Joint cost is irrelevant.",
         "The NRV method suits products with no market price at split-off.",
         "A by-product is usually measured at NRV, which is deducted from the joint cost of the main product (Ind AS 2 allows this if immaterial).",
-        "Physical units, sales value at split-off, NRV and constant margin are the four allocation methods. Total profit is the same under all; only its split between products changes.",
+        "Four joint-cost allocation methods: Physical units, Sales value at split-off, NRV at split-off, and Constant gross margin. Total combined profit is IDENTICAL under all four — only per-product profit shifts.",
         "Market-based methods share joint cost by ability to bear it, so they give more even margins than physical units.",
         "Cost of a by-product after split-off is its own. Only its net value reduces joint cost."
       ],
@@ -1910,11 +2191,50 @@
           "If B could sell for ₹55,000 at split-off, further processing adds 25,000 of revenue for 20,000 of cost."
         ],
         "ans": "Process B further: gain ₹5,000, whatever the joint cost split."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Joint Cost Allocation (Physical vs Split-Off SV vs NRV)",
+          "q": "Joint cost is ₹1,20,000. Product A: 3,000 kg (split-off SV ₹60,000; sells for ₹1,00,000 after ₹20,000 further cost). Product B: 2,000 kg (split-off SV ₹1,20,000; sold at split-off). Allocate joint cost under all three methods.",
+          "steps": [
+            "Physical units (3,000 : 2,000 = 3:2): A = ₹1,20,000 × 3/5 = ₹72,000; B = ₹1,20,000 × 2/5 = ₹48,000.",
+            "Split-off Sales Value (60k : 120k = 1:2): A = ₹1,20,000 × 1/3 = ₹40,000; B = ₹1,20,000 × 2/3 = ₹80,000.",
+            "NRV at split-off: A = 1,00,000 − 20,000 = ₹80,000; B = ₹1,20,000 (ratio 2:3) → A = ₹48,000; B = ₹72,000."
+          ],
+          "ans": "A/B — Physical: ₹72k/₹48k | Split-off SV: ₹40k/₹80k | NRV: ₹48k/₹72k (sum always ₹1,20,000)."
+        },
+        {
+          "title": "Variation 2 — Further Processing Decision (Joint Cost Irrelevant!)",
+          "q": "Case A: Product X sells for ₹80 at split-off, or ₹100 after ₹25 further processing; allocated joint cost is ₹60. Case B: Product Y sells for ₹50 at split-off, or ₹65 after ₹12 further cost; joint cost is ₹40. Decide both.",
+          "steps": [
+            "Ignore allocated joint cost in both cases — it is sunk whether sold at split-off or processed further.",
+            "Case A (X): Incremental revenue (₹100 − ₹80 = ₹20) − Incremental cost ₹25 = −₹5/unit → Sell at split-off!",
+            "Case B (Y): Incremental revenue (₹65 − ₹50 = ₹15) − Incremental cost ₹12 = +₹3/unit → Process further!"
+          ],
+          "ans": "X: sell at split-off (avoid ₹5/u loss) | Y: process further (gain ₹3/u). Joint cost irrelevant."
+        },
+        {
+          "title": "Variation 3 — By-Product NRV Deduction from Joint Cost",
+          "q": "Joint cost is ₹1,00,000 for 4,000 units of the main product. An incidental by-product sells for ₹12,000 after ₹3,000 further processing and ₹1,000 selling cost. Find the main product's cost per unit.",
+          "steps": [
+            "By-product NRV = Sales ₹12,000 − Further processing ₹3,000 − Selling cost ₹1,000 = ₹8,000.",
+            "Net joint cost borne by main product = ₹1,00,000 − ₹8,000 = ₹92,000 (Ind AS 2 immaterial by-product treatment).",
+            "Main product unit cost = ₹92,000 ÷ 4,000 units = ₹23.00."
+          ],
+          "ans": "₹23.00 per unit of main product."
+        }
+      ],
+      "twists": [
+        "Decision trap: allocated joint cost NEVER affects sell-now vs process-further — compare only ΔRevenue vs ΔFurther Cost.",
+        "NRV formula trap: NRV = Final Sales Value MINUS Further Processing Cost (never add further cost!).",
+        "Total profit invariant: Physical, Split-off SV, NRV, and Constant Margin all yield the SAME total profit across the firm.",
+        "Physical-units distortion: heavy low-price products look loss-making when joint cost is allocated purely by kg/litres.",
+        "Do not discontinue a joint product solely because it shows a loss after joint-cost allocation; check incremental revenue vs avoidable cost."
+      ]
     },
     "CST-09": {
       "title": "Service / Operating Costing (Transport, Hospital, Hotel, Power — Composite Units)",
-      "plain": "A bus company sells travel, not goods, so it needs a unit such as one passenger carried one kilometre. Cost per unit then depends mostly on how full the service runs.",
+      "plain": "Service firms (buses, trucks, hotels, hospitals, power plants) sell intangible output that cannot be stored, so first build a composite cost unit (passenger-km, tonne-km, room-day, patient-day, kWh). Unit cost moves sharply with occupancy/load factor because standing (fixed) charges stay constant.",
       "lesson": [
         "A bus company or hospital makes nothing you can hold. So first choose a unit of service: passenger-km, tonne-km, patient-day, room-day.",
         "Such a unit usually joins two things: how much and how far, or how many and how long. That is a composite unit.",
@@ -2148,11 +2468,50 @@
           "Commercial = (10 + 4) ÷ 2 × 100 = 700 tonne-km."
         ],
         "ans": "Cost = 15,200 ÷ 760 = ₹20 per absolute tonne-km."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Goods Transport: Absolute vs Commercial Tonne-km",
+          "q": "A truck carries 10 tonnes for 50 km, then 6 tonnes for 30 km (total trip cost ₹13,600). Compute absolute and commercial tonne-km, and cost per absolute tonne-km. When are the two equal?",
+          "steps": [
+            "Absolute tonne-km = Σ(load × distance) = (10 × 50) + (6 × 30) = 500 + 180 = 680 tonne-km.",
+            "Commercial tonne-km = Avg load × Total distance = [(10 + 6) ÷ 2] × (50 + 30) = 8 × 80 = 640 tonne-km.",
+            "Cost per absolute tonne-km = ₹13,600 ÷ 680 = ₹20.00. Equal-leg check: 10 t for 50 km out + 4 t for 50 km back → both equal 700!"
+          ],
+          "ans": "Absolute 680 t-km (₹20/t-km) | Commercial 640 t-km (equal only when leg distances or loads match)."
+        },
+        {
+          "title": "Variation 2 — Passenger Transport: Passenger-km & Fare Pricing",
+          "q": "A 50-seat bus runs 80% full between towns 100 km apart, 1 round trip daily for 20 days. Total monthly cost is ₹3,20,000. Find passenger-km and fare per passenger-km for 20% profit on takings.",
+          "steps": [
+            "Round-trip distance per day = 100 × 2 = 200 km.",
+            "Passenger-km = 50 seats × 0.80 × 200 km × 20 days = 1,60,000 passenger-km.",
+            "Cost per passenger-km = ₹3,20,000 ÷ 1,60,000 = ₹2.00. Profit 20% on takings ⇒ Fare = ₹2.00 ÷ 0.80 = ₹2.50/p-km (₹250 one-way)."
+          ],
+          "ans": "1,60,000 passenger-km; fare = ₹2.50 per passenger-km (₹250 per 100 km ticket)."
+        },
+        {
+          "title": "Variation 3 — Hotel Room-Days & Power Plant Cost per kWh",
+          "q": "(a) A 100-room hotel runs at 80% occupancy for a 30-day month at ₹4,80,000 cost; target profit is 20% on room rent. (b) A power plant spends ₹18,00,000 to generate 3,00,000 kWh, with 10% auxiliary use/transmission loss.",
+          "steps": [
+            "(a) Occupied room-days = 100 × 30 × 0.80 = 2,400. Cost/room-day = ₹4,80,000 ÷ 2,400 = ₹200.",
+            "(a) Rent = ₹200 ÷ (1 − 0.20) = ₹250 per room-day (20% on rent, NOT ₹240!).",
+            "(b) Net saleable kWh = 3,00,000 × (1 − 0.10) = 2,70,000 kWh → Cost/kWh = ₹18,00,000 ÷ 2,70,000 = ₹6.67/kWh."
+          ],
+          "ans": "(a) ₹250 per room-day | (b) ₹6.67 per net saleable kWh."
+        }
+      ],
+      "twists": [
+        "Round-trip trap: 'between towns X km apart, round trip' doubles distance (2X) — forgetting the return leg halves passenger-km.",
+        "Absolute vs Commercial tonne-km differ whenever BOTH leg load and leg distance vary; equal legs or equal loads make them match.",
+        "Always divide total cost by EFFECTIVE/OCCUPIED units (occupied seats, occupied room-days, net kWh after auxiliary loss) — never total capacity.",
+        "Profit % on takings/rent/fare → divide unit cost by (1 − r); multiplying by (1 + r) underprices the service.",
+        "Depreciation classification: time-based = Standing (fixed) charge; km-run/usage-based = Running (variable) charge."
+      ]
     },
     "CST-10": {
       "title": "Marginal Costing & CVP Analysis (Contribution, P/V Ratio, BEP, Margin of Safety)",
-      "plain": "Each unit sold adds its price less its variable cost; that contribution first pays off fixed cost and then becomes profit. Break-even is the point where fixed cost has just been covered.",
+      "plain": "Every unit sold earns a Contribution (SP − VC) that first pays off fixed cost and then turns straight into profit. That single idea unlocks Break-Even, Margin of Safety, Operating Leverage (= 1/MoS%), scarce-resource ranking, and the exact profit bridge between Marginal and Absorption costing.",
       "lesson": [
         "Split costs in two. Variable cost changes with output (material). Fixed cost does not, in the short run (rent).",
         "Contribution = price − variable cost. Sell at ₹100 with ₹60 of variable cost: each unit gives ₹40 towards fixed cost, then towards profit.",
@@ -2433,11 +2792,52 @@
           "Margin of safety = 1,20,000 ÷ 40% = ₹3,00,000 = 37.5% of sales."
         ],
         "ans": "Operating leverage = 3,20,000 ÷ 1,20,000 = 2.67, which is 1 ÷ 0.375."
-      }
+      },
+      "labMod": "m5",
+      "examples": [
+        {
+          "title": "Variation 1 — CVP, BEP, P/V, MoS & DOL/DFL/DCL (Tab 8 M5 Match)",
+          "q": "SP ₹500/u, VC ₹300/u, Fixed Operating Cost ₹4,00,000, Interest ₹50,000, Actual Volume 3,000 units. Compute Contribution, P/V, BEP, MoS%, DOL, DFL, and DCL.",
+          "steps": [
+            "Contribution/u = ₹500 − ₹300 = ₹200; P/V ratio = 200 ÷ 500 = 40%. BEP = ₹4,00,000 ÷ 200 = 2,000 units (₹10,00,000).",
+            "At 3,000 units (Sales ₹15,00,000): Total Contrib = ₹6,00,000; EBIT = 6,00,000 − 4,00,000 = ₹2,00,000; EBT = 2,00,000 − 50,000 = ₹1,50,000.",
+            "MoS = ₹15,00,000 − ₹10,00,000 = ₹5,00,000 → MoS% = 33.33%. DOL = 6,00,000 ÷ 2,00,000 = 3.00× (= 1 ÷ 0.3333!).",
+            "DFL = EBIT ÷ EBT = 2,00,000 ÷ 1,50,000 = 1.33×. DCL = DOL × DFL = 3.00 × 1.3333 = 4.00× (= Contrib ÷ EBT)."
+          ],
+          "ans": "BEP 2,000 u (₹10 L) | P/V 40% | MoS 33.33% | DOL 3.00× | DFL 1.33× | DCL 4.00× (exact Tab 8 M5 baseline)."
+        },
+        {
+          "title": "Variation 2 — Price Cut Reverse-Engineering & Limiting-Factor Ranking",
+          "q": "(a) Sales ₹10 L, P/V 40%, FC ₹2.4 L. Price is cut 10% with volume unchanged — find new BEP sales. (b) Scarce machine hours: P (contrib ₹60, 3 hrs), Q (₹50, 2 hrs), R (₹36, 1.2 hrs). Rank priority.",
+          "steps": [
+            "(a) Original VC = 60% × ₹10 L = ₹6 L (unchanged because volume is constant!). New Sales = ₹9 L; new Contrib = ₹3 L.",
+            "(a) New P/V = ₹3 L ÷ ₹9 L = 33.33% (⅓) → New BEP sales = ₹2.4 L ÷ (1/3) = ₹7,20,000.",
+            "(b) Contribution per machine hour: P = ₹60 ÷ 3 = ₹20/hr; Q = ₹50 ÷ 2 = ₹25/hr; R = ₹36 ÷ 1.2 = ₹30/hr."
+          ],
+          "ans": "(a) New BEP = ₹7,20,000 | (b) Priority order: R (₹30/hr) → Q (₹25/hr) → P (₹20/hr)."
+        },
+        {
+          "title": "Variation 3 — Marginal vs Absorption Profit Reconciliation",
+          "q": "Budgeted fixed factory OH is ₹2,00,000 for 10,000 units (₹20/u); actual FOH is ₹2,00,000. Opening stock 500 u, production 12,000 u, sales 9,500 u. Marginal profit is ₹3,00,000. Find Absorption profit.",
+          "steps": [
+            "Closing stock = 500 + 12,000 − 9,500 = 3,000 units. ΔInventory = 3,000 − 500 = +2,500 units (= Prod 12,000 − Sales 9,500).",
+            "Absorption defers 2,500 × ₹20 FOH/u = ₹50,000 inside closing stock instead of expensing it this period.",
+            "Absorption Profit = Marginal ₹3,00,000 + ₹50,000 = ₹3,50,000 (matches Topic Fig 2 bridge!)."
+          ],
+          "ans": "Absorption profit = ₹3,50,000 (if sales exceeded production, absorption profit would be lower)."
+        }
+      ],
+      "twists": [
+        "Speed shortcut: DOL = 1 ÷ MoS% (33.33% MoS ⇒ 3.0× DOL). A 10% sales change moves EBIT by 10% × DOL and EPS by 10% × DCL.",
+        "Higher fixed cost raises BEP and cuts MoS, but leaves P/V ratio completely UNCHANGED (P/V depends only on SP and VC).",
+        "Inventory sign rule: Absorption − Marginal = (Closing − Opening) × Fixed OH/unit. Build stock → Absorption higher; draw down stock → Marginal higher.",
+        "Price-cut trap: hold total VC (or VC/unit) constant, recompute new Contribution and P/V before solving BEP.",
+        "Two-part traps: target profit after tax must be grossed up ÷ (1 − t) first; under a scarce resource, rank by contribution per unit of THAT resource (not per unit or P/V%)."
+      ]
     },
     "CST-11": {
       "title": "Standard Costing & Variance Analysis (Material, Labour, Overhead, Sales Variances)",
-      "plain": "Decide in advance what a unit should cost, compare it with what it did cost, and trace the gap to price, usage or time. A budget does the same job for the whole firm.",
+      "plain": "Standard costing sets a unit benchmark, flexes it to ACTUAL output, and splits the cost gap into price/rate vs usage/efficiency so managers know who to call. Favourable (F) lifts profit; Adverse (A) lowers it — and the sub-variances always add back up to the total variance.",
       "lesson": [
         "Set a standard first: a chair should take 2 kg of wood at ₹10. Then compare with what happened. The gap is a variance.",
         "First, adjust the standard to ACTUAL output. You made 100 chairs, so you should have used 200 kg, whatever the plan said.",
@@ -2460,8 +2860,8 @@
         "Fixed overhead variance = expenditure + volume. Volume = capacity + efficiency (plus calendar, if days differ).",
         "Marginal costing has no fixed overhead VOLUME variance, because fixed cost is not absorbed.",
         "Look at linked variances together. Cheap material can give a favourable price variance and an adverse usage variance.",
-        "Budgetary control: set budgets, compare with actuals, act on the gaps. A fixed budget stays the same at any activity level. A flexible budget is recalculated for the actual level, so it is the fair one for judging performance.",
-        "Functional budgets (sales, production, materials, labour, cash) combine into the master budget: a budgeted profit statement and balance sheet. Start with the principal budget factor, the one that limits activity, usually sales.",
+        "Budgetary control: fixed budgets stay frozen at planned output and mislead when volume shifts; flexible budgets recalculate variable cost for ACTUAL output and give the only fair yardstick.",
+        "Functional budgets (sales, production, material, labour, cash) roll up into the master budget (budgeted P&L + balance sheet). Always start with the principal budget factor — the binding constraint (usually sales).",
         "Zero-based budgeting makes every activity justify its money from zero each year. A performance budget links spending to results."
       ],
       "numbers": [
@@ -2741,11 +3141,54 @@
           "Usage = (200 − 210) × 10 = ₹100 adverse."
         ],
         "ans": "Cost variance = 2,000 − 1,890 = ₹110 favourable, which is 210 − 100."
-      }
+      },
+      "labMod": "m5",
+      "examples": [
+        {
+          "title": "Variation 1 — Material Variances (M5 Match + Mix Variance)",
+          "q": "(a) SQ = 1,000 kg @ SP ₹20; AQ = 1,050 kg @ AP ₹19. Compute MPV, MUV, MCV. (b) Std mix: 60% A (₹10/kg) and 40% B (₹20/kg); actual 100 kg input uses 50 kg A and 50 kg B. Compute MMV.",
+          "steps": [
+            "(a) MPV = (SP − AP) × AQ = (20 − 19) × 1,050 = ₹1,050 F.",
+            "(a) MUV = (SQ − AQ) × SP = (1,000 − 1,050) × 20 = −₹1,000 A.",
+            "(a) MCV = MPV + MUV = +1,050 − 1,000 = ₹50 F (check: Std ₹20,000 − Act ₹19,950 = +₹50 F!).",
+            "(b) Revised std mix for 100 kg: 60 kg A, 40 kg B. MMV = (60−50)×₹10 + (40−50)×₹20 = +₹100 F − ₹200 A = −₹100 A."
+          ],
+          "ans": "(a) MPV ₹1,050 F | MUV −₹1,000 A | MCV ₹50 F (Tab 8 M5 match) | (b) MMV ₹100 A."
+        },
+        {
+          "title": "Variation 2 — Labour Variances (M5 Match + Idle Time Split)",
+          "q": "(a) SH = 500 hrs @ SR ₹40; AH = 520 hrs @ AR ₹38 (no idle time). Compute LRV, LEV, LCV. (b) Std 3 hrs/u @ ₹50; for 100 units paid 320 hrs @ ₹48, of which 10 hrs were idle.",
+          "steps": [
+            "(a) LRV = (SR − AR) × AH = (40 − 38) × 520 = ₹1,040 F.",
+            "(a) LEV = (SH − AH) × SR = (500 − 520) × 40 = −₹800 A. LCV = 1,040 − 800 = ₹240 F (check: ₹20,000 − ₹19,760 = +₹240 F!).",
+            "(b) LRV uses PAID hrs: (50−48)×320 = ₹640 F; LEV uses WORKED hrs (310): (300−310)×50 = −₹500 A; Idle = −(10×50) = −₹500 A.",
+            "(b) Cross-check: +640 − 500 − 500 = −₹360 A = Std ₹15,000 − Actual ₹15,360."
+          ],
+          "ans": "(a) 1,040 F / −800 A / 240 F (Tab 8 M5 match) | (b) LRV ₹640 F, LEV ₹500 A, Idle ₹500 A (LCV ₹360 A)."
+        },
+        {
+          "title": "Variation 3 — Sales Profit-Basis Variance & Flexible Budget Variance",
+          "q": "(a) Budget: 1,000 u @ ₹100 (std profit ₹25/u). Actual: 1,100 u @ ₹96. Compute sales price & volume (profit) variances. (b) Budget for 10,000 u is ₹5,00,000 (₹2,00,000 fixed). Actual for 8,000 u is ₹4,60,000.",
+          "steps": [
+            "(a) Sales variances flip sign (Actual − Budget): Price = (₹96 − ₹100) × 1,100 = −₹4,400 A.",
+            "(a) Sales Volume (profit basis) = (1,100 − 1,000) × std profit ₹25 = +₹2,500 F (net −₹1,900 A).",
+            "(b) VC/u = (₹5,00,000 − ₹2,00,000) ÷ 10,000 = ₹30/u. Flexed budget for 8,000 u = ₹2,00,000 + (8,000 × ₹30) = ₹4,40,000.",
+            "(b) Cost variance vs flexible budget = ₹4,40,000 − ₹4,60,000 = −₹20,000 Adverse."
+          ],
+          "ans": "(a) Price ₹4,400 A & Volume ₹2,500 F | (b) ₹20,000 Adverse vs flexible budget (not ₹40k F vs static!)."
+        }
+      ],
+      "twists": [
+        "Idle time variance is ALWAYS Adverse (A): LRV multiplies hours PAID, LEV multiplies hours WORKED, and idle hrs × SR is isolated as Adverse.",
+        "SP vs AP rule: Price/Rate variances use ACTUAL quantity/hours paid; Usage/Efficiency variances ALWAYS use STANDARD price/rate (SP/SR).",
+        "Flexing rule: SQ and SH must ALWAYS be flexed to ACTUAL output; compare actual cost to a flexible budget, never the static budget.",
+        "Sales variance sign flip: (Actual − Budget) so higher price or volume is Favourable; profit-basis volume variance multiplies by standard profit (or contribution), NOT selling price.",
+        "Marginal costing has NO fixed OH volume variance; cheap low-grade material typically produces MPV F alongside MUV A and LEV A."
+      ]
     },
     "CST-12": {
       "title": "Lean System & Innovation (JIT, Kaizen, 5S, TPM, Six Sigma, BPR, Cellular Mfg, ABC Costing)",
-      "plain": "Lean means finding steps the customer would not pay for and removing them. The tools differ in what they attack: waste, variation, breakdowns or the whole process design.",
+      "plain": "Modern costing cuts waste instead of merely recording it: JIT pulls only what is sold, Kaizen trims actual cost bit by bit during production, Six Sigma shrinks defects to 3.4 per million opportunities, and Activity-Based Costing (ABC) bills overhead to products by what actually triggers the work.",
       "lesson": [
         "Lean means giving the customer value with the least waste. Waste is anything they would not pay for: waiting, extra stock, extra movement, defects.",
         "Just-in-time: make and buy only when needed, so stock is nearly nil. It needs reliable suppliers and quality. A Kanban card signals when to make more.",
@@ -2755,18 +3198,18 @@
         "Activity-based costing: charge overhead by what causes it. If set-ups cause the cost, the product with more set-ups pays more, even if few units are made."
       ],
       "notes": [
-        "Lean, from the Toyota Production System (Taiichi Ohno), means creating customer value with least waste. Its three enemies are Muda (waste), Mura (unevenness) and Muri (overburden).",
-        "Eight wastes, TIMWOODS: transport, inventory, motion, waiting, overproduction, over-processing, defects, and unused skills. Ohno's original list had seven. He saw overproduction as the worst.",
+        "Lean (Toyota Production System, Taiichi Ohno) delivers customer value with minimum waste — eliminating Muda (waste), Mura (unevenness), and Muri (overburden).",
+        "Eight wastes (TIMWOODS): Transport, Inventory, Motion, Waiting, Overproduction (worst per Ohno), Over-processing, Defects, and unused Skills.",
         "JIT is a PULL system: produce only what is needed, when needed. Kanban signals trigger work. It needs reliable suppliers, short set-ups and quality at source.",
         "Kaizen (Masaaki Imai) is small, continuous improvement by everyone, run through the PDCA cycle at the gemba, the actual workplace.",
         "5S: Seiri (sort), Seiton (set in order), Seiso (shine), Seiketsu (standardise), Shitsuke (sustain). \"6S\" adds safety.",
-        "TPM (Seiichi Nakajima) aims at zero breakdowns, defects and accidents. Operators do routine care, called autonomous maintenance. Its measure is OEE, and it attacks six big losses.",
-        "Six Sigma (Motorola, Bill Smith, 1986) cuts VARIATION. DMAIC improves an existing process; DMADV designs a new one. Champions sponsor; Master Black Belts coach; Black Belts lead full time; Green Belts lead part time.",
+        "TPM (Seiichi Nakajima) targets zero breakdowns, defects, and accidents via operator-led autonomous maintenance. Key KPI: OEE (Availability × Performance × Quality), attacking six big losses.",
+        "Six Sigma (Motorola, Bill Smith, 1986) cuts variation to 3.4 DPMO. DMAIC improves existing processes; DMADV designs new ones. Roles: Champion → Master Black Belt → Black Belt (full-time) → Green Belt (part-time).",
         "BPR (Hammer and Champy) is fundamental rethinking and RADICAL redesign for dramatic gains. It starts from a clean sheet, is top-down and is risky.",
         "Activity-based costing (Cooper and Kaplan): resources → activities → products. Cost pools are traced by cost drivers at unit, batch, product and facility level.",
-        "Cellular manufacturing groups different machines into a cell for one family of parts. It cuts transport, waiting and WIP. Inside it, one-piece flow moves one unit at a time to the next step instead of a batch, so faults show up at once.",
-        "Related tools: poka-yoke (mistake-proofing) and SMED (set-up under 10 minutes), both Shigeo Shingo; jidoka (stop when a fault occurs); heijunka (level the load); value stream mapping.",
-        "Kaizen costing cuts cost in small steps DURING production, against a target set below last period's actual cost. Target costing works BEFORE production, at the design stage. Standard costing tries to hold cost at a fixed standard.",
+        "Cellular manufacturing groups mixed machines into one product-family cell to slash transport, waiting, and WIP — enabling one-piece flow so defects surface immediately.",
+        "Shingo tools: Poka-yoke (mistake-proofing) & SMED (<10-min changeover). Other lean tools: Jidoka (stop on defect), Heijunka (level schedule), and Value Stream Mapping (VSM).",
+        "Timing distinction: Target costing works BEFORE production (design stage). Kaizen costing trims cost DURING production below last year's actual cost. Standard costing holds cost at a fixed norm.",
         "Process innovation brings in a new way of doing a whole process, often with new technology. Kaizen improves the process you already have."
       ],
       "numbers": [
@@ -3033,7 +3476,46 @@
           "DPMO = 15 ÷ (500 × 10) × 10,00,000 = 3,000."
         ],
         "ans": "A 6-minute cycle would miss a 5-minute takt, and 3,000 DPMO is far from the 3.4 of Six Sigma."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — ABC Overhead Rate per Driver vs Volume-Based Rate",
+          "q": "Set-up overhead pool is ₹60,000. Product A makes 9,000 units in 4 set-ups; Product B makes 1,000 units in 8 set-ups. Compare B's set-up cost/unit under traditional volume costing vs ABC.",
+          "steps": [
+            "Traditional volume rate (total 10,000 units) = ₹60,000 ÷ 10,000 = ₹6.00/unit (A = ₹6, B = ₹6).",
+            "ABC driver rate (total 12 set-ups) = ₹60,000 ÷ 12 = ₹5,000 per set-up.",
+            "ABC allocation: B = (8 × ₹5,000) ÷ 1,000 = ₹40.00/unit; A = (4 × ₹5,000) ÷ 9,000 = ₹2.22/unit."
+          ],
+          "ans": "B's set-up cost jumps from ₹6 to ₹40/unit under ABC (volume costing severely undercosts small batches)."
+        },
+        {
+          "title": "Variation 2 — Takt Time Bottleneck Check & OEE Calculation",
+          "q": "(a) A cell runs 460 net minutes/day and demand is 230 units/day; one station takes 2.4 min/unit. (b) A machine posts Availability 90%, Performance 95%, Quality 98%. Find OEE.",
+          "steps": [
+            "(a) Takt time = Available net time ÷ Customer demand = 460 ÷ 230 = 2.0 minutes/unit.",
+            "(a) Station cycle time (2.4 min) > Takt time (2.0 min) → this station is a bottleneck that cannot meet demand.",
+            "(b) OEE = 0.90 × 0.95 × 0.98 = 0.8379 = 83.79% (≈ 83.8%, just shy of the 85% world-class benchmark)."
+          ],
+          "ans": "(a) Takt 2.0 min — bottleneck station | (b) OEE = 83.8%."
+        },
+        {
+          "title": "Variation 3 — Six Sigma DPMO, Target Costing & Kaizen Target",
+          "q": "(a) 1,000 units checked, 10 defect opportunities each, 30 defects found. (b) Target price ₹500, desired margin 20% on price. (c) Last year a part actually cost ₹200 vs standard ₹210; Kaizen reduction rate is 5%.",
+          "steps": [
+            "(a) DPMO = [30 ÷ (1,000 × 10)] × 10,00,000 = (30 ÷ 10,000) × 10,00,000 = 3,000 DPMO (vs 3.4 at Six Sigma).",
+            "(b) Target Cost (design stage) = ₹500 − (20% × ₹500) = ₹400.",
+            "(c) Kaizen Target (production stage) = last year's ACTUAL ₹200 × (1 − 0.05) = ₹190 (ignore ₹210 standard!)."
+          ],
+          "ans": "(a) 3,000 DPMO | (b) Target cost ₹400 (design) | (c) Kaizen target ₹190 (production)."
+        }
+      ],
+      "twists": [
+        "Base trap: Kaizen multiplies last year's ACTUAL cost (never standard!) during production; Target costing starts from market price minus margin at the design stage.",
+        "DPMO trap: divide defects by (units × opportunities/unit) and scale to 1,000,000 — Six Sigma is 3.4 per MILLION (not thousand); 'Zero Defects' is Philip Crosby.",
+        "ABC does NOT cut total overhead — it stops overcosting high-volume simple products and undercosting low-volume complex ones.",
+        "5S & thinker swaps: Seiso = shine, Seiketsu = standardise, Shitsuke = sustain; TPM = Seiichi Nakajima (not Crosby); DMAIC fixes existing processes, DMADV designs new ones.",
+        "Takt ≠ cycle time: Takt is set by customer demand (net available time ÷ demand); any station slower than takt is a bottleneck."
+      ]
     }
   }
 }

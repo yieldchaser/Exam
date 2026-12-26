@@ -1390,6 +1390,7 @@
     }
 
     function openMod(mod, scrollTop) {
+      if (!MODS.some(m => m[0] === mod)) return;
       activeMod = mod;
       container.querySelectorAll('[data-ql-mod]').forEach(b => {
         const on = b.dataset.qlMod === mod;
@@ -1437,7 +1438,17 @@
     });
 
     openMod('m1');
+    return { openMod };
   }
 
-  root.QUANT_LAB = { mount, compute, makeDefaults, YEARS };
+  let mountedApi = null;
+  function mountAndStore(container) {
+    mountedApi = mount(container);
+    return mountedApi;
+  }
+  function openModGlobal(mod, scrollTop) {
+    if (mountedApi && typeof mountedApi.openMod === 'function') mountedApi.openMod(mod, scrollTop);
+  }
+
+  root.QUANT_LAB = { mount: mountAndStore, openMod: openModGlobal, compute, makeDefaults, YEARS };
 })(typeof module !== 'undefined' && module.exports ? module.exports : window);

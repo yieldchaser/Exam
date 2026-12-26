@@ -633,6 +633,30 @@
     transition: color 0.12s ease;
   }
   .ql-link-btn:hover { color: #0044CC; }
+  /* Drawer upgrades: Examiner Twists, Worked Variations, Quant Lab deep-link (uniform 1px borders) */
+  .dr-ex-var {
+    border: 1px solid #E2E8F0; border-radius: 8px; background: #FFFFFF; padding: 11px 13px; margin-bottom: 10px; font-size: 13px;
+  }
+  .dr-ex-tag {
+    display: inline-block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em;
+    color: #1B365D; background: #F8F9FA; border: 1px solid #E2E8F0; border-radius: 5px; padding: 2px 7px; margin-bottom: 6px;
+  }
+  .dr-ex-var ol { padding-left: 19px; margin: 6px 0; }
+  .dr-ex-var li { margin-bottom: 4px; line-height: 1.48; }
+  .dr-twists {
+    border: 1px solid #E2E8F0; border-radius: 8px; background: #F8F9FA; padding: 11px 14px; margin-bottom: 10px; font-size: 13px;
+  }
+  .dr-twists ul { padding-left: 18px; margin: 4px 0 0; }
+  .dr-twists li { margin-bottom: 5px; line-height: 1.46; }
+  .dr-lab-bar {
+    border: 1px solid #E2E8F0; border-radius: 8px; background: #F8F9FA; padding: 10px 12px; margin: 12px 0;
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px;
+  }
+  .dr-lab-btn {
+    border: 1px solid #1B365D; background: #1B365D; color: #FFFFFF; border-radius: 6px;
+    padding: 8px 12px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; min-height: 40px;
+  }
+  .dr-lab-btn:hover { background: #152b4a; }
   .ql-chart-box {
     border: 1px solid #E2E8F0; border-radius: 7px; background: #F8F9FA; padding: 8px; overflow-x: auto;
   }
@@ -1764,16 +1788,39 @@
   };
   // svg is our own markup from the notes file; everything else is escaped as text.
   const figure = f => `<p class="fig-t">${esc(f.title)}</p><figure class="fig">${f.svg}<figcaption>${esc(f.cap)}</figcaption></figure>${f.table ? `<table class="keep"><thead><tr>${f.table.cols.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(r => `<tr>${r.map((x, i) => `<td>${i ? esc(x) : `<strong>${esc(x)}</strong>`}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}`;
+  const LAB_LABELS = {
+    m1: 'Module 1: Dashboard & 5-Yr Summary',
+    m2: 'Module 2: 3-Statement Model (IS, BS, AS 3 CF)',
+    m3: 'Module 3: 16 Ratios & DuPont Proof',
+    m4: 'Module 4: DCF, WACC, NPV/IRR, Bonds & Derivatives',
+    m5: 'Module 5: Cost Sheet, CVP, Leverage, EOQ & Variances',
+    m6: 'Module 6: Depr, Inv, Rights TERP & Diluted EPS',
+    m7: 'Module 7: Companies Act Calculators (Rule 3, Clock, Q11)',
+    m8: 'Module 8: Economics & Macro Calculators'
+  };
   function renderStudy(d) {
     const n = d.topics[drTid];
     const tbl = (h, rows) => `<table><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => r.length > 2 ? `<tr><td>${esc(r[0])}</td><td><strong>${esc(r[1])}</strong></td><td>${esc(r[2])}</td></tr>` : `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>`;
+    const exList = Array.isArray(n.examples) && n.examples.length ? n.examples : (n.example ? [n.example] : []);
+    const exHtml = exList.length
+      ? `<h3>${exList.length > 1 ? `Worked examples &amp; variations (${exList.length})` : 'Worked example'}</h3>` +
+        exList.map(ex => `<div class="dr-ex-var">${ex.title ? `<span class="dr-ex-tag">${esc(ex.title)}</span><br>` : ''}<strong>${esc(ex.q)}</strong><ol>${(ex.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(ex.ans)}</strong></div>`).join('')
+      : '';
+    const twistsHtml = Array.isArray(n.twists) && n.twists.length
+      ? `<h3>How the examiner twists this</h3><div class="dr-twists"><ul>${n.twists.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
+      : '';
+    const labHtml = n.labMod && LAB_LABELS[n.labMod]
+      ? `<div class="dr-lab-bar"><span><strong>Live Spreadsheet:</strong> ${esc(LAB_LABELS[n.labMod])}</span><button type="button" class="dr-lab-btn" data-open-lab="${esc(n.labMod)}">Open Live Calculator in Quant Lab &rarr;</button></div>`
+      : '';
     document.getElementById('drBody').innerHTML = `
       <h3>In plain English</h3><p class="plain">${esc(n.plain)}</p>
+      ${labHtml}
       ${n.lesson ? `<details class="lesson"><summary>New to this topic? Learn it step by step</summary><ol>${n.lesson.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>` : ''}
       ${n.figs ? `<h3>Diagram${n.figs.length > 1 ? 's' : ''}</h3>${n.figs.map(figure).join('')}` : ''}
       <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
-      ${n.example ? `<h3>Worked example</h3><div class="ex"><strong>${esc(n.example.q)}</strong><ol>${n.example.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(n.example.ans)}</strong></div>` : ''}
+      ${exHtml}
+      ${twistsHtml}
       <h3>Practice questions</h3><p class="sub" style="margin-bottom:10px;">Written for this site, not past papers. The first ones are warm-ups that test one fact or trap each. Judge yourself on the exam-level ones at the end.</p><div id="drMcqs"></div>
       <div id="drScore" aria-live="polite" style="font-size:14px;font-weight:700;"></div>
       <div id="drPyq"></div>
@@ -3604,6 +3651,18 @@
   drawer.addEventListener('click', async e => {
     if (e.target.closest('[data-grip]')) return;
     if (e.target.closest('[data-focus]')) { setFocus(!state.focus); return; }
+    const labGo = e.target.closest('[data-open-lab]');
+    if (labGo) {
+      const targetMod = labGo.dataset.openLab;
+      drawer.close();
+      switchTab('lab');
+      setTimeout(() => {
+        if (window.QUANT_LAB && typeof window.QUANT_LAB.openMod === 'function') {
+          window.QUANT_LAB.openMod(targetMod, true);
+        }
+      }, 40);
+      return;
+    }
     if (e.target.closest('[data-save]')) return;
     if (redo) { redoClick(e); return; }
     if (eng) { engClick(e); return; }

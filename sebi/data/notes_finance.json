@@ -188,7 +188,7 @@
   "topics": {
     "FIN-01": {
       "title": "Financial System Architecture & Regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA)",
-      "plain": "The financial system moves money from savers to those who can use it. Each regulator guards one part: RBI banks and money, SEBI securities markets, IRDAI insurance, PFRDA pensions and IFSCA the GIFT City centre.",
+      "plain": "The financial system links savers to borrowers directly (markets) or indirectly (banks). Each domain has one statutory watchdog: RBI for banking, NBFCs, payments, forex and G-secs; SEBI for securities and commodity derivatives; IRDAI for insurance; PFRDA for NPS pensions; and IFSCA as the unified regulator inside GIFT City. Step 1: map the entity or product to its domain. Step 2: check if it sits inside an IFSC (if yes, IFSCA supersedes).",
       "lesson": [
         "Some people have spare money, others need it. The financial system links them, through banks (indirect) or through shares and bonds (direct).",
         "Because outsiders' money is at stake, each area has a watchdog. RBI: banks, NBFCs, payments, foreign exchange. SEBI: securities markets.",
@@ -197,14 +197,14 @@
         "Bank deposits are insured by DICGC up to ₹5 lakh per depositor per bank. All your accounts in one bank are added together, interest included."
       ],
       "notes": [
-        "RBI regulates banks, NBFCs, payments and money, forex and G-sec markets. SEBI regulates securities markets, including commodity derivatives since the Forward Markets Commission merged into it in September 2015.",
+        "Jurisdiction split — RBI: banks, NBFCs, HFCs, payment systems, money/forex/G-sec markets. SEBI: securities markets and commodity derivatives (FMC merged in Sep 2015).",
         "SEBI was set up in 1988 and became statutory in 1992. It has quasi-legislative, quasi-judicial and quasi-executive powers.",
         "IFSCA is the single regulator for IFSCs such as GIFT City. Inside an IFSC it uses the powers of RBI, SEBI, IRDAI and PFRDA.",
         "FSDC is chaired by the Finance Minister and is non-statutory. Its sub-committee is chaired by the RBI Governor.",
         "Housing finance companies are REGULATED by RBI since August 2019. NHB still supervises and refinances them.",
-        "PFRDA wildcard, NPS exit rules amended in December 2025. A non-government subscriber with more than ₹12 lakh can take up to 80% as a lump sum and must put at least 20% in an annuity. This replaced 60/40, which still applies to government subscribers.",
-        "NPS normal exit for non-government subscribers now comes at 15 years of subscription or age 60, whichever is earlier (a scheme may set a longer period). Money can stay invested up to age 85, raised from 75.",
-        "NPS tax gap: only 60% of the corpus is tax-free as a lump sum. The part between 60% and 80% has no clear exemption, so treat it as taxable. The rule was Sec 10(12A) of the 1961 Act and is now in Schedule II of the Income-tax Act, 2025."
+        "NPS normal exit (non-government, PFRDA Dec 2025): corpus ≤ ₹8 lakh → 100% lump sum; ₹8–12 lakh → up to ₹6 lakh + SUR (≥6 yrs)/annuity (or 80/20); > ₹12 lakh → up to 80% lump sum and ≥20% annuity. Government subscribers remain on 60/40.",
+        "NPS exit timing (non-government): normal exit triggers at 15 years of subscription OR age 60 (whichever is earlier, unless a scheme sets longer). Early exit: ≥80% annuity, ₹5 lakh full-exit cap (old 5-year lock-in removed). Max deferral age: raised from 75 to 85.",
+        "NPS tax gap: exit allows 80% lump sum, but tax exemption covers only 60% of the corpus (earlier Sec 10(12A), Income-tax Act 1961; now Schedule II, Income-tax Act 2025). Treat the extra 60%–80% slice as taxable unless specifically exempted."
       ],
       "numbers": [
         [
@@ -467,11 +467,53 @@
           "svg": "<svg viewBox=\"0 0 320 242\" role=\"img\" aria-label=\"FSDC coordinates India's five financial regulators: RBI, SEBI, IRDAI, PFRDA and IFSCA. SEBI orders appeal to SAT within 45 days and then to the Supreme Court within 60 days.\"><rect class=\"bx b3\" x=\"48\" y=\"8\" width=\"224\" height=\"40\" rx=\"5\"/><text x=\"160\" y=\"25\" class=\"b\" text-anchor=\"middle\">FSDC (non-statutory)</text><text x=\"160\" y=\"42\" class=\"s\" text-anchor=\"middle\">Chair: Finance Minister</text><path class=\"gd\" d=\"M160 48L160 60M34 60L286 60M34 60L34 70M97 60L97 70M160 60L160 70M223 60L223 70M286 60L286 70\"/><rect class=\"bx b1\" x=\"4\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"34\" y=\"89\" class=\"b\" text-anchor=\"middle\">RBI</text><text x=\"34\" y=\"106\" class=\"s\" text-anchor=\"middle\">Banks,</text><text x=\"34\" y=\"123\" class=\"s\" text-anchor=\"middle\">HFC/NBFC</text><rect class=\"bx b2\" x=\"67\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"97\" y=\"89\" class=\"b\" text-anchor=\"middle\">SEBI</text><text x=\"97\" y=\"106\" class=\"s\" text-anchor=\"middle\">Equity,</text><text x=\"97\" y=\"123\" class=\"s\" text-anchor=\"middle\">MF, Cmd</text><rect class=\"bx\" x=\"130\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"160\" y=\"89\" class=\"b\" text-anchor=\"middle\">IRDAI</text><text x=\"160\" y=\"106\" class=\"s\" text-anchor=\"middle\">Insur-</text><text x=\"160\" y=\"123\" class=\"s\" text-anchor=\"middle\">ance</text><rect class=\"bx\" x=\"193\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"223\" y=\"89\" class=\"b\" text-anchor=\"middle\">PFRDA</text><text x=\"223\" y=\"106\" class=\"s\" text-anchor=\"middle\">NPS only</text><text x=\"223\" y=\"123\" class=\"s\" text-anchor=\"middle\">(no EPF)</text><rect class=\"bx b1\" x=\"256\" y=\"70\" width=\"60\" height=\"64\" rx=\"4\"/><text x=\"286\" y=\"89\" class=\"b\" text-anchor=\"middle\">IFSCA</text><text x=\"286\" y=\"106\" class=\"s\" text-anchor=\"middle\">GIFT</text><text x=\"286\" y=\"123\" class=\"s\" text-anchor=\"middle\">City</text><path class=\"gr\" d=\"M8 150L312 150\"/><text x=\"160\" y=\"168\" class=\"b\" text-anchor=\"middle\">Appeal ladder for a SEBI order</text><rect class=\"bx b2\" x=\"12\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"50\" y=\"200\" class=\"b\" text-anchor=\"middle\">SEBI</text><text x=\"50\" y=\"217\" class=\"s\" text-anchor=\"middle\">Order</text><path class=\"ax\" d=\"M88 203L118 203\"/><path class=\"fh\" d=\"M113 199L122 203L113 207Z\"/><text x=\"103\" y=\"195\" class=\"s\" text-anchor=\"middle\">45d</text><rect class=\"bx b1\" x=\"122\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"160\" y=\"200\" class=\"b\" text-anchor=\"middle\">SAT</text><text x=\"160\" y=\"217\" class=\"s\" text-anchor=\"middle\">Sec 15T</text><path class=\"ax\" d=\"M198 203L228 203\"/><path class=\"fh\" d=\"M223 199L232 203L223 207Z\"/><text x=\"213\" y=\"195\" class=\"s\" text-anchor=\"middle\">60d</text><rect class=\"bx b3\" x=\"232\" y=\"180\" width=\"76\" height=\"46\" rx=\"4\"/><text x=\"270\" y=\"200\" class=\"b\" text-anchor=\"middle\">SC</text><text x=\"270\" y=\"217\" class=\"s\" text-anchor=\"middle\">Law only</text></svg>",
           "cap": "RBI regulates HFCs (since Aug 2019), SEBI regulates commodity derivatives (since Sep 2015), and EPFO sits outside PFRDA. Appeals to SAT take 45 days; from SAT to the Supreme Court, 60 days on a question of law."
         }
+      ],
+      "examples": [
+        {
+          "title": "Variation 1 — NPS Normal Exit Tiers & the 60% Tax Gap (Dec 2025)",
+          "q": "Three non-government NPS subscribers take normal exit with corpora of ₹20 lakh, ₹10 lakh and ₹8 lakh. Compute maximum lump sum, minimum annuity and clearly tax-free amount.",
+          "steps": [
+            "Step 1 (₹20 lakh, >₹12 lakh band): Max lump sum = 80% × ₹20L = ₹16.0 lakh; minimum annuity = 20% × ₹20L = ₹4.0 lakh.",
+            "Step 2 (Tax gap on ₹20 lakh): Only 60% × ₹20L = ₹12.0 lakh is clearly tax-free (Schedule II, Income-tax Act 2025); treat the extra 20% (₹4.0 lakh) as taxable.",
+            "Step 3 (₹10 lakh, ₹8–12 lakh band): Up to ₹6.0 lakh lump sum now + ₹4.0 lakh via SUR (≥6 yrs) or annuity (alternatively 80/20 = ₹8.0L lump sum / ₹2.0L annuity).",
+            "Step 4 (₹8 lakh, ≤₹8 lakh band): 100% lump sum allowed (₹8.0 lakh; limit raised from ₹5 lakh in Dec 2025). Note: normal exit is at 15 years OR age 60, whichever is earlier."
+          ],
+          "ans": "₹20L → ₹16L lump sum (₹12L tax-free), ≥₹4L annuity; ₹10L → ₹6L + SUR/annuity (or 80/20); ₹8L → full ₹8L lump sum."
+        },
+        {
+          "title": "Variation 2 — NPS Early Exit (Private Sector, <15 Years & <Age 60)",
+          "q": "Two private-sector NPS subscribers, both aged 40, exit after 9 years. Subscriber A has ₹4.8 lakh and Subscriber B has ₹7.5 lakh. What is the maximum lump sum each can withdraw?",
+          "steps": [
+            "Step 1 (Classify exit type): Neither has reached age 60 nor 15 years of subscription → both are EARLY exits under PFRDA Reg 4(1)(b).",
+            "Step 2 (Apply early-exit cap): Full withdrawal is allowed only up to ₹5 lakh (NOT the ₹8 lakh normal-exit limit). Above ₹5 lakh, at least 80% must go into an annuity.",
+            "Step 3 (Compute A): ₹4.8 lakh ≤ ₹5.0 lakh → A may take 100% = ₹4.8 lakh as a lump sum.",
+            "Step 4 (Compute B): ₹7.5 lakh > ₹5.0 lakh → max lump sum = 20% × ₹7.5 lakh = ₹1.5 lakh; minimum annuity = 80% × ₹7.5 lakh = ₹6.0 lakh."
+          ],
+          "ans": "A: ₹4.8 lakh lump sum (100%); B: ₹1.5 lakh lump sum (20%) with ₹6.0 lakh locked in an annuity."
+        },
+        {
+          "title": "Variation 3 — DICGC Deposit Insurance Across Branches & Banks",
+          "q": "A depositor holds ₹4 lakh savings and ₹3 lakh FD in two branches of Bank X, plus ₹2 lakh in Bank Y (same name and capacity, interest included). Both banks fail. What does DICGC pay?",
+          "steps": [
+            "Step 1 (Aggregate per bank, not per branch): Bank X total = ₹4 lakh + ₹3 lakh = ₹7 lakh in the same right and capacity.",
+            "Step 2 (Apply ₹5 lakh cap per depositor per bank): Insured amount at Bank X = min(₹7 lakh, ₹5 lakh) = ₹5 lakh.",
+            "Step 3 (Separate bank gets separate cover): Bank Y is a distinct insured bank → min(₹2 lakh, ₹5 lakh) = ₹2 lakh.",
+            "Step 4 (Sum payouts): Total DICGC recovery = ₹5 lakh + ₹2 lakh = ₹7 lakh (note: NBFC deposits have NO DICGC cover)."
+          ],
+          "ans": "₹7 lakh total (₹5 lakh from Bank X + ₹2 lakh from Bank Y); ₹2 lakh at Bank X is uninsured."
+        }
+      ],
+      "twists": [
+        "Normal vs early NPS exit threshold: ₹8 lakh full withdrawal applies ONLY to normal exit (age 60 or 15 yrs); early exit stops at ₹5 lakh.",
+        "80% withdrawal vs 60% tax-free cap: Dec 2025 raised lump-sum withdrawal to 80%, NOT the Income-tax Act exemption (still 60%).",
+        "Government vs non-government NPS: government subscribers still follow 60/40, not the 80/20 non-government rule.",
+        "DICGC 'same capacity, different branches': branches of one bank are ALWAYS clubbed under one ₹5 lakh cap, including accrued interest.",
+        "FSDC chair vs Sub-committee chair: Finance Minister chairs FSDC (non-statutory); RBI Governor chairs only the Sub-committee."
       ]
     },
     "FIN-02": {
       "title": "RBI Functions, Monetary Policy Instruments (Repo, SDF, MSF, CRR, SLR, OMO, LTRO)",
-      "plain": "RBI steers the price of overnight money between banks, and other interest rates follow. Repo is the main rate; the other tools add or drain money to keep the market close to it.",
+      "plain": "RBI steers the overnight Weighted Average Call Rate (WACR) inside a narrow rate corridor by changing the price and supply of reserves. Step 1: check the policy corridor (4 Dec 2026: SDF floor 5.75%, Repo 6.00%, MSF/Bank Rate ceiling 6.25%). Step 2: classify liquidity tools — Repo/SDF/MSF move temporary liquidity, while CRR/SLR, OMO bond trades and FX interventions shift durable liquidity.",
       "lesson": [
         "The RBI controls how costly and how plentiful money is. Its main job here is keeping CPI inflation near 4%, within 2% to 6%.",
         "Banks short of cash borrow overnight from the RBI at the repo rate, giving government bonds as security. A higher repo makes loans dearer and slows spending.",
@@ -702,11 +744,41 @@
           "With repo at 6.00%, the corridor is still 5.75% (SDF) to 6.25% (MSF)."
         ],
         "ans": "₹1 lakh crore of cash is released, though the policy rate has not moved."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — CRR Cut Liquidity Release & Policy Corridor",
+          "q": "A bank's NDTL is ₹10,000 crore. RBI cuts CRR by 50 bps (say from 3.0% to 2.5%), keeping Repo at 6.00% and SLR at 18%. How much cash is freed, and what are the corridor bounds?",
+          "steps": [
+            "Step 1 (Convert bps to decimal): 50 bps = 0.50% = 0.0050.",
+            "Step 2 (Compute freed cash): ΔCash = 0.0050 × ₹10,000 crore = ₹50 crore (for a ₹200 lakh crore system, 50 bps frees ₹1.0 lakh crore).",
+            "Step 3 (Verify SLR separately): SLR stays 18% × ₹10,000 crore = ₹1,800 crore, held by the bank itself in cash, gold or approved G-secs.",
+            "Step 4 (Check corridor): SDF floor = Repo − 25 bps = 5.75% (no collateral); MSF ceiling = Repo + 25 bps = 6.25% (overnight, may dip into SLR)."
+          ],
+          "ans": "₹50 crore cash released immediately; rate corridor remains 5.75% (SDF) to 6.25% (MSF) around 6.00% Repo."
+        },
+        {
+          "title": "Variation 2 — Net Liquidity Impact of FX Intervention + OMO",
+          "q": "RBI sells USD worth ₹20,000 crore in the forex market and buys government bonds worth ₹15,000 crore via OMO. What is the net effect on banking system rupee liquidity?",
+          "steps": [
+            "Step 1 (Trace rupee flow from FX sale): When RBI sells dollars, banks pay rupees to RBI → absorbs (drains) ₹20,000 crore of rupee liquidity (−₹20,000 cr).",
+            "Step 2 (Trace rupee flow from OMO purchase): When RBI buys G-secs, RBI credits banks with rupees → injects ₹15,000 crore of durable liquidity (+₹15,000 cr).",
+            "Step 3 (Net the two flows): −₹20,000 crore + ₹15,000 crore = −₹5,000 crore.",
+            "Step 4 (Check durability): Both OMO and unsterilised FX intervention alter permanent/durable base money, unlike overnight Repo."
+          ],
+          "ans": "Net banking system liquidity falls by ₹5,000 crore (a ₹5,000 crore drain)."
+        }
+      ],
+      "twists": [
+        "Selling USD vs buying USD: RBI selling dollars DRAINS rupee liquidity; buying dollars (to curb appreciation) INJECTS rupee liquidity.",
+        "SDF vs Reverse Repo: SDF (no collateral, Repo − 25 bps) replaced Reverse Repo as the corridor floor in April 2022.",
+        "Who sets what: MPC (6 members, Governor casting vote) sets ONLY the policy Repo rate; RBI announces CRR/SLR independently.",
+        "Basis points slip: 50 bps = 0.5%, NOT 5% — verify zeros when multiplying against NDTL."
+      ]
     },
     "FIN-03": {
       "title": "Primary & Secondary Capital Markets (IPO, FPO, OFS, QIP, ASBA, T+1/T+0 Settlement)",
-      "plain": "In the primary market a company sells new shares and receives the money. In the secondary market investors trade those shares among themselves and the company gets nothing.",
+      "plain": "Primary markets issue securities and bring fresh cash to the issuer (except OFS, where existing holders receive the proceeds); secondary markets merely transfer existing shares between investors. Step 1: separate fresh issue from OFS. Step 2: match the post-issue capital to the March 2026 SCRR minimum public offer band. Step 3: stack book-built bids top-down to locate the cut-off price.",
       "lesson": [
         "Primary market: the company sells new securities and gets the money. Secondary market: investors trade among themselves and the company gets nothing.",
         "IPO is the first sale to the public. FPO is a later one. In an offer for sale (OFS), existing owners sell, so the money goes to them.",
@@ -950,11 +1022,52 @@
           "Anchors can take up to 60% of the QIB part = ₹300 crore."
         ],
         "ans": "The company gets ₹400 crore; selling shareholders get ₹600 crore."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Fresh Issue vs OFS, ICDR Quotas & Anchor Lock-In",
+          "q": "A ₹1,000 crore profitability-route IPO comprises a ₹400 crore fresh issue and a ₹600 crore OFS. Split proceeds, investor buckets and anchor lock-in tranches.",
+          "steps": [
+            "Step 1 (Issuer vs seller proceeds): Company receives ONLY the fresh issue (₹400 crore); selling shareholders receive the OFS (₹600 crore) with no change in paid-up capital from OFS.",
+            "Step 2 (ICDR Reg 6(1) buckets): QIB up to 50% (₹500 cr), NII at least 15% (₹150 cr), Retail at least 35% (₹350 cr).",
+            "Step 3 (Anchor allocation): Anchors (who are QIBs allotted before issue opens) may take up to 60% of QIB = 0.60 × ₹500 cr = ₹300 cr.",
+            "Step 4 (Split lock-in): 50% of anchor shares (₹150 cr) locked for 30 days; remaining 50% (₹150 cr) locked for 90 days."
+          ],
+          "ans": "Company gets ₹400 cr, sellers ₹600 cr; anchors up to ₹300 cr (₹150 cr locked 30 days, ₹150 cr locked 90 days)."
+        },
+        {
+          "title": "Variation 2 — Book-Built IPO Cut-Off Price (Cumulative Demand)",
+          "q": "In a book-built IPO with price band ₹95–₹100, 10 lakh shares are offered. Bids are 4 lakh at ₹100, 5 lakh at ₹98 and 6 lakh at ₹96. Find the cut-off price.",
+          "steps": [
+            "Step 1 (Check price-band validity): Cap ₹100 ÷ floor ₹95 = 105.26%, within the required 105%–120% band.",
+            "Step 2 (Accumulate demand from highest price down): At ₹100 → 4 lakh (short of 10L).",
+            "Step 3 (Next tick): At ₹98 → 4L + 5L = 9 lakh (still short of 10L).",
+            "Step 4 (Next tick): At ₹96 → 9L + 6L = 15 lakh ≥ 10 lakh → full issue covered at ₹96."
+          ],
+          "ans": "Cut-off (issue) price = ₹96 per share (the highest price clearing the full 10 lakh shares)."
+        },
+        {
+          "title": "Variation 3 — SCRR Minimum Public Offer Tiers (March 2026)",
+          "q": "Compute the minimum public offer for three issuers with post-issue capital of (a) ₹1,200 crore, (b) ₹20,000 crore, and (c) ₹6,00,000 crore.",
+          "steps": [
+            "Step 1 (₹1,200 cr — ≤₹1,600 cr band): At least 25% = 0.25 × ₹1,200 cr = ₹300 crore.",
+            "Step 2 (₹20,000 cr — ₹4,000 to ₹50,000 cr band): At least 10% = 0.10 × ₹20,000 cr = ₹2,000 crore.",
+            "Step 3 (₹6,00,000 cr — >₹5 lakh cr band): ₹15,000 crore + 1% of post-issue capital = ₹15,000 + ₹6,000 = ₹21,000 crore (3.5%).",
+            "Step 4 (Floor check): 3.5% exceeds the 2.5% floor (₹15,000 cr), so ₹21,000 crore governs."
+          ],
+          "ans": "(a) ₹300 cr (25%); (b) ₹2,000 cr (10%); (c) ₹21,000 cr (3.5%, clearing the 2.5% floor)."
+        }
+      ],
+      "twists": [
+        "Anchor lock-in trap: NOT all anchor shares unlock at 30 days — half are locked 30 days, half 90 days.",
+        "Profitability vs QIB route quotas: Reg 6(1) is 50/15/35 (QIB/NII/Retail); Reg 6(2) flips to ≥75% QIB / ≤15% NII / ≤10% Retail.",
+        "ASBA vs UPI limit: retail ASBA cap is ₹2 lakh; UPI payment route extends up to ₹5 lakh.",
+        "OFS cash flow: OFS boosts free float and public shareholding, NOT company cash or paid-up capital."
+      ]
     },
     "FIN-04": {
       "title": "Money Market Instruments (T-Bills, CMB, Call/Notice/Term, CD, CP, TREPS, Repo)",
-      "plain": "Governments, banks and firms often need money for only days or months. The money market is where they borrow for up to one year, usually by selling a paper below face value and repaying the full amount.",
+      "plain": "The money market finances short-term liquidity (up to 1 year), mostly through zero-coupon paper sold at a discount to face value. Step 1: match tenor, issuer and collateral (T-Bill/CMB = sovereign, CP = unsecured corporate, CD = bank/AIFI tradable deposit, Call/Notice/Term = unsecured interbank, Repo/TREPS = secured). Step 2: compute yield on purchase price (P) and discount rate on face value (100).",
       "lesson": [
         "The money market is for borrowing up to one year. It suits those with spare cash for days or weeks.",
         "Treasury bills: the government borrows for 91, 182 or 364 days. No interest is paid; they are sold cheaper than face value. Buy at 98.50, get 100.",
@@ -1180,11 +1293,52 @@
           "Discount rate = 1.50 ÷ 100 × 365 ÷ 91 = 6.02%."
         ],
         "ans": "Yield 6.11% is above the discount rate, because it divides by the price paid."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — T-Bill Annualised Yield vs Discount Rate (365-Day Basis)",
+          "q": "A 182-day T-bill (FV ₹100) is bought at ₹96.50. Compute its annualised yield and discount rate. Also check yield on a 91-day T-bill bought at ₹98.00.",
+          "steps": [
+            "Step 1 (182-day T-bill gain): Discount = ₹100.00 − ₹96.50 = ₹3.50.",
+            "Step 2 (Annualised yield — divide by PRICE): (3.50 ÷ 96.50) × (365 ÷ 182) = 0.036269 × 2.005495 = 7.27%.",
+            "Step 3 (Discount rate — divide by FACE VALUE 100): (3.50 ÷ 100) × (365 ÷ 182) = 0.035000 × 2.005495 = 7.02%.",
+            "Step 4 (91-day T-bill at ₹98.00): Gain = ₹2.00 → Yield = (2 ÷ 98) × (365 ÷ 91) = 0.020408 × 4.010989 = 8.19%."
+          ],
+          "ans": "182-day: Yield 7.27%, Discount Rate 7.02% (yield is always higher). 91-day at ₹98: Yield 8.19%."
+        },
+        {
+          "title": "Variation 2 — Repo Repurchase Price & Legal Substance",
+          "q": "A bank sells government bonds for ₹100 crore under a 7-day repo at 6% p.a. (365-day basis). Calculate the repurchase price and identify the economic transaction.",
+          "steps": [
+            "Step 1 (Identify borrower): The seller of securities receives cash today and buys them back later → borrower of cash (secured loan, NOT an outright sale).",
+            "Step 2 (Compute 7-day repo interest): Interest = ₹100 crore × 0.06 × (7 ÷ 365) = ₹0.1151 crore.",
+            "Step 3 (Add interest to principal): Repurchase price = ₹100 + ₹0.1151 = ₹100.1151 crore ≈ ₹100.12 crore.",
+            "Step 4 (TREPS note): In triparty repo (TREPS), CCIL acts as the third party and central counterparty."
+          ],
+          "ans": "Repurchase price ≈ ₹100.12 crore; in substance a 7-day secured loan taken by the bond seller."
+        },
+        {
+          "title": "Variation 3 — Classifying Tenor, Issuer & Security",
+          "q": "Identify: (a) 10-day uncollateralised interbank loan, (b) 90-day unsecured note by a manufacturer, and (c) 6-month tradable deposit issued by a bank.",
+          "steps": [
+            "Step 1 (Interbank unsecured tenors): Overnight (1 day) = Call; 2–14 days = Notice; 15 days–1 yr = Term. So 10 days → Notice money.",
+            "Step 2 (Corporate short-term unsecured): Commercial Paper (CP) — 7 days to 1 year, min ₹5 lakh, rating ≥ A3.",
+            "Step 3 (Bank tradable deposit): Certificate of Deposit (CD) — banks issue for 7 days to 1 year, min ₹5 lakh (AIFIs may issue 1–3 yrs).",
+            "Step 4 (SLR check): T-Bills count towards SLR; CP and CD do NOT."
+          ],
+          "ans": "(a) Notice money; (b) Commercial Paper (CP); (c) Certificate of Deposit (CD)."
+        }
+      ],
+      "twists": [
+        "Yield vs discount rate denominator: Yield divides by purchase price (smaller denominator → higher %); discount rate divides by 100.",
+        "CD tenor exception: bank CDs cap at 1 year, CP caps at 1 year — ONLY AIFIs may issue CDs for 1–3 years (never 5 years!).",
+        "Call vs Notice vs Term boundary: 1 day = Call, 2–14 days = Notice, 15 days–1 yr = Term.",
+        "365 vs 360 day count: Indian T-bill & repo MCQs use 365 days unless explicitly told otherwise."
+      ]
     },
     "FIN-05": {
       "title": "Bond Valuation, Yield Curve, Duration & Credit Ratings",
-      "plain": "A bond pays fixed amounts, so when market interest rates rise, its older, lower payments are worth less and the price falls. Duration measures how strongly the price reacts.",
+      "plain": "A bond's price equals the present value of its fixed coupons and principal discounted at YTM, so price and yield always move inversely along a convex curve. Step 1: check coupon vs YTM (discount if coupon < YTM; premium if coupon > YTM). Step 2: convert Macaulay duration to Modified duration using y/k (k = payments per year). Step 3: apply %ΔP ≈ −ModD × Δy, remembering convexity adds a slight bonus on yield drops and cushions yield rises.",
       "lesson": [
         "A bond is a loan you can trade. Face ₹1,000 with a 10% coupon pays ₹100 a year, then ₹1,000 at the end. These payments never change.",
         "Money later is worth less than money now. At 10%, ₹110 next year is worth ₹100 today. A bond's price is all its payments, each brought back to today.",
@@ -1415,11 +1569,53 @@
           "Modified duration = 2.73 ÷ 1.12 = 2.44."
         ],
         "ans": "If yields rise 0.5%, price falls about 1.22%. Current yield is 100 ÷ 951.96 = 10.5%, between coupon and YTM."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Bond PV & Effective Modified Duration (Lab M4 Default)",
+          "q": "A 5-year bond has par ₹1,000, an 8% annual coupon (₹80) and a 9% YTM. Match the Live Lab M4 valuation, effective modified duration (±100 bps) and current yield.",
+          "steps": [
+            "Step 1 (PV at 9% YTM): PV = 80×[1−(1.09)⁻⁵]/0.09 + 1,000/(1.09)⁵ = 311.17 + 649.93 = ₹961.10 (discount bond since coupon 8% < YTM 9%).",
+            "Step 2 (Reprice ±100 bps): At 10%, P_up = ₹924.18; at 8% (coupon = YTM), P_dn = ₹1,000.00.",
+            "Step 3 (Effective ModD — M4 formula): (P_dn − P_up) ÷ (2 × P₀ × 0.01) = (1,000.00 − 924.18) ÷ (2 × 961.10 × 0.01) = 75.82 ÷ 19.222 = 3.94 yrs.",
+            "Step 4 (Cross-check & yield ladder): MacD = 4.2968 yrs → exact ModD = 4.2968 ÷ 1.09 = 3.94 yrs. Current yield = 80 ÷ 961.10 = 8.32% → 8.00% < 8.32% < 9.00%."
+          ],
+          "ans": "Bond PV = ₹961.10; Modified Duration = 3.94 yrs; Current Yield = 8.32% (Coupon < CY < YTM)."
+        },
+        {
+          "title": "Variation 2 — Semi-Annual Coupon Modified Duration (k = 2)",
+          "q": "A semi-annual coupon bond has Macaulay duration of 6.3 years and annual YTM of 10% (compounded half-yearly). Estimate the % price change if yield drops by 50 bps.",
+          "steps": [
+            "Step 1 (Periodic yield y/k): With k = 2 payments/year, y ÷ k = 10% ÷ 2 = 5% = 0.05.",
+            "Step 2 (Modified duration): ModD = MacD ÷ (1 + y ÷ k) = 6.3 ÷ 1.05 = 6.00 years.",
+            "Step 3 (Apply duration rule): Δy = −50 bps = −0.50% = −0.0050.",
+            "Step 4 (Compute % price change): %ΔP ≈ −ModD × Δy = −6.00 × (−0.0050) = +0.0300 = +3.00%."
+          ],
+          "ans": "Modified Duration = 6.00; price rises by approximately 3.0% (ignoring tiny convexity gain)."
+        },
+        {
+          "title": "Variation 3 — Convexity Asymmetry & Current Yield Check",
+          "q": "(a) A bond has ModD = 5; yield falls from 7.40% to 7.00%. Does price rise by exactly, less than, or more than 2%? (b) An ₹8 coupon bond trades at ₹95; find current yield.",
+          "steps": [
+            "Step 1 (Linear approximation): Δy = 7.00% − 7.40% = −0.40%. Linear %ΔP = −5 × (−0.40%) = +2.00%.",
+            "Step 2 (Convexity adjustment): Standard option-free bonds have positive convexity — the price-yield curve curves upward above the tangent line.",
+            "Step 3 (Sign rule): For yield DROPS, actual gain is slightly MORE than linear (+>2.0%); for yield RISES, actual loss is slightly LESS than linear.",
+            "Step 4 (Current yield): Annual coupon ÷ market price = ₹8 ÷ ₹95 = 0.08421 = 8.42% (ignores capital gain to par)."
+          ],
+          "ans": "(a) Rises by slightly more than 2%; (b) Current yield = 8.42%."
+        }
+      ],
+      "twists": [
+        "Macaulay vs Modified Duration: ALWAYS divide MacD by (1 + y/k) before multiplying by Δy — forgetting this gives the classic wrong distractor (e.g. 2.1% instead of 2.0%).",
+        "Semi-annual compounding (k = 2): divide annual YTM by 2 inside the ModD denominator (1 + 0.10/2 = 1.05, NOT 1.10).",
+        "Convexity wording: 'yield falls → slightly MORE than ModD × Δy'; 'yield rises → slightly LESS loss than ModD × Δy'.",
+        "Zero-coupon bond duration: equals maturity (highest interest-rate sensitivity for a given maturity), NOT zero!"
+      ],
+      "labMod": "m4"
     },
     "FIN-06": {
       "title": "Derivatives — Forwards, Futures, Options (Call/Put Payoffs) & Swaps",
-      "plain": "A derivative is a contract whose value comes from something else, such as a share or an index. Futures bind both sides; an option gives its buyer a choice, for a fee called the premium.",
+      "plain": "Derivatives price off an underlying asset: forwards and futures lock both sides in (spot grown by carry cost), while options give the buyer a right without obligation for an upfront premium. Step 1: use continuous compounding e^(rT) for Lab M4 futures & put-call parity (or discrete PV(K) if given). Step 2: compute net premium first for spreads and hedged positions, then solve BEP and max profit/loss.",
       "lesson": [
         "A derivative is a contract whose value depends on something else: a share, an index, a currency.",
         "Forward: you agree today to buy wheat in 3 months at ₹30. Both sides are bound. Futures are the same idea on an exchange, with gains and losses settled daily.",
@@ -1658,11 +1854,53 @@
           "Parity: PV(K) = P + S − C = 3 + 100 − 5 = ₹98."
         ],
         "ans": "The call buyer gains ₹7, exactly what the call writer loses."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Cost-of-Carry Futures & Put-Call Parity (Lab M4 Default)",
+          "q": "Spot S₀ = ₹2,000, strike K = ₹2,000, risk-free rate r = 7% (continuous), T = 0.5 yr, European call C = ₹125 (no dividend). Find fair Futures price F and Put price P.",
+          "steps": [
+            "Step 1 (Cost-of-Carry Futures): F = S₀ × e^(rT) = 2,000 × e^(0.07 × 0.5) = 2,000 × e^(0.035) = 2,000 × 1.035620 = ₹2,071.24.",
+            "Step 2 (Discount Strike — negative exponent!): PV(K) = K × e^(−rT) = 2,000 × e^(−0.035) = 2,000 × 0.965605 = ₹1,931.21.",
+            "Step 3 (Rearrange Put-Call Parity C + PV(K) = P + S₀): P = C + PV(K) − S₀.",
+            "Step 4 (Substitute): P = 125.00 + 1,931.21 − 2,000.00 = ₹56.21."
+          ],
+          "ans": "Fair Futures = ₹2,071.24; Arbitrage-free Put = ₹56.21 (PV of strike = ₹1,931.21)."
+        },
+        {
+          "title": "Variation 2 — Solving Parity for Call Price (Discrete PV(K))",
+          "q": "A share trades at ₹200 and a 1-year ₹200 European put costs ₹10. At r = 5.26%, PV(₹200) = ₹190 (no dividend). What call price prevents arbitrage?",
+          "steps": [
+            "Step 1 (Write parity): C + PV(K) = P + S₀.",
+            "Step 2 (Solve for C): C = P + S₀ − PV(K).",
+            "Step 3 (Substitute exact values): C = 10 + 200 − 190 = ₹20.",
+            "Step 4 (Sanity check): Since K = S₀ and interest rate > 0, the call must trade ABOVE the put (₹20 > ₹10) by exactly S₀ − PV(K) = ₹10."
+          ],
+          "ans": "Call price C = ₹20 (note: if C is ₹105/PV ₹100/C ₹10 style, P = 10 + 100 − 105 = ₹5)."
+        },
+        {
+          "title": "Variation 3 — Bull Call Spread & Protective Put Payoffs / BEP",
+          "q": "(a) Buy ₹500 call for ₹20, sell ₹540 call for ₹8 (same expiry). Find max profit & BEP. (b) Buy share at ₹200 + ₹190 put for ₹6. Find max loss & BEP.",
+          "steps": [
+            "Step 1 (Bull Call Spread net debit): Net cost = ₹20 − ₹8 = ₹12 (this is also the max loss if spot ≤ ₹500).",
+            "Step 2 (Spread max profit & BEP): Width = 540 − 500 = ₹40 → Max profit = 40 − 12 = ₹28 (at spot ≥ ₹540). BEP = lower strike + net debit = 500 + 12 = ₹512.",
+            "Step 3 (Protective Put max loss): Put floors sale proceeds at ₹190 → loss on stock = 200 − 190 = ₹10, plus ₹6 put premium = ₹16 max loss.",
+            "Step 4 (Protective Put BEP): Share must recover cost + insurance premium → BEP = 200 + 6 = ₹206."
+          ],
+          "ans": "(a) Max profit ₹28, BEP ₹512; (b) Max loss ₹16, BEP ₹206."
+        }
+      ],
+      "twists": [
+        "Futures e^(+rT) vs Put-Call Parity e^(−rT): Futures COMPOUND spot forward (+rT); Parity DISCOUNTS strike back (−rT).",
+        "Call vs Put ATM pricing: with positive interest rates and no dividends, an ATM call costs MORE than an ATM put by S₀ − PV(K).",
+        "Long put BEP: Strike − Premium (₹200 − ₹12 = ₹188), whereas Protective Put BEP = Stock Entry + Premium (₹200 + ₹6 = ₹206).",
+        "Higher strike effect: raising strike LOWERS a call's premium but RAISES a put's premium; higher volatility raises BOTH."
+      ],
+      "labMod": "m4"
     },
     "FIN-07": {
       "title": "Forex Market, Exchange Rate Regimes, NEER/REER, FEMA & Balance of Payments",
-      "plain": "An exchange rate is the price of one currency in another, moved by trade, capital flows and interest rates. The balance of payments is the country's record of all those flows.",
+      "plain": "An exchange rate is simply the price of one currency in another (direct quote in India: ₹ per $1). Rising ₹/$ means the rupee depreciated. Step 1: check which country has the higher interest rate — its currency ALWAYS trades at a forward discount under Interest Rate Parity. Step 2: separate current account flows (goods, services, income, remittances) from capital/financial flows (FDI, FPI, ECB).",
       "lesson": [
         "An exchange rate is the price of one currency in another. ₹84 per dollar rising to ₹86 means the rupee got weaker (depreciated): it takes more rupees to buy a dollar.",
         "A dealer quotes two prices, 84.00/84.10. The dealer buys dollars at 84.00 and sells at 84.10. You always get the worse side.",
@@ -1881,11 +2119,41 @@
           "Premium on the dollar = 2.42 ÷ 84 = 2.9%."
         ],
         "ans": "The rupee, with the higher rate, is at a forward DISCOUNT of nearly 3%, close to the rate gap."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Interest Rate Parity Forward Rate & Cross Rate",
+          "q": "Spot is ₹80/USD. One-year risk-free rates are 8% in India and 4% in the US. Compute the parity forward rate and dollar premium. Separately, if USD/INR = ₹84.00 and EUR/USD = 1.10, find EUR/INR.",
+          "steps": [
+            "Step 1 (Apply IRP — domestic numerator, foreign denominator): F = Spot × (1 + r_INR) ÷ (1 + r_USD).",
+            "Step 2 (Compute forward): F = 80 × (1.08 ÷ 1.04) = 80 × 1.03846 = ₹83.08/USD.",
+            "Step 3 (Identify premium/discount): USD forward premium = (83.08 − 80) ÷ 80 = +3.85% (close to 8% − 4% = 4%). INR trades at a forward discount because India has the higher rate.",
+            "Step 4 (Cross rate cancellation): EUR/INR = (EUR/USD) × (USD/INR) = 1.10 × ₹84.00 = ₹92.40 per EUR."
+          ],
+          "ans": "1-yr parity forward = ₹83.08/USD (USD at ~3.85% premium, INR at discount); EUR/INR cross = ₹92.40."
+        },
+        {
+          "title": "Variation 2 — BoP Classification, FDI vs FPI & FEMA Boundaries",
+          "q": "Classify each under BoP/FEMA: (a) diaspora worker remittances, (b) foreign investor acquiring 12% of a listed company, (c) a partnership firm seeking LRS, (d) FEMA violation penalty.",
+          "steps": [
+            "Step 1 (Remittances): Secondary income transfer → CURRENT Account (NOT capital account).",
+            "Step 2 (12% listed stake): ≥10% in a listed Indian company = FDI (<10% = FPI) under NDI Rules.",
+            "Step 3 (LRS eligibility): USD 2,50,000/FY applies ONLY to resident individuals (including minors) — partnership firms and companies are barred.",
+            "Step 4 (FEMA nature & ECB): FEMA 1999 (in force Jun 2000) offences are CIVIL, not criminal. ECB automatic route (Feb 2026): higher of USD 1 bn outstanding or 300% of net worth."
+          ],
+          "ans": "(a) Current account; (b) FDI; (c) Not allowed under LRS; (d) Civil offence."
+        }
+      ],
+      "twists": [
+        "Higher-rate currency direction: inverting (1+foreign)/(1+domestic) gives ₹77.04 instead of ₹83.08 — ALWAYS remember high-rate currency loses forward value.",
+        "Remittances trap: frequently mislabelled as capital account; they are secondary income in the CURRENT account.",
+        "FDI vs FPI threshold: 10% or more in a listed firm = FDI; strictly below 10% = FPI.",
+        "ECB updated rule: old USD 750 mn/year limit was replaced in Feb 2026 by higher of USD 1 bn outstanding or 300% of net worth (no cost ceiling)."
+      ]
     },
     "FIN-08": {
       "title": "Banking Regulation, Basel III Norms, NPA Classification & PCA Framework",
-      "plain": "Banks lend other people's money, so they must keep some of their owners' money to absorb losses. Riskier loans need more capital, and loans unpaid for over 90 days are marked bad.",
+      "plain": "Banks hold equity capital against risk-weighted assets (RWA), not raw assets, so riskier loans demand more loss-absorbing cushion. Step 1: test CET1 (5.5% + 2.5% CCB = 8.0%), Tier 1 (7.0%) and Total CRAR (9.0% + 2.5% CCB = 11.5%) separately. Step 2: age overdue loans through SMA-0/1/2 → Sub-standard (≤12 mo) → Doubtful D1/D2/D3 → Loss, provisioning secured and unsecured slices separately.",
       "lesson": [
         "A bank lends mostly other people's money. If loans go bad, the owners' money (capital) must absorb the loss before depositors suffer.",
         "So rules demand capital in line with risk. Each asset gets a risk weight: government bonds 0%, a normal company loan around 100%.",
@@ -2148,11 +2416,52 @@
           "svg": "<svg viewBox=\"0 0 320 156\" role=\"img\" aria-label=\"Timeline of loan overdue ageing: days 1 to 30 SMA-0, 31 to 60 SMA-1, 61 to 90 SMA-2, beyond 90 days to 12 months Substandard NPA, then Doubtful D1 25%, D2 40% and D3 100% secured provisioning.\"><text x=\"10\" y=\"18\" class=\"b\">Before NPA (days overdue)</text><rect class=\"bx b3\" x=\"10\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"46\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-0</text><text x=\"46\" y=\"58\" class=\"s\" text-anchor=\"middle\">1–30 d</text><rect class=\"bx b3\" x=\"86\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"122\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-1</text><text x=\"122\" y=\"58\" class=\"s\" text-anchor=\"middle\">31–60 d</text><rect class=\"bx b2\" x=\"162\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"198\" y=\"43\" class=\"b\" text-anchor=\"middle\">SMA-2</text><text x=\"198\" y=\"58\" class=\"s\" text-anchor=\"middle\">61–90 d</text><rect class=\"bx b1\" x=\"238\" y=\"26\" width=\"72\" height=\"40\" rx=\"3\"/><text x=\"274\" y=\"43\" class=\"b\" text-anchor=\"middle\">NPA</text><text x=\"274\" y=\"58\" class=\"s\" text-anchor=\"middle\">&gt;90 d</text><text x=\"10\" y=\"88\" class=\"b\">Inside NPA (secured provision %)</text><rect class=\"bx b1\" x=\"10\" y=\"96\" width=\"78\" height=\"46\" rx=\"3\"/><text x=\"49\" y=\"114\" class=\"b\" text-anchor=\"middle\">Substd</text><text x=\"49\" y=\"130\" class=\"s\" text-anchor=\"middle\">≤12m (15%)</text><rect class=\"bx b2\" x=\"92\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"127\" y=\"114\" class=\"b\" text-anchor=\"middle\">D1</text><text x=\"127\" y=\"130\" class=\"s\" text-anchor=\"middle\">≤1y (25%)</text><rect class=\"bx b2\" x=\"166\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"201\" y=\"114\" class=\"b\" text-anchor=\"middle\">D2</text><text x=\"201\" y=\"130\" class=\"s\" text-anchor=\"middle\">1–3y (40%)</text><rect class=\"bx b2\" x=\"240\" y=\"96\" width=\"70\" height=\"46\" rx=\"3\"/><text x=\"275\" y=\"114\" class=\"b\" text-anchor=\"middle\">D3/Loss</text><text x=\"275\" y=\"130\" class=\"s\" text-anchor=\"middle\">&gt;3y (100%)</text></svg>",
           "cap": "Unsecured portion of a Doubtful asset always carries a 100% provision (D1, D2, D3). Percentages above are for the secured portion under RBI's incurred-loss IRAC norms (before ECL starts on 1 April 2027)."
         }
+      ],
+      "examples": [
+        {
+          "title": "Variation 1 — Basel III Capital Stack & CCB Buffer Check",
+          "q": "A bank has RWA of ₹1,000 crore, CET1 ₹75 crore, AT1 ₹15 crore and Tier 2 ₹25 crore. Check all RBI Basel III minimums including the 2.5% CCB.",
+          "steps": [
+            "Step 1 (CET1 ratio): 75 ÷ 1,000 = 7.5% → PASSES bare 5.5% minimum, FAILS 8.0% (5.5% + 2.5% CCB in CET1).",
+            "Step 2 (Tier 1 ratio): (CET1 + AT1) ÷ RWA = (75 + 15) ÷ 1,000 = 9.0% → PASSES 7.0% minimum.",
+            "Step 3 (Total CRAR): (75 + 15 + 25) ÷ 1,000 = 115 ÷ 1,000 = 11.5% → meets 9.0% + 2.5% = 11.5% total.",
+            "Step 4 (RWA reminder): Government bonds carry 0% risk weight, normal corporate loans 100%, standard home loans ~50% (e.g. ₹1,000 cr corp + ₹500 cr home + ₹300 cr G-sec = ₹1,250 cr RWA)."
+          ],
+          "ans": "Meets 5.5% CET1, 7% Tier 1 and 11.5% Total CRAR — but FAILS the 8% CET1-with-CCB norm (triggers dividend/bonus limits)."
+        },
+        {
+          "title": "Variation 2 — SMA to NPA to Doubtful Ageing Clock (Non-Farm)",
+          "q": "A non-farm loan instalment falls due on 1 April 2025 and remains unpaid. Track SMA stages, first NPA date and Doubtful transition date.",
+          "steps": [
+            "Step 1 (SMA stages): SMA-0 = overdue 1–30 days; SMA-1 = 31–60 days; SMA-2 = 61–90 days.",
+            "Step 2 (Count 90 days from 1 Apr 2025): Remaining days in April (29) + May (31) + June (30) = 90 days → reaches 30 June 2025 (exam convention marks NPA on 30 June 2025; strictly day 91 overdue is 1 July 2025).",
+            "Step 3 (Sub-standard period): Stays Sub-standard for up to 12 months from NPA date (30 June 2025 to 30 June 2026).",
+            "Step 4 (Doubtful transition): Crosses into Doubtful-1 (D1) on 30 June 2026 (crop loans use 2 crop seasons for short-duration, 1 season for long-duration)."
+          ],
+          "ans": "Exam key dates: NPA on 30 June 2025; moves to Doubtful (D1) 12 months later on 30 June 2026."
+        },
+        {
+          "title": "Variation 3 — IRAC Provisioning: D1 vs D2 vs D3 (FY 2026–27)",
+          "q": "A ₹100 crore loan has realisable security of ₹60 crore (unsecured portion = ₹40 crore). Compute required provision under D1 (≤1 yr), D2 (1–3 yrs) and D3 (>3 yrs) incurred-loss rules.",
+          "steps": [
+            "Step 1 (Split secured vs unsecured): Secured = ₹60 crore; Unsecured = ₹100 − ₹60 = ₹40 crore (unsecured ALWAYS takes 100% provision in D1–D3).",
+            "Step 2 (D1 — doubtful ≤1 yr): 25% × ₹60 cr + 100% × ₹40 cr = ₹15 cr + ₹40 cr = ₹55 crore.",
+            "Step 3 (D2 — doubtful 1–3 yrs): 40% × ₹60 cr + 100% × ₹40 cr = ₹24 cr + ₹40 cr = ₹64 crore.",
+            "Step 4 (D3 — doubtful >3 yrs): 100% × ₹60 cr + 100% × ₹40 cr = ₹100 crore. (Note: ECL framework begins 1 April 2027.)"
+          ],
+          "ans": "Provisions required: D1 = ₹55 crore; D2 = ₹64 crore; D3 = ₹100 crore."
+        }
+      ],
+      "twists": [
+        "CCB composition trap: the 2.5% buffer MUST be CET1 equity — Tier 2 debt CANNOT plug a CET1 shortfall even if Total CRAR hits 11.5%.",
+        "Secured vs unsecured D1-D2-D3: never apply 25% to the entire ₹100 cr — unsecured balance takes 100% across ALL doubtful buckets.",
+        "Gross vs Net NPA: Net NPA = Gross NPA minus provisions (and specified deductions), NOT minus recoveries.",
+        "ECL timing & PCA triggers: ECL starts 1 April 2027 (not yet active); PCA dropped profitability as a trigger in 2021."
       ]
     },
     "FIN-09": {
       "title": "Non-Banking Financial Companies (NBFCs — Scale-Based Regulation: Base/Middle/Upper/Top)",
-      "plain": "NBFCs lend like banks but cannot take demand deposits such as savings accounts. The bigger or riskier the company, the more rules it faces, which is what the four layers show.",
+      "plain": "NBFCs lend and invest like banks but cannot accept demand deposits, issue self-drawn cheques or offer DICGC insurance. Step 1: run the dual 50-50 principal business test (BOTH financial assets >50% AND financial income >50%). Step 2: check exemption (<₹1,000 cr, no public funds, no customer interface). Step 3: place into Scale-Based Regulation layers (Base, Middle, Upper, Top) by deposits and asset size.",
       "lesson": [
         "An NBFC lends and invests like a bank, but is a company registered with the RBI, not a bank.",
         "What it cannot do: take demand deposits (savings or current accounts), or issue cheques drawn on itself. Its deposits have no DICGC cover.",
@@ -2171,7 +2480,7 @@
         "The 50-50 test decides whether a company is an NBFC: financial assets above 50% of total assets AND income from them above 50% of gross income. Both must hold.",
         "NBFCs cannot accept DEMAND deposits, issue cheques drawn on themselves, or offer deposit insurance. Only some may take term deposits.",
         "Scale-based regulation has four layers: Base, Middle, Upper and Top. The Top Layer is meant to stay empty.",
-        "Since 24 June 2026 an NBFC is in the Upper Layer if its assets are ₹1,00,000 crore or more. The old scoring method and \"top ten\" rule have gone, and government-owned NBFCs are covered.",
+        "Upper Layer threshold (from 24 June 2026): assets ≥ ₹1,00,000 crore — simple size trigger, replacing the old scoring/'top ten' method. Government-owned NBFCs are also covered.",
         "Since 1 July 2026 an NBFC with no public funds, no customer interface and assets below ₹1,000 crore need not register.",
         "The NPA norm for NBFCs is now 90 days in all layers."
       ],
@@ -2392,11 +2701,52 @@
           "Both tests must be met."
         ],
         "ans": "It is not an NBFC, though most of its assets are financial."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Principal Business '50-50' Dual Test",
+          "q": "A company has total assets of ₹1,000 crore (₹700 crore financial assets) and gross income of ₹100 crore (₹45 crore financial income). Is it an NBFC?",
+          "steps": [
+            "Step 1 (Asset test): ₹700 cr ÷ ₹1,000 cr = 70% (> 50% → PASS).",
+            "Step 2 (Income test): ₹45 cr ÷ ₹100 cr = 45% (≤ 50% → FAIL).",
+            "Step 3 (Dual AND condition): BOTH ratios must strictly exceed 50%. Passing one alone is insufficient.",
+            "Step 4 (Decision): Fails the income leg → NOT classified as an NBFC."
+          ],
+          "ans": "No — fails the income test (45% is not above 50%), even though financial assets are 70%."
+        },
+        {
+          "title": "Variation 2 — SBR Layer Triggers & Deposit-Taking Override",
+          "q": "Classify under RBI's SBR: Entity A (₹400 cr assets, takes public deposits), Entity B (₹900 cr, non-deposit), and Entity C (₹1,10,000 cr, non-deposit).",
+          "steps": [
+            "Step 1 (Entity A — deposit override): ALL deposit-taking NBFCs sit in at least the Middle Layer regardless of small size → Middle Layer (no DICGC cover).",
+            "Step 2 (Entity B — non-deposit size check): ₹900 cr < ₹1,000 cr threshold → Base Layer (with P2P & Account Aggregators).",
+            "Step 3 (Entity C — June 2026 Upper Layer rule): ₹1,10,000 cr ≥ ₹1,00,000 cr → Upper Layer (9% CET1; mandatory listing within 3 years).",
+            "Step 4 (Top Layer): Remains empty unless RBI shifts a systemically risky Upper Layer firm into it."
+          ],
+          "ans": "A: Middle Layer; B: Base Layer; C: Upper Layer."
+        },
+        {
+          "title": "Variation 3 — July 2026 Registration Exemption & NBFC-MFI Norm",
+          "q": "(a) An investment company has ₹600 crore assets, zero public funds and zero customer interface. Must it register from 1 July 2026? (b) What qualifying-asset share defines an NBFC-MFI?",
+          "steps": [
+            "Step 1 (Check all three exemption conditions): Assets ₹600 cr < ₹1,000 cr (✓); NO public funds (✓); NO customer interface (✓).",
+            "Step 2 (Apply 1 July 2026 rule): Meeting all three exempts the firm from RBI registration.",
+            "Step 3 (NBFC-MFI qualifying assets): At least 60% of total assets (revised downward from 75%/85% in June 2025).",
+            "Step 4 (Microfinance income/repayment check): Collateral-free, household income ≤ ₹3 lakh/yr, total EMIs ≤ 50% of monthly income."
+          ],
+          "ans": "(a) Need NOT register with RBI; (b) ≥60% qualifying assets (since June 2025)."
+        }
+      ],
+      "twists": [
+        "Deposit-taking NBFC size trap: even a ₹400 cr deposit-taking NBFC is MIDDLE Layer — never Base Layer.",
+        "Upper Layer rule update: old 'top 10 + scoring' rule is obsolete; from 24 June 2026 it is simply ≥₹1 lakh crore assets.",
+        "NBFC-MFI qualifying assets: 60% since June 2025 (watch out for legacy 75% and 85% distractors).",
+        "50-50 boundary: strictly MORE than 50% on BOTH assets and income; 55%/45% fails."
+      ]
     },
     "FIN-10": {
       "title": "Mutual Funds, ETFs, REITs, InvITs, AIFs (Cat I/II/III) & SM-REITs",
-      "plain": "Each vehicle pools money from many investors and has a manager invest it. They differ in what they buy, who may invest and how much risk is allowed.",
+      "plain": "Pooled vehicles gather investor money under a manager but differ in liquidity, asset class, ticket size and leverage. Step 1: compute NAV = (Assets − Liabilities) ÷ Units; exit loads reduce redemption price. Step 2: distinguish Regular REIT (≥₹500 cr, ≥80% completed) from SM-REIT (₹50–<₹500 cr, ≥95% completed), both paying ≥90% NDCF. Step 3: match AIF category (only Cat III may use trading leverage).",
       "lesson": [
         "Pooling: many people put money together and an expert invests it. A mutual fund is the common form.",
         "Net asset value (NAV) = (assets − liabilities) ÷ units. If the fund holds ₹500 crore, owes ₹10 crore and has 10 crore units, NAV is ₹49.",
@@ -2413,7 +2763,7 @@
         "ETFs trade on an exchange at market price through the day. Index funds deal at the day's closing NAV.",
         "For mutual funds, REIT units count as equity-related from 1 January 2026. InvIT units stay hybrid.",
         "SEBI's board approved new Portfolio Managers Regulations on 24 September 2026. Check whether they have been notified.",
-        "Other sources of finance. Angel investors and venture capital: equity for young firms, high risk. Private equity: larger stakes in grown firms. Mezzanine: between debt and equity. Leasing and factoring: finance against assets and invoices. Peer-to-peer lending runs through NBFCs licensed by RBI; equity crowdfunding from the public is not allowed in India."
+        "Alternative funding channels: Angel/VC (early-stage equity), PE (mature stakes), Mezzanine (hybrid debt-equity), Leasing & Factoring (asset/invoice finance), and P2P lending (RBI-licensed NBFCs). Public equity crowdfunding is NOT permitted in India."
       ],
       "numbers": [
         [
@@ -2632,11 +2982,52 @@
           "REIT payout: at least 90% of 80."
         ],
         "ans": "NAV ₹50; the REIT must pay out at least ₹72 crore."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Open-Ended Fund NAV & Exit Load Redemption Price",
+          "q": "An open-ended mutual fund holds investments of ₹480 crore, receivables of ₹30 crore, liabilities of ₹10 crore and 20 crore units. Find NAV and redemption price with a 1% exit load.",
+          "steps": [
+            "Step 1 (Total assets): ₹480 cr + ₹30 cr = ₹510 crore.",
+            "Step 2 (Net assets): ₹510 cr − ₹10 cr = ₹500 crore.",
+            "Step 3 (NAV per unit): ₹500 crore ÷ 20 crore units = ₹25.00.",
+            "Step 4 (Apply 1% exit load): Exit load reduces payout → ₹25.00 × (1 − 0.01) = ₹24.75 per unit."
+          ],
+          "ans": "NAV = ₹25.00; net redemption price = ₹24.75 per unit."
+        },
+        {
+          "title": "Variation 2 — SM-REIT vs Regular REIT Threshold & NDCF Payout",
+          "q": "A real estate pool owns ₹400 crore of assets and generates ₹30 crore of net distributable cash flow (NDCF). Which REIT regime applies, what % must be completed, and what is the minimum payout?",
+          "steps": [
+            "Step 1 (Check asset-size band): ₹400 cr lies in ₹50 cr to <₹500 cr → SM-REIT (Regular REIT requires ≥₹500 cr assets and ≥₹250 cr offer).",
+            "Step 2 (Check completion & investor rules): SM-REIT requires ≥95% in completed rent-generating assets (vs 80% for Regular REIT), ≥200 unitholders and ₹10 lakh min investment.",
+            "Step 3 (Compute mandatory payout): Both REITs and SM-REITs must distribute ≥90% of NDCF.",
+            "Step 4 (Calculate): 0.90 × ₹30 crore = ₹27.0 crore."
+          ],
+          "ans": "SM-REIT rules apply (≥95% completed); minimum distribution = ₹27 crore."
+        },
+        {
+          "title": "Variation 3 — AIF Category Identification & Ticket Thresholds",
+          "q": "An ₹800 crore fund borrows money to run long-short positions in listed equities and derivatives, with a ₹1 crore minimum ticket. Classify it and contrast key sibling limits.",
+          "steps": [
+            "Step 1 (Check leverage clue): Borrowing for long-short trading/derivatives = ONLY Category III AIF (hedge fund). Cat II cannot leverage except short-term operational needs.",
+            "Step 2 (Check ticket & investor cap): ₹1 cr minimum (₹25 lakh for employees/directors); max 1,000 investors per scheme.",
+            "Step 3 (Compare sibling vehicles): Cat I = start-ups/SME/social/infra; Cat II = PE/debt funds; LVF = ₹25 cr per accredited investor (cut from ₹70 cr in Nov 2025).",
+            "Step 4 (Other SEBI wrappers): PMS = ₹50 lakh minimum; Specialised Investment Fund (SIF) = ₹10 lakh minimum."
+          ],
+          "ans": "Category III AIF (hedge fund); Cat I/II cannot use trading leverage."
+        }
+      ],
+      "twists": [
+        "SM-REIT vs Regular REIT completion rule: SM-REIT allows ONLY 5% under construction (95% completed), NOT 20% (80% completed).",
+        "Exit load sign trap: subtract exit load from NAV (never add it); redemption price is strictly lower than NAV.",
+        "LVF ticket update: reduced from ₹70 crore to ₹25 crore (Nov 2025) for accredited investors.",
+        "ETF price vs NAV: ETFs trade intraday at market price (can sit at a premium/discount to NAV), unlike index funds dealing at closing NAV."
+      ]
     },
     "FIN-11": {
       "title": "Recent SEBI Regulatory Developments (LODR, ICDR, PIT, SAST, Finfluencers, Algo Trading)",
-      "plain": "SEBI's rulebooks answer different questions: what a listed company must tell (LODR), how to raise money (ICDR), who may not trade on secrets (PIT) and what a buyer of control must offer others (SAST). Find the question first, then recall the number.",
+      "plain": "Match each SEBI rulebook to its core question first: ICDR = raising capital, LODR = ongoing listed disclosures & governance, PIT = insider trading on UPSI, SAST = takeovers & open offers. Step 1: confirm whether a rule is already notified or merely board-approved (not yet law). Step 2: check exact clocks (LODR 30m/12h/24h; PIT 48h; SAST 2 working days / FY creeping).",
       "lesson": [
         "SEBI's rules come in named sets. Learn what each one is for, and the numbers will stick.",
         "ICDR: how a company raises money. LODR: what a listed company must tell the market and how it must be run.",
@@ -2653,7 +3044,7 @@
         "Since 2026, educators may use market price data only with a 30-day lag. It was 3 months under the January 2025 circular.",
         "Retail algos: the framework covers all brokers from 1 April 2026. Each order carries an algo ID, API orders need a static IP, and the broker is responsible.",
         "Closing auction from 7 December 2026: 3:30 to 3:40 pm for F&O stocks, with derivatives trading till 3:45 pm on normal days.",
-        "Approved on 22 December 2026 but check for notification: SME IPO minimum application cut from ₹2 lakh to ₹1 lakh, minimum allottees raised to 500 and the trading lot cut to one share; AIF investor consent at a uniform 75% by value; and the 2023 additional disclosure framework for large FPIs removed."
+        "Board-approved 22 Dec 2026 (VERIFY notification before exam): (1) SME IPO — min application cut from ₹2L to ₹1L, min allottees raised to 500, trading lot cut to 1 share; (2) AIF — uniform 75% investor consent by value; (3) Large FPIs — 2023 additional disclosure framework removed."
       ],
       "numbers": [
         [
@@ -2904,11 +3295,52 @@
           "Y goes above the 5% creeping limit for the financial year."
         ],
         "ans": "Both must make an open offer for at least 26% more. Had Y stopped at 35%, there would be no offer."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — SAST Regulation 29 Disclosure Triggers (5% & >2% Delta)",
+          "q": "An investor's stake in a listed firm rises in three purchases: 4.0% → 5.5% → 6.8% → 7.6%. How many Reg 29 disclosures are required, and at which levels?",
+          "steps": [
+            "Step 1 (Initial threshold ≥5%): Moving 4.0% → 5.5% crosses 5% → Disclosure #1 required at 5.5% (within 2 working days).",
+            "Step 2 (Subsequent rule — change >2% FROM LAST DISCLOSED level): At 6.8%, Δ = 6.8% − 5.5% = +1.3% (≤2% → NO disclosure!).",
+            "Step 3 (Next purchase): At 7.6%, measure again from last disclosed level (5.5%): Δ = 7.6% − 5.5% = +2.1% (>2% → Disclosure #2 required within 2 working days!).",
+            "Step 4 (Key contrast): Notice Reg 29 is independent of the 25% open-offer threshold."
+          ],
+          "ans": "Exactly 2 disclosures: at 5.5% and at 7.6% (each within 2 working days)."
+        },
+        {
+          "title": "Variation 2 — SAST Open Offer: 25% Trigger vs 5% FY Creeping Cap",
+          "q": "Investor X holds 24% and buys 2%. Investor Y held 30% on 1 April, buys 4% in May and 2% in December (same FY). Who must make an open offer, and for how much?",
+          "steps": [
+            "Step 1 (Test Investor X): 24% + 2% = 26% → crosses the 25% threshold → mandatory open offer for ≥26%.",
+            "Step 2 (Test Investor Y — creeping acquisition): Already between 25% and 75%; allowed up to 5% gross per FINANCIAL year.",
+            "Step 3 (Sum Y's FY acquisitions): 4% (May) + 2% (Dec) = 6% > 5% cap → mandatory open offer for ≥26% (stopping at 35% would avoid it).",
+            "Step 4 (Control override): Acquiring control triggers an open offer at ANY shareholding percentage."
+          ],
+          "ans": "BOTH X and Y must make an open offer for at least 26% additional voting rights."
+        },
+        {
+          "title": "Variation 3 — LODR Reg 30 Clocks, PIT Window & Finfluencer/Algo Rules",
+          "q": "Give the compliance rule for: (a) board meeting outcome during market hours, (b) internal material event, (c) PIT trading window reopening, (d) educator price-data lag, (e) retail algo registration.",
+          "steps": [
+            "Step 1 (LODR Reg 30 clocks): Board meeting outcome = 30 min (3 hrs if after market hours); inside event = 12 hrs; outside event = 24 hrs.",
+            "Step 2 (PIT trading window): Closes at quarter end; reopens 48 hours after results are made public.",
+            "Step 3 (Finfluencers — Reg 16A): Regulated firms cannot associate with unregistered advisers; pure educators allowed, using market price data with a 30-day lag (2026 rule; down from 3 months).",
+            "Step 4 (Retail algos — all brokers from 1 Apr 2026): Algo ID on every order, static IP for APIs, mandatory registration above 10 orders/second."
+          ],
+          "ans": "(a) 30 min; (b) 12 hrs; (c) 48 hrs post-results; (d) 30-day lag; (e) >10 orders/sec."
+        }
+      ],
+      "twists": [
+        "SAST Reg 29 anchor trap: measure the >2% change from the LAST DISCLOSED stake (5.5%), NOT from the previous purchase (6.8%).",
+        "Financial year vs calendar year: the 5% creeping limit resets every 1 April (financial year), not 1 January.",
+        "Board approval vs law: SEBI's 22 Dec 2026 approvals are NOT law until formally notified/circularised.",
+        "Finfluencer lag update: 30-day lag in 2026 replaced the January 2025 3-month lag; pure education is NOT banned."
+      ]
     },
     "FIN-12": {
       "title": "FinTech, Digital Payments (UPI, CBDC e₹, Account Aggregator, ONDC, OCEN, Sandbox)",
-      "plain": "FinTech uses shared public systems, such as UPI, to make payments and lending quick and cheap. RBI's rules keep one idea in front: customers must know who holds their money and their data.",
+      "plain": "India's Digital Public Infrastructure unbundles payments (UPI), sovereign digital cash (e₹ CBDC), consent-based data sharing (Account Aggregator) and open commerce/credit rails (ONDC/OCEN). Step 1: trace who holds the liability (bank deposit vs RBI balance sheet). Step 2: verify direct bank-to-bank loan flows and the 5% Default Loss Guarantee cap for fintech lending.",
       "lesson": [
         "FinTech is finance delivered through technology: cheaper, faster and able to reach people without a branch.",
         "UPI moves money between bank accounts in seconds using a phone. It is run by NPCI. UPI Lite handles small payments without a PIN.",
@@ -3130,11 +3562,41 @@
           "5% of 200 = ₹10 crore."
         ],
         "ans": "The fintech can cover at most ₹10 crore of losses. The lender carries the rest."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Digital Lending Direct Flow & Default Loss Guarantee (DLG) Cap",
+          "q": "A fintech LSP partners with a bank to originate a ₹150 crore digital loan pool and offers a Default Loss Guarantee. What is the maximum DLG cover, and through whose account must loan cash flow?",
+          "steps": [
+            "Step 1 (Apply RBI DLG cap): Max DLG = 5% of total loan portfolio = 0.05 × ₹150 crore = ₹7.5 crore.",
+            "Step 2 (Residual credit risk): Bank carries the remaining exposure beyond ₹7.5 crore.",
+            "Step 3 (Cash-flow rule): Disbursements and repayments MUST flow directly between the regulated lender's own bank account and the borrower's bank account — never pooled through the LSP/fintech account.",
+            "Step 4 (Borrower protection): Mandatory Key Fact Statement (KFS) and cooling-off period."
+          ],
+          "ans": "Max DLG = ₹7.5 crore; funds move directly between the regulated lender's own account and the borrower's account."
+        },
+        {
+          "title": "Variation 2 — Liability, Data & Security Boundaries (e₹ vs UPI vs AA vs ONDC)",
+          "q": "Distinguish (a) e₹ vs UPI balance liability, (b) Account Aggregator data rights, (c) ONDC's role, and (d) the 1 April 2026 digital-payment authentication rule.",
+          "steps": [
+            "Step 1 (e₹ vs UPI): e₹ (CBDC) is legal tender and a DIRECT RBI liability earning 0% interest; UPI moves commercial bank deposits via NPCI (₹1L/day P2P; up to ₹5L select verified merchants; UPI Lite ₹1,000/₹5,000 no-PIN; 123Pay ₹10,000).",
+            "Step 2 (Account Aggregator): RBI-regulated NBFC-AA moves encrypted financial data with user consent; it CANNOT read, store or sell that data.",
+            "Step 3 (ONDC vs OCEN): ONDC is an open protocol network linking buyer/seller apps (NOT a marketplace app); OCEN is an open lending protocol.",
+            "Step 4 (1 April 2026 auth rule): Domestic digital payments require TWO different authentication factors, at least ONE of them dynamic (OTP alone is insufficient)."
+          ],
+          "ans": "e₹ = RBI liability (no interest); UPI = bank liability; AA = blind consent pipe; ONDC = open network; 2FA needs ≥1 dynamic factor."
+        }
+      ],
+      "twists": [
+        "e₹ is NOT crypto & pays NO interest: sovereign liability on RBI's balance sheet, identical to physical banknotes.",
+        "UPI money location: NPCI does NOT hold customer balances — money sits in your bank account (only UPI Lite holds a ≤₹5,000 on-device balance).",
+        "DLG ceiling applies to the portfolio: 5% of loan pool (₹7.5 cr on ₹150 cr; ₹10 cr on ₹200 cr), NOT 100% first-loss cover.",
+        "Account Aggregator blind pipe: any option claiming AAs 'store, analyse, or monetise' user data is always FALSE."
+      ]
     },
     "FIN-13": {
       "title": "Financial Inclusion, Priority Sector Lending (PSL), Microfinance & Financial Literacy",
-      "plain": "Left alone, banks lend where it is easy and profitable. Priority sector rules make them lend a fixed share to farmers, tiny firms and weaker groups.",
+      "plain": "Priority Sector Lending (PSL) channels credit to underserved segments using a share of ANBC (or credit equivalent of off-balance-sheet exposure, whichever is higher). Step 1: pick the right institution target (Commercial Banks 40%, Small Finance Banks 60%, RRBs 75%). Step 2: test sub-targets independently (Agriculture 18% incl. 10% SMF, Micro 7.5%, Weaker 12%). Step 3: bridge gaps via PSLCs or RIDF.",
       "lesson": [
         "Financial inclusion means every household can save, borrow, pay and insure at fair cost.",
         "Jan Dhan opened basic zero-balance accounts. With Aadhaar and mobile (JAM), subsidies now go straight to people.",
@@ -3372,11 +3834,52 @@
           "Shortfall = 40,000 − 38,500."
         ],
         "ans": "₹1,500 crore must be covered by buying PSLCs or placed in RIDF. A small finance bank of the same size would need ₹60,000 crore."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Domestic Bank PSL Sub-Target Shortfall Check",
+          "q": "A domestic commercial bank has ANBC of ₹1,000 crore. Actual PSL lending: Agriculture ₹170 crore, Micro Enterprises ₹80 crore, Weaker Sections ₹120 crore, Total PSL ₹410 crore. Which target is missed, and how is it cured?",
+          "steps": [
+            "Step 1 (Total PSL 40%): Target = ₹400 cr vs Actual ₹410 cr (✓ +₹10 cr surplus).",
+            "Step 2 (Agriculture 18%): Target = ₹180 cr vs Actual ₹170 cr (✗ SHORT by ₹10 cr; note SMF sub-target is 10% = ₹100 cr inside Agri).",
+            "Step 3 (Micro Enterprises 7.5%): Target = ₹75 cr vs Actual ₹80 cr (✓ separate from Agri!).",
+            "Step 4 (Weaker Sections 12%): Target = ₹120 cr vs Actual ₹120 cr (✓). Cure: buy ₹10 cr Agriculture PSLC (transfers target credit only; loans & risk stay on seller's books) or place shortfall in RIDF."
+          ],
+          "ans": "Agriculture target is missed (17% vs 18%, short by ₹10 crore); cure via Agri PSLC or RIDF."
+        },
+        {
+          "title": "Variation 2 — Microfinance Household 50% Repayment Cap",
+          "q": "A household of four earns ₹2.80 lakh/year and already pays ₹9,000/month on existing loans. What maximum additional monthly EMI can a lender allow?",
+          "steps": [
+            "Step 1 (Check eligibility): Annual household income ₹2.80 lakh ≤ ₹3.00 lakh cap → eligible for microfinance (collateral-free).",
+            "Step 2 (Convert to monthly income): ₹2,80,000 ÷ 12 = ₹23,333.33 per month.",
+            "Step 3 (Apply 50% debt-service cap): 50% × ₹23,333.33 = ₹11,666.67 maximum total monthly outflow.",
+            "Step 4 (Subtract existing EMIs): ₹11,666.67 − ₹9,000.00 = ₹2,666.67 ≈ ₹2,667/month."
+          ],
+          "ans": "About ₹2,667 per month in additional repayment capacity."
+        },
+        {
+          "title": "Variation 3 — Small Finance Bank vs RRB Target & Inclusion Schemes",
+          "q": "(a) A small finance bank has ANBC of ₹500 crore and ₹270 crore in priority loans. Compute its shortfall. (b) Match ₹2 lakh life cover at ₹436/yr vs accident cover at ₹20/yr.",
+          "steps": [
+            "Step 1 (Use revised SFB target): Since 2025, SFB target = 60% (cut from 75%; RRBs remain 75%).",
+            "Step 2 (Compute SFB gap): 60% × ₹500 cr = ₹300 cr required → ₹300 cr − ₹270 cr = ₹30 crore shortfall.",
+            "Step 3 (Contrast wrong bases): Old 75% gives ₹105 cr gap; commercial bank 40% wrongly shows +₹70 cr surplus.",
+            "Step 4 (Social security schemes): PMJJBY = LIFE cover ₹2 lakh, ₹436/yr (age 18–50); PMSBY = ACCIDENT cover ₹2 lakh, ₹20/yr (age 18–70); APY = ₹1,000–5,000/mo from 60 (join 18–40, non-taxpayers)."
+          ],
+          "ans": "(a) Short by ₹30 crore (60% SFB target); (b) PMJJBY (life, ₹436/yr) vs PMSBY (accident, ₹20/yr)."
+        }
+      ],
+      "twists": [
+        "SFB vs RRB PSL target: Small Finance Banks dropped to 60% (2025); RRBs STAY at 75%; domestic commercial banks stay at 40%.",
+        "PSLC economics: buying a PSLC moves ONLY the compliance achievement — loans and default risk remain with the seller.",
+        "Micro-only target: the 7.5% sub-target counts MICRO enterprises ONLY (never small/medium) and is separate from the 18% Agriculture target.",
+        "PMJJBY vs PMSBY swap: ₹436/yr = LIFE (PMJJBY, age 18–50); ₹20/yr = ACCIDENT (PMSBY, age 18–70)."
+      ]
     },
     "FIN-14": {
       "title": "Direct & Indirect Taxes (Income Tax Slabs, LTCG/STCG, STT, GST Council, Finance Commission)",
-      "plain": "A direct tax falls on income and is paid by the person taxed; an indirect tax sits inside the price of goods and services. The Finance Commission then decides how the Centre shares its taxes with states.",
+      "plain": "Direct taxes fall on income earners (income tax, corporate tax); indirect taxes sit inside prices (GST, customs). Step 1: split normal slab income (eligible for standard deduction ₹75,000 & ₹12 lakh rebate) from special-rate capital gains (listed equity LTCG 12.5% above ₹1.25L; STCG 20% flat — NO rebate). Step 2: add 4% cess. For federal sharing, apply the 16th FC's 41% ONLY to the divisible pool (no cess/surcharge).",
       "lesson": [
         "Direct tax falls on the person who pays it (income tax). Indirect tax is passed on in the price (GST). Direct taxes can charge the rich a higher rate, so they are progressive.",
         "Capital gains: profit on selling an asset. Listed shares held over 12 months are long term: 12.5% on gains above ₹1.25 lakh a year. Held for less: 20%, with no such exemption.",
@@ -3392,7 +3895,7 @@
         "GST is destination based. Since 22 September 2025 the main rates are 5% and 18%, plus 40% on luxury and sin goods; 12% and 28% were scrapped.",
         "GST Council (Article 279A): the Centre has one-third of the votes, states two-thirds. A decision needs three-fourths of the weighted votes present.",
         "The 16th Finance Commission (Arvind Panagariya) covers 2026–31. States' share stays at 41%. Cess and surcharge are not shared.",
-        "Non-tax revenue: interest on loans given, dividends and profits (including RBI's surplus), spectrum and licence fees, user charges and grants received. Borrowing, loan recoveries and disinvestment are CAPITAL receipts, not non-tax revenue."
+        "Non-tax revenue vs capital receipts: Non-tax revenue = loan interest received, PSU dividends, RBI surplus, spectrum/licence fees, user charges and grants. Capital receipts (NOT revenue) = borrowings, loan recoveries and disinvestment."
       ],
       "numbers": [
         [
@@ -3617,11 +4120,52 @@
           "These are special rates, so the Sec 87A-type rebate does not remove them."
         ],
         "ans": "Tax ₹45,000, plus 4% cess = ₹46,800."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — FY 2026–27 New Regime Slab Tax Calculation",
+          "q": "Compute tax before and after 4% cess for a resident with normal taxable income of ₹16 lakh under the FY 2026–27 new regime.",
+          "steps": [
+            "Step 1 (Rebate check): ₹16 lakh > ₹12 lakh normal-income rebate cap → NO rebate applies.",
+            "Step 2 (Apply ₹4 lakh slabs): ₹0–4L @ 0% = ₹0; ₹4–8L @ 5% = ₹20,000; ₹8–12L @ 10% = ₹40,000; ₹12–16L @ 15% = ₹60,000.",
+            "Step 3 (Sum pre-cess tax): ₹20,000 + ₹40,000 + ₹60,000 = ₹1,20,000.",
+            "Step 4 (Add 4% Health & Education Cess): ₹1,20,000 × 1.04 = ₹1,24,800."
+          ],
+          "ans": "Tax before cess = ₹1,20,000; total with 4% cess = ₹1,24,800."
+        },
+        {
+          "title": "Variation 2 — Rebate Carve-Out on Special-Rate STCG",
+          "q": "In FY 2026–27 (new regime), a salaried resident earns ₹12.75 lakh salary (gross) plus ₹1,00,000 STCG on STT-paid listed shares. Compute total tax before cess.",
+          "steps": [
+            "Step 1 (Normal taxable income): ₹12,75,000 − ₹75,000 standard deduction = ₹12,00,000.",
+            "Step 2 (Slab tax & rebate): Pre-rebate slab tax = ₹20,000 (₹4–8L @ 5%) + ₹40,000 (₹8–12L @ 10%) = ₹60,000 → WIPED OUT by the ₹12L rebate → ₹0.",
+            "Step 3 (Special-rate STCG carve-out): Listed equity STCG (≤12 mo, STT paid) is taxed at a special rate of 20% → rebate does NOT cover it.",
+            "Step 4 (Total before cess): ₹0 + (₹1,00,000 × 20%) = ₹20,000 (₹20,800 including 4% cess)."
+          ],
+          "ans": "₹20,000 before cess (rebate clears salary slab tax, NOT the 20% special-rate STCG)."
+        },
+        {
+          "title": "Variation 3 — Equity STCG vs LTCG Exemption & Federal Sharing Rules",
+          "q": "Compute tax before cess on: (a) ₹2,00,000 gain on STT-paid listed shares held 10 months; (b) ₹3,25,000 gain held 18 months. Note the 16th FC & GST Council rules.",
+          "steps": [
+            "Step 1 (10 months = STCG): Held ≤12 months → flat 20% on FULL gain (NO ₹1.25L exemption) → 0.20 × ₹2,00,000 = ₹40,000.",
+            "Step 2 (18 months = LTCG): Held >12 months → 12.5% above ₹1.25L annual exemption → (₹3,25,000 − ₹1,25,000) × 12.5% = ₹2,00,000 × 0.125 = ₹25,000.",
+            "Step 3 (16th Finance Commission 2026–31): States get 41% of the divisible tax pool (cesses and surcharges excluded). Weights: Income distance 42.5%, Pop 17.5%, Demo/Area/Forest/GDP contribution 10% each.",
+            "Step 4 (GST Council Art 279A): Centre 1/3 vote, States 2/3; decision needs 3/4 weighted votes present. Slabs since Sep 2025: 5%, 18% and 40%."
+          ],
+          "ans": "(a) STCG tax = ₹40,000; (b) LTCG tax = ₹25,000 before cess."
+        }
+      ],
+      "twists": [
+        "Rebate carve-out trap: ₹12 lakh (₹12.75L salaried) rebate NEVER wipes out special-rate STCG (20%) or LTCG (12.5%).",
+        "₹1.25 lakh exemption scope: applies ONLY to equity LTCG (>12 months), NEVER to STCG (≤12 months).",
+        "16th FC criteria shift: 'tax effort' was DROPPED and replaced by 'GDP contribution' (10%); divisible pool excludes cess & surcharge.",
+        "Disinvestment vs dividend: PSU dividend = non-tax REVENUE; PSU disinvestment = non-debt CAPITAL receipt."
+      ]
     },
     "FIN-15": {
       "title": "Inflation (CPI, WPI, Core, GDP Deflator) & Union Budget / Fiscal Indicators",
-      "plain": "Inflation measures how fast prices rise; deficits measure how far the Government spends beyond what it earns. Each index and each deficit leaves something different out, and that is what questions test.",
+      "plain": "Inflation indices differ in what they leave out (WPI drops services; core CPI drops food & fuel; GDP deflator covers all domestic output). Union Budget deficits measure annual borrowing gaps (flows, NOT debt stock): RD = RevExp − RevRec; FD = Total Exp − (RevRec + NDCR); PD = FD − Interest. Always isolate capital grants to get Effective RD, and remember disinvestment lowers FD without touching RD.",
       "lesson": [
         "Inflation is a general rise in prices, so each rupee buys less. If the index goes from 180 to 189, inflation is 9 ÷ 180 = 5%.",
         "CPI tracks what households buy, and food weighs a lot. WPI tracks wholesale goods and leaves out services. Core inflation leaves out food and fuel, which jump around.",
@@ -3637,8 +4181,8 @@
         "Fiscal deficit is total borrowing need. Primary deficit removes interest, so it shows the effect of current policy.",
         "Effective revenue deficit removes grants to states for creating capital assets from the revenue deficit.",
         "These are Budget 2026–27 estimates. The new Budget on 1 February 2027 will replace them before your exam.",
-        "Consequences of inflation: it erodes the real value of cash and fixed incomes, hurts lenders and helps borrowers if unexpected, makes exports less competitive and blurs price signals.",
-        "Remedies. Monetary: raise repo or CRR, sell bonds in the open market. Fiscal: cut spending, raise taxes. Supply side: release buffer stocks, cut import duty, curb hoarding. Tight money suits demand-pull inflation; for a supply shock it adds to the fall in output."
+        "Who inflation hits: erodes cash & fixed incomes, penalises lenders and benefits borrowers when unanticipated, reduces export competitiveness, and distorts relative price signals.",
+        "Inflation remedies — Demand-pull: monetary tightening (higher Repo/CRR, OMO sales) and fiscal restraint (lower spending/higher tax). Cost-push/supply shock: buffer-stock releases, lower import duties, anti-hoarding steps (tight money alone deepens output loss)."
       ],
       "numbers": [
         [
@@ -3879,11 +4423,53 @@
           "svg": "<svg viewBox=\"0 0 320 218\" role=\"img\" aria-label=\"Budget deficit bridge: total spending 47 (revenue 35, capital 12) minus non-debt receipts 31 (revenue 30, disinvestment and loan recoveries 1) equals fiscal deficit 16. Revenue deficit is 5, effective revenue deficit 2, primary deficit 6.\"><path class=\"ax\" d=\"M24 188L310 188\"/><rect class=\"bx b2\" x=\"30\" y=\"83\" width=\"76\" height=\"105\"/><text x=\"68\" y=\"132\" class=\"b\" text-anchor=\"middle\">Rev Exp</text><text x=\"68\" y=\"147\" class=\"s\" text-anchor=\"middle\">35</text><rect class=\"bx b3\" x=\"30\" y=\"47\" width=\"76\" height=\"36\"/><text x=\"68\" y=\"60\" class=\"b\" text-anchor=\"middle\">Cap Exp</text><text x=\"68\" y=\"78\" class=\"s\" text-anchor=\"middle\">12</text><text x=\"68\" y=\"38\" class=\"b\" text-anchor=\"middle\">Total 47</text><text x=\"68\" y=\"205\" class=\"s\" text-anchor=\"middle\">Spending</text><rect class=\"bx b1\" x=\"122\" y=\"98\" width=\"78\" height=\"90\"/><text x=\"161\" y=\"140\" class=\"b\" text-anchor=\"middle\">Rev Rec</text><text x=\"161\" y=\"155\" class=\"s\" text-anchor=\"middle\">30</text><rect class=\"bx b3\" x=\"122\" y=\"95\" width=\"78\" height=\"3\"/><rect class=\"bx nz b2\" x=\"122\" y=\"47\" width=\"78\" height=\"48\"/><text x=\"161\" y=\"68\" class=\"b\" text-anchor=\"middle\">Fiscal Def</text><text x=\"161\" y=\"83\" class=\"s\" text-anchor=\"middle\">16 (borrow)</text><text x=\"161\" y=\"38\" class=\"b\" text-anchor=\"middle\">31 + 16 = 47</text><text x=\"161\" y=\"205\" class=\"s\" text-anchor=\"middle\">Receipts + FD</text><rect class=\"bx b1\" x=\"218\" y=\"47\" width=\"84\" height=\"30\"/><text x=\"260\" y=\"66\" class=\"s\" text-anchor=\"middle\">Interest 10</text><rect class=\"bx b2\" x=\"218\" y=\"77\" width=\"84\" height=\"18\"/><text x=\"260\" y=\"90\" class=\"b\" text-anchor=\"middle\">PD 6</text><text x=\"260\" y=\"38\" class=\"b\" text-anchor=\"middle\">FD = 16</text><rect class=\"bx\" x=\"218\" y=\"114\" width=\"84\" height=\"60\" rx=\"4\"/><text x=\"260\" y=\"132\" class=\"b\" text-anchor=\"middle\">RD = 5</text><text x=\"260\" y=\"148\" class=\"s\" text-anchor=\"middle\">− grants 3</text><text x=\"260\" y=\"164\" class=\"b\" text-anchor=\"middle\">ERD = 2</text><text x=\"260\" y=\"205\" class=\"s\" text-anchor=\"middle\">Slices</text></svg>",
           "cap": "Non-debt capital receipts (thin ₹1 lakh crore bar: disinvestment + loan recoveries) shrink the fiscal deficit but never touch the revenue deficit. Removing interest (10) from FD (16) isolates primary deficit (6)."
         }
-      ]
+      ],
+      "examples": [
+        {
+          "title": "Variation 1 — Union Budget Deficits (Lab M8 Default, ₹ Lakh Crore)",
+          "q": "Revenue receipts = 31.0, non-debt capital receipts (NDCR) = 0.8, revenue expenditure = 37.0, capital expenditure = 11.1, interest payments = 11.6 (all ₹ lakh crore). Compute RD, FD and PD.",
+          "steps": [
+            "Step 1 (Revenue Deficit): RD = RevExp − RevRec = 37.0 − 31.0 = ₹6.00 lakh crore.",
+            "Step 2 (Fiscal Deficit — total borrowing need): FD = (RevExp + CapExp) − (RevRec + NDCR) = (37.0 + 11.1) − (31.0 + 0.8) = 48.1 − 31.8 = ₹16.30 lakh crore.",
+            "Step 3 (Primary Deficit — excludes legacy interest): PD = FD − Interest = 16.30 − 11.6 = ₹4.70 lakh crore.",
+            "Step 4 (Identity check): FD − RD = CapExp − NDCR = 11.1 − 0.8 = 10.30 (= 16.30 − 6.00 ✓)."
+          ],
+          "ans": "RD = ₹6.00 L Cr; FD = ₹16.30 L Cr; PD = ₹4.70 L Cr (matches Live Lab M8 defaults)."
+        },
+        {
+          "title": "Variation 2 — Effective Revenue Deficit & Disinvestment Impact",
+          "q": "RevExp = 35, RevRec = 30, CapExp = 12, NDCR = 1, Interest = 10, grants to states for capital assets = 3 (₹ L Cr). Compute RD, ERD, FD and PD — then test +₹2 L Cr extra disinvestment.",
+          "steps": [
+            "Step 1 (RD & Effective RD): RD = 35 − 30 = ₹5 L Cr; ERD = RD − Capital grants = 5 − 3 = ₹2 L Cr.",
+            "Step 2 (FD & PD): FD = (35 + 12) − (30 + 1) = ₹16 L Cr; PD = 16 − 10 = ₹6 L Cr.",
+            "Step 3 (Shock +₹2 L Cr disinvestment): Disinvestment is a non-debt CAPITAL receipt (raises NDCR from 1 → 3).",
+            "Step 4 (Check impact): FD falls 16 → ₹14 L Cr; PD falls 6 → ₹4 L Cr; RD stays unchanged at ₹5 L Cr."
+          ],
+          "ans": "Base: RD ₹5, ERD ₹2, FD ₹16, PD ₹6 L Cr. Extra ₹2 L Cr disinvestment cuts FD/PD by ₹2 L Cr; RD stays ₹5 L Cr."
+        },
+        {
+          "title": "Variation 3 — GDP Deflator & CPI Inflation Rate",
+          "q": "(a) Nominal GDP is ₹330 lakh crore and real GDP is ₹300 lakh crore. Find the GDP deflator. (b) CPI rises from 180 to 189. Find the inflation rate.",
+          "steps": [
+            "Step 1 (GDP deflator formula): (Nominal GDP ÷ Real GDP) × 100.",
+            "Step 2 (Compute deflator): (330 ÷ 300) × 100 = 1.10 × 100 = 110 (implies 10% cumulative price rise over base year 2022–23).",
+            "Step 3 (CPI inflation rate): [(189 − 180) ÷ 180] × 100 = (9 ÷ 180) × 100 = 5.0%.",
+            "Step 4 (Series check): CPI (base 2024, food weight 36.75%) is RBI's policy anchor; WPI (base 2022–23) excludes services."
+          ],
+          "ans": "(a) GDP deflator = 110; (b) CPI inflation = 5.0%."
+        }
+      ],
+      "twists": [
+        "Disinvestment trap: PSU stake sales cut FD and PD, NEVER Revenue Deficit (it's a non-debt capital receipt).",
+        "Zero Primary Deficit meaning: government still borrows — just enough to cover interest payments (FD = Interest).",
+        "Flow vs stock: Fiscal deficit is a single-year FLOW; public debt (55.6% of GDP BE 2026–27) is cumulative STOCK.",
+        "Deflator vs CPI/WPI: WPI drops services; CPI covers retail goods + services (incl. imports); GDP deflator covers ALL domestic output."
+      ],
+      "labMod": "m8"
     },
     "FIN-16": {
       "title": "Capital Budgeting (NPV, IRR, Payback, PI) & Cost of Capital (WACC, CAPM)",
-      "plain": "Money next year is worth less than money today, so future inflows are cut down before being compared with the cost. A project is worth doing if it earns more than its funds cost.",
+      "plain": "Capital budgeting compares today's cash outlay against discounted future after-tax cash flows; the discount rate (WACC) blends market-value equity cost (CAPM or DDM) and after-tax debt cost. Step 1: exclude sunk costs and financing interest from project cash flows. Step 2: bridge EV to Equity using EV = MktCap + Debt − Cash. Step 3: for mutually exclusive rivals or indivisible rationing, maximise total NPV.",
       "lesson": [
         "Should a firm spend ₹1,000 now to get ₹500 a year for 3 years? You cannot just add 1,500, because later money is worth less.",
         "Bring each inflow back to today at the firm's cost of money, 10%: 454.5 + 413.2 + 375.7 = 1,243.4. Minus 1,000 gives a net present value (NPV) of +₹243. Positive means go.",
@@ -3911,8 +4497,8 @@
         "Payback ignores the time value of money and later cash flows. Discounted payback fixes only the first flaw.",
         "WACC uses market-value weights and AFTER-TAX cost of debt. Preference dividend gives no tax saving.",
         "CAPM prices only systematic risk, measured by beta. Specific risk can be diversified away.",
-        "Social cost-benefit analysis judges a public project by its effect on everyone. It uses shadow prices where market prices mislead, counts externalities such as pollution, and ignores taxes and subsidies as mere transfers.",
-        "Public-private partnership (PPP) models differ by who bears demand risk. BOT-Toll: the private firm builds, collects tolls and bears traffic risk. BOT-Annuity: it gets fixed payments from Government. EPC: Government pays the full cost, so it is a contract, not a PPP in the strict sense."
+        "Social Cost-Benefit Analysis (SCBA): evaluates public projects for society at large using shadow prices, counting externalities (e.g. pollution), and excluding taxes/subsidies as mere transfers.",
+        "PPP demand-risk split: BOT-Toll → private partner collects tolls & bears traffic risk; BOT-Annuity / HAM (40% construction grant, 60% annuity) → Government keeps toll/traffic risk; EPC → full Government-funded contract, not a true PPP."
       ],
       "numbers": [
         [
@@ -4168,7 +4754,50 @@
           "WACC = 0.6 × 15 + 0.4 × 10 × 0.75 = 9 + 3."
         ],
         "ans": "Accept the project. WACC is 12%."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — CAPM, WACC & 3-Year DCF EV-to-Equity Bridge (Lab M4 Default)",
+          "q": "Apex Precision Ltd.: Rf=6.8%, β=1.10, ERP=6.5%, Kd=8.5%, tax=25.17%, MktCap=₹3,200 cr (10 cr sh @ ₹320), Debt=₹160 cr, Cash=₹343.61 cr. FCFs FY26E–28E: ₹159.65, ₹212.61, ₹251.51 cr; g=5%. Find WACC, EV and intrinsic value/share.",
+          "steps": [
+            "Step 1 (CAPM & after-tax Kd): Ke = 6.8 + 1.10×6.5 = 13.95%. Kd(after-tax) = 8.5×(1−0.2517) = 6.36%.",
+            "Step 2 (Market-weight WACC): Total cap = 3,200 + 160 = ₹3,360 cr → WACC = (3,200/3,360)×13.95% + (160/3,360)×6.36% = 13.59% (exact 13.5886%).",
+            "Step 3 (PV of FCFs + Terminal Value): PV(FCFs) = 140.55 + 164.78 + 171.61 = ₹476.94 cr. TV = 251.51×1.05 ÷ (0.135886−0.05) = ₹3,074.85 cr → PV(TV) = 3,074.85 ÷ 1.135886³ = ₹2,098.07 cr.",
+            "Step 4 (EV → Equity bridge): Implied EV = 476.94 + 2,098.07 = ₹2,575.01 cr. Equity = EV − Debt + Cash = 2,575.01 − 160 + 343.61 = ₹2,758.62 cr → ÷ 10 cr sh = ₹275.86/share (−13.8% vs ₹320)."
+          ],
+          "ans": "WACC = 13.59%; Implied EV = ₹2,575.01 cr; Intrinsic Equity Value = ₹275.86/share."
+        },
+        {
+          "title": "Variation 2 — NPV, IRR, PI, Payback & DDM (Lab M4 Default + Quick Variants)",
+          "q": "Project CFs = [−100, +35, +40, +45, +30] at hurdle 12%. Compute NPV, IRR, PI and undiscounted payback. Quick variants: (a) D₁=₹5, P₀=₹100, g=6% → Ke; (b) outlay ₹1,000, inflow ₹1,320 in yr 2 at 10% → NPV.",
+          "steps": [
+            "Step 1 (PV of inflows — exclude T₀!): 35/1.12 + 40/1.12² + 45/1.12³ + 30/1.12⁴ = 31.25 + 31.89 + 32.03 + 19.07 = ₹114.23.",
+            "Step 2 (NPV, PI & IRR): NPV = 114.23 − 100 = +₹14.23; PI = 114.23 ÷ 100 = 1.14x; IRR (where NPV = 0) = 18.6% (18.64%).",
+            "Step 3 (Payback & ARR note): Cumulative after yr 2 = 35+40 = 75 → need 25 from yr 3's 45 → Payback = 2 + 25/45 = 2.56 yrs. (ARR uses average accounting profit ÷ average investment, ignoring TVM.)",
+            "Step 4 (Quick variants): (a) DDM Ke = D₁/P₀ + g = 5/100 + 6% = 11.0% (D₁ already next year!). (b) Single inflow NPV = 1,320/1.10² − 1,000 = 1,090.91 − 1,000 = +₹90.91 (≈₹91)."
+          ],
+          "ans": "M4 Project: NPV ₹14.23, IRR 18.6%, PI 1.14x, Payback 2.56 yrs. Variants: Ke = 11%; Single-inflow NPV ≈ ₹91."
+        },
+        {
+          "title": "Variation 3 — NPV vs IRR Conflict & Indivisible Capital Rationing",
+          "q": "(a) At 10% cost of capital, choose ONE: X (−₹100, +₹130 yr 1) or Y (−₹1,000, +₹1,200 yr 1). (b) Budget ₹300 cr, indivisible: A (cost 200, NPV 60), B (100, NPV 35), C (200, NPV 58), D (100, NPV 20).",
+          "steps": [
+            "Step 1 (Compare rival NPVs): X NPV = 130/1.10 − 100 = +₹18.18 (IRR 30%, PI 1.18x). Y NPV = 1,200/1.10 − 1,000 = +₹90.91 (IRR 20%, PI 1.09x).",
+            "Step 2 (Resolve conflict): Mutually exclusive projects of different scale → ALWAYS pick highest NPV (Project Y, ₹90.91 > ₹18.18).",
+            "Step 3 (List feasible indivisible combos ≤ ₹300 cr): A+B (300 cr → NPV 95); B+C (300 cr → NPV 93); A+D (300 cr → NPV 80); B+D (200 cr → NPV 55).",
+            "Step 4 (Pick best combo): A + B maximises total shareholder wealth (+₹95 cr NPV)."
+          ],
+          "ans": "(a) Choose Project Y (higher NPV ₹90.91); (b) Choose A and B (combined NPV ₹95 cr)."
+        }
+      ],
+      "twists": [
+        "EV-to-Equity sign check: EV = MktCap + Debt − Cash, so solving back gives Equity = EV − Debt + Cash (subtract debt, add cash!).",
+        "Excel NPV trap vs finance NPV: finance NPV subtracts T₀ outlay; Excel's =NPV(rate, CF₁:CFₙ) excludes T₀, so always add CF₀ outside!",
+        "ERP wording check: 'market return Rm = 13%' → subtract Rf (13 − 6 = 7%); 'market risk premium = 6.5%' → do NOT subtract Rf again!",
+        "DDM D₀ vs D₁: if dividend is 'expected next year' (D₁), use D₁/P₀ + g directly; multiply by (1+g) ONLY if 'just paid' (D₀).",
+        "HAM vs BOT-Toll: under HAM, Government collects tolls and keeps traffic risk (40% construction, 60% annuity); private partner bears traffic risk in BOT-Toll."
+      ],
+      "labMod": "m4"
     }
   }
 }

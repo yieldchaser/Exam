@@ -226,7 +226,7 @@
   "topics": {
     "ACC-01": {
       "title": "Accounting as a Financial Information System & Accounting Standards (Ind AS / AS)",
-      "plain": "Accounting turns every business event into numbers, recorded twice: once for what came in and once for where it came from. Standards make every company record the same event the same way, so their accounts can be compared.",
+      "plain": "Accounting converts every business transaction into a balanced double-entry record: one side tracks what came in or was spent (debit), and the other tracks its source or claim (credit). Standards (AS for smaller firms, Ind AS for larger/listed firms) force companies to treat identical events identically so investors can compare results.",
       "lesson": [
         "Every deal has two sides. Buy a ₹5,000 table for cash: you gain a table and lose cash. Accounting records both, and that is double entry.",
         "Everything fits one equation: Assets = Liabilities + Equity. Start with ₹1,00,000 of your own money: cash 1,00,000 = equity 1,00,000. Borrow ₹40,000: cash 1,40,000 = loan 40,000 + equity 1,00,000.",
@@ -268,12 +268,12 @@
       ],
       "notes": [
         "AS 1 names three fundamental accounting assumptions: going concern, consistency and accrual. They are disclosed only if they are NOT followed.",
-        "The Conceptual Framework has two fundamental qualities (relevance, faithful representation) and four enhancing ones (comparability, verifiability, timeliness, understandability).",
+        "The Conceptual Framework defines two fundamental qualities (relevance, faithful representation: complete, neutral, free from error) and four enhancing qualities (comparability, verifiability, timeliness, understandability).",
         "Materiality is an entity-specific part of relevance. It has no fixed percentage in the standard.",
         "Matching sets expenses against the revenue they help earn. Prudence provides for expected losses but does not allow hidden reserves.",
         "Ind AS 8: a change in policy is retrospective, a change in estimate is prospective, and a material prior-period error is corrected by restating comparatives.",
         "Ind AS 118 was notified in December 2026 and replaces Ind AS 1 for years beginning on or after 1 April 2027. Ind AS 1 still governs FY 2026–27 accounts.",
-        "Accounting as an information system: events are the input, recording and summarising (journal, ledger, trial balance) the process, and financial statements the output for owners, lenders, tax offices and regulators.",
+        "Ind AS 118 (notified December 2026) replaces Ind AS 1 for financial years beginning on or after 1 April 2027, with FY 2026–27 comparatives restated. Ind AS 1 still governs FY 2026–27 accounts.",
         "A trial balance checks only that debits equal credits. It does not catch an entry left out, posted twice, or posted to the wrong account on the right side."
       ],
       "numbers": [
@@ -511,11 +511,50 @@
           "AS 5: show ₹2 lakh separately in the current year's profit and loss."
         ],
         "ans": "Current-year profit is untouched under Ind AS, but higher by ₹2 lakh (before tax) under AS."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Ind AS 8: Policy vs Estimate vs Error Decision Tree",
+          "q": "In FY 2026–27 a company (a) switches inventory valuation from FIFO to weighted average, (b) cuts a machine's estimated useful life from 10 to 7 years, and (c) discovers an omitted ₹3 lakh supplier invoice from FY 2025–26.",
+          "steps": [
+            "Step 1 — Inventory formula (FIFO → weighted average): changes the recognition/measurement basis, so it is a change in accounting POLICY → apply retrospectively (restate prior comparatives and opening equity).",
+            "Step 2 — Useful life (10 → 7 years): updates a judgment from new information, so it is a change in accounting ESTIMATE → apply prospectively (spread remaining carrying amount over 7 years; no restatement).",
+            "Step 3 — Omitted ₹3 lakh invoice: a material prior-period ERROR → under Ind AS 8 restate FY 2025–26 comparatives (contrast AS 5, which shows it separately in FY 2026–27 P&L)."
+          ],
+          "ans": "Policy = retrospective; Estimate = prospective; Error = restate comparatives under Ind AS 8 (current-year P&L untouched)."
+        },
+        {
+          "title": "Variation 2 — Compound Error Impact on Trial Balance & Profit",
+          "q": "A clerk capitalises machinery repairs of ₹20,000 as Machinery Purchase (error of principle) and completely omits a ₹5,000 credit sale (error of omission). What happens to the Trial Balance and net profit?",
+          "steps": [
+            "Step 1 — Trial Balance test: repairs → machinery still debits ₹20,000 and credits Cash/Creditor ₹20,000. Omitting a credit sale leaves out both Dr Debtors ₹5,000 and Cr Sales ₹5,000. Equal Dr = Cr on both errors, so the Trial Balance still agrees.",
+            "Step 2 — Profit impact of error #1: ₹20,000 revenue expense wrongly moved to an asset → expenses understated → profit overstated by +₹20,000.",
+            "Step 3 — Profit impact of error #2: ₹5,000 revenue omitted → profit understated by −₹5,000.",
+            "Step 4 — Net profit impact: +₹20,000 − ₹5,000 = +₹15,000."
+          ],
+          "ans": "Trial Balance still agrees; net profit is overstated by ₹15,000."
+        },
+        {
+          "title": "Variation 3 — One-Sided Wrong-Side Posting (Double Difference Rule)",
+          "q": "Rent of ₹12,000 is paid by cheque. Bank is credited correctly, but Rent is also CREDITED instead of debited. What imbalance appears in the Trial Balance?",
+          "steps": [
+            "Step 1 — Correct entry: Dr Rent ₹12,000 / Cr Bank ₹12,000 (difference = ₹0).",
+            "Step 2 — Wrong entry posted: Cr Rent ₹12,000 and Cr Bank ₹12,000 → Total Debits = ₹0, Total Credits = ₹24,000.",
+            "Step 3 — Shortcut rule: posting an item on the wrong side always creates a Trial Balance gap of 2 × transaction amount."
+          ],
+          "ans": "Credits exceed debits by ₹24,000 (2 × ₹12,000)."
+        }
+      ],
+      "twists": [
+        "Wrong-side posting trap: missing a debit and adding an extra credit produces a 2× imbalance, never 1×.",
+        "Agreement ≠ accuracy: errors of complete omission, principle (capex vs opex), commission (wrong account, same side), and compensating errors keep the Trial Balance balanced.",
+        "Ind AS 1 vs Ind AS 118 date cutoff: FY 2026–27 accounts still follow Ind AS 1; Ind AS 118 starts 1 April 2027.",
+        "Extraordinary items are banned anywhere in Ind AS statements or notes (still permitted under AS 5), and a dividend declared after 31 March is disclosed only — never a year-end liability."
+      ]
     },
     "ACC-02": {
       "title": "Accounting for Share Capital (Issue, Forfeiture, Reissue, Calls-in-Arrears)",
-      "plain": "A company raises money by selling shares, and buyers often pay in stages: on application, on allotment and on later calls. If someone stops paying, the company cancels the shares (forfeiture), keeps the money received and may sell the shares again.",
+      "plain": "Companies collect share money in instalments: application, allotment, and calls. If a shareholder defaults, the board forfeits (cancels) the shares, keeps cash already received (excluding premium), and can reissue them at a discount no larger than that forfeited balance. On reissue, only the net gain on the shares actually reissued moves to Capital Reserve.",
       "lesson": [
         "A share has a face value, say ₹10. Sold at ₹12, the extra ₹2 is securities premium, kept in a separate reserve.",
         "Money can come in stages: ₹3 on application, ₹5 on allotment (with the premium) and ₹4 on final call. Together: ₹12.",
@@ -741,11 +780,52 @@
           "Forfeited amount on the 60 reissued: 60 × 7 = 420."
         ],
         "ans": "Capital Reserve = 420 − 120 = ₹300. The ₹280 on the other 40 stays in Forfeited Shares."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Partly Called-Up Forfeiture & Partial Reissue",
+          "q": "100 shares of ₹10 face value (₹8 called up) are forfeited after the holder paid ₹5 per share. 60 of those shares are reissued at ₹7 per share, credited as ₹8 paid up. Compute Capital Reserve and remaining Forfeited Shares balance.",
+          "steps": [
+            "Step 1 — Forfeiture entry uses CALLED-UP value (₹8), not face value (₹10): Dr Share Capital ₹800 (100 × ₹8); Cr Calls-in-Arrears ₹300 (100 × ₹3); Cr Forfeited Shares ₹500 (100 × ₹5).",
+            "Step 2 — Reissue of 60 shares credited as ₹8 paid: Dr Bank ₹420 (60 × ₹7); Dr Forfeited Shares (discount) ₹60 (60 × ₹1); Cr Share Capital ₹480 (60 × ₹8).",
+            "Step 3 — Pro-rata forfeited credit for the 60 reissued shares: 60 × ₹5 = ₹300.",
+            "Step 4 — Capital Reserve = ₹300 − ₹60 reissue discount = ₹240. Balance on 40 unissued shares stays at 40 × ₹5 = ₹200."
+          ],
+          "ans": "Capital Reserve = ₹240; ₹200 remains in Forfeited Shares (disclosed with Share Capital)."
+        },
+        {
+          "title": "Variation 2 — Forfeiture With Unpaid vs Already-Received Securities Premium",
+          "q": "100 shares of ₹10 issued at ₹12 (₹2 premium due on allotment) are forfeited after only ₹3 application money was paid (allotment ₹5 incl. premium and final call ₹4 remain unpaid). Contrast the debit entry if the premium had already been paid.",
+          "steps": [
+            "Step 1 — Premium UNPAID: debit Share Capital for called-up nominal ₹1,000 (100 × ₹10) AND reverse unpaid Securities Premium by debiting ₹200 (100 × ₹2).",
+            "Step 2 — Credit Forfeited Shares ₹300 (100 × ₹3 cash actually received) and Calls-in-Arrears ₹900 (100 × ₹9 total unpaid incl. premium). Check: ₹1,000 + ₹200 = ₹300 + ₹900 = ₹1,200.",
+            "Step 3 — Contrast if premium WAS ALREADY RECEIVED: never debit Securities Premium on forfeiture; Sec 52 locks received premium permanently."
+          ],
+          "ans": "Unpaid premium: Dr Share Capital ₹1,000 and Dr Securities Premium ₹200 (Cr Forfeited ₹300, Cr Arrears ₹900). Paid premium: Securities Premium is never debited."
+        },
+        {
+          "title": "Variation 3 — Pro-Rata Allotment Arrears & Non-Cash Issue at Premium",
+          "q": "(A) Shares of ₹10 are allotted pro rata: 2 allotted for every 3 applied. Application is ₹3, allotment is ₹4, and excess app money adjusts to allotment. Meera applied for 300 shares and defaults on allotment — how much does she owe? (B) Machinery of ₹9,90,000 is bought by issuing ₹10 shares at 10% premium — how many shares?",
+          "steps": [
+            "Step 1 — (A) Shares allotted to Meera = 300 × (2 ÷ 3) = 200 shares.",
+            "Step 2 — Cash sent on application = 300 × ₹3 = ₹900. Needed for allotted shares = 200 × ₹3 = ₹600. Excess carried forward to allotment = ₹300.",
+            "Step 3 — Allotment due = 200 × ₹4 = ₹800. Less excess adjusted ₹300 = ₹500 still unpaid.",
+            "Step 4 — (B) Issue price per share = ₹10 + 10% = ₹11. Shares issued = ₹9,90,000 ÷ ₹11 = 90,000 shares (₹9,00,000 Capital + ₹90,000 Securities Premium)."
+          ],
+          "ans": "(A) Meera owes ₹500 on allotment. (B) 90,000 shares issued."
+        }
+      ],
+      "twists": [
+        "Debit Share Capital on forfeiture with CALLED-UP amount, never face value.",
+        "Paid securities premium is untouchable on forfeiture; ONLY unpaid securities premium is debited/reversed.",
+        "Do NOT transfer the entire Forfeited Shares account to Capital Reserve when only part of the forfeited shares are reissued.",
+        "Pro-rata traps: always apply excess application money against (allotted shares × allotment rate), NOT applied shares.",
+        "Ind AS companies (Sec 52(3)) have a narrower list for Securities Premium than AS companies — preliminary expenses and debenture discount write-offs are excluded."
+      ]
     },
     "ACC-03": {
       "title": "Bonus Shares, Rights Issue, ESOP & Buyback of Shares",
-      "plain": "A bonus issue gives free shares, a rights issue offers new shares to existing owners at a set price, ESOPs pay staff in shares, and a buyback returns cash by cancelling shares. The accounting question is always the same: which reserve goes down, and does cash move?",
+      "plain": "Bonus issues turn reserves into free shares (no cash moves, net worth stays flat). Rights issues sell discounted shares to existing owners, pulling the price down to the Theoretical Ex-Rights Price (TERP). Buybacks return cash to shrink equity (requiring CRR equal to nominal value bought back), and Ind AS 102 expenses equity-settled ESOPs at grant-date fair value over vesting.",
       "lesson": [
         "Bonus: the company turns its own reserves into free shares. You held 100 shares and get 100 more, but the company is worth the same, so each share is worth about half. No cash moves.",
         "Rights: existing holders are offered new shares first, usually below market price. Cash does come in.",
@@ -986,11 +1066,53 @@
           "Value of a right per old share = 100 − 95."
         ],
         "ans": "Ex-rights price ₹95; value of right ₹5."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Rights Issue TERP & Value of a Right (Quant Lab M6 Exact)",
+          "q": "A stock trades cum-rights at ₹400. The company offers 1 new rights share for every 4 existing shares held, at a subscription price of ₹250. Find TERP and the value of a right per existing share.",
+          "steps": [
+            "Step 1 — Total value of 4 old shares = 4 × ₹400 = ₹1,600.",
+            "Step 2 — Cash added by 1 new rights share = 1 × ₹250 = ₹250.",
+            "Step 3 — Total value across 5 post-rights shares = ₹1,600 + ₹250 = ₹1,850.",
+            "Step 4 — TERP = ₹1,850 ÷ 5 = ₹370.00. Value of right per old share = ₹400 − ₹370 = ₹30.00 (matches Quant Lab Module 6 defaults)."
+          ],
+          "ans": "TERP = ₹370.00; Value of a right = ₹30.00 per existing share."
+        },
+        {
+          "title": "Variation 2 — Buyback Caps, CRR Transfer & Post-Buyback 2:1 D:E Test",
+          "q": "(A) Paid-up capital ₹50 Cr, free reserves incl. securities premium ₹30 Cr, and total debt ₹120 Cr. If the company executes the maximum 25% buyback, is the Sec 68(2)(d) debt-equity cap met? (B) Separately, 1 lakh ₹10 shares are bought back at ₹50 from free reserves — compute CRR.",
+          "steps": [
+            "Step 1 — (A) Equity base = ₹50 Cr + ₹30 Cr = ₹80 Cr. Board-only cap = 10% = ₹8 Cr; Special Resolution cap = 25% = ₹20 Cr.",
+            "Step 2 — Post-buyback equity = ₹80 Cr − ₹20 Cr = ₹60 Cr. Post-buyback Debt : Equity = ₹120 Cr ÷ ₹60 Cr = 2.0 : 1 → exactly meets the 2:1 limit.",
+            "Step 3 — (B) Sec 69 CRR transfer equals NOMINAL value of shares cancelled, NOT the ₹50 buyback price: 1 lakh × ₹10 = ₹10 lakh (the remaining ₹40 lakh premium paid reduces reserves)."
+          ],
+          "ans": "(A) Yes, post-buyback D:E is 120:60 = 2:1. (B) CRR transfer = ₹10 lakh (nominal value only)."
+        },
+        {
+          "title": "Variation 3 — Equity-Settled ESOP Expense (Ind AS 102)",
+          "q": "100 employees receive 50 options each, with a grant-date fair value of ₹30 per option and a 3-year vesting period. At Year 1 end, management expects 20% of employees to leave before vesting. What Year 1 expense is booked?",
+          "steps": [
+            "Step 1 — Expected employees vesting = 100 × (1 − 0.20) = 80 employees.",
+            "Step 2 — Total expected grant-date cost = 80 × 50 options × ₹30 = ₹1,20,000.",
+            "Step 3 — Year 1 cumulative expense (1/3 of vesting period) = ₹1,20,000 ÷ 3 = ₹40,000.",
+            "Step 4 — Credit goes to Share-Based Payment Reserve (Equity), NOT a liability, and grant-date ₹30 is never remeasured for market price swings."
+          ],
+          "ans": "Year 1 ESOP expense = ₹40,000 (Dr Employee Benefit Expense / Cr Equity Reserve)."
+        }
+      ],
+      "twists": [
+        "CRR = nominal value of bought-back shares only — examiners tempt you with the market/buyback price.",
+        "Bonus issue leaves total equity, assets, and cash untouched; revaluation reserve is strictly barred as a bonus source.",
+        "Sec 68(8) 6-month bar on issuing the same kind of shares blocks rights/public issues, but allows bonus, ESOP, sweat equity, and conversions.",
+        "Equity-settled ESOPs update ONLY expected headcount/vesting conditions — never remeasure grant-date fair value when the share price moves (only cash-settled SARs remeasure).",
+        "Only fully paid shares qualify for buyback, and the 2:1 D:E cap is tested AFTER subtracting the buyback payout from equity."
+      ],
+      "labMod": "m6"
     },
     "ACC-04": {
       "title": "Issue & Redemption of Debentures (DRR, DRI, Sinking Fund)",
-      "plain": "A debenture is a loan split into small units that many investors can buy. The company pays fixed interest, repays on a set date, and may have to set profit aside beforehand so that the money is there.",
+      "plain": "A debenture is a tradable debt certificate: interest is a mandatory tax-deductible charge paid even in a loss, and holders have no voting rights. Rule 18(7) forces certain unlisted issuers to set aside accounting profit (DRR) and earmark liquid cash investments (DRI) before redemption. Under Ind AS 109, discounts, redemption premiums, and issue costs are never expensed on Day 1 — they amortise smoothly through the Effective Interest Rate (EIR).",
       "lesson": [
         "A debenture is a loan cut into small pieces. The holder is a lender: fixed interest, a repayment date and no vote.",
         "It can be issued at par (₹100), at a discount (₹95) or at a premium (₹105). Interest is always worked out on the ₹100 face value.",
@@ -1003,7 +1125,7 @@
         "Debentures are debt. Interest is a charge against profit, payable even in a loss, and allowed for tax. Dividend is an appropriation.",
         "Debentures may be issued at a discount; Sec 53 bars only discounted shares. They can never carry voting rights (Sec 71(2)).",
         "Loss on issue = discount on issue + premium payable on redemption. It is recorded at issue because the premium is a known liability.",
-        "DRR is created out of profits available for dividend. Banks, AIFIs, listed companies, NBFCs and HFCs need none; other unlisted companies need 10% of outstanding debentures.",
+        "DRR is created out of profits available for dividend: banks, AIFIs, listed companies, NBFCs and HFCs need ZERO DRR. Other unlisted companies (e.g., manufacturing) need 10% of total outstanding non-convertible debentures.",
         "On full redemption, DRR goes to general reserve. A sinking fund puts money in outside investments; DRR alone is only an appropriation.",
         "Under Ind AS 109, debentures are carried at amortised cost, so discount, premium and issue costs enter through the effective interest rate."
       ],
@@ -1216,11 +1338,50 @@
           "Interest is on face value: 9% of 1,00,000."
         ],
         "ans": "Loss on issue ₹15,000; yearly interest ₹9,000, not 9% of 95,000."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Ind AS 109 Amortised Cost & Effective Interest Rate (EIR)",
+          "q": "A company issues ₹100 lakh of 8% debentures at par on 1 April after paying ₹4 lakh in transaction/issue costs (initial carrying amount ₹96 lakh). If the effective interest rate (EIR) is 9%, find Year 1 interest expense, cash coupon paid, and closing carrying amount.",
+          "steps": [
+            "Step 1 — Initial liability = Proceeds − Issue costs = ₹100 lakh − ₹4 lakh = ₹96 lakh.",
+            "Step 2 — Year 1 P&L interest expense = Opening carrying amount × EIR = ₹96 lakh × 9% = ₹8.64 lakh.",
+            "Step 3 — Cash coupon paid = Face value × Coupon rate = ₹100 lakh × 8% = ₹8.00 lakh.",
+            "Step 4 — Non-cash amortisation added to liability = ₹8.64 − ₹8.00 = ₹0.64 lakh → Closing carrying amount = ₹96.00 + ₹0.64 = ₹96.64 lakh."
+          ],
+          "ans": "Year 1 interest expense = ₹8.64 lakh; cash paid = ₹8.00 lakh; closing liability = ₹96.64 lakh."
+        },
+        {
+          "title": "Variation 2 — Rule 18(7) DRR (10%) vs DRI (15%) & Redemption Premium Trap",
+          "q": "(A) An unlisted manufacturing company has ₹80 Cr of debentures outstanding, of which ₹20 Cr mature next FY. Find DRR and DRI. (B) Another unlisted manufacturer has ₹50 lakh maturing this year at a 5% redemption premium — compute minimum DRR and DRI.",
+          "steps": [
+            "Step 1 — (A) DRR = 10% of TOTAL outstanding nominal value = 10% × ₹80 Cr = ₹8 Cr.",
+            "Step 2 — (A) DRI/deposit = 15% of nominal value MATURING in the year ending next 31 March, placed by 30 April = 15% × ₹20 Cr = ₹3 Cr.",
+            "Step 3 — (B) Exclude redemption premium from the base! DRR = 10% × ₹50 lakh = ₹5 lakh; DRI = 15% × ₹50 lakh = ₹7.5 lakh (NOT 15% of ₹52.5 lakh)."
+          ],
+          "ans": "(A) DRR ₹8 Cr, DRI ₹3 Cr by 30 April. (B) DRR ₹5 lakh, DRI ₹7.5 lakh (on face value only)."
+        },
+        {
+          "title": "Variation 3 — Issuing Debentures at a Discount for Assets",
+          "q": "A company acquires fixed assets worth ₹9,50,000 by issuing ₹100 debentures at a 5% discount. How many debentures are issued and what is the total discount?",
+          "steps": [
+            "Step 1 — Net issue price per debenture = ₹100 × (1 − 0.05) = ₹95.",
+            "Step 2 — Number of debentures = Purchase price ÷ Issue price = ₹9,50,000 ÷ ₹95 = 10,000 debentures.",
+            "Step 3 — Face value credited = 10,000 × ₹100 = ₹10,00,000; Discount on issue = 10,000 × ₹5 = ₹50,000."
+          ],
+          "ans": "10,000 debentures issued (total face value ₹10,00,000; discount ₹50,000)."
+        }
+      ],
+      "twists": [
+        "DRR base vs DRI base: DRR is 10% of ALL outstanding debentures; DRI is 15% of debentures MATURING next FY (deadline: 30 April).",
+        "Exclude redemption premium from both DRR and DRI calculations — always use nominal face value.",
+        "Listed companies, NBFCs, HFCs, banks, and AIFIs are exempt from DRR, but public issues by listed cos/NBFCs/HFCs still require the 15% DRI deposit.",
+        "Under Ind AS 109, issue costs and discounts are NEVER charged upfront on Day 1; coupon cash is always on face value, while P&L expense is carrying amount × EIR."
+      ]
     },
     "ACC-05": {
       "title": "Accounting for Depreciation (SLM, WDV, Change in Method)",
-      "plain": "A machine bought for ₹10 lakh is used for years, so its cost is spread over those years instead of hitting one year's profit. Depreciation is that yearly share; no cash leaves when it is recorded.",
+      "plain": "Depreciation spreads an asset's depreciable cost (purchase cost minus residual value) across its useful life to match expense against revenue — no cash moves when booked. SLM charges the same rupee amount each year on (cost − salvage); WDV applies a fixed percentage to each year's declining opening book value. Any change in method, useful life, or residual value is a prospective estimate change under Ind AS 16.",
       "lesson": [
         "A ₹10 lakh machine used for 10 years should not hit one year's profit. Depreciation spreads its cost over its life. No cash leaves when you record it.",
         "Straight line (SLM): (cost − residual value) ÷ life. Cost 10,00,000, residual 1,00,000, 9 years: ₹1,00,000 every year.",
@@ -1243,7 +1404,7 @@
         "Significant parts with different lives are depreciated separately (component accounting).",
         "SLM gives an equal charge; WDV gives a falling charge and never reaches zero. SLM shows higher profit in early years.",
         "Revenue-based depreciation is not allowed for PPE. Units of production is allowed because it follows use, not revenue.",
-        "Cost of a fixed asset = purchase price + non-refundable taxes − discounts + costs directly needed to make it ready (delivery, site work, installation, testing) + estimated dismantling cost. Staff training, general administration and launch costs are expenses.",
+        "Initial cost of PPE = purchase price + non-refundable taxes/duties − trade discounts + directly attributable costs (freight, site prep, installation, testing) + PV of dismantling/restoration obligation. Refundable GST (input tax credit), staff training, general admin, and launch costs are expensed.",
         "Later spending is added to the asset only if it brings future benefit beyond day-to-day servicing. Ordinary repairs are expensed."
       ],
       "numbers": [
@@ -1482,11 +1643,51 @@
           "A change in method is a change in estimate, so go forward only."
         ],
         "ans": "(81,000 − 1,000) ÷ 8 = ₹10,000 a year, with no restatement."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — 5-Year SLM vs WDV Schedule (Quant Lab M6 Exact)",
+          "q": "Machine cost ₹10,00,000, salvage value ₹1,00,000, useful life 5 years, WDV rate 30%. Compare annual depreciation, 5-year cumulative charge, and closing WDV under SLM vs WDV.",
+          "steps": [
+            "Step 1 — SLM annual charge = (₹10,00,000 − ₹1,00,000) ÷ 5 = ₹1,80,000 every year. Closing WDV: Yr1 ₹8,20,000 → Yr2 ₹6,40,000 → Yr3 ₹4,60,000 → Yr4 ₹2,80,000 → Yr5 ₹1,00,000. Total 5-yr = ₹9,00,000.",
+            "Step 2 — WDV ignores salvage in the yearly multiplication and applies 30% to opening book value: Yr1 ₹3,00,000 (close ₹7,00,000); Yr2 ₹2,10,000 (close ₹4,90,000); Yr3 ₹1,47,000 (close ₹3,43,000); Yr4 ₹1,02,900 (close ₹2,40,100); Yr5 ₹72,030 (close ₹1,68,070).",
+            "Step 3 — 5-year total depreciation: SLM ₹9,00,000 vs WDV ₹8,31,930 (matches Quant Lab Module 6 defaults)."
+          ],
+          "ans": "SLM = ₹1,80,000/yr (total ₹9,00,000, ends ₹1,00,000). WDV = ₹3,00,000 → ₹72,030 (total ₹8,31,930, ends ₹1,68,070)."
+        },
+        {
+          "title": "Variation 2 — Prospective Life Revision, WDV Disposal & Triple-Shift (Schedule II)",
+          "q": "(A) Asset cost ₹10L, 10-yr life, nil SV, SLM. After 4 yrs, remaining life revised to 3 yrs — new charge? (B) Cost ₹8L, 25% WDV, sold end of Yr 2 for ₹5L — gain/loss? (C) Cost ₹12L, SV ₹2L, 10-yr SLM running triple shift all year — charge?",
+          "steps": [
+            "Step 1 — (A) WDV after 4 yrs = ₹10L − 4 × ₹1L = ₹6L. Prospective new charge = ₹6L ÷ 3 = ₹2.0 lakh/yr.",
+            "Step 2 — (B) Yr 1 close = ₹8L × 0.75 = ₹6L; Yr 2 close = ₹6L × 0.75 = ₹4.5L. Sold at ₹5L → Profit = ₹5.0L − ₹4.5L = ₹50,000.",
+            "Step 3 — (C) Normal SLM = (₹12L − ₹2L) ÷ 10 = ₹1.0L. Triple shift under Schedule II adds +100% (2× normal) = ₹2.0 lakh."
+          ],
+          "ans": "(A) ₹2.0 lakh/yr. (B) Profit of ₹50,000. (C) ₹2.0 lakh."
+        },
+        {
+          "title": "Variation 3 — Ind AS 16 Initial Cost & Component Accounting",
+          "q": "(A) Machine invoice ₹10,00,000 + refundable GST ₹1,80,000 + freight ₹30,000 + installation ₹50,000 + operator training ₹20,000 + PV of dismantling ₹40,000. Capitalised cost? (B) Aircraft ₹100 Cr: engines ₹40 Cr (10-yr life), body ₹60 Cr (20-yr life), nil SV. Annual SLM charge?",
+          "steps": [
+            "Step 1 — (A) Include: ₹10,00,000 + ₹30,000 (freight) + ₹50,000 (installation) + ₹40,000 (PV dismantling) = ₹11,20,000.",
+            "Step 2 — (A) Exclude: ₹1,80,000 refundable GST (input credit) and ₹20,000 staff training (expensed immediately).",
+            "Step 3 — (B) Component depreciation: Engines ₹40 Cr ÷ 10 = ₹4 Cr/yr + Airframe ₹60 Cr ÷ 20 = ₹3 Cr/yr → Total = ₹7 Cr/yr."
+          ],
+          "ans": "(A) Capitalised cost = ₹11,20,000. (B) Total annual depreciation = ₹7 Cr."
+        }
+      ],
+      "twists": [
+        "SLM subtracts salvage value upfront; WDV multiplies the fixed rate against opening WDV (do NOT subtract salvage first).",
+        "Change in depreciation method, useful life, or residual value is ALWAYS a prospective estimate change — never restate prior years (old AS 6 rule is obsolete).",
+        "Depreciation starts when the asset is AVAILABLE for use (not first put to use), and idle assets keep depreciating.",
+        "Schedule II shift multipliers: double shift = +50% (1.5× normal); triple shift = +100% (2× normal).",
+        "Refundable GST and operator training are excluded from PPE cost, while PV of dismantling is included; revaluation surplus transfers to retained earnings on disposal, never through P&L."
+      ],
+      "labMod": "m6"
     },
     "ACC-06": {
       "title": "Inventory Valuation (FIFO, LIFO, Weighted Avg, NRV — Ind AS 2)",
-      "plain": "Unsold goods are an asset, and their value decides how much cost is charged against this year's sales. Value them too high and profit is overstated, so the rule takes the lower of what they cost and what they will fetch.",
+      "plain": "Inventory valuation splits total goods cost between COGS (income statement expense) and closing stock (balance sheet asset). Ind AS 2 and AS 2 require carrying stock at the lower of Cost and Net Realisable Value (NRV) using FIFO or Weighted Average — LIFO is strictly prohibited in India.",
       "lesson": [
         "Goods unsold at year end are an asset. Their value decides profit: cost of goods sold = opening stock + purchases − closing stock. Higher closing stock means higher profit.",
         "If you bought 100 units at ₹10 and 100 at ₹12, which ones did you sell? FIFO says the oldest first. Weighted average says each cost ₹11.",
@@ -1712,11 +1913,53 @@
           "If the closing units sell for ₹13 with ₹2.50 of selling cost, NRV is 10.50 each."
         ],
         "ans": "FIFO stock is written down from ₹600 to ₹525 (50 × 10.50)."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — FIFO vs Weighted Average COGS & Closing Stock (Quant Lab M6 Exact)",
+          "q": "Three batches are purchased: Batch 1: 100 units @ ₹50; Batch 2: 150 units @ ₹60; Batch 3: 100 units @ ₹70. If 200 units are sold, find COGS and closing stock under FIFO vs Weighted Average (and verify the profit gap).",
+          "steps": [
+            "Step 1 — Total available: 350 units costing (₹5,000 + ₹9,000 + ₹7,000) = ₹21,000 → Weighted Average unit cost = ₹21,000 ÷ 350 = ₹60/unit.",
+            "Step 2 — FIFO (oldest out first): 200 sold = 100 @ ₹50 (₹5,000) + 100 @ ₹60 (₹6,000) = ₹11,000 COGS. Closing 150 units = 50 @ ₹60 + 100 @ ₹70 = ₹10,000.",
+            "Step 3 — Weighted Average: 200 sold × ₹60 = ₹12,000 COGS. Closing 150 units × ₹60 = ₹9,000.",
+            "Step 4 — Check identity (rising prices): FIFO COGS is ₹1,000 lower → FIFO closing stock AND profit are both ₹1,000 higher than Weighted Average (matches Quant Lab Module 6 defaults)."
+          ],
+          "ans": "FIFO: COGS ₹11,000, Closing ₹10,000. WAVG: COGS ₹12,000, Closing ₹9,000 (FIFO profit higher by ₹1,000)."
+        },
+        {
+          "title": "Variation 2 — Ind AS 2 NRV Calculation & Raw Material Exception",
+          "q": "(A) Item costs ₹100; estimated selling price ₹110; completion cost ₹8; selling cost ₹5. Carrying value? (B) Raw material costs ₹500 (replacement cost ₹440), used in a finished product costing ₹900 that sells for ₹960 net of selling costs. Carry RM at?",
+          "steps": [
+            "Step 1 — (A) NRV = Selling Price − Cost to complete − Cost to sell = ₹110 − ₹8 − ₹5 = ₹97.",
+            "Step 2 — (A) Lower of Cost (₹100) and NRV (₹97) = ₹97 (book ₹3 write-down).",
+            "Step 3 — (B) Raw material exception: check finished goods profitability FIRST. Finished goods NRV (₹960) ≥ Finished goods cost (₹900), so NO write-down is permitted on the raw material even though replacement cost fell to ₹440."
+          ],
+          "ans": "(A) ₹97. (B) ₹500 (do not write down raw material when finished product sells at or above cost)."
+        },
+        {
+          "title": "Variation 3 — Fixed Production Overhead on Normal Capacity",
+          "q": "Fixed factory overhead is ₹6,00,000 and normal output is 60,000 units. Actual output in a slack year is 40,000 units. Variable production cost is ₹30/unit. Value 5,000 closing units and find unabsorbed overhead expensed.",
+          "steps": [
+            "Step 1 — Fixed OH rate uses NORMAL capacity (never actual slack output): ₹6,00,000 ÷ 60,000 = ₹10/unit.",
+            "Step 2 — Full inventory cost per unit = Variable ₹30 + Fixed ₹10 = ₹40/unit.",
+            "Step 3 — Closing stock (5,000 units) = 5,000 × ₹40 = ₹2,00,000.",
+            "Step 4 — Unabsorbed fixed OH = ₹6,00,000 − (40,000 × ₹10) = ₹2,00,000 charged straight to P&L."
+          ],
+          "ans": "Closing stock = ₹2,00,000; unabsorbed fixed OH expensed = ₹2,00,000."
+        }
+      ],
+      "twists": [
+        "LIFO is strictly PROHIBITED under both Ind AS 2 and AS 2 — even if used consistently.",
+        "In rising prices: FIFO produces higher closing stock, lower COGS, and higher profit than Weighted Average (for 100@₹10 + 200@₹13, 150 sold: FIFO ₹1,650 vs WAVG ₹1,800 → +₹150 FIFO profit).",
+        "A closing stock overstatement raises Year 1 profit by ₹X and automatically lowers Year 2 profit by ₹X (opening stock effect) — 2-year total profit is unchanged.",
+        "Raw material replacement cost below historical cost triggers a write-down ONLY if the finished product will sell below total cost.",
+        "In abnormally low output, fixed OH allocates on normal capacity; in abnormally HIGH output, lower the rate per unit so stock is not valued above actual cost."
+      ],
+      "labMod": "m6"
     },
     "ACC-07": {
       "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
-      "plain": "The balance sheet shows what a company owns and owes on one day; the profit and loss statement shows what it earned over the year. Schedule III is the fixed layout that says which line each item goes on.",
+      "plain": "Schedule III sets the mandatory vertical format for Indian company financial statements: Division I (AS) opens with Equity & Liabilities, Division II (Ind AS) opens with Assets, and Division III (NBFCs) skips the current/non-current split. Classification turns on the operating cycle (or 12 months default) and, for loan covenant breaches from FY 2026–27, whether the right to defer existed strictly AT the year end. Ind AS 33 also mandates Basic and Diluted EPS disclosures, excluding anti-dilutive shares.",
       "lesson": [
         "The balance sheet is a photo on one day: what the company owns, and who funded it. The profit and loss statement is a film of the year: income minus expenses.",
         "Schedule III fixes the layout. Division I is for AS companies, Division II for Ind AS companies, Division III for NBFCs on Ind AS.",
@@ -1739,7 +1982,7 @@
         "Trade receivables on an 18-month cycle are current even if due after 12 months.",
         "Contingent liabilities and commitments go in the notes, not on the face. Proposed dividend is also only disclosed in the notes.",
         "Since 1 April 2021, current maturities of long-term borrowings sit under short-term borrowings.",
-        "Covenant breach: if a loan becomes payable on demand by the year end, it is current for periods starting on or after 1 April 2026, even if the lender agrees after the year end not to call it. Up to FY 2025–26 such a waiver kept it non-current (Ind AS 1, para 74 and 139U)."
+        "Covenant breach rule (Ind AS 1 para 74 & 139U): if a loan becomes payable on demand at year end and the lender waives it AFTER year end (before board approval), it stays NON-CURRENT up to FY 2025–26 accounts, but MUST be classified CURRENT from FY 2026–27 onward."
       ],
       "numbers": [
         [
@@ -1984,11 +2227,53 @@
           "The debit balance is deducted within reserves and surplus."
         ],
         "ans": "Long-term ₹40 lakh, short-term ₹10 lakh, reserves and surplus ₹12 lakh."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Operating Cycle vs 12-Month Test & Ind AS 1 Para 74 Waiver",
+          "q": "(A) A firm's operating cycle is 15 months. It owes a raw-material supplier due in 14 months, and a bank loan for a new office due in one payment in 14 months. Classify both. (B) On Ind AS, a 5-year loan breaches a covenant in March; the lender waives it in April before approval. Classify for FY ended 31 Mar 2026 vs 31 Mar 2027.",
+          "steps": [
+            "Step 1 — (A) Supplier payable is an OPERATING trade item: 14 months ≤ 15-month operating cycle → CURRENT (Trade Payables).",
+            "Step 2 — (A) Office term loan is a NON-OPERATING financing item: tested against 12 months only → 14 months > 12 months → NON-CURRENT.",
+            "Step 3 — (B) Up to FY 2025–26 (31 Mar 2026): post-year-end waiver before approval keeps the loan NON-CURRENT.",
+            "Step 4 — (B) From FY 2026–27 (31 Mar 2027): revised para 74 requires the deferral right to exist AT 31 March → post-year-end waiver is too late → CURRENT."
+          ],
+          "ans": "(A) Supplier = Current; Office loan = Non-current. (B) Non-current on 31 Mar 2026; Current on 31 Mar 2027."
+        },
+        {
+          "title": "Variation 2 — Ind AS 33 Basic, Diluted & Anti-Dilutive EPS Check (Quant Lab M6 Exact)",
+          "q": "PAT attributable to equity is ₹120 Cr across 10 Cr basic shares. Convertible debt saves ₹6 Cr after-tax interest and adds 2 Cr new shares. Compute Basic & Diluted EPS, then check the rule if interest saved were ₹30 Cr instead.",
+          "steps": [
+            "Step 1 — Basic EPS = ₹120 Cr ÷ 10 Cr = ₹12.00 per share.",
+            "Step 2 — Tentative Diluted EPS = (₹120 + ₹6) ÷ (10 + 2) = ₹126 ÷ 12 = ₹10.50.",
+            "Step 3 — Dilution check: ₹10.50 < ₹12.00 → DILUTIVE → report Diluted EPS = ₹10.50 (matches Quant Lab Module 6 defaults).",
+            "Step 4 — Anti-dilutive contrast (₹30 Cr saved, 2 Cr shares): (₹120 + ₹30) ÷ (10 + 2) = ₹12.50 > ₹12.00 → ANTI-DILUTIVE → EXCLUDE from Diluted EPS and report ₹12.00."
+          ],
+          "ans": "Basic EPS = ₹12.00; Diluted EPS = ₹10.50. If interest saved = ₹30 Cr, exclude it and report Diluted EPS = ₹12.00."
+        },
+        {
+          "title": "Variation 3 — Current Maturities, Reserves Deficit & Schedule III Rounding",
+          "q": "A ₹50 lakh term loan is repaid at ₹10 lakh/year. General Reserve is ₹20 lakh and P&L shows an ₹8 lakh debit balance. Total income is ₹80 Cr. Show balance sheet heads and allowed rounding units.",
+          "steps": [
+            "Step 1 — Since 1 April 2021, current maturities of long-term debt (₹10 lakh due within 12m) move to SHORT-TERM BORROWINGS; remaining ₹40 lakh stays in Long-Term Borrowings.",
+            "Step 2 — A P&L debit balance is NOT an asset: show as (−₹8 lakh) inside Reserves & Surplus → net Reserves = ₹20L − ₹8L = ₹12 lakh.",
+            "Step 3 — Total income ₹80 Cr (< ₹100 Cr): allowed units are hundreds, thousands, lakhs, or millions — CRORES is NOT allowed until total income ≥ ₹100 Cr."
+          ],
+          "ans": "LT Borrowings ₹40L, ST Borrowings ₹10L, Reserves ₹12L; rounding in crores is barred below ₹100 Cr total income."
+        }
+      ],
+      "twists": [
+        "Ind AS 1 para 74 pivot: the exact same April covenant waiver keeps the loan non-current for FY 2025–26, but makes it CURRENT from FY 2026–27.",
+        "The operating-cycle extension (>12 months) applies ONLY to operating working-capital items (trade receivables, inventory, trade payables) — never to capital loans.",
+        "Anti-dilutive potential shares are ALWAYS ignored under Ind AS 33: Diluted EPS can never be reported higher than Basic EPS.",
+        "Schedule III Division trap: Div I starts with Equity & Liabilities; Div II starts with Assets; Div III (NBFCs) has NO current/non-current split.",
+        "Rounding rule flip at ₹100 Cr total income: below ₹100 Cr you cannot use crores; at or above ₹100 Cr you must use lakhs, millions, or crores."
+      ],
+      "labMod": "m2"
     },
     "ACC-08": {
       "title": "Cash Flow Statement (AS 3 / Ind AS 7 — Operating, Investing, Financing)",
-      "plain": "Profit is not cash: a sale on credit adds to profit today but brings money later. This statement shows where cash really came from and went, sorted into running the business, buying assets and raising money.",
+      "plain": "The cash flow statement strips accrual noise out of profit to trace actual cash moving through Operating (core engine), Investing (long-term assets), and Financing (debt, equity, dividends). On the indirect method, start at PBT (or PAT), add back non-cash charges, flip non-operating gains/losses, adjust working capital with exact sign rules (↑CA = outflow, ↑CL = inflow), and deduct cash tax paid. For banks/NBFCs, interest flows shift to Operating — but dividend paid is ALWAYS Financing in India.",
       "lesson": [
         "A shop sells ₹100 on credit. Profit goes up by 100 but cash by zero. This statement explains why profit and cash differ.",
         "Three boxes. Operating: day-to-day business. Investing: buying and selling long-term assets. Financing: money from and to owners and lenders.",
@@ -2005,7 +2290,7 @@
         }
       ],
       "notes": [
-        "Cash equivalents are short-term, highly liquid investments with little risk of value change, normally maturing within 3 months of ACQUISITION. Equity shares do not qualify.",
+        "Cash equivalents are short-term, highly liquid investments with minimal value-change risk, maturing within ~3 months from ACQUISITION date (not issue date). Listed equity shares never qualify, and switching cash into a 2-month FD creates zero cash flow.",
         "Indirect method: profit before tax + non-cash items − non-operating income + finance cost ± working capital changes − tax paid.",
         "Non-financial entity: interest paid is financing; interest and dividend received are investing. Dividend paid is financing.",
         "Financial entity (bank, NBFC): interest paid and interest and dividend received are operating. Dividend paid is still financing.",
@@ -2248,11 +2533,53 @@
           "Less tax paid: 118 − 25."
         ],
         "ans": "Operating cash flow ₹93 lakh. The interest paid sits in financing and the machine's sale proceeds in investing."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Indirect CFO Sign Rules (+ Quant Lab M2 FY25A Tie-In)",
+          "q": "Non-financial firm: PBT ₹500, depreciation ₹80, profit on sale of plant ₹20, interest expense ₹40, increase in trade receivables ₹30, tax paid ₹100. Find Operating Cash Flow (CFO), and cross-check M2 FY25A.",
+          "steps": [
+            "Step 1 — Start with PBT ₹500. Add back non-cash Depreciation (+₹80) and non-operating Finance Cost (+₹40). Subtract non-operating Gain on sale (−₹20) → Operating profit before WC = ₹600.",
+            "Step 2 — Working capital change: increase in receivables (↑Current Asset) absorbs cash → subtract (−₹30) → Cash generated from operations = ₹570.",
+            "Step 3 — Deduct cash income tax paid (−₹100) → CFO = ₹470 (interest paid sits in CFF; full plant sale proceeds sit in CFI).",
+            "Step 4 — Quant Lab Module 2 (Apex Precision FY25A) exact tie-in: PAT ₹168.59 + D&A ₹48.00 − ΔWC ₹5.68 (unrounded sum = ₹210.92 Cr) = CFO ₹210.92 Cr; CapEx −₹91.20 Cr → FCF = ₹119.72 Cr."
+          ],
+          "ans": "CFO = ₹470 (M2 FY25A reference: CFO ₹210.92 Cr, CFI −₹91.20 Cr, FCF ₹119.72 Cr)."
+        },
+        {
+          "title": "Variation 2 — Provision for Tax T-Account (Cash Paid vs P&L Charge)",
+          "q": "Opening Provision for Tax is ₹40 lakh, closing Provision for Tax is ₹55 lakh, and tax expense charged in the P&L during the year is ₹70 lakh. Find income tax PAID for CFO.",
+          "steps": [
+            "Step 1 — Build Provision for Tax (liability) T-account: Opening balance (Cr) ₹40L + Current-year P&L charge (Cr) ₹70L = Total liability pool ₹110L.",
+            "Step 2 — Subtract Closing unpaid balance (Cr) ₹55L: Tax actually paid (Dr Bank) = ₹110L − ₹55L = ₹55 lakh.",
+            "Step 3 — Cross-check shortcut: Tax Paid = P&L Charge − ΔProvision = ₹70L − (₹55L − ₹40L) = ₹55 lakh outflow in CFO."
+          ],
+          "ans": "Income tax paid = ₹55 lakh (deducted inside Operating Cash Flow)."
+        },
+        {
+          "title": "Variation 3 — Net PP&E T-Account for Investing Cash Flow (CFI)",
+          "q": "Net Plant & Machinery opened at ₹500 lakh and closed at ₹620 lakh. Depreciation charged was ₹70 lakh. A machine with book value ₹40 lakh was sold for ₹52 lakh cash. Compute net Investing Cash Flow (CFI).",
+          "steps": [
+            "Step 1 — Net PP&E roll-forward: Opening ₹500 − Depreciation ₹70 − BV Sold ₹40 + Purchases = Closing ₹620.",
+            "Step 2 — Solve for cash CapEx Purchases: ₹620 − ₹390 = ₹230 lakh cash OUTFLOW.",
+            "Step 3 — Cash proceeds from sale = ₹52 lakh INFLOW (NOT the ₹12 lakh gain, which is removed from CFO).",
+            "Step 4 — Net CFI = +₹52 lakh − ₹230 lakh = −₹178 lakh (net cash used in investing)."
+          ],
+          "ans": "Net cash used in investing (CFI) = −₹178 lakh (CapEx ₹230L outflow less ₹52L sale inflow)."
+        }
+      ],
+      "twists": [
+        "Working capital sign flip: ↑Current Asset = (−) outflow, ↑Current Liability = (+) inflow; ↓CA = (+), ↓CL = (−).",
+        "Entity-type trap: for a bank/NBFC, interest paid and interest/dividend received are OPERATING; for a manufacturer, interest paid is FINANCING and interest/dividend received is INVESTING. Dividend PAID is ALWAYS Financing in India.",
+        "Profit on asset sale is deducted in CFO, while FULL sale proceeds (not BV or profit) appear as an inflow in CFI.",
+        "Buying 80% control of a subsidiary = Investing; later buying another 5% (stake change without losing/gaining control) = Financing.",
+        "Cash equivalent 3-month clock runs from ACQUISITION date (a 10-month bond bought 2 months before maturity qualifies); non-cash deals (converting debt to equity) never enter CFO/CFI/CFF."
+      ],
+      "labMod": "m2"
     },
     "ACC-09": {
       "title": "Fund Flow Statement & Working Capital Changes",
-      "plain": "This older statement explains why working capital, the money tied up in day-to-day running, rose or fell over a year. Only a deal between a long-term item and a short-term item changes it.",
+      "plain": "The Fund Flow Statement is a voluntary analytical bridge showing why Net Working Capital (CA − CL) rose or fell between two balance sheets. A flow happens ONLY when a transaction crosses the boundary between current and non-current accounts — two current items or two non-current items produce zero fund flow.",
       "lesson": [
         "Here 'funds' means working capital: current assets minus current liabilities. The statement explains why it changed over the year.",
         "Key test: does the deal touch one current item and one non-current item? If yes, funds move. Issue shares for cash: yes. Collect from a debtor: no, both are current.",
@@ -2267,7 +2594,7 @@
         "Funds from operations = net profit + non-cash and non-operating charges − non-operating income.",
         "Sources: funds from operations, share or debenture issue for cash, sale of fixed assets. Uses: buying assets, redeeming debt, paying dividend, loss from operations.",
         "The statement is an analysis tool. No standard or law requires it, and it cannot replace the cash flow statement.",
-        "Tax and dividend can be treated two ways: as appropriations (added back to profit, shown as uses) or as current liabilities (shown in working capital). Follow the question.",
+        "Income tax and proposed dividend can be treated either as non-current appropriations (added back to profit to find Funds from Operations, then shown as Uses) OR as current liabilities inside the WC schedule. Stay consistent with whichever the question specifies.",
         "Fund flow explains the change between two balance sheets. It is based on accrual profit, so a firm can show a rise in funds and still be short of cash."
       ],
       "numbers": [
@@ -2477,11 +2804,49 @@
           "Uses = 75 + 20 = 95."
         ],
         "ans": "Working capital rises by ₹27 lakh."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Funds From Operations & Reverse-Engineered Long-Term Uses",
+          "q": "(A) Net profit ₹2,00,000, depreciation ₹40,000, goodwill written off ₹10,000, profit on sale of land ₹30,000 → FFO? (B) CA rose ₹8L → ₹9.5L, CL rose ₹3L → ₹4L. FFO was ₹2.5L and long-term funds raised were ₹6L → long-term Uses?",
+          "steps": [
+            "Step 1 — (A) FFO = Net Profit + non-cash/non-operating debits − non-operating gains = ₹2,00,000 + ₹40,000 + ₹10,000 − ₹30,000 = ₹2,20,000.",
+            "Step 2 — (B) Opening WC = ₹8.0L − ₹3.0L = ₹5.0L; Closing WC = ₹9.5L − ₹4.0L = ₹5.5L → ΔWC = +₹0.5 lakh increase.",
+            "Step 3 — Fund flow identity: Sources − Uses = ΔWC → (₹2.5L + ₹6.0L) − Uses = ₹0.5L → Uses = ₹8.5L − ₹0.5L = ₹8.0 lakh."
+          ],
+          "ans": "(A) Funds from Operations = ₹2,20,000. (B) Long-term Uses = ₹8.0 lakh."
+        },
+        {
+          "title": "Variation 2 — Machinery at Gross Cost T-Account",
+          "q": "Machinery (at original COST) rose from ₹4.0 lakh to ₹5.5 lakh. During the year a machine costing ₹1.0 lakh (accumulated depreciation ₹0.6 lakh) was sold for ₹0.5 lakh. Find 'Purchase of machinery' (Use of funds).",
+          "steps": [
+            "Step 1 — When the balance sheet reports GROSS cost, keep depreciation OUT of the Machinery account (it sits in Accumulated Depreciation).",
+            "Step 2 — Roll-forward: Opening Cost ₹4.0L − Cost of asset sold ₹1.0L + Purchases = Closing Cost ₹5.5L.",
+            "Step 3 — Purchases (Use) = ₹5.5L + ₹1.0L − ₹4.0L = ₹2.5 lakh. (The ₹0.5L sale proceeds is separately a Source; the ₹0.1L gain adjusts FFO.)"
+          ],
+          "ans": "Purchase of machinery (Use of funds) = ₹2.5 lakh."
+        },
+        {
+          "title": "Variation 3 — Current vs Non-Current Boundary Test",
+          "q": "Test each transaction for its Working Capital impact: (a) Stock costing ₹40,000 sold on credit for ₹55,000; (b) CA rises ₹50,000 while CL rises ₹70,000; (c) Cash collected from debtors ₹25,000; (d) Shares issued for land ₹10 lakh.",
+          "steps": [
+            "Step 1 — (a) Stock (CA) −₹40k, Debtors (CA) +₹55k → net ΔCA = +₹15,000, ΔCL = 0 → WC RISES by ₹15,000 (the profit crosses into Reserves, which is non-current).",
+            "Step 2 — (b) ΔWC = ΔCA − ΔCL = ₹50,000 − ₹70,000 = −₹20,000 (WC falls).",
+            "Step 3 — (c) Cash (+) and Debtors (−) are both current → ₹0 change. (d) Share Capital and Land are both non-current → ₹0 change."
+          ],
+          "ans": "(a) +₹15,000; (b) −₹20,000; (c) No change; (d) No change."
+        }
+      ],
+      "twists": [
+        "Gross Cost vs Net Book Value T-account trap: NEVER subtract accumulated depreciation inside a 'Machinery at cost' account.",
+        "Two current items (cash collected from debtors, credit purchase of stock, paying creditors) always produce ZERO working-capital change.",
+        "Two non-current items (bonus issue, shares issued for land/machinery) produce ZERO fund flow — only cash/current-side deals cross the boundary.",
+        "Selling old machinery ON CREDIT IS a source of funds immediately (receivable is CA, machine is NCA), even though cash has not arrived yet."
+      ]
     },
     "ACC-10": {
       "title": "Ratio Analysis — Liquidity & Solvency Ratios",
-      "plain": "Liquidity ratios ask whether the firm can pay this year's bills. Solvency ratios ask whether it can carry its long-term debt.",
+      "plain": "Liquidity ratios test short-term survival (can cash and near-cash pay bills due inside 12 months?), while solvency ratios test long-term staying power (debt load and interest coverage). Memorise the equal-change rule: cutting both numerator and denominator by the same rupee amount makes a ratio above 1 GO UP, and a ratio below 1 GO DOWN.",
       "lesson": [
         "A ratio compares two numbers so firms of any size can be judged. Liquidity asks: can it pay bills soon? Solvency asks: can it survive its long-term debt?",
         "Current ratio = current assets ÷ current liabilities. 200 ÷ 100 = 2 means ₹2 of short-term assets for each ₹1 due. About 2 is the textbook ideal.",
@@ -2497,7 +2862,7 @@
         "Interest coverage = EBIT ÷ interest. DSCR = cash available for debt service ÷ (interest + principal due).",
         "Proprietary ratio = shareholders' funds ÷ total assets. A high figure means less reliance on debt.",
         "A high current ratio is not always good. It may reflect slow stock or uncollected debtors.",
-        "Financial statement analysis has three basic tools. Horizontal (comparative) analysis compares years, vertical (common-size) analysis shows each item as a % of sales or of total assets, and trend analysis indexes several years to a base year of 100."
+        "Three standard tools of financial statement analysis: Horizontal (comparative) compares rupee/% changes across years; Vertical (common-size) expresses every line as % of Sales (P&L) or Total Assets (BS); Trend analysis indexes multi-year series to a base year = 100."
       ],
       "numbers": [
         [
@@ -2731,11 +3096,51 @@
           "After: current 150 ÷ 50 = 3; quick 80 ÷ 50 = 1.6."
         ],
         "ans": "Both ratios rise because both were above 1. Working capital stays ₹100 lakh."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Liquidity & Solvency Suite (Quant Lab M3 FY26E Exact)",
+          "q": "Apex Precision FY26E (₹ Cr): CA 605.09, Inventory 110.63, Cash+MktSec 343.61, CL 218.32, Total Debt 160.00, Equity 801.67, Total Assets 1,149.99, EBIT 287.68, Interest Expense 15.30. Compute all 6 liquidity/solvency ratios.",
+          "steps": [
+            "Step 1 — Current Ratio = 605.09 ÷ 218.32 = 2.77x (comfortably above 2.0x rule of thumb).",
+            "Step 2 — Quick Ratio = (605.09 − 110.63) ÷ 218.32 = 494.46 ÷ 218.32 = 2.26x; Cash Ratio = 343.61 ÷ 218.32 = 1.57x.",
+            "Step 3 — Solvency: Debt-to-Equity = 160.00 ÷ 801.67 = 0.20x; Interest Coverage (ICR) = 287.68 ÷ 15.30 = 18.80x; Proprietary Ratio = 801.67 ÷ 1,149.99 = 69.7% (exact Quant Lab Module 3 outputs)."
+          ],
+          "ans": "CR 2.77x, QR 2.26x, Cash 1.57x, D:E 0.20x, ICR 18.80x, Proprietary Ratio 69.7%."
+        },
+        {
+          "title": "Variation 2 — Reverse-Engineered WC, Quick-to-Turnover & Target CR",
+          "q": "(A) CR = 2.5 and WC = ₹90,000 → find CL. (B) CR = 2.5, QR = 1.5, CL = ₹4,00,000 (no prepaid), COGS = ₹24,00,000 → Inventory Turnover? (C) CA = ₹300L, CL = ₹200L → cash paid to creditors to hit CR = 2.0?",
+          "steps": [
+            "Step 1 — (A) WC = CA − CL = 2.5·CL − CL = 1.5·CL = ₹90,000 → CL = ₹60,000 (and CA = ₹1,50,000).",
+            "Step 2 — (B) Inventory = (CR − QR) × CL = (2.5 − 1.5) × ₹4,00,000 = ₹4,00,000 → Inventory Turnover = ₹24,00,000 ÷ ₹4,00,000 = 6.0x.",
+            "Step 3 — (C) Solve (300 − X) ÷ (200 − X) = 2 → 300 − X = 400 − 2X → X = ₹100 lakh."
+          ],
+          "ans": "(A) CL = ₹60,000. (B) Inventory Turnover = 6 times. (C) Pay creditors ₹100 lakh."
+        },
+        {
+          "title": "Variation 3 — Below-1 Equal-Drop Trap & ICR From PAT",
+          "q": "(A) Current ratio is 0.80 (say CA ₹80k, CL ₹100k). Paying ₹20k cash to creditors does what to CR? (B) PAT = ₹6 lakh, Tax = ₹2 lakh, Interest = ₹2 lakh → compute Interest Coverage Ratio (ICR).",
+          "steps": [
+            "Step 1 — (A) After paying ₹20k: CA = ₹60k, CL = ₹80k → new CR = ₹60k ÷ ₹80k = 0.75x (< 0.80x). Equal drop ALWAYS lowers a ratio below 1!",
+            "Step 2 — (B) Reconstruct EBIT from PAT: EBIT = PAT + Tax + Interest = ₹6L + ₹2L + ₹2L = ₹10 lakh.",
+            "Step 3 — ICR = EBIT ÷ Interest = ₹10L ÷ ₹2L = 5.0 times (never use PAT in numerator!)."
+          ],
+          "ans": "(A) CR falls (0.80 → 0.75). (B) ICR = 5 times."
+        }
+      ],
+      "twists": [
+        "Equal-change direction rule: paying creditors raises CR when CR > 1, but LOWERS CR when CR < 1 — working capital (CA − CL) never changes either way.",
+        "Selling inventory at cost for cash leaves CR unchanged (Cash ↑, Stock ↓ equally) while pushing Quick Ratio UP.",
+        "A bonus issue shifts Reserves → Share Capital inside total equity, so Debt-to-Equity stays 100% unchanged.",
+        "Interest Coverage uses EBIT (never PAT or EBITDA); check whether the question defines D:E using total debt or long-term debt.",
+        "Both Inventory AND Prepaid Expenses are stripped out of Quick Assets — do not leave prepaid insurance in the numerator."
+      ],
+      "labMod": "m3"
     },
     "ACC-11": {
       "title": "Ratio Analysis — Profitability, Turnover & Valuation Ratios",
-      "plain": "These ratios ask three things: how much profit each rupee earns, how fast assets turn into sales, and how the market prices the share. Always check that the top and bottom of the ratio belong together.",
+      "plain": "Profitability, turnover, and valuation ratios link earnings, asset efficiency, leverage, and market price. Always match numerator and denominator (credit sales with receivables, COGS with inventory, EPS with P/E, DPS with yield/payout), and break ROE into three DuPont levers to see whether returns come from real operations or borrowed debt.",
       "lesson": [
         "Profitability ratios ask how much you keep. Net margin = net profit ÷ sales. Selling 100 and keeping 8 is 8%.",
         "Turnover ratios ask how hard assets work. Debtors turnover = credit sales ÷ average debtors. If it is 12 times a year, customers take about 1 month to pay.",
@@ -2982,11 +3387,51 @@
           "Cash cycle = 45 + 30 − 35."
         ],
         "ans": "ROE 24%; cash conversion cycle 40 days."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — 3-Step DuPont ROE Proof & Valuation Multiples (Quant Lab M3 FY26E Exact)",
+          "q": "Apex Precision FY26E (₹ Cr): Revenue 1,311.00, PAT 214.42, Total Assets 1,149.99, Equity 801.67, Share Price ₹320 (10 Cr sh → MktCap ₹3,200), EV ₹3,016.39, EBITDA ₹340.86. Prove DuPont ROE = Direct ROE and compute P/E, EV/EBITDA, P/B.",
+          "steps": [
+            "Step 1 — Three DuPont levers: Net Margin = 214.42 ÷ 1,311.00 = 16.3554%; Asset Turnover = 1,311.00 ÷ 1,149.99 = 1.1400x; Equity Multiplier = 1,149.99 ÷ 801.67 = 1.4345x.",
+            "Step 2 — DuPont ROE = 16.3554% × 1.1400 × 1.4345 = 26.75%. Direct ROE = 214.42 ÷ 801.67 = 26.75% → Identity Check = 0.0%!",
+            "Step 3 — Valuation Multiples: EPS = 214.42 ÷ 10 = ₹21.442 → P/E = 320 ÷ 21.442 = 14.92x; EV/EBITDA = 3,016.39 ÷ 340.86 = 8.85x; P/B = 3,200 ÷ 801.67 = 3.99x (exact Quant Lab Module 3 outputs)."
+          ],
+          "ans": "DuPont ROE = Direct ROE = 26.75% (diff 0.0%); P/E 14.92x, EV/EBITDA 8.85x, P/B 3.99x."
+        },
+        {
+          "title": "Variation 2 — DuPont From Debt Ratio & Peer Comparison",
+          "q": "(A) Net margin 5%, asset turnover 2x, debt funds 60% of total assets → ROE? (B) Firm A (NM 9%, EM 1x) and Firm B (NM 3%, EM 3x) both post 18% ROE. Compare efficiency and leverage.",
+          "steps": [
+            "Step 1 — (A) Debt/Assets = 60% ⇒ Equity/Assets = 40% ⇒ Equity Multiplier = 1 ÷ 0.40 = 2.5x.",
+            "Step 2 — (A) ROE = 5% × 2.0 × 2.5 = 25%.",
+            "Step 3 — (B) Firm A: 9% × AT × 1 = 18% → AT = 2.0x. Firm B: 3% × AT × 3 = 18% → AT = 2.0x. Identical turnover, but B relies heavily on debt!"
+          ],
+          "ans": "(A) ROE = 25%. (B) Both have 2x asset turnover; Firm B achieves the same ROE through 3x financial leverage."
+        },
+        {
+          "title": "Variation 3 — Cash Conversion Cycle (CCC), EPS, P/E & Payout vs Yield",
+          "q": "(A) Inventory 60d, Receivables 45d, Payables 50d → CCC? (Cross-check M3 FY26E: DIO 55, DSO 42, DPO 48). (B) PAT ₹50 Cr, preference dividend ₹5 Cr, 10 Cr equity shares, market price ₹90, equity DPS ₹1.80 → EPS, P/E, Payout, Dividend Yield?",
+          "steps": [
+            "Step 1 — (A) CCC = DIO + DSO − DPO = 60 + 45 − 50 = 55 days. (M3 FY26E: 55 + 42 − 48 = 49 days.)",
+            "Step 2 — (B) Equity earnings = ₹50 Cr − ₹5 Cr = ₹45 Cr → EPS = ₹45 Cr ÷ 10 Cr = ₹4.50.",
+            "Step 3 — (B) P/E = ₹90 ÷ ₹4.50 = 20.0x; Payout = DPS ÷ EPS = ₹1.80 ÷ ₹4.50 = 40%; Dividend Yield = DPS ÷ Price = ₹1.80 ÷ ₹90 = 2.0%."
+          ],
+          "ans": "(A) CCC = 55 days (M3 FY26E: 49 days). (B) EPS ₹4.50, P/E 20x, Payout 40%, Yield 2%."
+        }
+      ],
+      "twists": [
+        "Mark-up vs margin trap: 25% mark-up on COST equals 20% gross margin on SALES (formula: margin = m ÷ (1 + m)).",
+        "Operating Ratio = Operating COST ÷ Sales (NOT profit!): Operating Ratio + Operating Profit Ratio = 100%.",
+        "Dividend Payout divides DPS by EPS; Dividend Yield divides DPS by Market Price — never swap denominators.",
+        "When debt funds fraction d of assets, Equity Multiplier = 1 ÷ (1 − d), NOT 1 + d (60% debt → EM = 2.5x, not 1.6x).",
+        "A stock split cuts Price and EPS proportionally so P/E stays unchanged; leverage raises ROE only when ROCE > after-tax cost of debt."
+      ],
+      "labMod": "m3"
     },
     "ACC-12": {
       "title": "Accounting for Revenue Recognition (Ind AS 115 5-Step Model)",
-      "plain": "The question is when a sale counts as earned: on signing, on delivery or bit by bit. The answer is when the customer gets control of what was promised, even if cash comes earlier or later.",
+      "plain": "Ind AS 115 replaces AS 9's 'risks and rewards' test with a single 5-step CONTROL model: (1) identify contract, (2) identify distinct performance obligations, (3) determine transaction price (incl. constrained variable pay), (4) allocate by relative stand-alone selling prices (SSP), and (5) recognise revenue as control transfers (point in time or over time).",
       "lesson": [
         "The question is when you may say 'we earned it'. Answer: when the customer gets CONTROL of the goods or service, not when cash comes.",
         "Five steps: find the contract, list the separate promises, set the price, split the price among the promises, book each part when that promise is met.",
@@ -3003,9 +3448,9 @@
         }
       ],
       "notes": [
-        "Five steps: identify the contract; identify performance obligations; set the transaction price; allocate it; recognise revenue when CONTROL passes.",
+        "Five steps of Ind AS 115: (1) Identify contract (collection probable), (2) Identify distinct performance obligations (POs), (3) Determine transaction price, (4) Allocate price via relative stand-alone selling prices (SSP), (5) Recognise revenue when (or as) CONTROL passes to the customer.",
         "AS 9 looks at transfer of risks and rewards. Ind AS 115 looks at transfer of control.",
-        "Revenue is recognised over time if any one of three tests is met: the customer benefits as work is done; the customer controls the asset being made; or the asset has no other use AND there is a right to payment to date.",
+        "Over-time recognition triggers if ANY ONE of three criteria holds: (a) customer simultaneously receives and consumes benefits, (b) customer controls the asset as it is created/enhanced, or (c) asset has no alternative use AND firm has an enforceable right to payment for performance completed to date.",
         "Variable consideration uses the expected value or the most likely amount, limited to what is highly probable not to reverse.",
         "A principal controls the goods before transfer and reports GROSS revenue. An agent reports only its fee or commission.",
         "Contract asset: right to payment depends on something other than time. Receivable: only time must pass. Contract liability: cash received before performance."
@@ -3223,11 +3668,51 @@
           "Plan: 12,000 × 3 ÷ 15 = ₹2,400, spread over 12 months."
         ],
         "ans": "₹9,600 on day one, then ₹200 a month."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Step 4 SSP Bundle Allocation & Principal vs Agent",
+          "q": "(A) A phone and 1-year service plan sell together for ₹900; stand-alone selling prices (SSP) are ₹600 and ₹400. Allocate revenue. (B) An online portal sells hotel rooms it does not control at ₹10,000 for 15% commission — report revenue.",
+          "steps": [
+            "Step 1 — (A) Total SSP = ₹600 + ₹400 = ₹1,000. Discount = ₹100 allocated proportionally.",
+            "Step 2 — (A) Phone = ₹900 × (600 ÷ 1,000) = ₹540 (on delivery); Plan = ₹900 × (400 ÷ 1,000) = ₹360 (over 12 months = ₹30/month).",
+            "Step 3 — (B) Portal lacks control before transfer → AGENT → recognise NET commission only: 15% × ₹10,000 = ₹1,500 (never ₹10,000 gross)."
+          ],
+          "ans": "(A) Phone ₹540, Service Plan ₹360. (B) Agent revenue = ₹1,500."
+        },
+        {
+          "title": "Variation 2 — Over-Time Cost-to-Cost Excluding Abnormal Spoilage",
+          "q": "A ₹100 lakh building contract is recognised over time by the cost-to-cost input method. Expected total cost is ₹80 lakh (excluding waste). Cost incurred to date is ₹36 lakh, which includes ₹4 lakh of spoiled material from the contractor's error. Compute revenue recognised to date.",
+          "steps": [
+            "Step 1 — Abnormal waste / rework NEVER measures progress toward completion: strip ₹4 lakh out of numerator.",
+            "Step 2 — Eligible cost to date = ₹36L − ₹4L = ₹32 lakh.",
+            "Step 3 — % complete = ₹32L ÷ ₹80L = 40%.",
+            "Step 4 — Revenue recognised to date = 40% × ₹100 lakh = ₹40 lakh. (The ₹4L spoilage is expensed immediately to P&L.)"
+          ],
+          "ans": "Revenue recognised to date = ₹40 lakh (40% complete); ₹4 lakh waste expensed directly."
+        },
+        {
+          "title": "Variation 3 — Variable Consideration & Incremental Contract Costs",
+          "q": "(A) ₹100 lakh fixed-fee job + ₹20 lakh all-or-nothing on-time bonus (90% chance, significant reversal not probable). Transaction price? (B) Bid costs for a 3-yr contract: ₹4L legal bid fee (payable even if lost), ₹1L pitch travel, ₹3L sales commission payable only on signing. Amount capitalised?",
+          "steps": [
+            "Step 1 — (A) Binary (all-or-nothing) bonus uses the MOST LIKELY AMOUNT method (not expected value 0.9×20=18). Most likely bonus = ₹20L; reversal constraint satisfied → Transaction Price = ₹100L + ₹20L = ₹120 lakh.",
+            "Step 2 — (B) Capitalise ONLY incremental costs that would NOT exist without winning the contract: ₹3L signing-contingent commission = CAPITALISED (amortised over 3 yrs).",
+            "Step 3 — (B) ₹4L legal fee (owed even if lost) and ₹1L pitch travel are expensed as incurred."
+          ],
+          "ans": "(A) Transaction price = ₹120 lakh. (B) Capitalised cost = ₹3 lakh."
+        }
+      ],
+      "twists": [
+        "Binary bonus (win all or nothing) uses MOST LIKELY AMOUNT; a range of many similar outcomes uses EXPECTED VALUE — examiners swap them.",
+        "Abnormal wasted material in a cost-to-cost contract is EXCLUDED from the progress numerator and expensed immediately.",
+        "Bid costs payable win-or-lose are expensed; ONLY incremental costs contingent on winning (like sales commission) are capitalised (with a practical expedient to expense if ≤ 1 yr).",
+        "Assurance warranties = Ind AS 37 provision (cost); service-type / extended warranties = separate Ind AS 115 performance obligation.",
+        "Right to payment depending on another milestone = Contract Asset; unconditional except for passage of time = Trade Receivable; advance cash = Contract Liability."
+      ]
     },
     "ACC-13": {
       "title": "IFRS Convergence, Ind AS Road Map & Conceptual Framework",
-      "plain": "IFRS is the global rulebook; Ind AS is India's version of it, with a few changes. Bigger companies had to move first, and smaller ones still use the older AS.",
+      "plain": "India CONVERGED with IFRS via Ind AS — keeping targeted carve-outs (e.g., Ind AS 40 cost-only investment property; Ind AS 103 bargain purchase to OCI/capital reserve). Net worth at 31 March 2014 triggered phased rollout (≥₹500 Cr Phase I; ₹250–<500 Cr or other listed Phase II), and once in, a group cascades Ind AS to subsidiaries/JVs/associates and can never revert to AS.",
       "lesson": [
         "IFRS are the world's common accounting rules. India did not adopt them word for word. It converged: it wrote Ind AS, close to IFRS with a few changes (carve-outs).",
         "So India has two sets. Ind AS is for listed and large companies. The older AS is for the rest.",
@@ -3243,9 +3728,9 @@
         "Companies listed only on an SME exchange are not required to apply Ind AS. RBI has deferred Ind AS for banks.",
         "NFRA (Sec 132) replaced NACAS as the adviser on standards, and also monitors and disciplines auditors.",
         "Fair value is an EXIT price in an orderly market transaction. It is not adjusted for transaction costs.",
-        "Foreign currency deals: record at the rate on the transaction date. At year end restate MONETARY items (debtors, creditors, loans, cash) at the closing rate, with the difference in profit and loss. Non-monetary items held at cost, such as stock and machines, stay at the old rate.",
+        "Ind AS 21 foreign currency transactions: book initially at transaction-date spot rate. At year end, restate MONETARY items (cash, receivables, payables, loans) at closing rate with FX gain/loss in P&L; NON-MONETARY items carried at historical cost (machinery, inventory) stay frozen at the original spot rate.",
         "Investments under AS 13: current ones at the lower of cost and fair value; long-term ones at cost, reduced only for a fall that is not temporary.",
-        "Investments under Ind AS 109: debt goes to amortised cost, FVOCI or FVTPL depending on the business model and whether cash flows are only principal and interest. Equity is at FVTPL unless the company chooses FVOCI at the start, a choice it cannot reverse."
+        "Ind AS 109 financial asset buckets: debt goes to amortised cost, FVOCI (recycles to P&L on sale), or FVTPL based on business model + SPPI test. Equity is FVTPL by default, unless management irrevocably elects FVOCI at inception — gains/losses then NEVER recycle to P&L."
       ],
       "numbers": [
         [
@@ -3489,11 +3974,51 @@
           "The later fall does not matter."
         ],
         "ans": "It stays on Ind AS. Ind AS 118 will apply from FY 2027–28, with FY 2026–27 comparatives restated."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Ind AS Road Map Phase & Parent-Subsidiary Cascade",
+          "q": "An unlisted manufacturing company has net worth ₹300 crore (tested on 31 March 2014) and owns a subsidiary with net worth ₹90 crore. Later, the parent's net worth falls to ₹210 crore. Which standards apply and from when?",
+          "steps": [
+            "Step 1 — Parent net worth ₹300 Cr sits in ₹250 Cr to <₹500 Cr → Phase II corporate rollout: mandatory Ind AS from 1 April 2017.",
+            "Step 2 — Group cascade rule: its holding, subsidiary, JV, and associate companies must ALSO apply Ind AS, regardless of their own size (so the ₹90 Cr subsidiary MUST apply Ind AS).",
+            "Step 3 — One-way ratchet: a subsequent drop in net worth to ₹210 Cr does NOT allow reverting to AS."
+          ],
+          "ans": "Both parent and ₹90 Cr subsidiary must apply Ind AS from 1 April 2017 permanently."
+        },
+        {
+          "title": "Variation 2 — Ind AS 21 Foreign Currency Monetary vs Non-Monetary Split",
+          "q": "On 1 February a company imports a machine for $10,000 on credit when the exchange rate is ₹83/$. On 31 March the rate is ₹85/$ and the bill is still unpaid (ignore depreciation). Show year-end carrying values and FX impact.",
+          "steps": [
+            "Step 1 — Initial entry (1 Feb): Machine = $10,000 × ₹83 = ₹8,30,000; Trade Creditor = ₹8,30,000.",
+            "Step 2 — Non-monetary item at historical cost (Machine): NOT restated at 31 March → remains ₹8,30,000.",
+            "Step 3 — Monetary item (Unpaid Creditor): restated at closing rate → $10,000 × ₹85 = ₹8,50,000.",
+            "Step 4 — FX loss = ₹8,50,000 − ₹8,30,000 = ₹20,000 charged immediately to Profit & Loss."
+          ],
+          "ans": "Machine ₹8,30,000; Creditor ₹8,50,000; FX loss ₹20,000 recognised in P&L."
+        },
+        {
+          "title": "Variation 3 — Ind AS 109 Irrevocable FVOCI Equity vs Debt Recycling",
+          "q": "A company buys listed equity shares for ₹100 lakh and irrevocably elects FVOCI under Ind AS 109. They rise to ₹130 lakh at Year 1 end and are sold for ₹150 lakh in Year 2. How much gain hits Profit & Loss on sale? Contrast with a FVOCI debt bond.",
+          "steps": [
+            "Step 1 — Year 1 equity mark-to-market: +₹30 lakh goes to Other Comprehensive Income (OCI) — NOT P&L.",
+            "Step 2 — Year 2 equity disposal (+₹20 lakh further gain): goes to OCI; cumulative ₹50 lakh may transfer directly within Equity (Retained Earnings), NEVER recycled to P&L → P&L gain = Nil.",
+            "Step 3 — Contrast if it were a DEBT bond at FVOCI: cumulative ₹50 lakh gain WOULD recycle out of OCI into Profit & Loss on sale."
+          ],
+          "ans": "FVOCI equity gain hitting P&L on sale = Nil (debt at FVOCI recycles ₹50 lakh to P&L)."
+        }
+      ],
+      "twists": [
+        "India CONVERGED (not adopted verbatim): Ind AS 40 bans the fair value model for investment property, and Ind AS 103 routes bargain purchase gains to OCI/capital reserve (IFRS 3 puts them in P&L).",
+        "Fair value Level (1/2/3) under Ind AS 113 depends on the lowest significant INPUT (not the model used): a DCF using one significant unobservable growth rate is Level 3.",
+        "Transaction costs are NOT deducted in Fair Value — transport costs ARE adjusted when location is a characteristic of the asset.",
+        "Restate ONLY monetary items (cash, receivables, payables, loans) at the closing FX rate; machines and inventory at cost keep their original spot rate.",
+        "SME-exchange-listed-only firms are exempt from mandatory Ind AS, and RBI deferred Ind AS implementation for scheduled commercial banks (NBFCs have their own 2018/2019 roadmap)."
+      ]
     },
     "ACC-14": {
       "title": "Accounting for Leases, Taxes & Provisions (Ind AS 116, 12, 37)",
-      "plain": "All three topics put hidden obligations into the accounts: rent you are committed to, tax you will pay later, and costs that are likely but uncertain. The test is whether a present obligation already exists.",
+      "plain": "Three standards pull off-balance-sheet obligations onto the books: Ind AS 116 puts lessee leases on balance sheet (ROU asset + lease liability, replacing rent with depreciation + interest); Ind AS 12 books deferred tax on temporary differences between accounting carrying amount and tax base; and Ind AS 37 books provisions only when a present obligation makes cash outflow probable and reliably estimable.",
       "lesson": [
         "Lease: you rent an office for 3 years. Ind AS 116 says you control an asset and owe a debt, so both go on the balance sheet.",
         "Debt = present value of the rents. Rent 1,00,000 for 3 years at 10%: 90,909 + 82,645 + 75,131 = about ₹2,48,685. Then book depreciation and interest, not rent.",
@@ -3739,7 +4264,47 @@
           "Depreciation = 2,48,685 ÷ 3 = ₹82,895. First-year interest = 10% = ₹24,869."
         ],
         "ans": "First-year charge ₹1,07,764, against ₹1,00,000 of rent. EBITDA rises by the full ₹1,00,000."
-      }
+      },
+      "examples": [
+        {
+          "title": "Variation 1 — Ind AS 116 Lessee ROU Asset, Lease Liability & EBITDA Jump",
+          "q": "A lessee signs a 4-year equipment lease paying ₹2,00,000 at each year end; incremental borrowing rate (IBR) is 8%. Compute initial Lease Liability / ROU asset, Year 1 depreciation, interest, total P&L charge, closing liability, and EBITDA impact vs old operating-lease rent.",
+          "steps": [
+            "Step 1 — PV of ₹2,00,000 annuity for 4 yrs @ 8%: ₹1,85,185 + ₹1,71,468 + ₹1,58,766 + ₹1,47,006 = ₹6,62,425 (initial ROU Asset = Lease Liability = ₹6,62,425).",
+            "Step 2 — Year 1 straight-line ROU depreciation = ₹6,62,425 ÷ 4 = ₹1,65,606. Year 1 interest = ₹6,62,425 × 8% = ₹52,994.",
+            "Step 3 — Total Year 1 P&L expense = ₹1,65,606 + ₹52,994 = ₹2,18,600 (front-loaded: ₹18,600 higher than ₹2,00,000 rent!), while EBITDA rises by the full ₹2,00,000.",
+            "Step 4 — Closing Year 1 Lease Liability = ₹6,62,425 + ₹52,994 − ₹2,00,000 = ₹5,15,419."
+          ],
+          "ans": "ROU/Liability = ₹6,62,425; Yr 1 charge = ₹2,18,600 (Depr ₹1,65,606 + Int ₹52,994); EBITDA +₹2,00,000; Closing Liability = ₹5,15,419."
+        },
+        {
+          "title": "Variation 2 — Ind AS 12 Deferred Tax Liability (DTL) vs Asset (DTA)",
+          "q": "Tax rate is 25%. Find DTL or DTA for: (a) Plant carrying amount ₹80L vs tax base ₹60L; (b) Book depreciation ₹60L vs tax depreciation ₹100L; (c) Gratuity provision ₹40L deductible for tax only when paid.",
+          "steps": [
+            "Step 1 — (a) Asset CA (₹80L) > Tax Base (₹60L) → future taxable difference of ₹20L → DTL = ₹20L × 25% = ₹5 lakh.",
+            "Step 2 — (b) Tax depreciation exceeds book by ₹40L (tax saved today, paid later) → DTL = ₹40L × 25% = ₹10 lakh.",
+            "Step 3 — (c) Liability CA (₹40L) > Tax Base (₹0, future deduction when paid) → deductible temporary difference → DTA = ₹40L × 25% = ₹10 lakh."
+          ],
+          "ans": "(a) DTL ₹5 lakh; (b) DTL ₹10 lakh; (c) DTA ₹10 lakh (all non-current and undiscounted)."
+        },
+        {
+          "title": "Variation 3 — Ind AS 37 Warranty Expected Value & Asymmetric Lawsuit Rule",
+          "q": "(A) A firm sells 1,000 machines with a warranty: 75% need no repair, 20% need ₹500 repair, 5% need ₹4,000 repair. Provision? (B) Counsel says a ₹50L claim against the firm will probably succeed, and a ₹30L counter-claim will probably be won.",
+          "steps": [
+            "Step 1 — (A) Large homogeneous population → use EXPECTED VALUE per unit: (0.75 × ₹0) + (0.20 × ₹500) + (0.05 × ₹4,000) = ₹0 + ₹100 + ₹200 = ₹300/machine.",
+            "Step 2 — (A) Total warranty provision = 1,000 × ₹300 = ₹3,00,000.",
+            "Step 3 — (B) Asymmetry rule: probable outflow (₹50L) → RECOGNISE provision of ₹50 lakh. Probable inflow (₹30L) → contingent asset → DISCLOSE ONLY (recognise only when virtually certain)."
+          ],
+          "ans": "(A) Provision = ₹3,00,000. (B) Provide ₹50 lakh liability; disclose ₹30 lakh contingent asset only."
+        }
+      ],
+      "twists": [
+        "Faster tax depreciation creates a Deferred Tax LIABILITY (not asset) — you pay less tax now and more tax later.",
+        "Under Ind AS 12, deferred tax balances are NEVER discounted to present value and are ALWAYS classified as non-current.",
+        "Ind AS 37 estimation method: use EXPECTED VALUE for a large batch (warranties), and MOST LIKELY OUTCOME for a single large lawsuit.",
+        "Future operating losses NEVER get a provision (no present obligation), whereas onerous contracts DO; restructuring needs a detailed plan + valid expectation raised.",
+        "Ind AS 116 applies the single ROU model to LESSEES only — lessors still split finance vs operating leases."
+      ]
     }
   }
 }
