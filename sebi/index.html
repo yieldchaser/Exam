@@ -550,8 +550,98 @@
   .eng-sh-box strong { color: var(--primary); }
   @media print { .eng-slot-tbl { min-width: 0 !important; font-size: 7pt !important; } .eng-slot-tbl th, .eng-slot-tbl td { padding: 2pt 4pt !important; font-size: 7pt !important; } .eng-sh-grid { grid-template-columns: 1fr 1fr !important; } .eng-sh-box { font-size: 7.5pt; padding: 4pt 6pt; } }
   #engForensicBody .btn { min-height: 44px; }
+  /* Tab 8: Financial & Quant Lab (Institutional Muted Palette, Uniform 1px Borders) */
+  #tab-lab .ql-shell {
+    border: 1px solid #E2E8F0; border-radius: 10px; background: #FFFFFF; padding: 16px;
+  }
+  .ql-top {
+    display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px;
+    padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid #E2E8F0;
+  }
+  .ql-title { font-family: Georgia, serif; font-size: 20px; font-weight: 700; color: #1B365D; margin: 2px 0; }
+  .ql-top-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .ql-status {
+    display: inline-block; padding: 5px 10px; border: 1px solid #E2E8F0; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums;
+  }
+  .ql-status.ok { background: #ECFDF5; border-color: #A7F3D0; color: #1B5E20; }
+  .ql-status.err { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+  .ql-subnav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .ql-pill {
+    padding: 7px 11px; min-height: 40px; border: 1px solid #E2E8F0; border-radius: 7px;
+    background: #F8F9FA; color: #1E293B; font: inherit; font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .ql-pill:hover { background: #EFF3F8; }
+  .ql-pill.active { background: #1B365D; border-color: #1B365D; color: #FFFFFF; }
+  .ql-kpis {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-bottom: 14px;
+  }
+  .ql-kpi {
+    border: 1px solid #E2E8F0; border-radius: 8px; background: #F8F9FA; padding: 11px 12px;
+  }
+  .ql-kpi-lbl { font-size: 10.5px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.03em; }
+  .ql-kpi-val { font-family: Georgia, serif; font-size: 20px; font-weight: 700; color: #1B365D; margin: 2px 0; font-variant-numeric: tabular-nums; }
+  .ql-kpi-sub { font-size: 11px; color: #64748B; }
+  .ql-panel {
+    border: 1px solid #E2E8F0; border-radius: 9px; background: #FFFFFF; padding: 12px; margin-bottom: 14px;
+  }
+  .ql-sec-hd {
+    font-family: Georgia, serif; font-size: 14.5px; font-weight: 700; color: #1B365D;
+    padding: 7px 10px; margin-bottom: 10px; border: 1px solid #E2E8F0; border-radius: 6px; background: #F8F9FA;
+  }
+  .ql-tbl-wrap { overflow-x: auto; border: 1px solid #E2E8F0; border-radius: 7px; -webkit-overflow-scrolling: touch; }
+  .ql-tbl { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 600px; }
+  .ql-tbl th {
+    background: #1B365D; color: #FFFFFF; font-weight: 600; text-align: left;
+    padding: 7px 8px; border: 1px solid #1B365D; white-space: nowrap;
+  }
+  .ql-tbl th.num, .ql-tbl td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .ql-tbl td {
+    padding: 6px 8px; border: 1px solid #E2E8F0; color: #1E293B; background: #FFFFFF; vertical-align: middle;
+  }
+  .ql-tbl tr.ql-sub-row td { background: #F8F9FA; font-weight: 600; }
+  .ql-tbl tr.ql-tot-row td { background: #F1F5F9; font-weight: 700; }
+  .ql-tbl tr.ql-check-row td { background: #ECFDF5; color: #1B5E20; font-weight: 700; }
+  .ql-form { font-size: 11.5px; color: #475569; min-width: 170px; }
+  .ql-out { color: #1E293B; font-variant-numeric: tabular-nums; }
+  .ql-ok-txt { color: #1B5E20; font-weight: 700; }
+  .ql-err-txt { color: #991B1B; font-weight: 700; }
+  .ql-in {
+    width: 82px; max-width: 100%; padding: 4px 6px; border: 1px solid #CBD5E1; border-radius: 5px;
+    background: #F0F5FF; color: #0044CC; font-family: inherit; font-size: 12px; font-weight: 700;
+    text-align: right; font-variant-numeric: tabular-nums;
+  }
+  .ql-in.ql-date { width: 132px; text-align: left; }
+  .ql-in:focus { outline: 2px solid #1B365D; outline-offset: 0; }
+  .ql-inline-inputs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; font-size: 12px; font-weight: 600; color: #334155; }
+  .ql-inline-inputs label { display: flex; align-items: center; gap: 6px; }
+  .ql-badge {
+    display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    border: 1px solid #E2E8F0;
+  }
+  .ql-badge.ok { background: #ECFDF5; border-color: #A7F3D0; color: #1B5E20; }
+  .ql-badge.err { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+  .ql-warn {
+    margin-top: 8px; padding: 8px 10px; border: 1px solid #FECACA; border-radius: 6px;
+    background: #FEF2F2; color: #991B1B; font-size: 12px; font-weight: 600;
+  }
+  .ql-link-btn {
+    border: 0; background: none; color: #1B365D; font: inherit; font-weight: 700;
+    text-decoration: underline; text-underline-offset: 2px; cursor: pointer; padding: 0; text-align: left;
+  }
+  .ql-chart-box {
+    border: 1px solid #E2E8F0; border-radius: 7px; background: #F8F9FA; padding: 8px; overflow-x: auto;
+  }
+  .ql-svg { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; }
+  @media (max-width: 640px) {
+    #tab-lab .ql-shell { padding: 10px; }
+    .ql-pill { min-height: 44px; flex: 1 1 calc(50% - 4px); text-align: center; }
+    .ql-in { font-size: 15px; width: 78px; min-height: 36px; }
+    .ql-in.ql-date { width: 148px; }
+  }
 </style>
 <script src="./data/p1_quant_gen.js" defer></script>
+<script src="./quant_lab.js" defer></script>
 </head>
 <body>
 <div class="suite-bar" style="position:sticky;top:0;z-index:60;border-bottom:1px solid #d6d1c7;padding:6px 8px;display:flex;gap:5px;background:rgba(253,252,249,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);">
@@ -592,6 +682,7 @@
     <button class="tab-btn" data-tab="strategy">5. Sprint Roadmap &amp; Docs</button>
     <button class="tab-btn" data-tab="pyq">6. PYQ Vault</button>
     <button class="tab-btn" data-tab="sheet">7. Last-48h Cheat Sheet</button>
+    <button class="tab-btn" data-tab="lab">8. Financial &amp; Quant Lab</button>
   </div>
 
   <!-- TAB 1: AUDIT & SIMULATOR -->
@@ -1072,6 +1163,10 @@
       <div id="shBody">Loading&hellip;</div>
     </div>
   </section>
+  <!-- TAB 8: FINANCIAL & QUANT LAB -->
+  <section class="tab-panel" id="tab-lab">
+    <div class="ql-shell" id="quantLabRoot">Loading Financial &amp; Quant Lab&hellip;</div>
+  </section>
 </div>
 <dialog class="drawer" id="drawer" aria-labelledby="drTitle"></dialog>
 <div class="toast" id="toast"></div>
@@ -1142,6 +1237,15 @@
     if (updateHash !== false) history.replaceState(null, '', '#' + tab);
     if (tab === 'pyq') openPyq();
     if (tab === 'sheet') openSheet();
+    if (tab === 'lab') openLab();
+  }
+  let labReady = false;
+  function openLab() {
+    if (labReady) return;
+    if (window.QUANT_LAB && typeof window.QUANT_LAB.mount === 'function') {
+      window.QUANT_LAB.mount(document.getElementById('quantLabRoot'));
+      labReady = true;
+    }
   }
   document.querySelectorAll('.tab-btn').forEach(b => {
     b.addEventListener('click', () => switchTab(b.dataset.tab));
@@ -4027,7 +4131,7 @@
       loadPyq().catch(() => {}).then(() => setTimeout(() => document.getElementById(tabPart === 'radar' ? 'radar' : 'pyqPapers').scrollIntoView({ block: 'start' }), 60));
       return;
     }
-    if (['audit','vault','fsrs','arena','strategy','pyq','sheet'].includes(tabPart)) {
+    if (['audit','vault','fsrs','arena','strategy','pyq','sheet','lab'].includes(tabPart)) {
       switchTab(tabPart, false);
     }
     if (qPart) {
