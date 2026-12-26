@@ -271,11 +271,22 @@
   .fig .fh { fill: var(--fline); stroke: none; } .fig .dot { fill: var(--fink); stroke: var(--fbg); stroke-width: 1.5; }
   .fig figcaption { padding: 9px 12px 11px; border-top: 1px solid var(--fgrid); font-size: 13px; line-height: 1.5; }
   .fig-t { font-size: 14px; font-weight: 700; margin: 14px 0 6px; }
-  .lesson { margin-top: 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px; line-height: 1.55; }
-  .lesson summary { padding: 12px; min-height: 44px; font-weight: 700; cursor: pointer; }
-  .lesson ol { margin: 0; padding: 0 12px 12px 32px; }
+  .lesson { margin-top: 12px; border: 1px solid var(--border); border-radius: 9px; background: #fff; font-size: 14px; line-height: 1.55; overflow: hidden; }
+  .lesson summary {
+    padding: 11px 14px; min-height: 44px; font-weight: 700; cursor: pointer; background: var(--surface);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none;
+  }
+  .lesson summary::-webkit-details-marker { display: none; }
+  .lesson summary::after { content: "+"; font-size: 16px; font-weight: 700; color: var(--primary); flex: 0 0 auto; }
+  .lesson[open] summary { border-bottom: 1px solid var(--border); }
+  .lesson[open] summary::after { content: "−"; }
+  .lesson ol { margin: 0; padding: 10px 14px 12px 32px; }
   .lesson li { margin-bottom: 8px; overflow-wrap: anywhere; }
-  .plain { border-left: 3px solid var(--primary); background: var(--surface); padding: 10px 12px; font-size: 14px; line-height: 1.55; border-radius: 0 6px 6px 0; }
+  .plain {
+    border-left: 3px solid var(--primary); background: var(--surface);
+    padding: 12px 14px; font-size: 14px; line-height: 1.62; border-radius: 0 8px 8px 0;
+    font-variant-numeric: tabular-nums;
+  }
   .mk-topic { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; min-height: 44px; margin-bottom: 6px; text-align: left; white-space: normal; }
   .mk-topic span:last-child { flex: 0 0 auto; font-weight: 700; color: var(--accent); }
   #radar, #pyqPapers, #interviewPrep, #mistakeVault, #p1Sim, #englishArena { scroll-margin-top: 64px; }
@@ -289,7 +300,7 @@
   @media (max-width: 380px) { .dr-head { gap: 8px; padding-left: 12px; padding-right: 12px; } .dr-head h2 { font-size: 13.5px; } .dr-head .btn { padding-left: 8px; padding-right: 8px; } }
   #p2Mock { scroll-margin-top: 70px; }
   .mcq { border: 1px solid var(--border); border-radius: 9px; padding: 12px; margin-bottom: 10px; }
-  .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; }
+  .mcq-q { font-size: 14px; font-weight: 600; white-space: pre-line; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
   .mcq-o {
     display: block; width: 100%; min-height: 44px; padding: 9px 12px; margin-bottom: 6px; border: 1px solid var(--border); border-radius: 7px;
     background: #fff; color: var(--ink); font: inherit; font-size: 14px; text-align: left; cursor: pointer;
@@ -297,7 +308,23 @@
   .mcq-o:disabled { cursor: default; opacity: 1; color: var(--ink); }
   .mcq-o.right { border-color: var(--ok); background: #f0fdf4; font-weight: 700; }
   .mcq-o.wrong { border-color: var(--accent); background: #fdf4f0; }
-  .mcq-why { font-size: 13px; padding-top: 4px; }
+  .mcq-why { font-size: 13px; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .mcq-why.is-ok, .mcq-why.is-bad, .mcq-why.is-skip {
+    margin-top: 8px; padding: 9px 12px; border-radius: 7px; border: 1px solid var(--border);
+    line-height: 1.52; overflow-wrap: anywhere;
+  }
+  .mcq-why.is-ok { background: #f0fdf4; border-color: #bbf7d0; }
+  .mcq-why.is-bad { background: #fdf4f0; border-color: #fed7aa; }
+  .mcq-why.is-skip { background: var(--surface); border-color: var(--border); }
+  .mcq-st {
+    display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 10.5px; font-weight: 800;
+    text-transform: uppercase; letter-spacing: 0.04em; margin-right: 6px; color: #fff; vertical-align: 1px;
+  }
+  .mcq-why.is-ok .mcq-st { background: var(--ok); }
+  .mcq-why.is-bad .mcq-st { background: var(--accent); }
+  .mcq-why.is-skip .mcq-st { background: var(--muted); }
+  .mcq-why-lines { display: grid; gap: 3px; margin-top: 5px; }
+  .mcq-why-note { display: inline-block; margin-top: 4px; font-weight: 700; color: var(--primary); }
   .dq-o { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 6px; }
   .dq-o .mcq-o { margin: 0; }
   .mcq-o.sel { border-color: var(--primary); background: #eef3f9; font-weight: 700; }
@@ -633,28 +660,114 @@
     transition: color 0.12s ease;
   }
   .ql-link-btn:hover { color: #0044CC; }
-  /* Drawer upgrades: Examiner Twists, Worked Variations, Quant Lab deep-link (uniform 1px borders) */
+  /* Drawer upgrades: Worked Variations, Structured Steps, Key Rules, Examiner Twists & Quant Lab deep-link */
+  .fmt-arr { color: var(--primary); font-weight: 700; padding: 0 2px; }
+  .fmt-lbl { font-weight: 700; color: var(--primary); }
+  .fmt-eqres { font-weight: 700; color: #0f172a; }
+  .fmt-warn { font-weight: 800; color: var(--accent); }
   .dr-ex-var {
-    border: 1px solid #E2E8F0; border-radius: 8px; background: #FFFFFF; padding: 11px 13px; margin-bottom: 10px; font-size: 13px;
+    border: 1px solid #cbd5e1; border-radius: 10px; background: #ffffff; margin-bottom: 14px;
+    font-size: 13.5px; overflow: hidden; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    font-variant-numeric: tabular-nums;
+  }
+  .dr-ex-head {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 8px;
+    padding: 9px 13px; background: #f8fafc; border-bottom: 1px solid #e2e8f0;
   }
   .dr-ex-tag {
-    display: inline-block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em;
-    color: #1B365D; background: #F8F9FA; border: 1px solid #E2E8F0; border-radius: 5px; padding: 2px 7px; margin-bottom: 6px;
+    display: inline-block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+    color: #ffffff; background: var(--primary); border-radius: 5px; padding: 2px 7px; flex: 0 0 auto;
   }
-  .dr-ex-var ol { padding-left: 19px; margin: 6px 0; }
-  .dr-ex-var li { margin-bottom: 4px; line-height: 1.48; }
+  .dr-ex-title {
+    font-family: Georgia, serif; font-size: 13.5px; font-weight: 700; color: var(--primary); line-height: 1.35;
+  }
+  .dr-ex-q {
+    margin: 10px 13px 0; padding: 10px 12px; background: #fcfbf8; border: 1px solid #e2e8f0;
+    border-radius: 8px; font-size: 13.5px; line-height: 1.54; color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+  .dr-ex-qlead { font-weight: 600; }
+  .dr-ex-params { display: flex; flex-wrap: wrap; gap: 5px; margin: 7px 0 4px; }
+  .dr-param {
+    display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 3px; max-width: 100%;
+    padding: 2px 8px; border: 1px solid #e2e8f0; border-radius: 6px;
+    background: #ffffff; font-size: 12.5px; line-height: 1.4;
+  }
+  .dr-param b { color: var(--primary); font-weight: 700; }
+  .dr-ex-parts { display: grid; gap: 5px; margin-top: 6px; }
+  .dr-ex-part { display: flex; align-items: baseline; gap: 7px; font-size: 13px; line-height: 1.48; min-width: 0; }
+  .dr-part-k {
+    display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+    padding: 1px 6px; border-radius: 4px; background: #eef3f9; border: 1px solid #cbd5e1;
+    color: var(--primary); font-size: 11.5px; font-weight: 700;
+  }
+  .dr-ex-ask { margin-top: 6px; font-weight: 700; color: var(--primary); }
+  .dr-steps { padding: 10px 13px; display: grid; gap: 9px; font-variant-numeric: tabular-nums; }
+  .dr-step { display: flex; align-items: flex-start; gap: 9px; min-width: 0; }
+  .dr-step-num {
+    width: 22px; height: 22px; border-radius: 999px; flex: 0 0 auto; margin-top: 1px;
+    background: #eef3f9; border: 1px solid #cbd5e1; color: var(--primary);
+    font-size: 11.5px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;
+  }
+  .dr-step-main { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+  .dr-step-lbl { display: block; font-size: 13px; font-weight: 700; color: var(--primary); margin-bottom: 2px; line-height: 1.38; }
+  .dr-step-lines { display: grid; gap: 3px; line-height: 1.5; }
+  .dr-step-line { font-size: 13.5px; color: var(--ink); }
+  .dr-step-sub { padding-left: 13px; position: relative; font-size: 13px; color: #1e293b; }
+  .dr-step-sub::before { content: "↳"; position: absolute; left: 0; top: 0; color: var(--primary); font-weight: 700; }
+  .dr-ex-ans {
+    margin: 0 13px 12px; padding: 10px 12px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px;
+    display: flex; flex-direction: column; gap: 6px; overflow-wrap: anywhere;
+  }
+  .dr-ans-badge {
+    align-self: flex-start; display: inline-block; padding: 2px 7px; border-radius: 4px; background: var(--ok);
+    color: #ffffff; font-size: 10.5px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .dr-ans-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .dr-ans-chip {
+    display: inline-block; max-width: 100%; padding: 4px 9px; border-radius: 6px;
+    background: #ffffff; border: 1px solid #bbf7d0; font-size: 13px; font-weight: 600; color: #14532d; line-height: 1.4;
+  }
+  .dr-ans-list { display: grid; gap: 4px; font-size: 13px; font-weight: 600; color: #14532d; line-height: 1.48; }
+  .dr-ans-one { font-size: 13.5px; font-weight: 700; color: #14532d; line-height: 1.46; }
+  .dr-rules {
+    border: 1px solid var(--border); border-radius: 9px; background: #ffffff;
+    overflow: hidden; margin-bottom: 12px; font-size: 13.5px; font-variant-numeric: tabular-nums;
+  }
+  .dr-rule-item { padding: 9px 13px 9px 25px; line-height: 1.54; position: relative; overflow-wrap: anywhere; }
+  .dr-rule-item + .dr-rule-item { border-top: 1px solid #efeae0; }
+  .dr-rule-item::before {
+    content: ""; position: absolute; left: 12px; top: 17px; width: 6px; height: 6px;
+    border-radius: 999px; background: var(--primary);
+  }
   .dr-twists {
-    border: 1px solid #E2E8F0; border-radius: 8px; background: #F8F9FA; padding: 11px 14px; margin-bottom: 10px; font-size: 13px;
+    border: 1px solid #fed7aa; border-radius: 9px; background: #fffbeb;
+    overflow: hidden; margin-bottom: 12px; font-size: 13.5px; font-variant-numeric: tabular-nums;
   }
-  .dr-twists ul { padding-left: 18px; margin: 4px 0 0; }
-  .dr-twists li { margin-bottom: 5px; line-height: 1.46; }
+  .dr-twist-item { padding: 9px 13px 9px 31px; line-height: 1.52; position: relative; overflow-wrap: anywhere; }
+  .dr-twist-item + .dr-twist-item { border-top: 1px solid #fde68a; }
+  .dr-twist-item::before {
+    content: "!"; position: absolute; left: 11px; top: 11px; width: 14px; height: 14px; border-radius: 999px;
+    background: var(--accent); color: #fff; font-size: 10px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center; line-height: 1;
+  }
+  .dr-twist-lbl { font-weight: 700; color: #7c2d12; }
+  @media (max-width: 480px) {
+    .dr-ex-head, .dr-steps { padding-left: 11px; padding-right: 11px; }
+    .dr-ex-q { margin: 9px 11px 0; padding: 9px 11px; }
+    .dr-ex-ans { margin: 0 11px 11px; padding: 9px 11px; }
+    .dr-rule-item { padding: 8px 11px 8px 22px; }
+    .dr-rule-item::before { left: 10px; }
+    .dr-twist-item { padding: 8px 11px 8px 28px; }
+    .dr-twist-item::before { left: 9px; }
+  }
   .dr-lab-bar {
     border: 1px solid #E2E8F0; border-radius: 8px; background: #F8F9FA; padding: 10px 12px; margin: 12px 0;
     display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px;
   }
   .dr-lab-btn {
     border: 1px solid #1B365D; background: #1B365D; color: #FFFFFF; border-radius: 6px;
-    padding: 8px 12px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; min-height: 40px;
+    padding: 8px 12px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; min-height: 44px;
   }
   .dr-lab-btn:hover { background: #152b4a; }
   .ql-chart-box {
@@ -1654,7 +1767,7 @@
       if ((Number(m.ok) || 0) + 1 >= 2) { delete s.mistakes[x.key]; if (keyKind(x.key) === 'p1gen') delete s.p1GenSnap[x.key.slice(6)]; done = true; } else s.mistakes[x.key] = Object.assign({}, m, { ok: 1 });
     });
     paintAnswer(box, x.q, j);
-    box.querySelector('.mcq-why').insertAdjacentHTML('beforeend', ` <strong>${done ? 'Killed.' : right ? 'One more right answer clears it.' : 'Count reset to 0.'}</strong>`);
+    box.querySelector('.mcq-why').insertAdjacentHTML('beforeend', ` <span class="mcq-why-note">${done ? 'Killed.' : right ? 'One more right answer clears it.' : 'Count reset to 0.'}</span>`);
     drawer.querySelector('[data-rnext]').textContent = 'Next →';
     renderMistakes();
   }
@@ -1672,13 +1785,220 @@
     if (n) openStudy(n.dataset.rnotes);
     else if (o) redoPick(Number(o.dataset.o));
   }
+  // Shared structured typography helpers for Worked Examples, Steps, Twists, Rules & Explanations.
+  function splitTop(str, delimRe) {
+    const parts = [];
+    let depth = 0, start = 0;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str[i];
+      if (ch === '(' || ch === '[') depth++;
+      else if ((ch === ')' || ch === ']') && depth > 0) depth--;
+      else if (depth === 0) {
+        const m = str.slice(i).match(delimRe);
+        if (m && m.index === 0) {
+          parts.push(str.slice(start, i));
+          i += m[0].length - 1;
+          start = i + 1;
+        }
+      }
+    }
+    parts.push(str.slice(start));
+    return parts.map(p => p.trim()).filter(Boolean);
+  }
+  const FMT_ABBR = /^(?:Ltd|Co|Inc|Pvt|Sec|Reg|No|Nos|Art|Sch|Cl|vs|i\.e|e\.g|p\.a|approx|incl|excl|min|max|avg|Dr|St|Pt|Fig|Ref|Ch|Para|vol|FY|Q[1-4]|Prod|Admin|Dist|Mfg|Dept|Govt|Approx|Misc)\.?$/i;
+  function splitSentencesSmart(str, minLeft = 12, minRight = 10) {
+    const out = [];
+    let depth = 0, start = 0;
+    for (let i = 0; i < str.length - 1; i++) {
+      const ch = str[i];
+      if (ch === '(' || ch === '[') depth++;
+      else if ((ch === ')' || ch === ']') && depth > 0) depth--;
+      else if (depth === 0 && ch === '.' && /\s/.test(str[i + 1])) {
+        const rest = str.slice(i + 1).trimStart();
+        const prev = str.slice(start, i + 1);
+        const isDec = i > 0 && /\d/.test(str[i - 1]) && /^\d/.test(rest);
+        const prevWord = (prev.match(/([A-Za-z0-9.]+)\.$/) || [])[1] || '';
+        const isInitial = /^[A-Za-z]$/.test(prevWord) && !/\d\s+[LMK]\.$/i.test(prev.trim());
+        const isProdPlus = /\+\s*[A-Za-z]+\.$/.test(prev.trim());
+        if (!isDec && !FMT_ABBR.test(prevWord) && !isInitial && !isProdPlus && /^[A-Z₹(0-9+\-]/.test(rest) && prev.trim().length >= minLeft && rest.length >= minRight) {
+          out.push(prev.trim());
+          start = str.length - rest.length;
+          i = start - 1;
+        }
+      }
+    }
+    const tail = str.slice(start).trim();
+    if (tail) out.push(tail);
+    return out;
+  }
+  function fmtInline(raw, highlightWarn) {
+    let h = esc(raw);
+    h = h.replace(/(\s|^)(→|⇒)(\s|$)/g, '$1<span class="fmt-arr" aria-hidden="true">&rarr;</span>$3');
+    if (highlightWarn) {
+      h = h.replace(/\b(NEVER|ALWAYS|PROHIBITED|EXCLUDED|STRICTLY|ONLY|NOT)\b/g, '<span class="fmt-warn">$1</span>');
+    }
+    h = h.replace(/(\s=\s)([+\-−≈]?\s*(?:₹\s*)?\d[\d,.]*(?:\s*(?:%|x|cr|crore|lakh|L|yrs?|years?|days?|hrs?|months?|times|units?|shares?|\/\s*share))?(?:\s*\([^)]{2,44}\))?\.?)$/i, '$1<span class="fmt-eqres">$2</span>');
+    return h;
+  }
+  function fmtLabelledHtml(raw, lblCls, highlightWarn) {
+    const s = String(raw || '').trim();
+    const m = s.match(/^([^:]{2,76}?):\s+(.+)$/);
+    if (m && !/^https?/i.test(m[1]) && !/\.\s+[A-Z]/.test(m[1])) {
+      return `<span class="${lblCls}">${esc(m[1])}:</span> ${fmtInline(m[2], highlightWarn)}`;
+    }
+    return fmtInline(s, highlightWarn);
+  }
+  function fmtStepsHtml(steps, highlightWarn) {
+    if (!Array.isArray(steps) || !steps.length) return '';
+    return `<div class="dr-steps">${steps.map((raw, idx) => {
+      let s = String(raw || '').trim(), label = '';
+      const pm = s.match(/^Step\s+\d+\s*\(([^()]{3,90})\)\s*[:—–\-]?\s*(.+)$/i);
+      if (pm) { label = pm[1].trim(); s = pm[2].trim(); }
+      else {
+        s = s.replace(/^Step\s+\d+\s*(?:[—–:\-]\s*|\.\s+)/i, '').trim();
+        const lm = s.match(/^([^:]{2,78}?):\s+(.+)$/);
+        if (lm && !/^https?/i.test(lm[1]) && !/\.\s+[A-Z]/.test(lm[1])) {
+          label = lm[1].trim(); s = lm[2].trim();
+        }
+      }
+      const clauses = splitTop(s, /^;\s+/), expanded = [];
+      clauses.forEach(c => {
+        if ((c.match(/=/g) || []).length >= 2 || (c.length > 90 && (c.includes('=') || c.includes('→')))) {
+          expanded.push(...splitSentencesSmart(c, 12, 12));
+        } else expanded.push(c);
+      });
+      const lines = [];
+      expanded.forEach(c => {
+        const arrIdx = c.indexOf(' → ');
+        if (arrIdx > 16) {
+          const lhs = c.slice(0, arrIdx).trim(), rhs = c.slice(arrIdx + 3).trim();
+          if (lhs.includes('=') && (rhs.includes('=') || /^[÷+\-]/.test(rhs)) && rhs.length >= 14) {
+            lines.push(`<div class="dr-step-line">${fmtInline(lhs, highlightWarn)}</div>`);
+            lines.push(`<div class="dr-step-line dr-step-sub">${fmtInline(rhs, highlightWarn)}</div>`);
+            return;
+          }
+        }
+        lines.push(`<div class="dr-step-line">${fmtInline(c, highlightWarn)}</div>`);
+      });
+      return `<div class="dr-step"><span class="dr-step-num">${idx + 1}</span><div class="dr-step-main">${label ? `<span class="dr-step-lbl">${fmtInline(label, false)}</span>` : ''}<div class="dr-step-lines">${lines.join('')}</div></div></div>`;
+    }).join('')}</div>`;
+  }
+  function fmtQuestionHtml(raw) {
+    const s = String(raw || '').trim();
+    const partMatches = [];
+    let depth = 0;
+    for (let i = 0; i < s.length - 3; i++) {
+      const ch = s[i];
+      if (ch === '[') depth++;
+      else if (ch === ']' && depth > 0) depth--;
+      else if (depth === 0 && (i === 0 || /[\s:;.]/.test(s[i - 1]))) {
+        const m = s.slice(i).match(/^\(([a-dA-D])\)\s+/);
+        if (m) partMatches.push({ idx: i, key: m[1], len: m[0].length });
+      }
+    }
+    if (partMatches.length >= 2 && partMatches[0].key.toLowerCase() === 'a') {
+      const lead = s.slice(0, partMatches[0].idx).trim();
+      const parts = partMatches.map((pm, k) => {
+        const end = k + 1 < partMatches.length ? partMatches[k + 1].idx : s.length;
+        return `<div class="dr-ex-part"><span class="dr-part-k">${esc(pm.key)}</span><span>${fmtInline(s.slice(pm.idx + pm.len, end).replace(/[;\s]+$/, '').trim(), false)}</span></div>`;
+      }).join('');
+      return `${lead ? `<div class="dr-ex-qlead">${fmtInline(lead, false)}</div>` : ''}<div class="dr-ex-parts">${parts}</div>`;
+    }
+    const sents = splitSentencesSmart(s, 12, 8);
+    let ask = '';
+    if (sents.length >= 2 && /^(Find|Compute|Calculate|Determine|Compare|Evaluate|Check|What|How|Which|Will|Can|Is|Should)\b/i.test(sents[sents.length - 1])) {
+      ask = sents.pop();
+    }
+    let head = '';
+    const params = [], extra = [];
+    const eqHits = sents.join(' ').match(/[A-Za-zβσρΔ][A-Za-z0-9_₀₁₂]*=[^\s,;][^,;]*/g) || [];
+    if (eqHits.length >= 3) {
+      sents.forEach((sent, sIdx) => {
+        let body = sent;
+        if (sIdx === 0) {
+          const hm = body.match(/^([^:]{3,45}):\s+(.+)$/);
+          if (hm && !hm[1].includes('=')) { head = hm[1].trim(); body = hm[2].trim(); }
+        }
+        splitTop(body, /^;\s+/).forEach(ch => {
+          const ci = splitTop(ch, /^,\s+/);
+          const eqCount = ci.filter(it => /^[A-Za-zβσρΔ][A-Za-z0-9_₀₁₂]*(?:\s+[A-Za-z0-9_]{1,10})?\s*=/.test(it)).length;
+          if (eqCount >= 2 || (ci.length === 1 && eqCount === 1 && ch.length <= 54)) {
+            ci.forEach(it => {
+              const kv = it.match(/^([A-Za-zβσρΔ][A-Za-z0-9_₀₁₂]*(?:\s+[A-Za-z0-9_]{1,10})?)\s*=\s*(.+)$/);
+              if (kv && it.length <= 54) params.push(`<span class="dr-param"><b>${esc(kv[1])}</b><span>= ${esc(kv[2].replace(/\.$/, ''))}</span></span>`);
+              else extra.push(it);
+            });
+          } else extra.push(ch);
+        });
+      });
+    }
+    if (params.length) {
+      return `${head ? `<div class="dr-ex-qlead">${esc(head)}</div>` : ''}<div class="dr-ex-params">${params.join('')}</div>${extra.length ? `<div>${fmtInline(extra.join(' · '), false)}</div>` : ''}${ask ? `<div class="dr-ex-ask">${esc(ask)}</div>` : ''}`;
+    }
+    const leadHtml = sents.length ? `<div class="dr-ex-qlead">${fmtLabelledHtml(sents.join(' '), 'fmt-lbl', false)}</div>` : '';
+    return `${leadHtml}${ask ? `<div class="dr-ex-ask">${esc(ask)}</div>` : ''}`;
+  }
+  function fmtAnsHtml(raw) {
+    const s = String(raw || '').trim();
+    const sents = splitSentencesSmart(s, 14, 14);
+    let body = '';
+    if (sents.length >= 2 && sents.some(x => x.includes(';'))) {
+      body = `<div class="dr-ans-list">${sents.map(x => `<div>${fmtLabelledHtml(x, 'fmt-lbl', true)}</div>`).join('')}</div>`;
+    } else {
+      const semi = splitTop(s, /^;\s+/);
+      if (semi.length >= 2) {
+        body = semi.every(x => x.length <= 54)
+          ? `<div class="dr-ans-chips">${semi.map(x => `<span class="dr-ans-chip">${fmtInline(x.replace(/\.$/, ''), true)}</span>`).join('')}</div>`
+          : `<div class="dr-ans-list">${semi.map(x => `<div>${fmtLabelledHtml(x, 'fmt-lbl', true)}</div>`).join('')}</div>`;
+      } else {
+        body = `<div class="dr-ans-one">${fmtLabelledHtml(s, 'fmt-lbl', true)}</div>`;
+      }
+    }
+    return `<div class="dr-ex-ans"><span class="dr-ans-badge">Answer</span>${body}</div>`;
+  }
+  function fmtExampleHtml(ex) {
+    let tag = '', title = ex.title || '';
+    if (title) {
+      const tm = title.match(/^([^—–]+?)\s*[—–]\s*(.+)$/);
+      if (tm) { tag = tm[1].trim(); title = tm[2].trim(); }
+    }
+    const head = ex.title
+      ? `<div class="dr-ex-head">${tag ? `<span class="dr-ex-tag">${esc(tag)}</span>` : ''}<span class="dr-ex-title">${esc(title)}</span></div>`
+      : '';
+    return `<div class="dr-ex-var">${head}<div class="dr-ex-q">${fmtQuestionHtml(ex.q)}</div>${fmtStepsHtml(ex.steps, false)}${fmtAnsHtml(ex.ans)}</div>`;
+  }
+  function whyBox(status, whyText, extraHtml) {
+    const cls = status === 'ok' ? 'is-ok' : status === 'bad' ? 'is-bad' : 'is-skip';
+    const lbl = status === 'ok' ? 'Correct' : status === 'bad' ? 'Wrong' : 'Skipped';
+    const s = String(whyText || '').trim();
+    const parts = splitTop(s, /^;\s+/);
+    let bodyHtml = '';
+    if (parts.length >= 2) {
+      bodyHtml = `<div class="mcq-why-lines">${parts.map(p => `<div>${fmtLabelledHtml(p, 'fmt-lbl', true)}</div>`).join('')}</div>`;
+    } else if (s.length > 90 && (s.includes('=') || s.includes('→'))) {
+      const sents = splitSentencesSmart(s, 14, 14);
+      bodyHtml = sents.length >= 2
+        ? `<div class="mcq-why-lines">${sents.map(p => `<div>${fmtLabelledHtml(p, 'fmt-lbl', true)}</div>`).join('')}</div>`
+        : fmtLabelledHtml(s, 'fmt-lbl', true);
+    } else {
+      bodyHtml = fmtLabelledHtml(s, 'fmt-lbl', true);
+    }
+    return { cls, html: `<span class="mcq-st">${lbl}</span>${bodyHtml}${extraHtml || ''}` };
+  }
+  const whyHtml = (status, whyText, extraHtml) => {
+    const r = whyBox(status, whyText, extraHtml);
+    return `<div class="mcq-why ${r.cls}">${r.html}</div>`;
+  };
   // Mark the right and wrong options and show the reason.
   function paintAnswer(box, q, pick) {
     box.querySelectorAll('.mcq-o').forEach((b, j) => {
       b.disabled = true;
       if (j === q.answer) b.classList.add('right'); else if (j === pick) b.classList.add('wrong');
     });
-    box.querySelector('.mcq-why').innerHTML = `<strong>${pick === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+    const el = box.querySelector('.mcq-why');
+    const r = whyBox(pick === q.answer ? 'ok' : 'bad', q.why);
+    el.className = 'mcq-why ' + r.cls;
+    el.innerHTML = r.html;
   }
 
   // --- EXAM SCREEN: one question at a time, shared by the mock and the drills ---
@@ -1804,20 +2124,23 @@
     const exList = Array.isArray(n.examples) && n.examples.length ? n.examples : (n.example ? [n.example] : []);
     const exHtml = exList.length
       ? `<h3>${exList.length > 1 ? `Worked examples &amp; variations (${exList.length})` : 'Worked example'}</h3>` +
-        exList.map(ex => `<div class="dr-ex-var">${ex.title ? `<span class="dr-ex-tag">${esc(ex.title)}</span><br>` : ''}<strong>${esc(ex.q)}</strong><ol>${(ex.steps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol><strong>${esc(ex.ans)}</strong></div>`).join('')
+        exList.map(fmtExampleHtml).join('')
       : '';
     const twistsHtml = Array.isArray(n.twists) && n.twists.length
-      ? `<h3>How the examiner twists this</h3><div class="dr-twists"><ul>${n.twists.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
+      ? `<h3>How the examiner twists this</h3><div class="dr-twists">${n.twists.map(x => `<div class="dr-twist-item">${fmtLabelledHtml(x, 'dr-twist-lbl', true)}</div>`).join('')}</div>`
+      : '';
+    const rulesHtml = Array.isArray(n.notes) && n.notes.length
+      ? `<div class="dr-rules">${n.notes.map(x => `<div class="dr-rule-item">${fmtLabelledHtml(x, 'fmt-lbl', false)}</div>`).join('')}</div>`
       : '';
     const labHtml = n.labMod && LAB_LABELS[n.labMod]
       ? `<div class="dr-lab-bar"><span><strong>Live Spreadsheet:</strong> ${esc(LAB_LABELS[n.labMod])}</span><button type="button" class="dr-lab-btn" data-open-lab="${esc(n.labMod)}">Open Live Calculator in Quant Lab &rarr;</button></div>`
       : '';
     document.getElementById('drBody').innerHTML = `
-      <h3>In plain English</h3><p class="plain">${esc(n.plain)}</p>
+      <h3>In plain English</h3><p class="plain">${fmtInline(n.plain, false)}</p>
       ${labHtml}
-      ${n.lesson ? `<details class="lesson"><summary>New to this topic? Learn it step by step</summary><ol>${n.lesson.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>` : ''}
+      ${n.lesson ? `<details class="lesson"><summary>New to this topic? Learn it step by step</summary>${fmtStepsHtml(n.lesson, false)}</details>` : ''}
       ${n.figs ? `<h3>Diagram${n.figs.length > 1 ? 's' : ''}</h3>${n.figs.map(figure).join('')}` : ''}
-      <h3>Key rules</h3><ul>${n.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <h3>Key rules</h3>${rulesHtml}
       ${Object.entries(d.meta.tables || ACT_TABLES).map(([k, t]) => `<h3>${esc(t.title)}</h3>${tbl(t.cols, n[k])}`).join('')}
       ${exHtml}
       ${twistsHtml}
@@ -2046,7 +2369,7 @@
             out += p1CtxHtml(mk, q);
             if (cx.solutionHtml) out += `<div class="p1-sol"><div class="p1-sol-t">Final arrangement</div>${cx.solutionHtml}</div>`;
           }
-          out += `<div class="mcq" id="p1mQ-${i}"><div class="p1-q-meta"><span>Q${i + 1}${q.sub ? ' · ' + esc(q.sub) : ''}</span>${sec ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${sec}s)` : `${sec}s`}</span>` : ''}${q.hard ? '<span class="badge sel">Skip-train</span>' : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${p === null || p === undefined ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn(mk.id + ':' + i)}</div>`;
+          out += `<div class="mcq" id="p1mQ-${i}"><div class="p1-q-meta"><span>Q${i + 1}${q.sub ? ' · ' + esc(q.sub) : ''}</span>${sec ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${sec}s)` : `${sec}s`}</span>` : ''}${q.hard ? '<span class="badge sel">Skip-train</span>' : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}${whyHtml(p === null || p === undefined ? 'skip' : p === q.answer ? 'ok' : 'bad', q.why)}${saveBtn(mk.id + ':' + i)}</div>`;
         }
         return out;
       }).join('');
@@ -2176,7 +2499,7 @@
     const body = qs.map((q, i) => {
       const p = picks[i], s = Math.round(Number(secs[i]) || 0), isSink = (Number(secs[i]) || 0) > 90;
       const showCtx = q.ctx && (i === 0 || qs[i - 1].ctx !== q.ctx);
-      return `${showCtx ? `<div class="p1-ctx">${q.ctx}</div>` : ''}<div class="mcq" id="p1gQ-${i}"><div class="p1-q-meta"><span>Q${i + 1} · ${esc(q.cat || 'Quant')}</span>${s ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${s}s)` : `${s}s`}</span>` : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}</div><div class="mcq-why"><strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn('P1GEN:' + q.id)}</div>`;
+      return `${showCtx ? `<div class="p1-ctx">${q.ctx}</div>` : ''}<div class="mcq" id="p1gQ-${i}"><div class="p1-q-meta"><span>Q${i + 1} · ${esc(q.cat || 'Quant')}</span>${s ? `<span class="badge${isSink ? ' sink' : ''}">${isSink ? `Time Sink (${s}s)` : `${s}s`}</span>` : ''}</div><div class="mcq-q">${i + 1}. ${esc(q.q)}</div><div class="dq-o">${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}</div>${whyHtml(p === null ? 'skip' : p === q.answer ? 'ok' : 'bad', q.why)}${saveBtn('P1GEN:' + q.id)}</div>`;
     }).join('');
     document.getElementById('drBody').innerHTML = `<div class="p1-res-box" id="p1gResult" tabindex="-1"><div class="p1-res-top"><h3>${timeUp ? 'Time is up. ' : ''}Score ${score}/${qs.length}</h3>${sinkIdx.length ? `<span class="badge sink">${sinkIdx.length} Time Sink${sinkIdx.length === 1 ? '' : 's'}</span>` : ''}</div><p style="font-size:14px;">${right} right, ${wrong} wrong, ${qs.length - right - wrong} skipped (&minus;0.25 neg).${wrong ? ' Wrong answers and snapshots saved to your Mistake Vault.' : ''} Step-by-step shortcuts are below.</p></div>${sinkHtml}${body}<button class="btn primary" data-p1gretry style="width:100%;min-height:48px;margin-top:8px;">New Random Set (${count} Qs)</button>`;
     drawer.scrollTop = 0;
@@ -2291,7 +2614,9 @@
         b.disabled = true;
         if (j === q.answer) b.classList.add('right'); else if (j === p) b.classList.add('wrong');
       });
-      box.querySelector('.mcq-why').innerHTML = `<strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}`;
+      const w = box.querySelector('.mcq-why'), r = whyBox(p === null ? 'skip' : p === q.answer ? 'ok' : 'bad', q.why);
+      w.className = 'mcq-why ' + r.cls;
+      w.innerHTML = r.html;
     });
     const score = right - wrong * 0.25;
     const so = set.puzzle.solution;
@@ -2458,7 +2783,7 @@
         ${tbl(['Paper 2 bar', 'Marks', 'You'], [['Top-10 UR median', UR_MEDIAN, gapText(h.score, UR_MEDIAN)], ['Your target', P2_TARGET, gapText(h.score, P2_TARGET)]])}
         <h3>Accuracy by pillar</h3>${tbl(['Pillar', 'Right', 'Accuracy'], Object.entries(MOCK_MIX).map(([k, [name]]) => { const [r, t, n] = (h.p && h.p[k]) || [0, 0, 0]; return [name, `${r}/${n}`, t ? `${Math.round(r * 100 / t)}% of ${t} tried` : 'None tried']; }))}
         <h3>Topics to study (${missed.length})</h3>${missed.length ? missed.map(([t, n]) => `<button class="btn mk-topic" data-mstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${n} missed</span></button>`).join('') : '<p style="font-size:14px;">None. Every answer was right.</p>'}
-        <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${x[2] === null ? 'Skipped.' : x[2] === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)} (${x[0]})</div>${saveBtn(x[0] + ':' + x[1])}</div>`; }).join('')}`;
+        <h3>All answers</h3>${rows.map((x, k) => { const q = mockQ(N, x); return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === x[2] ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}${whyHtml(x[2] === null ? 'skip' : x[2] === q.answer ? 'ok' : 'bad', q.why, ` <span class="sub">(${esc(x[0])})</span>`)}${saveBtn(x[0] + ':' + x[1])}</div>`; }).join('')}`;
       drawer.scrollTop = scroll || 0;
       if (!scroll) document.getElementById('mkResult').focus({ preventScroll: true });
     }).catch(err => mockFail(me, err));
@@ -3452,7 +3777,7 @@
         <div id="ppResult" tabindex="-1"><h3>${h.timeUp ? 'Time is up. ' : ''}Score ${h.score}/${n} (${pct(h.score, n)}%)</h3><p style="font-size:14px;margin-bottom:12px;">${h.right} right, ${h.wrong} wrong, ${n - h.right - h.wrong} skipped. Wrong answers cost you ${h.wrong * 0.25} marks. The Paper 2 pass bar is 40%, and the Top-10 UR median was ${UR_MEDIAN}%. This set is part of the paper, so read it as a rough guide.</p></div>
         <h3>Accuracy by pillar</h3><table class="keep"><thead><tr><th>Pillar</th><th>Right</th><th>Accuracy</th></tr></thead><tbody>${Object.entries(pil).sort((a, b) => b[1][2] - a[1][2]).map(([k, c]) => `<tr><td><strong>${esc(k)}</strong></td><td>${c[0]}/${c[2]}</td><td>${c[1] ? `${Math.round(c[0] * 100 / c[1])}% of ${c[1]} tried` : 'None tried'}</td></tr>`).join('')}</tbody></table>
         <h3>Topics to study (${missed.length})</h3>${missed.map(([t, k]) => `<button class="btn mk-topic" data-pstudy="${t}"><span><strong>${t}</strong> ${esc(title[t])}</span><span>${k} missed</span></button>`).join('') || '<p style="font-size:14px;">None.</p>'}
-        <h3>All answers</h3>${rows.map(([id, p], k) => { const q = by[id]; return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}<div class="mcq-why"><strong>${p === null ? 'Skipped.' : p === q.answer ? 'Correct.' : 'Wrong.'}</strong> ${esc(q.why)}</div>${saveBtn(id)}</div>`; }).join('')}`;
+        <h3>All answers</h3>${rows.map(([id, p], k) => { const q = by[id]; return `<div class="mcq"><div class="mcq-q">${k + 1}. ${esc(q.q)}</div>${q.options.map((o, j) => `<button class="mcq-o${j === q.answer ? ' right' : j === p ? ' wrong' : ''}" disabled>${esc(o)}</button>`).join('')}${whyHtml(p === null ? 'skip' : p === q.answer ? 'ok' : 'bad', q.why)}${saveBtn(id)}</div>`; }).join('')}`;
       drawer.scrollTop = scroll || 0;
       if (!scroll) document.getElementById('ppResult').focus({ preventScroll: true });
     });
@@ -4031,7 +4356,7 @@
     const all = gs.flatMap(g => g.items.map(i => i[0]));
     document.getElementById('trapCount').textContent = `${all.filter(id => state.traps[id]).length} of ${all.length} covered. These sit outside the printed study plan but can still be asked.`;
     document.getElementById('trapList').innerHTML = gs.map(g => `<div class="grp">${esc(g.group)}</div>` + g.items.map(([id, l]) =>
-      `<label class="trap-row${state.traps[id] ? ' done' : ''}"><input type="checkbox" data-trap="${id}" ${state.traps[id] ? 'checked' : ''} /><span>${esc(l)}</span></label>`).join('')).join('');
+      `<label class="trap-row${state.traps[id] ? ' done' : ''}"><input type="checkbox" data-trap="${id}" ${state.traps[id] ? 'checked' : ''} /><span>${fmtLabelledHtml(l, 'fmt-lbl', true)}</span></label>`).join('')).join('');
   }
   document.getElementById('trapList').addEventListener('change', e => {
     const id = e.target.dataset.trap, on = e.target.checked;
@@ -4041,7 +4366,7 @@
   });
   function renderStrategy() {
     const sp = PORTAL.sprint_2026_27;
-    document.getElementById('intList').innerHTML = PORTAL.interview_prep.map(([q, a]) => `<details class="model"><summary>${esc(q)}</summary><div class="model-in"><p>${esc(a)}</p></div></details>`).join('');
+    document.getElementById('intList').innerHTML = PORTAL.interview_prep.map(([q, a]) => `<details class="model"><summary>${esc(q)}</summary><div class="model-in"><p>${fmtLabelledHtml(a, 'fmt-lbl', false)}</p></div></details>`).join('');
     renderPlan();
     renderTraps();
     setTable('tblPay', ['Component', 'Amount', 'Note'], sp.pay.rows);
