@@ -17,9 +17,9 @@
       basePpe: 400,
       mktSec: 60,
       intangibles: 50,
-      accruedPct: 4.0,
-      defRevPct: 3.0,
-      faceValue: 10.0,
+      accruedPct: [4.0, 4.0, 4.0, 4.0, 4.0],
+      defRevPct:  [3.0, 3.0, 3.0, 3.0, 3.0],
+      faceValue:  [10.0, 10.0, 10.0, 10.0, 10.0],
       revGrowth: [12.0, 14.0, 15.0, 14.0, 12.0],
       cogsPct:   [58.0, 57.0, 56.0, 55.0, 55.0],
       rndPct:    [5.0, 5.0, 5.0, 5.0, 5.0],
@@ -250,8 +250,8 @@
       ar[i] = rev[i] * fin(S.dso[i]) / 365;
       inv[i] = cogs[i] * fin(S.dio[i]) / 365;
       ap[i] = cogs[i] * fin(S.dpo[i]) / 365;
-      accrued[i] = rev[i] * (fin(S.accruedPct) / 100);
-      defRev[i] = rev[i] * (fin(S.defRevPct) / 100);
+      accrued[i] = rev[i] * (fin(Array.isArray(S.accruedPct) ? S.accruedPct[i] : S.accruedPct) / 100);
+      defRev[i] = rev[i] * (fin(Array.isArray(S.defRevPct) ? S.defRevPct[i] : S.defRevPct) / 100);
       intang[i] = fin(S.intangibles);
 
       capex[i] = -rev[i] * (fin(S.capexPct[i]) / 100);
@@ -283,8 +283,8 @@
       totalAssets[i] = ca[i] + ppe[i] + intang[i];
       cl[i] = ap[i] + accrued[i] + defRev[i] + stDebt[i];
       totalLiab[i] = cl[i] + ltDebt[i];
-      pusc[i] = fin(S.shares[i]) * fin(S.faceValue);
-      re[i] = i === 0 ? (totalAssets[0] - totalLiab[0] - pusc[0]) : (re[i - 1] + pat[i] + divPaid[i]);
+      pusc[i] = fin(S.shares[i]) * fin(Array.isArray(S.faceValue) ? S.faceValue[i] : S.faceValue);
+      re[i] = i === 0 ? (totalAssets[0] - totalLiab[0] - pusc[0]) : (re[i - 1] + pat[i] + divPaid[i] - (pusc[i] - pusc[i - 1]));
       equity[i] = pusc[i] + re[i];
       tangBv[i] = equity[i] - intang[i];
       totalLE[i] = totalLiab[i] + equity[i];
@@ -438,10 +438,10 @@
     const cap1 = fin(S.r3Pusc) * (fin(S.r3AvgRate) / 100);
     const cap2Gross = 0.10 * (fin(S.r3Pusc) + fin(S.r3Fr));
     const cap2Net = Math.max(0, cap2Gross - fin(S.r3CurLoss));
-    const cap4 = Math.max(0, fin(S.r3Fr) - 0.15 * fin(S.r3Pusc));
+    const cap4 = Math.max(0, fin(S.r3Fr) - 0.15 * fin(S.r3Pusc) - fin(S.r3CurLoss));
     const r3Max = Math.min(cap1, cap2Net, cap4);
-    const r3Binding = r3Max === cap4 ? 'Rule 3(4) 15% Reserve Floor'
-      : (r3Max === cap1 ? 'Rule 3(1) 3-Yr Avg Rate' : 'Rule 3(2)/(3) 10% Withdrawal');
+    const r3Binding = r3Max === cap4 ? 'Bound by Rule 3(4): 15% Reserves Floor'
+      : (r3Max === cap1 ? 'Bound by Rule 3(1): 3-Yr Avg Rate' : 'Bound by Rule 3(2)/(3): 1/10th Cap Net of Loss');
     const d0 = S.divDeclDate;
     const d5 = addDaysIso(d0, 5);
     const d30 = addDaysIso(d0, 30);
@@ -653,8 +653,6 @@
               ${aRow('Dividend Payout Ratio (% PAT)', 'payoutPct', '1', 'Remainder retained in Reserves')}
               ${aRow('CapEx (% of Revenue)', 'capexPct', '0.5', 'PP&amp;E Investing Outflow')}
               ${aRow('Receivable Days — DSO', 'dso', '1', 'Revenue &times; DSO / 365')}
-              ${aRow('Inventory Days — DIO', 'dio', '1', 'COGS &times; DIO / 365 (Ind AS 2)')}
-              ${aRow('Payable Days — DPO', 'dpo', '1', 'COGS &times; DPO / 365')}
               ${aRow('Short-Term Debt (₹ Cr)', 'stDebt', '5', 'CP / working-capital borrowings &lt; 12m')}
               ${aRow('Long-Term Debt (₹ Cr)', 'ltDebt', '5', 'Term loans / NCDs')}
               ${aRow('Shares Outstanding (Cr)', 'shares', '0.5', 'FV = ₹10/sh &rarr; PUSC = Shares &times; 10')}
@@ -732,6 +730,19 @@
               ${oRow('Net Change in Cash', 'cf_chg', 'CFO + CFI + CFF')}
               ${oRow('Ending Cash Balance', 'cf_end', 'Links back to Balance Sheet Cash', 'ql-tot-row')}
               ${oRow('Free Cash Flow (FCF)', 'cf_fcf', 'CFO &minus; CapEx (feeds Module 4 DCF)', 'ql-tot-row')}
+            </tbody>
+          </table></div>
+        </div>
+        <div class="ql-panel">
+          <div class="ql-sec-hd">E. Extended Working Capital &amp; Par-Value Drivers (All Editable Blue Inputs)</div>
+          <div class="ql-tbl-wrap"><table class="ql-tbl">
+            <thead><tr><th>Extended Driver</th>${yrHd}<th>Linked Balance Sheet Line</th></tr></thead>
+            <tbody>
+              ${aRow('Inventory Days — DIO (Days)', 'dio', '1', 'Drives Inventories = COGS &times; DIO / 365 (Ind AS 2)')}
+              ${aRow('Payable Days — DPO (Days)', 'dpo', '1', 'Drives Accounts Payable = COGS &times; DPO / 365')}
+              ${aRow('Accrued Expenses (% of Revenue)', 'accruedPct', '0.5', 'Drives Accrued Expenses &amp; Provisions')}
+              ${aRow('Deferred Revenue (% of Revenue)', 'defRevPct', '0.5', 'Drives Deferred / Unearned Revenue')}
+              ${aRow('Equity Face Value / Share (₹)', 'faceValue', '1', 'PUSC = Shares &times; Par (&Delta;Par offsets in Reserves, BS = ₹0)')}
             </tbody>
           </table></div>
         </div>`;
@@ -998,8 +1009,8 @@
               <tr><td>Cap 1: Max by 3-Yr Avg Rate</td><td class="num">${outSpan('r3_c1')}</td><td>Rule 3(1)</td><td class="ql-form">PUSC &times; Avg Rate</td></tr>
               <tr><td>Cap 2: 10% Withdrawal (Gross)</td><td class="num">${outSpan('r3_c2g')}</td><td>Rule 3(2)</td><td class="ql-form">1/10 &times; (PUSC + Free Reserves)</td></tr>
               <tr><td>Cap 2: Net of Current-Year Loss</td><td class="num">${outSpan('r3_c2n')}</td><td>Rule 3(3)</td><td class="ql-form">max(0, Cap 2 &minus; CY Loss)</td></tr>
-              <tr><td>Cap 4: Reserve Floor Remaining</td><td class="num">${outSpan('r3_c4')}</td><td>Rule 3(4)</td><td class="ql-form">max(0, FR &minus; 15% of PUSC)</td></tr>
-              <tr class="ql-tot-row"><td><strong>MAX ALLOWED DIVIDEND</strong></td><td class="num">${outSpan('r3_max')}</td><td>Binding Min</td><td class="ql-form">${outSpan('r3_bind')}</td></tr>
+              <tr><td>Cap 4: Remaining Reserves Floor Net of Loss</td><td class="num">${outSpan('r3_c4')}</td><td>Rule 3(4)</td><td class="ql-form">max(0, FR &minus; 15%&times;PUSC &minus; CY Loss)</td></tr>
+              <tr class="ql-tot-row"><td><strong>MAX ALLOWED DIVIDEND</strong></td><td class="num">${outSpan('r3_max')}</td><td>Binding Min</td><td class="ql-form"><span class="ql-badge ok" data-ql-out="r3_bind">—</span></td></tr>
             </tbody>
           </table></div>
           <div id="qlChartM7" class="ql-chart-box" style="margin-top:10px;"></div>
@@ -1023,8 +1034,10 @@
           <div class="ql-tbl-wrap"><table class="ql-tbl">
             <thead><tr><th>Statutory Test</th><th class="num">Input / Result</th><th>Section</th><th>Rule / Threshold</th></tr></thead>
             <tbody>
-              <tr><td>Q11: Current Profit (₹ Cr)</td><td class="num">${inCell('q11Profit', S.q11Profit, '1')}</td><td>Input</td><td class="ql-form">Past Loss = ${inCell('q11PastLoss', S.q11PastLoss, '1', 'style="width:68px"')} · Unprov. Depr = ${inCell('q11UnprovDepr', S.q11UnprovDepr, '1', 'style="width:68px"')}</td></tr>
-              <tr class="ql-tot-row"><td><strong>Q11: Max Profit for Dividend</strong></td><td class="num">${outSpan('ca_q11')}</td><td>Sec 123(1)</td><td class="ql-form">max(0, Profit &minus; Past Loss &minus; Unprov. Depr)</td></tr>
+              <tr><td>Q11: Current-Year Profit After Depr (₹ Cr)</td><td class="num">${inCell('q11Profit', S.q11Profit, '1')}</td><td>Input</td><td class="ql-form">Current-year profit before past loss/depr set-off</td></tr>
+              <tr><td>Q11: Carried-Forward Previous Losses (₹ Cr)</td><td class="num">${inCell('q11PastLoss', S.q11PastLoss, '1')}</td><td>Input</td><td class="ql-form">Accumulated past losses to be set off first</td></tr>
+              <tr><td>Q11: Unprovided Earlier-Year Depr (₹ Cr)</td><td class="num">${inCell('q11UnprovDepr', S.q11UnprovDepr, '1')}</td><td>Input</td><td class="ql-form">Past unprovided depreciation to be set off first</td></tr>
+              <tr class="ql-tot-row"><td><strong>Q11: Max Profit Available for Dividend</strong></td><td class="num">${outSpan('ca_q11')}</td><td>Sec 123(1)</td><td class="ql-form">max(0, Profit &minus; Past Loss &minus; Unprov. Depr)</td></tr>
               <tr><td>Sec 135: 3-Yr Avg Net Profit (₹ Cr)</td><td class="num">${inCell('csrNP3', S.csrNP3, '5')}</td><td>Input</td><td class="ql-form">NW &ge; ₹500Cr OR TO &ge; ₹1,000Cr OR NP &ge; ₹5Cr</td></tr>
               <tr class="ql-tot-row"><td><strong>Mandatory Annual CSR (2%)</strong></td><td class="num">${outSpan('ca_csr')}</td><td>Sec 135(5)</td><td class="ql-form">Ongoing &rarr; 30d Unspent A/c; other &rarr; 6m Sch VII</td></tr>
               <tr><td>Sec 186: 60% Base (PUSC+FR+SP)</td><td class="num">${inCell('s186Base60', S.s186Base60, '10')}</td><td>Input</td><td class="ql-form">100% Base (FR+SP): ${inCell('s186Base100', S.s186Base100, '10', 'style="width:76px"')}</td></tr>
@@ -1087,14 +1100,14 @@
     container.innerHTML = `
       <div class="ql-top">
         <div class="ql-top-left">
-          <div class="kicker">SEBI Grade A &middot; Interactive Spreadsheet Engine (v2 1-to-1)</div>
+          <div class="kicker">SEBI Grade A &middot; Interactive Spreadsheet Engine (v3 1-to-1)</div>
           <h2 class="ql-title">8. Financial &amp; Quant Lab</h2>
           <div class="sub">Blue = Editable Input &middot; Slate = Live Calculated Output &middot; Apex Precision Ltd. + ACT-06 Q10/Q11 pre-loaded.</div>
         </div>
         <div class="ql-top-actions">
           <span id="qlStatusPill" class="ql-status ok">Balance Check: ₹0.00 &middot; DuPont: 0.0%</span>
           <button type="button" class="btn sm" id="qlReset">Reset Defaults</button>
-          <button type="button" class="btn sm" disabled aria-disabled="true" title="Place SEBI_GradeA_Shkreli_Master_Model_v2.xlsx in sebi/data/ to enable download">Download Excel (.xlsx)</button>
+          <a class="btn sm primary" id="qlDlXlsx" href="./data/SEBI_GradeA_Shkreli_Master_Model_v3.xlsx" download="SEBI_GradeA_Shkreli_Master_Model_v3.xlsx">Download Excel (.xlsx)</a>
         </div>
       </div>
       <div class="ql-subnav" role="tablist" id="qlSubnav">
@@ -1330,7 +1343,7 @@
         setOut('r3_c2n', fmtInr(A.cap2Net));
         setOut('r3_c4', fmtInr(A.cap4));
         setOut('r3_max', fmtInr(A.r3Max));
-        setOut('r3_bind', 'Binding: ' + A.r3Binding);
+        setOut('r3_bind', A.r3Binding, 'ql-badge ok');
         const c7 = body.querySelector('#qlChartM7');
         if (c7) c7.innerHTML = svgGroupedBars('Rule 3 Dividend Caps Comparison', ['Rule 3(1) Avg Rate', 'Rule 3(2)/(3) 10%', 'Rule 3(4) 15% Floor', 'Binding Max'], [
           { name: 'Cap (₹ Cr)', vals: [A.cap1, A.cap2Net, A.cap4, A.r3Max], color: '#1B365D' }
