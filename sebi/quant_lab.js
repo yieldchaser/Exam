@@ -1118,17 +1118,29 @@
 
     const body = container.querySelector('#qlBody');
     const statusPill = container.querySelector('#qlStatusPill');
+    const subnav = container.querySelector('#qlSubnav');
+    let outCache = {};
 
-    const setOut = (key, txt, cls) => {
-      body.querySelectorAll(`[data-ql-out="${key}"]`).forEach(el => {
-        el.textContent = txt;
-        if (cls !== undefined) el.className = 'ql-out ' + cls;
+    const buildOutCache = () => {
+      outCache = {};
+      body.querySelectorAll('[data-ql-out]').forEach(el => {
+        const k = el.dataset.qlOut;
+        (outCache[k] = outCache[k] || []).push(el);
       });
     };
+    const setOut = (key, txt, cls) => {
+      const els = outCache[key];
+      if (!els) return;
+      for (let i = 0; i < els.length; i++) {
+        els[i].textContent = txt;
+        if (cls !== undefined) els[i].className = 'ql-out ' + cls;
+      }
+    };
     const setBadgeOut = (key, ok, label) => {
-      body.querySelectorAll(`[data-ql-out="${key}"]`).forEach(el => {
-        el.innerHTML = `<span class="ql-badge ${ok ? 'ok' : 'err'}">${esc(label)}</span>`;
-      });
+      const els = outCache[key];
+      if (!els) return;
+      const html = `<span class="ql-badge ${ok ? 'ok' : 'err'}">${esc(label)}</span>`;
+      for (let i = 0; i < els.length; i++) els[i].innerHTML = html;
     };
 
     function paint() {
@@ -1377,7 +1389,7 @@
       }
     }
 
-    function openMod(mod) {
+    function openMod(mod, scrollTop) {
       activeMod = mod;
       container.querySelectorAll('[data-ql-mod]').forEach(b => {
         const on = b.dataset.qlMod === mod;
@@ -1385,20 +1397,30 @@
         b.setAttribute('aria-pressed', String(on));
       });
       body.innerHTML = renderModShell(mod, S);
+      buildOutCache();
       paint();
+      body.classList.remove('ql-enter');
+      void body.offsetWidth;
+      body.classList.add('ql-enter');
+      if (scrollTop && subnav) {
+        subnav.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
     container.querySelector('#qlSubnav').addEventListener('click', e => {
       const b = e.target.closest('[data-ql-mod]');
-      if (b) openMod(b.dataset.qlMod);
+      if (b) openMod(b.dataset.qlMod, false);
     });
     container.querySelector('#qlReset').addEventListener('click', () => {
       S = makeDefaults();
-      openMod(activeMod);
+      openMod(activeMod, false);
     });
     body.addEventListener('click', e => {
       const g = e.target.closest('[data-ql-go]');
-      if (g) openMod(g.dataset.qlGo);
+      if (g) {
+        e.preventDefault();
+        openMod(g.dataset.qlGo, true);
+      }
     });
     body.addEventListener('input', e => {
       const inp = e.target.closest('[data-ql-path]');
