@@ -1344,7 +1344,15 @@
       title: 'P1 Paper 1: QRE + GA',
       badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
       lines: ['80 Qs · 100m · 60 min (45s/Q)', '+1.25 / −0.3125 (1/4th) · Zero sectional', 'Floor ≥30% · Target 40+ net'],
-      pattern: { qs: '80 Qs (20×4)', marks: '100 marks (1.25m/Q)', time: '60 min (45s/Q)', neg: '+1.25 / −0.3125 (1/4th) · Zero sectional', cutoff: '≥30% (no sectional)', merit: '0.00% (Qualifying)' },
+      pattern: { qs: '80 Qs (20 Quant + 20 Reasoning + 20 English + 20 General/Financial Awareness)', marks: '100 marks (1.25m/Q)', time: '60 min (45s/Q)', neg: '+1.25 / −0.3125 (1/4th) · Zero sectional', cutoff: '≥30% (no sectional)', merit: '0.00% (Qualifying)' },
+      math: {
+        title: 'PASS BARRIER &amp; ACCURACY PAIRS',
+        lines: [
+          'Floor: <strong>&ge; 30.00 / 100</strong> = <strong>24 net correct</strong> (+1.25 right / &minus;0.3125 wrong).',
+          'Clearing pairs: <strong>24R / 0W</strong> (100% = 30.0m) &middot; <strong>27R / 3W</strong> (90% = 32.8m) &middot; <strong>32R / 8W</strong> (80% = 37.5m) &middot; <strong>35R / 15W</strong> (70% = 39.1m).',
+          'Safe target: <strong>45&ndash;50 attempts @ &ge;80%</strong> (~38R / 10W = 44.4m).'
+        ]
+      },
       target: '40+ net Qs (45–52 marks; 99.95% pass odds at 46–48 attempts @ 80%)',
       rule: 'Never let 0%-weight QRE+GA steal Paper 2 study hours. Run 15m/day speed rebuilds and skip slow 4×2 puzzles.',
       brainTarget: 'sebi-p1-qre', portalUrl: '../sebi/#p1', portalLabel: 'Open Phase 1 Paper 1 Mocks'
@@ -1355,6 +1363,17 @@
       badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
       lines: ['50 Qs · 100m · 40 min (48s/Q)', '+2.00 / −0.50 (1/4th) · Floor ≥40%', 'Same 84 topics as P2 Paper 2'],
       pattern: { qs: '50 Qs (2m/Q)', marks: '100 marks', time: '40 min (48s/Q)', neg: '+2.00 / −0.50 (1/4th) · Floor ≥40%', cutoff: '≥40% (80/200 agg.)', merit: '0.00% (Qualifying)' },
+      breakdown: {
+        title: '6 PILLARS COVERED (50 Qs · +2.00 / −0.50)',
+        text: 'Commerce &amp; Accountancy &middot; Management &middot; Finance &middot; Economics &middot; Costing &middot; Companies Act 2013'
+      },
+      math: {
+        title: 'PASS BARRIER &amp; CLEARING MATH',
+        lines: [
+          'Floor: <strong>&ge; 40.00 / 100</strong> = <strong>20 net correct</strong> (+2.00 / &minus;0.50).',
+          'Example clear: <strong>25R / 5W @ 83% = 47.5m</strong> (auto-cleared by Phase 2 Paper 2 prep).'
+        ]
+      },
       target: '70–72 / 100 (auto-cleared by studying the 84 drawers to P2 depth)',
       rule: 'Direct one-liner version (~4.5/10 difficulty) of your exact 84-topic Paper 2 syllabus. Zero separate prep needed.',
       brainTarget: 'sebi-fin', portalUrl: '../sebi/#vault', portalLabel: 'Open 84-Topic Syllabus Grid'
@@ -1375,6 +1394,14 @@
       badge: '28.33% MERIT', badgeCls: 'navy', border: '#1f3a5f', badgeBg: '#eff4f9', badgeInk: '#1f3a5f',
       lines: ['RC 40 + Essay 30 + Précis 30', '100m · 60 min typed · 0 neg', '≥30% floor · Target 70–74/100'],
       pattern: { qs: '3 Tasks (RC, Précis, Essay)', marks: '100 marks (40+30+30)', time: '60 min typed CBT', neg: 'None (0 penalty)', cutoff: '≥30% floor', merit: '28.33% (1/3 of 85%)' },
+      breakdown: {
+        title: '3 SECTIONS &amp; WORD LIMITS',
+        lines: [
+          '<strong>Reading Comprehension (40m):</strong> 5 Qs &times; 8m, 50&ndash;80w each',
+          '<strong>Essay (30m):</strong> 1 of 4 topics, 250&ndash;270w',
+          '<strong>Pr&eacute;cis (30m):</strong> 140&ndash;160w single paragraph + 4&ndash;6w Title'
+        ]
+      },
       target: '70–74 / 100 (UR Top-10 med: 66; stretch: RC 31 + Essay 22 + Précis 21)',
       rule: 'Every 3.53 marks here = 1 final mark. Guard the IBPS Space+Enter bug and stay strictly inside word-count zones.',
       brainTarget: 'sebi-eng', portalUrl: '../sebi/#english', portalLabel: 'Open English Forensics & Mocks'
@@ -1385,6 +1412,17 @@
       badge: '56.67% MERIT', badgeCls: 'accent', border: '#9a3412', badgeBg: '#fdf2ee', badgeInk: '#9a3412',
       lines: ['100 Qs · 100m · 90 min (54s/Q)', '+1.00 / −0.25 (1/4th) · Floor ≥40%', 'Post-2024 pattern · 84 drawers'],
       pattern: { qs: '100 Qs (1m/Q · post-2024)', marks: '100 marks', time: '90 min (54s/Q)', neg: '+1.00 / −0.25 (1/4th) · Floor ≥40%', cutoff: '≥40% (50% P2 agg.)', merit: '56.67% (2/3 of 85%)' },
+      breakdown: {
+        title: '6 PILLARS &amp; DRAWER COUNTS (= 84 DRAWERS)',
+        text: 'Commerce &amp; Accountancy (14) &middot; Management (14) &middot; Finance (16) &middot; Economics (14) &middot; Costing (12) &middot; Companies Act 2013 (14) = <strong>84 Drawers</strong>'
+      },
+      math: {
+        title: 'PASS BARRIER &amp; ACCURACY MATH',
+        lines: [
+          'Floor: <strong>&ge; 40.00 / 100</strong> = <strong>40 net Qs</strong> (+1.00 / &minus;0.25).',
+          'Top-10 Target: <strong>80&ndash;82 / 100</strong> (~<strong>84R / 12W @ 87.5% = 81.0m</strong>).'
+        ]
+      },
       target: '80–82 / 100 (UR Top-10 med: 78.5; AIR 1: 79.25)',
       rule: 'Post-2024 live pattern is 100 Qs / 90m / −0.25 (previously 50 Qs / 40m). Single highest-leverage exam component.',
       brainTarget: 'sebi-fin', portalUrl: '../sebi/#p2', portalLabel: 'Open Paper 2 Full Mock (100 Qs)'
@@ -1405,6 +1443,10 @@
       badge: '15.00% MERIT', badgeCls: 'navy', border: '#1f3a5f', badgeBg: '#eff4f9', badgeInk: '#1f3a5f',
       lines: ['~15–20m Panel + Psychometric', 'DAF / Finance / SEBI Markets', 'UR Top-10 med: 11.50 / 15'],
       pattern: { qs: 'Panel + Psychometric', marks: '15 marks (fixed)', time: '~15–20 min', neg: 'None', cutoff: 'No fixed floor', merit: '15.00% (1m = 1 final)' },
+      breakdown: {
+        title: 'INTERVIEW COMPONENTS',
+        text: 'DAF + Capital Markets/SEBI Current Affairs + Finance/Economy Panel + Psychometric Test (qualifying)'
+      },
       target: '11.5–13.5 / 15 (AIR 1: 13.50/15)',
       rule: '1 interview mark = 1.76 Paper 2 marks = 3.53 English marks. Align DAF, Mech-to-SEBI pitch, and 5 live circulars.',
       brainTarget: 'sebi-int', portalUrl: '../sebi/#interview', portalLabel: 'Open Interview & DAF Prep'
@@ -1506,6 +1548,17 @@
           ? `<div class="sec-box"><div class="sec-lbl">LIVE SYNCED STATUS</div><div style="font-size:12px;">Predictor: <strong>${r.engPracticed}/16</strong> &middot; Mocks: <strong>${r.engMocks}/5</strong> &middot; Best: <strong>${r.engBestText}</strong></div></div>`
           : ''));
 
+    const breakdownHtml = n.breakdown ? `<div class="sec-box">
+        <div class="sec-lbl">${n.breakdown.title}</div>
+        ${n.breakdown.lines
+          ? n.breakdown.lines.map(ln => `<div style="font-size:12px;color:#3f3d38;margin-top:3px;">&bull; ${ln}</div>`).join('')
+          : `<div style="font-size:12px;color:#3f3d38;">${n.breakdown.text}</div>`}
+      </div>` : '';
+    const mathHtml = n.math ? `<div class="sec-box" style="background:#fdfcf9;">
+        <div class="sec-lbl">${n.math.title}</div>
+        ${n.math.lines.map(ln => `<div style="font-size:12px;color:#3f3d38;margin-top:3px;">&bull; ${ln}</div>`).join('')}
+      </div>` : '';
+
     insp.innerHTML = `
       <div class="crumb">SEBI Grade A &rsaquo; Exam Map</div>
       <div class="ins-title">${n.title}</div>
@@ -1521,6 +1574,8 @@
           <div class="xm-kv"><div class="xm-kv-k">Final Merit</div><div class="xm-kv-v">${n.pattern.merit}</div></div>
         </div>
       </div>
+      ${breakdownHtml}
+      ${mathHtml}
       ${liveRow}
       <div class="sec-box">
         <div class="sec-lbl">TARGET SCORE</div>
