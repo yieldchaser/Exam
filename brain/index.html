@@ -1343,8 +1343,8 @@
       id: 'XM-P1P1', col: 0, x: 18, y: 58, w: 214, h: 112,
       title: 'P1 Paper 1: QRE + GA',
       badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
-      lines: ['80 Qs · 100m · 60 min (45s/Q)', '−0.3125 neg · Zero sectional', 'Floor ≥30% · Target 40+ net'],
-      pattern: { qs: '80 Qs (20×4)', marks: '100 marks (1.25m/Q)', time: '60 min (45s/Q)', neg: '−0.3125 (1/4th)', cutoff: '≥30% (no sectional)', merit: '0.00% (Qualifying)' },
+      lines: ['80 Qs · 100m · 60 min (45s/Q)', '+1.25 / −0.3125 (1/4th) · Zero sectional', 'Floor ≥30% · Target 40+ net'],
+      pattern: { qs: '80 Qs (20×4)', marks: '100 marks (1.25m/Q)', time: '60 min (45s/Q)', neg: '+1.25 / −0.3125 (1/4th) · Zero sectional', cutoff: '≥30% (no sectional)', merit: '0.00% (Qualifying)' },
       target: '40+ net Qs (45–52 marks; 99.95% pass odds at 46–48 attempts @ 80%)',
       rule: 'Never let 0%-weight QRE+GA steal Paper 2 study hours. Run 15m/day speed rebuilds and skip slow 4×2 puzzles.',
       brainTarget: 'sebi-p1-qre', portalUrl: '../sebi/#p1', portalLabel: 'Open Phase 1 Paper 1 Mocks'
@@ -1353,8 +1353,8 @@
       id: 'XM-P1P2', col: 0, x: 18, y: 214, w: 214, h: 112,
       title: 'P1 Paper 2: 6-Pillar MCQs',
       badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
-      lines: ['50 Qs · 100m · 40 min (48s/Q)', '−0.50 neg · Floor ≥40%', 'Same 84 topics as P2 Paper 2'],
-      pattern: { qs: '50 Qs (2m/Q)', marks: '100 marks', time: '40 min (48s/Q)', neg: '−0.50 (1/4th)', cutoff: '≥40% (80/200 agg.)', merit: '0.00% (Qualifying)' },
+      lines: ['50 Qs · 100m · 40 min (48s/Q)', '+2.00 / −0.50 (1/4th) · Floor ≥40%', 'Same 84 topics as P2 Paper 2'],
+      pattern: { qs: '50 Qs (2m/Q)', marks: '100 marks', time: '40 min (48s/Q)', neg: '+2.00 / −0.50 (1/4th) · Floor ≥40%', cutoff: '≥40% (80/200 agg.)', merit: '0.00% (Qualifying)' },
       target: '70–72 / 100 (auto-cleared by studying the 84 drawers to P2 depth)',
       rule: 'Direct one-liner version (~4.5/10 difficulty) of your exact 84-topic Paper 2 syllabus. Zero separate prep needed.',
       brainTarget: 'sebi-fin', portalUrl: '../sebi/#vault', portalLabel: 'Open 84-Topic Syllabus Grid'
@@ -1383,8 +1383,8 @@
       id: 'XM-P2P2', col: 2, x: 514, y: 214, w: 232, h: 112,
       title: 'P2 Paper 2: 6-Pillar MCQs',
       badge: '56.67% MERIT', badgeCls: 'accent', border: '#9a3412', badgeBg: '#fdf2ee', badgeInk: '#9a3412',
-      lines: ['100 Qs · 100m · 90 min (54s/Q)', '−0.25 neg · Floor ≥40%', 'Post-2024 pattern · 84 drawers'],
-      pattern: { qs: '100 Qs (1m/Q · post-2024)', marks: '100 marks', time: '90 min (54s/Q)', neg: '−0.25 (1/4th)', cutoff: '≥40% (50% P2 agg.)', merit: '56.67% (2/3 of 85%)' },
+      lines: ['100 Qs · 100m · 90 min (54s/Q)', '+1.00 / −0.25 (1/4th) · Floor ≥40%', 'Post-2024 pattern · 84 drawers'],
+      pattern: { qs: '100 Qs (1m/Q · post-2024)', marks: '100 marks', time: '90 min (54s/Q)', neg: '+1.00 / −0.25 (1/4th) · Floor ≥40%', cutoff: '≥40% (50% P2 agg.)', merit: '56.67% (2/3 of 85%)' },
       target: '80–82 / 100 (UR Top-10 med: 78.5; AIR 1: 79.25)',
       rule: 'Post-2024 live pattern is 100 Qs / 90m / −0.25 (previously 50 Qs / 40m). Single highest-leverage exam component.',
       brainTarget: 'sebi-fin', portalUrl: '../sebi/#p2', portalLabel: 'Open Paper 2 Full Mock (100 Qs)'
@@ -1516,7 +1516,7 @@
           <div class="xm-kv"><div class="xm-kv-k">Questions</div><div class="xm-kv-v">${n.pattern.qs}</div></div>
           <div class="xm-kv"><div class="xm-kv-k">Marks</div><div class="xm-kv-v">${n.pattern.marks}</div></div>
           <div class="xm-kv"><div class="xm-kv-k">Time &amp; Pace</div><div class="xm-kv-v">${n.pattern.time}</div></div>
-          <div class="xm-kv"><div class="xm-kv-k">Neg. Marking</div><div class="xm-kv-v">${n.pattern.neg}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Marking</div><div class="xm-kv-v">${n.pattern.neg}</div></div>
           <div class="xm-kv"><div class="xm-kv-k">Cutoff Floor</div><div class="xm-kv-v">${n.pattern.cutoff}</div></div>
           <div class="xm-kv"><div class="xm-kv-k">Final Merit</div><div class="xm-kv-v">${n.pattern.merit}</div></div>
         </div>
