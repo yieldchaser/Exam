@@ -110,6 +110,37 @@
     border-radius: 7px; text-decoration: none; font-size: 12.5px; font-weight: 700; color: var(--ink); background: var(--surface);
   }
   .act-link.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  /* SEBI-only view switcher, merit strip & Exam Map styles (zero effect on UPSC mode) */
+  #sebiViewSwitch, #sebiMeritStrip { display: none; }
+  body.sebi-mode #sebiViewSwitch { display: inline-flex; gap: 4px; align-items: center; }
+  body.sebi-mode.sebi-map-active #sebiMeritStrip {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 8px 12px; margin-bottom: 10px;
+  }
+  body.sebi-mode.sebi-map-active .ctrl-bar { display: none; }
+  body.sebi-mode.sebi-map-active #canvasBox { display: none; }
+  #examMapBox { display: none; }
+  body.sebi-mode.sebi-map-active #examMapBox { display: block; }
+  .merit-pill {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 8px; border: 1px solid var(--border); border-radius: 999px;
+    background: var(--surface); color: var(--ink); font-size: 11px; font-weight: 700; white-space: nowrap;
+  }
+  .merit-pill.zero { background: #f7f4ee; color: #57534e; border-color: #d6d1c7; }
+  .merit-pill.navy { background: #eff4f9; color: #1f3a5f; border-color: #bfcfe0; }
+  .merit-pill.accent { background: #fdf2ee; color: #9a3412; border-color: #e6c3b5; }
+  .merit-pill.ok { background: #eef7f0; color: #15803d; border-color: #bddcc6; }
+  .xm-kv-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 6px;
+  }
+  .xm-kv {
+    border: 1px solid var(--border); border-radius: 6px; background: #fff; padding: 6px 8px; min-width: 0;
+  }
+  .xm-kv-k { font-size: 10px; font-weight: 700; text-transform: uppercase; color: #57534e; }
+  .xm-kv-v { font-size: 12px; font-weight: 700; color: var(--ink); margin-top: 1px; overflow-wrap: anywhere; }
+  .xm-node { cursor: pointer; }
+  .xm-node:hover rect.xm-card { stroke: #1f3a5f; stroke-width: 2; }
   svg text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 </style>
 </head>
@@ -130,9 +161,13 @@
 <div class="wrap">
   <div class="head-card">
     <div>
-      <div id="examFlipBar" style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
+      <div id="examFlipBar" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
         <button type="button" id="flipUpsc" class="pill active">UPSC CSE 2028 (343)</button>
         <button type="button" id="flipSebi" class="pill">SEBI Grade A (91)</button>
+        <span id="sebiViewSwitch" aria-label="SEBI Brain view mode">
+          <button type="button" id="btnViewBrain" class="pill active">Syllabus Brain</button>
+          <button type="button" id="btnViewMap" class="pill">Exam Map</button>
+        </span>
       </div>
       <h1 id="brainTitle">UPSC CSE 2028 Hybrid Knowledge Brain</h1>
       <div class="head-sub" id="brainSub">Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs &middot; Click nodes to expand, inspect, or jump</div>
@@ -156,6 +191,20 @@
     <button class="pill" data-f="BRIDGES" id="pillBridges">Cross-Paper Bridges</button>
   </div>
 
+  <div id="sebiMeritStrip" aria-label="SEBI Final Merit Weightage Breakdown">
+    <span style="font-size:11px;font-weight:800;color:#1f3a5f;text-transform:uppercase;margin-right:2px;">Final Merit Weights:</span>
+    <span class="merit-pill zero">P1 QRE+GA: 0%</span>
+    <span style="color:#57534e;font-weight:700;">+</span>
+    <span class="merit-pill navy">P2 English: 28.33%</span>
+    <span style="color:#57534e;font-weight:700;">+</span>
+    <span class="merit-pill accent">P2 6-Pillar Core: 56.67%</span>
+    <span style="color:#57534e;font-weight:700;">+</span>
+    <span class="merit-pill navy">P3 Interview: 15.00%</span>
+    <span style="color:#57534e;font-weight:700;">=</span>
+    <span class="merit-pill ok">100.00%</span>
+    <span style="font-size:11px;color:#57534e;margin-left:auto;">Click any stage box to inspect &amp; jump &rarr;</span>
+  </div>
+
   <div class="main-grid">
     <div class="canvas-box" id="canvasBox">
       <div class="canvas-tools">
@@ -170,6 +219,20 @@
         <span><strong style="color:#1f3a5f;">&#9679;</strong> Lv 3-4</span>
         <span><strong style="color:#15803d;">&#9679;</strong> Lv 5</span>
         <span>&mdash; Core &middot; -- Extra &middot; <span style="color:#9a3412;">-- Synapse Arc</span></span>
+      </div>
+    </div>
+
+    <div class="canvas-box" id="examMapBox">
+      <div class="canvas-tools">
+        <button class="btn" id="xmIn">+</button>
+        <button class="btn" id="xmOut">-</button>
+        <button class="btn" id="xmReset">Reset View</button>
+      </div>
+      <svg id="examMapSvg" width="100%" height="100%" style="cursor:grab;touch-action:none;"></svg>
+      <div class="legend-strip">
+        <span><strong style="color:#78716c;">&#9632;</strong> Qualifying (0%)</span>
+        <span><strong style="color:#1f3a5f;">&#9632;</strong> P2 English (28.33%) / Interview (15%)</span>
+        <span><strong style="color:#9a3412;">&#9632;</strong> P2 Core (56.67%) &amp; Auto-Clear Synapse</span>
       </div>
     </div>
 
@@ -218,36 +281,52 @@
   function buildSebiDataset(raw) {
     const byId = {};
     const reg = (o) => { byId[o.id] = o; return o; };
+    const ENG_BP = {
+      'ENG-RC': '5 subjective Qs × 8m (50–80w each). Answer S1 directly + 2 paraphrased passage points + 1 passage figure/mechanism. Zero outside knowledge. Target 31/40.',
+      'ENG-ES': '1 of 4 topics · 250–270w (never >300w). 4-Para Executive Formula: P1 Context+Thesis (45–50w) / P2 Core Case (75–80w) / P3 Counter-Risks (75–80w) / P4 Way Forward (50–55w). Target 22/30.',
+      'ENG-PR': '1 passage ~450–500w → 140–160w single paragraph + 4–6w noun-phrase Title. 3rd-person, zero opinion, zero 6+ word verbatim copy. Target 21/30.',
+      'ENG-UI': '0–20m RC → 20–35m Précis → 35–55m Essay → 55–60m Word-Count & Proofread Audit (live coach variant: RC 20m / Précis 18m / Essay 20m / 2m sweep). Never hit Space+Enter; use arrows/PgDn.'
+    };
     const branches = (raw.branches || []).map(br => {
+      const brQual = !!br.is_qualifying;
+      const brRef = !!br.is_reference;
       const kids = (br.children || []).map(ch => {
         const isEng = String(ch.id || '').startsWith('ENG');
         const isInt = String(ch.id || '').startsWith('INT');
-        const dUrl = isEng
-          ? '../sebi/#english'
-          : (ch.vault_jump
-            ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
-            : (isInt ? '../sebi/#interview' : `../sebi/#topic=${encodeURIComponent(ch.id)}`));
+        const isQual = !!(ch.qualifying || brQual);
+        const isRef = !!(ch.reference || brRef);
+        const dUrl = ch.vault_jump
+          ? String(ch.vault_jump).replace(/^\/Exam\/sebi\//, '../sebi/')
+          : (isEng ? '../sebi/#english' : (isInt ? '../sebi/#interview' : `../sebi/#topic=${encodeURIComponent(ch.id)}`));
         const anchors = [];
         if (ch.key_hook) anchors.push(ch.key_hook);
         if (ch.upsc_overlap && ch.upsc_overlap !== 'None') anchors.push(`Cross-Exam Overlap: ${ch.upsc_overlap}`);
         if (ch.q_type) anchors.push(`Question Type: ${ch.q_type}`);
+        const nonTrackable = isQual || isRef;
         return reg({
           id: ch.id,
           label: ch.short_label ? `${ch.id}: ${ch.short_label}` : (ch.label || ch.id),
-          paper: 'SEBI',
+          paper: isQual ? 'P1-QRE' : (isRef ? 'TOOL' : 'SEBI'),
           pillar: ch.pillar || br.label,
-          storeKey: 'sebi_quant_os_v1',
-          storeId: ch.id,
-          core: !!ch.is_high_roi,
+          storeKey: nonTrackable ? null : 'sebi_quant_os_v1',
+          storeId: nonTrackable ? null : ch.id,
+          core: nonTrackable ? false : !!ch.is_high_roi,
+          qualifying: isQual,
+          reference: isRef,
+          meritPill: ch.merit_pill || (isQual ? '0% Merit' : (isRef ? 'Tool' : '')),
           yield: ch.tier === 'S' ? 25 : (ch.tier === 'A' ? 16 : 10),
-          quota: `${ch.tier ? 'Tier ' + ch.tier : 'SEBI'}${ch.q_type ? ' · ' + ch.q_type : ''}${ch.upsc_overlap && ch.upsc_overlap !== 'None' ? ' · ' + ch.upsc_overlap : ''}`,
+          quota: `${isQual ? '0% Final Merit · ' : ''}${ch.tier ? (ch.tier === 'Qual' ? 'Qualifying' : (ch.tier === 'Tool' ? 'Reference' : 'Tier ' + ch.tier)) : 'SEBI'}${ch.q_type ? ' · ' + ch.q_type : ''}${ch.upsc_overlap && ch.upsc_overlap !== 'None' ? ' · ' + ch.upsc_overlap : ''}`,
           anchors,
           summary: ch.label || '',
           blueprint: isEng
-            ? '18 min RC (40m) → 18 min Précis (30m, 30–36% of the passage + title) → 19 min Essay (30m, 250–270w) → 5 min Proofread · Keep spellcheck off and avoid Space+Enter.'
-            : (isInt
-              ? '15% of the final score. The panel tests clear reasoning on markets, SEBI\'s recent decisions, your degree and your motives. Practise aloud, then check the points in the SEBI Hub.'
-              : 'Bounded 6-Pillar MCQ (100 Qs, -0.25 neg) · Lock Tier S concepts + numerical formulas + Companies Act day/penalty traps.'),
+            ? (ENG_BP[ch.id] || '60 min typed CBT · RC 40m + Essay 30m + Précis 30m · Zero negative marking.')
+            : (isQual
+              ? 'Phase 1 Gatekeeper (0% Final Merit): 80 Qs, 100 marks, 60 min (45s/Q), −0.3125 neg, zero sectional cutoff, ≥30% floor (target 40+ net Qs).'
+              : (isRef
+                ? 'Interactive reference tool supporting the 84 Paper 2 syllabus drawers. Zero extra syllabus added.'
+                : (isInt
+                  ? '15.00% of Final Merit. The panel tests clear reasoning on markets, SEBI\'s recent decisions, your degree and your motives. Practise aloud, then check the points in the SEBI Hub.'
+                  : 'Bounded 6-Pillar MCQ (post-2024: 100 Qs, 90 min, −0.25 neg) · Also auto-clears Phase 1 Paper 2 (50 Qs, 40 min, −0.50 neg).'))),
           dossierUrl: dUrl,
           arenaPrompt: `[SEBI ${ch.pillar || ''}] ${ch.short_label || ch.label}`,
           arenaDur: isEng ? 1800 : 420
@@ -256,9 +335,12 @@
       return reg({
         id: br.id,
         label: br.label,
-        paper: 'SEBI',
-        core: true,
-        yield: 45,
+        paper: brQual ? 'P1-QRE' : (brRef ? 'TOOL' : 'SEBI'),
+        core: !(brQual || brRef),
+        qualifying: brQual,
+        reference: brRef,
+        meritPill: (br.merit && br.merit.pill) || (brQual ? '0% Merit' : (brRef ? 'Tools' : '')),
+        yield: brQual || brRef ? 22 : 45,
         merit: br.merit,
         quota: br.meta || `${kids.length} topics`,
         children: kids
@@ -281,7 +363,7 @@
       }
       return { source: b.from, target: b.to, label: b.label };
     });
-    return { tree, nodesById: byId, edges };
+    return { tree, nodesById: byId, edges, raw };
   }
 
   const STORE_KEYS = [
@@ -358,7 +440,7 @@
     const pct = leaves.length ? Math.round((mastered / leaves.length) * 100) : 0;
     document.getElementById('globalMastery').textContent = `${pct}% Mastery (${mastered}/${leaves.length})`;
     document.getElementById('pillAll').textContent = activeExam === 'sebi'
-      ? `All (${leaves.length})`
+      ? `All (${leaves.length} + 6)`
       : `All (${Object.keys(BY_ID).length - 1})`;
   }
 
@@ -499,7 +581,9 @@
     Object.values(posMap).forEach(p => {
       const nd = p.node;
       const lvl = getMastery(nd);
-      const fill = nd.storeKey ? masteryColor(lvl) : '#1f3a5f';
+      const fill = nd.storeKey
+        ? masteryColor(lvl)
+        : (activeExam === 'sebi' && nd.qualifying ? '#a8a29e' : (activeExam === 'sebi' && nd.reference ? '#64748b' : '#1f3a5f'));
       const r = Math.min(11, Math.max(5.5, Math.sqrt((nd.yield || 20) / 5) + 4));
       const isSel = nd.id === selectedId;
       const dash = nd.core === false ? 'stroke-dasharray="3 2"' : '';
@@ -647,10 +731,14 @@
 
   function getBrainTextbooks(nd, crumbs) {
     if (activeExam === 'sebi') {
-      const sOut = [['SEBI 6-Pillar Study Vault PDF', '../sebi/docs/03_SEBI_Paper2_6_Pillar_Master_Study_Vault.pdf']];
-      if ((nd.label || '').toLowerCase().includes('phase 2 english') || String(nd.id || '').startsWith('ENG')) {
+      if (nd.reference || nd.id === 'sebi-tools') return '';
+      const isP1 = nd.qualifying || nd.id === 'sebi-p1-qre';
+      const sOut = isP1
+        ? [['SEBI Quant Audit v1–v5 PDF', '../sebi/docs/01_SEBI_Quant_Audit_v1_to_v5_Master_Report.pdf']]
+        : [['SEBI 6-Pillar Study Vault PDF', '../sebi/docs/03_SEBI_Paper2_6_Pillar_Master_Study_Vault.pdf']];
+      if (!isP1 && ((nd.label || '').toLowerCase().includes('phase 2 english') || String(nd.id || '').startsWith('ENG'))) {
         sOut.push(['Phase 2 English Syntax Engine PDF', '../sebi/docs/04_SEBI_Phase2_Descriptive_English_Syntax_Engine.pdf']);
-      } else {
+      } else if (!isP1) {
         sOut.push(['SEBI Quant Audit v1–v5 PDF', '../sebi/docs/01_SEBI_Quant_Audit_v1_to_v5_Master_Report.pdf']);
       }
       return `<div class="sec-box"><div class="sec-lbl">SEBI STUDY DOCUMENTS</div><div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">${sOut.map(([l, u]) => `<a class="btn" style="text-decoration:none;font-size:11px;padding:4px 8px;" href="${u}" target="_blank" rel="noopener">${l} &rarr;</a>`).join('')}</div></div>`;
@@ -710,8 +798,25 @@
   // SEBI mode only: how much of the final score a branch carries.
   function meritHtml(nd) {
     if (activeExam !== 'sebi') return '';
-    if (nd.id !== 'ROOT') return nd.merit ? `<div class="sec-box"><div class="sec-lbl">SHARE OF FINAL SCORE: ${nd.merit.share}</div><div style="font-size:12.5px;">${nd.merit.note}</div></div>` : '';
-    return `<div class="sec-box"><div class="sec-lbl">WHAT DECIDES YOUR FINAL RANK</div>${TREE.children.filter(c => c.merit).map(c => `<div style="display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:2px 0;"><span>${c.label.split(' · ')[0].replace(/ \(\d+\)$/, '')}</span><strong>${c.merit.share.replace('about ', '~')}</strong></div>`).join('')}<div style="font-size:12px;color:#57534e;margin-top:6px;">Phase 1 is qualifying only and adds nothing. Paper 2 is fixed at 56.67% in all; its split by pillar is the average of the last two papers.</div></div>`;
+    if (nd.id !== 'ROOT') {
+      if (!nd.merit) return '';
+      const cls = nd.qualifying ? 'zero' : (nd.reference ? 'zero' : (nd.id === 'sebi-eng' || nd.id === 'sebi-int' ? 'navy' : 'accent'));
+      return `<div class="sec-box"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;"><span class="sec-lbl" style="margin:0;">FINAL MERIT WEIGHT</span><span class="merit-pill ${cls}">${nd.merit.pill || nd.merit.share}</span></div><div style="font-size:12.5px;">${nd.merit.note}</div></div>`;
+    }
+    const p2Rows = TREE.children.filter(c => c.merit && !c.qualifying && !c.reference && c.id !== 'sebi-eng' && c.id !== 'sebi-int');
+    return `<div class="sec-box">
+      <div class="sec-lbl">OFFICIAL FINAL MERIT FORMULA (= 100.00%)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 8px;">
+        <span class="merit-pill zero">P1 QRE+GA: 0%</span>
+        <span class="merit-pill navy">P2 English: 28.33%</span>
+        <span class="merit-pill accent">P2 6-Pillar: 56.67%</span>
+        <span class="merit-pill navy">P3 Interview: 15.00%</span>
+        <span class="merit-pill ok">= 100.00%</span>
+      </div>
+      <div style="font-size:11px;font-weight:700;color:#57534e;margin:6px 0 3px;">56.67% Paper 2 split (avg. of last 2 papers):</div>
+      ${p2Rows.map(c => `<div style="display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:1.5px 0;"><span>${c.label.split(' · ')[0].replace(/ \(\d+\)$/, '')}</span><strong>${c.merit.share.replace('about ', '~')}</strong></div>`).join('')}
+      <div style="font-size:11.5px;color:#57534e;margin-top:6px;">Phase 1 (QRE+GA and P1 Paper 2) is qualifying only and adds 0% to final merit.</div>
+    </div>`;
   }
 
   // SEBI mode only: live read-only readiness rollup synced from localStorage['sebi_quant_os_v1'].
@@ -775,18 +880,39 @@
     if (activeExam !== 'sebi' || !nd) return '';
     const isRoot = nd.id === 'ROOT';
     const isEng = nd.id === 'sebi-eng' || String(nd.id || '').startsWith('ENG-');
-    if (!isRoot && !isEng) return '';
+    const isP1 = nd.id === 'sebi-p1-qre' || String(nd.id || '').startsWith('P1-');
+    if (!isRoot && !isEng && !isP1) return '';
     const r = getSebiReadiness();
     const chipStyle = 'display:inline-block;padding:1px 6px;border:1px solid #d6d1c7;border-radius:999px;font-size:10.5px;font-weight:700;background:#fff;white-space:nowrap;';
     const rowBoxStyle = 'padding:7px 8px;border:1px solid #d6d1c7;border-radius:6px;background:#fff;margin-top:6px;min-width:0;';
     const linkStyle = 'display:inline-block;margin-top:5px;padding:4px 8px;border:1px solid #d6d1c7;border-radius:6px;background:#f7f4ee;color:#1f3a5f;text-decoration:none;font-size:11px;font-weight:700;';
+
+    if (isP1) {
+      return `<div class="sec-box" style="border:1px solid #d6d1c7;background:#fdfcf9;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span class="sec-lbl" style="margin:0;">QUALIFYING READINESS</span>
+          <span class="merit-pill zero">0% Merit</span>
+        </div>
+        <div style="${rowBoxStyle}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">Best P1 Paper 1 Mock</span>
+            <span style="${chipStyle}color:${r.p1Color};">${r.p1Badge}</span>
+          </div>
+          <div style="font-size:12px;color:#3f3d38;margin-top:2px;">Score: <strong>${r.p1BestText}</strong> (Pass &ge;30 &middot; Safe &ge;45)</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:5px;">
+            <a href="../sebi/#p1" style="${linkStyle};margin-top:0;">Open P1 Mocks &rarr;</a>
+            <a href="../sebi/#p1drills" style="${linkStyle};margin-top:0;">Speed Drills &rarr;</a>
+          </div>
+        </div>
+      </div>`;
+    }
 
     if (isRoot) {
       return `<div class="sec-box" style="border:1px solid #d6d1c7;background:#fdfcf9;">
         <div class="sec-lbl">LIVE EXAM READINESS (SYNCED)</div>
         <div style="${rowBoxStyle}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span style="font-size:11.5px;font-weight:700;color:#141414;">P1 Paper 1 (Qualifying)</span>
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">P1 Paper 1 (0% Merit)</span>
             <span style="${chipStyle}color:${r.p1Color};">${r.p1Badge}</span>
           </div>
           <div style="font-size:12px;color:#3f3d38;margin-top:2px;">Best Mock: <strong>${r.p1BestText}</strong></div>
@@ -794,7 +920,7 @@
         </div>
         <div style="${rowBoxStyle}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span style="font-size:11.5px;font-weight:700;color:#141414;">Paper 2 (6 Pillars)</span>
+            <span style="font-size:11.5px;font-weight:700;color:#141414;">Paper 2 (6 Pillars · 56.67%)</span>
             <span style="${chipStyle}color:#1f3a5f;">${r.p2Mastered}/${r.p2Total} Mastered</span>
           </div>
           <div style="font-size:12px;color:#3f3d38;margin-top:2px;">Topics at Lv 4&ndash;5 across ACC&ndash;ACT</div>
@@ -865,9 +991,17 @@
         const weak01 = trackable.filter(x => getMastery(x) <= 1).length;
         const coreCnt = trackable.filter(x => x.core !== false).length;
         const pct = Math.round((mastered45 / total) * 100);
+        const extraSep = (activeExam === 'sebi' && nd.id === 'ROOT') ? (() => {
+          const r = getSebiReadiness();
+          return `<div style="margin-top:7px;padding-top:6px;border-top:1px solid var(--border);font-size:11.5px;color:#3f3d38;display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;justify-content:space-between;"><span>Paper 2 Core (84 drawers &middot; 56.67%)</span><strong>${r.p2Mastered} / ${r.p2Total}</strong></div>
+            <div style="display:flex;justify-content:space-between;"><span>Qualifying QRE+GA (4 areas)</span><span class="merit-pill zero" style="padding:1px 6px;font-size:10px;">0% Merit</span></div>
+            <div style="display:flex;justify-content:space-between;"><span>Tools (Quant Lab &amp; Cheat Sheet)</span><strong>2 refs</strong></div>
+          </div>`;
+        })() : '';
         rollupHtml = `
         <div class="sec-box">
-          <div class="sec-lbl">BRANCH MASTERY ROLLUP</div>
+          <div class="sec-lbl">${activeExam === 'sebi' && nd.id === 'ROOT' ? 'MERIT-BEARING MASTERY ROLLUP (91)' : 'BRANCH MASTERY ROLLUP'}</div>
           <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;">
             <span>Mastered (Lv 4&ndash;5): <strong>${mastered45} / ${total}</strong></span>
             <span style="color:var(--primary);font-weight:700;">${pct}%</span>
@@ -878,7 +1012,22 @@
           <div style="display:flex;justify-content:space-between;font-size:12px;color:#3f3d38;">
             <span>Weakest (Lv 0&ndash;1): <strong style="color:var(--accent);">${weak01}</strong></span>
             <span>High-ROI Core: <strong>${coreCnt}</strong></span>
+          </div>${extraSep}
+        </div>`;
+      } else if (activeExam === 'sebi' && nd.qualifying) {
+        rollupHtml = `
+        <div class="sec-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+            <span class="sec-lbl" style="margin:0;">QUALIFYING GATEKEEPER (EXCLUDED FROM 84/91)</span>
+            <span class="merit-pill zero">0% Merit</span>
           </div>
+          <div style="font-size:12.5px;color:#3f3d38;">4 areas tracked separately so QRE+GA never distorts your 84-drawer Paper 2 core count.</div>
+        </div>`;
+      } else if (activeExam === 'sebi' && nd.reference) {
+        rollupHtml = `
+        <div class="sec-box">
+          <div class="sec-lbl">STUDY TOOLS &amp; REFERENCE (0% EXTRA SYLLABUS)</div>
+          <div style="font-size:12.5px;color:#3f3d38;">Live tools linked directly to the 84 Paper 2 drawers: <strong>${desc.length}</strong> modules.</div>
         </div>`;
       } else {
         rollupHtml = `
@@ -888,14 +1037,25 @@
         </div>`;
       }
 
+      const brAtlas = (activeExam === 'sebi' && nd.id === 'sebi-p1-qre')
+        ? { url: '../sebi/#p1', label: 'Open Phase 1 Paper 1 Mocks &rarr;' }
+        : (activeExam === 'sebi' && nd.id === 'sebi-eng'
+          ? { url: '../sebi/#english', label: 'Open English Forensics &rarr;' }
+          : (activeExam === 'sebi' && nd.id === 'sebi-int'
+            ? { url: '../sebi/#interview', label: 'Open Interview Prep &rarr;' }
+            : (activeExam === 'sebi' && nd.id === 'sebi-tools'
+              ? { url: '../sebi/#lab', label: 'Open Financial &amp; Quant Lab &rarr;' }
+              : atlas)));
+
       insp.innerHTML = `
         <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
         <div class="ins-title">${nd.label}</div>
+        ${nd.meritPill ? `<div style="margin-bottom:6px;"><span class="merit-pill ${nd.qualifying || nd.reference ? 'zero' : (nd.id === 'sebi-eng' || nd.id === 'sebi-int' ? 'navy' : 'accent')}">${nd.meritPill}</span></div>` : ''}
         ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
         ${meritHtml(nd)}${sebiReadinessHtml(nd)}${rollupHtml}
         ${tbHtml}
         <div class="act-row">
-          <a class="act-link primary" href="${atlas.url}">${atlas.label}</a>
+          <a class="act-link primary" href="${brAtlas.url}">${brAtlas.label}</a>
         </div>
       `;
       insp.scrollTop = 0;
@@ -909,9 +1069,20 @@
       : '<div>Topic framework ready.</div>';
 
     const isSebiEngNode = activeExam === 'sebi' && String(nd.id || '').startsWith('ENG-');
+    const sebiBtnLbl = nd.dossierUrl && nd.dossierUrl.includes('#topic=')
+      ? 'Open Study Notes &amp; MCQs'
+      : (nd.dossierUrl && nd.dossierUrl.includes('#p1drills')
+        ? 'Open Quant Speed Drills'
+        : (nd.dossierUrl && nd.dossierUrl.includes('#p1')
+          ? 'Open Phase 1 Paper 1 Mocks'
+          : (nd.dossierUrl && nd.dossierUrl.includes('#lab')
+            ? 'Open Financial &amp; Quant Lab'
+            : (nd.dossierUrl && nd.dossierUrl.includes('#sheet')
+              ? 'Open Last-48h Cheat Sheet'
+              : 'Open in SEBI Hub'))));
     const stickyActions = (nd.dossierUrl && !isSebiEngNode) ? (activeExam === 'sebi' ? `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
-        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">${nd.dossierUrl.includes('#topic=') ? 'Open Study Notes &amp; MCQs' : 'Open in SEBI Hub'} &rarr;</a>
+        <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">${sebiBtnLbl} &rarr;</a>
       </div>` : `
       <div style="position:sticky;top:-14px;z-index:5;background:#ffffff;padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap;">
         <a class="act-link primary" style="flex:1;min-width:130px;padding:7px 8px;font-size:12px;" href="${nd.dossierUrl}">Open Full Dossier &rarr;</a>
@@ -940,6 +1111,7 @@
     insp.innerHTML = `
       <div class="crumb">${crumbs.join(' &rsaquo; ')}</div>
       <div class="ins-title">${nd.label}</div>
+      ${nd.meritPill ? `<div style="margin-bottom:6px;"><span class="merit-pill ${nd.qualifying || nd.reference ? 'zero' : 'accent'}">${nd.meritPill}</span></div>` : ''}
       ${nd.quota ? `<div class="quota-tag">${nd.quota}</div>` : ''}
       ${sebiReadinessHtml(nd)}
       ${stickyActions}
@@ -1029,9 +1201,11 @@
   document.getElementById('zReset').onclick = () => { renderTree(); fitView(); };
 
   document.getElementById('btnCollapseAll').onclick = () => {
+    if (activeExam === 'sebi' && sebiView === 'map') switchSebiView('brain');
     expanded.clear(); expanded.add('ROOT'); renderTree(); fitView();
   };
   document.getElementById('btnExpandCore').onclick = () => {
+    if (activeExam === 'sebi' && sebiView === 'map') switchSebiView('brain');
     activeFilter = 'CORE';
     document.querySelectorAll('.ctrl-bar .pill').forEach(x => x.classList.toggle('active', x.dataset.f === 'CORE'));
     expanded.clear(); expanded.add('ROOT');
@@ -1093,12 +1267,19 @@
     document.getElementById('flipSebi').classList.toggle('active', mode === 'sebi');
     document.getElementById('brainTitle').textContent = mode === 'sebi' ? 'SEBI Grade A Hybrid Knowledge Brain' : 'UPSC CSE 2028 Hybrid Knowledge Brain';
     document.getElementById('brainSub').textContent = mode === 'sebi'
-      ? 'ACTIVE PRIMARY SPRINT 2026–27 · Eligibility cleared · 125 General seats (~52 UR) · 8 branches, 91 nodes'
+      ? '10 branches · 91 merit nodes (84 P2 + 4 Eng + 3 Int) + 4 QRE+GA (0% Merit) + 2 Tools'
       : 'Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs · Click nodes to expand, inspect, or jump';
     document.getElementById('bSearch').placeholder = mode === 'sebi'
-      ? 'Press / to search 91 SEBI nodes, sections (Sec 68, Sec 123), formulas (DuPont, EOQ), thinkers...'
+      ? 'Press / to search 97 SEBI nodes (QRE, English, 84 P2 topics, Lab, Cheat Sheet)...'
       : 'Press / to search topics, thinkers, Articles, SC cases (e.g., Kesavananda, Bandura)...';
     document.getElementById('pillBridges').textContent = mode === 'sebi' ? 'Cross-Exam Bridges' : 'Cross-Paper Bridges';
+
+    if (mode !== 'sebi') {
+      sebiView = 'brain';
+      document.body.classList.remove('sebi-map-active');
+      document.getElementById('btnViewBrain').classList.add('active');
+      document.getElementById('btnViewMap').classList.remove('active');
+    }
 
     activeFilter = 'ALL';
     document.querySelectorAll('.ctrl-bar .pill').forEach(x => x.classList.toggle('active', x.dataset.f === 'ALL'));
@@ -1111,8 +1292,314 @@
     updateGlobalMastery();
     renderTree();
     fitView();
-    renderInspector('ROOT');
+    if (mode === 'sebi' && sebiView === 'map') {
+      renderExamMap();
+      fitExamMap();
+      renderExamMapInspector(selectedXmId);
+    } else {
+      renderInspector('ROOT');
+    }
   }
+
+  // ===== SEBI-ONLY INTERACTIVE EXAM MAP (ZERO EFFECT ON UPSC MODE) =====
+  let sebiView = 'brain';
+  let selectedXmId = 'XM-P2P2';
+  let xmTx = 20, xmTy = 20, xmScale = 0.72;
+  const xmSvg = document.getElementById('examMapSvg');
+
+  const XM_NODES = [
+    {
+      id: 'XM-P1P1', col: 0, x: 18, y: 58, w: 214, h: 112,
+      title: 'P1 Paper 1: QRE + GA',
+      badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
+      lines: ['80 Qs · 100m · 60 min (45s/Q)', '−0.3125 neg · Zero sectional', 'Floor ≥30% · Target 40+ net'],
+      pattern: { qs: '80 Qs (20×4)', marks: '100 marks (1.25m/Q)', time: '60 min (45s/Q)', neg: '−0.3125 (1/4th)', cutoff: '≥30% (no sectional)', merit: '0.00% (Qualifying)' },
+      target: '40+ net Qs (45–52 marks; 99.95% pass odds at 46–48 attempts @ 80%)',
+      rule: 'Never let 0%-weight QRE+GA steal Paper 2 study hours. Run 15m/day speed rebuilds and skip slow 4×2 puzzles.',
+      brainTarget: 'sebi-p1-qre', portalUrl: '../sebi/#p1', portalLabel: 'Open Phase 1 Paper 1 Mocks'
+    },
+    {
+      id: 'XM-P1P2', col: 0, x: 18, y: 214, w: 214, h: 112,
+      title: 'P1 Paper 2: 6-Pillar MCQs',
+      badge: '0% MERIT', badgeCls: 'zero', border: '#a8a29e', badgeBg: '#f7f4ee', badgeInk: '#57534e',
+      lines: ['50 Qs · 100m · 40 min (48s/Q)', '−0.50 neg · Floor ≥40%', 'Same 84 topics as P2 Paper 2'],
+      pattern: { qs: '50 Qs (2m/Q)', marks: '100 marks', time: '40 min (48s/Q)', neg: '−0.50 (1/4th)', cutoff: '≥40% (80/200 agg.)', merit: '0.00% (Qualifying)' },
+      target: '70–72 / 100 (auto-cleared by studying the 84 drawers to P2 depth)',
+      rule: 'Direct one-liner version (~4.5/10 difficulty) of your exact 84-topic Paper 2 syllabus. Zero separate prep needed.',
+      brainTarget: 'sebi-fin', portalUrl: '../sebi/#vault', portalLabel: 'Open 84-Topic Syllabus Grid'
+    },
+    {
+      id: 'XM-GATE1', col: 1, x: 278, y: 136, w: 190, h: 112,
+      title: 'Phase 1 Clear',
+      badge: 'GATEKEEPER', badgeCls: 'zero', border: '#78716c', badgeBg: '#f7f4ee', badgeInk: '#44403c',
+      lines: ['≥30% P1 + ≥40% P2', '≥40% Aggregate (80/200)', 'Marks dropped after screening'],
+      pattern: { qs: '130 Qs total', marks: '200 marks', time: '100 min combined', neg: '1/4th each paper', cutoff: '30% P1 · 40% P2 · 80/200 agg.', merit: '0.00% (Screening Gate)' },
+      target: '115–124 / 200 (safe margin without over-studying QRE)',
+      rule: '30 + 40 = 70 FAILS the 80/200 aggregate bar. Let Paper 2 carry the extra buffer (e.g., 45 P1 + 70 P2 = 115).',
+      brainTarget: 'sebi-p1-qre', portalUrl: '../sebi/#audit', portalLabel: 'Open Phase 1 & Cutoff Audit'
+    },
+    {
+      id: 'XM-P2P1', col: 2, x: 514, y: 58, w: 232, h: 112,
+      title: 'P2 Paper 1: Descriptive Eng.',
+      badge: '28.33% MERIT', badgeCls: 'navy', border: '#1f3a5f', badgeBg: '#eff4f9', badgeInk: '#1f3a5f',
+      lines: ['RC 40 + Essay 30 + Précis 30', '100m · 60 min typed · 0 neg', '≥30% floor · Target 70–74/100'],
+      pattern: { qs: '3 Tasks (RC, Précis, Essay)', marks: '100 marks (40+30+30)', time: '60 min typed CBT', neg: 'None (0 penalty)', cutoff: '≥30% floor', merit: '28.33% (1/3 of 85%)' },
+      target: '70–74 / 100 (UR Top-10 med: 66; stretch: RC 31 + Essay 22 + Précis 21)',
+      rule: 'Every 3.53 marks here = 1 final mark. Guard the IBPS Space+Enter bug and stay strictly inside word-count zones.',
+      brainTarget: 'sebi-eng', portalUrl: '../sebi/#english', portalLabel: 'Open English Forensics & Mocks'
+    },
+    {
+      id: 'XM-P2P2', col: 2, x: 514, y: 214, w: 232, h: 112,
+      title: 'P2 Paper 2: 6-Pillar MCQs',
+      badge: '56.67% MERIT', badgeCls: 'accent', border: '#9a3412', badgeBg: '#fdf2ee', badgeInk: '#9a3412',
+      lines: ['100 Qs · 100m · 90 min (54s/Q)', '−0.25 neg · Floor ≥40%', 'Post-2024 pattern · 84 drawers'],
+      pattern: { qs: '100 Qs (1m/Q · post-2024)', marks: '100 marks', time: '90 min (54s/Q)', neg: '−0.25 (1/4th)', cutoff: '≥40% (50% P2 agg.)', merit: '56.67% (2/3 of 85%)' },
+      target: '80–82 / 100 (UR Top-10 med: 78.5; AIR 1: 79.25)',
+      rule: 'Post-2024 live pattern is 100 Qs / 90m / −0.25 (previously 50 Qs / 40m). Single highest-leverage exam component.',
+      brainTarget: 'sebi-fin', portalUrl: '../sebi/#p2', portalLabel: 'Open Paper 2 Full Mock (100 Qs)'
+    },
+    {
+      id: 'XM-GATE2', col: 3, x: 798, y: 20, w: 234, h: 112,
+      title: 'Phase 2 Shortlist',
+      badge: 'TOP 3× PANEL', badgeCls: 'navy', border: '#1f3a5f', badgeBg: '#eff4f9', badgeInk: '#1f3a5f',
+      lines: ['1/3 P1 + 2/3 P2 (Min 50%)', 'UR Actual ~66.50 / 100', 'Top ~3× vacancies → Interview'],
+      pattern: { qs: 'Written Aggregate', marks: '100 scaled (→ 85%)', time: 'Weighted 1/3 + 2/3', neg: 'As per P2 Paper 2', cutoff: 'Min 50% (UR ~66.50)', merit: '85.00% of Final Merit' },
+      target: '76–79 / 100 Written Aggregate (AIR 1–10 trajectory)',
+      rule: 'Written aggregate accounts for 85% of final rank. Reaching 77+ written locks in Top-10 safety even with average interview.',
+      brainTarget: 'ROOT', portalUrl: '../sebi/#audit', portalLabel: 'Open Cutoff & Score Simulator'
+    },
+    {
+      id: 'XM-INT', col: 3, x: 798, y: 156, w: 234, h: 112,
+      title: 'Phase 3: Interview',
+      badge: '15.00% MERIT', badgeCls: 'navy', border: '#1f3a5f', badgeBg: '#eff4f9', badgeInk: '#1f3a5f',
+      lines: ['~15–20m Panel + Psychometric', 'DAF / Finance / SEBI Markets', 'UR Top-10 med: 11.50 / 15'],
+      pattern: { qs: 'Panel + Psychometric', marks: '15 marks (fixed)', time: '~15–20 min', neg: 'None', cutoff: 'No fixed floor', merit: '15.00% (1m = 1 final)' },
+      target: '11.5–13.5 / 15 (AIR 1: 13.50/15)',
+      rule: '1 interview mark = 1.76 Paper 2 marks = 3.53 English marks. Align DAF, Mech-to-SEBI pitch, and 5 live circulars.',
+      brainTarget: 'sebi-int', portalUrl: '../sebi/#interview', portalLabel: 'Open Interview & DAF Prep'
+    },
+    {
+      id: 'XM-FINAL', col: 3, x: 798, y: 292, w: 234, h: 112,
+      title: 'Final Merit (100.00%)',
+      badge: '85% P2 + 15% IV', badgeCls: 'ok', border: '#15803d', badgeBg: '#eef7f0', badgeInk: '#15803d',
+      lines: ['0% P1 + 28.33% Eng + 56.67% P2', '+ 15.00% Interview = 100.00%', 'UR ~69.3–70.3 · AIR 1–10: 76+'],
+      pattern: { qs: '4 Merit Components', marks: '100.00% Final Score', time: 'Full 2026–27 Cycle', neg: '—', cutoff: 'UR ~69.3–70.3 (70.286)', merit: '100.00% Total' },
+      target: '76.0–79.5+ Final (2025–26 AIR 1: 76.825)',
+      rule: '125 General seats (~52 UR) announced 23 Dec 2026. Study the 84 drawers deep, drill English, cruise past Phase 1.',
+      brainTarget: 'ROOT', portalUrl: '../sebi/#strategy', portalLabel: 'Open Sprint Roadmap & Docs'
+    }
+  ];
+  const XM_BY_ID = Object.fromEntries(XM_NODES.map(n => [n.id, n]));
+  const XM_EDGES = [
+    { d: 'M232,114 C256,114 254,174 278,174', color: '#78716c', w: 1.5 },
+    { d: 'M232,270 C256,270 254,210 278,210', color: '#78716c', w: 1.5 },
+    { d: 'M468,174 C492,174 490,114 514,114', color: '#1f3a5f', w: 1.6 },
+    { d: 'M468,210 C492,210 490,270 514,270', color: '#9a3412', w: 1.8 },
+    { d: 'M746,114 C772,114 772,66 798,66', color: '#1f3a5f', w: 1.6 },
+    { d: 'M746,270 C772,270 772,88 798,88', color: '#9a3412', w: 1.8 },
+    { d: 'M915,132 L915,156', color: '#1f3a5f', w: 1.6 },
+    { d: 'M915,268 L915,292', color: '#15803d', w: 1.8 },
+    { d: 'M746,286 C774,286 770,348 798,348', color: '#9a3412', w: 1.3, dash: '4 3' }
+  ];
+
+  function renderExamMap() {
+    const colHdrs = [
+      [125, 'COLUMN 1 · PHASE 1 SCREENING (0% MERIT)'],
+      [373, 'COLUMN 2 · GATE'],
+      [630, 'COLUMN 3 · PHASE 2 MAINS (85.00%)'],
+      [915, 'COLUMN 4 · INTERVIEW & MERIT']
+    ];
+    let s = `<defs>
+      <marker id="xmArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#57534e"/></marker>
+      <marker id="xmArrSyn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#9a3412"/></marker>
+    </defs><g id="xmVp" transform="translate(${xmTx},${xmTy}) scale(${xmScale})">`;
+
+    colHdrs.forEach(([x, lbl]) => {
+      s += `<text x="${x}" y="10" text-anchor="middle" font-size="9.5" font-weight="800" fill="#57534e" letter-spacing="0.04em">${lbl}</text>`;
+    });
+
+    XM_EDGES.forEach(e => {
+      s += `<path d="${e.d}" fill="none" stroke="${e.color}" stroke-width="${e.w}" ${e.dash ? `stroke-dasharray="${e.dash}"` : ''} marker-end="url(#xmArr)" opacity="0.88"/>`;
+    });
+
+    // Prominent highlighted Synapse Edge linking P1 Paper 2 <-> P2 Paper 2
+    s += `<path d="M125,326 C125,428 630,428 630,326" fill="none" stroke="#9a3412" stroke-width="2.2" stroke-dasharray="7 5" marker-start="url(#xmArrSyn)" marker-end="url(#xmArrSyn)"/>
+      <rect x="242" y="394" width="272" height="24" rx="12" fill="#fdfcf9" stroke="#9a3412" stroke-width="1.2"/>
+      <text x="378" y="410" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">Same 84-Topic Syllabus (Auto-Clear)</text>`;
+
+    XM_NODES.forEach(n => {
+      const isSel = n.id === selectedXmId;
+      const bw = Math.min(n.w - 20, Math.max(72, n.badge.length * 6.7 + 16));
+      const safeTitle = n.title.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+      s += `<g class="xm-node" data-xmid="${n.id}">
+        <rect class="xm-card" x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="9" fill="#ffffff" stroke="${isSel ? '#9a3412' : n.border}" stroke-width="${isSel ? 2.6 : 1.2}"/>
+        <rect x="${n.x + 10}" y="${n.y + 10}" width="${bw}" height="18" rx="9" fill="${n.badgeBg}" stroke="${n.border}" stroke-width="1"/>
+        <text x="${n.x + 10 + bw / 2}" y="${n.y + 22.5}" text-anchor="middle" font-size="9.2" font-weight="800" fill="${n.badgeInk}">${n.badge}</text>
+        <text x="${n.x + 10}" y="${n.y + 47}" font-size="12.5" font-weight="700" fill="#141414">${safeTitle}</text>
+        ${n.lines.map((ln, idx) => `<text x="${n.x + 10}" y="${n.y + 66 + idx * 16}" font-size="10.8" fill="#57534e">${ln.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</text>`).join('')}
+      </g>`;
+    });
+
+    s += `</g>`;
+    xmSvg.innerHTML = s;
+  }
+
+  function fitExamMap() {
+    const box = document.getElementById('examMapBox').getBoundingClientRect();
+    const w = box.width || 720, h = box.height || 520;
+    const minX = 4, maxX = 1046, minY = -8, maxY = 434;
+    const gw = maxX - minX, gh = maxY - minY;
+    xmScale = Math.min(1.12, Math.max(0.28, Math.min((w - 24) / gw, (h - 76) / gh)));
+    xmTx = (w - gw * xmScale) / 2 - minX * xmScale;
+    xmTy = Math.max(46, (h - gh * xmScale) / 2 - minY * xmScale);
+    const vp = document.getElementById('xmVp');
+    if (vp) vp.setAttribute('transform', `translate(${xmTx},${xmTy}) scale(${xmScale})`);
+  }
+
+  function renderExamMapInspector(xmId) {
+    const n = XM_BY_ID[xmId];
+    if (!n) return;
+    const r = getSebiReadiness();
+    const insp = document.getElementById('cmdInspector');
+    const liveRow = (xmId === 'XM-P1P1' || xmId === 'XM-GATE1')
+      ? `<div class="sec-box"><div class="sec-lbl">LIVE SYNCED STATUS</div><div style="font-size:12px;">Best P1 Paper 1 Mock: <strong>${r.p1BestText}</strong> (${r.p1Badge})</div></div>`
+      : ((xmId === 'XM-P1P2' || xmId === 'XM-P2P2')
+        ? `<div class="sec-box"><div class="sec-lbl">LIVE SYNCED STATUS</div><div style="font-size:12px;">Paper 2 Core Mastered (Lv 4&ndash;5): <strong>${r.p2Mastered} / ${r.p2Total}</strong> drawers</div></div>`
+        : (xmId === 'XM-P2P1'
+          ? `<div class="sec-box"><div class="sec-lbl">LIVE SYNCED STATUS</div><div style="font-size:12px;">Predictor: <strong>${r.engPracticed}/16</strong> &middot; Mocks: <strong>${r.engMocks}/5</strong> &middot; Best: <strong>${r.engBestText}</strong></div></div>`
+          : ''));
+
+    insp.innerHTML = `
+      <div class="crumb">SEBI Grade A &rsaquo; Exam Map</div>
+      <div class="ins-title">${n.title}</div>
+      <div style="margin-bottom:8px;"><span class="merit-pill ${n.badgeCls}">${n.badge}</span></div>
+      <div class="sec-box">
+        <div class="sec-lbl">EXACT EXAM PATTERN</div>
+        <div class="xm-kv-grid">
+          <div class="xm-kv"><div class="xm-kv-k">Questions</div><div class="xm-kv-v">${n.pattern.qs}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Marks</div><div class="xm-kv-v">${n.pattern.marks}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Time &amp; Pace</div><div class="xm-kv-v">${n.pattern.time}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Neg. Marking</div><div class="xm-kv-v">${n.pattern.neg}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Cutoff Floor</div><div class="xm-kv-v">${n.pattern.cutoff}</div></div>
+          <div class="xm-kv"><div class="xm-kv-k">Final Merit</div><div class="xm-kv-v">${n.pattern.merit}</div></div>
+        </div>
+      </div>
+      ${liveRow}
+      <div class="sec-box">
+        <div class="sec-lbl">TARGET SCORE</div>
+        <div style="font-size:12.5px;font-weight:700;color:#141414;">${n.target}</div>
+      </div>
+      <div class="sec-box">
+        <div class="sec-lbl">TACTICAL RULE</div>
+        <div style="font-size:12.5px;color:#3f3d38;">${n.rule}</div>
+      </div>
+      <div class="act-row">
+        <button type="button" class="act-link primary" id="xmGoBrain" style="cursor:pointer;width:100%;">Inspect in Syllabus Brain &rarr;</button>
+        <a class="act-link" href="${n.portalUrl}">${n.portalLabel} &rarr;</a>
+      </div>
+    `;
+    insp.scrollTop = 0;
+    const gb = document.getElementById('xmGoBrain');
+    if (gb) {
+      gb.onclick = () => {
+        switchSebiView('brain');
+        if (n.brainTarget && BY_ID[n.brainTarget]) {
+          expanded.add('ROOT');
+          expanded.add(n.brainTarget);
+          expandTo(n.brainTarget);
+          fitView();
+        }
+      };
+    }
+  }
+
+  function switchSebiView(view) {
+    if (activeExam !== 'sebi') return;
+    sebiView = view === 'map' ? 'map' : 'brain';
+    document.body.classList.toggle('sebi-map-active', sebiView === 'map');
+    document.getElementById('btnViewBrain').classList.toggle('active', sebiView === 'brain');
+    document.getElementById('btnViewMap').classList.toggle('active', sebiView === 'map');
+    if (sebiView === 'map') {
+      renderExamMap();
+      fitExamMap();
+      renderExamMapInspector(selectedXmId);
+    } else {
+      renderTree();
+      fitView();
+      renderInspector(selectedId);
+    }
+  }
+
+  let xmDrag = false, xmSx = 0, xmSy = 0, xmLx = 0, xmLy = 0, xmDist = 0, xmRaf = 0;
+  xmSvg.addEventListener('click', ev => {
+    if (xmDist >= 5) return;
+    const g = ev.target.closest('.xm-node');
+    if (!g) return;
+    selectedXmId = g.dataset.xmid;
+    renderExamMap();
+    renderExamMapInspector(selectedXmId);
+  });
+  xmSvg.addEventListener('mousedown', e => {
+    xmDrag = true; xmSx = xmLx = e.clientX; xmSy = xmLy = e.clientY; xmDist = 0; xmSvg.style.cursor = 'grabbing';
+  });
+  window.addEventListener('mouseup', () => { xmDrag = false; xmSvg.style.cursor = 'grab'; });
+  window.addEventListener('mousemove', e => {
+    if (!xmDrag) return;
+    xmDist = Math.hypot(e.clientX - xmSx, e.clientY - xmSy);
+    xmTx += e.clientX - xmLx; xmTy += e.clientY - xmLy; xmLx = e.clientX; xmLy = e.clientY;
+    if (!xmRaf) {
+      xmRaf = requestAnimationFrame(() => {
+        xmRaf = 0;
+        const vp = document.getElementById('xmVp');
+        if (vp) vp.setAttribute('transform', `translate(${xmTx},${xmTy}) scale(${xmScale})`);
+      });
+    }
+  });
+  function xmZoomAt(factor, cx, cy) {
+    const ns = Math.min(2.2, Math.max(0.24, xmScale * factor));
+    xmTx = cx - (cx - xmTx) * (ns / xmScale);
+    xmTy = cy - (cy - xmTy) * (ns / xmScale);
+    xmScale = ns;
+    const vp = document.getElementById('xmVp');
+    if (vp) vp.setAttribute('transform', `translate(${xmTx},${xmTy}) scale(${xmScale})`);
+  }
+  xmSvg.addEventListener('wheel', e => {
+    e.preventDefault();
+    const r = xmSvg.getBoundingClientRect();
+    xmZoomAt(e.deltaY < 0 ? 1.12 : 0.89, e.clientX - r.left, e.clientY - r.top);
+  }, { passive: false });
+  document.getElementById('xmIn').onclick = () => {
+    const r = document.getElementById('examMapBox').getBoundingClientRect();
+    xmZoomAt(1.18, (r.width || 720) / 2, (r.height || 520) / 2);
+  };
+  document.getElementById('xmOut').onclick = () => {
+    const r = document.getElementById('examMapBox').getBoundingClientRect();
+    xmZoomAt(0.85, (r.width || 720) / 2, (r.height || 520) / 2);
+  };
+  document.getElementById('xmReset').onclick = () => { renderExamMap(); fitExamMap(); };
+
+  let xmTouches = [];
+  const readXmTouches = e => {
+    const r = xmSvg.getBoundingClientRect();
+    return Array.from(e.touches).slice(0, 2).map(t => ({ x: t.clientX - r.left, y: t.clientY - r.top }));
+  };
+  xmSvg.addEventListener('touchstart', e => { xmTouches = readXmTouches(e); }, { passive: true });
+  xmSvg.addEventListener('touchend', e => { xmTouches = readXmTouches(e); }, { passive: true });
+  xmSvg.addEventListener('touchmove', e => {
+    e.preventDefault();
+    const now = readXmTouches(e);
+    if (now.length === xmTouches.length && now.length) {
+      const mid = p => p.length > 1 ? { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 } : p[0];
+      const a = mid(xmTouches), b = mid(now);
+      xmTx += b.x - a.x; xmTy += b.y - a.y;
+      const gap = p => Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
+      xmZoomAt(now.length > 1 ? gap(now) / Math.max(1, gap(xmTouches)) : 1, b.x, b.y);
+    }
+    xmTouches = now;
+  }, { passive: false });
+
+  document.getElementById('btnViewBrain').onclick = () => switchSebiView('brain');
+  document.getElementById('btnViewMap').onclick = () => switchSebiView('map');
 
   // SEBI mode only: pick up saves made in /sebi/ while this page was open or cached.
   function syncSebi() {
@@ -1121,8 +1608,12 @@
     refreshStoreCache();
     if (JSON.stringify(storeCache['sebi_quant_os_v1']) === before) return;
     updateGlobalMastery();
-    renderTree();
-    renderInspector(selectedId);
+    if (sebiView === 'map') {
+      renderExamMapInspector(selectedXmId);
+    } else {
+      renderTree();
+      renderInspector(selectedId);
+    }
   }
   window.addEventListener('storage', e => { if (e.key === 'sebi_quant_os_v1' || e.key === null) syncSebi(); });
   window.addEventListener('pageshow', syncSebi);
@@ -1158,8 +1649,11 @@
   fitView();
   renderInspector('ROOT');
 
-  if (new URLSearchParams(window.location.search).get('exam') === 'sebi') {
-    setExam('sebi').catch(err => alert(err.message));
+  const bootParams = new URLSearchParams(window.location.search);
+  if (bootParams.get('exam') === 'sebi') {
+    setExam('sebi').then(() => {
+      if (bootParams.get('view') === 'map') switchSebiView('map');
+    }).catch(err => alert(err.message));
   }
 })();
 </script>

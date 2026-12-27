@@ -1,12 +1,153 @@
 {
   "id": "sebi-root",
   "title": "SEBI Grade A Hybrid Knowledge Brain",
-  "subtitle": "ACTIVE PRIMARY SPRINT 2026–27 · 125 General seats (~52 UR) · Collapsible Syllabus Tree + Cross-Exam UPSC Synapse Arcs · Click nodes to expand, inspect, or jump",
-  "target_badge": "Active Sprint 2026–27 · Target 80–82+ Paper 2 / 76.0–79.5+ Final (Top-10 UR)",
+  "subtitle": "0% P1 QRE+GA + 28.33% P2 English + 56.67% P2 6-Pillar Core (84) + 15.00% Interview = 100.00%",
+  "target_badge": "Target 80–82+ Paper 2 · 70–74 English · 76.0–79.5+ Final (Top-10 UR)",
   "total_nodes": 91,
   "high_roi_count": 63,
   "storage_key": "sebi_quant_os_v1",
   "branches": [
+    {
+      "id": "sebi-p1-qre",
+      "label": "Phase 1 Paper 1: QRE + Financial GA (4) · 0% Merit",
+      "is_qualifying": true,
+      "paper_group": "P1",
+      "merit": {
+        "share": "0% Merit",
+        "pct": 0,
+        "pill": "0% Merit",
+        "note": "Gatekeeper only — 80 Qs, 100 marks, 60 min (45s/Q), −0.3125 neg (1/4th of 1.25m), zero sectional cutoff, ≥30% floor (target 40+ net Qs / 45–52 marks). Marks dropped after Phase 1."
+      },
+      "meta": "80 Qs · 100m · 60 min · ≥30% floor · 0% Final Merit (Gatekeeper Only)",
+      "children": [
+        {
+          "id": "P1-QA",
+          "label": "P1-QA Quantitative Aptitude (20 Qs · Target 10 net)",
+          "short_label": "Quantitative Aptitude",
+          "pillar": "Phase 1 QRE + GA",
+          "tier": "Qual",
+          "is_high_roi": false,
+          "qualifying": true,
+          "merit_pill": "0% Merit",
+          "upsc_overlap": "UPSC-CSAT",
+          "q_type": "Qualifying MCQ (20 Qs)",
+          "key_hook": "Target 10 net Qs in ~18m: Quadratic Eq, Number Series, Simplification, Data Interpretation (Table/Caselet), and Class-10 Arithmetic. Skip slow caselets on Pass 1.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#p1drills"
+        },
+        {
+          "id": "P1-RS",
+          "label": "P1-RS Reasoning Ability (20 Qs · Target 10 net)",
+          "short_label": "Reasoning Ability",
+          "pillar": "Phase 1 QRE + GA",
+          "tier": "Qual",
+          "is_high_roi": false,
+          "qualifying": true,
+          "merit_pill": "0% Merit",
+          "upsc_overlap": "UPSC-CSAT",
+          "q_type": "Qualifying MCQ (20 Qs)",
+          "key_hook": "Target 10 net Qs: grab 8 misc Qs first (Syllogism, Inequalities, Coding-Decoding, Blood Relations), then 1 clean Puzzle/Seating set. Skip >90s traps.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#p1"
+        },
+        {
+          "id": "P1-EN",
+          "label": "P1-EN English Objective (20 Qs · Target 14 net)",
+          "short_label": "English Objective",
+          "pillar": "Phase 1 QRE + GA",
+          "tier": "Qual",
+          "is_high_roi": false,
+          "qualifying": true,
+          "merit_pill": "0% Merit",
+          "upsc_overlap": "UPSC-CSAT",
+          "q_type": "Qualifying MCQ (20 Qs)",
+          "key_hook": "Highest accuracy-per-minute buffer (target 14 net in ~12m): direct factual RC, Cloze/Double Fillers, Error Spotting, and Para Jumbles.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#p1"
+        },
+        {
+          "id": "P1-GA",
+          "label": "P1-GA General & Financial Awareness (20 Qs · Target 6 net)",
+          "short_label": "General & Financial GA",
+          "pillar": "Phase 1 QRE + GA",
+          "tier": "Qual",
+          "is_high_roi": false,
+          "qualifying": true,
+          "merit_pill": "0% Merit",
+          "upsc_overlap": "UPSC-Econ",
+          "q_type": "Qualifying MCQ (20 Qs)",
+          "key_hook": "Target 6 net in ~5m rapid sweep: SEBI/RBI circulars, Budget & Economic Survey, banking & capital-market GA. Review Jan–Mar 2027 current affairs pre-exam.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#p1"
+        }
+      ]
+    },
+    {
+      "id": "sebi-eng",
+      "label": "Phase 2 Paper 1: Descriptive English (4) · 28.33% Merit",
+      "paper_group": "P2-ENG",
+      "merit": {
+        "share": "28.33%",
+        "pct": 28.33,
+        "pill": "28.33% Merit",
+        "note": "Fixed: 1/3 of 85% Written Mains (28.33% exact). 100 marks, 60 min typed CBT, 0 negative marking, ≥30% cutoff. Target 70–74/100 (stretch 74/100)."
+      },
+      "meta": "100m · 60 min Typed · 0 neg · ≥30% cutoff · Target 74/100 (live coach: 70–74)",
+      "children": [
+        {
+          "id": "ENG-RC",
+          "label": "ENG-RC Reading Comprehension — 40 Marks (Target 31/40)",
+          "short_label": "RC 40m (5×8m)",
+          "pillar": "Descriptive English",
+          "tier": "S",
+          "is_high_roi": true,
+          "upsc_overlap": "UPSC-CSAT",
+          "q_type": "Typed (5 Qs × 8m)",
+          "key_hook": "5 subjective Qs × 8m (50–80w each). Answer S1 directly + paraphrase strictly from passage + 1 passage figure/mechanism; zero outside knowledge. Target 31/40.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#english"
+        },
+        {
+          "id": "ENG-ES",
+          "label": "ENG-ES Essay Writing — 30 Marks (Target 22/30)",
+          "short_label": "Essay 30m (250–270w)",
+          "pillar": "Descriptive English",
+          "tier": "S",
+          "is_high_roi": true,
+          "upsc_overlap": "UPSC-Essay",
+          "q_type": "Typed (1 of 4 topics)",
+          "key_hook": "250–270w strict window. 4-Para Executive Formula: Context+Thesis / Core Case / Counter-Risks / Way Forward. Never exceed 300w. Target 22/30.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#english"
+        },
+        {
+          "id": "ENG-PR",
+          "label": "ENG-PR Précis Writing — 30 Marks (Target 21/30)",
+          "short_label": "Précis 30m (140–160w)",
+          "pillar": "Descriptive English",
+          "tier": "S",
+          "is_high_roi": true,
+          "upsc_overlap": "UPSC-Essay",
+          "q_type": "Typed (1 para + Title)",
+          "key_hook": "~450–500w passage → 140–160w single paragraph + 4–6w noun-phrase Title. 3rd-person, zero opinion, zero 6+ word verbatim copy. Target 21/30.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#english"
+        },
+        {
+          "id": "ENG-UI",
+          "label": "ENG-UI 60-Min Exam Protocol & IBPS Guard",
+          "short_label": "60-Min Protocol",
+          "pillar": "Descriptive English",
+          "tier": "S",
+          "is_high_roi": true,
+          "upsc_overlap": "None",
+          "q_type": "Execution Protocol",
+          "key_hook": "0–20m RC → 20–35m Précis → 35–55m Essay → 55–60m Word-Count & Proofread Audit (live coach variant: 20/18/20/2m). Never hit Space+Enter; use arrows/PgDn.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#english"
+        }
+      ]
+    },
     {
       "id": "sebi-acc",
       "label": "Commerce & Accountancy (14) · ~8% merit",
@@ -198,8 +339,11 @@
       ],
       "merit": {
         "share": "about 8%",
-        "note": "17 of 100 Paper 2 questions in 2024 and 12 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "17 of 100 Paper 2 questions in 2024 and 12 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~8% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
       "id": "sebi-mgt",
@@ -392,8 +536,11 @@
       ],
       "merit": {
         "share": "about 11%",
-        "note": "18 of 100 Paper 2 questions in 2024 and 20 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "18 of 100 Paper 2 questions in 2024 and 20 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~11% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
       "id": "sebi-fin",
@@ -612,8 +759,11 @@
       ],
       "merit": {
         "share": "about 14%",
-        "note": "18 of 100 Paper 2 questions in 2024 and 31 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "18 of 100 Paper 2 questions in 2024 and 31 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~14% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
       "id": "sebi-eco",
@@ -806,8 +956,11 @@
       ],
       "merit": {
         "share": "about 7.5%",
-        "note": "16 of 100 Paper 2 questions in 2024 and 10 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "16 of 100 Paper 2 questions in 2024 and 10 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~7.5% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
       "id": "sebi-cst",
@@ -974,8 +1127,11 @@
       ],
       "merit": {
         "share": "about 8%",
-        "note": "12 of 100 Paper 2 questions in 2024 and 16 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "12 of 100 Paper 2 questions in 2024 and 16 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~8% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
       "id": "sebi-act",
@@ -1168,76 +1324,60 @@
       ],
       "merit": {
         "share": "about 8.5%",
-        "note": "19 of 100 Paper 2 questions in 2024 and 11 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise."
-      }
+        "note": "19 of 100 Paper 2 questions in 2024 and 11 in 2025–26. Each Paper 2 mark is worth 0.57 of a final mark. The mix changes every year, so this is an average, not a promise.",
+        "pill": "~8.5% Merit"
+      },
+      "paper_group": "P2-CORE",
+      "p2_auto_clear": true
     },
     {
-      "id": "sebi-eng",
-      "label": "Phase 2 English · ~28.5% merit",
-      "meta": "18m RC + 18m Précis + 19m Essay + 5m Proofread | 60 min Typed",
-      "color": "#0F766E",
+      "id": "sebi-tools",
+      "label": "Paper 2 Tools: Quant Lab & Cheat Sheet (2) · Reference",
+      "is_reference": true,
+      "paper_group": "TOOLS",
+      "merit": {
+        "share": "Reference",
+        "pct": 0,
+        "pill": "Tools",
+        "note": "Interactive calculators and print-ready formula sheet backing the 84 Paper 2 topics. Zero extra syllabus added to the 84-drawer count."
+      },
+      "meta": "Tab 8 Financial & Quant Lab (8 modules) + Tab 7 Last-48h Cheat Sheet (832 rules)",
       "children": [
         {
-          "id": "ENG-RC",
-          "label": "ENG-RC Reading Comprehension (40m, 18 min FIRST)",
-          "short_label": "RC 40m Engine",
-          "pillar": "Descriptive English",
-          "tier": "S",
-          "is_high_roi": true,
-          "upsc_overlap": "UPSC-CSAT",
-          "q_type": "Typed",
-          "key_hook": "Do FIRST. 5 Qs × 35–55w: 1-sentence claim + 1-sentence paraphrased evidence.",
-          "mastery_level": 0,
-          "vault_jump": "../sebi/#arena"
-        },
-        {
-          "id": "ENG-ES",
-          "label": "ENG-ES Essay 4-Block PESTLE Engine (30m, 19 min, 250–270w)",
-          "short_label": "Essay 30m Engine",
-          "pillar": "Descriptive English",
-          "tier": "S",
-          "is_high_roi": true,
-          "upsc_overlap": "UPSC-Essay",
-          "q_type": "Typed",
-          "key_hook": "Hook+Thesis (45–55w) -> Drivers (75–85w) -> Risks/Regulator (75–85w) -> Way Forward (55–75w).",
-          "mastery_level": 0,
-          "vault_jump": "../sebi/#arena"
-        },
-        {
-          "id": "ENG-PR",
-          "label": "ENG-PR Précis One-Third Compression + Title (30m, 18 min, 30–36%)",
-          "short_label": "Précis 30m Engine",
-          "pillar": "Descriptive English",
-          "tier": "S",
-          "is_high_roi": true,
-          "upsc_overlap": "UPSC-Essay",
-          "q_type": "Typed",
-          "key_hook": "4–7w Title first (3–5m). Single paragraph, 3rd person, zero opinion.",
-          "mastery_level": 0,
-          "vault_jump": "../sebi/#arena"
-        },
-        {
-          "id": "ENG-UI",
-          "label": "ENG-UI IBPS Interface Bug Protocol (Space+Enter & Scroll Lock)",
-          "short_label": "IBPS Bug Defense",
-          "pillar": "Descriptive English",
-          "tier": "S",
-          "is_high_roi": true,
+          "id": "TOOL-LAB",
+          "label": "TOOL-LAB Financial & Quant Lab (8 Live Modules)",
+          "short_label": "Quant Lab (#lab)",
+          "pillar": "Paper 2 Tools",
+          "tier": "Tool",
+          "is_high_roi": false,
+          "reference": true,
+          "merit_pill": "Tool",
           "upsc_overlap": "None",
-          "q_type": "Execution",
-          "key_hook": "Never hit Space before Enter; use arrow keys/PgDn; 5-min final proofread and count audit.",
+          "q_type": "Interactive Lab",
+          "key_hook": "Live linked v3 Excel parity: 3-Statement, 16 Ratios & DuPont, DCF/WACC/Bonds/Derivatives, CVP/EOQ/Variances, Dep/TERP/EPS, Rule 3/Sec 123–197, Macro Multipliers.",
           "mastery_level": 0,
-          "vault_jump": "../sebi/#arena"
+          "vault_jump": "../sebi/#lab"
+        },
+        {
+          "id": "TOOL-SHEET",
+          "label": "TOOL-SHEET Last-48h Master Cheat Sheet (6 SVGs + 832 Rules)",
+          "short_label": "Cheat Sheet (#sheet)",
+          "pillar": "Paper 2 Tools",
+          "tier": "Tool",
+          "is_high_roi": false,
+          "reference": true,
+          "merit_pill": "Tool",
+          "upsc_overlap": "None",
+          "q_type": "Revision Sheet",
+          "key_hook": "Built live from the 6 study JSON files with 6 inline SVG memory strips, balanced 2-col layout, print CSS, and 1-click Drawer/Lab deep-links.",
+          "mastery_level": 0,
+          "vault_jump": "../sebi/#sheet"
         }
-      ],
-      "merit": {
-        "share": "~28.5%",
-        "note": "Fixed: one-third of the 85% given to Phase 2 (28.33% exact). Each English mark is worth 0.28 of a final mark."
-      }
+      ]
     },
     {
       "id": "sebi-int",
-      "label": "Phase 3 Interview & Psychometric · 15% merit",
+      "label": "Phase 3 Interview & Psychometric (3) · 15.00% Merit",
       "meta": "1 Int Mark = 1.76 P2 Marks | Top-10 UR Median 11.50/15 (11.00–13.50)",
       "color": "#475569",
       "children": [
@@ -1282,9 +1422,12 @@
         }
       ],
       "merit": {
-        "share": "15%",
-        "note": "Fixed. Each interview mark out of 15 is one final mark, equal to 1.76 marks in Paper 2 or 3.5 in English."
-      }
+        "share": "15.00%",
+        "pct": 15,
+        "pill": "15.00% Merit",
+        "note": "Fixed 15.00% of Final Merit. DAF / Finance / SEBI Markets Panel + psychometric sheet. 1 interview mark = 1.76 P2 marks = 3.53 English marks."
+      },
+      "paper_group": "P3-INT"
     }
   ],
   "synapse_bridges": [
@@ -1395,6 +1538,65 @@
       "to": "ACC-11",
       "label": "CVP / BEP / Margin of Safety <-> Profitability & Leverage Ratios",
       "type": "cross-pillar"
+    },
+    {
+      "from": "P1-GA",
+      "to": "FIN-01",
+      "label": "SEBI/RBI circulars overlap Phase 2 Finance",
+      "type": "cross-phase"
+    },
+    {
+      "from": "P1-EN",
+      "to": "ENG-RC",
+      "label": "Objective RC speed feeds Descriptive RC",
+      "type": "cross-phase"
+    },
+    {
+      "from": "P1-QA",
+      "to": "CST-01",
+      "label": "Arithmetic & ratio speed aids P2 numericals",
+      "type": "cross-phase"
+    },
+    {
+      "from": "TOOL-LAB",
+      "to": "ACC-11",
+      "label": "Live DuPont & 16 Ratios calculator",
+      "type": "tool"
+    },
+    {
+      "from": "TOOL-SHEET",
+      "to": "ACT-06",
+      "label": "Dividend timeline & Rule 3 SVG strip",
+      "type": "tool"
+    }
+  ],
+  "qualifying_nodes": 4,
+  "reference_nodes": 2,
+  "paper2_core_count": 84,
+  "merit_breakdown": [
+    {
+      "id": "sebi-p1-qre",
+      "label": "P1 QRE+GA",
+      "pct": 0.0,
+      "text": "0% Merit"
+    },
+    {
+      "id": "sebi-eng",
+      "label": "P2 English",
+      "pct": 28.33,
+      "text": "28.33%"
+    },
+    {
+      "id": "P2-CORE",
+      "label": "P2 6-Pillar Core",
+      "pct": 56.67,
+      "text": "56.67%"
+    },
+    {
+      "id": "sebi-int",
+      "label": "P3 Interview",
+      "pct": 15.0,
+      "text": "15.00%"
     }
   ]
 }
