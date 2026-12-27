@@ -69,9 +69,29 @@
   }
   @media(max-width:640px) { .canvas-box { height: 460px; } }
   @media(max-width:640px) { body.sebi-mode .btn, body.sebi-mode .pill, body.sebi-mode .m-btn { min-height: 40px; min-width: 40px; } body.sebi-mode .search-in { font-size: 16px; } body.sebi-mode .legend-strip { right: 10px; } }
-  .canvas-tools {
-    position: absolute; top: 10px; left: 10px; z-index: 10; display: flex; gap: 4px; background: #fdfcf9; border: 1px solid #d6d1c7; border-radius: 8px; padding: 4px;
+  .canvas-stage { position: relative; min-width: 0; }
+  .canvas-hud {
+    position: absolute; top: 10px; left: 10px; right: 10px; z-index: 12;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    flex-wrap: wrap; gap: 6px; pointer-events: none;
   }
+  .canvas-hud > * { pointer-events: auto; }
+  .canvas-tools {
+    display: flex; gap: 4px; background: #fdfcf9; border: 1px solid #d6d1c7; border-radius: 8px; padding: 4px;
+  }
+  #sebiViewSwitch {
+    display: none; gap: 2px; align-items: center;
+    background: #f7f4ee; border: 1px solid #d6d1c7; border-radius: 8px; padding: 3px;
+  }
+  #sebiViewSwitch .sub-tab {
+    padding: 4px 10px; border: 1px solid transparent; border-radius: 6px;
+    background: transparent; color: #57534e; font-size: 11px; font-weight: 600;
+    cursor: pointer; line-height: 1.2; white-space: nowrap;
+  }
+  #sebiViewSwitch .sub-tab.active {
+    background: #ffffff; border-color: #d6d1c7; color: #1f3a5f; font-weight: 700;
+  }
+  @media(max-width:640px) { body.sebi-mode #sebiViewSwitch .sub-tab { min-height: 32px; padding: 5px 9px; } }
   .legend-strip {
     position: absolute; bottom: 10px; left: 10px; z-index: 10; background: rgba(253,252,249,0.95);
     border: 1px solid var(--border); border-radius: 7px; padding: 5px 9px; font-size: 10.5px;
@@ -111,8 +131,10 @@
   }
   .act-link.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
   /* SEBI-only view switcher, merit strip & Exam Map styles (zero effect on UPSC mode) */
-  #sebiViewSwitch, #sebiMeritStrip { display: none; }
-  body.sebi-mode #sebiViewSwitch { display: inline-flex; gap: 4px; align-items: center; }
+  #sebiMeritStrip { display: none; }
+  body.sebi-mode #sebiViewSwitch { display: inline-flex; }
+  body.sebi-mode.sebi-map-active #btnExpandCore,
+  body.sebi-mode.sebi-map-active #btnCollapseAll { display: none; }
   body.sebi-mode.sebi-map-active #sebiMeritStrip {
     display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
     background: #fff; border: 1px solid var(--border); border-radius: 10px;
@@ -164,10 +186,6 @@
       <div id="examFlipBar" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
         <button type="button" id="flipUpsc" class="pill active">UPSC CSE 2028 (343)</button>
         <button type="button" id="flipSebi" class="pill">SEBI Grade A (91)</button>
-        <span id="sebiViewSwitch" aria-label="SEBI Brain view mode">
-          <button type="button" id="btnViewBrain" class="pill active">Syllabus Brain</button>
-          <button type="button" id="btnViewMap" class="pill">Exam Map</button>
-        </span>
       </div>
       <h1 id="brainTitle">UPSC CSE 2028 Hybrid Knowledge Brain</h1>
       <div class="head-sub" id="brainSub">Collapsible Syllabus Tree + Obsidian Cross-Paper Synapse Arcs &middot; Click nodes to expand, inspect, or jump</div>
@@ -206,33 +224,42 @@
   </div>
 
   <div class="main-grid">
-    <div class="canvas-box" id="canvasBox">
-      <div class="canvas-tools">
-        <button class="btn" id="zIn">+</button>
-        <button class="btn" id="zOut">-</button>
-        <button class="btn" id="zReset">Reset View</button>
+    <div class="canvas-stage">
+      <div class="canvas-hud" id="canvasHud">
+        <div class="canvas-tools" id="brainTools">
+          <button class="btn" id="zIn">+</button>
+          <button class="btn" id="zOut">-</button>
+          <button class="btn" id="zReset">Reset View</button>
+        </div>
+        <div class="canvas-tools" id="xmTools" style="display:none;">
+          <button class="btn" id="xmIn">+</button>
+          <button class="btn" id="xmOut">-</button>
+          <button class="btn" id="xmReset">Reset View</button>
+        </div>
+        <span id="sebiViewSwitch" role="tablist" aria-label="SEBI canvas sub-view">
+          <button type="button" id="btnViewBrain" class="sub-tab active" role="tab" aria-selected="true">Syllabus Brain</button>
+          <button type="button" id="btnViewMap" class="sub-tab" role="tab" aria-selected="false">Exam Map</button>
+        </span>
       </div>
-      <svg id="brainSvg" width="100%" height="100%" style="cursor:grab;"></svg>
-      <div class="legend-strip">
-        <span><strong style="color:#e5e0d8;">&#9679;</strong> Lv 0</span>
-        <span><strong style="color:#d97706;">&#9679;</strong> Lv 1-2</span>
-        <span><strong style="color:#1f3a5f;">&#9679;</strong> Lv 3-4</span>
-        <span><strong style="color:#15803d;">&#9679;</strong> Lv 5</span>
-        <span>&mdash; Core &middot; -- Extra &middot; <span style="color:#9a3412;">-- Synapse Arc</span></span>
-      </div>
-    </div>
 
-    <div class="canvas-box" id="examMapBox">
-      <div class="canvas-tools">
-        <button class="btn" id="xmIn">+</button>
-        <button class="btn" id="xmOut">-</button>
-        <button class="btn" id="xmReset">Reset View</button>
+      <div class="canvas-box" id="canvasBox">
+        <svg id="brainSvg" width="100%" height="100%" style="cursor:grab;"></svg>
+        <div class="legend-strip">
+          <span><strong style="color:#e5e0d8;">&#9679;</strong> Lv 0</span>
+          <span><strong style="color:#d97706;">&#9679;</strong> Lv 1-2</span>
+          <span><strong style="color:#1f3a5f;">&#9679;</strong> Lv 3-4</span>
+          <span><strong style="color:#15803d;">&#9679;</strong> Lv 5</span>
+          <span>&mdash; Core &middot; -- Extra &middot; <span style="color:#9a3412;">-- Synapse Arc</span></span>
+        </div>
       </div>
-      <svg id="examMapSvg" width="100%" height="100%" style="cursor:grab;touch-action:none;"></svg>
-      <div class="legend-strip">
-        <span><strong style="color:#78716c;">&#9632;</strong> Qualifying (0%)</span>
-        <span><strong style="color:#1f3a5f;">&#9632;</strong> P2 English (28.33%) / Interview (15%)</span>
-        <span><strong style="color:#9a3412;">&#9632;</strong> P2 Core (56.67%) &amp; Auto-Clear Synapse</span>
+
+      <div class="canvas-box" id="examMapBox">
+        <svg id="examMapSvg" width="100%" height="100%" style="cursor:grab;touch-action:none;"></svg>
+        <div class="legend-strip">
+          <span><strong style="color:#78716c;">&#9632;</strong> Qualifying (0%)</span>
+          <span><strong style="color:#1f3a5f;">&#9632;</strong> P2 English (28.33%) / Interview (15%)</span>
+          <span><strong style="color:#9a3412;">&#9632;</strong> P2 Core (56.67%) &amp; Auto-Clear Synapse</span>
+        </div>
       </div>
     </div>
 
@@ -1278,7 +1305,11 @@
       sebiView = 'brain';
       document.body.classList.remove('sebi-map-active');
       document.getElementById('btnViewBrain').classList.add('active');
+      document.getElementById('btnViewBrain').setAttribute('aria-selected', 'true');
       document.getElementById('btnViewMap').classList.remove('active');
+      document.getElementById('btnViewMap').setAttribute('aria-selected', 'false');
+      document.getElementById('brainTools').style.display = 'flex';
+      document.getElementById('xmTools').style.display = 'none';
     }
 
     activeFilter = 'ALL';
@@ -1415,7 +1446,7 @@
     </defs><g id="xmVp" transform="translate(${xmTx},${xmTy}) scale(${xmScale})">`;
 
     colHdrs.forEach(([x, lbl]) => {
-      s += `<text x="${x}" y="10" text-anchor="middle" font-size="9.5" font-weight="800" fill="#57534e" letter-spacing="0.04em">${lbl}</text>`;
+      s += `<text class="xm-col-hdr" x="${x}" y="-2" text-anchor="middle" font-size="10.5" font-weight="800" fill="#57534e" letter-spacing="0.04em">${lbl}</text>`;
     });
 
     XM_EDGES.forEach(e => {
@@ -1447,11 +1478,17 @@
   function fitExamMap() {
     const box = document.getElementById('examMapBox').getBoundingClientRect();
     const w = box.width || 720, h = box.height || 520;
-    const minX = 4, maxX = 1046, minY = -8, maxY = 434;
+    const hud = document.getElementById('canvasHud');
+    const legend = document.querySelector('#examMapBox .legend-strip');
+    const hudH = hud ? (hud.getBoundingClientRect().bottom - box.top) : 48;
+    const legH = legend ? (box.bottom - legend.getBoundingClientRect().top) : 36;
+    const topPad = Math.max(66, hudH + 20);
+    const bottomPad = Math.max(46, legH + 14);
+    const minX = 4, maxX = 1046, minY = -20, maxY = 434;
     const gw = maxX - minX, gh = maxY - minY;
-    xmScale = Math.min(1.12, Math.max(0.28, Math.min((w - 24) / gw, (h - 76) / gh)));
+    xmScale = Math.min(1.12, Math.max(0.27, Math.min((w - 28) / gw, (h - topPad - bottomPad) / gh)));
     xmTx = (w - gw * xmScale) / 2 - minX * xmScale;
-    xmTy = Math.max(46, (h - gh * xmScale) / 2 - minY * xmScale);
+    xmTy = topPad + ((h - topPad - bottomPad) - gh * xmScale) / 2 - minY * xmScale;
     const vp = document.getElementById('xmVp');
     if (vp) vp.setAttribute('transform', `translate(${xmTx},${xmTy}) scale(${xmScale})`);
   }
@@ -1518,7 +1555,11 @@
     sebiView = view === 'map' ? 'map' : 'brain';
     document.body.classList.toggle('sebi-map-active', sebiView === 'map');
     document.getElementById('btnViewBrain').classList.toggle('active', sebiView === 'brain');
+    document.getElementById('btnViewBrain').setAttribute('aria-selected', String(sebiView === 'brain'));
     document.getElementById('btnViewMap').classList.toggle('active', sebiView === 'map');
+    document.getElementById('btnViewMap').setAttribute('aria-selected', String(sebiView === 'map'));
+    document.getElementById('brainTools').style.display = sebiView === 'brain' ? 'flex' : 'none';
+    document.getElementById('xmTools').style.display = sebiView === 'map' ? 'flex' : 'none';
     if (sebiView === 'map') {
       renderExamMap();
       fitExamMap();
