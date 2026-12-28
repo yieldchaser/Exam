@@ -267,24 +267,26 @@
         }
       ],
       "notes": [
-        "AS 1 names three fundamental accounting assumptions: going concern, consistency and accrual. They are disclosed only if they are NOT followed.",
-        "The Conceptual Framework defines two fundamental qualities (relevance, faithful representation: complete, neutral, free from error) and four enhancing qualities (comparability, verifiability, timeliness, understandability).",
+        "AS 1 names three fundamental accounting assumptions: going concern (entity will continue operating for the foreseeable future with no intention or need to liquidate — justifying historical cost allocation rather than liquidation value), consistency and accrual. They are disclosed only if they are NOT followed.",
+        "Cash basis vs accrual basis: accrual records income when earned and expenses when incurred (customer advances = liability; prepaid expenses = asset). Cash basis records cash received/paid regardless of period (credit sales ignored; advances received = income; prepaid amounts paid = expense).",
+        "The Conceptual Framework defines two fundamental qualities (relevance, faithful representation: complete, neutral, free from error — meaning no material errors or omissions, not perfection) and four enhancing qualities (comparability, verifiability, timeliness, understandability). Substance over form supports reflecting economic reality (e.g., recognising a leased asset in the lessee's books).",
         "Materiality is an entity-specific part of relevance. It has no fixed percentage in the standard.",
-        "Matching sets expenses against the revenue they help earn. Prudence provides for expected losses but does not allow hidden reserves.",
-        "Ind AS 8: a change in policy is retrospective, a change in estimate is prospective, and a material prior-period error is corrected by restating comparatives.",
-        "Ind AS 118 was notified in December 2026 and replaces Ind AS 1 for years beginning on or after 1 April 2027. Ind AS 1 still governs FY 2026–27 accounts.",
-        "Ind AS 118 (notified December 2026) replaces Ind AS 1 for financial years beginning on or after 1 April 2027, with FY 2026–27 comparatives restated. Ind AS 1 still governs FY 2026–27 accounts.",
-        "A trial balance checks only that debits equal credits. It does not catch an entry left out, posted twice, or posted to the wrong account on the right side."
+        "Matching sets expenses against the revenue they help earn. Prudence provides for expected losses (not unrealised gains) and does NOT allow hidden reserves.",
+        "Ind AS 8: a change in accounting policy (e.g., FIFO → weighted average) is retrospective, a change in estimate (e.g., useful life or depreciation method) is prospective, and a material prior-period error is corrected by restating comparatives.",
+        "Ind AS 105 (Non-current Assets Held for Sale and Discontinued Operations; AS 24 deals with discontinuing operations): measure held-for-sale assets at the LOWER of carrying amount and fair value less costs to sell, stop depreciation, and present discontinued operations separately.",
+        "Ind AS 118 (notified December 2026) replaces Ind AS 1 for financial years beginning on or after 1 April 2027 (FY 2027–28, with FY 2026–27 comparatives restated). It sorts P&L items into five categories (operating, investing, financing, income taxes, discontinued operations) and adds two mandatory subtotals (operating profit; profit before financing and income taxes). Ind AS 1 still governs FY 2026–27 accounts.",
+        "A trial balance checks only that debits equal credits. Four errors still keep it balanced: complete omission, commission (wrong account, same side), principle (capex vs opex), and compensating errors.",
+        "Account Current — Red ink interest: when a bill falls due AFTER the closing/settlement date, interest for the excess days (from closing date to due date) is recorded as red ink interest (a negative/contra entry on the opposite side) to offset those excess days."
       ],
       "numbers": [
         [
           "Presentation of financial statements",
-          "Complete set, going concern, accrual, no offsetting",
+          "Complete set, going concern, accrual, no offsetting (Ind AS 118 from FY 2027–28)",
           "Ind AS 1 / AS 1"
         ],
         [
           "Inventories",
-          "Lower of cost and NRV",
+          "Lower of cost and NRV; LIFO prohibited",
           "Ind AS 2 / AS 2"
         ],
         [
@@ -294,23 +296,73 @@
         ],
         [
           "Policies, estimates, errors",
-          "Retrospective, prospective, restate",
+          "Retrospective (policy), prospective (estimate), restate (error)",
           "Ind AS 8 / AS 5"
         ],
         [
           "Events after the reporting period",
-          "Adjusting events are booked, others disclosed",
+          "Adjusting events booked; non-adjusting (e.g., dividend declared) disclosed",
           "Ind AS 10 / AS 4"
         ],
         [
+          "Income taxes",
+          "Temporary differences (balance sheet) vs timing differences (AS)",
+          "Ind AS 12 / AS 22"
+        ],
+        [
           "Property, plant and equipment",
-          "Cost or revaluation model",
+          "Cost or revaluation model; component depreciation",
           "Ind AS 16 / AS 10"
         ],
         [
-          "Revenue",
-          "Five-step control model",
-          "Ind AS 115 / AS 9 and AS 7"
+          "Employee benefits / Govt grants",
+          "Actuarial gains to OCI (Ind AS 19); grants (Ind AS 20)",
+          "Ind AS 19, 20 / AS 15, 12"
+        ],
+        [
+          "Foreign exchange / Borrowing costs",
+          "Monetary at closing rate; capitalise on qualifying assets",
+          "Ind AS 21, 23 / AS 11, 16"
+        ],
+        [
+          "Related parties / EPS / Impairment",
+          "Disclosures; basic & diluted EPS; goodwill not reversed",
+          "Ind AS 24, 33, 36 / AS 18, 20, 28"
+        ],
+        [
+          "Provisions & contingencies",
+          "Present obligation, probable outflow, reliable estimate",
+          "Ind AS 37 / AS 29"
+        ],
+        [
+          "Intangibles / Investment property",
+          "Indefinite life allowed (38); cost model only (40)",
+          "Ind AS 38, 40 / AS 26, 13"
+        ],
+        [
+          "Share-based payment / Business combinations",
+          "Grant-date FV (102); bargain purchase to OCI/capital reserve (103)",
+          "Ind AS 102, 103 / AS 14"
+        ],
+        [
+          "Held for sale & discontinued operations",
+          "Lower of carrying amount and FV less costs to sell; depreciation stops",
+          "Ind AS 105 / AS 24"
+        ],
+        [
+          "Segments / Financial instruments",
+          "Management approach (108); presentation (32), recognition & measurement (109)",
+          "Ind AS 32, 108, 109 / AS 17, 13"
+        ],
+        [
+          "Consolidated FS / Fair value measurement",
+          "Control model (110); Levels 1–3 input hierarchy (113)",
+          "Ind AS 110, 113 / AS 21"
+        ],
+        [
+          "Revenue / Leases",
+          "Five-step control model (115); lessee single ROU model (116)",
+          "Ind AS 115, 116 / AS 9, 7, 19"
         ],
         [
           "Power to prescribe standards",
@@ -543,13 +595,25 @@
             "Step 3 — Shortcut rule: posting an item on the wrong side always creates a Trial Balance gap of 2 × transaction amount."
           ],
           "ans": "Credits exceed debits by ₹24,000 (2 × ₹12,000)."
+        },
+        {
+          "title": "Variation 4 — Cash Basis vs Accrual Basis Profit",
+          "q": "In a financial year: credit sales ₹90,000 (still unpaid), salary paid ₹25,000, advance received for a future year ₹40,000, and an airline ticket paid now for travel next year ₹6,500. Compare Cash-Basis vs Accrual-Basis profit.",
+          "steps": [
+            "Step 1 — Cash basis ignores credit sales and period matching: count cash IN (advance ₹40,000) minus cash OUT (salary ₹25,000 + ticket ₹6,500) = ₹8,500.",
+            "Step 2 — Accrual basis matches period earned/incurred: count credit sales earned (₹90,000) minus current-year salary (₹25,000) = ₹65,000.",
+            "Step 3 — Under accrual, the ₹40,000 advance is a contract liability (unearned income) and the ₹6,500 future ticket is a prepaid expense (asset)."
+          ],
+          "ans": "Cash-basis profit = ₹8,500; Accrual-basis profit = ₹65,000."
         }
       ],
       "twists": [
         "Wrong-side posting trap: missing a debit and adding an extra credit produces a 2× imbalance, never 1×.",
         "Agreement ≠ accuracy: errors of complete omission, principle (capex vs opex), commission (wrong account, same side), and compensating errors keep the Trial Balance balanced.",
         "Ind AS 1 vs Ind AS 118 date cutoff: FY 2026–27 accounts still follow Ind AS 1; Ind AS 118 starts 1 April 2027.",
-        "Extraordinary items are banned anywhere in Ind AS statements or notes (still permitted under AS 5), and a dividend declared after 31 March is disclosed only — never a year-end liability."
+        "Extraordinary items are banned anywhere in Ind AS statements or notes (still permitted under AS 5), and a dividend declared after 31 March is disclosed only — never a year-end liability.",
+        "Ind AS 105 vs look-alike numbers: 105 = Held for Sale & Discontinued Operations (depreciation stops); 110 = Consolidated FS; 113 = Fair Value; 115 = Revenue; 116 = Leases; 10 = Events after reporting period (NOT Inventories = Ind AS 2).",
+        "Ind AS 118 key exam facts: 5 P&L categories + 2 mandatory subtotals (operating profit; profit before financing and income taxes), effective FY 2027–28 (1 April 2027), NOT FY 2026–27."
       ]
     },
     "ACC-02": {
@@ -564,12 +628,13 @@
         "Resold at ₹7, the discount is ₹3. The company is ₹6 − ₹3 = ₹3 better off. That gain is capital in nature, so it goes to Capital Reserve, not to profit."
       ],
       "notes": [
-        "Order of entries: application, allotment, calls. Calls unpaid are deducted from subscribed capital; calls in advance are a liability, not share capital.",
+        "Order of entries: application, allotment, calls. Calls unpaid (arrears) are deducted from subscribed/called-up capital; calls in advance are a current liability (carry NO dividend and no voting rights — only Table F interest up to 12% p.a.), not paid-up share capital.",
         "On forfeiture, debit Share Capital with the amount CALLED up and credit Forfeited Shares with the amount RECEIVED, excluding premium.",
         "Premium already received is never reversed on forfeiture. Premium due but unpaid is reversed by debiting Securities Premium.",
         "The discount on reissue cannot exceed the amount forfeited on those shares. This is not an issue at a discount under Sec 53.",
         "Only the gain on shares actually REISSUED goes to Capital Reserve. The balance on shares not reissued stays in Forfeited Shares (disclosed with share capital notes).",
-        "Shares issued for a business or asset: number of shares = purchase price ÷ issue price per share."
+        "Shares issued for a business or asset: number of shares = purchase price ÷ issue price per share.",
+        "Sec 52 covers securities premium received 'for cash OR otherwise' (e.g., shares issued to acquire assets or a business). Writing off commission or expenses on an equity issue is permitted; paying a cash dividend is banned."
       ],
       "numbers": [
         [
@@ -820,7 +885,15 @@
         "Paid securities premium is untouchable on forfeiture; ONLY unpaid securities premium is debited/reversed.",
         "Do NOT transfer the entire Forfeited Shares account to Capital Reserve when only part of the forfeited shares are reissued.",
         "Pro-rata traps: always apply excess application money against (allotted shares × allotment rate), NOT applied shares.",
-        "Ind AS companies (Sec 52(3)) have a narrower list for Securities Premium than AS companies — preliminary expenses and debenture discount write-offs are excluded."
+        "Ind AS companies (Sec 52(3)) have a narrower list for Securities Premium than AS companies — preliminary expenses and debenture discount write-offs are excluded.",
+        "Calls in advance sit outside paid-up capital (no dividend), and Sec 52 securities premium applies to BOTH cash and non-cash share issues."
+      ],
+      "figs": [
+        {
+          "title": "Forfeiture, reissue & Capital Reserve flow",
+          "svg": "<svg viewBox=\"0 0 380 198\" role=\"img\" aria-label=\"Share forfeiture, reissue, and capital reserve flow: debit Share Capital at called-up value, split paid versus unpaid securities premium, cap reissue discount at forfeited amount, and transfer only the net gain on reissued shares to Capital Reserve.\"><rect class=\"bx b1\" x=\"10\" y=\"8\" width=\"168\" height=\"48\" rx=\"5\"/><text x=\"94\" y=\"27\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:11.5px\">1. Forfeit Shares</text><text x=\"94\" y=\"44\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Dr Capital = CALLED-UP</text><rect class=\"bx b2\" x=\"202\" y=\"8\" width=\"168\" height=\"48\" rx=\"5\"/><text x=\"286\" y=\"27\" class=\"b\" text-anchor=\"middle\" fill=\"#9a3412\" style=\"font-size:11.5px\">Securities Premium?</text><text x=\"286\" y=\"44\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Paid: keep | Unpaid: Dr</text><path class=\"ar\" d=\"M178 32 L198 32\"/><path class=\"fh\" d=\"M202 32 L196 28 L196 36Z\"/><path class=\"ar\" d=\"M94 56 L94 70\"/><path class=\"fh\" d=\"M94 74 L90 68 L98 68Z\"/><rect class=\"bx b3\" x=\"10\" y=\"74\" width=\"360\" height=\"42\" rx=\"5\"/><text x=\"190\" y=\"92\" class=\"b\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:11px\">2. Cr Forfeited Shares (face value paid)</text><text x=\"190\" y=\"108\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Max discount ≤ forfeited amt on those shares</text><path class=\"ar\" d=\"M108 116 L96 134\"/><path class=\"fh\" d=\"M94 138 L92 131 L100 133Z\"/><path class=\"ar\" d=\"M272 116 L284 134\"/><path class=\"fh\" d=\"M286 138 L280 133 L288 131Z\"/><rect class=\"bx b1\" x=\"10\" y=\"138\" width=\"168\" height=\"48\" rx=\"5\"/><text x=\"94\" y=\"157\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:11.5px\">Reissued Share Gain</text><text x=\"94\" y=\"174\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Forf. − Disc → Cap. Res.</text><rect class=\"bx\" x=\"202\" y=\"138\" width=\"168\" height=\"48\" rx=\"5\" stroke=\"#475569\"/><text x=\"286\" y=\"157\" class=\"b\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:11.5px\">Not Yet Reissued</text><text x=\"286\" y=\"174\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Stays in Forfeited Shares</text></svg>",
+          "cap": "Only unpaid securities premium is reversed on forfeiture, and only the net gain on shares actually reissued transfers to Capital Reserve."
+        }
       ]
     },
     "ACC-03": {
@@ -836,13 +909,20 @@
       ],
       "notes": [
         "Bonus shares capitalise reserves. Total equity, assets and cash do not change; reserves fall and share capital rises.",
-        "Sources for bonus: free reserves, securities premium and capital redemption reserve (CRR). Revaluation reserve is barred, and bonus cannot be given in lieu of dividend.",
+        "Sources for bonus (Sec 63): free reserves, securities premium and capital redemption reserve (CRR). Revaluation reserve is strictly barred, and bonus cannot be given in lieu of dividend. Shareholders get more shares with unchanged proportionate ownership percentage and total equity stays unchanged; because no cash enters, EPS falls proportionally — Ind AS 33 / AS 20 restate EPS for ALL periods presented (not time-weighted).",
         "Buyback sources: free reserves, securities premium, or proceeds of an EARLIER issue of a different kind of shares or securities.",
         "When buyback is from free reserves or premium, transfer the NOMINAL value bought back to CRR (Sec 69). CRR can then be used only for fully paid bonus shares.",
         "Equity-settled ESOPs under Ind AS 102 are measured at grant-date fair value and spread over the vesting period. Cash-settled awards are remeasured at each reporting date.",
-        "Theoretical ex-rights price = (old shares × market price + new shares × issue price) ÷ total shares."
+        "Theoretical ex-rights price = (old shares × market price + new shares × issue price) ÷ total shares.",
+        "Buyback prerequisites (Sec 68(2)): must be authorised by the Articles of Association, only fully paid shares qualify, and post-buyback debt-equity must not exceed 2:1. Rights shares issued at a premium split proceeds identically to any issue: face value → Share Capital, premium → Securities Premium.",
+        "Renunciation of rights (Sec 62(1)(a)(ii)): an existing shareholder may transfer/renounce their rights-issue entitlement in favour of another person unless prohibited by the Articles of Association."
       ],
       "numbers": [
+        [
+          "Buyback prerequisites",
+          "Authorised by Articles of Association; fully paid shares only",
+          "Sec 68(2)"
+        ],
         [
           "Buyback ceiling with special resolution",
           "25% of paid-up capital + free reserves (incl. securities premium); equity cap 25%/FY",
@@ -870,7 +950,7 @@
         ],
         [
           "Bar on fresh issue of the same kind",
-          "6 months, except bonus, conversion, sweat equity and ESOPs",
+          "6 months (blocks rights/public), except bonus, sweat equity, existing ESOPs, and conversion of existing debentures/warrants",
           "Sec 68(8)"
         ],
         [
@@ -887,6 +967,16 @@
           "Minimum ESOP vesting period",
           "1 year",
           "Rule 12"
+        ],
+        [
+          "Bonus share issue sources",
+          "Free reserves, securities premium, CRR (no revaluation reserve)",
+          "Sec 63"
+        ],
+        [
+          "Renunciation of rights",
+          "Shareholder may transfer rights entitlement to another person (unless Articles bar it)",
+          "Sec 62(1)(a)(ii)"
         ]
       ],
       "traps": [
@@ -1106,7 +1196,8 @@
         "Bonus issue leaves total equity, assets, and cash untouched; revaluation reserve is strictly barred as a bonus source.",
         "Sec 68(8) 6-month bar on issuing the same kind of shares blocks rights/public issues, but allows bonus, ESOP, sweat equity, and conversions.",
         "Equity-settled ESOPs update ONLY expected headcount/vesting conditions — never remeasure grant-date fair value when the share price moves (only cash-settled SARs remeasure).",
-        "Only fully paid shares qualify for buyback, and the 2:1 D:E cap is tested AFTER subtracting the buyback payout from equity."
+        "Only fully paid shares qualify for buyback, and the 2:1 D:E cap is tested AFTER subtracting the buyback payout from equity.",
+        "Rights shares at a premium & bonus counts: 2,00,000 ₹10 rights at 20% premium → ₹20L Share Capital + ₹4L Securities Premium (not ₹24L Capital); holding 5,000 shares on a 2-for-5 bonus adds 2,000 → 7,000 total shares."
       ],
       "labMod": "m6"
     },
@@ -1122,17 +1213,18 @@
         "So a second rule asks for real money too: 15% of the debentures maturing in the year must be put in safe deposits or securities."
       ],
       "notes": [
-        "Debentures are debt. Interest is a charge against profit, payable even in a loss, and allowed for tax. Dividend is an appropriation.",
+        "Debentures are borrowed (debt) capital — NOT owned capital. Interest is a charge against profit, payable even in a loss, and allowed for tax (dividend is an appropriation). Debentures may be repaid or converted into shares or another class of debentures if terms permit. On liquidation, debenture holders rank as creditors ahead of shareholders for BOTH principal and accrued interest.",
         "Debentures may be issued at a discount; Sec 53 bars only discounted shares. They can never carry voting rights (Sec 71(2)).",
         "Loss on issue = discount on issue + premium payable on redemption. It is recorded at issue because the premium is a known liability.",
-        "DRR is created out of profits available for dividend: banks, AIFIs, listed companies, NBFCs and HFCs need ZERO DRR. Other unlisted companies (e.g., manufacturing) need 10% of total outstanding non-convertible debentures.",
-        "On full redemption, DRR goes to general reserve. A sinking fund puts money in outside investments; DRR alone is only an appropriation.",
-        "Under Ind AS 109, debentures are carried at amortised cost, so discount, premium and issue costs enter through the effective interest rate."
+        "DRR is created out of profits available for dividend: since the 2019 amendment (replacing the old 25% rule), banks, AIFIs, listed companies, NBFCs and HFCs need ZERO DRR. Other unlisted companies (e.g., manufacturing) need 10% of total outstanding non-convertible debentures.",
+        "On full redemption, DRR goes to general reserve. A sinking fund combines profit appropriation with outside earmarked investments earning compound interest (DRR alone is only a book appropriation).",
+        "Under Ind AS 109, debentures are carried at amortised cost, so discount, premium and issue costs enter through the effective interest rate.",
+        "Own debentures purchased in the open market below face value and cancelled create a capital profit (face value − purchase price), conventionally transferred to Capital Reserve."
       ],
       "numbers": [
         [
           "DRR for other unlisted companies",
-          "10% of outstanding debentures",
+          "10% of outstanding debentures (2019 amendment replaced old 25%)",
           "Rule 18(7)"
         ],
         [
@@ -1142,7 +1234,7 @@
         ],
         [
           "Debenture trustee",
-          "Needed if the offer is to the public or more than 500 members",
+          "Needed if offer is to public or >500 members (vs 200 cap for private placement, Sec 42)",
           "Sec 71(5)"
         ],
         [
@@ -1177,6 +1269,10 @@
         [
           "DRR is needed on fully convertible debentures",
           "No. For partly convertible ones it applies only to the non-convertible part."
+        ],
+        [
+          "Confusing 200 private-placement limit with trustee limit",
+          "A debenture trustee is mandatory for offers to the public or exceeding 500 members (Sec 71(5)). The 200-person cap is for private placements (Sec 42)."
         ]
       ],
       "mcqs": [
@@ -1376,7 +1472,9 @@
         "DRR base vs DRI base: DRR is 10% of ALL outstanding debentures; DRI is 15% of debentures MATURING next FY (deadline: 30 April).",
         "Exclude redemption premium from both DRR and DRI calculations — always use nominal face value.",
         "Listed companies, NBFCs, HFCs, banks, and AIFIs are exempt from DRR, but public issues by listed cos/NBFCs/HFCs still require the 15% DRI deposit.",
-        "Under Ind AS 109, issue costs and discounts are NEVER charged upfront on Day 1; coupon cash is always on face value, while P&L expense is carrying amount × EIR."
+        "Under Ind AS 109, issue costs and discounts are NEVER charged upfront on Day 1; coupon cash is always on face value, while P&L expense is carrying amount × EIR.",
+        "Own debentures bought below face value and cancelled (e.g., ₹1,00,000 face bought at ₹92,000 → ₹8,000 gain): conventionally credited to Capital Reserve, NOT operating revenue.",
+        "Debentures issued at a premium for assets (e.g., ₹4,00,000 machinery paid with ₹100 debentures at 25% premium = 3,200 debentures @ ₹125): credit ₹3,20,000 face value to Debentures A/c and ₹80,000 to Securities Premium."
       ]
     },
     "ACC-05": {
@@ -1404,8 +1502,12 @@
         "Significant parts with different lives are depreciated separately (component accounting).",
         "SLM gives an equal charge; WDV gives a falling charge and never reaches zero. SLM shows higher profit in early years.",
         "Revenue-based depreciation is not allowed for PPE. Units of production is allowed because it follows use, not revenue.",
-        "Initial cost of PPE = purchase price + non-refundable taxes/duties − trade discounts + directly attributable costs (freight, site prep, installation, testing) + PV of dismantling/restoration obligation. Refundable GST (input tax credit), staff training, general admin, and launch costs are expensed.",
-        "Later spending is added to the asset only if it brings future benefit beyond day-to-day servicing. Ordinary repairs are expensed."
+        "Initial cost of PPE = purchase price + non-refundable taxes/duties − trade discounts + directly attributable costs (cartage, freight, site prep, installation, testing, professional fees) + PV of dismantling/restoration obligation. Refundable GST (input tax credit), staff training, advertising/product-launch costs, and general admin are expensed.",
+        "AS 10 / Ind AS 16 scope: land normally has unlimited useful life and is NOT depreciated. Bearer plants ARE in scope, while agricultural produce growing on bearer plants (Ind AS 41) and mineral/mining rights (identifiable non-monetary contractual rights without physical substance — intangible assets rather than tangible PPE like land, railway siding or telecom towers) are EXCLUDED.",
+        "AS 10 / Ind AS 16 scope: land normally has unlimited useful life and is NOT depreciated. Bearer plants ARE in scope, but agricultural produce growing on bearer plants (Ind AS 41) and mineral/mining rights (wasting assets) are EXCLUDED.",
+        "Revaluation rule (AS 10 / Ind AS 16): if one item of PPE is revalued, the ENTIRE class it belongs to must be revalued (no selective cherry-picking). Revaluation surplus = Fair Value − Carrying Amount (cost − accumulated depreciation); upward gain goes to OCI / Revaluation Surplus (not P&L) and is never recycled to P&L on disposal.",
+        "Goodwill: internally generated goodwill is NOT recognised; under Ind AS 36, an impairment loss on goodwill is NEVER reversed. Depreciation itself is non-cash and affects cash flow only by lowering taxable profit (tax shield).",
+        "Capital vs revenue expenditure on PPE: a complete overhaul of a newly acquired second-hand machine to put it into working order IS capitalised (AS 10 / Ind AS 16). Branch inauguration expenses, routine repainting, carriage on replacement repair parts, and monthly salaries are revenue expenses."
       ],
       "numbers": [
         [
@@ -1452,6 +1554,16 @@
           "Borrowing cost on a qualifying asset",
           "Capitalised until the asset is ready for use",
           "Ind AS 23 / AS 16"
+        ],
+        [
+          "Bearer plants / Mining rights",
+          "Bearer plants IN AS 10; produce on bearer plants & mineral rights OUT",
+          "AS 10 / Ind AS 16"
+        ],
+        [
+          "Selective revaluation",
+          "Prohibited — revalue the entire class of PPE together",
+          "AS 10 / Ind AS 16"
         ]
       ],
       "traps": [
@@ -1674,6 +1786,16 @@
             "Step 3 — (B) Component depreciation: Engines ₹40 Cr ÷ 10 = ₹4 Cr/yr + Airframe ₹60 Cr ÷ 20 = ₹3 Cr/yr → Total = ₹7 Cr/yr."
           ],
           "ans": "(A) Capitalised cost = ₹11,20,000. (B) Total annual depreciation = ₹7 Cr."
+        },
+        {
+          "title": "Variation 4 — Revaluation Surplus & Revised Post-Revaluation Depreciation",
+          "q": "(A) Plant cost ₹10,00,000, accumulated depreciation ₹5,50,000, fair value ₹6,50,000 → revaluation surplus? (B) A ₹12 lakh machine (10-yr SLM, nil SV) is revalued UP by ₹1,20,000 after 5 years with 8 years remaining → Year 6 depreciation?",
+          "steps": [
+            "Step 1 — (A) Carrying amount = ₹10,00,000 − ₹5,50,000 = ₹4,50,000. Revaluation surplus = Fair Value − Carrying Amount = ₹6,50,000 − ₹4,50,000 = ₹2,00,000 (NOT FV − Cost).",
+            "Step 2 — (B) Carrying amount after 5 yrs = ₹12,00,000 − (5 × ₹1,20,000) = ₹6,00,000. Revalued carrying amount = ₹6,00,000 + ₹1,20,000 = ₹7,20,000.",
+            "Step 3 — (B) Year 6 SLM depreciation = ₹7,20,000 ÷ 8 remaining years = ₹90,000/yr."
+          ],
+          "ans": "(A) Revaluation surplus = ₹2,00,000 (OCI). (B) Year 6 depreciation = ₹90,000."
         }
       ],
       "twists": [
@@ -1681,7 +1803,8 @@
         "Change in depreciation method, useful life, or residual value is ALWAYS a prospective estimate change — never restate prior years (old AS 6 rule is obsolete).",
         "Depreciation starts when the asset is AVAILABLE for use (not first put to use), and idle assets keep depreciating.",
         "Schedule II shift multipliers: double shift = +50% (1.5× normal); triple shift = +100% (2× normal).",
-        "Refundable GST and operator training are excluded from PPE cost, while PV of dismantling is included; revaluation surplus transfers to retained earnings on disposal, never through P&L."
+        "Refundable GST and operator training are excluded from PPE cost, while PV of dismantling is included; revaluation surplus transfers to retained earnings on disposal, never through P&L.",
+        "AS 10 scope & revaluation traps: bearer plants = IN, their produce & mining rights = OUT; revaluing 1 plant forces revaluing the ENTIRE class; surplus = Fair Value − Carrying Amount (never FV − historical cost)."
       ],
       "labMod": "m6"
     },
@@ -1697,10 +1820,10 @@
         "For goods you make, cost includes a share of factory overhead at NORMAL output. Rent for an idle factory is a loss of the year, not part of stock."
       ],
       "notes": [
-        "Measure at the lower of cost and net realisable value (NRV), normally item by item. NRV = estimated selling price − costs to complete − costs to sell.",
-        "Cost includes purchase price, non-refundable duties, freight and conversion costs. Refundable GST and trade discounts are left out.",
-        "Excluded from cost: abnormal waste, selling costs, general administration, and storage unless needed before a further production stage.",
-        "Fixed production overheads are absorbed on NORMAL capacity. Unabsorbed overhead in a slack year is an expense, not inventory.",
+        "Measure at the lower of cost and net realisable value (NRV), normally item by item. NRV = estimated selling price − costs to complete − costs to sell (e.g., brokerage, sales commission).",
+        "Cost includes purchase price, non-refundable duties (e.g., customs duty), freight inward and conversion costs. Refundable GST and TRADE discounts are deducted; CASH/early-settlement discounts are excluded from cost (treated as finance income).",
+        "Normal loss is absorbed into the cost of good units. Excluded from inventory cost (expensed immediately): abnormal waste, selling costs, general/head-office administration, and finished-goods storage (unless needed before a further production stage).",
+        "Fixed production overheads are absorbed on NORMAL capacity (unabsorbed overhead in a slack year is expensed). Variable production overheads are allocated on ACTUAL use of production facilities.",
         "Raw materials are not written below cost if the finished goods will sell at or above cost.",
         "Rising prices: FIFO gives lower cost of goods sold, higher closing stock and higher profit. LIFO does the reverse and is not permitted."
       ],
@@ -1727,8 +1850,8 @@
         ],
         [
           "Outside the standard",
-          "Financial instruments; biological assets and produce at harvest",
-          "Ind AS 2"
+          "WIP under construction contracts (AS 7 / Ind AS 115); financial instruments; biological assets & produce at harvest",
+          "Ind AS 2 / AS 2"
         ],
         [
           "Agricultural produce at harvest",
@@ -1953,9 +2076,17 @@
         "In rising prices: FIFO produces higher closing stock, lower COGS, and higher profit than Weighted Average (for 100@₹10 + 200@₹13, 150 sold: FIFO ₹1,650 vs WAVG ₹1,800 → +₹150 FIFO profit).",
         "A closing stock overstatement raises Year 1 profit by ₹X and automatically lowers Year 2 profit by ₹X (opening stock effect) — 2-year total profit is unchanged.",
         "Raw material replacement cost below historical cost triggers a write-down ONLY if the finished product will sell below total cost.",
-        "In abnormally low output, fixed OH allocates on normal capacity; in abnormally HIGH output, lower the rate per unit so stock is not valued above actual cost."
+        "In abnormally low output, fixed OH allocates on normal capacity; in abnormally HIGH output, lower the rate per unit so stock is not valued above actual cost.",
+        "Trade discount vs cash discount: deduct trade discount from inventory cost; leave early-payment cash discount out (finance income). WIP under construction contracts falls under AS 7, NOT AS 2."
       ],
-      "labMod": "m6"
+      "labMod": "m6",
+      "figs": [
+        {
+          "title": "FIFO vs Weighted Average under rising prices",
+          "svg": "<svg viewBox=\"0 0 380 198\" role=\"img\" aria-label=\"Rising-prices inventory comparison for 350 units purchased (100 at 50, 150 at 60, 100 at 70) with 200 sold and 150 closing: FIFO gives COGS 11,000 and closing 10,000, while Weighted Average at 60 per unit gives COGS 12,000 and closing 9,000, so FIFO profit is 1,000 higher.\"><text x=\"190\" y=\"17\" class=\"b\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:11.5px\">Pool: 350 units = ₹21,000 (WAVG = ₹60/u)</text><rect class=\"bx b1\" x=\"12\" y=\"27\" width=\"108\" height=\"26\" rx=\"3\"/><text x=\"66\" y=\"44\" class=\"s\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:10px\">100 @ ₹50 = ₹5k</text><rect class=\"bx b3\" x=\"126\" y=\"27\" width=\"128\" height=\"26\" rx=\"3\"/><text x=\"190\" y=\"44\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10px\">150 @ ₹60 = ₹9k</text><rect class=\"bx b2\" x=\"260\" y=\"27\" width=\"108\" height=\"26\" rx=\"3\"/><text x=\"314\" y=\"44\" class=\"s\" text-anchor=\"middle\" fill=\"#9a3412\" style=\"font-size:10px\">100 @ ₹70 = ₹7k</text><text x=\"190\" y=\"70\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">200 sold (COGS)  vs  150 left (Closing Stock)</text><text x=\"12\" y=\"98\" class=\"b\" fill=\"#1f3a5f\" style=\"font-size:11.5px\">FIFO</text><rect x=\"66\" y=\"81\" width=\"156\" height=\"28\" rx=\"3\" fill=\"#1f3a5f\"/><text x=\"144\" y=\"99\" class=\"s\" text-anchor=\"middle\" fill=\"#F8F9FA\" style=\"font-size:10.5px;font-weight:700;stroke:none\">COGS: ₹11,000</text><rect x=\"225\" y=\"81\" width=\"143\" height=\"28\" rx=\"3\" fill=\"#9a3412\"/><text x=\"296\" y=\"99\" class=\"s\" text-anchor=\"middle\" fill=\"#F8F9FA\" style=\"font-size:10.5px;font-weight:700;stroke:none\">Closing: ₹10,000</text><text x=\"12\" y=\"139\" class=\"b\" fill=\"#475569\" style=\"font-size:11.5px\">WAVG</text><rect x=\"66\" y=\"122\" width=\"171\" height=\"28\" rx=\"3\" fill=\"#475569\"/><text x=\"151\" y=\"140\" class=\"s\" text-anchor=\"middle\" fill=\"#F8F9FA\" style=\"font-size:10.5px;font-weight:700;stroke:none\">COGS: ₹12,000</text><rect x=\"240\" y=\"122\" width=\"128\" height=\"28\" rx=\"3\" fill=\"#1B365D\"/><text x=\"304\" y=\"140\" class=\"s\" text-anchor=\"middle\" fill=\"#F8F9FA\" style=\"font-size:10.5px;font-weight:700;stroke:none\">Closing: ₹9,000</text><rect class=\"bx b3\" x=\"12\" y=\"162\" width=\"356\" height=\"26\" rx=\"4\"/><text x=\"190\" y=\"179\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10.5px;font-weight:700\">Rising prices: FIFO −₹1k COGS, +₹1k Stock &amp; Profit</text></svg>",
+          "cap": "With 200 units sold out of 350 costing ₹21,000, FIFO sends older ₹50/₹60 lots to COGS and keeps dearer ₹60/₹70 units in stock—raising profit by ₹1,000 vs Weighted Average."
+        }
+      ]
     },
     "ACC-07": {
       "title": "Financial Statements of Companies (Schedule III Balance Sheet & P&L)",
@@ -1980,9 +2111,11 @@
         "Division I starts with Equity and Liabilities. Division II starts with Assets. Division III uses financial and non-financial heads, not current and non-current.",
         "An item is current if it is due within the operating cycle or 12 months, is held for trading, or is cash. If the cycle cannot be identified, assume 12 months.",
         "Trade receivables on an 18-month cycle are current even if due after 12 months.",
-        "Contingent liabilities and commitments go in the notes, not on the face. Proposed dividend is also only disclosed in the notes.",
+        "Notes disclosures split three ways: (1) Contingent liabilities (uncertain past-event obligations — claims not acknowledged as debt, guarantees given); (2) Commitments (future contracts — estimated unexecuted capital contracts, uncalled liability on partly paid shares/investments held); (3) Separate note only — proposed final dividend and arrears of cumulative preference dividend.",
         "Since 1 April 2021, current maturities of long-term borrowings sit under short-term borrowings.",
-        "Covenant breach rule (Ind AS 1 para 74 & 139U): if a loan becomes payable on demand at year end and the lender waives it AFTER year end (before board approval), it stays NON-CURRENT up to FY 2025–26 accounts, but MUST be classified CURRENT from FY 2026–27 onward."
+        "Covenant breach rule (Ind AS 1 para 74 & 139U): if a loan becomes payable on demand at year end and the lender waives it AFTER year end (before board approval), it stays NON-CURRENT up to FY 2025–26 accounts, but MUST be classified CURRENT from FY 2026–27 onward.",
+        "Key Schedule III line-item mappings: loose tools and stores & spares = Inventories; capital advances = NON-current assets (not current); bank overdraft = Short-term Borrowings; finance costs = interest and borrowing costs (NOT finance-staff salary, audit fee, bad debts, or depreciation).",
+        "Trade Payables vs Other Current Liabilities: Trade Payables hold ONLY creditors for goods/services bought in the ordinary course and bills payable. Unpaid dividend, income received in advance, and TDS payable sit in Other Current Liabilities (bonus/tax provisions sit in Short-term Provisions)."
       ],
       "numbers": [
         [
@@ -2066,6 +2199,10 @@
         [
           "A waiver after the year end always keeps the loan non-current",
           "Only up to FY 2025–26. From FY 2026–27 the right to defer must exist at the year end itself."
+        ],
+        [
+          "Mixing commitments with contingent liabilities",
+          "Uncalled liability on partly paid shares held is a COMMITMENT. Guarantees given and claims not acknowledged as debt are CONTINGENT LIABILITIES. Proposed dividend & cumulative dividend arrears are separate notes."
         ]
       ],
       "mcqs": [
@@ -2291,12 +2428,13 @@
       ],
       "notes": [
         "Cash equivalents are short-term, highly liquid investments with minimal value-change risk, maturing within ~3 months from ACQUISITION date (not issue date). Listed equity shares never qualify, and switching cash into a 2-month FD creates zero cash flow.",
-        "Indirect method: profit before tax + non-cash items − non-operating income + finance cost ± working capital changes − tax paid.",
+        "Indirect method: PBT + non-cash charges (depreciation, amortisation, provision for doubtful debts) − non-operating gains + finance cost ± working capital changes − cash tax paid. Direct method reports gross cash receipts from customers minus cash paid to suppliers, employees and tax.",
         "Non-financial entity: interest paid is financing; interest and dividend received are investing. Dividend paid is financing.",
-        "Financial entity (bank, NBFC): interest paid and interest and dividend received are operating. Dividend paid is still financing.",
+        "Financial entity (bank, NBFC): interest paid and interest/dividend received are operating. Dividend PAID is ALWAYS financing in India under both Ind AS 7 and AS 3 (IAS 7's classification option was removed).",
         "Income tax is operating unless it can be tied to a specific investing or financing item.",
         "Non-cash deals, such as shares issued for machinery, a conversion of debt or a bonus issue, are left out and disclosed separately.",
-        "From FY 2027–28, Ind AS 118 changes Ind AS 7: the indirect method starts from operating profit. The rules here apply to FY 2026–27 accounts."
+        "From FY 2027–28, Ind AS 118 changes Ind AS 7: the indirect method starts from operating profit. The rules here apply to FY 2026–27 accounts.",
+        "Supplier payment split: payments/advances to raw-material suppliers, wages, salaries, and customer collections are Operating. Payment to a supplier of machinery or plant acquires PPE, so it is an Investing outflow."
       ],
       "numbers": [
         [
@@ -2310,9 +2448,9 @@
           "Ind AS 7 / AS 3"
         ],
         [
-          "Method for listed companies",
-          "Indirect method only",
-          "LODR Reg 34"
+          "Method: listed cos vs insurers",
+          "Listed companies: Indirect only (LODR Reg 34); Insurers in India: Direct method (IRDAI)",
+          "LODR / IRDAI"
         ],
         [
           "Lease principal and interest (lessee)",
@@ -2573,7 +2711,8 @@
         "Entity-type trap: for a bank/NBFC, interest paid and interest/dividend received are OPERATING; for a manufacturer, interest paid is FINANCING and interest/dividend received is INVESTING. Dividend PAID is ALWAYS Financing in India.",
         "Profit on asset sale is deducted in CFO, while FULL sale proceeds (not BV or profit) appear as an inflow in CFI.",
         "Buying 80% control of a subsidiary = Investing; later buying another 5% (stake change without losing/gaining control) = Financing.",
-        "Cash equivalent 3-month clock runs from ACQUISITION date (a 10-month bond bought 2 months before maturity qualifies); non-cash deals (converting debt to equity) never enter CFO/CFI/CFF."
+        "Cash equivalent 3-month clock runs from ACQUISITION date (a 10-month bond bought 2 months before maturity qualifies); non-cash deals (converting debt to equity) never enter CFO/CFI/CFF.",
+        "Regulatory method trap: SEBI LODR forces listed companies onto the INDIRECT method, whereas IRDAI forces Indian insurers onto the DIRECT method. Selling T-bills held for 200 days IS a cash flow (exceeds the ~3-month cash-equivalent threshold)."
       ],
       "labMod": "m2"
     },
@@ -2592,10 +2731,11 @@
         "\"Funds\" here means working capital: current assets − current liabilities. A flow occurs only when one side is current and the other is non-current.",
         "Both accounts current, or both non-current, means no flow of funds.",
         "Funds from operations = net profit + non-cash and non-operating charges − non-operating income.",
-        "Sources: funds from operations, share or debenture issue for cash, sale of fixed assets. Uses: buying assets, redeeming debt, paying dividend, loss from operations.",
+        "Sources: funds from operations, share/debenture issue for cash, sale of fixed assets, and a net DECREASE in working capital. Uses (applications): buying assets, redeeming debt/final LT loan instalment, paying dividend, loss from operations, and a net INCREASE in working capital.",
         "The statement is an analysis tool. No standard or law requires it, and it cannot replace the cash flow statement.",
         "Income tax and proposed dividend can be treated either as non-current appropriations (added back to profit to find Funds from Operations, then shown as Uses) OR as current liabilities inside the WC schedule. Stay consistent with whichever the question specifies.",
-        "Fund flow explains the change between two balance sheets. It is based on accrual profit, so a firm can show a rise in funds and still be short of cash."
+        "Fund flow vs Cash flow: Fund flow uses a WIDER concept (working capital) and suits longer-term planning; Cash flow uses a narrower concept (cash & equivalents) and suits short-term liquidity planning. Because fund flow uses accrual profit, funds can rise while cash falls.",
+        "Key limitation: because Funds from Operations adds back non-cash depreciation, readers can be misled into viewing depreciation as a source of cash/funds even though it measures working capital, not actual cash generation."
       ],
       "numbers": [
         [
@@ -2636,6 +2776,11 @@
         [
           "Bonus issue or shares issued for machinery",
           "No flow of funds; both sides are non-current",
+          "Funds statement"
+        ],
+        [
+          "Net increase / decrease in WC",
+          "Increase in WC = Use (application) of funds; Decrease in WC = Source",
           "Funds statement"
         ]
       ],
@@ -2842,6 +2987,13 @@
         "Two current items (cash collected from debtors, credit purchase of stock, paying creditors) always produce ZERO working-capital change.",
         "Two non-current items (bonus issue, shares issued for land/machinery) produce ZERO fund flow — only cash/current-side deals cross the boundary.",
         "Selling old machinery ON CREDIT IS a source of funds immediately (receivable is CA, machine is NCA), even though cash has not arrived yet."
+      ],
+      "figs": [
+        {
+          "title": "Current vs Non-Current fund flow boundary",
+          "svg": "<svg viewBox=\"0 0 380 202\" role=\"img\" aria-label=\"Fund flow 2x2 boundary matrix: transactions between two current items or two non-current items create NO flow of funds; only transactions crossing between current and non-current create a source or use of funds.\"><text x=\"190\" y=\"17\" class=\"b\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:11.5px\">Does Working Capital (CA − CL) Change?</text><rect class=\"bx b3\" x=\"10\" y=\"29\" width=\"166\" height=\"60\" rx=\"5\"/><text x=\"93\" y=\"48\" class=\"b\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:11px\">Current ↔ Current</text><text x=\"93\" y=\"64\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Debtors→Cash, credit buy</text><text x=\"93\" y=\"79\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10.5px;font-weight:700\">NO FLOW (ΔWC = 0)</text><rect class=\"bx b1\" x=\"204\" y=\"29\" width=\"166\" height=\"60\" rx=\"5\"/><text x=\"287\" y=\"48\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:11px\">Non-Curr → Current</text><text x=\"287\" y=\"64\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Share issue, sell plant</text><text x=\"287\" y=\"79\" class=\"s\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:10.5px;font-weight:700\">SOURCE (+WC)</text><path class=\"ar\" d=\"M180 59 L200 59\" stroke-dasharray=\"3 3\"/><rect class=\"bx b2\" x=\"10\" y=\"102\" width=\"166\" height=\"60\" rx=\"5\"/><text x=\"93\" y=\"121\" class=\"b\" text-anchor=\"middle\" fill=\"#9a3412\" style=\"font-size:11px\">Current → Non-Curr</text><text x=\"93\" y=\"137\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Buy plant, repay LT loan</text><text x=\"93\" y=\"152\" class=\"s\" text-anchor=\"middle\" fill=\"#9a3412\" style=\"font-size:10.5px;font-weight:700\">USE (−WC)</text><rect class=\"bx b3\" x=\"204\" y=\"102\" width=\"166\" height=\"60\" rx=\"5\"/><text x=\"287\" y=\"121\" class=\"b\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:11px\">Non-Curr ↔ Non-Curr</text><text x=\"287\" y=\"137\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10px\">Bonus, shares for land</text><text x=\"287\" y=\"152\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10.5px;font-weight:700\">NO FLOW (ΔWC = 0)</text><rect class=\"bx\" x=\"10\" y=\"171\" width=\"360\" height=\"23\" rx=\"4\" stroke=\"#475569\"/><text x=\"190\" y=\"186\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10.5px;font-weight:700\">Sources − Uses = Net ΔWC (↑WC = Use of funds)</text></svg>",
+          "cap": "A fund flow occurs ONLY when a transaction crosses between Current (CA/CL) and Non-Current (NCA/NCL/Equity) accounts."
+        }
       ]
     },
     "ACC-10": {
@@ -2859,10 +3011,12 @@
         "Current ratio = current assets ÷ current liabilities. Quick ratio removes inventory and prepaid expenses.",
         "If the ratio is above 1, an equal cut in both sides RAISES it and an equal rise LOWERS it. Below 1, the effect reverses.",
         "Debt-equity = total or long-term debt ÷ shareholders' funds. Read the question's definition first.",
-        "Interest coverage = EBIT ÷ interest. DSCR = cash available for debt service ÷ (interest + principal due).",
+        "Interest coverage (ICR) = EBIT ÷ interest. When given PAT and tax rate t (not tax rupees), gross up FIRST: PBT = PAT ÷ (1 − t), then EBIT = PBT + interest. DSCR = cash available for debt service ÷ (interest + principal due); a rising/higher DSCR indicates a stronger ability and thicker cushion to service debt.",
         "Proprietary ratio = shareholders' funds ÷ total assets. A high figure means less reliance on debt.",
         "A high current ratio is not always good. It may reflect slow stock or uncollected debtors.",
-        "Three standard tools of financial statement analysis: Horizontal (comparative) compares rupee/% changes across years; Vertical (common-size) expresses every line as % of Sales (P&L) or Total Assets (BS); Trend analysis indexes multi-year series to a base year = 100."
+        "Three standard tools of financial statement analysis: Horizontal (comparative) compares rupee/% changes across years; Vertical (common-size) expresses every line as % of Sales (P&L) or Total Assets (BS); Trend analysis indexes multi-year series to a base year = 100.",
+        "Cash conversion cycle (CCC) = Inventory days (DIO) + Receivable days (DSO) − Payable days (DPO). A LOW (or negative) CCC means invested cash turns back into cash quickly — strong working-capital efficiency.",
+        "Classic transaction tests — on CR = 2: declaring a final dividend adds a CL (CR falls); paying a declared dividend cuts Cash and CL equally (CR rises since >1); writing off a bad debt without a provision cuts CA (CR falls). On Debt-Equity: debenture conversion or loan repayment lowers D:E; cash buyback or loan-funded plant raises D:E; bonus issue leaves D:E unchanged."
       ],
       "numbers": [
         [
@@ -2914,6 +3068,11 @@
           "Liquidity and maturity information",
           "Expected timing of cash outflows on liabilities",
           "Ind AS 107"
+        ],
+        [
+          "Cash conversion cycle (CCC)",
+          "Inventory days + Receivable days − Payable days (lower = faster cash)",
+          "Efficiency"
         ]
       ],
       "traps": [
@@ -3119,14 +3278,15 @@
           "ans": "(A) CL = ₹60,000. (B) Inventory Turnover = 6 times. (C) Pay creditors ₹100 lakh."
         },
         {
-          "title": "Variation 3 — Below-1 Equal-Drop Trap & ICR From PAT",
-          "q": "(A) Current ratio is 0.80 (say CA ₹80k, CL ₹100k). Paying ₹20k cash to creditors does what to CR? (B) PAT = ₹6 lakh, Tax = ₹2 lakh, Interest = ₹2 lakh → compute Interest Coverage Ratio (ICR).",
+          "title": "Variation 3 — Below-1 Equal-Drop Trap & ICR From PAT (With Tax Rate)",
+          "q": "(A) Current ratio is 0.80 (CA ₹80k, CL ₹100k). Paying ₹20k cash to creditors does what to CR? (B) PAT = ₹60,000, tax rate = 40%, ₹10 lakh of 15% debt → compute Interest Coverage Ratio (ICR).",
           "steps": [
             "Step 1 — (A) After paying ₹20k: CA = ₹60k, CL = ₹80k → new CR = ₹60k ÷ ₹80k = 0.75x (< 0.80x). Equal drop ALWAYS lowers a ratio below 1!",
-            "Step 2 — (B) Reconstruct EBIT from PAT: EBIT = PAT + Tax + Interest = ₹6L + ₹2L + ₹2L = ₹10 lakh.",
-            "Step 3 — ICR = EBIT ÷ Interest = ₹10L ÷ ₹2L = 5.0 times (never use PAT in numerator!)."
+            "Step 2 — (B) Gross up PAT to PBT using tax rate t = 40%: PBT = ₹60,000 ÷ (1 − 0.40) = ₹1,00,000.",
+            "Step 3 — (B) Interest = 15% × ₹10,00,000 = ₹1,50,000 → EBIT = ₹1,00,000 + ₹1,50,000 = ₹2,50,000.",
+            "Step 4 — (B) ICR = EBIT ÷ Interest = ₹2,50,000 ÷ ₹1,50,000 = 1.67 times."
           ],
-          "ans": "(A) CR falls (0.80 → 0.75). (B) ICR = 5 times."
+          "ans": "(A) CR falls (0.80 → 0.75). (B) ICR = 1.67 times."
         }
       ],
       "twists": [
@@ -3162,7 +3322,8 @@
         "Leverage helps shareholders only if ROCE exceeds the cost of debt.",
         "Match numerator and denominator: inventory turnover uses cost of goods sold; receivables turnover uses net CREDIT sales.",
         "Cash conversion cycle = inventory days + receivable days − payable days. It can be negative.",
-        "Basic EPS uses the weighted average number of equity shares. Diluted EPS leaves out potential shares that would raise EPS."
+        "Basic EPS = (PAT − preference dividend) ÷ weighted average number of equity shares (restate bonus shares for all periods). Diluted EPS ignores anti-dilutive potential shares. Book Value per Share (BVPS) = Equity Shareholders' Funds (capital + reserves/retained profit) ÷ equity shares — market price does NOT enter BVPS.",
+        "COGS (trading-account formula) = Opening Stock + Net Purchases (Purchases − Returns) + Direct Expenses (carriage inward, wages) − Closing Stock = Net Purchases + Direct Expenses + Decrease in Stock. Office salaries sit BELOW Gross Profit. Working Capital Turnover = Net Sales ÷ Net Working Capital."
       ],
       "numbers": [
         [
@@ -3204,6 +3365,26 @@
           "Earnings per share",
           "Weighted average shares; basic and diluted",
           "Ind AS 33 / AS 20"
+        ],
+        [
+          "ROA (DuPont link)",
+          "Net Profit Margin × Total Assets Turnover",
+          "Profitability"
+        ],
+        [
+          "Working capital turnover",
+          "Net sales (or COGS) ÷ net working capital",
+          "Turnover"
+        ],
+        [
+          "Book value per share (BVPS)",
+          "(Equity capital + reserves) ÷ equity shares (ignore market price)",
+          "Valuation"
+        ],
+        [
+          "P/B ratio",
+          "Market price per share ÷ BVPS",
+          "Valuation"
         ]
       ],
       "traps": [
@@ -3418,6 +3599,17 @@
             "Step 3 — (B) P/E = ₹90 ÷ ₹4.50 = 20.0x; Payout = DPS ÷ EPS = ₹1.80 ÷ ₹4.50 = 40%; Dividend Yield = DPS ÷ Price = ₹1.80 ÷ ₹90 = 2.0%."
           ],
           "ans": "(A) CCC = 55 days (M3 FY26E: 49 days). (B) EPS ₹4.50, P/E 20x, Payout 40%, Yield 2%."
+        },
+        {
+          "title": "Variation 4 — BVPS, Working Capital Turnover & Trading-Account COGS",
+          "q": "(A) 70,000 shares of ₹10, retained profit ₹1,75,000, market price ₹13 → BVPS? (B) Sales ₹120L, Net WC ₹20L → WC Turnover? (C) Sales ₹1,00,000, purchases ₹75,000, returns ₹2,000, carriage inward ₹2,000, wages ₹5,000, salary ₹15,000, stock fell ₹10,000 → Gross Profit %?",
+          "steps": [
+            "Step 1 — (A) Equity = (70,000 × ₹10) + ₹1,75,000 = ₹8,75,000 → BVPS = ₹8,75,000 ÷ 70,000 = ₹12.50 (market price ₹13 is a distractor).",
+            "Step 2 — (B) Working Capital Turnover = ₹120L ÷ ₹20L = 6 times.",
+            "Step 3 — (C) COGS = 75,000 − 2,000 + 2,000 + 5,000 + 10,000 (stock fall) = ₹90,000. Office salary (₹15,000) is an indirect expense BELOW Gross Profit.",
+            "Step 4 — (C) Gross Profit = ₹1,00,000 − ₹90,000 = ₹10,000 → GP Ratio = 10%."
+          ],
+          "ans": "(A) BVPS = ₹12.50. (B) WC Turnover = 6 times. (C) GP Ratio = 10%."
         }
       ],
       "twists": [
@@ -3425,7 +3617,8 @@
         "Operating Ratio = Operating COST ÷ Sales (NOT profit!): Operating Ratio + Operating Profit Ratio = 100%.",
         "Dividend Payout divides DPS by EPS; Dividend Yield divides DPS by Market Price — never swap denominators.",
         "When debt funds fraction d of assets, Equity Multiplier = 1 ÷ (1 − d), NOT 1 + d (60% debt → EM = 2.5x, not 1.6x).",
-        "A stock split cuts Price and EPS proportionally so P/E stays unchanged; leverage raises ROE only when ROCE > after-tax cost of debt."
+        "A stock split cuts Price and EPS proportionally so P/E stays unchanged; leverage raises ROE only when ROCE > after-tax cost of debt.",
+        "A share split cuts Price and EPS proportionally so P/E stays broadly flat, and leaves profit & equity untouched — so ROE is completely UNCHANGED."
       ],
       "labMod": "m3"
     },
@@ -3449,11 +3642,12 @@
       ],
       "notes": [
         "Five steps of Ind AS 115: (1) Identify contract (collection probable), (2) Identify distinct performance obligations (POs), (3) Determine transaction price, (4) Allocate price via relative stand-alone selling prices (SSP), (5) Recognise revenue when (or as) CONTROL passes to the customer.",
-        "AS 9 looks at transfer of risks and rewards. Ind AS 115 looks at transfer of control.",
+        "AS 9 uses transfer of risks and rewards for goods, and proportionate/completed service for services. For other income under AS 9: INTEREST accrues on a TIME-PROPORTION basis (outstanding amount × rate), ROYALTIES accrue per the agreement terms, and DIVIDENDS are recognised when the owner's right to receive payment is established.",
         "Over-time recognition triggers if ANY ONE of three criteria holds: (a) customer simultaneously receives and consumes benefits, (b) customer controls the asset as it is created/enhanced, or (c) asset has no alternative use AND firm has an enforceable right to payment for performance completed to date.",
-        "Variable consideration uses the expected value or the most likely amount, limited to what is highly probable not to reverse.",
+        "Transaction price (Step 3) includes non-cash consideration at fair value, deducts discounts/rebates (and customer payments not for distinct goods/services), adjusts for a significant financing component (optional expedient if ≤1 yr), EXCLUDES taxes collected for the government (e.g., GST), and constrains variable consideration (expected value or most likely amount) to what is highly probable not to reverse.",
         "A principal controls the goods before transfer and reports GROSS revenue. An agent reports only its fee or commission.",
-        "Contract asset: right to payment depends on something other than time. Receivable: only time must pass. Contract liability: cash received before performance."
+        "Contract asset: right to payment depends on something other than time. Receivable: only time must pass. Contract liability: cash received before performance.",
+        "Customer loyalty points that give a material right to future discounts are a SEPARATE performance obligation — defer their allocated share of revenue until redeemed or expired. For the cost-to-cost input method, denominator = Total Expected Cost (cost incurred to date + estimated cost to complete)."
       ],
       "numbers": [
         [
@@ -3490,6 +3684,11 @@
           "Expected loss on a contract",
           "Onerous contract provision",
           "Ind AS 37"
+        ],
+        [
+          "AS 9 other income",
+          "Interest: time proportion | Royalties: agreement accrual | Dividends: right to receive",
+          "AS 9"
         ]
       ],
       "traps": [
@@ -3508,6 +3707,10 @@
         [
           "A fee paid to win a bid is always capitalised",
           "Only costs that would not arise without winning the contract qualify."
+        ],
+        [
+          "Loyalty points are an immediate selling expense",
+          "If they carry a material right to future discounts, allocate part of the price to them as a separate performance obligation (contract liability)."
         ]
       ],
       "mcqs": [
@@ -3727,10 +3930,11 @@
         "Once a company applies Ind AS it cannot go back, even if its net worth later falls. Its holding, subsidiary, joint venture and associate companies are covered too.",
         "Companies listed only on an SME exchange are not required to apply Ind AS. RBI has deferred Ind AS for banks.",
         "NFRA (Sec 132) replaced NACAS as the adviser on standards, and also monitors and disciplines auditors.",
-        "Fair value is an EXIT price in an orderly market transaction. It is not adjusted for transaction costs.",
-        "Ind AS 21 foreign currency transactions: book initially at transaction-date spot rate. At year end, restate MONETARY items (cash, receivables, payables, loans) at closing rate with FX gain/loss in P&L; NON-MONETARY items carried at historical cost (machinery, inventory) stay frozen at the original spot rate.",
+        "Fair value (Ind AS 113) is an EXIT price in an orderly market transaction — NOT reduced for transaction costs (transport costs apply if location is an asset trait). For non-financial assets, assume highest and best use. Level 1 quoted prices are NEVER adjusted for blockage (holding size).",
+        "Ind AS 21 foreign currency transactions: book initially at transaction-date spot rate. At year end, restate MONETARY items (cash, receivables, payables, loans) at closing rate with FX gain/loss in P&L (a weaker rupee raises foreign-currency liabilities → FX loss). NON-MONETARY items at historical cost stay at the original transaction-date rate; fair-valued non-monetary items use the rate when fair value was measured.",
         "Investments under AS 13: current ones at the lower of cost and fair value; long-term ones at cost, reduced only for a fall that is not temporary.",
-        "Ind AS 109 financial asset buckets: debt goes to amortised cost, FVOCI (recycles to P&L on sale), or FVTPL based on business model + SPPI test. Equity is FVTPL by default, unless management irrevocably elects FVOCI at inception — gains/losses then NEVER recycle to P&L."
+        "Ind AS 109 financial asset buckets: debt goes to amortised cost, FVOCI (recycles to P&L on sale), or FVTPL based on business model + SPPI test. Equity is FVTPL by default, unless management irrevocably elects FVOCI at inception — fair-value gains/losses then NEVER recycle to P&L (only dividends go to P&L).",
+        "Conceptual Framework qualitative characteristics: two fundamental (Relevance, Faithful Representation — called 'Reliability' in older Indian frameworks/exams) and four enhancing (Comparability, Verifiability, Timeliness, Understandability). Terms like 'conformity' are NOT qualitative characteristics."
       ],
       "numbers": [
         [
@@ -4014,6 +4218,13 @@
         "Transaction costs are NOT deducted in Fair Value — transport costs ARE adjusted when location is a characteristic of the asset.",
         "Restate ONLY monetary items (cash, receivables, payables, loans) at the closing FX rate; machines and inventory at cost keep their original spot rate.",
         "SME-exchange-listed-only firms are exempt from mandatory Ind AS, and RBI deferred Ind AS implementation for scheduled commercial banks (NBFCs have their own 2018/2019 roadmap)."
+      ],
+      "figs": [
+        {
+          "title": "Ind AS 113 fair value hierarchy (Levels 1–3)",
+          "svg": "<svg viewBox=\"0 0 380 198\" role=\"img\" aria-label=\"Ind AS 113 fair value hierarchy ladder: Level 1 uses unadjusted quoted prices for identical items in active markets with no blockage adjustment; Level 2 uses other observable inputs such as similar assets or yield curves; Level 3 uses unobservable entity inputs such as management DCF forecasts. Lowest significant input determines the level.\"><text x=\"190\" y=\"17\" class=\"b\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:11.5px\">Ind AS 113 Fair Value Input Hierarchy</text><rect class=\"bx b1\" x=\"60\" y=\"28\" width=\"260\" height=\"40\" rx=\"5\"/><text x=\"190\" y=\"45\" class=\"b\" text-anchor=\"middle\" fill=\"#1f3a5f\" style=\"font-size:11.5px\">Level 1 — Quoted Identical</text><text x=\"190\" y=\"60\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Active market; NO blockage adj.</text><rect class=\"bx b3\" x=\"35\" y=\"76\" width=\"310\" height=\"40\" rx=\"5\"/><text x=\"190\" y=\"93\" class=\"b\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:11.5px\">Level 2 — Other Observable</text><text x=\"190\" y=\"108\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Similar items, yield curves, spreads</text><rect class=\"bx b2\" x=\"10\" y=\"124\" width=\"360\" height=\"40\" rx=\"5\"/><text x=\"190\" y=\"141\" class=\"b\" text-anchor=\"middle\" fill=\"#9a3412\" style=\"font-size:11.5px\">Level 3 — Unobservable Inputs</text><text x=\"190\" y=\"156\" class=\"s\" text-anchor=\"middle\" fill=\"#475569\" style=\"font-size:10.5px\">Company forecasts, internal DCF growth</text><rect class=\"bx\" x=\"10\" y=\"171\" width=\"360\" height=\"22\" rx=\"4\" stroke=\"#475569\"/><text x=\"190\" y=\"185\" class=\"s\" text-anchor=\"middle\" fill=\"#1B365D\" style=\"font-size:10px;font-weight:700\">Lowest-level significant input governs (not model)</text></svg>",
+          "cap": "It is the inputs — not the valuation technique — that set the level. One significant unobservable growth rate pulls a DCF to Level 3."
+        }
       ]
     },
     "ACC-14": {
@@ -4040,12 +4251,14 @@
         }
       ],
       "notes": [
-        "Ind AS 116: a LESSEE records a right-of-use asset and a lease liability for nearly all leases. A LESSOR still separates finance and operating leases.",
+        "Ind AS 116: a LESSEE records a right-of-use asset and a lease liability for nearly all leases (measured initially at PV of lease payments NOT YET PAID, discounted at the rate implicit in the lease or, if unavailable, the lessee's incremental borrowing rate). A LESSOR still separates finance and operating leases.",
         "Lessee exemptions: lease term of 12 months or less with no purchase option, and low-value assets.",
         "Compared with operating-lease rent, Ind AS 116 raises EBITDA and reported debt, and the total charge is higher in early years.",
         "Ind AS 12 uses the balance sheet approach (temporary differences). AS 22 uses the income statement approach (timing differences).",
         "Carrying amount of an asset above its tax base gives a deferred tax LIABILITY. A liability's carrying amount above its tax base gives a deferred tax ASSET.",
-        "Provision: present obligation from a past event, probable outflow, reliable estimate. If any test fails, consider contingent liability disclosure."
+        "Provision vs Reserve (Ind AS 37): a provision is a charge against profit for a present obligation from a past event with probable outflow and reliable estimate (can be current or non-current). A reserve is an appropriation of profit set aside for general/future purposes — NOT a liability and NOT for future operating losses.",
+        "Ind AS 12 measurement: use the tax rate expected to apply when the temporary difference reverses (enacted or substantively enacted by year end). Deferred tax is NEVER discounted, always non-current, and DTA carrying amounts are reviewed at each reporting date.",
+        "Impairment (Ind AS 36): an asset is impaired when its carrying amount EXCEEDS its recoverable amount (defined as the higher of fair value less costs of disposal and value in use). The excess is recognised as an impairment loss."
       ],
       "numbers": [
         [
@@ -4087,6 +4300,11 @@
           "Discounting of provisions",
           "Required if material (Ind AS); generally not done (AS)",
           "Ind AS 37 / AS 29"
+        ],
+        [
+          "Asset impairment",
+          "Carrying amount > Recoverable amount (higher of FV less costs of disposal & value in use)",
+          "Ind AS 36"
         ]
       ],
       "traps": [
@@ -4105,6 +4323,10 @@
         [
           "Lessee's whole rent stays in operating expenses",
           "Depreciation and interest replace it, except for exempt leases."
+        ],
+        [
+          "Setting aside profit for future losses is a provision",
+          "Setting profit aside describes a RESERVE (appropriation of profit). A provision is an expense/charge for an existing obligation."
         ]
       ],
       "mcqs": [

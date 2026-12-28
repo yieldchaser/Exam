@@ -61,6 +61,22 @@
    "et1QNT": {
     "name": "EduTap recalled questions 2020–2025, Quant, Phase 1",
     "url": "https://edutap.in/wp-content/uploads/2026/06/SEBI-Grade-A-Quant-Previous-Year-Papers-Phase-1-Book.pdf"
+   },
+   "aj20p2": {
+    "name": "Anuj Jindal recalled paper, 2020 Phase 2 (exam held Feb 2021)",
+    "url": "https://www.anujjindal.in/wp-content/uploads/2022/06/SEBI-2020-Phase-2-Question-paper.pdf"
+   },
+   "aj22p1": {
+    "name": "Anuj Jindal recalled paper, 2022 Phase 1 Paper 2",
+    "url": "https://anujjindal.in/wp-content/uploads/2024/04/SEBI-Question-Paper-Phase-I-paper-2-2022-.pdf"
+   },
+   "aj24p1": {
+    "name": "Anuj Jindal recalled paper, 2024 Phase 1 Paper 2",
+    "url": "https://anujjindal.in/wp-content/uploads/2026/06/SEBI-Grade-A-2024-Phase-01-Paper-02-Commerce-Accountancy-Question-Paper.pdf"
+   },
+   "aj24p2": {
+    "name": "Anuj Jindal recalled paper, 2024 Phase 2 Paper 2",
+    "url": "https://anujjindal.in/wp-content/uploads/2026/06/SEBI-Grade-A-2024-Phase-02-Paper-02-Commerce-Accountancy-Question-Paper.pdf"
    }
   }
  },
@@ -4604,6 +4620,1566 @@
    "src": "et1QNT",
    "cycle": "2025–26",
    "style": "num"
+  },
+  {
+   "id": "PYQ-228",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-04",
+   "q": "Machinery worth ₹4,00,000 is purchased by issuing 10% debentures of ₹100 each at a 25% premium. How much is credited to the Debentures Account?",
+   "options": [
+    "₹3,00,000",
+    "₹3,20,000",
+    "₹3,50,000",
+    "₹4,00,000",
+    "₹5,00,000"
+   ],
+   "answer": 1,
+   "why": "Issue price is ₹125, so 3,200 debentures (₹4,00,000 ÷ ₹125) are issued. Face value ₹3,20,000 goes to Debentures A/c; ₹80,000 goes to Securities Premium.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "num"
+  },
+  {
+   "id": "PYQ-229",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-04",
+   "q": "On the liquidation of a company, debenture holders are entitled to receive which of the following?",
+   "options": [
+    "Principal only",
+    "Interest only",
+    "Dividend and principal",
+    "Principal and interest",
+    "Residual profit after equity"
+   ],
+   "answer": 3,
+   "why": "Debenture holders are creditors, not owners, so they have a prior claim over shareholders for both principal and accrued interest (as applicable under insolvency priority).",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-230",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-08",
+   "q": "Which of the following is NOT a cash flow from operating activities?",
+   "options": [
+    "Payment of outstanding wages",
+    "Collection from trade customers",
+    "Payment to a supplier of machinery",
+    "Advance paid to a raw-material supplier",
+    "Payment of employee salaries"
+   ],
+   "answer": 2,
+   "why": "Paying a machinery supplier acquires property, plant and equipment, so AS 3 / Ind AS 7 classifies it as an investing cash outflow.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-231",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "Which of the following items does NOT appear in a cash budget?",
+   "options": [
+    "Depreciation",
+    "Dividend paid in cash",
+    "Outstanding wages paid in the period",
+    "Salaries paid",
+    "Interest received in cash"
+   ],
+   "answer": 0,
+   "why": "A cash budget records only actual cash inflows and outflows; depreciation is a non-cash expense and is excluded.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-232",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "MRP-II (Manufacturing Resource Planning) is best described as which of the following?",
+   "options": [
+    "An absorption costing method",
+    "A marginal costing tool",
+    "A production scheduling and resource planning system",
+    "A traditional overhead rate",
+    "A single-product job sheet"
+   ],
+   "answer": 2,
+   "why": "MRP-II extends MRP-I by integrating materials, capacity, labour and production scheduling across manufacturing operations.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-233",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-01",
+   "q": "The Forward Markets Commission (FMC), which regulated commodity derivatives in India, merged with which regulator?",
+   "options": [
+    "AMFI",
+    "SEBI",
+    "PFRDA",
+    "IRDAI",
+    "RBI"
+   ],
+   "answer": 1,
+   "why": "FMC merged with SEBI on 28 September 2015 after repeal of the Forward Contracts (Regulation) Act, 1952, bringing commodity derivatives under SEBI.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-234",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-04",
+   "q": "Which of the following is NOT a money market instrument?",
+   "options": [
+    "Commercial paper",
+    "Treasury bills",
+    "Exchange-traded equity derivatives",
+    "Certificates of deposit",
+    "Call and notice money"
+   ],
+   "answer": 2,
+   "why": "Money market instruments are short-term debt claims maturing within one year; equity derivatives are hedging/trading contracts in the derivatives market.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-235",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-05",
+   "q": "What bridges Gross Value Added (GVA) at basic prices and Gross Domestic Product (GDP) at market prices?",
+   "options": [
+    "Product taxes only",
+    "Personal savings",
+    "Product taxes less product subsidies",
+    "Product subsidies only",
+    "Gross capital formation"
+   ],
+   "answer": 2,
+   "why": "GDP at market prices = GVA at basic prices + Product Taxes − Product Subsidies (i.e. net product taxes).",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-236",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-12",
+   "q": "Which cross-border capital flow is generally regarded as the most volatile ('hot money')?",
+   "options": [
+    "Foreign direct investment (FDI)",
+    "External commercial borrowings (ECBs)",
+    "Concessional aid from multilateral banks",
+    "Foreign portfolio investment (FPI)",
+    "Sovereign bilateral grants"
+   ],
+   "answer": 3,
+   "why": "FPI flows into liquid equities and bonds can reverse rapidly on shifts in global risk appetite or interest rates, unlike sticky FDI.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-237",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-12",
+   "q": "Which of the following does NOT directly enter the calculation of a country's Current Account Deficit (CAD)?",
+   "options": [
+    "Domestic savings rate",
+    "Natural resource endowments affecting trade",
+    "Consumer spending on imports",
+    "Capital inflows",
+    "Exchange rate movements"
+   ],
+   "answer": 3,
+   "why": "Capital inflows belong to the capital/financial account and finance a CAD rather than directly determining the current account balance itself.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-238",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "Which function of management is called the 'life spark of an enterprise' because it involves guiding, supervising, communicating and motivating people?",
+   "options": [
+    "Planning",
+    "Organising",
+    "Staffing",
+    "Directing",
+    "Controlling"
+   ],
+   "answer": 3,
+   "why": "Directing sets the organisation in motion through leadership, supervision, communication and motivation.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-239",
+   "label": "Memory-Based PYQ (2020, exam held Jan–Feb 2021)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "An HR manager who shapes policy on counselling, training, development and career planning is playing which role?",
+   "options": [
+    "Developmental role",
+    "Disciplinary role",
+    "Clerical role",
+    "Welfare officer role",
+    "Statutory compliance role"
+   ],
+   "answer": 0,
+   "why": "Training, counselling and career planning build employee capability and future readiness—the core developmental role of HR/HRD.",
+   "src": "aj20p2",
+   "cycle": "2020–21",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-240",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-04",
+   "q": "Which statement about debentures is INCORRECT?",
+   "options": [
+    "They are a part of owned capital",
+    "Interest on debentures is charged against P&L",
+    "They can be issued at a discount and redeemed at a premium",
+    "A company may repay them or convert them into shares if permitted",
+    "They may be converted into another class of debentures"
+   ],
+   "answer": 0,
+   "why": "Debentures are borrowed (debt) capital, not owned capital, and carry a fixed interest charge regardless of profit.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-241",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Which of the following is classified as an intangible asset?",
+   "options": [
+    "Mining rights",
+    "Leasehold land",
+    "Cash in hand",
+    "Railway siding",
+    "Telecom tower"
+   ],
+   "answer": 0,
+   "why": "Mining rights represent an identifiable non-monetary contractual right without physical substance, unlike cash (financial) or land/siding/towers (tangible).",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-242",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-03",
+   "q": "When an existing shareholder transfers their rights-issue entitlement to another person, what is it called?",
+   "options": [
+    "Renunciation of rights",
+    "Buyback of rights",
+    "Forfeiture of rights",
+    "Redemption of rights",
+    "Conversion of rights"
+   ],
+   "answer": 0,
+   "why": "Under Section 62(1)(a)(ii) of the Companies Act, 2013, shareholders may renounce their rights entitlement in favour of another person unless the Articles bar it.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-243",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-01",
+   "q": "In an Account Current, when a bill falls due after the closing date, the interest entry from the closing date to the due date is written in which form?",
+   "options": [
+    "Red ink interest",
+    "Blue ink interest",
+    "Deferred revenue interest",
+    "Accrued income interest",
+    "Compound discount interest"
+   ],
+   "answer": 0,
+   "why": "Red ink interest (entered as a negative/contra item on the opposite side) offsets the excess days beyond the Account Current settlement date.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-244",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-05",
+   "q": "Which of the following is a capital expenditure?",
+   "options": [
+    "Inauguration expenses of a new branch",
+    "Complete overhaul of a second-hand machine to put it into working order",
+    "Routine repainting of an office van",
+    "Carriage paid on replacement repair parts",
+    "Monthly salaries and wages"
+   ],
+   "answer": 1,
+   "why": "Under AS 10 / Ind AS 16, costs required to bring a newly acquired second-hand asset to working condition for its intended use are capitalised.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-245",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "Which principle of HRD deals with sharing responsibility and authority with subordinates?",
+   "options": [
+    "Principle of delegation",
+    "Principle of clear objectives",
+    "Principle of training policy",
+    "Principle of learning period",
+    "Principle of reinforcement"
+   ],
+   "answer": 0,
+   "why": "Delegation transfers authority and entrusts responsibility, developing decision-making capability across lower levels.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-246",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "Which element of directing involves giving instructions to subordinates and overseeing or reviewing their work?",
+   "options": [
+    "Communicating",
+    "Delegating",
+    "Supervision",
+    "Coordination",
+    "Motivating"
+   ],
+   "answer": 2,
+   "why": "Supervision entails directly instructing, guiding and monitoring subordinates' day-to-day performance against plans.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-247",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-06",
+   "q": "Which of the following is a typical implication of high employee morale in an organisation?",
+   "options": [
+    "Reduces conflict and promotes timely resolution",
+    "Increases inter-group hostility",
+    "Delays operational decision-making",
+    "Raises absenteeism and turnover",
+    "Guarantees higher pay scales"
+   ],
+   "answer": 0,
+   "why": "High morale reflects shared goodwill and confidence, lowering workplace friction and turnover (though productivity also depends on skills and resources).",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-248",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Management",
+   "topic": "MGT-01",
+   "q": "Which managerial role integrates men, materials and machines to create a favourable environment so employees contribute their best?",
+   "options": [
+    "Linkage-building role",
+    "Balancing role",
+    "Synergising role",
+    "Enabling role",
+    "Energising role"
+   ],
+   "answer": 2,
+   "why": "The synergising role brings human and physical resources together so combined output exceeds the sum of separate parts.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-249",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-01",
+   "q": "Which regulator-segment pairing is INCORRECT?",
+   "options": [
+    "Banks – RBI",
+    "Equity shares – SEBI",
+    "Insurance – IRDAI",
+    "Pension funds – PFRDA",
+    "Mutual funds – AMFI"
+   ],
+   "answer": 4,
+   "why": "Mutual funds are regulated by SEBI under the SEBI (Mutual Funds) Regulations; AMFI is the industry association of asset management companies.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-250",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-10",
+   "q": "Which open-ended equity mutual fund category carries a mandatory 3-year lock-in period?",
+   "options": [
+    "Index ETF",
+    "Small-cap fund",
+    "ELSS (Equity Linked Savings Scheme)",
+    "Contra fund",
+    "Large-cap fund"
+   ],
+   "answer": 2,
+   "why": "ELSS offers Section 80C tax benefits (old regime) and therefore carries a statutory 3-year lock-in from the date of each unit allotment.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-251",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which of the following is NOT part of a lean manufacturing system?",
+   "options": [
+    "Push system",
+    "Continuous improvement",
+    "Zero waiting time",
+    "Minimal/zero inventory",
+    "Continuous cycle-time reduction"
+   ],
+   "answer": 0,
+   "why": "Lean operates on a pull system triggered by actual downstream demand; a push system builds inventory ahead of demand and creates waste.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-252",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which of the following is NOT one of the preventive pillars of Total Productive Maintenance (TPM)?",
+   "options": [
+    "Autonomous maintenance",
+    "Breakdown maintenance",
+    "Planned maintenance",
+    "Quality maintenance",
+    "Focused improvement"
+   ],
+   "answer": 1,
+   "why": "TPM replaces reactive breakdown maintenance (fix after failure) with preventive, autonomous, planned and quality maintenance pillars.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-253",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which statement about Kanban is INCORRECT?",
+   "options": [
+    "It focuses on customer needs and expectations",
+    "It manages the work, not the workers",
+    "It encourages leadership at all levels",
+    "It regularly reviews the network of services",
+    "It keeps process policies implicit"
+   ],
+   "answer": 4,
+   "why": "A core Kanban practice is making process policies explicit so everyone understands workflow rules, WIP limits and completion criteria.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-254",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which lean term literally means 'change for the better' (continuous incremental improvement)?",
+   "options": [
+    "Kaizen",
+    "Just-in-Time",
+    "5S",
+    "Total Productive Maintenance",
+    "Six Sigma"
+   ],
+   "answer": 0,
+   "why": "Kaizen combines Japanese 'kai' (change) and 'zen' (good) to denote ongoing small improvements across all employees.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-255",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "Which of the following is NOT one of the 5S workplace-organisation steps?",
+   "options": [
+    "Support",
+    "Shine",
+    "Sort",
+    "Standardise",
+    "Set in Order"
+   ],
+   "answer": 0,
+   "why": "The 5S framework is Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardise (Seiketsu) and Sustain (Shitsuke)—not Support.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-256",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-04",
+   "q": "Which of the following is classified as an indirect material?",
+   "options": [
+    "Primary product packaging",
+    "Battery fitted inside a transistor radio",
+    "Jute used to weave gunny bags",
+    "Stores consumed in a factory canteen",
+    "Starch powder used to dress yarn"
+   ],
+   "answer": 3,
+   "why": "Canteen stores cannot be economically traced to a specific product unit and are treated as production/factory overhead (indirect material).",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-257",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-01",
+   "q": "If producers bear most of the burden (incidence) of an indirect tax, what is true of demand and supply elasticities?",
+   "options": [
+    "Tax incidence is independent of elasticity",
+    "Elastic supply and inelastic demand",
+    "Both supply and demand perfectly elastic",
+    "Both supply and demand perfectly inelastic",
+    "Inelastic supply and elastic demand"
+   ],
+   "answer": 4,
+   "why": "The more inelastic side of the market bears the larger share of a tax. When supply is inelastic relative to demand, producers absorb most of it.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-258",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-12",
+   "q": "In accounting terms, what does the statement 'Balance of Payments always balances' mean?",
+   "options": [
+    "Merchandise exports always equal imports",
+    "A current account surplus or deficit is offset by the capital/financial account (including official reserve changes)",
+    "Both accounts contain identical line items",
+    "Exchange rates never move",
+    "The current account is permanently in deficit"
+   ],
+   "answer": 1,
+   "why": "Under double-entry BoP accounting, net current account flows are always matched by net capital/financial flows and changes in foreign exchange reserves.",
+   "src": "aj22p1",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-259",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "Which HRD function focuses on raising employee performance by improving their knowledge, skills and ability?",
+   "options": [
+    "Training and development",
+    "Wage indexation",
+    "Increasing workload",
+    "Job termination",
+    "Grievance redressing"
+   ],
+   "answer": 0,
+   "why": "Training and development systematically expands employee knowledge, skills and abilities to lift current and future job performance.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-260",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-02",
+   "q": "Which of the following is classified as a MODERN technique of managerial control?",
+   "options": [
+    "Responsibility accounting",
+    "Budgetary control",
+    "Break-even analysis",
+    "Personal observation",
+    "Statistical reports"
+   ],
+   "answer": 0,
+   "why": "Responsibility accounting, PERT/CPM, ROI and management audit are modern control techniques; the others are traditional techniques.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-261",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-12",
+   "q": "Which investor-education mobile app was launched by SEBI in January 2022?",
+   "options": [
+    "SaaRthi",
+    "YONO",
+    "BHIM",
+    "UMANG",
+    "MANI"
+   ],
+   "answer": 0,
+   "why": "SEBI launched the Saa₹thi app in January 2022 to educate retail investors on securities markets, KYC, mutual funds, trading and grievance redressal.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-262",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "Which of the following was NOT one of the 15th Finance Commission's four performance-based incentive themes for states?",
+   "options": [
+    "Social sector (health and education)",
+    "Rural economy",
+    "Governance and administrative reforms",
+    "Power sector reforms",
+    "Manufacturing subsidies"
+   ],
+   "answer": 4,
+   "why": "The 15th FC's four incentive areas covered social sector (health & education), rural economy, governance/admin reforms, and the power sector—not manufacturing.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-263",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "Under GST, mandatory Dynamic QR codes on B2C invoices (strictly enforced w.e.f. 1 July 2021) apply to registered taxpayers whose aggregate annual turnover exceeded what threshold?",
+   "options": [
+    "₹50 crore",
+    "₹100 crore",
+    "₹500 crore",
+    "₹250 crore",
+    "₹1,000 crore"
+   ],
+   "answer": 2,
+   "why": "Notification No. 14/2020-CT (penalty waiver lifted from 1 July 2021) requires taxpayers with aggregate turnover above ₹500 crore to print a self-generated Dynamic QR code on B2C invoices.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-264",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-02",
+   "q": "Which of the following is an example of the Notional Price method of valuing material issues?",
+   "options": [
+    "FIFO method",
+    "Simple average method",
+    "Standard price method",
+    "LIFO method",
+    "Weighted average method"
+   ],
+   "answer": 2,
+   "why": "Notional price methods value issues at a predetermined or benchmark rate rather than actual purchase cost; standard price and inflated price are examples.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-265",
+   "label": "Memory-Based PYQ (2022)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "Which of the following is NOT a method for segregating semi-variable costs into fixed and variable elements?",
+   "options": [
+    "Least squares regression method",
+    "Graphical (scatter plot) method",
+    "High-low points method",
+    "Level of activity method",
+    "Straight piece-rate method"
+   ],
+   "answer": 4,
+   "why": "Straight piece-rate is a wage-payment system, not a cost-segregation technique.",
+   "src": "aj22",
+   "cycle": "2022",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-266",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-14",
+   "q": "Under Ind AS 36 (Impairment of Assets), when is an asset impaired?",
+   "options": [
+    "When market value exceeds historical cost",
+    "When carrying amount exceeds recoverable amount",
+    "When the asset is fully depreciated",
+    "When fair value equals carrying amount",
+    "When the asset is revalued upward"
+   ],
+   "answer": 1,
+   "why": "An impairment loss arises when an asset's carrying amount is higher than its recoverable amount (higher of fair value less costs of disposal and value in use).",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-267",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-09",
+   "q": "Which of the following is commonly cited as a limitation of the Fund Flow Statement?",
+   "options": [
+    "It ignores long-term financing transactions",
+    "Adding back non-cash depreciation under 'funds from operations' can mislead readers about actual cash generation",
+    "It focuses solely on cash and cash equivalents",
+    "It ignores working capital changes completely",
+    "It replaces the Balance Sheet"
+   ],
+   "answer": 1,
+   "why": "A fund flow statement measures working capital changes rather than cash, and adding back depreciation can make it appear to generate funds when it is a non-cash charge.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-268",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-01",
+   "q": "A company pays royalty to the state government based on units produced. How is it classified in cost accounts?",
+   "options": [
+    "Administrative overhead",
+    "Selling overhead",
+    "General production overhead",
+    "Direct expense",
+    "Capital expenditure"
+   ],
+   "answer": 3,
+   "why": "Production-linked royalty (per CAS-10 / Cost Sheet) is directly traceable to output and forms part of direct expenses inside prime cost.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-269",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-13",
+   "q": "Which regulator oversees NBFC-Microfinance Institutions (NBFC-MFIs) in India?",
+   "options": [
+    "SEBI",
+    "NABARD",
+    "NHB",
+    "RBI",
+    "IRDAI"
+   ],
+   "answer": 3,
+   "why": "The Reserve Bank of India (RBI) regulates NBFC-MFIs under its Master Direction for Microfinance Loans (2022).",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-270",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-08",
+   "q": "Under Section 35(6) of the Banking Regulation Act, 1949, NABARD conducts statutory inspections of which of the following institutions?",
+   "options": [
+    "District Central Co-operative Banks (DCCBs)",
+    "Scheduled Commercial Banks",
+    "Non-Banking Financial Companies (NBFCs)",
+    "Local Area Banks",
+    "Primary (Urban) Co-operative Banks"
+   ],
+   "answer": 0,
+   "why": "NABARD inspects Regional Rural Banks (RRBs), State Co-operative Banks (StCBs) and District Central Co-operative Banks (DCCBs) under Sec 35(6) of the BR Act.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-271",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-05",
+   "q": "Which of the following domestic securities carries virtually zero risk of default?",
+   "options": [
+    "Commercial Paper",
+    "Corporate Fixed Deposits",
+    "Equity Mutual Fund Units",
+    "Gilt (Government) Securities",
+    "Non-Convertible Debentures"
+   ],
+   "answer": 3,
+   "why": "Gilt-edged (sovereign government) securities are backed by the government's sovereign taxing and monetary power, making default risk negligible (though interest-rate risk remains).",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-272",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Finance",
+   "topic": "FIN-01",
+   "q": "What is the primary mandate of the International Organization of Securities Commissions (IOSCO)?",
+   "options": [
+    "Setting global standards for the securities sector",
+    "Auditing public sector enterprises worldwide",
+    "Regulating global reinsurance",
+    "Managing sovereign FX reserves",
+    "Coordinating central-bank policy rates"
+   ],
+   "answer": 0,
+   "why": "IOSCO develops and promotes internationally recognised standards for securities regulation, investor protection and market integrity (SEBI is a member).",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-273",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-12",
+   "q": "In Activity-Based Costing (ABC), what is a grouping of individual indirect costs accumulated for assignment to cost objects called?",
+   "options": [
+    "Cost object",
+    "Cost absorption",
+    "Cost pool",
+    "Cost driver",
+    "Cost unit"
+   ],
+   "answer": 2,
+   "why": "A cost pool collects costs of a homogeneous activity (e.g. machine setups), which are then allocated to cost objects using a cost driver.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-274",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "If a company's P/V ratio is 30% of sales, what does the remaining 70% of sales represent?",
+   "options": [
+    "Direct material cost only",
+    "Variable cost",
+    "Fixed cost",
+    "Net profit",
+    "Semi-fixed overhead"
+   ],
+   "answer": 1,
+   "why": "P/V ratio = Contribution ÷ Sales = (Sales − Variable Cost) ÷ Sales, so Variable Cost Ratio = 1 − P/V ratio = 70%.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "num"
+  },
+  {
+   "id": "PYQ-275",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-13",
+   "q": "Which of the following is NOT required to be disclosed in financial statements under Section 186(4) of the Companies Act, 2013?",
+   "options": [
+    "Loans given",
+    "Investments made",
+    "Guarantees given",
+    "Security provided",
+    "Director's remuneration"
+   ],
+   "answer": 4,
+   "why": "Section 186(4) mandates disclosure of full particulars of loans, investments, guarantees, securities and their purpose; director remuneration is governed by Sec 197.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-276",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "Under Section 413(3) of the Companies Act, 2013, what is the maximum age limit for the Chairperson of the NCLAT?",
+   "options": [
+    "65 years",
+    "67 years",
+    "68 years",
+    "70 years",
+    "72 years"
+   ],
+   "answer": 3,
+   "why": "The NCLAT Chairperson holds office for 5 years (eligible for reappointment) up to age 70; other members retire at age 67.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-277",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Companies Act",
+   "topic": "ACT-01",
+   "q": "Under Section 29 of the Companies Act, 2013, securities issued in dematerialised form must comply with the provisions of which statute?",
+   "options": [
+    "SCRA, 1956",
+    "SEBI Act, 1992",
+    "Depositories Act, 1996",
+    "Indian Contract Act, 1872",
+    "Banking Regulation Act, 1949"
+   ],
+   "answer": 2,
+   "why": "Public offers and prescribed classes of companies must issue securities in dematerialised form in compliance with the Depositories Act, 1996.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-278",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-07",
+   "q": "The IS–LM model analyses simultaneous equilibrium in which pair of markets?",
+   "options": [
+    "Labour and foreign exchange markets",
+    "Goods market only",
+    "Equity and bond markets",
+    "Goods and money markets",
+    "Real wage and output markets"
+   ],
+   "answer": 3,
+   "why": "IS represents goods-market equilibrium (I = S) and LM represents money-market equilibrium (L = M); their intersection gives equilibrium Y and interest rate r.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-279",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-10",
+   "q": "Stagflation refers to a macroeconomic situation characterised by:",
+   "options": [
+    "Low inflation and low unemployment",
+    "Stable prices and full employment",
+    "High inflation and low unemployment",
+    "High inflation and high unemployment (with stagnant growth)",
+    "Deflation and high unemployment"
+   ],
+   "answer": 3,
+   "why": "Stagflation combines stagnation/high unemployment with rising inflation, typically triggered by an adverse supply shock.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-280",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 1",
+   "pillar": "Economics",
+   "topic": "ECO-10",
+   "q": "What is the primary cause of structural unemployment?",
+   "options": [
+    "Seasonal swings in harvest or tourism",
+    "Technological or structural change creating a mismatch between workers' skills and job requirements",
+    "Temporary job search between roles",
+    "Short-run downturns in aggregate demand",
+    "Excessive labour demand"
+   ],
+   "answer": 1,
+   "why": "Structural unemployment persists even at full macroeconomic demand when skills or locations fail to match evolving industries.",
+   "src": "aj24p1",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-281",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-01",
+   "q": "What does the 'going concern' assumption imply about an entity preparing financial statements?",
+   "options": [
+    "It will continue operating for the foreseeable future",
+    "It plans to wind up operations within 12 months",
+    "It must value all assets at liquidation price",
+    "It is guaranteed to earn profits every year",
+    "It cannot alter its business model"
+   ],
+   "answer": 0,
+   "why": "Going concern assumes the entity has neither the intention nor the need to liquidate or curtail operations materially, justifying historical cost allocation.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-282",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-01",
+   "q": "Providing for expected losses while refusing to anticipate unrealised gains reflects which accounting principle?",
+   "options": [
+    "Matching",
+    "Prudence (Conservatism)",
+    "Accrual",
+    "Consistency",
+    "Dual aspect"
+   ],
+   "answer": 1,
+   "why": "Prudence cautions against overstating assets or income and understating liabilities or expenses when making estimates under uncertainty.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-283",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-08",
+   "q": "Which Indian Accounting Standard (Ind AS) governs the Statement of Cash Flows?",
+   "options": [
+    "Ind AS 7",
+    "Ind AS 10",
+    "Ind AS 12",
+    "Ind AS 24",
+    "Ind AS 32"
+   ],
+   "answer": 0,
+   "why": "Ind AS 7 covers Cash Flow Statements (Ind AS 10: events after reporting period; 12: income taxes; 24: related parties; 32: financial instruments presentation).",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-284",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-10",
+   "q": "What does a rising Debt Service Coverage Ratio (DSCR) generally indicate?",
+   "options": [
+    "Stronger ability to service debt obligations from operating cash/income",
+    "Declining operating income relative to interest",
+    "Higher likelihood of immediate default",
+    "Inability to repay principal instalments",
+    "Mandatory dividend suspension"
+   ],
+   "answer": 0,
+   "why": "DSCR compares operating income/cash available for debt service to total principal plus interest obligations; a higher ratio signals a thicker repayment cushion.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-285",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Commerce & Accountancy",
+   "topic": "ACC-03",
+   "q": "What is the effect of a bonus share issue on shareholders and on the company's total equity?",
+   "options": [
+    "Total equity rises proportionally with the bonus shares issued",
+    "Shareholders get more shares with unchanged ownership percentage, and total equity stays unchanged",
+    "Total equity decreases by the face value of bonus shares",
+    "Total debt increases to fund the issue",
+    "Total assets rise due to cash inflow"
+   ],
+   "answer": 1,
+   "why": "A bonus issue capitalises existing reserves into share capital—no cash enters or leaves, so total shareholders' equity and proportionate stakes remain unchanged.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-286",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "In marginal costing and budgeting, what is the scarce resource that constrains a company's production or sales capacity called?",
+   "options": [
+    "Fixed factor",
+    "Key factor",
+    "Sunk factor",
+    "Standard factor",
+    "Historical factor"
+   ],
+   "answer": 1,
+   "why": "The key factor (also called limiting factor, e.g. scarce material or machine hours) governs output; decisions rank products by contribution per unit of key factor.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-287",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-04",
+   "q": "How are canteen expenses incurred for factory workers classified in cost accounting?",
+   "options": [
+    "Administrative overhead",
+    "Selling overhead",
+    "Production (factory) overhead",
+    "Finance cost",
+    "Non-operating loss"
+   ],
+   "answer": 2,
+   "why": "Employee welfare expenses for factory workers cannot be traced to single units and are absorbed as indirect factory/production overhead.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-288",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-10",
+   "q": "A firm sells 10,000 units at a list price of ₹75 less a 20% trade discount. Variable costs per unit are: material ₹20, labour ₹10, variable manufacturing overhead ₹8 and variable selling overhead ₹7. Fixed overheads are ₹2,00,000. What is the P/V ratio?",
+   "options": [
+    "20%",
+    "22%",
+    "25%",
+    "28%",
+    "30%"
+   ],
+   "answer": 2,
+   "why": "Net selling price = ₹75 × 0.80 = ₹60. Variable cost = 20+10+8+7 = ₹45. Contribution = ₹15, so P/V = 15 ÷ 60 = 25%.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "num"
+  },
+  {
+   "id": "PYQ-289",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Costing",
+   "topic": "CST-11",
+   "q": "When raw materials are bought at a price above the standard price (adverse material price variance), who is normally accountable?",
+   "options": [
+    "Production manager",
+    "Purchasing manager",
+    "Sales manager",
+    "Storekeeper",
+    "Credit controller"
+   ],
+   "answer": 1,
+   "why": "The purchasing department negotiates vendor prices and purchase lots, making the purchasing manager primarily responsible for price variances (excluding market shocks).",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-290",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-01",
+   "q": "A public company cannot raise fresh share capital through which of the following routes?",
+   "options": [
+    "Initial Public Offering (IPO)",
+    "Rights issue",
+    "Private placement",
+    "ESOP",
+    "Tender offer"
+   ],
+   "answer": 4,
+   "why": "A tender offer is a public invitation to buy back or acquire existing shares from shareholders—not a method to issue fresh shares.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "neg"
+  },
+  {
+   "id": "PYQ-291",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-06",
+   "q": "Which statutory fund is established under Section 125 of the Companies Act, 2013?",
+   "options": [
+    "Investor Education and Protection Fund (IEPF)",
+    "National Pension Fund",
+    "Central CSR Fund",
+    "National Investment Fund",
+    "Employees' Provident Fund"
+   ],
+   "answer": 0,
+   "why": "Section 125 establishes the IEPF to receive unclaimed dividends/deposits/shares after 7 years and fund investor education, refunds and disgorgement distributions.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-292",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-11",
+   "q": "Under Section 196(3)(a) of the Companies Act, 2013, what are the general minimum and maximum age limits for appointing a Managing Director or Whole-Time Director?",
+   "options": [
+    "21 years and 70 years",
+    "25 years and 60 years",
+    "30 years and 75 years",
+    "21 years and 75 years",
+    "18 years and 65 years"
+   ],
+   "answer": 0,
+   "why": "Section 196(3)(a) sets the age band at 21–70 years; appointing someone aged 70 or above requires a special resolution (or Central Govt approval on ordinary resolution).",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-293",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Companies Act",
+   "topic": "ACT-14",
+   "q": "Under Section 408 of the Companies Act, 2013, which authority constitutes the National Company Law Tribunal (NCLT)?",
+   "options": [
+    "Reserve Bank of India",
+    "SEBI",
+    "Supreme Court of India",
+    "Central Government",
+    "State Governments"
+   ],
+   "answer": 3,
+   "why": "Section 408 empowers the Central Government, by notification, to constitute the NCLT.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-294",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-10",
+   "q": "Which of the following is an example of a passive mutual fund?",
+   "options": [
+    "Active multi-cap fund",
+    "Index fund",
+    "Sectoral active fund",
+    "Flexi-cap growth fund",
+    "Active high-yield bond fund"
+   ],
+   "answer": 1,
+   "why": "Index funds (and ETFs) passively track a market benchmark such as Nifty 50 or Sensex instead of picking stocks actively, keeping expense ratios low.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-295",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-06",
+   "q": "Buying an asset in one market and simultaneously selling the identical asset in another market to lock in a price difference is called:",
+   "options": [
+    "Hedging",
+    "Speculation",
+    "Arbitrage",
+    "Diversification",
+    "Market making"
+   ],
+   "answer": 2,
+   "why": "Arbitrage exploits price discrepancies across markets for a risk-free (or near-risk-free) profit and forces prices back toward equilibrium.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-296",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-14",
+   "q": "Which international institution serves primarily as a bank and forum for cooperation among central banks?",
+   "options": [
+    "International Monetary Fund (IMF)",
+    "World Bank",
+    "Bank for International Settlements (BIS)",
+    "International Finance Corporation (IFC)",
+    "World Trade Organization (WTO)"
+   ],
+   "answer": 2,
+   "why": "Based in Basel, the BIS fosters monetary and financial stability cooperation among central banks and hosts the Basel Committee on Banking Supervision.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-297",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-14",
+   "q": "Which international organisation is commonly called the 'lender of last resort' to national governments facing balance-of-payments crises?",
+   "options": [
+    "World Bank",
+    "International Monetary Fund (IMF)",
+    "Bank for International Settlements (BIS)",
+    "Asian Development Bank (ADB)",
+    "World Trade Organization (WTO)"
+   ],
+   "answer": 1,
+   "why": "The IMF extends short-to-medium-term balance-of-payments financing to sovereign members facing external payment crises.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-298",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-15",
+   "q": "Under the 2018 amendment to the FRBM Act, 2003, Central Government debt was targeted not to exceed what share of GDP by the end of FY 2024–25?",
+   "options": [
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%"
+   ],
+   "answer": 1,
+   "why": "The Finance Act 2018 amendment set a debt-to-GDP anchor of 40% for the Central Government and 60% for general government (Centre + states) by 31 March 2025.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-299",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Finance",
+   "topic": "FIN-14",
+   "q": "Which of the following taxes was abolished most recently by the Government of India?",
+   "options": [
+    "Fringe Benefit Tax",
+    "Wealth Tax",
+    "Gift Tax (1958 Act)",
+    "Dividend Distribution Tax (DDT)",
+    "Securities Transaction Tax (STT)"
+   ],
+   "answer": 3,
+   "why": "DDT was abolished by the Finance Act, 2020 (w.e.f. 1 April 2020). Earlier: Gift Tax Act (1998), FBT (2009), Wealth Tax (2015); STT remains in force.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "rule"
+  },
+  {
+   "id": "PYQ-300",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-12",
+   "q": "What is a classic challenge faced by employees in a matrix organisational structure?",
+   "options": [
+    "Strictly single-line reporting",
+    "Conflicting instructions from both the functional manager and the project manager",
+    "Complete isolation from other departments",
+    "Inability to work on cross-functional teams",
+    "Zero accountability for project delivery"
+   ],
+   "answer": 1,
+   "why": "A matrix structure violates unity of command by using dual reporting lines, which can create role ambiguity and priority conflicts.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-301",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-01",
+   "q": "In Fayol's classical principles, what does 'Division of Work' primarily emphasise?",
+   "options": [
+    "Merging tasks into broad generalist roles",
+    "Allocating specialised tasks to employees based on expertise to raise efficiency",
+    "Limiting each worker to a single supervisor",
+    "Giving every employee equal executive authority",
+    "Rotating workers daily to prevent monotony"
+   ],
+   "answer": 1,
+   "why": "Fayol held that specialisation builds mastery and reduces wasted effort, raising output for the same energy spent.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-302",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "Which HRD subsystem specifically focuses on mapping employee career paths and future growth plans?",
+   "options": [
+    "Job evaluation",
+    "Payroll administration",
+    "Career development",
+    "Industrial arbitration",
+    "Grievance handling"
+   ],
+   "answer": 2,
+   "why": "Career development aligns individual aspirations and potential with the organisation's long-term talent pipeline.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-303",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Management",
+   "topic": "MGT-09",
+   "q": "What is the correct sequence for Job Analysis, Job Description and Job Evaluation?",
+   "options": [
+    "Collect job data → Assess relative worth → Document duties",
+    "Document duties → Collect job data → Assess relative worth",
+    "Collect job data → Document duties and responsibilities → Assess relative worth of the job",
+    "Assess relative worth → Document duties → Collect job data",
+    "Document duties → Assess relative worth → Collect job data"
+   ],
+   "answer": 2,
+   "why": "Job Analysis gathers the data, Job Description documents duties/responsibilities from that data, and Job Evaluation prices the job's relative worth.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-304",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-12",
+   "q": "What is the standard definition of a trade deficit?",
+   "options": [
+    "Exports exceed imports",
+    "Exports equal imports",
+    "Imports exceed exports over a given period",
+    "Services exports exceed goods imports",
+    "Capital outflows exceed inflows"
+   ],
+   "answer": 2,
+   "why": "A trade deficit arises when the value of a country's imports surpasses the value of its exports during a reporting period.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
+  },
+  {
+   "id": "PYQ-305",
+   "label": "Memory-Based PYQ (2024)",
+   "phase": "Phase 2",
+   "pillar": "Economics",
+   "topic": "ECO-04",
+   "q": "In monopolistic competition, what is the primary aim of product differentiation?",
+   "options": [
+    "Eliminating all variable costs",
+    "Replacing rivals with a state monopoly",
+    "Creating perceived uniqueness to earn customer loyalty and pricing power",
+    "Building legal entry barriers like patents for every seller",
+    "Complying with minimum wage laws"
+   ],
+   "answer": 2,
+   "why": "Because products are close but imperfect substitutes, differentiation gives each firm a downward-sloping demand curve and some brand loyalty.",
+   "src": "aj24p2",
+   "cycle": "2024",
+   "style": "direct"
   }
  ]
 }

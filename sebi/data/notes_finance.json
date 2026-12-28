@@ -197,14 +197,18 @@
         "Bank deposits are insured by DICGC up to ₹5 lakh per depositor per bank. All your accounts in one bank are added together, interest included."
       ],
       "notes": [
-        "Jurisdiction split — RBI: banks, NBFCs, HFCs, payment systems, money/forex/G-sec markets. SEBI: securities markets and commodity derivatives (FMC merged in Sep 2015).",
+        "Jurisdiction split — RBI: banks, NBFCs, HFCs, payment systems, money/forex/G-sec markets. SEBI: securities markets and commodity derivatives (FMC merged on 28 Sep 2015, repealing FCRA 1952).",
         "SEBI was set up in 1988 and became statutory in 1992. It has quasi-legislative, quasi-judicial and quasi-executive powers.",
         "IFSCA is the single regulator for IFSCs such as GIFT City. Inside an IFSC it uses the powers of RBI, SEBI, IRDAI and PFRDA.",
         "FSDC is chaired by the Finance Minister and is non-statutory. Its sub-committee is chaired by the RBI Governor.",
         "Housing finance companies are REGULATED by RBI since August 2019. NHB still supervises and refinances them.",
         "NPS normal exit (non-government, PFRDA Dec 2025): corpus ≤ ₹8 lakh → 100% lump sum; ₹8–12 lakh → up to ₹6 lakh + SUR (≥6 yrs)/annuity (or 80/20); > ₹12 lakh → up to 80% lump sum and ≥20% annuity. Government subscribers remain on 60/40.",
         "NPS exit timing (non-government): normal exit triggers at 15 years of subscription OR age 60 (whichever is earlier, unless a scheme sets longer). Early exit: ≥80% annuity, ₹5 lakh full-exit cap (old 5-year lock-in removed). Max deferral age: raised from 75 to 85.",
-        "NPS tax gap: exit allows 80% lump sum, but tax exemption covers only 60% of the corpus (earlier Sec 10(12A), Income-tax Act 1961; now Schedule II, Income-tax Act 2025). Treat the extra 60%–80% slice as taxable unless specifically exempted."
+        "NPS tax gap: exit allows 80% lump sum, but tax exemption covers only 60% of the corpus (earlier Sec 10(12A), Income-tax Act 1961; now Schedule II, Income-tax Act 2025). Treat the extra 60%–80% slice as taxable unless specifically exempted.",
+        "FSDC was created by an executive decision in 2010 (non-statutory). NABARD supervises Regional Rural Banks (RRBs) and rural cooperative banks; SEBI regulates mutual funds, REITs and InvITs alongside equity and commodity derivatives.",
+        "FBIL (Financial Benchmarks India Pvt. Ltd.) independently administers key Indian market benchmarks: it publishes T-bill and G-sec valuation/yield curves, USD/INR reference rates and MIBOR. It does NOT set policy rates — policy rates belong to the MPC.",
+        "IOSCO (International Organization of Securities Commissions) sets global standards for securities regulation, investor protection and market integrity; SEBI is a member.",
+        "AMFI (Association of Mutual Funds in India) is the industry body of AMCs, NOT a regulator — mutual funds are regulated by SEBI."
       ],
       "numbers": [
         [
@@ -261,6 +265,21 @@
           "Main laws",
           "RBI 1934, SCRA 1956, SEBI 1992, Depositories 1996, IRDAI 1999, PFRDA 2013, IFSCA 2019",
           "Acts"
+        ],
+        [
+          "NPS max deferral age (non-government)",
+          "85 years (raised from 75)",
+          "PFRDA, Dec 2025"
+        ],
+        [
+          "FBIL benchmarks",
+          "T-bill/G-sec rates, USD/INR reference rate, MIBOR (NOT policy rates)",
+          "FBIL"
+        ],
+        [
+          "IOSCO mandate",
+          "Global standards for securities regulation (SEBI is a member)",
+          "International"
         ]
       ],
       "traps": [
@@ -287,6 +306,14 @@
         [
           "The ₹8 lakh full-withdrawal limit covers early exit too",
           "It is for normal exit. For early exit the limit is ₹5 lakh."
+        ],
+        [
+          "FBIL sets RBI policy rates",
+          "FBIL only publishes benchmarks (T-bill/G-sec curves, USD/INR reference rate, MIBOR). The MPC sets policy rates."
+        ],
+        [
+          "AMFI regulates mutual funds",
+          "AMFI is only the industry association of AMCs. SEBI regulates mutual funds."
         ]
       ],
       "mcqs": [
@@ -532,10 +559,15 @@
       "notes": [
         "Rates after the 4 December 2026 policy: repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, CRR 3%, SLR 18%. The next policies fall before your exam, so update these.",
         "The MPC has 6 members, 3 from RBI and 3 appointed by the Government. The Governor has a casting vote in a tie.",
-        "The corridor: SDF is the floor, repo sits in the middle, MSF is the ceiling. The weighted average call rate is the operating target.",
+        "The LAF (Liquidity Adjustment Facility) corridor: SDF is the floor, repo sits in the middle, MSF is the ceiling. The weighted average call rate is the operating target.",
         "SDF absorbs money WITHOUT collateral. MSF lends overnight and lets banks dip into their SLR securities.",
         "CRR is cash kept with RBI and earns no interest. SLR is held by the bank itself in cash, gold or approved securities.",
-        "Open market purchases inject lasting liquidity. Repo injects temporary liquidity. MSS absorbs large inflows by issuing government securities."
+        "Open market purchases inject lasting liquidity. Repo injects temporary liquidity. MSS absorbs large inflows by issuing government securities.",
+        "Quantitative (general) tools alter total money supply/rates: Repo, SDF, MSF, Bank Rate, CRR, SLR and OMO. Qualitative (selective) tools steer credit direction: credit rationing, margin requirements, moral suasion, direct action and consumer credit regulation.",
+        "Direct vs indirect instruments: RBI classifies reserve requirements (CRR and SLR) as DIRECT instruments; market-based tools (OMO, Repo, SDF, MSF, Bank Rate, MSS) are INDIRECT instruments.",
+        "Key statutes: Banking Regulation Act, 1949 (banks); FEMA, 1999 (foreign exchange); Government Securities Act, 2006 (public debt); RBI Act, 1934 — Chapter III-B (NBFC regulation; there is NO \"NBFC Act, 2002\") and Sec 45ZB (MPC constitution).",
+        "Operation Twist: RBI simultaneously buys long-dated G-secs and sells short-dated ones to lower long-term yields while keeping overall liquidity broadly neutral. Market Stabilisation Scheme (MSS) sterilises capital inflows; proceeds sit in a separate account and CANNOT fund the fiscal deficit.",
+        "CRR earns ZERO interest, acting as an implicit tax on banks. Corridor diagnostic: if overnight call rate (WACR) hugs the SDF floor, liquidity is in surplus (RBI sells bonds/absorbs via VRRR to lift it toward Repo); if it hugs MSF, liquidity is tight (RBI injects via OMO buy/VRR)."
       ],
       "numbers": [
         [
@@ -577,6 +609,21 @@
           "LTRO / TLTRO",
           "Repo for 1 to 3 years; targeted version tells banks where to lend",
           "RBI"
+        ],
+        [
+          "Direct vs indirect tools",
+          "Direct: CRR, SLR | Indirect: OMO, Repo, SDF, MSF",
+          "RBI"
+        ],
+        [
+          "NBFC statutory power",
+          "Chapter III-B, RBI Act 1934 (NO NBFC Act, 2002)",
+          "RBI Act"
+        ],
+        [
+          "MPC constitution section",
+          "Section 45ZB, RBI Act 1934 (6 members: 3 RBI + 3 external)",
+          "RBI Act"
         ]
       ],
       "traps": [
@@ -595,6 +642,18 @@
         [
           "MPC sets CRR",
           "It decides the policy repo rate. RBI announces CRR."
+        ],
+        [
+          "NBFCs are governed by an NBFC Act, 2002",
+          "There is no NBFC Act. NBFC regulation sits in Chapter III-B of the RBI Act, 1934."
+        ],
+        [
+          "Credit rationing is a quantitative tool",
+          "Rationing, margin rules and moral suasion are selective (qualitative) tools."
+        ],
+        [
+          "OMO and Repo are direct monetary instruments",
+          "Reserve requirements (CRR, SLR) are direct; OMO, Repo and MSF are indirect market-based tools."
         ]
       ],
       "mcqs": [
@@ -793,7 +852,10 @@
         "ASBA blocks the money in your own account. Retail limit is ₹2 lakh; UPI can be used for applications up to ₹5 lakh.",
         "Settlement is T+1. T+0 is optional alongside it. IPO shares list on T+3.",
         "From 7 December 2026, F&O stocks have a closing auction from 3:30 to 3:40 pm in the cash market.",
-        "Minimum public offer rules changed on 13 March 2026. Very large companies can now list with much smaller offers."
+        "Minimum public offer rules changed on 13 March 2026. Very large companies can now list with much smaller offers.",
+        "Under ICDR Reg 6(2) (non-profitability QIB route), at least 75% must be allotted to QIBs — if it fails, all application money must be refunded. India's two depositories are NSDL and CDSL.",
+        "Green shoe mechanics (up to 15% over-allotment, 30-day window): if the market price falls BELOW the issue price after listing, the stabilising agent buys shares in the market to support the price and returns them to the share lender. Only if the price stays above issue price does the company issue new shares.",
+        "Closing auction (3:30–3:40 pm, F&O stocks, from 7 Dec 2026) pools orders at a single equilibrium closing price to find a fair close and curb last-minute manipulation. It does NOT replace the pre-open session."
       ],
       "numbers": [
         [
@@ -855,6 +917,16 @@
           "Market-wide circuit breakers",
           "10%, 15% and 20% index moves",
           "SEBI"
+        ],
+        [
+          "Retail Individual Investor (RII) IPO cap",
+          "₹2 lakh per application (UPI payment route up to ₹5 lakh)",
+          "ICDR"
+        ],
+        [
+          "Depositories in India",
+          "NSDL and CDSL",
+          "Depositories Act 1996"
         ]
       ],
       "traps": [
@@ -873,6 +945,10 @@
         [
           "T+0 has replaced T+1",
           "It is an optional parallel cycle."
+        ],
+        [
+          "Under a green shoe option, falling price triggers new share issuance",
+          "Below issue price, the stabilising agent BUYS shares in the market and returns them to the lender; new shares are issued only if price stays above."
         ]
       ],
       "mcqs": [
@@ -1084,7 +1160,11 @@
         "TREPS is a triparty repo, with CCIL as the third party and central counterparty. In a repo, the seller of securities is the borrower.",
         "Call money is an unsecured interbank market. TREPS and market repo are secured, and carry most of the overnight volume.",
         "T-Bills are sold by RBI through auctions and count towards SLR. Commercial Paper and CDs do not.",
-        "The operating target of monetary policy, the weighted average call rate, is set in this market."
+        "The operating target of monetary policy, the weighted average call rate, is set in this market.",
+        "Certificates of Deposit (CDs) are issued in minimum ₹5 lakh and multiples of ₹5 lakh, are freely transferable, and have a minimum maturity of 7 days (5 days breaks RBI rules). Banks CANNOT grant loans against their own CDs.",
+        "State governments do NOT issue Treasury Bills — only the Central Government issues T-Bills (91, 182, 364 days) and CMBs (<91 days). States issue longer-dated State Development Loans (SDLs / State Government Securities).",
+        "Every repo transaction is legally a repurchase agreement and economically a secured loan: the seller of securities borrows cash, and the exact same deal is a REVERSE REPO for the counterparty lending cash.",
+        "Scope boundary: money market instruments are short-term debt/liquidity claims maturing within 1 year. Equity shares and exchange-traded equity derivatives are NOT money market instruments."
       ],
       "numbers": [
         [
@@ -1126,6 +1206,11 @@
           "Treasury bill investor's gain",
           "Face value − purchase price",
           "No coupon"
+        ],
+        [
+          "CD issue rules (banks)",
+          "Min ₹5 lakh & multiples; min 7 days to 1 yr; transferable; no loans against own CD",
+          "RBI"
         ]
       ],
       "traps": [
@@ -1144,6 +1229,10 @@
         [
           "Commercial Paper is backed by receivables",
           "It is unsecured. Asset-backed paper is a different product."
+        ],
+        [
+          "A 5-day bank CD is allowed",
+          "Minimum CD maturity is 7 days; banks cannot lend against CDs either."
         ]
       ],
       "mcqs": [
@@ -1334,6 +1423,13 @@
         "CD tenor exception: bank CDs cap at 1 year, CP caps at 1 year — ONLY AIFIs may issue CDs for 1–3 years (never 5 years!).",
         "Call vs Notice vs Term boundary: 1 day = Call, 2–14 days = Notice, 15 days–1 yr = Term.",
         "365 vs 360 day count: Indian T-bill & repo MCQs use 365 days unless explicitly told otherwise."
+      ],
+      "figs": [
+        {
+          "title": "Money market instruments: maturity & security ladder",
+          "svg": "<svg viewBox=\"0 0 320 256\" role=\"img\" aria-label=\"Money market maturity ladder comparing secured Repo/TREPS cleared by CCIL, unsecured interbank Call (1 day), Notice (2 to 14 days) and Term (15 days to 1 year), sovereign CMB (under 91 days) and T-Bills (91, 182, 364 days), CP and bank CD (7 days to 1 year), and AIFI CD (1 to 3 years).\"><text x=\"8\" y=\"16\" class=\"s\">Instrument (collateral / issuer)</text><text x=\"312\" y=\"16\" class=\"s\" text-anchor=\"end\">Tenor</text><path class=\"gr\" d=\"M8 22L312 22\"/><rect class=\"bx b2\" x=\"8\" y=\"30\" width=\"226\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"46\" class=\"b\">Repo / TREPS (secured, CCIL)</text><text x=\"312\" y=\"46\" class=\"s\" text-anchor=\"end\">1d–1 yr</text><rect class=\"bx b1\" x=\"8\" y=\"60\" width=\"208\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"76\" class=\"b\">Call / Notice (unsec. bank)</text><text x=\"312\" y=\"76\" class=\"s\" text-anchor=\"end\">1d / 2–14d</text><rect class=\"bx b1\" x=\"8\" y=\"90\" width=\"218\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"106\" class=\"b\">Term money (unsec. bank)</text><text x=\"312\" y=\"106\" class=\"s\" text-anchor=\"end\">15d–1 yr</text><rect class=\"bx b3\" x=\"8\" y=\"120\" width=\"214\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"136\" class=\"b\">CMB (Centre, zero-coupon)</text><text x=\"312\" y=\"136\" class=\"s\" text-anchor=\"end\">&lt; 91 days</text><rect class=\"bx b3\" x=\"8\" y=\"150\" width=\"218\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"166\" class=\"b\">T-Bills (Centre, SLR-elig.)</text><text x=\"312\" y=\"166\" class=\"s\" text-anchor=\"end\">91/182/364d</text><rect class=\"bx\" x=\"8\" y=\"180\" width=\"218\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"196\" class=\"b\">CP &amp; Bank CD (min ₹5L)</text><text x=\"312\" y=\"196\" class=\"s\" text-anchor=\"end\">7d–1 yr</text><rect class=\"bx b2\" x=\"8\" y=\"210\" width=\"246\" height=\"24\" rx=\"4\"/><text x=\"16\" y=\"226\" class=\"b\">AIFI CD (extended tenor)</text><text x=\"312\" y=\"226\" class=\"s\" text-anchor=\"end\">1–3 yrs</text><text x=\"160\" y=\"248\" class=\"s\" text-anchor=\"middle\">Only Centre issues T-Bills; CP &amp; CD do not count for SLR</text></svg>",
+          "cap": "All core money market instruments mature within 1 year (except AIFI CDs at 1–3 years). T-Bills and CMBs use Actual/365 day count; CP needs at least an A3 rating."
+        }
       ]
     },
     "FIN-05": {
@@ -1365,7 +1461,12 @@
         "Macaulay duration is a weighted average time. Modified duration measures the % price change for a 1% change in yield.",
         "Duration rises with maturity and falls with a higher coupon or a higher yield. A zero-coupon bond's duration equals its maturity.",
         "Yield curve: upward is normal, downward (inverted) often warns of recession, flat signals transition.",
-        "Ratings of BBB− and above are investment grade. A rating is an opinion on default risk, not advice to buy."
+        "Ratings of BBB− and above are investment grade. A rating is an opinion on default risk, not advice to buy.",
+        "Day-count conventions in India: dated Government securities use 30/360; Treasury Bills use Actual/365.",
+        "Term-structure theories: Expectations theory reads an inverted yield curve as a signal that future short rates will fall. Liquidity preference theory explains why yield curves normally slope UPWARD (investors demand a premium for longer maturities).",
+        "Sovereign rating update: Japanese rating agency Rating and Investment Information (R&I) upgraded India's sovereign rating from BBB to BBB+ in 2025. BB+ and below are speculative (sub-investment) grade.",
+        "Callable vs puttable bonds: a CALLABLE bond lets the issuer redeem early (when rates fall, capping investor upside → higher yield). A PUTTABLE bond lets the INVESTOR force early redemption (protects investor → lower yield).",
+        "Gilt (sovereign Government) securities carry virtually ZERO default risk (backed by sovereign taxing/monetary power), though interest-rate (price) risk still remains."
       ],
       "numbers": [
         [
@@ -1402,6 +1503,26 @@
           "Rating agencies",
           "Regulated by SEBI, 1999 Regulations",
           "SEBI"
+        ],
+        [
+          "Day count — dated G-secs vs T-Bills",
+          "30/360 for dated G-secs; Actual/365 for T-Bills",
+          "Market convention"
+        ],
+        [
+          "India rating upgrade by R&I (Japan, 2025)",
+          "BBB+ (upgraded from BBB)",
+          "R&I, 2025"
+        ],
+        [
+          "Sub-investment (speculative) grade",
+          "BB+ and below (BBB− is lowest investment grade)",
+          "Ratings"
+        ],
+        [
+          "Gilt / Government securities default risk",
+          "Virtually zero (interest-rate risk still applies)",
+          "Sovereign debt"
         ]
       ],
       "traps": [
@@ -1420,6 +1541,14 @@
         [
           "A higher coupon bond is more sensitive to rates",
           "Lower coupon means longer duration and more sensitivity."
+        ],
+        [
+          "Dated Indian G-secs use Actual/365 like T-Bills",
+          "Dated government securities use 30/360. Only T-Bills use Actual/365."
+        ],
+        [
+          "Liquidity preference theory explains downward-sloping curves",
+          "Liquidity preference explains the normal UPWARD slope; expectations theory explains why expected rate cuts invert the curve."
         ]
       ],
       "mcqs": [
@@ -1629,6 +1758,11 @@
           "title": "Profit at expiry: strike ₹100, call ₹5, put ₹3",
           "svg": "<svg viewBox=\"0 0 320 330\" role=\"img\" aria-label=\"Payoff at expiry for long call, short call, long put and short put with strike 100, call premium 5 and put premium 3.\"><text x=\"80\" y=\"13\" class=\"b\" text-anchor=\"middle\">Long call</text><path class=\"ax\" d=\"M16 72L148 72\"/><path class=\"gd\" d=\"M82 39.4L82 104.6\"/><path class=\"c1\" d=\"M16 87.5L82 87.5L148 41\"/><circle class=\"dot\" cx=\"104\" cy=\"72\" r=\"4\"/><text x=\"112\" y=\"87\">BE 105</text><text x=\"80\" y=\"124\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹5</text><text x=\"80\" y=\"140\" class=\"s\" text-anchor=\"middle\">Gain: no limit</text><text x=\"240\" y=\"13\" class=\"b\" text-anchor=\"middle\">Short call</text><path class=\"ax\" d=\"M176 72L308 72\"/><path class=\"gd\" d=\"M242 39.4L242 104.6\"/><path class=\"c2\" d=\"M176 56.5L242 56.5L308 103\"/><circle class=\"dot\" cx=\"264\" cy=\"72\" r=\"4\"/><text x=\"272\" y=\"65\">BE 105</text><text x=\"240\" y=\"124\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹5</text><text x=\"240\" y=\"140\" class=\"s\" text-anchor=\"middle\">Loss: no limit</text><text x=\"80\" y=\"178\" class=\"b\" text-anchor=\"middle\">Long put</text><path class=\"ax\" d=\"M16 237L148 237\"/><path class=\"gd\" d=\"M82 204.4L82 269.6\"/><path class=\"c1\" d=\"M16 199.8L82 246.3L148 246.3\"/><circle class=\"dot\" cx=\"68.8\" cy=\"237\" r=\"4\"/><text x=\"60.8\" y=\"252\" text-anchor=\"end\">BE 97</text><text x=\"80\" y=\"289\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹3</text><text x=\"80\" y=\"305\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹97</text><text x=\"240\" y=\"178\" class=\"b\" text-anchor=\"middle\">Short put</text><path class=\"ax\" d=\"M176 237L308 237\"/><path class=\"gd\" d=\"M242 204.4L242 269.6\"/><path class=\"c2\" d=\"M176 274.2L242 227.7L308 227.7\"/><circle class=\"dot\" cx=\"228.8\" cy=\"237\" r=\"4\"/><text x=\"220.8\" y=\"230\" text-anchor=\"end\">BE 97</text><text x=\"240\" y=\"289\" class=\"s\" text-anchor=\"middle\">Gain: up to ₹3</text><text x=\"240\" y=\"305\" class=\"s\" text-anchor=\"middle\">Loss: up to ₹97</text><path class=\"gd\" d=\"M160 6L160 316\"/><path class=\"gd\" d=\"M8 158L312 158\"/></svg>",
           "cap": "Vertical dotted line = strike, dot = break-even (BE). Each short position is the mirror image of the long one: what one side gains, the other loses."
+        },
+        {
+          "title": "Price and Open Interest (OI): 4-quadrant futures signal matrix",
+          "svg": "<svg viewBox=\"0 0 380 202\" role=\"img\" aria-label=\"2 by 2 matrix of Price and Open Interest signals: Price up and OI up is Long build-up; Price up and OI down is Short covering; Price down and OI up is Short build-up; Price down and OI down is Long unwinding.\"><text x=\"142\" y=\"18\" class=\"s\" style=\"font-size:11px\" text-anchor=\"middle\">OI Rising (↑)</text><text x=\"298\" y=\"18\" class=\"s\" style=\"font-size:11px\" text-anchor=\"middle\">OI Falling (↓)</text><text x=\"60\" y=\"66\" class=\"s\" style=\"font-size:11px\" text-anchor=\"end\">Price ↑</text><text x=\"60\" y=\"140\" class=\"s\" style=\"font-size:11px\" text-anchor=\"end\">Price ↓</text><rect class=\"bx b1\" x=\"68\" y=\"28\" width=\"148\" height=\"66\" rx=\"4\"/><text x=\"142\" y=\"54\" class=\"b\" style=\"font-size:12px\" text-anchor=\"middle\">Long build-up</text><text x=\"142\" y=\"76\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Fresh buying (bullish)</text><rect class=\"bx b3\" x=\"224\" y=\"28\" width=\"148\" height=\"66\" rx=\"4\"/><text x=\"298\" y=\"54\" class=\"b\" style=\"font-size:12px\" text-anchor=\"middle\">Short covering</text><text x=\"298\" y=\"76\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Shorts exiting (bounce)</text><rect class=\"bx b2\" x=\"68\" y=\"102\" width=\"148\" height=\"66\" rx=\"4\"/><text x=\"142\" y=\"128\" class=\"b\" style=\"font-size:12px\" text-anchor=\"middle\">Short build-up</text><text x=\"142\" y=\"150\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Fresh selling (bearish)</text><rect class=\"bx\" x=\"224\" y=\"102\" width=\"148\" height=\"66\" rx=\"4\"/><text x=\"298\" y=\"128\" class=\"b\" style=\"font-size:12px\" text-anchor=\"middle\">Long unwinding</text><text x=\"298\" y=\"150\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Longs exiting (profit)</text><text x=\"190\" y=\"190\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">OI counts each open contract once (buyer + seller = 1 OI)</text></svg>",
+          "cap": "Rising OI confirms new money entering the market (trend build-up); falling OI means existing positions are closing out (covering or unwinding)."
         }
       ],
       "notes": [
@@ -1638,7 +1772,14 @@
         "Contango: futures above spot. Backwardation: futures below spot. Both converge at expiry.",
         "Greeks: delta (price), gamma (change in delta), theta (time), vega (volatility), rho (interest).",
         "In India index options are European and cash settled. Stock derivatives are physically settled.",
-        "Since 7 December 2026, expiring index contracts settle on a 30-minute VWAP of the cash market, not on the auction close."
+        "Since 7 December 2026, expiring index contracts settle on a 30-minute VWAP of the cash market, not on the auction close.",
+        "Open Interest (OI) counts total contracts still outstanding (each buyer-seller pair is counted ONCE, not twice — distinct from daily trading volume). Four Price–OI signals: Price ↑ + OI ↑ = Long build-up; Price ↑ + OI ↓ = Short covering; Price ↓ + OI ↑ = Short build-up; Price ↓ + OI ↓ = Long unwinding.",
+        "Option moneyness (relative to spot S and strike K): Call is ITM if S > K, ATM if S = K, OTM if S < K. Put is ITM if S < K, ATM if S = K, OTM if S > K. Theta (time decay) erodes option value and HURTS buyers (helps writers).",
+        "Basis is standardly defined as Spot − Futures (so in contango where Futures > Spot, Basis is NEGATIVE; in backwardation where Futures < Spot, Basis is POSITIVE — note some sources quote Futures − Spot, so check the question wording). Backwardation often reflects a convenience yield from holding the physical asset.",
+        "Credit Default Swap (CDS): buyer pays a periodic premium to transfer credit risk of a reference entity; seller pays on a credit event. Globally, CDS can be bought without owning the underlying bond (naked CDS); in India, retail users may use CDS only to hedge.",
+        "Forward Rate Agreement (FRA): an OTC contract locking an interest rate for a future period on a notional principal — only the interest rate differential is cash-settled at settlement (unlike an interest-rate swap, which exchanges fixed vs floating payments across multiple periods).",
+        "Currency hedging rule: an importer who must pay USD later and fears rupee depreciation should BUY USD forward (or buy a USD call) to lock the rupee cost.",
+        "Three trading motives: ARBITRAGE = simultaneously buying an asset in one market and selling the identical asset in another to lock in a risk-free price difference; HEDGING = offsetting existing price risk; SPECULATION = taking directional risk for profit."
       ],
       "numbers": [
         [
@@ -1675,6 +1816,31 @@
           "Option premium",
           "Collected upfront from buyers",
           "SEBI, Feb 2025"
+        ],
+        [
+          "Margin call price (long stock/margin)",
+          "P_call = Loan ÷ (1 − maintenance margin %)",
+          "Formula"
+        ],
+        [
+          "Option trade net P&L (lots)",
+          "(Exit − Entry premium) × Lots × Lot size − Costs",
+          "Formula"
+        ],
+        [
+          "Basis (standard definition)",
+          "Spot − Futures (negative in contango; positive in backwardation)",
+          "Formula"
+        ],
+        [
+          "Option moneyness (S vs K)",
+          "Call ITM: S > K | Put ITM: S < K | ATM: S = K",
+          "Options"
+        ],
+        [
+          "Arbitrage vs hedging vs speculation",
+          "Arbitrage: risk-free price gap across markets | Hedge: reduce risk | Speculate: directional bet",
+          "Derivatives"
         ]
       ],
       "traps": [
@@ -1693,6 +1859,22 @@
         [
           "Swaps exchange the principal in every case",
           "An interest rate swap exchanges only interest; a currency swap usually exchanges principal too."
+        ],
+        [
+          "Price rising with falling OI means long build-up",
+          "Price ↑ + OI ↓ is SHORT COVERING (shorts closing out). Long build-up requires Price ↑ + OI ↑."
+        ],
+        [
+          "Open interest adds both long and short sides",
+          "Each open contract has one buyer and one seller and counts ONCE in OI."
+        ],
+        [
+          "A Forward Rate Agreement swaps fixed and floating streams like an IRS",
+          "An FRA locks a single future period rate on a notional amount and cash-settles only the interest differential."
+        ],
+        [
+          "Only bondholders can buy a CDS globally",
+          "Globally CDS can be entered without holding the reference bond; in India retail users are restricted to hedging."
         ]
       ],
       "mcqs": [
@@ -1888,13 +2070,25 @@
             "Step 4 (Protective Put BEP): Share must recover cost + insurance premium → BEP = 200 + 6 = ₹206."
           ],
           "ans": "(a) Max profit ₹28, BEP ₹512; (b) Max loss ₹16, BEP ₹206."
+        },
+        {
+          "title": "Variation 4 — Margin Call Price, Lot-Size P&L & Forward-to-Spot Inversion",
+          "q": "(a) Share bought at ₹60 with 40% initial margin and 20% maintenance margin — find margin call price. (b) Buy 10 Nifty call lots (75/lot) at ₹50, exit at ₹80, costs ₹225 — find net profit. (c) 6-month forward is ₹432 at 9% simple rate — find spot.",
+          "steps": [
+            "Step 1 (Margin call price): Initial equity = 40% × ₹60 = ₹24 → Loan = ₹60 − ₹24 = ₹36. At maintenance margin m = 20%: (P − 36) ÷ P = 0.20 → P = 36 ÷ (1 − 0.20) = 36 ÷ 0.80 = ₹45.",
+            "Step 2 (Lot-size option P&L): Total quantity = 10 × 75 = 750 units. Net profit = (₹80 − ₹50) × 750 − ₹225 = ₹22,500 − ₹225 = ₹22,275.",
+            "Step 3 (Forward-to-spot simple-interest inversion): F = S × (1 + r × t) → 432 = S × (1 + 0.09 × 0.5) = S × 1.045.",
+            "Step 4 (Solve S): S = 432 ÷ 1.045 = ₹413.40 (≈ ₹413–₹414)."
+          ],
+          "ans": "(a) Margin call at ₹45; (b) Net profit ₹22,275; (c) Spot ≈ ₹413.40."
         }
       ],
       "twists": [
         "Futures e^(+rT) vs Put-Call Parity e^(−rT): Futures COMPOUND spot forward (+rT); Parity DISCOUNTS strike back (−rT).",
         "Call vs Put ATM pricing: with positive interest rates and no dividends, an ATM call costs MORE than an ATM put by S₀ − PV(K).",
         "Long put BEP: Strike − Premium (₹200 − ₹12 = ₹188), whereas Protective Put BEP = Stock Entry + Premium (₹200 + ₹6 = ₹206).",
-        "Higher strike effect: raising strike LOWERS a call's premium but RAISES a put's premium; higher volatility raises BOTH."
+        "Higher strike effect: raising strike LOWERS a call's premium but RAISES a put's premium; higher volatility raises BOTH.",
+        "Spot − Futures basis sign: standard Basis = Spot − Futures is NEGATIVE in contango (F > S) and POSITIVE in backwardation (F < S)."
       ],
       "labMod": "m4"
     },
@@ -1915,7 +2109,12 @@
         "REER above 100 suggests the currency has become less competitive than in the base year.",
         "Interest rate parity: the currency with the HIGHER interest rate trades at a forward discount.",
         "BoP has current, capital and financial accounts, plus errors and omissions. It always balances in the accounting sense.",
-        "FEMA 1999 (in force June 2000) replaced FERA. Violations are civil, not criminal."
+        "FEMA 1999 (in force June 2000) replaced FERA. Violations are civil, not criminal.",
+        "Participatory Notes (P-Notes / ODIs): offshore derivative instruments issued by SEBI-registered FPIs that allow foreign investors NOT registered directly with SEBI to gain exposure to Indian shares (KYC/AML rules still apply).",
+        "Downstream investment: when an Indian company owned or controlled by foreign investors (FOCC) invests in another Indian company, it counts as INDIRECT foreign investment.",
+        "Export credit timeline: after a credit advice or nostro statement arrives, a bank must credit an exporter's account within 2 working days.",
+        "Parity contrast: Interest Rate Parity (IRP) links interest-rate gaps to forward-vs-spot exchange-rate gaps. Purchasing Power Parity (PPP / Law of One Price) says identical goods should cost the same across countries when converted at the exchange rate.",
+        "BoP rules & stock vs flow: BoP records FLOWS over a period (the STOCK of external assets/liabilities on a date is the International Investment Position, IIP). FX inflows (exports, remittances received, capital inflows) are CREDITS (+); FX outflows and demand for foreign exchange (imports, payments abroad) are DEBITS (−). Exchange-rate regime: India follows a managed float (RBI intervenes only to curb excess volatility)."
       ],
       "numbers": [
         [
@@ -1952,6 +2151,16 @@
           "Current account",
           "Goods, services, primary income, secondary income (remittances)",
           "BPM6"
+        ],
+        [
+          "Export credit after nostro/credit advice",
+          "Within 2 working days",
+          "RBI / FEDAI"
+        ],
+        [
+          "BoP accounting identity",
+          "CA + Net Financial Inflows (ex-reserves) + Errors = ΔForex Reserves",
+          "BPM6"
         ]
       ],
       "traps": [
@@ -1970,6 +2179,18 @@
         [
           "Companies can use LRS",
           "It is only for resident individuals, including minors."
+        ],
+        [
+          "Demand for foreign exchange is a BoP credit",
+          "Demand for FX arises from payments abroad (imports/outflows), which are DEBITS. Supply/inflow of FX is a credit."
+        ],
+        [
+          "BoP is a stock statement like a balance sheet",
+          "BoP records FLOWS over a period. The stock on a date is the International Investment Position (IIP)."
+        ],
+        [
+          "IRP means identical goods cost the same everywhere",
+          "That is Purchasing Power Parity (PPP). IRP offsets interest-rate gaps via the forward-spot gap."
         ]
       ],
       "mcqs": [
@@ -2142,6 +2363,17 @@
             "Step 4 (FEMA nature & ECB): FEMA 1999 (in force Jun 2000) offences are CIVIL, not criminal. ECB automatic route (Feb 2026): higher of USD 1 bn outstanding or 300% of net worth."
           ],
           "ans": "(a) Current account; (b) FDI; (c) Not allowed under LRS; (d) Civil offence."
+        },
+        {
+          "title": "Variation 3 — Two-Way Bid-Ask Cross Rate & BoP Reserve Change",
+          "q": "(a) Bank quotes USD/INR 84.00/84.10 and EUR/USD 1.1000/1.1010. A firm buys EUR with INR — find the rate paid. (b) In USD bn: goods −90, services +55, primary income −15, remittances +35, net financial inflows (ex-reserves) +25, errors 0. Find CA and Δreserves.",
+          "steps": [
+            "Step 1 (Apply ask side BOTH times when customer buys foreign currency): Customer buys USD at bank's ASK (₹84.10) and buys EUR at bank's ASK ($1.1010).",
+            "Step 2 (Multiply ask × ask): EUR/INR = 84.10 × 1.1010 = ₹92.5941 ≈ ₹92.59 (bid × bid, if selling EUR, would be 84.00 × 1.1000 = ₹92.40; true mid-rate is 84.05 × 1.1005 = ₹92.50).",
+            "Step 3 (Current Account balance): Goods (−90) + Services (+55) + Primary income (−15) + Remittances/secondary income (+35) = −USD 15 bn.",
+            "Step 4 (Reserve accretion): CA (−15) + Net financial inflows (+25) + Errors (0) = +USD 10 bn (forex reserves RISE by USD 10 bn)."
+          ],
+          "ans": "(a) Firm pays ₹92.59/EUR (ask × ask); (b) Current account −USD 15 bn, reserves rise USD 10 bn."
         }
       ],
       "twists": [
@@ -2168,7 +2400,11 @@
         "LCR covers 30 days of stress with high-quality liquid assets. NSFR covers one year of stable funding.",
         "A loan turns NPA when interest or principal is overdue for more than 90 days. For short-duration crops it is two crop seasons; for long-duration crops, one.",
         "PCA for banks looks at capital, asset quality and leverage. Profitability was dropped as a trigger in 2021.",
-        "From 1 April 2027 commercial banks move to expected credit loss (ECL) provisioning. The 90-day NPA rule stays. Until then the incurred-loss rules apply."
+        "From 1 April 2027 commercial banks move to expected credit loss (ECL) provisioning. The 90-day NPA rule stays. Until then the incurred-loss rules apply.",
+        "PCA active triggers (since 2021 revision): Capital (CRAR/CET1), Asset quality (Net NPA) and Leverage ratio. Profitability (Return on Assets / RoA) was dropped in 2021.",
+        "AT1 bonds: perpetual (no fixed maturity, though issuer may hold a call option), coupons can be skipped, can be written down or converted on trigger events, and rank BELOW Tier 2 bonds in a winding up.",
+        "Leverage ratio is a simple, non-risk-based backstop (Tier 1 ÷ total exposure: 4% D-SIBs, 3.5% others) because risk weights can understate true balance-sheet risk.",
+        "Under Section 35(6) of the Banking Regulation Act, 1949, NABARD conducts statutory inspections of Regional Rural Banks (RRBs), State Co-operative Banks (StCBs) and District Central Co-operative Banks (DCCBs) — NOT commercial banks, Urban Co-op Banks, Local Area Banks or NBFCs."
       ],
       "numbers": [
         [
@@ -2225,6 +2461,11 @@
           "SARFAESI notice",
           "60 days to repay",
           "SARFAESI Act, Sec 13(2)"
+        ],
+        [
+          "NABARD Sec 35(6) BR Act inspections",
+          "RRBs, StCBs and DCCBs only (not SCBs/UCBs/NBFCs)",
+          "BR Act, 1949"
         ]
       ],
       "traps": [
@@ -2243,6 +2484,10 @@
         [
           "CRAR uses total assets",
           "It uses RISK-WEIGHTED assets. The leverage ratio uses total exposure."
+        ],
+        [
+          "NABARD inspects Urban Co-operative Banks or NBFCs",
+          "Under Sec 35(6) of BR Act 1949, NABARD inspects only RRBs, StCBs and DCCBs."
         ]
       ],
       "mcqs": [
@@ -2456,7 +2701,8 @@
         "CCB composition trap: the 2.5% buffer MUST be CET1 equity — Tier 2 debt CANNOT plug a CET1 shortfall even if Total CRAR hits 11.5%.",
         "Secured vs unsecured D1-D2-D3: never apply 25% to the entire ₹100 cr — unsecured balance takes 100% across ALL doubtful buckets.",
         "Gross vs Net NPA: Net NPA = Gross NPA minus provisions (and specified deductions), NOT minus recoveries.",
-        "ECL timing & PCA triggers: ECL starts 1 April 2027 (not yet active); PCA dropped profitability as a trigger in 2021."
+        "ECL timing & PCA triggers: ECL starts 1 April 2027 (not yet active); PCA dropped profitability as a trigger in 2021.",
+        "90-day NPA calendar check: April has 30 days (from 1 Apr due date: 29 left in Apr + 31 May + 30 Jun = 90 days on 30 Jun; day 91 overdue is 1 Jul)."
       ]
     },
     "FIN-09": {
@@ -2482,7 +2728,9 @@
         "Scale-based regulation has four layers: Base, Middle, Upper and Top. The Top Layer is meant to stay empty.",
         "Upper Layer threshold (from 24 June 2026): assets ≥ ₹1,00,000 crore — simple size trigger, replacing the old scoring/'top ten' method. Government-owned NBFCs are also covered.",
         "Since 1 July 2026 an NBFC with no public funds, no customer interface and assets below ₹1,000 crore need not register.",
-        "The NPA norm for NBFCs is now 90 days in all layers."
+        "The NPA norm for NBFCs is now 90 days in all layers.",
+        "Statutory basis: NBFCs are regulated under Chapter III-B of the RBI Act, 1934 (there is no NBFC Act). Deposit-taking NBFCs can accept public term deposits for 12 to 60 months only (investment-grade credit rating required; no demand deposits).",
+        "Microfinance loans (RBI 2022): collateral-free, household income ≤ ₹3 lakh/yr, total EMIs ≤ 50% of monthly household income, NO prepayment penalty, and NO RBI ceiling on interest rates (lenders set board-approved risk-based pricing)."
       ],
       "numbers": [
         [
@@ -2534,6 +2782,11 @@
           "Repayment limit, microfinance",
           "50% of monthly household income",
           "RBI, 2022"
+        ],
+        [
+          "NBFC public deposit tenure",
+          "12 to 60 months (investment-grade rating required)",
+          "RBI NBFC Directions"
         ]
       ],
       "traps": [
@@ -2552,6 +2805,10 @@
         [
           "NBFC deposits are insured by DICGC",
           "They are not."
+        ],
+        [
+          "RBI caps microfinance interest rates",
+          "No RBI rate ceiling since 2022; also no prepayment penalty is allowed."
         ]
       ],
       "mcqs": [
@@ -2763,7 +3020,10 @@
         "ETFs trade on an exchange at market price through the day. Index funds deal at the day's closing NAV.",
         "For mutual funds, REIT units count as equity-related from 1 January 2026. InvIT units stay hybrid.",
         "SEBI's board approved new Portfolio Managers Regulations on 24 September 2026. Check whether they have been notified.",
-        "Alternative funding channels: Angel/VC (early-stage equity), PE (mature stakes), Mezzanine (hybrid debt-equity), Leasing & Factoring (asset/invoice finance), and P2P lending (RBI-licensed NBFCs). Public equity crowdfunding is NOT permitted in India."
+        "Alternative funding channels: Angel/VC (early-stage equity), PE (mature stakes), Mezzanine (hybrid debt-equity), Leasing & Factoring (asset/invoice finance), and P2P lending (RBI-licensed NBFCs). Public equity crowdfunding is NOT permitted in India.",
+        "Fund of Funds for Startups (FFS) is managed by SIDBI — it invests in SEBI-registered AIFs, which in turn invest in startups.",
+        "Angel fund investment range (2025 amendment): ₹10 lakh to ₹25 crore per investee company. Under the recent mutual fund rules (2026), the Base Expense Ratio (BER) cap for an ETF is 0.90% (statutory levies are charged on top).",
+        "Active vs passive mutual funds: index funds (and ETFs) are PASSIVE — they track a benchmark like Nifty 50 or Sensex with lower expense ratios, unlike active multi-cap/flexi-cap/sectoral funds. ELSS (Equity Linked Savings Scheme) is an open-ended equity MF carrying a statutory 3-year lock-in (old-regime Sec 80C tax benefit)."
       ],
       "numbers": [
         [
@@ -2815,6 +3075,31 @@
           "Specialised investment fund",
           "₹10 lakh minimum",
           "SEBI, 2025"
+        ],
+        [
+          "Fund of Funds for Startups (FFS)",
+          "Managed by SIDBI (via SEBI-registered AIFs)",
+          "GoI / SIDBI"
+        ],
+        [
+          "Angel fund ticket per investee co.",
+          "₹10 lakh to ₹25 crore",
+          "AIF Regs, 2025"
+        ],
+        [
+          "ETF Base Expense Ratio (BER) cap",
+          "0.90% (plus statutory levies)",
+          "SEBI MF Rules, 2026"
+        ],
+        [
+          "ELSS lock-in period",
+          "3 years mandatory (open-ended equity MF; old-regime Sec 80C)",
+          "SEBI MF / Tax"
+        ],
+        [
+          "Passive mutual funds",
+          "Index funds and ETFs (track benchmark; low cost)",
+          "SEBI MF"
         ]
       ],
       "traps": [
@@ -3044,7 +3329,11 @@
         "Since 2026, educators may use market price data only with a 30-day lag. It was 3 months under the January 2025 circular.",
         "Retail algos: the framework covers all brokers from 1 April 2026. Each order carries an algo ID, API orders need a static IP, and the broker is responsible.",
         "Closing auction from 7 December 2026: 3:30 to 3:40 pm for F&O stocks, with derivatives trading till 3:45 pm on normal days.",
-        "Board-approved 22 Dec 2026 (VERIFY notification before exam): (1) SME IPO — min application cut from ₹2L to ₹1L, min allottees raised to 500, trading lot cut to 1 share; (2) AIF — uniform 75% investor consent by value; (3) Large FPIs — 2023 additional disclosure framework removed."
+        "Board-approved 22 Dec 2026 (VERIFY notification before exam): (1) SME IPO — min application cut from ₹2L to ₹1L, min allottees raised to 500, trading lot cut to 1 share; (2) AIF — uniform 75% investor consent by value; (3) Large FPIs — 2023 additional disclosure framework removed.",
+        "Privately placed debt securities (SEBI 2024): minimum face value cut from ₹1 lakh to ₹10,000 (with a merchant banker required) to widen non-institutional access.",
+        "Gold Exchanges (SEBI framework): gold trades as Electronic Gold Receipts (EGRs), created by SEBI-registered vault managers against deposited physical gold.",
+        "PIT insider liability: ANYONE holding or accessing UPSI (including non-employees such as bankers, auditors, or relatives/cousins) can be an insider. Passing on UPSI without a legitimate purpose (tipper) AND trading on it (tippee) are both breaches even if no profit is made. A pre-committed trading plan is a permitted route.",
+        "Historical rule comparisons to watch in distractors: SAST minimum open offer is 26% (20% was the old 1997 rule); closing auction 3:30–3:40 pm replaced Aug 2026's 3:15–3:35 pm framework; self-made retail algos within 10 orders/second need NO separate registration."
       ],
       "numbers": [
         [
@@ -3101,6 +3390,16 @@
           "Minimum public shareholding",
           "25%; large new listings get up to 10 years",
           "SCRR, Mar 2026"
+        ],
+        [
+          "Privately placed debt face value",
+          "₹10,000 (cut from ₹1 lakh; merchant banker reqd.)",
+          "SEBI, 2024"
+        ],
+        [
+          "Gold Exchange instrument",
+          "Electronic Gold Receipts (EGRs) via vault managers",
+          "SEBI"
         ]
       ],
       "traps": [
@@ -3123,6 +3422,10 @@
         [
           "Acquiring control needs a 25% holding to trigger an offer",
           "Control triggers an offer at any level of holding."
+        ],
+        [
+          "Only company employees can be insiders under PIT",
+          "Anyone possessing UPSI (banker, auditor, relative) can be an insider; both tipper and tippee are liable regardless of profit."
         ]
       ],
       "mcqs": [
@@ -3355,7 +3658,11 @@
         "Account aggregators are NBFCs that pass financial data with consent. They cannot see, store or sell it.",
         "ONDC is an open network for e-commerce, not an app or marketplace. OCEN is a set of standards for digital lending.",
         "Digital lending: money must flow directly between the lender's and borrower's bank accounts, with a key fact statement and a cooling-off period.",
-        "Since 1 April 2026 domestic digital payments need two different authentication factors, at least one of them dynamic. OTP alone is not enough."
+        "Since 1 April 2026 domestic digital payments need two different authentication factors, at least one of them dynamic. OTP alone is not enough.",
+        "IndiaStack is India's digital public infrastructure (DPI) layer uniting Aadhaar, e-KYC, e-Sign, DigiLocker, UPI and Account Aggregator.",
+        "IRDAI's Bima Trinity: Bima Sugam (one-stop digital platform to compare, buy, service and claim insurance from all insurers), Bima Vahak (women-led field distribution force) and Bima Vistaar (bundled affordable composite insurance product).",
+        "Authentication factors (1 Apr 2026 rule): factors are something you know (PIN/password), have (device/token), or are (biometric). Domestic digital payments need two distinct factors, at least one dynamic — a single OTP alone is insufficient.",
+        "SEBI launched the SaaRthi (Saa₹thi) mobile app in January 2022 to educate retail investors on securities markets, KYC, mutual funds, trading and grievance redressal (distinct from RBI's MANI for visually impaired currency notes, YONO, BHIM and UMANG)."
       ],
       "numbers": [
         [
@@ -3397,6 +3704,21 @@
           "Regulatory sandbox",
           "Live testing with limited customers and relaxed rules",
           "RBI, SEBI, IRDAI, PFRDA"
+        ],
+        [
+          "IndiaStack (DPI)",
+          "Aadhaar, e-KYC, e-Sign, DigiLocker, UPI, Account Aggregator",
+          "DPI"
+        ],
+        [
+          "Bima Trinity (IRDAI)",
+          "Bima Sugam (platform), Bima Vahak (field force), Bima Vistaar (bundled product)",
+          "IRDAI"
+        ],
+        [
+          "SEBI SaaRthi (Saa₹thi) app",
+          "Investor education app launched Jan 2022",
+          "SEBI"
         ]
       ],
       "traps": [
@@ -3592,6 +3914,13 @@
         "UPI money location: NPCI does NOT hold customer balances — money sits in your bank account (only UPI Lite holds a ≤₹5,000 on-device balance).",
         "DLG ceiling applies to the portfolio: 5% of loan pool (₹7.5 cr on ₹150 cr; ₹10 cr on ₹200 cr), NOT 100% first-loss cover.",
         "Account Aggregator blind pipe: any option claiming AAs 'store, analyse, or monetise' user data is always FALSE."
+      ],
+      "figs": [
+        {
+          "title": "IndiaStack (DPI) layers and IRDAI Bima Trinity",
+          "svg": "<svg viewBox=\"0 0 380 272\" role=\"img\" aria-label=\"Four layers of IndiaStack digital public infrastructure: Identity (Aadhaar, e-KYC), Paperless (e-Sign, DigiLocker), Cashless (UPI via bank deposits vs e-Rupee via RBI liability), and Consent/Open Protocols (Account Aggregator, ONDC, OCEN), plus IRDAI Bima Trinity (Bima Sugam, Bima Vahak, Bima Vistaar).\"><rect class=\"bx b1\" x=\"8\" y=\"8\" width=\"364\" height=\"44\" rx=\"4\"/><text x=\"190\" y=\"25\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">1. Presence-less Identity Layer</text><text x=\"190\" y=\"44\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Aadhaar · e-KYC</text><rect class=\"bx b2\" x=\"8\" y=\"58\" width=\"364\" height=\"44\" rx=\"4\"/><text x=\"190\" y=\"75\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">2. Paperless Document Layer</text><text x=\"190\" y=\"94\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">e-Sign · DigiLocker</text><rect class=\"bx b3\" x=\"8\" y=\"108\" width=\"178\" height=\"46\" rx=\"4\"/><text x=\"97\" y=\"126\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">3a. UPI (NPCI)</text><text x=\"97\" y=\"145\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Bank deposit liability</text><rect class=\"bx b3\" x=\"194\" y=\"108\" width=\"178\" height=\"46\" rx=\"4\"/><text x=\"283\" y=\"126\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">3b. CBDC e₹ (0%)</text><text x=\"283\" y=\"145\" class=\"s\" style=\"font-size:10.5px\" text-anchor=\"middle\">Direct RBI liability</text><rect class=\"bx\" x=\"8\" y=\"160\" width=\"364\" height=\"44\" rx=\"4\"/><text x=\"190\" y=\"177\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">4. Consent &amp; Open Protocols</text><text x=\"190\" y=\"196\" class=\"s\" style=\"font-size:10px\" text-anchor=\"middle\">Account Aggregator (blind pipe) · ONDC · OCEN</text><path class=\"gd\" d=\"M16 212L364 212\"/><rect class=\"bx b1\" x=\"8\" y=\"220\" width=\"116\" height=\"44\" rx=\"4\"/><text x=\"66\" y=\"237\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">Bima Sugam</text><text x=\"66\" y=\"256\" class=\"s\" style=\"font-size:10px\" text-anchor=\"middle\">1-stop market</text><rect class=\"bx b2\" x=\"132\" y=\"220\" width=\"116\" height=\"44\" rx=\"4\"/><text x=\"190\" y=\"237\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">Bima Vahak</text><text x=\"190\" y=\"256\" class=\"s\" style=\"font-size:10px\" text-anchor=\"middle\">Women field force</text><rect class=\"bx\" x=\"256\" y=\"220\" width=\"116\" height=\"44\" rx=\"4\"/><text x=\"314\" y=\"237\" class=\"b\" style=\"font-size:11.5px\" text-anchor=\"middle\">Bima Vistaar</text><text x=\"314\" y=\"256\" class=\"s\" style=\"font-size:10px\" text-anchor=\"middle\">Bundled cover</text></svg>",
+          "cap": "Top: four layers of IndiaStack (DPI). Bottom: IRDAI's Bima Trinity — compare/buy/service on Bima Sugam, distribute via Bima Vahak, insure affordably with Bima Vistaar."
+        }
       ]
     },
     "FIN-13": {
@@ -3611,7 +3940,11 @@
         "RRB ownership is Centre 50%, sponsor bank 35%, state 15%.",
         "Microfinance reaches borrowers through SHGs (savings first, bank linked, started by NABARD in 1992) and MFIs (joint liability groups).",
         "RBI's Financial Inclusion Index has no base year. It weighs access 35%, usage 45% and quality 20%.",
-        "RBI released redrafted priority sector rules in November 2026 for comment. The 2025 Directions apply until final ones are issued."
+        "RBI released redrafted priority sector rules in November 2026 for comment. The 2025 Directions apply until final ones are issued.",
+        "TReDS filing rule: under the amended Factoring Regulation Act, a TReDS platform must file assignment details with the Central Registry (CERSAI) within 10 days.",
+        "Key Facts Statement (KFS) validity (RBI 2024): for loans with tenor of 7 days or more, KFS must stay valid for at least 3 working days; for shorter loans (<7 days), at least 1 working day.",
+        "RBI Financial Inclusion Index covers 5 sectors — banking, investment, insurance, postal and pension — with NO base year (weights: Usage 45% highest, Access 35%, Quality 20%). Atal Pension Yojana barred income-tax payers from joining since October 2022.",
+        "NBFC-Microfinance Institutions (NBFC-MFIs) are regulated by the RBI under its Master Direction for Microfinance Loans (2022) — NOT by NABARD, SEBI or NHB."
       ],
       "numbers": [
         [
@@ -3668,6 +4001,16 @@
           "Mudra loan limit",
           "₹20 lakh under Tarun Plus",
           "PMMY"
+        ],
+        [
+          "TReDS Central Registry filing",
+          "Within 10 days of assignment",
+          "Factoring Reg. Act"
+        ],
+        [
+          "Key Facts Statement (KFS) validity",
+          "≥3 working days (loans ≥7 days); ≥1 working day (<7 days)",
+          "RBI, 2024"
         ]
       ],
       "traps": [
@@ -3686,6 +4029,10 @@
         [
           "Medium enterprises count towards the 7.5% target",
           "Only MICRO enterprises do."
+        ],
+        [
+          "NABARD regulates NBFC-MFIs",
+          "RBI regulates NBFC-MFIs (2022 Microfinance Master Direction). NABARD supervises RRBs/rural co-ops."
         ]
       ],
       "mcqs": [
@@ -3895,7 +4242,15 @@
         "GST is destination based. Since 22 September 2025 the main rates are 5% and 18%, plus 40% on luxury and sin goods; 12% and 28% were scrapped.",
         "GST Council (Article 279A): the Centre has one-third of the votes, states two-thirds. A decision needs three-fourths of the weighted votes present.",
         "The 16th Finance Commission (Arvind Panagariya) covers 2026–31. States' share stays at 41%. Cess and surcharge are not shared.",
-        "Non-tax revenue vs capital receipts: Non-tax revenue = loan interest received, PSU dividends, RBI surplus, spectrum/licence fees, user charges and grants. Capital receipts (NOT revenue) = borrowings, loan recoveries and disinvestment."
+        "Non-tax revenue vs capital receipts: Non-tax revenue = loan interest received, PSU dividends, RBI surplus, spectrum/licence fees, user charges and grants. Capital receipts (NOT revenue) = borrowings, loan recoveries and disinvestment.",
+        "GST supply types: COMPOSITE supply = naturally bundled goods/services sold together with one principal supply (e.g. hotel room + breakfast) — taxed at the principal supply's rate. MIXED supply = independent items bundled for a single price — taxed at the HIGHEST applicable rate.",
+        "GST compliance deadlines: under Sec 16 of the CGST Act, a buyer must pay the supplier within 180 days of the invoice date to retain Input Tax Credit (ITC is reversed if unpaid, and reclaimed once paid). A GST TDS deductor must deposit TDS by the 10th of the next month using return GSTR-7.",
+        "GST Council (Art 279A) is chaired by the Union Finance Minister. Because Centre holds 1/3 weight and states hold 2/3 while decisions need 3/4 of weighted votes present, the Centre has an effective veto (even if all states agree, 2/3 < 3/4).",
+        "Finance Commission comparison — 15th FC (2021–26): Income distance 45%, Population (2011) 15%, Area 15%, Demographic performance 12.5%, Forest & ecology 10%, Tax effort 2.5%. 16th FC (2026–31): Income distance 42.5%, Population 17.5%, Demographic/Area/Forest/GDP contribution 10% each (tax effort dropped).",
+        "Buyback tax history: from Oct 2024 until Budget 2026, buyback proceeds were taxed as DIVIDEND; Budget 2026 moved them back to CAPITAL GAINS in shareholders' hands. STT from 1 Apr 2026: futures 0.05% on traded price; option sale 0.15% on premium.",
+        "15th FC four performance-based incentive themes for states: (1) social sector (health & education), (2) rural economy, (3) governance & administrative reforms, and (4) power sector reforms (NOT manufacturing subsidies).",
+        "GST Dynamic QR code (Notification 14/2020-CT, enforced w.e.f. 1 July 2021): mandatory on B2C invoices for registered taxpayers with aggregate annual turnover exceeding ₹500 crore.",
+        "Abolished taxes timeline: Gift Tax Act 1958 (abolished 1998), Fringe Benefit Tax / FBT (2009), Wealth Tax (2015), and Dividend Distribution Tax / DDT (most recent — Finance Act, 2020, w.e.f. 1 April 2020). STT remains in force."
       ],
       "numbers": [
         [
@@ -3937,6 +4292,36 @@
           "Outside GST",
           "Alcohol for drinking; five petroleum products for now",
           "Article 279A"
+        ],
+        [
+          "GST ITC supplier payment limit",
+          "180 days from invoice (reclaimed once paid)",
+          "CGST Act, Sec 16"
+        ],
+        [
+          "GST TDS deposit & return",
+          "10th of next month; GSTR-7",
+          "CGST Act"
+        ],
+        [
+          "15th FC weights (2021–26)",
+          "Income dist 45; Pop 15; Area 15; Demo 12.5; Forest 10; Tax effort 2.5",
+          "15th FC"
+        ],
+        [
+          "15th FC 4 incentive themes",
+          "Social sector, rural economy, governance/admin, power (not manufacturing)",
+          "15th FC"
+        ],
+        [
+          "GST Dynamic QR code (B2C invoices)",
+          "Turnover > ₹500 crore (enforced 1 July 2021)",
+          "CBIC / GST"
+        ],
+        [
+          "Abolished taxes (most recent first)",
+          "DDT (2020) ← Wealth Tax (2015) ← FBT (2009) ← Gift Tax Act (1998)",
+          "Finance Acts"
         ]
       ],
       "traps": [
@@ -3959,6 +4344,14 @@
         [
           "Disinvestment is non-tax revenue",
           "It is a non-debt capital receipt. A dividend from the same company is non-tax revenue."
+        ],
+        [
+          "Hotel room with breakfast is a mixed GST supply",
+          "It is a COMPOSITE supply (naturally bundled), taxed at the rate of the principal supply (the room)."
+        ],
+        [
+          "States alone can pass a GST Council proposal",
+          "States hold 2/3 of votes; decisions require 3/4 weighted majority, so the Centre's 1/3 can block it."
         ]
       ],
       "mcqs": [
@@ -4182,7 +4575,11 @@
         "Effective revenue deficit removes grants to states for creating capital assets from the revenue deficit.",
         "These are Budget 2026–27 estimates. The new Budget on 1 February 2027 will replace them before your exam.",
         "Who inflation hits: erodes cash & fixed incomes, penalises lenders and benefits borrowers when unanticipated, reduces export competitiveness, and distorts relative price signals.",
-        "Inflation remedies — Demand-pull: monetary tightening (higher Repo/CRR, OMO sales) and fiscal restraint (lower spending/higher tax). Cost-push/supply shock: buffer-stock releases, lower import duties, anti-hoarding steps (tight money alone deepens output loss)."
+        "Inflation remedies — Demand-pull: monetary tightening (higher Repo/CRR, OMO sales) and fiscal restraint (lower spending/higher tax). Cost-push/supply shock: buffer-stock releases, lower import duties, anti-hoarding steps (tight money alone deepens output loss).",
+        "Fisher equation links nominal and real interest rates: roughly Real ≈ Nominal − Inflation; exact formula is (1 + nominal) = (1 + real) × (1 + inflation). Example: 10% nominal and 6% inflation → rough 4%, exact (1.10 ÷ 1.06) − 1 = 3.77%.",
+        "Data & methodology distinctions: NSO (National Statistics Office) releases CPI — NOT the RBI. CPI uses a FIXED consumer basket (includes imported goods like oil/fuel); the GDP deflator covers ONLY domestic output (excludes imports) and uses current-year expenditure weights.",
+        "Effective Revenue Deficit (introduced in Budget 2011–12) subtracts grants to states for creating capital assets from RD, so ERD is always ≤ RD.",
+        "FRBM Act 2018 amendment (Finance Act, 2018) set debt-to-GDP anchors of 40% for the Central Government and 60% for general government (Centre + states) by the end of FY 2024–25 (31 March 2025)."
       ],
       "numbers": [
         [
@@ -4229,6 +4626,21 @@
           "Budget, money bill, finance bill",
           "Articles 112, 110, 117",
           "Constitution"
+        ],
+        [
+          "Fisher equation (real interest rate)",
+          "(1 + i) ÷ (1 + π) − 1 ≈ i − π",
+          "Formula"
+        ],
+        [
+          "CPI releasing agency",
+          "NSO (National Statistics Office) — NOT RBI",
+          "MoSPI"
+        ],
+        [
+          "FRBM 2018 debt-to-GDP targets",
+          "40% Centre / 60% general govt by 31 Mar 2025",
+          "FRBM Act"
         ]
       ],
       "traps": [
@@ -4255,6 +4667,14 @@
         [
           "Raising rates cures every kind of inflation",
           "It works on demand. Food or fuel shocks need supply measures."
+        ],
+        [
+          "Slowing inflation (e.g. index 100 → 112 → 114) is deflation",
+          "That is DISINFLATION: prices still rose (~1.8% YoY = 2 ÷ 112) and sit 14% above 2 years ago. Deflation means negative inflation (falling price level)."
+        ],
+        [
+          "RBI releases India's CPI inflation data",
+          "NSO (National Statistics Office) releases CPI; RBI uses CPI as its policy target."
         ]
       ],
       "mcqs": [
@@ -4457,6 +4877,17 @@
             "Step 4 (Series check): CPI (base 2024, food weight 36.75%) is RBI's policy anchor; WPI (base 2022–23) excludes services."
           ],
           "ans": "(a) GDP deflator = 110; (b) CPI inflation = 5.0%."
+        },
+        {
+          "title": "Variation 4 — Fisher Real Rate & Disinflation vs Deflation",
+          "q": "(a) Nominal interest rate is 10% and inflation is 6%. Find approximate and exact real rate. (b) Price index moves 100 → 112 → 114 over two years. Is this deflation?",
+          "steps": [
+            "Step 1 (Fisher approx): Real ≈ 10% − 6% = 4%.",
+            "Step 2 (Fisher exact): (1 + r) = (1 + 0.10) ÷ (1 + 0.06) = 1.03774 → r = 3.77%.",
+            "Step 3 (Year-2 inflation rate): (114 − 112) ÷ 112 = 2 ÷ 112 = +1.79% (≈ 1.8%), down from +12% in year 1.",
+            "Step 4 (Classify): Positive but slower rate = DISINFLATION (NOT deflation). Prices are still 14% above two years ago."
+          ],
+          "ans": "(a) Real rate ≈ 4% (exact 3.77%); (b) Disinflation at ~1.8% YoY (prices 14% above start)."
         }
       ],
       "twists": [
@@ -4498,7 +4929,9 @@
         "WACC uses market-value weights and AFTER-TAX cost of debt. Preference dividend gives no tax saving.",
         "CAPM prices only systematic risk, measured by beta. Specific risk can be diversified away.",
         "Social Cost-Benefit Analysis (SCBA): evaluates public projects for society at large using shadow prices, counting externalities (e.g. pollution), and excluding taxes/subsidies as mere transfers.",
-        "PPP demand-risk split: BOT-Toll → private partner collects tolls & bears traffic risk; BOT-Annuity / HAM (40% construction grant, 60% annuity) → Government keeps toll/traffic risk; EPC → full Government-funded contract, not a true PPP."
+        "PPP demand-risk split: BOT-Toll → private partner collects tolls & bears traffic risk; BOT-Annuity / HAM (40% construction grant, 60% annuity) → Government keeps toll/traffic risk; EPC → full Government-funded contract, not a true PPP.",
+        "Rule of 72: quick mental estimate of how many years an investment takes to DOUBLE at compound rate r% → Years ≈ 72 ÷ r (e.g. at 9% → ~8 yrs, exact 8.04 yrs; at 12% → ~6 yrs, exact 6.12 yrs).",
+        "CAPM & terminal cash flows: the market portfolio has beta β = 1. Project cash flows INCLUDE tax savings on depreciation, opportunity cost, scrap value and working capital release at the end — EXCLUDE sunk costs and financing interest."
       ],
       "numbers": [
         [
@@ -4528,7 +4961,7 @@
         ],
         [
           "Tobin's q",
-          "Market value ÷ replacement cost of assets",
+          "(Market value of equity + debt) ÷ replacement cost of all assets",
           "Above 1: invest"
         ],
         [
@@ -4555,6 +4988,11 @@
           "Toll-operate-transfer (TOT)",
           "Upfront sum for the right to run a finished road",
           "Monetises assets"
+        ],
+        [
+          "Rule of 72 (doubling time)",
+          "Years to double ≈ 72 ÷ annual rate (%)",
+          "Compound interest"
         ]
       ],
       "traps": [
@@ -4581,6 +5019,10 @@
         [
           "Social and private profitability always agree",
           "A polluting plant can have a positive private NPV and a negative social one."
+        ],
+        [
+          "Tobin's q equals Price-to-Book (P/B)",
+          "Tobin's q compares market value of equity + debt with REPLACEMENT cost of all assets. P/B compares market value with BOOK value per equity share."
         ]
       ],
       "mcqs": [

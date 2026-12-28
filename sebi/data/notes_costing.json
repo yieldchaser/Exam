@@ -47,7 +47,11 @@
         "Relevant costs are future costs that differ between options. Sunk cost is never relevant; opportunity cost is relevant though never recorded.",
         "Pure finance items stay out of a cost sheet: interest, dividend, income tax, donations, and profit or loss on asset sales.",
         "Cost control keeps cost within a set standard. Cost reduction challenges the standard itself and is permanent.",
-        "Three branches — audience & rule: Financial (outsiders, whole firm, mandatory format, past); Cost (managers, per-product cost & control, internal format); Management (managers, forward-looking decisions, combines both with no fixed format)."
+        "Three branches — audience & rule: Financial (outsiders, whole firm, mandatory format, past); Cost (managers, per-product cost & control, internal format); Management (managers, forward-looking decisions, combines both with no fixed format).",
+        "Decision-making cost types: Imputed (notional) cost involves no cash outflow (e.g., interest on owner's own capital, notional rent of owned building); Out-of-pocket cost requires actual cash payment (excludes depreciation & imputed costs); Differential cost is the change in total cost between two activity levels or alternatives (ΔTC).",
+        "Direct expenses (CAS-10) include costs traceable directly to output or a single job/batch — such as production-linked royalty (per unit produced), job-specific set-up cost, and hire of special plant — so they enter Prime Cost (before factory overhead).",
+        "Machine-replacement rule: book value of the old machine is a past outlay (sunk — ignore); resale/salvage value of the old machine and future running costs differ between options (relevant — include).",
+        "Segregating semi-variable costs into fixed and variable elements: four standard methods — High-low points method, Least squares regression, Graphical (scatter plot) method, and Level of activity method. Straight piece-rate is a wage-payment system, NOT a cost-segregation method."
       ],
       "numbers": [
         [
@@ -79,6 +83,31 @@
           "Cost records",
           "Overall turnover of ₹35 crore or more in specified sectors",
           "Sec 148 Rules"
+        ],
+        [
+          "Differential cost",
+          "Total cost at Level B − Total cost at Level A (ΔTC)",
+          "Incremental / decremental"
+        ],
+        [
+          "Imputed (notional) cost",
+          "Estimated cost with no cash paid",
+          "e.g., interest on owner's funds"
+        ],
+        [
+          "Out-of-pocket cost",
+          "Actual cash outflow for a decision",
+          "Excl. depreciation & imputed"
+        ],
+        [
+          "Industry cost units",
+          "Cement: tonne; Bus: passenger-km; Goods: tonne-km; Hospital: patient-day; Hotel: room-day; Power: kWh",
+          "Hospital ≠ tonne-km"
+        ],
+        [
+          "Semi-variable split methods",
+          "High-low · Least squares regression · Scatter plot · Level of activity",
+          "Not straight piece-rate"
         ]
       ],
       "traps": [
@@ -292,6 +321,17 @@
             "Fixed Cost = ₹50,000 − (1,000 × ₹30) = ₹20,000 (cross-check: ₹65,000 − 1,500 × ₹30 = ₹20,000)."
           ],
           "ans": "Fixed cost = ₹20,000; VC = ₹30/unit; all ₹25,000 of non-cost items excluded."
+        },
+        {
+          "title": "Variation 4 — Job Set-Up, Differential Cost & Imputed Cost Check",
+          "q": "(a) Material ₹600, labour ₹150, job-specific set-up ₹200, factory OH 20% of labour, selling OH 10% of labour. Find COP. (b) Total cost is ₹30,000 at 70% capacity and ₹39,000 at 85%. Find differential cost. (c) Classify interest on owner's own capital.",
+          "steps": [
+            "(a) Prime Cost = ₹600 + ₹150 + ₹200 (job set-up = direct expense) = ₹950. Factory OH = 20% × ₹150 = ₹30 → COP = ₹980.",
+            "(a) Selling OH (10% × ₹150 = ₹15) is added only after COGS, so it stays out of COP.",
+            "(b) Differential cost = ₹39,000 − ₹30,000 = ₹9,000 (change in total cost between the two capacity levels).",
+            "(c) Never actually paid in cash → Imputed (or notional) cost."
+          ],
+          "ans": "(a) COP = ₹980 | (b) Differential cost = ₹9,000 | (c) Imputed / notional cost."
         }
       ],
       "twists": [
@@ -299,7 +339,8 @@
         "Profit-base swap: 25% on cost = 20% on sales. Profit on sales → Sales = Cost ÷ (1 − r); profit on cost → Sales = Cost × (1 + r).",
         "Carriage inward enters Raw Material Consumed (Prime Cost); carriage outward is Distribution OH (added only after COGS).",
         "Adjust WIP at Works Cost and Finished Goods at COGS — both follow (+ Opening − Closing).",
-        "Relevant-cost trap: book value of an old machine is sunk (ignore), whereas rent forgone on idle space is an opportunity cost (include)."
+        "Relevant-cost trap: book value of an old machine is sunk (ignore), whereas rent forgone on idle space is an opportunity cost (include).",
+        "Non-cash label trap: interest on owner's own capital or notional rent = Imputed/notional cost (NOT sunk, NOT out-of-pocket). A job-specific set-up cost is a direct expense (enters Prime Cost and COP)."
       ]
     },
     "CST-02": {
@@ -324,9 +365,12 @@
         "EOQ balances ordering cost and carrying cost. At EOQ the two annual totals are equal and their sum is lowest.",
         "EOQ assumes steady known demand, constant price, constant costs per order and per unit, and no stock-outs. Purchase price itself is not in the formula.",
         "Demand up 4 times means EOQ only doubles, because of the square root.",
-        "ABC ranks by annual consumption VALUE. VED ranks by how critical an item is. FSN ranks by movement and HML by unit price.",
-        "A bin card records quantity only and is kept by the storekeeper. The stores ledger records quantity and value and is kept in the costing office.",
-        "Normal material loss is absorbed by good units. Abnormal loss goes to the costing profit and loss account."
+        "ABC analysis (also called Pareto analysis / 80–20 control) ranks items by annual consumption VALUE. VED (Vital, Essential, Desirable) ranks by criticality — used mainly for spare parts and medicines. FSN ranks by movement speed (Fast, Slow, Non-moving) and HML by unit price (High, Medium, Low).",
+        "A bin card records quantity only, is kept where the material is stored, and is updated at each movement by the storekeeper. The stores ledger records quantity and value and is kept in the costing office.",
+        "Normal material loss is absorbed by good units. Abnormal loss goes to the costing profit and loss account.",
+        "Ordering vs carrying costs: Ordering costs arise per order (preparing POs, freight per order, inspection per delivery, clerical order cost). Carrying costs arise from holding stock (storage, insurance of stock, interest on capital locked up, obsolescence/pilferage).",
+        "Material issue & closing stock pricing: Simple Average = average of lot unit prices (ignores quantities). Weighted Average = total cost ÷ total available units. FIFO issues oldest lots first (closing stock at latest prices); LIFO issues newest lots first (closing stock at oldest prices).",
+        "Material issue pricing taxonomy: Actual-cost methods (FIFO, LIFO), Average-cost methods (Simple Average, Weighted Average), and Notional Price methods (predetermined/benchmark rates rather than actual purchase cost — e.g., Standard price method and Inflated price method)."
       ],
       "numbers": [
         [
@@ -373,6 +417,21 @@
           "ABC classes",
           "A: about 10% of items, 70% of value; C: about 70% of items, 10% of value",
           "Rough guide"
+        ],
+        [
+          "Simple average price",
+          "Σ Unit prices of lots ÷ Number of lots",
+          "Ignores lot quantities"
+        ],
+        [
+          "Weighted average price",
+          "Total cost of available units ÷ Total available units",
+          "Weights by quantity"
+        ],
+        [
+          "Notional price methods",
+          "Standard price · Inflated price (predetermined/benchmark rate)",
+          "Not FIFO/LIFO/average"
         ]
       ],
       "traps": [
@@ -585,6 +644,17 @@
             "(b) Annual usage values (total ₹10,00,000): X = ₹7,00,000 (70% value, 12.5% qty → Class A); Y = ₹2,00,000 (20% value, 25% qty → Class B); Z = ₹1,00,000 (10% value, 62.5% qty → Class C)."
           ],
           "ans": "(a) Accept discount: saves ₹3,500/yr. (b) Class A = X, Class B = Y, Class C = Z."
+        },
+        {
+          "title": "Variation 4 — Closing Stock: Simple Average vs Weighted Average vs FIFO/LIFO",
+          "q": "Receipts: 100 units @ ₹20 and 200 units @ ₹22. Issues: 250 units. Value the 50 closing units under Simple Average, Weighted Average, FIFO, and LIFO.",
+          "steps": [
+            "Available stock = 300 units costing (100 × ₹20) + (200 × ₹22) = ₹2,000 + ₹4,400 = ₹6,400; closing = 50 units.",
+            "Simple Average = (₹20 + ₹22) ÷ 2 = ₹21.00 → 50 × ₹21 = ₹1,050 (ignores lot quantities!).",
+            "Weighted Average = ₹6,400 ÷ 300 = ₹21.3333 → 50 × ₹21.3333 = ₹1,066.67 (≈ ₹1,067).",
+            "FIFO (latest left) = 50 × ₹22 = ₹1,100; LIFO (oldest left) = 50 × ₹20 = ₹1,000."
+          ],
+          "ans": "Simple Avg ₹1,050 | Weighted Avg ₹1,066.67 | FIFO ₹1,100 | LIFO ₹1,000."
         }
       ],
       "twists": [
@@ -592,7 +662,8 @@
         "Square-root trap: demand ×4 only DOUBLES EOQ (×2); doubling demand raises EOQ by ~41.4% (√2). Reverse-engineered Qs solve C = 2AO ÷ EOQ².",
         "Stock-level mnemonic: ROL = Max × Max; Min = ROL − (Avg × Avg); Max = ROL + ROQ − (Min × Min).",
         "Classification swap: ABC = annual usage VALUE (not unit price — that is HML); VED = criticality; FSN = movement speed; ABC ≠ Activity-Based Costing.",
-        "Discount trap: compare TOTAL annual cost (Purchase + Ordering + Carrying) — never reject a discount just because Q > EOQ."
+        "Discount trap: compare TOTAL annual cost (Purchase + Ordering + Carrying) — never reject a discount just because Q > EOQ.",
+        "Pricing-method & synonym trap: Pareto analysis = ABC analysis. Simple average ignores lot size (100 @ ₹20 + 200 @ ₹22 → ₹21); Weighted average weights by qty (₹6,400 ÷ 300 = ₹21.33)."
       ]
     },
     "CST-03": {
@@ -619,7 +690,8 @@
         "Taylor uses two piece rates and no guaranteed wage: 80% of the normal rate below standard and 120% at or above. Halsey and Rowan guarantee time wages.",
         "Time keeping records attendance for wages. Time booking records time on each job for costing.",
         "Normal idle time is part of labour cost or overhead. Abnormal idle time (strike, power failure) goes to costing profit and loss.",
-        "Overtime premium decision rule: (1) Customer-requested rush delivery → charge directly to that JOB; (2) General workload pressure → Factory OH; (3) Abnormal cause (flood, strike, breakdown) → Costing P&L."
+        "Overtime premium decision rule: (1) Customer-requested rush delivery → charge directly to that JOB; (2) General workload pressure → Factory OH; (3) Abnormal cause (flood, strike, breakdown) → Costing P&L.",
+        "Labour turnover costs: Replacement costs arise after someone leaves (recruitment, selection, training, extra scrap, accidents, lower initial output). Preventive costs keep workers from leaving (medical care, welfare, canteen, good wages, safer conditions)."
       ],
       "numbers": [
         [
@@ -639,8 +711,8 @@
         ],
         [
           "Merrick",
-          "Up to 83%: normal rate; to 100%: 110%; above: 120%",
-          "Three rates"
+          "Up to 83⅓%: normal (100%) rate; 83⅓% to 100%: 110%; above 100%: 120%",
+          "Three piece rates"
         ],
         [
           "Gantt task",
@@ -663,9 +735,14 @@
           "Not expansion hires"
         ],
         [
-          "Turnover, flux method",
+          "Turnover, narrow flux",
           "(Separations + replacements) ÷ average workers × 100",
-          "Some add all joiners"
+          "Excl. expansion hires"
+        ],
+        [
+          "Turnover, broad flux",
+          "(Separations + all joiners) ÷ average workers × 100",
+          "Incl. expansion hires"
         ]
       ],
       "traps": [
@@ -902,11 +979,13 @@
       "notes": [
         "Allocation charges a WHOLE overhead to one department. Apportionment splits a shared one. Absorption charges it to products.",
         "Primary distribution spreads overhead over all departments. Secondary distribution moves service department cost to production departments.",
-        "Step-ladder method ignores services flowing back. Repeated distribution and simultaneous equations handle reciprocal service and give the same answer.",
+        "Secondary distribution: Direct method ignores inter-service department services completely (charges production depts only). Step-ladder works one way only. Repeated distribution and simultaneous equations handle reciprocal services in both directions and give the same answer.",
         "Rate = budgeted overhead ÷ budgeted base. Using actual figures would delay costing until the year ends.",
         "Over- or under-absorption: use a supplementary rate if large and from wrong estimates, costing profit and loss if abnormal, and carry forward if seasonal.",
         "Fixed overhead per unit falls as output rises, so a rate set on low budgeted volume overcosts products. Use NORMAL capacity to keep rates stable.",
-        "A blanket rate uses one rate for the whole factory. It misleads when departments differ or products spend different time in each. Departmental rates fix that."
+        "A blanket rate uses one rate for the whole factory. It misleads when departments differ or products spend different time in each. Departmental rates fix that.",
+        "Absorption sign & shop match: Over-absorption (absorbed > actual) means product costs were overstated; under-absorption (actual > absorbed) means understated. Machine hour rate suits automated/capital-intensive shops; direct labour hour rate suits labour-intensive shops.",
+        "Indirect vs direct material: items traceable to a product unit (primary packaging, battery inside a radio, jute for gunny bags, starch powder dressing yarn) are direct material. Stores consumed in a factory canteen and canteen/welfare expenses for factory workers cannot be traced to single units and are classified as indirect material / production (factory) overhead (NOT admin/selling/finance cost)."
       ],
       "numbers": [
         [
@@ -930,9 +1009,14 @@
           "Capital-intensive"
         ],
         [
-          "Rent, lighting, building depreciation",
+          "Rent, building depreciation, building insurance",
           "Floor area",
           "Basis"
+        ],
+        [
+          "Lighting",
+          "Number of light points",
+          "Basis (floor area if N/A)"
         ],
         [
           "Power",
@@ -963,6 +1047,16 @@
           "Supplementary rate",
           "Under- or over-absorbed amount ÷ actual base",
           "Corrects cost"
+        ],
+        [
+          "Over-absorption",
+          "Absorbed overhead − actual overhead, if positive",
+          "Cost overstated"
+        ],
+        [
+          "Direct labour hour rate",
+          "Budgeted overhead ÷ budgeted direct labour hours",
+          "Labour-intensive"
         ]
       ],
       "traps": [
@@ -1170,11 +1264,18 @@
         "Disposition rule: abnormal cause (long strike/fire) → Costing P&L; genuine rate error → Supplementary rate (split over COGS, FG, WIP); seasonal → Carry forward.",
         "Apportionment basis traps: Canteen/supervision = number of employees (NOT floor area); Rent/building insurance = floor area; Power = HP × hrs or kWh; Lighting = light points.",
         "Use EFFECTIVE machine hours (net of normal set-up/maintenance) in MHR; abnormal idle capacity goes to Costing P&L."
+      ],
+      "figs": [
+        {
+          "title": "4-step overhead pipeline & under/over-absorption disposition",
+          "svg": "<svg viewBox=\"0 0 400 222\" role=\"img\" aria-label=\"Four-step overhead pipeline from allocate to apportion to secondary re-apportion to absorb, followed by the three-way disposition of under or over absorption.\"><rect x=\"6\" y=\"10\" width=\"88\" height=\"46\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"50\" y=\"30\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">1. Allocate</text><text x=\"50\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Whole: 1 dept</text><path d=\"M94 33L102 33\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M105 33L100 30L100 36Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"106\" y=\"10\" width=\"88\" height=\"46\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"150\" y=\"30\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">2. Apportion</text><text x=\"150\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Shared OH</text><path d=\"M194 33L202 33\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M205 33L200 30L200 36Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"206\" y=\"10\" width=\"88\" height=\"46\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.2\"/><text x=\"250\" y=\"30\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1f3a5f\">3. Secondary</text><text x=\"250\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Svc → Prod</text><path d=\"M294 33L302 33\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M305 33L300 30L300 36Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"306\" y=\"10\" width=\"88\" height=\"46\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#1B365D\" stroke-width=\"1.4\"/><text x=\"350\" y=\"30\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">4. Absorb</text><text x=\"350\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Act × rate</text><rect x=\"18\" y=\"74\" width=\"364\" height=\"32\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><text x=\"200\" y=\"94\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#9a3412\">Year-end gap: Actual vs Absorbed OH</text><path d=\"M350 56L350 65L200 65L200 72\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><path d=\"M200 74L197 69L203 69Z\" fill=\"#9a3412\" stroke=\"none\"/><path d=\"M200 106L200 119M68 119L332 119M68 119L68 131M200 119L200 131M332 119L332 131\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"8\" y=\"131\" width=\"120\" height=\"76\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"68\" y=\"150\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Normal, Large</text><text x=\"68\" y=\"167\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Supplementary</text><text x=\"68\" y=\"181\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">rate: COGS,</text><text x=\"68\" y=\"195\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">FG &amp; WIP</text><rect x=\"140\" y=\"131\" width=\"120\" height=\"76\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><text x=\"200\" y=\"150\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#9a3412\">Abnormal</text><text x=\"200\" y=\"167\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Strike, fire, idle</text><text x=\"200\" y=\"181\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">→ Write off:</text><text x=\"200\" y=\"195\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Costing P&amp;L</text><rect x=\"272\" y=\"131\" width=\"120\" height=\"76\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"332\" y=\"150\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1f3a5f\">Seasonal</text><text x=\"332\" y=\"167\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Timing swing</text><text x=\"332\" y=\"181\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">→ Carry fwd</text><text x=\"332\" y=\"195\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">within year</text></svg>",
+          "cap": "Predetermined rate uses BUDGETED OH ÷ BUDGETED base; absorption multiplies that rate by the ACTUAL base. Dispose of the year-end gap by cause."
+        }
       ]
     },
     "CST-05": {
       "title": "Single/Output, Job & Batch Costing (EBQ)",
-      "plain": "Pick the costing method by how work flows: one uniform product gets Output costing, each custom order gets a Job sheet, and a group of identical units gets Batch costing. Batch size trades set-up cost against holding cost via EBQ — the exact factory twin of EOQ.",
+      "plain": "Pick the costing method by how work flows: one uniform product gets Output costing, each custom order gets a Job sheet, a group of identical units gets Batch costing, and assembled multi-part products (bicycles, cars) use Multiple/Composite costing. Batch size trades set-up cost against holding cost via EBQ — the exact factory twin of EOQ.",
       "lesson": [
         "How you find cost depends on how you make things. One identical product (bricks): total cost ÷ units. This is unit costing.",
         "Each order different (printing, repairs): keep a separate cost sheet for every job. This is job costing.",
@@ -1189,7 +1290,9 @@
         "Single or output costing suits one uniform product, such as cement, bricks or coal.",
         "Defective units can be corrected at extra cost. Spoiled units cannot. Scrap has a small sale value and waste has none.",
         "Job costing is meant for work that differs each time: printing, repairs, furniture. Batch costing suits medicines, garments, biscuits and spare parts.",
-        "Costs reach a job through a material requisition, a job time card and a predetermined overhead rate. Work in progress is the total of all unfinished job sheets."
+        "Costs reach a job through a material requisition, a job time card and a predetermined overhead rate. Work in progress is the total of all unfinished job sheets.",
+        "Multiple (or composite) costing combines several costing methods for complex assembled products made from separate parts (e.g., bicycles, automobiles, aircraft, televisions), where each component may use its own costing method.",
+        "Spoilage in job costing: normal spoilage inherent to the general process is charged to factory overhead (spread over all jobs); spoilage caused specifically by a customer's special requirement goes to that job; abnormal spoilage goes to costing P&L."
       ],
       "numbers": [
         [
@@ -1226,6 +1329,11 @@
           "Carrying cost",
           "½ × batch size × carrying cost per unit",
           "Rises with bigger batches"
+        ],
+        [
+          "Multiple / composite costing",
+          "Combines two or more costing methods",
+          "Bicycles, cars, aircraft"
         ]
       ],
       "traps": [
@@ -1430,7 +1538,14 @@
         "EBQ swaps ordering cost for set-up cost in the EOQ formula; at EBQ, total set-up cost equals total carrying cost.",
         "Profit-base trap: always divide by (1 − r) when margin is quoted on selling/contract price; 20% on sales = 25% on cost.",
         "Normal spoilage/rejection raises cost per GOOD unit (divide by good units); abnormal spoilage goes to Costing P&L.",
-        "Method match: printing/ship repair/custom furniture → Job; medicines/garments/biscuits/spare parts → Batch; bricks/cement → Output; oil/chemicals → Process."
+        "Method match: printing/ship repair/custom furniture → Job; medicines/garments/biscuits/spare parts → Batch; bricks/cement → Output; oil/chemicals → Process; bicycles/cars/aircraft → Multiple (composite)."
+      ],
+      "figs": [
+        {
+          "title": "Costing method selector (output flow → method)",
+          "svg": "<svg viewBox=\"0 0 400 202\" role=\"img\" aria-label=\"Costing method selector grid matching Output, Job, Batch, Contract, Process, and Multiple or Composite costing to typical industries.\"><rect x=\"8\" y=\"8\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"69\" y=\"27\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">Output / Unit</text><text x=\"69\" y=\"42\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">1 uniform item</text><text x=\"69\" y=\"55\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Bricks, cement</text><rect x=\"139\" y=\"8\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"200\" y=\"27\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">Job Costing</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Custom order</text><text x=\"200\" y=\"55\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Printing, repair</text><rect x=\"270\" y=\"8\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.2\"/><text x=\"331\" y=\"27\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1f3a5f\">Batch Costing</text><text x=\"331\" y=\"42\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Identical lots</text><text x=\"331\" y=\"55\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Pharma, shirts</text><rect x=\"8\" y=\"72\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.2\"/><text x=\"69\" y=\"91\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1f3a5f\">Process</text><text x=\"69\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Continuous</text><text x=\"69\" y=\"119\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Oil, sugar, paint</text><rect x=\"139\" y=\"72\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"200\" y=\"91\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">Contract</text><text x=\"200\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Long-term site</text><text x=\"200\" y=\"119\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Bridges, roads</text><rect x=\"270\" y=\"72\" width=\"122\" height=\"54\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#9a3412\" stroke-width=\"1.4\"/><text x=\"331\" y=\"91\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#9a3412\">Multiple / Comp.</text><text x=\"331\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Assembled</text><text x=\"331\" y=\"119\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Bicycles, cars</text><rect x=\"8\" y=\"138\" width=\"384\" height=\"52\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1\"/><text x=\"200\" y=\"159\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">EBQ = √(2 × D × S ÷ C)  ·  Set-up = Carry at EBQ</text><text x=\"200\" y=\"177\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">D = demand · S = set-up/batch · C = carry/u/yr</text></svg>",
+          "cap": "Assembled multi-part products (such as bicycles or automobiles) combine multiple costing methods — called multiple or composite costing."
+        }
       ]
     },
     "CST-06": {
@@ -1450,7 +1565,8 @@
         "Retention money is the part of certified work held back by the customer until defects are cleared.",
         "Traditional rule: below 25% complete, no profit; 25% to below 50%, one-third; 50% to below 90%, two-thirds. The last two are multiplied by cash received ÷ work certified.",
         "Expected loss is provided in FULL at once, whatever the stage of completion.",
-        "An escalation clause raises the price if input costs rise. A cost-plus contract pays cost plus an agreed profit."
+        "An escalation clause raises the price if input costs rise beyond a threshold (not contractor waste). A cost-plus contract pays cost plus an agreed profit — best when cost cannot be estimated reliably in advance (new designs, emergency work).",
+        "Contract account entries: sub-contract cost is a direct cost debited to the contract. Plant issued to site is debited at cost; plant returned to store or remaining at site at year end is credited at its depreciated value (WDV)."
       ],
       "numbers": [
         [
@@ -1688,6 +1804,13 @@
         "Asymmetry trap: profits are deferred via ⅓ or ⅔ × cash ratio; expected LOSSES are charged 100% immediately at any completion stage.",
         "Escalation clause covers ONLY input price rise above the threshold on planned/standard quantity — never extra quantity wasted by the contractor.",
         "Role swap: Contractee = customer; Contractor = builder. Note: ⅓/⅔ rules are textbook costing rules (AS 7 / Ind AS 115 uses % of completion)."
+      ],
+      "figs": [
+        {
+          "title": "Traditional contract profit recognition ladder",
+          "svg": "<svg viewBox=\"0 0 400 178\" role=\"img\" aria-label=\"Incomplete contract profit recognition ladder by percentage of work certified relative to contract price, plus full immediate recognition of expected loss.\"><text x=\"200\" y=\"16\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Stage = Work Certified ÷ Contract Price</text><rect x=\"6\" y=\"26\" width=\"92\" height=\"78\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"52\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#475569\">&lt; 25%</text><text x=\"52\" y=\"65\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">Nil Profit</text><text x=\"52\" y=\"83\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Hold 100% NP</text><text x=\"52\" y=\"96\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">in reserve</text><rect x=\"104\" y=\"26\" width=\"92\" height=\"78\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.2\"/><text x=\"150\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1f3a5f\">25%–&lt;50%</text><text x=\"150\" y=\"65\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">⅓ × NP</text><text x=\"150\" y=\"83\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">× (Cash Recd</text><text x=\"150\" y=\"96\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">÷ Certified)</text><rect x=\"202\" y=\"26\" width=\"92\" height=\"78\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#1B365D\" stroke-width=\"1.3\"/><text x=\"248\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">50%–&lt;90%</text><text x=\"248\" y=\"65\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">⅔ × NP</text><text x=\"248\" y=\"83\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">× (Cash Recd</text><text x=\"248\" y=\"96\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">÷ Certified)</text><rect x=\"300\" y=\"26\" width=\"94\" height=\"78\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"347\" y=\"45\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">≥ 90%</text><text x=\"347\" y=\"64\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#1B365D\">Near Done</text><text x=\"347\" y=\"82\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Est. Total Profit</text><text x=\"347\" y=\"95\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">× Cert ÷ Price</text><rect x=\"6\" y=\"116\" width=\"388\" height=\"48\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#9a3412\" stroke-width=\"1.4\"/><text x=\"200\" y=\"136\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#9a3412\">Expected LOSS at ANY stage → Provide 100% NOW</text><text x=\"200\" y=\"153\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Uncertified = COST  ·  Certified = CONTRACT PRICE</text></svg>",
+          "cap": "These ⅓ and ⅔ rules are traditional costing conventions for profits only. Expected losses are charged in full immediately. Financial reporting uses AS 7 / Ind AS 115."
+        }
       ]
     },
     "CST-07": {
@@ -1713,8 +1836,9 @@
         "Normal loss is expected. Good units absorb its cost, and only its scrap value is credited to the process.",
         "Abnormal loss is valued at the same rate as GOOD output, then moved to costing profit and loss after deducting scrap value.",
         "Abnormal gain arises when actual loss is below normal. It is debited to the process account at the good-unit rate.",
-        "Equivalent units turn part-finished units into whole units, element by element.",
-        "FIFO keeps opening WIP cost separate and measures only this period's work. Weighted average merges opening cost with current cost."
+        "Equivalent units turn part-finished units into whole units, element by element. Normal loss earns ZERO equivalent units.",
+        "FIFO keeps opening WIP cost separate and measures only this period's work — better for judging current-period efficiency. Weighted average merges opening cost with current cost (if opening WIP = 0, both give identical unit costs).",
+        "Inter-process profit transfers output at market or cost-plus price so each process can be judged independently; unrealised profit included in closing stock must be eliminated via a stock reserve in final accounts."
       ],
       "numbers": [
         [
@@ -1965,7 +2089,8 @@
         "Netting scrap on BOTH sides: abnormal loss net = units × (good-unit cost − scrap/u); abnormal gain net = units × (good-unit cost − lost scrap/u).",
         "Shortcut: FIFO eq. units = Weighted Avg eq. units − (Opening WIP × % done last period). If Opening WIP = 0, both give identical answers.",
         "Transferred-in cost from the preceding process is ALWAYS 100% complete in the next process — never multiply by WIP %.",
-        "Inter-process profit helps judge each process independently, but unrealised profit in closing stock MUST be reversed in final accounts."
+        "Inter-process profit helps judge each process independently, but unrealised profit in closing stock MUST be reversed in final accounts.",
+        "Normal loss earns 0 equivalent units: e.g., 8,000 input with 5% normal loss (400), 6,600 completed, 1,000 closing WIP at 60% → 6,600 + 600 = 7,200 equivalent units."
       ]
     },
     "CST-08": {
@@ -1987,7 +2112,8 @@
         "A by-product is usually measured at NRV, which is deducted from the joint cost of the main product (Ind AS 2 allows this if immaterial).",
         "Four joint-cost allocation methods: Physical units, Sales value at split-off, NRV at split-off, and Constant gross margin. Total combined profit is IDENTICAL under all four — only per-product profit shifts.",
         "Market-based methods share joint cost by ability to bear it, so they give more even margins than physical units.",
-        "Cost of a by-product after split-off is its own. Only its net value reduces joint cost."
+        "Cost of a by-product after split-off is its own. Only its net value reduces joint cost.",
+        "Co-products (unlike joint products) need not come from the same raw material or process. Constant gross margin method works backwards so every joint product shows the same overall gross margin percentage."
       ],
       "numbers": [
         [
@@ -2230,6 +2356,13 @@
         "Total profit invariant: Physical, Split-off SV, NRV, and Constant Margin all yield the SAME total profit across the firm.",
         "Physical-units distortion: heavy low-price products look loss-making when joint cost is allocated purely by kg/litres.",
         "Do not discontinue a joint product solely because it shows a loss after joint-cost allocation; check incremental revenue vs avoidable cost."
+      ],
+      "figs": [
+        {
+          "title": "Joint process split-off & further-processing decision",
+          "svg": "<svg viewBox=\"0 0 400 204\" role=\"img\" aria-label=\"Joint process split-off diagram showing joint cost allocated for stock valuation and post-split-off incremental decision rule.\"><rect x=\"8\" y=\"42\" width=\"116\" height=\"62\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#1B365D\" stroke-width=\"1.3\"/><text x=\"66\" y=\"64\" text-anchor=\"middle\" style=\"stroke:none;font-size:11px;font-weight:700;fill:#1B365D\">Joint Process</text><text x=\"66\" y=\"80\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Joint Cost</text><text x=\"66\" y=\"94\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#9a3412\">(Sunk here)</text><path d=\"M124 73L156 73\" stroke=\"#1B365D\" stroke-width=\"1.4\"/><circle cx=\"164\" cy=\"73\" r=\"6\" fill=\"#9a3412\" stroke=\"#F8F9FA\" stroke-width=\"1.5\"/><text x=\"164\" y=\"55\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;font-weight:700;fill:#9a3412\">Split-off</text><text x=\"164\" y=\"95\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Point</text><path d=\"M170 69L208 29L218 29\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M170 73L218 73\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M170 77L208 117L218 117\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"218\" y=\"10\" width=\"174\" height=\"36\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"305\" y=\"26\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Joint Product A</text><text x=\"305\" y=\"39\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Sell or process</text><rect x=\"218\" y=\"55\" width=\"174\" height=\"36\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"305\" y=\"71\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Joint Product B</text><text x=\"305\" y=\"84\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Sell or process</text><rect x=\"218\" y=\"100\" width=\"174\" height=\"36\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"305\" y=\"116\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#475569\">By-Product</text><text x=\"305\" y=\"129\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Deduct NRV from JC</text><rect x=\"8\" y=\"148\" width=\"384\" height=\"46\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><text x=\"200\" y=\"167\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#9a3412\">Process further ONLY if ΔRev &gt; ΔFurther Cost</text><text x=\"200\" y=\"184\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Ignore allocated joint cost (sunk at split-off)</text></svg>",
+          "cap": "Allocate pre-split joint cost only for stock valuation. Every sell-now vs process-further decision ignores joint cost completely."
+        }
       ]
     },
     "CST-09": {
@@ -2245,10 +2378,10 @@
       "notes": [
         "Service costing finds the cost of a service unit. Most units are COMPOSITE, combining two measures, such as tonne-km.",
         "Absolute tonne-km adds load × distance for each leg. Commercial tonne-km = average load × total distance.",
-        "Standing charges (insurance, licence, garage rent, driver's fixed salary) do not vary with distance. Running charges (fuel, oil, tyres) do.",
+        "Standing charges (insurance, licence, garage rent, driver's fixed salary) do not vary with distance. Running charges (fuel, oil, tyres) vary with distance.",
         "Repairs and maintenance are semi-variable and are usually shown separately.",
         "Services cannot be stored, so there is normally no finished stock.",
-        "Occupancy or load factor drives unit cost, because standing cost is spread over the units actually used.",
+        "Occupancy or load factor drives unit cost down, because standing cost is spread over more units actually used (e.g., return loads reduce cost per tonne-km).",
         "Freight or fare = cost per composite unit ÷ (1 − profit rate on takings).",
         "Hospitals separate capital cost (building, equipment) from running cost (nursing, medicines), and in-patients from out-patients."
       ],
@@ -2302,6 +2435,11 @@
           "Effective room-days",
           "Rooms × days × occupancy %",
           "Hotel"
+        ],
+        [
+          "Theatre / cinema",
+          "Seat-show (seats × shows × days × occupancy %)",
+          "Composite"
         ]
       ],
       "traps": [
@@ -2535,10 +2673,14 @@
       "notes": [
         "Contribution = sales − variable cost = fixed cost + profit. P/V ratio = contribution ÷ sales, and it does not change with fixed cost or volume.",
         "Break-even is where contribution equals fixed cost. Margin of safety = actual sales − break-even sales = profit ÷ P/V ratio.",
-        "Marginal costing treats fixed production overhead as a period cost. Absorption costing puts it into stock.",
+        "Marginal costing is a COSTING TECHNIQUE (usable with any method such as job or process costing), NOT a separate method of costing. It treats fixed production overhead as a period cost and values stock at variable production cost; absorption costing includes fixed production overhead in stock.",
         "If production exceeds sales, absorption profit is HIGHER. If sales exceed production, marginal profit is higher. If equal, profits match (with unchanged unit fixed cost).",
-        "With one scarce resource, rank products by contribution PER UNIT OF THE LIMITING FACTOR.",
-        "In a short-run shutdown or special-order decision, only avoidable costs and extra revenue count."
+        "With one scarce resource — called the key factor (or limiting factor, e.g., scarce material or machine hours) — rank products by contribution PER UNIT OF THE KEY FACTOR.",
+        "In a short-run shutdown or special-order decision, only avoidable costs and extra revenue count.",
+        "Stock valuation rule: Absorption closing stock/unit = DM + DL + variable factory OH + fixed factory OH/unit. Administration and selling overheads (even variable admin!) are EXCLUDED from stock valuation.",
+        "Core CVP assumptions: costs split cleanly into fixed & variable; constant selling price/unit, VC/unit, total FC (within relevant range), and sales mix; production roughly equals sales (no stock build/draw).",
+        "Variable Cost Ratio = 1 − P/V ratio (e.g., if P/V ratio is 30% of sales, variable cost is 70% of sales). For Contribution and P/V ratio, include ALL variable costs (both variable manufacturing AND variable selling/distribution OH); only absorption stock valuation excludes selling/admin OH.",
+        "Cash budget rule: records ONLY actual cash inflows and outflows (cash dividends paid, salaries paid, outstanding wages paid in the period, interest received in cash). Non-cash expenses such as depreciation are EXCLUDED from the cash budget."
       ],
       "numbers": [
         [
@@ -2585,6 +2727,41 @@
           "Indifference point",
           "Difference in fixed cost ÷ difference in variable cost per unit",
           "Two options"
+        ],
+        [
+          "Contribution per unit",
+          "Net SP (after trade discount) − VC/u, or SP × P/V ratio",
+          "Deduct trade discount first"
+        ],
+        [
+          "P/V ratio (from BEP)",
+          "Fixed cost ÷ Break-even sales",
+          "Rearranged BEP"
+        ],
+        [
+          "Budgeted VC/u (back-solve)",
+          "(Budgeted total cost − Budgeted FC) ÷ units",
+          "Strip actual overspend"
+        ],
+        [
+          "Absorption stock cost/u",
+          "DM + DL + Var FOH + Fixed FOH/u",
+          "Excl. admin & selling OH"
+        ],
+        [
+          "Variable cost ratio",
+          "1 − P/V ratio (Variable cost ÷ Sales)",
+          "Complements P/V %"
+        ],
+        [
+          "Key (limiting) factor",
+          "Scarce resource capping output/sales",
+          "Rank by contrib ÷ key factor"
+        ],
+        [
+          "Cash budget",
+          "Actual cash inflows − actual cash outflows",
+          "Excludes depreciation"
         ]
       ],
       "traps": [
@@ -2825,6 +3002,16 @@
             "Absorption Profit = Marginal ₹3,00,000 + ₹50,000 = ₹3,50,000 (matches Topic Fig 2 bridge!)."
           ],
           "ans": "Absorption profit = ₹3,50,000 (if sales exceeded production, absorption profit would be lower)."
+        },
+        {
+          "title": "Variation 4 — Trade Discount BEP, Budgeted VC Back-Solve & Absorption Stock",
+          "q": "(a) List price ₹30 with 10% trade discount; DM ₹12, DL ₹6, var exp 50% of DL, FC ₹60,000. Find BEP units. (b) Actual cost of 1,62,500 u is ₹3,00,000 (₹18,000 over budget); FC is ₹87,000. Find budgeted VC/u. (c) 60,000 u made, 50,000 sold; DM ₹25, DL ₹20, Var FOH ₹10, Var admin ₹5, Fixed FOH ₹3,00,000. Value absorption closing stock.",
+          "steps": [
+            "(a) Net SP = ₹30 × (1 − 0.10) = ₹27. VC/u = ₹12 + ₹6 + ₹3 = ₹21 → Contrib = ₹6/u → BEP = ₹60,000 ÷ ₹6 = 10,000 units.",
+            "(b) Budgeted total cost = ₹3,00,000 − ₹18,000 = ₹2,82,000. Budgeted VC/u = (₹2,82,000 − ₹87,000) ÷ 1,62,500 = ₹1.20/u.",
+            "(c) Closing stock = 10,000 u. Fixed FOH/u = ₹3,00,000 ÷ 60,000 = ₹5/u. Exclude Var admin (₹5): ₹25 + ₹20 + ₹10 + ₹5 = ₹60/u → ₹6,00,000."
+          ],
+          "ans": "(a) 10,000 units | (b) ₹1.20/unit | (c) ₹6,00,000 (marginal stock = 10,000 × ₹55 = ₹5,50,000)."
         }
       ],
       "twists": [
@@ -2832,7 +3019,9 @@
         "Higher fixed cost raises BEP and cuts MoS, but leaves P/V ratio completely UNCHANGED (P/V depends only on SP and VC).",
         "Inventory sign rule: Absorption − Marginal = (Closing − Opening) × Fixed OH/unit. Build stock → Absorption higher; draw down stock → Marginal higher.",
         "Price-cut trap: hold total VC (or VC/unit) constant, recompute new Contribution and P/V before solving BEP.",
-        "Two-part traps: target profit after tax must be grossed up ÷ (1 − t) first; under a scarce resource, rank by contribution per unit of THAT resource (not per unit or P/V%)."
+        "Two-part traps: target profit after tax must be grossed up ÷ (1 − t) first; under a scarce resource, rank by contribution per unit of THAT resource (not per unit or P/V%).",
+        "PYQ triple-trap: (1) Marginal costing is a TECHNIQUE, not a method. (2) Deduct trade discount from list price FIRST to get net SP before Contribution. (3) Exclude variable/fixed admin & selling OH from absorption closing stock.",
+        "P/V vs stock-cost scope trap: include variable selling OH in VC/u when computing P/V ratio (e.g., list ₹75 − 20% trade disc = ₹60; VC = 20+10+8+7 = ₹45 → P/V = 25%). Only inventory valuation excludes selling/admin OH."
       ]
     },
     "CST-11": {
@@ -2861,8 +3050,11 @@
         "Marginal costing has no fixed overhead VOLUME variance, because fixed cost is not absorbed.",
         "Look at linked variances together. Cheap material can give a favourable price variance and an adverse usage variance.",
         "Budgetary control: fixed budgets stay frozen at planned output and mislead when volume shifts; flexible budgets recalculate variable cost for ACTUAL output and give the only fair yardstick.",
-        "Functional budgets (sales, production, material, labour, cash) roll up into the master budget (budgeted P&L + balance sheet). Always start with the principal budget factor — the binding constraint (usually sales).",
-        "Zero-based budgeting makes every activity justify its money from zero each year. A performance budget links spending to results."
+        "Functional budgets (sales, production, material, labour, cash) roll up into the master budget (budgeted P&L + balance sheet). Always start with the principal budget factor — the binding constraint (usually sales). Cash budgets record actual cash flows only — exclude non-cash items like depreciation.",
+        "Zero-based budgeting makes every activity justify its money from zero each year. A performance budget links spending to results.",
+        "Five types of standards: Ideal (perfect conditions, no waste/idle time — demotivates); Attainable (efficient work allowing normal loss — best motivator); Normal (average expected over a trade cycle); Basic (fixed long-term benchmark, rarely changed); Current (short-term, reflects present conditions).",
+        "Management by exception (MBE): report only significant deviations from standard to managers so attention focuses where actual results depart most from plan.",
+        "Variance accountability: the purchasing manager is normally accountable for the Material Price Variance (MPV), since purchasing negotiates vendor prices and purchase lots (excluding market shocks or rush orders triggered by poor production planning)."
       ],
       "numbers": [
         [
@@ -2929,6 +3121,36 @@
           "Flexible budget cost",
           "Fixed cost + variable cost per unit × actual units",
           "Judge against this"
+        ],
+        [
+          "Material mix variance (MMV)",
+          "(Revised std qty − Actual qty) × SP",
+          "Same total input"
+        ],
+        [
+          "Material yield variance (MYV)",
+          "(Actual yield − Std yield for actual input) × Std cost/unit of output",
+          "MMV + MYV = MUV"
+        ],
+        [
+          "Variable OH expenditure",
+          "(SR − AR) × AH (or Budgeted VOH for AH − Actual VOH)",
+          "Spending"
+        ],
+        [
+          "Variable OH efficiency",
+          "(SH for actual output − AH) × SR",
+          "Hours"
+        ],
+        [
+          "Fixed OH capacity",
+          "(AH − BH) × SR",
+          "Part of volume"
+        ],
+        [
+          "Fixed OH efficiency",
+          "(SH for actual output − AH) × SR",
+          "Cap + Eff = Vol"
         ]
       ],
       "traps": [
@@ -3199,18 +3421,19 @@
       ],
       "notes": [
         "Lean (Toyota Production System, Taiichi Ohno) delivers customer value with minimum waste — eliminating Muda (waste), Mura (unevenness), and Muri (overburden).",
-        "Eight wastes (TIMWOODS): Transport, Inventory, Motion, Waiting, Overproduction (worst per Ohno), Over-processing, Defects, and unused Skills.",
-        "JIT is a PULL system: produce only what is needed, when needed. Kanban signals trigger work. It needs reliable suppliers, short set-ups and quality at source.",
-        "Kaizen (Masaaki Imai) is small, continuous improvement by everyone, run through the PDCA cycle at the gemba, the actual workplace.",
-        "5S: Seiri (sort), Seiton (set in order), Seiso (shine), Seiketsu (standardise), Shitsuke (sustain). \"6S\" adds safety.",
-        "TPM (Seiichi Nakajima) targets zero breakdowns, defects, and accidents via operator-led autonomous maintenance. Key KPI: OEE (Availability × Performance × Quality), attacking six big losses.",
-        "Six Sigma (Motorola, Bill Smith, 1986) cuts variation to 3.4 DPMO. DMAIC improves existing processes; DMADV designs new ones. Roles: Champion → Master Black Belt → Black Belt (full-time) → Green Belt (part-time).",
+        "Classic Toyota Lean (Ohno) names 7 wastes (TIMWOOD): Transport, Inventory, Motion, Waiting, Overproduction (worst per Ohno), Over-processing, Defects. Later authors add unused Skills/Talent as the 8th waste (TIMWOODS).",
+        "Lean/JIT is a PULL system (NEVER a push system building forecast stock): produce only what is needed, when needed, targeting zero waiting time and continuous cycle-time reduction. Kanban practices focus on customer needs, manage the work (not workers), make process policies EXPLICIT (never implicit), encourage leadership at all levels, and regularly review the service network.",
+        "Kaizen (Masaaki Imai) literally means 'change for the better' (Japanese kai = change, zen = good) — continuous, long-term small improvement by everyone (NOT a short-term exercise), run through the PDCA cycle at the gemba, the actual workplace.",
+        "5S: Seiri (sort), Seiton (set in order), Seiso (shine), Seiketsu (standardise), Shitsuke (sustain) — note 'Support' is NOT one of the 5S steps. '6S' adds safety.",
+        "TPM (Seiichi Nakajima) replaces reactive breakdown maintenance (fix after failure) with preventive pillars (autonomous, planned, quality maintenance, and focused improvement, plus early equipment management, training, safety/health/environment, and office TPM). Key KPI: Overall Equipment Effectiveness (OEE) = Availability × Performance × Quality, attacking six big losses.",
+        "Six Sigma (Motorola, Bill Smith, 1986) cuts variation to 3.4 DPMO (with 1.5σ shift; benchmarks: 5σ = 233 DPMO, 4σ = 6,210 DPMO, 3σ = 66,807 DPMO). DMAIC improves existing processes; DMADV designs new ones. Roles: Champion → Master Black Belt → Black Belt (full-time) → Green Belt (part-time).",
         "BPR (Hammer and Champy) is fundamental rethinking and RADICAL redesign for dramatic gains. It starts from a clean sheet, is top-down and is risky.",
-        "Activity-based costing (Cooper and Kaplan): resources → activities → products. Cost pools are traced by cost drivers at unit, batch, product and facility level.",
+        "Activity-based costing (Cooper and Kaplan): resources → activity cost pools → cost drivers → products. A cost pool groups individual indirect costs of a homogeneous activity (e.g., machine set-ups) for assignment via a cost driver. Four cost hierarchy levels: Unit-level (power/packaging per unit), Batch-level (machine set-up, inspection per batch, POs), Product-sustaining (design/engineering), and Facility-level (plant rent/security).",
         "Cellular manufacturing groups mixed machines into one product-family cell to slash transport, waiting, and WIP — enabling one-piece flow so defects surface immediately.",
         "Shingo tools: Poka-yoke (mistake-proofing) & SMED (<10-min changeover). Other lean tools: Jidoka (stop on defect), Heijunka (level schedule), and Value Stream Mapping (VSM).",
         "Timing distinction: Target costing works BEFORE production (design stage). Kaizen costing trims cost DURING production below last year's actual cost. Standard costing holds cost at a fixed norm.",
-        "Process innovation brings in a new way of doing a whole process, often with new technology. Kaizen improves the process you already have."
+        "Process innovation brings in a new way of doing a whole process, often with new technology. Kaizen improves the process you already have.",
+        "MRP-II (Manufacturing Resource Planning) extends MRP-I by integrating materials, capacity, labour, and production scheduling across manufacturing operations — it is a production scheduling and resource planning system (NOT a costing method or overhead rate)."
       ],
       "numbers": [
         [
@@ -3219,7 +3442,7 @@
           "Not cycle time"
         ],
         [
-          "OEE",
+          "OEE (Overall Equipment Effectiveness)",
           "Availability × performance × quality",
           "85% often called world class"
         ],
@@ -3257,6 +3480,16 @@
           "Kaizen cost target",
           "Last period's actual cost × (1 − reduction rate)",
           "Lowered every period"
+        ],
+        [
+          "MRP-II",
+          "Integrates materials, capacity, labour & scheduling",
+          "Planning system, not costing"
+        ],
+        [
+          "ABC cost pool",
+          "Grouping of indirect costs of a homogeneous activity",
+          "Assigned via cost driver"
         ]
       ],
       "traps": [
@@ -3291,6 +3524,14 @@
         [
           "Target costing and Kaizen costing are the same",
           "Target costing is for design; Kaizen costing is for the production stage."
+        ],
+        [
+          "'Support' is one of the 5S steps",
+          "5S is Sort, Set in Order, Shine, Standardise, Sustain ('Support' is a distractor)."
+        ],
+        [
+          "Breakdown maintenance is a TPM pillar",
+          "TPM replaces reactive breakdown maintenance with preventive pillars (autonomous, planned, quality, focused improvement)."
         ]
       ],
       "mcqs": [
@@ -3515,6 +3756,13 @@
         "ABC does NOT cut total overhead — it stops overcosting high-volume simple products and undercosting low-volume complex ones.",
         "5S & thinker swaps: Seiso = shine, Seiketsu = standardise, Shitsuke = sustain; TPM = Seiichi Nakajima (not Crosby); DMAIC fixes existing processes, DMADV designs new ones.",
         "Takt ≠ cycle time: Takt is set by customer demand (net available time ÷ demand); any station slower than takt is a bottleneck."
+      ],
+      "figs": [
+        {
+          "title": "ABC two-stage allocation & cost hierarchy",
+          "svg": "<svg viewBox=\"0 0 400 212\" role=\"img\" aria-label=\"Activity-based costing two-stage allocation flow from resources to activity cost pools to cost drivers to products, with the four ABC cost hierarchy levels.\"><rect x=\"6\" y=\"12\" width=\"88\" height=\"48\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Resources</text><text x=\"50\" y=\"48\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">OH pools</text><path d=\"M94 36L102 36\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M105 36L100 33L100 39Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"106\" y=\"12\" width=\"88\" height=\"48\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.2\"/><text x=\"150\" y=\"33\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1f3a5f\">Activities</text><text x=\"150\" y=\"48\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Set-up, QA</text><path d=\"M194 36L202 36\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M205 36L200 33L200 39Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"206\" y=\"12\" width=\"90\" height=\"48\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#9a3412\" stroke-width=\"1.3\"/><text x=\"251\" y=\"33\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#9a3412\">Drivers</text><text x=\"251\" y=\"48\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\"># set-ups</text><path d=\"M296 36L304 36\" stroke=\"#475569\" stroke-width=\"1.2\"/><path d=\"M307 36L302 33L302 39Z\" fill=\"#475569\" stroke=\"none\"/><rect x=\"308\" y=\"12\" width=\"86\" height=\"48\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.2\"/><text x=\"351\" y=\"33\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">Products</text><text x=\"351\" y=\"48\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">True OH/u</text><text x=\"200\" y=\"80\" text-anchor=\"middle\" style=\"stroke:none;font-size:10.5px;font-weight:700;fill:#1B365D\">ABC 4-Level Cost Hierarchy</text><rect x=\"6\" y=\"88\" width=\"92\" height=\"58\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1.1\"/><text x=\"52\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#1B365D\">Unit-level</text><text x=\"52\" y=\"122\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Power, pack</text><text x=\"52\" y=\"135\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">per unit</text><rect x=\"104\" y=\"88\" width=\"92\" height=\"58\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><text x=\"150\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#9a3412\">Batch-level</text><text x=\"150\" y=\"122\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Set-up, POs,</text><text x=\"150\" y=\"135\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">inspection</text><rect x=\"202\" y=\"88\" width=\"92\" height=\"58\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1f3a5f\" stroke-width=\"1.1\"/><text x=\"248\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#1f3a5f\">Product</text><text x=\"248\" y=\"122\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Design, eng.,</text><text x=\"248\" y=\"135\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">line specs</text><rect x=\"300\" y=\"88\" width=\"94\" height=\"58\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#475569\" stroke-width=\"1.1\"/><text x=\"347\" y=\"106\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#475569\">Facility</text><text x=\"347\" y=\"122\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">Plant rent,</text><text x=\"347\" y=\"135\" text-anchor=\"middle\" style=\"stroke:none;font-size:9px;fill:#475569\">security</text><rect x=\"6\" y=\"156\" width=\"388\" height=\"46\" rx=\"4\" fill=\"#F8F9FA\" stroke=\"#1B365D\" stroke-width=\"1\"/><text x=\"200\" y=\"175\" text-anchor=\"middle\" style=\"stroke:none;font-size:10px;font-weight:700;fill:#1B365D\">Target: Design  ·  Kaizen: Production (actual)</text><text x=\"200\" y=\"191\" text-anchor=\"middle\" style=\"stroke:none;font-size:9.5px;fill:#475569\">Standard: Fixed norm (variance check)</text></svg>",
+          "cap": "ABC does not cut total overhead — it fixes cross-subsidisation by charging low-volume complex products for the set-ups and inspections they actually trigger."
+        }
       ]
     }
   }

@@ -35,21 +35,23 @@
       "notes": [
         "Management is both a science and an art. Effectiveness is doing the right things; efficiency is doing things right.",
         "Fayol's five functions: planning, organising, commanding, coordinating, controlling.",
-        "Fayol's 14 principles — Structure & authority: division of work, authority & responsibility, discipline, unity of command, unity of direction, centralisation, scalar chain, order. People & alignment: subordination of individual to common interest, remuneration, equity, stable tenure, initiative, esprit de corps.",
+        "Fayol's 14 principles — Structure & authority: division of work (specialisation builds mastery and raises output for the same effort), authority & responsibility, discipline, unity of command, unity of direction, centralisation, scalar chain (line of authority from top to bottom; gang plank allows urgent sideways contact if superiors know), order. People & alignment: subordination of individual to common interest, remuneration, equity, stable tenure, initiative, esprit de corps.",
         "Unity of COMMAND: one employee, one boss. Unity of DIRECTION: one plan and one head for activities with the same aim.",
-        "Mintzberg's 10 roles (3 + 3 + 4). Interpersonal (people): figurehead, leader, liaison. Informational (data flow): monitor (receives in), disseminator (shares inside), spokesperson (speaks outside). Decisional (action): entrepreneur, disturbance handler, resource allocator, negotiator.",
-        "Katz's skills: technical (matters most at lower levels), human (all levels), conceptual (top level)."
+        "Mintzberg's 10 roles (3 + 3 + 4). Interpersonal (people): figurehead (ceremonial duty), leader (motivating staff), liaison (external/peer contacts). Informational (data flow): monitor (gathers data in), disseminator (shares inside), spokesperson (speaks outside). Decisional (action): entrepreneur (initiates change), disturbance handler (crises, strikes, internal disputes), resource allocator (budgets/resources), negotiator (bargaining with external parties).",
+        "Katz's skills: technical (matters most at lower levels), human (all levels), conceptual (top level).",
+        "Management by exception (escalating only significant deviations to senior levels) is linked with F. W. Taylor, NOT one of Fayol's 14 principles.",
+        "Managerial integration roles (Indian textbook taxonomy): synergising role integrates men, materials and machines to create a favourable environment so combined output exceeds the sum of parts. Distinct from balancing (harmonising competing demands), linkage-building (connecting units/stakeholders), enabling (removing obstacles), and energising (motivating effort)."
       ],
       "numbers": [
         [
           "Henri Fayol",
-          "14 principles, 5 functions",
+          "14 principles, 5 functions (General and Industrial Management, 1916)",
           "Administrative theory; top down"
         ],
         [
           "Henry Mintzberg",
           "10 roles in 3 groups (3 + 3 + 4)",
-          "Observed 5 chief executives"
+          "Observed 5 chief executives (1973)"
         ],
         [
           "Robert Katz",
@@ -75,6 +77,16 @@
           "Mary Parker Follett",
           "Power with, not power over",
           "Integration of conflict"
+        ],
+        [
+          "F. W. Taylor",
+          "Management by exception (NOT a Fayol principle)",
+          "Focus on major deviations"
+        ],
+        [
+          "Synergising role",
+          "Integrates men, materials and machines for best employee contribution",
+          "Combined output > sum of parts"
         ]
       ],
       "traps": [
@@ -93,6 +105,10 @@
         [
           "Equity means equal pay",
           "It means kindness and justice in treatment."
+        ],
+        [
+          "Management by exception is one of Fayol's 14 principles",
+          "It is linked with Taylor, not Fayol."
         ]
       ],
       "mcqs": [
@@ -292,14 +308,18 @@
       ],
       "notes": [
         "Planning comes first and controlling last, yet they are linked: control needs plans, and its feedback improves them.",
-        "Plans: mission, objectives, strategies, policies (guides to thinking), procedures (steps), rules (no discretion), programmes, budgets.",
+        "Standing plans (used repeatedly): policies (guides to thinking), procedures (steps), rules (zero discretion). Single-use plans (one-off): programmes, projects, budgets. Policies may be originated, appealed, imposed, or implied (followed in practice yet unwritten, inferred from managers' consistent actions).",
         "MBO (Drucker, 1954): superior and subordinate set goals together, then review results.",
         "Delegation passes authority and duty down to a subordinate, yet final ACCOUNTABILITY stays with the delegator—it cannot be delegated. Decentralisation is broader: a systematic, organisation-wide push of decision authority to lower levels.",
         "Wide span means a flat structure; narrow span means a tall one.",
         "Control types: feedforward (before), concurrent (during), feedback (after).",
         "Koontz lists the functions as planning, organising, staffing, directing and controlling. Coordination is the essence of managing, not a separate function.",
-        "Organising designs the structure (grouping work, setting authority and reporting lines). Staffing fills and develops those posts (recruitment, training). Directing activates people on the job (supervision, motivation, leadership, communication).",
-        "Decision types: programmed (routine, by rule) and non-programmed (new, by judgement)."
+        "Organising designs the structure (grouping work, setting authority and reporting lines). Staffing fills and develops those posts (recruitment, training). Directing — called the 'life spark of an enterprise' because it sets the firm in motion — activates people on the job through four elements: supervision (giving instructions and overseeing/reviewing daily work), motivation, leadership, and communication.",
+        "Decision types: programmed (routine, by rule) and non-programmed (new, by judgement). Herbert Simon's administrative man uses bounded rationality and satisficing (picks the first 'good enough' option), unlike economic man who seeks maximising.",
+        "Planning's 8-step sequence: (1) Set objectives, (2) Develop planning premises, (3) Identify alternatives, (4) Evaluate alternatives, (5) Select the best alternative, (6) Formulate derivative (supporting) plans, (7) Implement, (8) Follow up.",
+        "Effectiveness vs efficiency: effectiveness is doing the right things (meeting goals); efficiency is doing things right (low resource waste). Under Katz's skill model, technical skill matters most for front-line (first-line) managers, conceptual skill for top managers, and human skill equally at all levels.",
+        "Planning traits: primacy (precedes other functions), pervasiveness (all levels), forward-looking, and mental exercise. It reduces uncertainty but can never eliminate it entirely.",
+        "Control techniques — Traditional: personal observation, statistical reports, break-even analysis, budgetary control. Modern: responsibility accounting, PERT/CPM, return on investment (ROI), management audit, and MIS."
       ],
       "numbers": [
         [
@@ -341,6 +361,21 @@
           "Acceptance theory of authority",
           "Authority depends on acceptance from below",
           "Chester Barnard"
+        ],
+        [
+          "8-step planning process",
+          "Objectives, premises, identify, evaluate, select, derivative plans, implement, follow up",
+          "In that exact order"
+        ],
+        [
+          "Implied policy",
+          "Unwritten policy inferred from managers' actions",
+          "Vs originated, appealed, imposed"
+        ],
+        [
+          "Control techniques",
+          "Traditional: observation, stats, BEP, budgets. Modern: responsibility accounting, PERT/CPM, ROI, mgmt audit",
+          "Classify carefully"
         ]
       ],
       "traps": [
@@ -359,6 +394,14 @@
         [
           "MBO is imposed from the top",
           "Goals must be agreed jointly."
+        ],
+        [
+          "Planning removes all uncertainty",
+          "It reduces uncertainty but cannot eliminate it."
+        ],
+        [
+          "Implied policy is written down",
+          "It is unwritten and inferred from consistent practice."
         ]
       ],
       "mcqs": [
@@ -537,6 +580,13 @@
         "Standing vs Single-use: policies, procedures, and rules are standing (repeatable); projects, programmes, and budgets are single-use. Policy permits discretion; rule permits zero.",
         "MBO (Drucker) requires JOINT goal-setting and periodic review — top-down target imposition without review fails the MBO test.",
         "Control order is fixed: Set standards → Measure → Compare → Correct. Planning reduces uncertainty, never removes it entirely; Simon's satisficing chooses the first 'good enough' option."
+      ],
+      "figs": [
+        {
+          "title": "The 8-step planning process",
+          "svg": "<svg viewBox=\"0 0 420 150\" role=\"img\" aria-label=\"Eight steps of planning: 1 Objectives, 2 Premises, 3 Identify alternatives, 4 Evaluate alternatives, 5 Select best, 6 Derivative plans, 7 Implement, 8 Follow up, with a feedback arrow returning from Follow up to Objectives.\"><rect class=\"bx b1\" x=\"11\" y=\"16\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"57\" y=\"41\" class=\"b\" text-anchor=\"middle\">1. Objectives</text><rect class=\"bx b3\" x=\"113\" y=\"16\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"159\" y=\"41\" text-anchor=\"middle\">2. Premises</text><rect class=\"bx b3\" x=\"215\" y=\"16\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"261\" y=\"34\" text-anchor=\"middle\">3. Identify</text><text x=\"261\" y=\"49\" class=\"s\" text-anchor=\"middle\">alternatives</text><rect class=\"bx b3\" x=\"317\" y=\"16\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"363\" y=\"34\" text-anchor=\"middle\">4. Evaluate</text><text x=\"363\" y=\"49\" class=\"s\" text-anchor=\"middle\">alternatives</text><path d=\"M103,37 L111,37\"/><polygon class=\"fh\" points=\"113,37 107,33.5 107,40.5\"/><path d=\"M205,37 L213,37\"/><polygon class=\"fh\" points=\"215,37 209,33.5 209,40.5\"/><path d=\"M307,37 L315,37\"/><polygon class=\"fh\" points=\"317,37 311,33.5 311,40.5\"/><path d=\"M363,58 L363,86\"/><polygon class=\"fh\" points=\"363,88 359.5,82 366.5,82\"/><rect class=\"bx b2\" x=\"317\" y=\"88\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"363\" y=\"113\" class=\"b\" text-anchor=\"middle\">5. Select</text><rect class=\"bx b3\" x=\"215\" y=\"88\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"261\" y=\"106\" text-anchor=\"middle\">6. Derivative</text><text x=\"261\" y=\"121\" class=\"s\" text-anchor=\"middle\">plans</text><rect class=\"bx b3\" x=\"113\" y=\"88\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"159\" y=\"113\" text-anchor=\"middle\">7. Implement</text><rect class=\"bx b1\" x=\"11\" y=\"88\" width=\"92\" height=\"42\" rx=\"4\"/><text x=\"57\" y=\"113\" class=\"b\" text-anchor=\"middle\">8. Follow up</text><path d=\"M317,109 L309,109\"/><polygon class=\"fh\" points=\"307,109 313,105.5 313,112.5\"/><path d=\"M215,109 L207,109\"/><polygon class=\"fh\" points=\"205,109 211,105.5 211,112.5\"/><path d=\"M113,109 L105,109\"/><polygon class=\"fh\" points=\"103,109 109,105.5 109,112.5\"/><path class=\"da\" d=\"M57,88 L57,60\"/><polygon class=\"fh\" points=\"57,58 53.5,64 60.5,64\"/><text x=\"65\" y=\"77\" class=\"s\" text-anchor=\"start\">feedback loop</text></svg>",
+          "cap": "Objectives always come first and premises second. Supporting (derivative) plans are drawn before implementation, and follow-up feeds lessons back to step 1."
+        }
       ]
     },
     "MGT-03": {
@@ -554,11 +604,12 @@
         "Order of schools: classical (Taylor, Fayol, Weber), then neo-classical or human relations (Mayo), then modern (systems, contingency).",
         "Taylor worked from the shop floor UP. Fayol worked from the top DOWN.",
         "Taylor's principles: science not rule of thumb, harmony not discord, cooperation not individualism, and maximum output with development of each worker.",
-        "Weber's ideal bureaucracy: hierarchy, written rules, specialisation, impersonality, selection on merit.",
+        "Weber's ideal bureaucracy: hierarchy, written rules, specialisation, impersonality, selection on merit. His three authority types are traditional (custom), charismatic (leader's personal appeal), and rational-legal (rules and formal office — basis of bureaucracy). Coercive and expert power come from French and Raven, not Weber.",
         "Hawthorne (Western Electric, 1924–32): social factors and group norms affect output more than lighting or pay alone.",
         "Systems view: inputs, process, outputs, feedback. Contingency view: no one best way.",
-        "Taylor's tools: time study, standard tools, differential piece rate and mental revolution, a change of outlook in both workers and managers.",
-        "The Hawthorne studies ran in stages: illumination, relay assembly room, mass interviews and bank wiring room, where the group limited its own output."
+        "Taylor's tools: time study, standard tools, differential piece rate, exception principle (management by exception), and mental revolution (change of outlook in both workers and managers). Functional foremanship splits supervision across 8 specialist bosses — 4 planning (route clerk, instruction card clerk, time & cost clerk, disciplinarian) and 4 shop (gang boss, speed boss, repair boss, inspector) — breaking Fayol's unity of command.",
+        "The Hawthorne studies ran in stages: illumination, relay assembly room, mass interviews and bank wiring room, where the group limited its own output.",
+        "William Ouchi proposed Theory Z (1981), blending Japanese and American management practices (long-term employment, consensual decision-making, holistic employee care). Do not confuse it with Douglas McGregor's Theory X and Theory Y."
       ],
       "numbers": [
         [
@@ -610,6 +661,16 @@
           "Chester Barnard",
           "Cooperative system; acceptance theory; informal organisation",
           "Functions of the Executive, 1938"
+        ],
+        [
+          "William Ouchi",
+          "Theory Z (Japanese and American blend)",
+          "Not McGregor (X and Y)"
+        ],
+        [
+          "Douglas McGregor",
+          "Theory X and Theory Y",
+          "Human assumptions at work"
         ]
       ],
       "traps": [
@@ -804,6 +865,13 @@
         "Attribution swaps: Therbligs (motion study) = Frank & Lillian Gilbreth (not Weber/Taylor); Gantt chart = Henry Gantt; Acceptance theory of authority = Chester Barnard (not Weber).",
         "Weber's bureaucracy is an efficient, rule-based rational-legal IDEAL (merit hiring, written records) — 'red tape' is its dysfunction, not its definition.",
         "Contingency (Woodward, Burns & Stalker, Lawrence & Lorsch) rejects 'one best way' — if an option claims a universal structure, eliminate it."
+      ],
+      "figs": [
+        {
+          "title": "Hawthorne studies (Western Electric, 1924–32)",
+          "svg": "<svg viewBox=\"0 0 436 130\" role=\"img\" aria-label=\"Four sequential stages of the Hawthorne studies: 1 Illumination (1924 to 27), light cut yet output rose; 2 Relay room (1927 to 32), attention lifted output; 3 Interviews (1928 to 30), feelings heard; 4 Bank wiring (1931 to 32), group norms capped output.\"><rect class=\"bx b3\" x=\"12\" y=\"18\" width=\"94\" height=\"92\" rx=\"4\"/><text x=\"59\" y=\"38\" class=\"b\" text-anchor=\"middle\">1. Illumination</text><text x=\"59\" y=\"54\" class=\"s\" text-anchor=\"middle\">1924–27</text><text x=\"59\" y=\"76\" text-anchor=\"middle\">Light cut;</text><text x=\"59\" y=\"93\" text-anchor=\"middle\">output rose</text><rect class=\"bx b1\" x=\"118\" y=\"18\" width=\"94\" height=\"92\" rx=\"4\"/><text x=\"165\" y=\"38\" class=\"b\" text-anchor=\"middle\">2. Relay room</text><text x=\"165\" y=\"54\" class=\"s\" text-anchor=\"middle\">1927–32</text><text x=\"165\" y=\"76\" text-anchor=\"middle\">Attention</text><text x=\"165\" y=\"93\" text-anchor=\"middle\">lifted output</text><rect class=\"bx b3\" x=\"224\" y=\"18\" width=\"94\" height=\"92\" rx=\"4\"/><text x=\"271\" y=\"38\" class=\"b\" text-anchor=\"middle\">3. Interviews</text><text x=\"271\" y=\"54\" class=\"s\" text-anchor=\"middle\">1928–30</text><text x=\"271\" y=\"76\" text-anchor=\"middle\">Feelings &amp;</text><text x=\"271\" y=\"93\" text-anchor=\"middle\">norms heard</text><rect class=\"bx b2\" x=\"330\" y=\"18\" width=\"94\" height=\"92\" rx=\"4\"/><text x=\"377\" y=\"38\" class=\"b\" text-anchor=\"middle\">4. Bank wiring</text><text x=\"377\" y=\"54\" class=\"s\" text-anchor=\"middle\">1931–32</text><text x=\"377\" y=\"76\" text-anchor=\"middle\">Group norms</text><text x=\"377\" y=\"93\" text-anchor=\"middle\">capped output</text><path d=\"M106,64 L116,64\"/><polygon class=\"fh\" points=\"118,64 112,60.5 112,67.5\"/><path d=\"M212,64 L222,64\"/><polygon class=\"fh\" points=\"224,64 218,60.5 218,67.5\"/><path d=\"M318,64 L328,64\"/><polygon class=\"fh\" points=\"330,64 324,60.5 324,67.5\"/></svg>",
+          "cap": "Exact sequence: Illumination → Relay assembly room → Mass interviews → Bank wiring room, where informal group pressure held output below piece-rate potential."
+        }
       ]
     },
     "MGT-04": {
@@ -827,12 +895,13 @@
       "notes": [
         "Content theories ask WHAT motivates. Process theories ask HOW.",
         "Maslow: physiological, safety, social, esteem, self-actualisation. A satisfied need no longer motivates.",
-        "Alderfer's ERG: existence, relatedness, growth. Several needs can act together, and frustration at a higher level sends a person back to a lower one.",
-        "Herzberg's two-factor theory uses two separate scales. Hygiene factors (pay, policy, supervision, security, working conditions) prevent dissatisfaction—fixing them gives 'no dissatisfaction', NOT motivation. Motivators (achievement, recognition, responsibility, growth, the work itself) create active satisfaction and drive.",
-        "McClelland's three learned needs (measured via TAT): nAch (prefers moderate risk, personal ownership, fast feedback), nAff (wants belonging and harmony), nPow (wants influence—effective senior leaders rely on institutional/socialised power to build the firm, not personal dominance).",
+        "Alderfer's ERG: Existence (covers Maslow's physiological and safety needs), Relatedness (social and external esteem), Growth (internal esteem and self-actualisation). Several needs can act together, and frustration at a higher level sends a person back to a lower one (frustration-regression).",
+        "Herzberg's two-factor theory uses two separate scales. Hygiene factors (pay, company policy, supervision, relations with supervisor/peers/subordinates, job security, status, working conditions) prevent dissatisfaction — fixing them gives 'no dissatisfaction', NOT motivation. Motivators (achievement, recognition, the work itself, responsibility, advancement, growth) create active satisfaction and drive.",
+        "McClelland's three learned (acquired) needs, measured via TAT: nAch (prefers moderate risk, personal ownership, fast feedback), nAff (wants belonging and harmony), nPow (wants influence — effective senior leaders rely on institutional/socialised power to build the firm, not personal dominance).",
         "McGregor: Theory X assumes people avoid work; Theory Y assumes they can direct themselves.",
         "Herzberg's opposite of satisfaction is NO satisfaction, not dissatisfaction. Better pay can stop complaints without motivating.",
-        "Other content/human-nature views: Chris Argyris's immaturity–maturity theory warns rigid controls keep adults passive like children. William Ouchi's Theory Z blends Japanese and American practices (long-term employment, consensual decisions, holistic care for employees)."
+        "Other content/human-nature views: Chris Argyris's immaturity–maturity theory warns rigid controls keep adults passive like children. William Ouchi's Theory Z blends Japanese and American practices (long-term employment, consensual decisions, holistic care for employees).",
+        "Maslow mapped to retail banking (exam favourite): basic savings account = physiological; insurance cover = safety; personal relationship manager = social; premium credit card = esteem; legacy or impact investing = self-actualisation."
       ],
       "numbers": [
         [
@@ -852,8 +921,8 @@
         ],
         [
           "David McClelland",
-          "nAch, nAff, nPow",
-          "Learned needs; TAT test"
+          "Acquired/learned needs: nAch, nAff, nPow",
+          "TAT test"
         ],
         [
           "Douglas McGregor",
@@ -1083,14 +1152,15 @@
         "Skinner (reinforcement): behaviour followed by reward is repeated. Negative reinforcement removes something unpleasant; it is not punishment."
       ],
       "notes": [
-        "Vroom: motivation = expectancy × instrumentality × valence. If any one is zero, motivation is zero.",
+        "Vroom: motivation (Force) = expectancy (E) × instrumentality (I) × valence (V). E runs 0 to 1, I runs 0 to 1 (or −1 to +1 in some texts), and V runs −1 to +1. If any one is zero, motivation is zero; negative valence creates negative force (active avoidance), not zero.",
         "Expectancy: effort leads to performance. Instrumentality: performance leads to reward. Valence: value of the reward.",
         "Adams: people compare their outcome-input ratio with that of others. Both under- and over-reward create tension.",
         "Locke: specific and difficult goals, once accepted and with feedback, raise performance.",
         "Porter-Lawler: performance leads to satisfaction through rewards seen as fair. Ability and role clarity also matter.",
-        "Skinner: behaviour follows its consequences. Variable-ratio rewards give the strongest, most lasting response.",
-        "Reinforcement schedules: fixed interval (monthly pay), variable interval (surprise checks), fixed ratio (piece rate), variable ratio (lottery-type reward).",
-        "Cognitive evaluation: paying for work a person already enjoys can lower intrinsic motivation."
+        "Skinner's four reinforcement consequences: positive reinforcement (adds pleasant outcome → increases behaviour), negative reinforcement (removes unpleasant outcome → increases behaviour), punishment (adds unpleasant penalty → decreases behaviour), and extinction (withdraws reward → decreases behaviour).",
+        "Reinforcement schedules: continuous reinforcement rewards every response (fast learning, fast extinction). Partial/intermittent schedules last longer: fixed interval (monthly pay), variable interval (surprise checks), fixed ratio (piece rate), variable ratio (lottery-type/unpredictable-call commission — strongest, most lasting).",
+        "Cognitive evaluation: paying for work a person already enjoys can lower intrinsic motivation.",
+        "Self-efficacy (belief in one's ability to succeed on a task) comes from Albert Bandura's social learning theory, not Vroom."
       ],
       "numbers": [
         [
@@ -1321,6 +1391,13 @@
         "Porter–Lawler direction flip: standard myth says 'happy workers produce more'. Porter–Lawler proves Performance → Perceived Fair Rewards → Satisfaction (mediated by ability & role clarity).",
         "Adams Equity covers BOTH under-reward AND over-reward — lowering effort when overpaid would widen the unfairness, so over-reward predicts higher effort or cognitive re-framing.",
         "Skinner schedules: Ratio = count of actions (piece rate = fixed ratio; unpredictable commission per calls = variable ratio). Interval = clock time (monthly salary = fixed interval; surprise inspections = variable interval)."
+      ],
+      "figs": [
+        {
+          "title": "Porter–Lawler expectancy model",
+          "svg": "<svg viewBox=\"0 0 444 156\" role=\"img\" aria-label=\"Porter and Lawler model showing Effort leading to Performance (shaped by Ability and Role clarity), which leads to Intrinsic and Extrinsic Rewards and perceived equity, which produces Satisfaction, with a dashed feedback loop back to effort.\"><rect class=\"bx b3\" x=\"82\" y=\"14\" width=\"120\" height=\"38\" rx=\"4\"/><text x=\"142\" y=\"30\" text-anchor=\"middle\">Ability &amp; traits</text><text x=\"142\" y=\"45\" class=\"s\" text-anchor=\"middle\">+ Role clarity</text><path d=\"M142,52 L142,74\"/><polygon class=\"fh\" points=\"142,76 138.5,70 145.5,70\"/><rect class=\"bx b3\" x=\"10\" y=\"76\" width=\"64\" height=\"42\" rx=\"4\"/><text x=\"42\" y=\"101\" text-anchor=\"middle\">Effort</text><path d=\"M74,97 L92,97\"/><polygon class=\"fh\" points=\"94,97 88,93.5 88,100.5\"/><rect class=\"bx b1\" x=\"94\" y=\"76\" width=\"96\" height=\"42\" rx=\"4\"/><text x=\"142\" y=\"101\" class=\"b\" text-anchor=\"middle\">Performance</text><path d=\"M190,97 L208,97\"/><polygon class=\"fh\" points=\"210,97 204,93.5 204,100.5\"/><rect class=\"bx b2\" x=\"210\" y=\"76\" width=\"102\" height=\"42\" rx=\"4\"/><text x=\"261\" y=\"94\" class=\"b\" text-anchor=\"middle\">Rewards</text><text x=\"261\" y=\"109\" class=\"s\" text-anchor=\"middle\">perceived fair</text><path d=\"M312,97 L330,97\"/><polygon class=\"fh\" points=\"332,97 326,93.5 326,100.5\"/><rect class=\"bx b1\" x=\"332\" y=\"76\" width=\"102\" height=\"42\" rx=\"4\"/><text x=\"383\" y=\"101\" class=\"b\" text-anchor=\"middle\">Satisfaction</text><path class=\"da\" d=\"M383,118 L383,134 L42,134 L42,120\"/><polygon class=\"fh\" points=\"42,118 38.5,124 45.5,124\"/><text x=\"218\" y=\"148\" class=\"s\" text-anchor=\"middle\">feedback shapes future effort &amp; reward value</text></svg>",
+          "cap": "Porter and Lawler reverse folk wisdom: performance leads to satisfaction through intrinsic and extrinsic rewards perceived as fair, moderated by ability and role clarity."
+        }
       ]
     },
     "MGT-06": {
@@ -1339,9 +1416,9 @@
         "Hackman-Oldham: five core dimensions lead to three psychological states, which lead to motivation and performance.",
         "Skill variety, task identity and task significance create MEANINGFULNESS. Autonomy creates RESPONSIBILITY. Feedback creates KNOWLEDGE OF RESULTS.",
         "Growth need strength moderates the model. People with low growth needs gain less.",
-        "Enlargement adds tasks of the same level (horizontal). Enrichment adds planning and control (vertical). Rotation moves people between jobs.",
-        "Incentives can be individual (piece rate), group (Scanlon, Rucker, gainsharing) or firm-wide (profit sharing, ESOP).",
-        "Drivers of morale include meaningful work, fair supervision and pay, supportive peers, safe conditions, trust in leadership, and growth prospects. Gauge morale via attitude surveys, absenteeism, turnover, and grievance rates—not output alone."
+        "Enlargement adds tasks of the same level (horizontal). Enrichment adds planning and control (vertical). Rotation moves people between jobs. Job sharing lets two part-timers split one full-time post; job evaluation assesses a job's relative worth to set fair pay grades.",
+        "Incentive vs reward: an incentive is forward-looking (stimulates future output), whereas a reward looks back at past work. Wage incentive plans: individual — Taylor (differential piece rate), Merrick (three-tier multiple piece rate: 100% up to 83⅓%, 110% for 83⅓–100%, 120% above 100%), Halsey (50% time-saved bonus), Rowan (proportional time-saved bonus); group — Scanlon (labour-cost savings via committees), Rucker (value-added ratio); firm-wide — profit sharing, ESOP.",
+        "Drivers of morale include meaningful work, fair supervision and pay, supportive peers, safe conditions, trust in leadership, and growth prospects. High morale reduces workplace conflict, speeds timely resolution, and lowers absenteeism and turnover (though high output still depends on skills and resources, and morale never guarantees higher pay). Gauge morale via attitude surveys, absenteeism, turnover, and grievance rates — not output alone."
       ],
       "numbers": [
         [
@@ -1361,8 +1438,8 @@
         ],
         [
           "Eric Trist (Tavistock)",
-          "Socio-technical systems",
-          "Autonomous work groups"
+          "Socio-technical systems (coal mine studies)",
+          "Fits social AND technical needs"
         ],
         [
           "Scanlon plan",
@@ -1396,6 +1473,10 @@
         [
           "Task identity means importance to others",
           "That is significance. Identity is doing a whole piece of work."
+        ],
+        [
+          "Incentive and reward mean the same",
+          "Incentive is forward-looking to spur future output; reward looks back at past work."
         ]
       ],
       "mcqs": [
@@ -1603,13 +1684,13 @@
       ],
       "notes": [
         "Trait theory says leaders are born. Behavioural theory says leadership can be LEARNED. Contingency theory says it depends on the situation.",
-        "Lewin, Lippitt and White: autocratic, democratic, laissez-faire.",
+        "Lewin, Lippitt and White: autocratic (leader decides alone), democratic (seeks team views, leader still makes final call), laissez-faire (leader steps away). A paternalistic style treats staff like family — caring tone, yet final authority stays with the boss.",
         "Ohio State: initiating structure and consideration are two INDEPENDENT dimensions, so a leader can be high on both.",
-        "Michigan (Likert): employee-centred vs production-centred orientation, originally modelled as opposite ends of one continuum. Likert also mapped Systems 1–4 from exploitative autocratic (1) through benevolent (2) and consultative (3) to participative group (4).",
+        "Michigan (Likert): employee orientation vs production orientation, originally modelled as opposite ends of one continuum. Likert also mapped Systems 1–4 from exploitative autocratic (1) through benevolent (2) and consultative (3) to participative group (4), and introduced the linking pin model — each supervisor belongs to two overlapping groups (leader of the lower group, member of the upper group), connecting tiers.",
         "Blake-Mouton grid: concern for production on the X axis, concern for people on the Y axis. The first number is PRODUCTION.",
-        "Tannenbaum and Schmidt: a continuum from boss-centred to subordinate-centred leadership.",
+        "Tannenbaum and Schmidt: a 7-point continuum from boss-centred ('tells') through consultative middle steps (explains problem, invites suggestions, decides) to subordinate-centred ('delegates').",
         "Tasks of a leader: set direction, align people, motivate, build the team, represent the group and develop others.",
-        "Successful vs effective leaders: Hersey & Blanchard call getting the job done 'successful' (even via authority) and getting it done willingly 'effective'. In Luthans's Real Managers study (1988), fast-promoted 'successful' managers leaned on networking (48%) and least on HRM (11%); 'effective' managers (high-performing, committed teams) leaned on communication (44%) and HRM (26%) and least on networking (11%)."
+        "Successful vs effective leaders: Hersey & Blanchard call getting the job done 'successful' (even via authority) and getting it done willingly 'effective'. In Luthans's Real Managers study (1988), fast-promoted 'successful' managers spent 48% on networking (most), 28% communication, 13% traditional management, and 11% HRM (least). 'Effective' managers (high-performing, committed teams) spent 44% on communication (most), 26% HRM, 19% traditional management, and 11% networking (least)."
       ],
       "numbers": [
         [
@@ -1893,12 +1974,13 @@
         }
       ],
       "notes": [
-        "Fiedler: style is FIXED, so change the situation. A low LPC score means task-oriented; a high score means relationship-oriented.",
+        "Fiedler: style is FIXED, so change the situation. A low LPC score means task-oriented; a high LPC score means relationship-oriented. Three situational factors determine favourability (8 octants I–VIII): leader-member relations, task structure, and position power.",
         "Fiedler: task-oriented leaders do best when the situation is very favourable or very unfavourable. Relationship-oriented leaders do best in between.",
         "Hersey–Blanchard classic R1–R4: S1 Telling (high task, low support) for R1 (unable & unwilling/insecure); S2 Selling (high task, high support) for R2 (unable & willing/confident); S3 Participating (low task, high support) for R3 (able & unwilling/insecure); S4 Delegating (low task, low support) for R4 (able & willing/confident). Caution: Blanchard's later SLII model (D1–D4) flips beginners—D1 is low competence/high commitment and D2 is some competence/low commitment.",
-        "House's path-goal: directive, supportive, participative, achievement-oriented. The SAME leader can use all four.",
-        "Transactional leaders trade outcomes for effort (contingent reward, management by exception). Transformational leaders elevate followers' goals and identity via Bass's 4 I's: idealised influence (charisma), inspirational motivation (vision), intellectual stimulation (challenge assumptions), and individualised consideration (coaching).",
-        "Vroom-Yetton-Jago: a decision tree for how far to involve subordinates (AI, AII, CI, CII, GII)."
+        "House's path-goal theory (built on Vroom's expectancy theory) lets the SAME leader use four styles: directive (tells followers exactly what to do and how — best for unclear, stressful tasks), supportive (friendly, shows care — best for clear, routine, boring tasks), participative (consults and uses suggestions), and achievement-oriented (sets challenging goals and expects peak performance).",
+        "Transactional leaders trade outcomes for effort (contingent reward; management by exception — active monitoring or passive intervention after deviations). Transformational leaders elevate followers' goals via Bass's 4 I's: idealised influence (charisma), inspirational motivation (vision), intellectual stimulation (challenge assumptions), and individualised consideration (coaching). Bass's full range model also includes laissez-faire.",
+        "Vroom-Yetton-Jago: a decision tree for how far to involve subordinates across 5 styles — AI, AII (autocratic), CI, CII (consultative), and GII (group consensus).",
+        "Authentic leadership (Bill George; Avolio & Gardner): genuine, open, transparent leaders who build real relationships via four pillars — self-awareness, relational transparency, balanced processing, and internalised moral perspective. Distinct from servant leadership (Greenleaf), which puts serving followers first."
       ],
       "numbers": [
         [
@@ -1944,7 +2026,12 @@
         [
           "Reddin",
           "3-D theory",
-          "Adds effectiveness"
+          "Adds effectiveness as 3rd dimension to task + relationship"
+        ],
+        [
+          "Authentic leadership",
+          "Genuine, open, transparent, real relationships",
+          "Bill George; Avolio & Gardner"
         ]
       ],
       "traps": [
@@ -2170,12 +2257,15 @@
         "Appraisal errors: halo (one good trait colours all), central tendency (all rated average), recency (only recent work remembered). 360-degree: views from boss, peers, staff and customers."
       ],
       "notes": [
-        "HRD builds people's capability through planned learning. It is wider than training and sees employees as assets.",
-        "Training is for the present job and is short term. Development is for future roles and is long term.",
+        "HRD builds people's capability through planned learning and sees employees as assets. Leonard Nadler (1969) coined HRD with three components: training (present job), education (future job), and development (broader growth). Performance appraisal is NOT one of Nadler's three components.",
+        "Training and development systematically raises performance by improving knowledge, skills and abilities (KSA). Training is for the present job (short term); development prepares for future roles (long term). On-the-job methods: coaching, job rotation, apprenticeship, job instruction training (JIT), mentoring. Off-the-job methods: vestibule training (simulated copy of the workplace), case study, role play, in-basket/simulation, lectures, and sensitivity (T-group) training.",
         "T. V. Rao and Udai Pareek brought HRD to India, with the first separate HRD department at Larsen & Toubro in 1975.",
-        "T. V. Rao's HRD subsystems span three groups — Appraisal & growth: performance appraisal, potential appraisal, feedback & counselling, career planning. Capability & culture: training, organisation development (OD). Alignment & support: rewards, employee welfare, quality of work life (QWL), and HR information systems.",
+        "T. V. Rao's HRD subsystems span three groups — Appraisal & growth: performance appraisal, potential appraisal, feedback & counselling, career planning and career development (mapping employee career paths and future growth plans). Capability & culture: training, organisation development (OD). Alignment & support: rewards, employee welfare, quality of work life (QWL), and HR information systems.",
         "OCTAPACE culture (originally 7 values, OCTAPAC; Pareek later added E): openness, confrontation, trust, authenticity, proaction, autonomy, collaboration, experimentation.",
-        "Kirkpatrick's four levels: reaction, learning, behaviour, results. Phillips added return on investment as a fifth."
+        "Kirkpatrick's four levels: reaction, learning, behaviour, results. Phillips added return on investment as a fifth.",
+        "Appraisal rater errors: halo (one good trait colours all ratings), horn (one bad trait colours all), central tendency (all rated average), recency (latest events dominate), leniency/strictness (all rated too high/low), contrast (judging against the previous person), and similarity ('just like me' bias).",
+        "HRD manager's developmental role: shaping policy on counselling, training, development and career planning to build capability and future readiness (distinct from disciplinary, clerical, welfare officer, or statutory compliance roles). Key HRD principles include clear objectives, training policy, reinforcement, learning period, and the principle of delegation (sharing authority and responsibility with subordinates to build decision-making capability).",
+        "Job evaluation sequence: (1) Job Analysis (collect job data), (2) Job Description (document duties and responsibilities from that data), (3) Job Evaluation (assess the relative worth of the job to set fair pay grades)."
       ],
       "numbers": [
         [
@@ -2190,8 +2280,8 @@
         ],
         [
           "Leonard Nadler",
-          "Coined \"human resource development\"",
-          "1969"
+          "Coined HRD (1969): Training, Education, Development",
+          "Appraisal NOT in Nadler's 3"
         ],
         [
           "Donald Kirkpatrick",
@@ -2217,6 +2307,16 @@
           "Assessment centre",
           "Many exercises, many assessors",
           "Judges potential"
+        ],
+        [
+          "Principle of delegation (HRD)",
+          "Shares authority and responsibility to develop subordinates",
+          "Builds decision capability"
+        ],
+        [
+          "Job Analysis → Description → Evaluation",
+          "Collect job data → document duties → assess relative worth",
+          "Fixed sequence"
         ]
       ],
       "traps": [
@@ -2412,6 +2512,13 @@
         "Kirkpatrick ladder trap: happy feedback (L1) or high test score (L2) does NOT prove on-the-job transfer (L3) or business impact (L4). ROI is Phillips's L5.",
         "Appraisal error swaps: Halo = one trait colours all ratings; Central tendency = everyone rated average; Recency = latest events dominate; Contrast = judging against the previous employee.",
         "Attribution swaps: Learning Cycle (Experience→Reflect→Conceptualise→Experiment) = David Kolb (NOT Kirkpatrick); term 'HRD' = Leonard Nadler (1969); India's first HRD dept = L&T (1975, Pareek & Rao)."
+      ],
+      "figs": [
+        {
+          "title": "Kirkpatrick 4 levels + Phillips ROI",
+          "svg": "<svg viewBox=\"0 0 400 224\" role=\"img\" aria-label=\"Five ascending training evaluation levels: Level 1 Reaction, Level 2 Learning, Level 3 Behaviour, Level 4 Results (Kirkpatrick), and Level 5 ROI added by Phillips.\"><path d=\"M12,202 L12,22\"/><polygon class=\"fh\" points=\"12,18 8.5,24 15.5,24\"/><rect class=\"bx b2\" x=\"24\" y=\"18\" width=\"152\" height=\"32\" rx=\"4\"/><text x=\"100\" y=\"38\" class=\"b\" text-anchor=\"middle\">L5  ROI (Phillips)</text><text x=\"188\" y=\"38\" class=\"s\">Did benefits exceed cost?</text><rect class=\"bx b1\" x=\"24\" y=\"58\" width=\"152\" height=\"32\" rx=\"4\"/><text x=\"100\" y=\"78\" class=\"b\" text-anchor=\"middle\">L4  Results</text><text x=\"188\" y=\"78\" class=\"s\">Did business outcomes move?</text><rect class=\"bx b1\" x=\"24\" y=\"98\" width=\"152\" height=\"32\" rx=\"4\"/><text x=\"100\" y=\"118\" class=\"b\" text-anchor=\"middle\">L3  Behaviour</text><text x=\"188\" y=\"118\" class=\"s\">Is the skill used on the job?</text><rect class=\"bx b3\" x=\"24\" y=\"138\" width=\"152\" height=\"32\" rx=\"4\"/><text x=\"100\" y=\"158\" text-anchor=\"middle\">L2  Learning</text><text x=\"188\" y=\"158\" class=\"s\">Did test scores improve?</text><rect class=\"bx b3\" x=\"24\" y=\"178\" width=\"152\" height=\"32\" rx=\"4\"/><text x=\"100\" y=\"198\" text-anchor=\"middle\">L1  Reaction</text><text x=\"188\" y=\"198\" class=\"s\">Did trainees enjoy it?</text></svg>",
+          "cap": "Kirkpatrick stops at Level 4 (business results). Jack Phillips added Level 5 (ROI). Happy feedback (L1) or high quiz scores (L2) do not prove job transfer (L3)."
+        }
       ]
     },
     "MGT-10": {
@@ -2491,11 +2598,11 @@
       "notes": [
         "Process: sender, encoding, message, channel, decoding, receiver, feedback, with noise at every stage.",
         "Networks: WHEEL is fastest for simple tasks and most centralised. ALL-CHANNEL is best for complex tasks and satisfaction. CHAIN follows hierarchy.",
-        "Grapevine (Keith Davis): single strand, gossip, probability, cluster. CLUSTER is the most common.",
+        "Grapevine (Keith Davis) has four chains: single strand (each tells one next person in a line), gossip (one tells many), probability (random telling), and cluster (chosen contacts forward selectively — the most common).",
         "The grapevine is informal, fast and selective. Davis found it largely accurate for non-controversial news. It cannot be removed, only used.",
         "Johari window: open (known to all), blind (known to others only), hidden (known to self only), unknown.",
         "Media richness: face to face is richest. Use rich media for unclear or sensitive messages.",
-        "Direction: downward (orders, feedback), upward (reports, grievances), lateral (same level) and diagonal (different level and department).",
+        "Direction: downward (orders, policy circulars, feedback), upward (reports, suggestions, grievances), lateral/horizontal (same level), and diagonal (different level and different department).",
         "Oral is fast and gives feedback at once but leaves no record. Written is slower but permanent, and suits legal or complex matters.",
         "Digital channels (email, chat, video, shared workspaces) cut distance and cost and boost lateral/diagonal flow. Key trade-offs: information overload, stripped non-verbal cues, security exposure, and always-on fatigue."
       ],
@@ -2524,6 +2631,11 @@
           "All-channel (star)",
           "Everyone talks to everyone",
           "Best for complex tasks"
+        ],
+        [
+          "Single strand",
+          "Each tells one next person in line",
+          "Slowest, most distorted"
         ],
         [
           "Gossip chain",
@@ -2766,10 +2878,10 @@
         "Non-verbal signs: kinesics (body movement), proxemics (space), paralanguage (tone), haptics (touch), chronemics (use of time)."
       ],
       "notes": [
-        "Five barrier buckets: Semantic (jargon, ambiguous words, poor translation), Psychological (anger, distrust, premature evaluation, selective perception), Organisational (long hierarchy, rigid rules, status fear, filtering, overload), Personal (poor listening, lack of time), and Physical (noise, distance, faulty medium).",
-        "Filtering: the SENDER changes the message to please the receiver. Selective perception: the RECEIVER hears what fits their views.",
+        "Five barrier buckets: Semantic (jargon, ambiguous words, poor translation), Psychological (anger, distrust, premature evaluation, selective perception), Organisational (long hierarchy, rigid rules, status difference/fear, filtering, overload), Personal (poor listening, lack of time), and Physical (noise, distance, faulty medium).",
+        "Filtering: the SENDER alters or hides bad news to please the receiver. Selective perception: the RECEIVER sees or hears what fits prior beliefs ('you see things as you want to see them') — distinct from stereotyping (judging by group), projection (attributing own feelings to others), attribution error (blaming person vs situation), and halo effect.",
         "Shannon-Weaver (1949) introduced noise. Its model is one way; feedback was added later by others.",
-        "Active listening: attend, do not interrupt, paraphrase, ask, respond. Carl Rogers and Richard Farson named it.",
+        "Active listening (Rogers and Farson, 1957): attend fully, keep comfortable eye contact, do not interrupt or rehearse your reply while the other speaks, paraphrase the core point in your own words, ask clarifying questions, and respond. Empathetic listening tunes into the speaker's feelings as well as facts.",
         "Non-verbal: kinesics (body movement), proxemics (distance), paralanguage (tone), haptics (touch), chronemics (time), oculesics (eyes).",
         "Mehrabian's 7-38-55 split (words, tone, face) applies only to messages about FEELINGS and attitudes."
       ],
@@ -3008,6 +3120,13 @@
         "Non-verbal term swaps: Proxemics = distance/space (Hall); Kinesics = body motion; Oculesics = eye contact; Paralanguage = tone/pitch/pace; Chronemics = time; Haptics = touch.",
         "Shannon–Weaver (1949) trap: it introduced 'noise', but the ORIGINAL model was linear (one-way) — NO feedback loop! Schramm added circular feedback and shared field of experience.",
         "Information overload is usually classed as organisational/personal (NOT semantic); hearing is passive/physical, whereas active listening takes deliberate effort (paraphrasing beats mere nodding)."
+      ],
+      "figs": [
+        {
+          "title": "Edward Hall's proxemics zones",
+          "svg": "<svg viewBox=\"0 0 388 158\" role=\"img\" aria-label=\"Edward Hall four proxemics distance zones from the speaker: Intimate 0 to 18 inches, Personal 18 inches to 4 feet, Social 4 to 12 feet, and Public beyond 12 feet.\"><text x=\"194\" y=\"24\" class=\"b\" text-anchor=\"middle\">Distance from speaker (Edward Hall)</text><path class=\"ax\" d=\"M26,50 L26,120\"/><circle class=\"dot\" cx=\"26\" cy=\"84\" r=\"5\"/><text x=\"26\" y=\"42\" class=\"s\" text-anchor=\"middle\">YOU</text><rect class=\"bx b2\" x=\"34\" y=\"56\" width=\"76\" height=\"56\" rx=\"3\"/><text x=\"72\" y=\"79\" class=\"b\" text-anchor=\"middle\">Intimate</text><text x=\"72\" y=\"97\" class=\"s\" text-anchor=\"middle\">0–18 in</text><text x=\"72\" y=\"136\" class=\"s\" text-anchor=\"middle\">close kin</text><rect class=\"bx b1\" x=\"112\" y=\"56\" width=\"84\" height=\"56\" rx=\"3\"/><text x=\"154\" y=\"79\" class=\"b\" text-anchor=\"middle\">Personal</text><text x=\"154\" y=\"97\" class=\"s\" text-anchor=\"middle\">18 in–4 ft</text><text x=\"154\" y=\"136\" class=\"s\" text-anchor=\"middle\">friends</text><rect class=\"bx b3\" x=\"198\" y=\"56\" width=\"90\" height=\"56\" rx=\"3\"/><text x=\"243\" y=\"79\" class=\"b\" text-anchor=\"middle\">Social</text><text x=\"243\" y=\"97\" class=\"s\" text-anchor=\"middle\">4–12 ft</text><text x=\"243\" y=\"136\" class=\"s\" text-anchor=\"middle\">business</text><rect class=\"bx b3\" x=\"290\" y=\"56\" width=\"84\" height=\"56\" rx=\"3\"/><text x=\"332\" y=\"79\" class=\"b\" text-anchor=\"middle\">Public</text><text x=\"332\" y=\"97\" class=\"s\" text-anchor=\"middle\">&gt; 12 ft</text><text x=\"332\" y=\"136\" class=\"s\" text-anchor=\"middle\">speeches</text></svg>",
+          "cap": "Proxemics is the use of space and distance (not eye contact — that is oculesics). Routine office and client meetings sit in the social zone (4–12 ft)."
+        }
       ]
     },
     "MGT-12": {
@@ -3022,14 +3141,15 @@
         "Kotter gives 8 steps, starting with urgency and ending with anchoring in the culture. People resist from fear of loss, habit and lack of information."
       ],
       "notes": [
-        "Functional structure gives specialisation; divisional gives focus on products or regions; matrix has two bosses, so it breaks unity of command.",
+        "Simple structure suits small firms (flat, centralised on owner). Functional gives specialisation; divisional focuses on products or regions (own P&L, duplicates support staff); matrix has two bosses — breaking unity of command and risking conflicting instructions, role ambiguity and priority clashes between functional and project managers; network structure outsources many functions to external partners.",
         "Schein's three levels of culture: artefacts (visible), espoused values (stated), basic assumptions (deepest, taken for granted).",
         "Lewin's change: unfreeze, change (move), refreeze. In force field analysis, reducing restraining forces works better than adding pressure.",
         "Kotter's 8 steps: urgency, coalition, vision, communicate, empower, short-term wins, consolidate, anchor in culture.",
         "Handy's four cultures: power (Zeus), role (Apollo), task (Athena), person (Dionysus).",
         "Chandler: structure follows strategy.",
         "Mechanistic structures suit stable settings; organic ones suit change. Tall structures give close control; flat ones give speed.",
-        "Culture is held in place by founders' values, selection, socialisation, stories and rituals. Greiner says firms grow through a crisis at each stage."
+        "Culture is held in place by founders' values, selection, socialisation, stories and rituals. Greiner says firms grow through a crisis at each stage.",
+        "Hofstede's 6 cultural dimensions: power distance (accepting unequal distribution of power), individualism vs collectivism, masculinity vs femininity (assertiveness vs care), uncertainty avoidance (discomfort with ambiguity), long-term vs short-term orientation, and indulgence vs restraint."
       ],
       "numbers": [
         [
@@ -3074,8 +3194,8 @@
         ],
         [
           "Kotter and Schlesinger",
-          "6 ways to deal with resistance",
-          "From education to coercion"
+          "6 tactics for resistance: education, participation, facilitation, negotiation, manipulation/co-optation, coercion",
+          "Least to most forceful"
         ],
         [
           "Bases of departmentation",
@@ -3306,12 +3426,12 @@
         }
       ],
       "notes": [
-        "Tuckman's stages: forming, storming, norming, performing, and adjourning (added in 1977).",
-        "Groupthink (Irving Janis): the wish for agreement stops critical thinking. Social loafing: less effort in a group (Ringelmann effect).",
+        "Tuckman's stages (4 in 1965; adjourning added in 1977): forming ('Will I fit in?' — polite, uncertain), storming ('Why are we arguing?' — conflict over roles peaks), norming ('We trust each other.' — rules agreed, trust builds), performing (peak output), and adjourning ('What next?' — wrap-up).",
+        "Synergy occurs when a team's result exceeds the sum of individual efforts (opposite of social loafing). Groupthink (Irving Janis): high cohesion plus pressure for agreement blocks critical thinking (fix with devil's advocate and outside experts). Social loafing (Ringelmann effect): people pull less hard when individual effort is hidden in a group.",
         "Thomas-Kilmann plots assertiveness against cooperativeness and gives five modes. No mode is best in every case.",
         "Collaborating is win-win. Compromising means each side gives something up.",
-        "Functional conflict helps performance; dysfunctional conflict harms it. Moderate TASK conflict can help, while relationship conflict usually hurts.",
-        "Goleman's five parts (1995): self-awareness, self-regulation, motivation, empathy, social skills. The term emotional intelligence came from Salovey and Mayer in 1990.",
+        "Three conflict views: traditional (all conflict is bad), human relations (natural and inevitable), and interactionist (moderate functional/task conflict sharpens ideas; dysfunctional/relationship conflict harms output).",
+        "Goleman's five emotional intelligence components (1995): self-awareness (knowing own emotions), self-regulation (staying calm when provoked), motivation (inner drive), empathy (understanding others' feelings, not sympathy), and social skills (managing relationships). Technical skill is NOT a component. Salovey and Mayer coined EI in 1990.",
         "Negotiation: distributive bargaining splits a fixed pie, integrative bargaining enlarges it. BATNA is the best option if talks fail (Fisher and Ury)."
       ],
       "numbers": [
@@ -3364,6 +3484,11 @@
           "Johari window",
           "Open, blind, hidden, unknown areas",
           "Luft and Ingham"
+        ],
+        [
+          "Synergy",
+          "Team output exceeds sum of individual efforts",
+          "Opposite of social loafing"
         ]
       ],
       "traps": [
@@ -3571,12 +3696,12 @@
         "CSR is about duty to society. In India large companies must spend 2% of average profit on it."
       ],
       "notes": [
-        "Governance rests on accountability, transparency, fairness and responsibility. Agency theory (Jensen and Meckling) studies managers acting against owners' interests.",
+        "Governance rests on accountability, transparency, fairness and responsibility. Agency theory (Jensen and Meckling) studies managers acting against owners' interests (agency problem). Distinct from moral hazard (taking extra risk because another bears the cost) and stewardship theory (Donaldson and Davis — managers act as loyal stewards).",
         "Indian committees: CII code (1998), Kumar Mangalam Birla (1999, led to Clause 49), Naresh Chandra (2002), Narayana Murthy (2003), J. J. Irani (2005), Uday Kotak (2017).",
         "Board independence under SEBI LODR Reg 17(1)(b): at least 1/3 independent directors if the chair is non-executive AND not a promoter (or related to promoters/senior management). Otherwise—executive chair OR promoter-linked non-executive chair—at least 1/2 must be independent.",
         "Audit Committee — watch the statute difference! SEBI LODR Reg 18 requires ≥ 3 directors, at least 2/3 independent, with an independent chair. Companies Act Sec 177 (broader, incl. unlisted public firms above thresholds) requires a simple majority of independent directors.",
         "CSR (Companies Act Sec 135) applies if ANY ONE holds in the immediately preceding FY: net worth ≥ ₹500 Cr, turnover ≥ ₹1,000 Cr, OR net profit ≥ ₹5 Cr. Required spend = 2% of average net profit of the 3 immediately preceding FYs. Unspent shortfall: NO ongoing project → Schedule VII fund within 6 months of FY end; WITH ongoing project → Unspent CSR Account within 30 days of FY end.",
-        "Ethics: utilitarian (results), deontological or Kantian (duty), virtue (character), justice as fairness (Rawls)."
+        "Ethical frameworks: utilitarian (Bentham and Mill — judged solely by results/greatest good), deontological or Kantian (duty and rules regardless of outcome), rights-based (respect basic moral/human rights), virtue ethics (Aristotle — character), and justice as fairness (John Rawls)."
       ],
       "numbers": [
         [
@@ -3606,7 +3731,7 @@
         ],
         [
           "Independent director term",
-          "5 years; second term by special resolution",
+          "Up to 5 yrs/term; max 2 consecutive terms (2nd by special resolution), 3-yr cooling-off",
           "Sec 149"
         ],
         [
@@ -3633,6 +3758,16 @@
           "Donaldson and Davis",
           "Stewardship theory (managers act as loyal stewards)",
           "Opposite of agency theory"
+        ],
+        [
+          "J. J. Irani Committee (2005)",
+          "Company law reform (Companies Act, 2013 basis)",
+          "India"
+        ],
+        [
+          "King Report",
+          "Corporate governance code (triple bottom line influence)",
+          "South Africa"
         ]
       ],
       "traps": [
@@ -3828,6 +3963,13 @@
         "CSR base & clock trap: 2% of 3-year average NET PROFIT (never current-year turnover!). Shortfall deadline flips: NO ongoing project = 6 months (Schedule VII fund); ongoing project = 30 days (Unspent CSR Account).",
         "Governance chronology & geography: Cadbury 1992 (UK) → CII 1998 → Birla 1999 (Clause 49) → Chandra 2002 → Murthy 2003 → Irani 2005 → Kotak 2017 (LODR 2018). Sarbanes–Oxley (2002) is US (not UK); King Report is South Africa.",
         "Freeze traps: Clause 49 was replaced by SEBI LODR Regulations, 2015; Kotak's mandatory Chair/MD split was made voluntary in 2022; Carroll's CSR pyramid BASE is economic (not philanthropic); Legal ≠ Ethical."
+      ],
+      "figs": [
+        {
+          "title": "Carroll's CSR pyramid",
+          "svg": "<svg viewBox=\"0 0 380 218\" role=\"img\" aria-label=\"Carroll CSR pyramid from base to top: Economic (be profitable), Legal (obey the law), Ethical (do what is right and fair), and Philanthropic (be a good citizen).\"><path class=\"bx b2\" d=\"M124,18 L256,18 L280,62 L100,62 Z\"/><text x=\"190\" y=\"38\" class=\"b\" text-anchor=\"middle\">Philanthropic</text><text x=\"190\" y=\"53\" class=\"s\" text-anchor=\"middle\">be a good citizen (top)</text><path class=\"bx b3\" d=\"M98,66 L282,66 L308,110 L72,110 Z\"/><text x=\"190\" y=\"86\" class=\"b\" text-anchor=\"middle\">Ethical</text><text x=\"190\" y=\"101\" class=\"s\" text-anchor=\"middle\">do what is right &amp; fair</text><path class=\"bx b3\" d=\"M70,114 L310,114 L336,158 L44,158 Z\"/><text x=\"190\" y=\"134\" class=\"b\" text-anchor=\"middle\">Legal</text><text x=\"190\" y=\"149\" class=\"s\" text-anchor=\"middle\">obey the law</text><path class=\"bx b1\" d=\"M42,162 L338,162 L364,206 L16,206 Z\"/><text x=\"190\" y=\"182\" class=\"b\" text-anchor=\"middle\">Economic</text><text x=\"190\" y=\"197\" class=\"s\" text-anchor=\"middle\">be profitable (BASE)</text></svg>",
+          "cap": "Economic responsibility sits at the base: a firm must first be profitable and sustainable before fulfilling legal, ethical, and discretionary philanthropic duties."
+        }
       ]
     }
   }

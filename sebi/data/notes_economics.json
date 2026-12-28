@@ -51,7 +51,9 @@
         "Linear demand geometry: slope (ΔP/ΔQ) stays constant everywhere, but elasticity falls steadily down the line — |Ed| = lower segment ÷ upper segment (>1 above midpoint, 1 at midpoint, <1 below).",
         "Arc (midpoint) vs initial-value formula: use midpoint average ((Q1+Q2)/2 and (P1+P2)/2) whenever the question asks for 'arc' elasticity or gives a large move without saying 'initial/starting values'.",
         "Giffen vs Veblen: a Giffen good is an INFERIOR good whose negative income effect swamps the substitution effect (demand slopes up). A Veblen good rises in demand at higher price purely for status signalling.",
-        "Consumer surplus (area below demand, above P) and producer surplus (area above supply, below P) peak together at free-market equilibrium. The LESS elastic side always bears the larger share of any per-unit tax."
+        "Consumer surplus (area below demand, above P) and producer surplus (area above supply, below P) peak together at free-market equilibrium. The LESS elastic side bears most of a per-unit tax: inelastic demand + elastic supply ⇒ buyers bear most; inelastic supply + elastic demand ⇒ producers bear most.",
+        "Linear demand equation D = a − bP: max quantity (at P = 0) is 'a', choke price (where D = 0) is a ÷ b, and dD/dP = −b. On a standard graph with Price on the vertical axis, the drawn slope is dP/dD = −1 ÷ b.",
+        "Income demand (Engel) curve slope: upward-sloping for normal and luxury goods (Ey > 0), DOWNWARD-sloping for inferior goods (Ey < 0). Market equilibrium sets Qd = Qs to solve P first, then plugs P back into either equation for Q."
       ],
       "numbers": [
         [
@@ -88,6 +90,16 @@
           "Price floor above equilibrium",
           "Surplus",
           "Must bind"
+        ],
+        [
+          "Linear demand D = a − bP",
+          "Zero demand at P = a ÷ b; dD/dP = −b; graph slope dP/dD = −1 ÷ b",
+          "Intercepts and slope"
+        ],
+        [
+          "Income demand (Engel) curve",
+          "Normal/luxury: slopes UP; Inferior: slopes DOWN",
+          "Sign of Ey"
         ]
       ],
       "traps": [
@@ -287,6 +299,17 @@
             "Cross elasticity (sugar vs tea): Exy = (−8%) ÷ (+10%) = −0.8 (< 0 → Complements; positive sign would signal substitutes)."
           ],
           "ans": "A is inferior (−0.5), B is a luxury (+2.0), and tea & sugar are complements (−0.8)."
+        },
+        {
+          "title": "Variation 4 — Linear Demand Slope/Choke Price & Algebraic Market Equilibrium",
+          "q": "Part A: Demand is D = 18 − 3P — find the choke price (D = 0), max quantity (P = 0), dD/dP, and graph slope dP/dD. Part B: Given D = 12 − P and S = −3 + 4P, find equilibrium (P, Q).",
+          "steps": [
+            "Part A: Set D = 0 → 18 − 3P = 0 → choke price P = 6. Set P = 0 → max quantity D = 18 units (not 6!).",
+            "Slope check: dD/dP = −3; with price on the vertical axis, the drawn inverse slope is dP/dD = −1 ÷ 3 (−0.33).",
+            "Part B: Set Qd = Qs → 12 − P = −3 + 4P → 15 = 5P → equilibrium P = 3.",
+            "Substitute P = 3 into either equation: Q = 12 − 3 = 9 (check supply: −3 + 4 × 3 = 9)."
+          ],
+          "ans": "Part A: D = 0 at P = 6, max Q = 18, dD/dP = −3 (graph slope −1/3). Part B: P = 3, Q = 9."
         }
       ],
       "twists": [
@@ -294,7 +317,8 @@
         "Linear slope vs elasticity trap: equal slope never means equal elasticity; a straight-line demand curve runs from ∞ (top intercept) to 1 (midpoint) to 0 (bottom intercept).",
         "Income elasticity cannot prove Giffen status: Ey < 0 only proves a good is INFERIOR. Giffen requires a positive own-price response where the income effect beats the substitution effect.",
         "Exact vs rough TR math: a +10% price hike with −5% volume gives 1.10 × 0.95 = 1.045 (+4.5%), NOT +5.0% — options often plant both.",
-        "Double shift ambiguity: when BOTH demand and supply shift right, quantity definitely rises, while price depends on which shift is larger (demand bigger → P up; supply bigger → P down)."
+        "Double shift ambiguity: when BOTH demand and supply shift right, quantity definitely rises, while price depends on which shift is larger (demand bigger → P up; supply bigger → P down).",
+        "Inverse-slope & max-quantity trap on D = 18 − 3P: choke price is 6 (NOT 18), max quantity is 18 (NOT 6), and dD/dP is −3 while drawn P-vertical slope is −1/3."
       ],
       "labMod": "m8"
     },
@@ -323,7 +347,9 @@
         "Budget line mechanics: intercept on X-axis is Income ÷ Px, slope is −Px/Py. Doubling income AND all prices leaves the budget line completely unchanged (no money illusion).",
         "Price effect = Substitution effect + Income effect. Substitution ALWAYS moves opposite to price change. Income effect adds to it for normal goods, partly offsets it for inferior goods, and overwhelms it for Giffen goods.",
         "Hicks vs Slutsky compensation: Hicks adjusts income to keep the consumer on the SAME indifference curve (constant utility); Slutsky adjusts income to keep the ORIGINAL bundle just affordable (constant purchasing power, slight over-compensation).",
-        "Special shapes & revealed preference: straight-line ICs = perfect substitutes (constant MRS); L-shaped ICs = perfect complements (zero substitution). Samuelson's revealed preference infers ranking from observed choices alone."
+        "Special shapes & revealed preference: straight-line ICs = perfect substitutes (constant MRS); L-shaped ICs = perfect complements (zero substitution). Samuelson's revealed preference infers ranking from observed choices alone.",
+        "External/status demand effects: Bandwagon effect — demand RISES because others buy the good (social trend). Snob effect — demand FALLS as more people buy it (desire for exclusivity). Veblen effect — demand RISES as PRICE rises because high price signals status (conspicuous consumption).",
+        "Core economist attributions: Cardinal utility = Alfred Marshall; Law of diminishing MU (1st Law) & equi-marginal rule (2nd Law) = H. H. Gossen; Ordinal utility & ICs = Hicks & Allen; Engel curve = Ernst Engel; Revealed preference = Paul Samuelson (never Marshall)."
       ],
       "numbers": [
         [
@@ -370,6 +396,16 @@
           "Kinds of price-fall response",
           "Normal: both effects add. Inferior: partly offset. Giffen: income effect dominates",
           "Slutsky and Hicks"
+        ],
+        [
+          "Bandwagon / Snob / Veblen",
+          "Bandwagon: up w/ peers; Snob: down w/ peers; Veblen: up w/ price",
+          "Non-standard demand"
+        ],
+        [
+          "Consumer theory attributions",
+          "Gossen (DMU), Marshall (cardinal), Hicks-Allen (ordinal), Engel (curve), Samuelson (revealed pref.)",
+          "Match pairs"
         ]
       ],
       "traps": [
@@ -576,7 +612,8 @@
         "Inferior ≠ Giffen in decomposition questions: a negative income effect only makes a good inferior; it becomes Giffen ONLY if |IE| > |SE|.",
         "Nominal scaling illusion: doubling all prices AND income simultaneously rotates nothing and shifts nothing — the budget line stays put.",
         "Hicks vs Slutsky phrasing: Hicks holds UTILITY constant (tangent to original IC); Slutsky holds the ORIGINAL BUNDLE affordable (pivot through original point).",
-        "Total Utility peak vs falling MU: diminishing marginal utility still pushes Total Utility UP as long as MU > 0; TU peaks only when MU = 0."
+        "Total Utility peak vs falling MU: diminishing marginal utility still pushes Total Utility UP as long as MU > 0; TU peaks only when MU = 0.",
+        "Veblen vs Bandwagon/Snob trap: Bandwagon and Snob react to OTHER BUYERS' volume (positive vs negative); Veblen reacts to higher PRICE (upward-sloping status demand, not downward)."
       ]
     },
     "ECO-03": {
@@ -603,7 +640,9 @@
         "Average–marginal tug-of-war: whether for product (MP vs AP) or cost (MC vs AC/AVC), the marginal curve pulls the average up when above it and down when below it — so marginal always crosses average at its exact turning point.",
         "Fixed cost rule: AFC = TFC ÷ Q falls continuously (rectangular hyperbola) and approaches but NEVER reaches zero. Fixed cost does NOT affect MC at all, so the vertical gap between ATC and AVC equals AFC and shrinks as output rises.",
         "Short-run shutdown vs long-run exit: keep running at a loss in the short run whenever P ≥ AVC (every rupee above AVC pays part of unavoidable fixed cost). Shut down if P < AVC. Exit in the long run if P < ATC.",
-        "Accounting vs economic profit: economic profit deducts BOTH explicit cash costs and implicit opportunity costs (owner's time, forgone capital return). Zero economic profit still means normal profit is earned."
+        "Accounting vs economic profit: economic profit deducts BOTH explicit cash costs and implicit opportunity costs (owner's time, forgone capital return). Zero economic profit still means normal profit is earned.",
+        "Least-cost input adjustment: compare marginal product per rupee of labour (MPL ÷ w) vs capital (MPK ÷ r). If MPL ÷ w > MPK ÷ r, use MORE labour and LESS capital until MRTS = w ÷ r restores equality.",
+        "Long-run average cost (LRAC) envelope rule: LRAC touches every short-run average cost (SRAC) curve FROM BELOW at a single tangent point — it does NOT join all their minimum points (only the single SRAC at minimum efficient scale touches at its minimum)."
       ],
       "numbers": [
         [
@@ -635,6 +674,11 @@
           "Economies of scope",
           "Making two goods together costs less",
           "Variety, not size"
+        ],
+        [
+          "LRAC envelope curve",
+          "Tangent to every SRAC from below (minimum point only at MES)",
+          "Planning curve"
         ]
       ],
       "traps": [
@@ -876,11 +920,11 @@
       ],
       "notes": [
         "Universal profit rule: set MR = MC (with MC cutting MR from below). Then read price off the DEMAND (AR) curve — never set P = MC unless the firm is a perfect competitor.",
-        "Perfect vs Monopolistic competition in the long run: BOTH settle at zero economic profit (P = ATC). Only perfect competition produces at minimum ATC and P = MC; monopolistic competition keeps excess capacity with P > MC.",
+        "Perfect vs Monopolistic competition (long run): BOTH settle at zero economic profit (P = ATC) via free entry and exit. Perfect competition has identical goods, P = MC, and min ATC. Monopolistic competition has many sellers, product differentiation (perceived uniqueness to build customer loyalty and limited pricing power, close but imperfect substitutes), heavy selling/advertising costs, demand less elastic than PC, and excess capacity (P > MC).",
         "Monopoly pricing rule: MR = P(1 − 1/|Ed|), so monopoly ALWAYS operates in the elastic range (|Ed| > 1) where MR > 0, has NO supply curve, and sets markup according to the Lerner Index (P − MC)/P = 1/|Ed|.",
         "Kinked demand curve (Sweezy oligopoly): rivals MATCH price cuts (steep/inelastic lower demand) and IGNORE price rises (flat/elastic upper demand). That creates a vertical GAP in MR at the current price — explaining price rigidity, not how price was first set.",
-        "Strategic oligopoly models: Cournot chooses quantities simultaneously, Bertrand chooses prices simultaneously (with identical goods, price crashes to MC even with 2 firms — Bertrand paradox), Stackelberg has a first-mover leader.",
-        "Price discrimination conditions & market concentration: requires market power, separable markets, DIFFERENT demand elasticities, and no arbitrage/resale. Herfindahl-Hirschman Index (HHI) sums squared percentage market shares (0 to 10,000)."
+        "Strategic oligopoly conjectural rules: Cournot assumes rivals hold OUTPUT constant (quantity competition); Bertrand assumes rivals hold PRICE constant (identical goods drive price down to MC even with 2 firms — Bertrand paradox); Stackelberg has a first-mover quantity leader.",
+        "Price discrimination & concentration: requires market power, separable markets, DIFFERENT demand elasticities (higher price in the less elastic market), knowledge of willingness to pay, and no resale/arbitrage. 1st degree takes all consumer surplus (zero DWL); 2nd degree uses block/quantity pricing; 3rd degree segments markets. HHI sums squared % shares (0 to 10,000)."
       ],
       "numbers": [
         [
@@ -922,6 +966,16 @@
           "Cartel",
           "Acts as one monopoly; each member gains by cheating",
           "Prisoner's dilemma"
+        ],
+        [
+          "Cournot vs Bertrand assumption",
+          "Cournot: rival OUTPUT constant; Bertrand: rival PRICE constant",
+          "Oligopoly models"
+        ],
+        [
+          "Monopolistic competition",
+          "Many sellers, free entry, selling costs, excess capacity in long run",
+          "P > MC at P = ATC"
         ]
       ],
       "traps": [
@@ -1162,11 +1216,11 @@
         }
       ],
       "notes": [
-        "Three toggle switches (apply in any order): (1) Gross − Depreciation = Net; (2) Domestic + NFIA = National; (3) Market Price − Net Indirect Taxes (Indirect Taxes − Subsidies) = Factor Cost.",
+        "Three toggle switches (apply in any order): (1) Gross − Depreciation = Net; (2) Domestic + NFIA = National (NFIA > 0 ⇒ GNP > GDP; NFIA < 0, as in India ⇒ GNP < GDP); (3) Market Price − Net Indirect Taxes (Indirect Taxes − Subsidies) = Factor Cost.",
         "Three equivalent methods: Production (sum Value Added = output − intermediate inputs), Income (wages + rent + interest + profit + mixed income), and Expenditure (C + I + G + X − M).",
-        "India's headline growth uses GDP at market prices with base year 2022–23 (released 27 February 2026). Convert GVA at basic prices to GDP by adding product taxes and subtracting product subsidies.",
+        "India's headline growth uses GDP at market prices with base year 2022–23 (released 27 February 2026) — do NOT confuse with the CPI base year (2024). Convert GVA at basic prices to GDP by adding product taxes and subtracting product subsidies.",
         "Exclusion rule: omit intermediate goods, second-hand sales, pure transfer payments (pensions, scholarships), unpaid housework, and share trades. DO include current-year services like brokerage commissions and unsold inventory buildup.",
-        "Real vs Nominal GDP: Nominal uses current prices; Real strips out inflation via base-year prices (Real = Nominal ÷ Deflator × 100). Exact real growth is (1 + nominal) ÷ (1 + deflator inflation) − 1.",
+        "Real vs Nominal GDP: Nominal uses current prices; Real uses base-year prices. Both directions: Real = Nominal ÷ Deflator × 100, and Nominal = Real × Deflator ÷ 100. Exact real growth is (1 + nominal) ÷ (1 + deflator inflation) − 1.",
         "Value-added & stock rule: unsold goods added to inventory THIS year count as Investment (I) inside GDP — so total output equals final sales plus net change in stocks.",
         "Household income bridge: National Income (NNP at FC) minus undistributed corporate profits, corporate tax and social security contributions, plus transfer payments = Personal Income; subtract personal direct taxes to get Personal Disposable Income (PDI)."
       ],
@@ -1410,6 +1464,16 @@
             "Subtract personal direct taxes to find spendable/saveable income: 840 − 140 = 700 (Personal Disposable Income)."
           ],
           "ans": "Personal Income = 840; Personal Disposable Income (PDI) = 700."
+        },
+        {
+          "title": "Variation 4 — Expenditure Method GDP & Real-to-Nominal GDP Conversion",
+          "q": "Part A: C = 600, I = 200, G = 150, exports X = 80 and imports M = 100. Compute GDP at market price. Part B: Real GDP is 1,200 and the GDP deflator (price index) is 110 — find Nominal GDP.",
+          "steps": [
+            "Part A (Expenditure formula): GDP_MP = C + I + G + (X − M) = 600 + 200 + 150 + (80 − 100) = 950 − 20 = 930.",
+            "Part B (Real → Nominal): Nominal GDP = Real GDP × (Deflator ÷ 100) = 1,200 × (110 ÷ 100) = 1,320.",
+            "Direction check: since prices rose 10% above base (110 > 100), nominal GDP MUST exceed real GDP (1,320 > 1,200)."
+          ],
+          "ans": "Expenditure GDP = 930; Nominal GDP = 1,320."
         }
       ],
       "twists": [
@@ -1446,7 +1510,8 @@
         "Consumption function C = a + bY: 'a' is autonomous spending at zero income; 'b' is MPC (0 < b < 1). Because of fixed 'a', APC = C/Y = a/Y + b falls as income rises while MPC stays constant.",
         "Paradox of thrift: when all households try to save more at once while investment stays fixed, lower spending cuts total income until planned saving matches fixed investment again — leaving aggregate saving unchanged or lower.",
         "Equilibrium condition in an open economy with government: Y = C + I + G + X − M, which is identically equal to leakages = injections (S + T + M = I + G + X).",
-        "Inflationary vs deflationary gap: close an output gap by dividing the GAP by the relevant multiplier (ΔG = Gap ÷ k), never by spending the full gap amount."
+        "Inflationary vs deflationary gap: close an output gap by dividing the GAP by the relevant multiplier (ΔG = Gap ÷ k), never by spending the full gap amount.",
+        "Key economist attributions: J. B. Say = Say's law (supply creates its own demand); R. F. Kahn = EMPLOYMENT multiplier; J. M. Keynes = investment/income multiplier, effective demand, animal spirits, sticky wages, and paradox of thrift."
       ],
       "numbers": [
         [
@@ -1483,6 +1548,11 @@
           "Extreme Keynesian supply",
           "Horizontal",
           "Demand moves output only"
+        ],
+        [
+          "Kahn vs Keynes multiplier",
+          "R. F. Kahn: employment multiplier; Keynes: investment/income multiplier",
+          "Attribution"
         ]
       ],
       "traps": [
@@ -1722,7 +1792,9 @@
         "Liquidity trap (horizontal LM): near zero/floor interest rates, people hoard extra cash willingly. Extra money supply does NOT lower r → monetary policy fails completely, while fiscal policy gets its FULL multiplier (zero crowding out).",
         "Classical range (vertical LM): money demand ignores r (fixed velocity). Fiscal expansion pushes r straight up and crowds out private investment rupee-for-rupee (zero ΔY); monetary policy achieves maximum impact.",
         "Vertical IS (interest-insensitive investment): cheaper money fails to trigger investment, so monetary policy fails while fiscal policy works with ZERO crowding out.",
-        "Policy-mix rule: pairing fiscal tightening (IS left) with monetary easing (LM right) DEFINITELY lowers the interest rate r, while the net effect on income Y depends on which shift is larger."
+        "Policy-mix rule: pairing fiscal tightening (IS left) with monetary easing (LM right) DEFINITELY lowers the interest rate r, while the net effect on income Y depends on which shift is larger.",
+        "Slope & interest-elasticity rule: HIGHER interest elasticity of money demand makes LM FLATTER (liquidity trap = horizontal, ∞); lower elasticity makes LM STEEPER (classical = vertical, 0). Higher interest sensitivity of investment makes IS FLATTER (more crowding out; stronger monetary policy); zero sensitivity makes IS VERTICAL. Monetary policy is WEAKEST with flat LM + steep IS.",
+        "Policy stance classification: EXPANSIONARY = lower repo/CRR, RBI bond purchase (higher money supply), higher government spending (G↑), or lower taxes (T↓). CONTRACTIONARY = higher repo/CRR, bond sale (lower money supply), lower discretionary spending (G↓), or higher taxes (T↑)."
       ],
       "numbers": [
         [
@@ -1769,6 +1841,16 @@
           "Flatter IS",
           "Investment very sensitive to r",
           "More crowding out"
+        ],
+        [
+          "LM slope & interest elasticity",
+          "High elasticity → FLATTER LM; Low elasticity → STEEPER LM",
+          "Opposite of 'steep'"
+        ],
+        [
+          "Policy stance test",
+          "Repo↑ / G↓ / T↑ = Contractionary; Repo↓ / M↑ / G↑ / T↓ = Expansionary",
+          "Macro policy"
         ]
       ],
       "traps": [
@@ -2009,7 +2091,8 @@
         "Kuznets puzzle solved: cross-section data shows richer households have lower APC (fits Keynes), yet long-run national APC stayed flat over decades — explained by both PIH and LCH because wealth and permanent income grow proportionally with aggregate income.",
         "Keynesian MEC: invest whenever expected project return (marginal efficiency of capital, akin to IRR) exceeds the market interest rate.",
         "Tobin's q = market value of installed capital ÷ replacement cost (q > 1: build new; q < 1: buy existing). Theory uses marginal q; data observes average q.",
-        "Simple accelerator principle: induced net investment = v × ΔY (depends on the CHANGE in demand, not its level). Even while output continues growing, slower growth causes net investment to fall."
+        "Simple accelerator principle: induced net investment = v × ΔY (depends on the CHANGE in demand, not its level). Even while output continues growing, slower growth causes net investment to fall.",
+        "Robert Hall's random walk of consumption (combining PIH with rational expectations): only unexpected news alters consumption, so today's spending is the best forecast of tomorrow's. Key pairings: Keynes (AIH), Duesenberry (RIH/ratchet), Friedman (PIH), Modigliani (LCH), Hall (random walk)."
       ],
       "numbers": [
         [
@@ -2257,6 +2340,13 @@
         "Author-theory swap: Permanent Income = FRIEDMAN, Relative Income & ratchet = DUESENBERRY, Life Cycle = MODIGLIANI, Random Walk of Consumption = HALL.",
         "Ratchet asymmetry: consumption climbs easily during booms and falls slowly during slumps — it does NOT work symmetrically in both directions.",
         "Temporary tax cut puzzle: under PIH/LCH, a one-off rebate raises saving much more than spending, muting fiscal stimulus compared with Keynes's AIH."
+      ],
+      "figs": [
+        {
+          "title": "Short-Run AIH vs Long-Run Consumption (Kuznets Puzzle)",
+          "svg": "<svg viewBox=\"0 0 360 228\" role=\"img\" aria-label=\"Short-run Keynesian consumption function with positive intercept versus long-run proportional consumption function through the origin\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"228\" style=\"fill:#F8F9FA;stroke:none\"/><line x1=\"48\" y1=\"176\" x2=\"334\" y2=\"176\" style=\"stroke:#1B365D;stroke-width:1.4\"/><line x1=\"48\" y1=\"176\" x2=\"48\" y2=\"24\" style=\"stroke:#1B365D;stroke-width:1.4\"/><line x1=\"48\" y1=\"176\" x2=\"306\" y2=\"32\" style=\"stroke:#cbd5e1;stroke-width:1.3;stroke-dasharray:4 3\"/><line x1=\"48\" y1=\"176\" x2=\"326\" y2=\"62\" style=\"stroke:#1B365D;stroke-width:2.2\"/><line x1=\"48\" y1=\"136\" x2=\"326\" y2=\"88\" style=\"stroke:#9a3412;stroke-width:2.2\"/><circle cx=\"154\" cy=\"133\" r=\"3.5\" style=\"fill:#1B365D;stroke:#F8F9FA;stroke-width:1.2\"/><circle cx=\"216\" cy=\"107\" r=\"3.5\" style=\"fill:#9a3412;stroke:#F8F9FA;stroke-width:1.2\"/><text x=\"334\" y=\"193\" text-anchor=\"end\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">Income (Y)</text><text x=\"54\" y=\"21\" text-anchor=\"start\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">Consumption (C)</text><text x=\"41\" y=\"140\" text-anchor=\"end\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#9a3412;stroke:none\">a</text><text x=\"294\" y=\"30\" text-anchor=\"end\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:400;fill:#475569;stroke:none\">45° (C = Y)</text><text x=\"326\" y=\"54\" text-anchor=\"end\" style=\"font-family:sans-serif;font-size:10px;font-weight:700;fill:#1B365D;stroke:none\">Long-run: C = kY</text><text x=\"326\" y=\"106\" text-anchor=\"end\" style=\"font-family:sans-serif;font-size:10px;font-weight:700;fill:#9a3412;stroke:none\">Short-run: C = a + bY</text><rect x=\"48\" y=\"209\" width=\"12\" height=\"3\" style=\"fill:#9a3412;stroke:none\"/><text x=\"65\" y=\"214\" text-anchor=\"start\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:400;fill:#475569;stroke:none\">APC falls (AIH)</text><rect x=\"168\" y=\"209\" width=\"12\" height=\"3\" style=\"fill:#1B365D;stroke:none\"/><text x=\"185\" y=\"214\" text-anchor=\"start\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:400;fill:#475569;stroke:none\">APC flat (PIH / LCH)</text></svg>",
+          "cap": "Keynes's short-run line starts at autonomous spending 'a', so APC (C/Y) falls as income rises. Over long horizons, Friedman (PIH) and Modigliani (LCH) explain why consumption tracks the straight ray C = kY with a flat APC."
+        }
       ]
     },
     "ECO-09": {
@@ -2271,13 +2361,15 @@
         "Why hold money? Keynes: for daily needs, for safety, and to wait for better bond prices. The last depends on the interest rate: low rates, more cash held."
       ],
       "notes": [
-        "RBI's reserve money (M0) = currency in circulation + bankers' deposits with RBI + other deposits with RBI. It is the monetary base, NOT part of M3.",
+        "RBI's reserve money (M0) = currency in circulation + BANKERS' deposits with RBI + other deposits with RBI. It is the monetary base, NOT part of M3 — bankers' deposits with RBI sit ONLY in M0 (whereas 'other deposits with RBI' appear in M0 and M1–M4).",
         "Liquidity falls M1 → M4: M1 = currency with public + demand deposits + other RBI deposits; M2 = M1 + PO savings; M3 = M1 + bank time deposits; M4 = M3 + all PO deposits (excl. NSCs).",
         "Interbank exclusion rule: money supply counts ONLY claims held by the public. Exclude interbank deposits everywhere to avoid double counting bank-to-bank balances.",
         "Money multiplier intuition: (1 + c) ÷ (c + r), where c = currency/deposit ratio and r = reserves/deposit ratio. Both higher cash preference (c↑) and higher CRR/excess reserves (r↑) drain deposits and lower m.",
         "Switching accounts effect: shifting ₹1 lakh from a demand deposit (or cash) to a fixed/time deposit cuts M1 immediately, raises time deposits equally, and leaves M3 UNCHANGED on day one.",
-        "Quantity Theory of Money: Fisher's MV = PT (growth rule %M + %V ≈ %P + %Y) links excess money growth directly to inflation when velocity V is stable. Cambridge cash-balance M = kPY (Marshall/Pigou) sets k = 1 ÷ V.",
-        "Keynes's liquidity preference: transactions and precautionary cash demand rise with INCOME; speculative demand varies inversely with the INTEREST rate (at very low rates, bond prices look high, so people wait in cash)."
+        "Quantity Theory of Money attributions: Irving Fisher = MV = PT (growth rule %M + %V ≈ %P + %Y); Cambridge (Marshall & Pigou) = cash-balance M = kPY (k = 1 ÷ V); Milton Friedman = modern quantity theory (stable money demand); Baumol = square-root rule for transactions cash.",
+        "Keynes's liquidity preference: transactions and precautionary cash demand rise with INCOME; speculative demand varies inversely with the INTEREST rate (at very low rates, bond prices look high, so people wait in cash).",
+        "Opportunity cost of holding cash: the nominal interest rate forgone (interest given up by holding money instead of bonds/deposits) — this drives Keynes's downward-sloping speculative demand for money.",
+        "Direct raw-level money multiplier formula: m = M ÷ M0 = (C + D) ÷ (C + RR + ER), where RR = CRR × D and ER = excess reserves. Use this directly when currency, deposits, CRR and excess reserves are given in ₹ (avoids the naive 1 ÷ CRR trap)."
       ],
       "numbers": [
         [
@@ -2319,6 +2411,16 @@
           "Interbank deposits",
           "Not part of money supply",
           "Avoids double count"
+        ],
+        [
+          "Opportunity cost of holding cash",
+          "Interest rate forgone (given up)",
+          "Drives speculative demand"
+        ],
+        [
+          "Money multiplier (raw levels)",
+          "(C + D) ÷ (C + RR + ER), where RR = CRR × D",
+          "Faster than (1+c)/(c+r)"
         ]
       ],
       "traps": [
@@ -2519,6 +2621,17 @@
             "Exact Fisher check: 1 + π = (1 + %M) ÷ (1 + %Y) = 1.12 ÷ 1.07 = 1.0467 → π = 4.67%."
           ],
           "ans": "Inflation is about 5% (exact: 4.67%)."
+        },
+        {
+          "title": "Variation 4 — Raw-Level Money Multiplier (With CRR & Excess Reserves)",
+          "q": "Currency with the public C = ₹500B, demand deposits D = ₹1,100B, CRR = 12%, and excess reserves ER = ₹2B. Compute the money multiplier m and compare with the naive 1 ÷ CRR trap.",
+          "steps": [
+            "Total money supply M = C + D = 500 + 1,100 = ₹1,600B.",
+            "Required reserves RR = 12% × 1,100 = ₹132B.",
+            "Monetary base M0 = C + RR + ER = 500 + 132 + 2 = ₹634B.",
+            "Money multiplier m = M ÷ M0 = 1,600 ÷ 634 = 2.52x (ratio form check: c = 500/1100, r = 134/1100 → same 2.52x). Naive 1 ÷ 0.12 = 8.33x is WRONG because it ignores cash leakage and excess reserves!"
+          ],
+          "ans": "Money multiplier m = 2.52x (not 8.33x)."
         }
       ],
       "twists": [
@@ -2528,7 +2641,14 @@
         "Time-deposit transfer: moving cash or demand-deposit money into a fixed deposit shrinks M1 but keeps M3 unchanged initially.",
         "Equation attribution trap: MV = PT is Irving FISHER; M = kPY (cash-balance approach) is Cambridge (MARSHALL & PIGOU); square-root transactions demand is BAUMOL."
       ],
-      "labMod": "m8"
+      "labMod": "m8",
+      "figs": [
+        {
+          "title": "RBI Monetary Aggregates: M0 vs M1–M4",
+          "svg": "<svg viewBox=\"0 0 384 228\" role=\"img\" aria-label=\"RBI monetary aggregates showing M0 reserve money separately from M1, M2, M3 and M4, with bankers deposits only in M0 and interbank excluded\"><rect x=\"0\" y=\"0\" width=\"384\" height=\"228\" style=\"fill:#F8F9FA;stroke:none\"/><text x=\"14\" y=\"19\" text-anchor=\"start\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">M0 (Monetary Base)</text><rect x=\"14\" y=\"27\" width=\"166\" height=\"148\" rx=\"6\" style=\"fill:#FFFFFF;stroke:#1B365D;stroke-width:1.4\"/><rect x=\"22\" y=\"36\" width=\"150\" height=\"40\" rx=\"4\" style=\"fill:#E2E8F0;stroke:#475569;stroke-width:1\"/><text x=\"97\" y=\"53\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:700;fill:#1B365D;stroke:none\">Currency in Circulation</text><text x=\"97\" y=\"67\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.5px;font-weight:400;fill:#475569;stroke:none\">(Public + vault cash)</text><rect x=\"22\" y=\"84\" width=\"150\" height=\"34\" rx=\"4\" style=\"fill:#E2E8F0;stroke:#475569;stroke-width:1\"/><text x=\"97\" y=\"104\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:700;fill:#1B365D;stroke:none\">Other Deposits w/ RBI</text><rect x=\"22\" y=\"126\" width=\"150\" height=\"40\" rx=\"4\" style=\"fill:#fff7ed;stroke:#9a3412;stroke-width:1.2\"/><text x=\"97\" y=\"143\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.2px;font-weight:700;fill:#9a3412;stroke:none\">Bankers’ Deposits w/ RBI</text><text x=\"97\" y=\"157\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.4px;font-weight:400;fill:#9a3412;stroke:none\">(In M0 ONLY, not M3)</text><text x=\"196\" y=\"19\" text-anchor=\"start\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">Public Money (M1 to M4)</text><rect x=\"196\" y=\"27\" width=\"174\" height=\"34\" rx=\"4\" style=\"fill:#1B365D;stroke:none\"/><text x=\"283\" y=\"41\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:700;fill:#FFFFFF;stroke:none\">M1 = Narrow Money</text><text x=\"283\" y=\"54\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#E2E8F0;stroke:none\">Curr(Pub) + DD + Other RBI</text><rect x=\"196\" y=\"67\" width=\"174\" height=\"30\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#475569;stroke-width:1.1\"/><text x=\"283\" y=\"85\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.2px;font-weight:700;fill:#1B365D;stroke:none\">M2 = M1 + PO Savings</text><rect x=\"196\" y=\"103\" width=\"174\" height=\"34\" rx=\"4\" style=\"fill:#1f3a5f;stroke:none\"/><text x=\"283\" y=\"117\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.5px;font-weight:700;fill:#FFFFFF;stroke:none\">M3 = Broad Money</text><text x=\"283\" y=\"130\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#E2E8F0;stroke:none\">M1 + Bank Time Dep. (NO PO)</text><rect x=\"196\" y=\"143\" width=\"174\" height=\"32\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#475569;stroke-width:1.1\"/><text x=\"283\" y=\"162\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.9px;font-weight:700;fill:#1B365D;stroke:none\">M4 = M3 + All PO (ex. NSC)</text><rect x=\"14\" y=\"187\" width=\"356\" height=\"28\" rx=\"4\" style=\"fill:#fff7ed;stroke:#9a3412;stroke-width:1\"/><text x=\"192\" y=\"205\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.2px;font-weight:700;fill:#9a3412;stroke:none\">Rule: Interbank EXCLUDED from M1–M4 · M3 = m × M0</text></svg>",
+          "cap": "Bankers' deposits with RBI sit strictly inside M0 (reserve money), never inside M3. Post office savings enter M2 and M4 only (M3 builds from M1, not M2). Interbank deposits are excluded everywhere."
+        }
+      ]
     },
     "ECO-10": {
       "title": "Inflation Dynamics, Phillips Curve (Short-Run vs Long-Run NAIRU) & Stagflation",
@@ -2549,12 +2669,13 @@
         }
       ],
       "notes": [
-        "Demand-pull vs cost-push: excess spending pulls demand right (prices and output up together); supply shocks like oil spikes shift aggregate supply left, creating stagflation (inflation and unemployment BOTH up).",
-        "SRPC vs LRPC: the short-run Phillips curve slopes down for a FIXED expected inflation (πe). The long-run curve (Friedman & Phelps) is VERTICAL at NAIRU — frictional and structural unemployment remain, zero lasting trade-off.",
+        "Demand-pull vs cost-push drivers: DEMAND-PULL comes from excess aggregate demand (money supply growth, deficit financing, rising exports, population growth, fiscal stimulus — prices and output rise together). COST-PUSH comes from higher input/administered costs (higher administered prices, oil shocks, sharp wage hikes, indirect tax hikes — AS shifts left, causing stagflation).",
+        "SRPC vs LRPC: A. W. Phillips (1958) originally plotted UK WAGE inflation vs unemployment. The short-run Phillips curve slopes down for FIXED expected inflation (πe). The long-run curve (Friedman & Phelps) is VERTICAL at NAIRU — never horizontal — with frictional and structural unemployment remaining.",
         "Expectations-augmented rule: π = πe − b(u − uₙ). Demand expansion moves you ALONG the SRPC; a rise in expected inflation or an oil shock SHIFTS the entire SRPC upward.",
         "Trying to stay below NAIRU: holding u < uₙ permanently forces π > πe every year, so expectations chase actual inflation upward and inflation accelerates endlessly.",
         "Exact vs approximate Fisher equation: (1 + i) = (1 + r)(1 + π) gives real rate r = (1 + i)/(1 + π) − 1. Use i − π only as a rough mental check when inflation is tiny.",
-        "Disinflation, deflation & rational expectations: disinflation slows positive inflation (e.g., 8% → 4%); deflation means falling prices (< 0%). Under rational expectations, credible disinflation reduces the sacrifice ratio (% of annual GDP lost per 1 pp drop in inflation)."
+        "Disinflation, deflation & rational expectations: disinflation slows positive inflation (e.g., 8% → 4%); deflation means falling prices (< 0%). Under rational expectations, credible disinflation reduces the sacrifice ratio (% of annual GDP lost per 1 pp drop in inflation).",
+        "Four types of unemployment: Frictional (temporary search between jobs); Structural (skill or location mismatch from technological/structural change — persists even at full demand); Cyclical (short-run downturn in aggregate demand); Seasonal (predictable harvest/tourism swings). NAIRU includes frictional and structural (zero cyclical)."
       ],
       "numbers": [
         [
@@ -2596,6 +2717,16 @@
           "Fisher equation",
           "Nominal rate = real rate + expected inflation",
           "Real rate = nominal − inflation"
+        ],
+        [
+          "Demand-pull vs cost-push",
+          "Pull: M↑, deficit fin., exports↑, pop↑; Push: admin prices↑, oil↑, wages↑",
+          "Inflation triggers"
+        ],
+        [
+          "Types of unemployment",
+          "Frictional (job search), Structural (skill mismatch), Cyclical (demand slump), Seasonal",
+          "NAIRU = fric. + struct."
         ]
       ],
       "traps": [
@@ -2835,10 +2966,10 @@
       ],
       "notes": [
         "Four phases & definitions: expansion → peak → contraction → trough. A technical recession means two consecutive quarters of negative real GDP growth; a mere drop from 7% to 4% growth is a SLOWDOWN, not a recession.",
-        "Indicator timing rule: LEADING indicators turn before output (share prices, new factory orders, building permits, yield-curve slope); COINCIDENT move alongside (GDP, IIP, sales); LAGGING confirm after (unemployment rate, CPI, outstanding loans).",
+        "Indicator timing rule: LEADING indicators turn before output (share prices, new factory orders, building permits, yield-curve slope, initial jobless claims); COINCIDENT move alongside (GDP, IIP, sales); LAGGING confirm after (unemployment rate, CPI, outstanding loans).",
         "Yield curve & PMI reading: an inverted yield curve (short rates above long rates) typically precedes recession. PMI compares against 50: falling from 56 to 53 is still EXPANSION (just slower); below 50 is contraction.",
         "Monetary & innovation cycle theories: Hawtrey (bank credit swings), Hayek (over-investment from cheap credit), and Schumpeter (waves of innovation).",
-        "Demand & supply cycle theories: Keynes (MEC / animal spirits), Samuelson & Hicks (multiplier-accelerator), and Kydland & Prescott (real tech shocks).",
+        "Demand, supply & psychological cycle theories: Keynes (MEC / animal spirits), Pigou (psychological theory — waves of optimism/pessimism), Samuelson & Hicks (multiplier-accelerator), and Kydland & Prescott (real business cycle / tech shocks).",
         "Named cycle lengths: Kitchin (~3–5 yrs, inventories), Juglar (~7–11 yrs, fixed capital investment), Kuznets (~15–25 yrs, construction/building), Kondratieff (~45–60 yrs, long tech waves).",
         "Automatic stabilisers & sensitivity: progressive taxes and unemployment benefits cushion swings automatically without new legislation. Consumer durables (cars) and capital goods slump hardest; food and medicines stay steady."
       ],
@@ -3114,13 +3245,15 @@
         }
       ],
       "notes": [
-        "BoP identity: Current Account (goods, services, income, remittances) + Capital & Financial Account (excl. reserves) + Errors & Omissions = Change in Official Reserves (+ means reserves rise; − means central bank sold reserves to plug the gap).",
+        "BoP identity: Current Account (goods, services, income, remittances — trade deficit means imports exceed exports) + Capital & Financial Account (excl. reserves) + Errors & Omissions = Change in Official Reserves (+ means reserves rise; − means central bank sold reserves). Capital inflows belong to the capital/financial account and FINANCE a CAD rather than directly entering it.",
         "Impossible Trinity (Mundell-Fleming): pick ANY TWO of (1) Fixed exchange rate, (2) Free capital mobility, (3) Independent monetary policy. Euro/Hong Kong pick 1+2; US/UK pick 2+3; India sits in the middle with a managed float and partly open capital account.",
         "Fixed rate + free capital (Mundell-Fleming): fiscal policy works strongly (central bank adds money to defend peg); monetary policy fails (reserves leak out).",
         "Floating rate + free capital: monetary policy works strongly (depreciation boosts net exports); fiscal policy fails (appreciation crowds out net exports).",
         "PPP benchmarks: Absolute PPP implies E_PPP = Home price ÷ Foreign price (higher market ₹/$ than PPP means the rupee is UNDERVALUED). Relative PPP gives %ΔE ≈ Home inflation − Foreign inflation (high-inflation currency weakens).",
         "Marshall-Lerner & J-curve: devaluation improves the trade balance in the long run ONLY if |ε_export| + |ε_import| > 1. Initially, signed contracts make imports costlier before volumes adjust, producing a short-term dip (J-curve).",
-        "Overshooting & Dutch disease: Dornbusch overshooting happens because sticky goods prices force fast exchange rates to jump past their long-run level. Dutch disease occurs when a resource boom causes REAL APPRECIATION that hurts manufacturing."
+        "Overshooting & Dutch disease: Dornbusch overshooting happens because sticky goods prices force fast exchange rates to jump past their long-run level. Dutch disease occurs when a resource boom causes REAL APPRECIATION that hurts manufacturing.",
+        "Key open-economy economist attributions: Gustav Cassel = Purchasing Power Parity (PPP); Mundell & Fleming = Impossible Trinity & open-economy IS-LM; Marshall & Lerner = elasticity condition; Stephen Magee = J-curve; Rudiger Dornbusch = exchange-rate overshooting; Paul Krugman = exchange-rate target zones.",
+        "Volatile vs sticky capital flows: Foreign Portfolio Investment (FPI — liquid equities and bonds) is 'hot money', the most volatile cross-border flow because it reverses rapidly on shifts in global risk appetite or interest rates. Foreign Direct Investment (FDI) is long-term and sticky."
       ],
       "numbers": [
         [
@@ -3162,6 +3295,21 @@
           "Dutch disease",
           "Resource boom raises the currency and hurts industry",
           "Real appreciation"
+        ],
+        [
+          "Open-economy attributions",
+          "Cassel (PPP), Magee (J-curve), Dornbusch (overshoot), Krugman (target zones)",
+          "Match pairs"
+        ],
+        [
+          "'Hot money' (most volatile)",
+          "Foreign Portfolio Investment (FPI) — liquid debt/equity, reverses fast",
+          "Vs sticky FDI"
+        ],
+        [
+          "Trade deficit vs CAD",
+          "Trade deficit: imports > exports; capital inflows FINANCE a CAD (not inside it)",
+          "BoP boundary"
         ]
       ],
       "traps": [
@@ -3393,7 +3541,9 @@
         "Efficient public-good provision (Samuelson): everyone consumes the SAME quantity, so add individual marginal benefits VERTICALLY (ΣMB = MC) — unlike private goods where you sum quantities horizontally.",
         "Externalities & Coase: negative externality makes Social MC > Private MC (market over-produces); tax it by the external damage (Pigouvian tax). Coase theorem says low bargaining cost + clear property rights yield the efficient outcome regardless of who holds the right.",
         "Hidden information: Adverse selection happens BEFORE the contract (high-risk buyers sign up quietly — Akerlof's lemons); moral hazard happens AFTER the contract (insured people take extra risk).",
-        "Laffer curve, buoyancy & debt math: tax revenue is zero at 0% and 100%, peaking at some t* (cutting tax raises revenue ONLY if starting above t*). Tax buoyancy includes policy/rate changes; tax elasticity strips them out."
+        "Laffer curve, buoyancy & debt math: tax revenue is zero at 0% and 100%, peaking at some t* (cutting tax raises revenue ONLY if starting above t*). Tax buoyancy includes policy/rate changes; tax elasticity strips them out.",
+        "Automatic stabilisers (fiscal cushions needing NO new law): unemployment benefits (rise automatically in slumps) and progressive income taxes (collections fall automatically when incomes drop). Discretionary stimulus (one-time rebates, new roads, defence, tax holidays) is NOT automatic.",
+        "Key public-economics attributions: Samuelson (public goods vertical-sum rule), Pigou (pollution tax), Coase (bargaining with property rights), Akerlof (market for lemons / adverse selection), Garrett Hardin (tragedy of the commons — RIVAL, non-excludable), Kenneth Arrow (impossibility theorem on voting)."
       ],
       "numbers": [
         [
@@ -3440,6 +3590,11 @@
           "Crowding in",
           "Public investment draws private investment",
           "Opposite of crowding out"
+        ],
+        [
+          "Automatic stabilisers",
+          "Unemployment benefit, progressive income tax (no new bill needed)",
+          "Counter-cyclical"
         ]
       ],
       "traps": [
@@ -3664,11 +3819,12 @@
       "notes": [
         "Four parts of India's forex reserves (largest to smallest conceptually): Foreign Currency Assets (FCA — dominant share), Gold, Special Drawing Rights (SDRs), and Reserve Tranche Position (RTP) at the IMF (own reserve asset, no policy conditions).",
         "Adequacy benchmarks: Import cover = Reserves ÷ monthly imports (3 months is the classic floor). Greenspan-Guidotti rule = Reserves ÷ short-term external debt maturing within 1 year ≥ 1.0x (equivalently ST debt/reserves ≤ 100%). External debt excludes equity FDI.",
-        "IMF lends for BoP crises (SBA = short-term; EFF = structural). Quotas drive subscriptions, votes and access.",
+        "IMF acts as 'lender of last resort' to national governments facing balance-of-payments crises (SBA = short-term; EFF = structural). Quotas drive subscriptions, votes and access.",
         "SDR is a reserve asset (not retail currency), valued on 5 currencies: USD, EUR, CNY, JPY and GBP.",
         "World Bank Group (5 arms): IBRD (middle-income sovereign loans), IDA (concessional loans/grants to poorest), IFC (private-sector arm), MIGA (political risk insurance), ICSID (investor-state dispute arbitration — India is NOT a member).",
-        "WTO rules (1995, replaced GATT 1947; consensus decisions): Most Favoured Nation (MFN = treat all trading partners equally; FTAs allowed as exception) vs National Treatment (treat imported goods like domestic goods AFTER customs entry). Appellate Body stalled since Dec 2019.",
-        "WTO farm subsidy boxes: Green Box (minimal distortion, e.g., decoupled income support — NO cap), Blue Box (payments tied to production-limiting schemes), Amber Box (price/input support — trade-distorting, capped; de minimis 10% developing / 5% developed)."
+        "WTO rules (1995, replaced GATT 1947; consensus decisions, one member one vote — unlike IMF's quota-weighted voting): Most Favoured Nation (MFN = treat all trading partners equally; FTAs allowed as exception) vs National Treatment (treat imported goods like domestic goods AFTER customs entry). Appellate Body stalled since Dec 2019.",
+        "WTO farm subsidy boxes (ONLY three exist — Red/Yellow are exam distractors): Green Box (minimal distortion, e.g., decoupled income support — NO cap), Blue Box (payments tied to production-limiting schemes), Amber Box (price/input support — trade-distorting, capped; de minimis 10% developing / 5% developed).",
+        "Bank for International Settlements (BIS, headquartered in Basel, Switzerland): serves as the 'bank and forum for cooperation among central banks', fosters monetary and financial stability, and hosts the Basel Committee on Banking Supervision (BCBS)."
       ],
       "numbers": [
         [
@@ -3715,6 +3871,11 @@
           "Greenspan-Guidotti rule",
           "Reserves cover short-term external debt due in a year",
           "Safety measure"
+        ],
+        [
+          "BIS (Basel)",
+          "Bank & forum for central banks; hosts Basel Committee (BCBS)",
+          "Not IMF/WB/WTO"
         ]
       ],
       "traps": [
@@ -3920,6 +4081,13 @@
         "ICSID & WTO voting traps: India is NOT a member of ICSID (World Bank's 5th arm). WTO operates by consensus (one member, one vote), NOT quota-weighted voting like the IMF.",
         "IMF vs World Bank mandate swap: IMF provides BoP crisis financing (short/medium term); World Bank (IBRD/IDA) finances long-term infrastructure & development projects.",
         "MFN vs National Treatment & SDR spendability: MFN compares foreign countries with each other; NT compares imports with local goods post-entry. SDRs cannot buy goods directly — only central banks/approved holders transact them."
+      ],
+      "figs": [
+        {
+          "title": "Global Financial & Trade Architecture: IMF · World Bank · WTO",
+          "svg": "<svg viewBox=\"0 0 408 232\" role=\"img\" aria-label=\"Comparison of IMF, World Bank Group five arms, and WTO rules and farm subsidy boxes\"><rect x=\"0\" y=\"0\" width=\"408\" height=\"232\" style=\"fill:#F8F9FA;stroke:none\"/><rect x=\"8\" y=\"12\" width=\"124\" height=\"208\" rx=\"5\" style=\"fill:#FFFFFF;stroke:#1B365D;stroke-width:1.3\"/><rect x=\"8\" y=\"12\" width=\"124\" height=\"26\" rx=\"5\" style=\"fill:#1B365D;stroke:none\"/><text x=\"70\" y=\"29\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">IMF</text><text x=\"70\" y=\"53\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:9.0px;font-weight:700;fill:#1B365D;stroke:none\">BoP Crisis Lender</text><text x=\"70\" y=\"69\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">SBA: short-term BoP</text><text x=\"70\" y=\"83\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">EFF: structural BoP</text><text x=\"70\" y=\"97\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:700;fill:#9a3412;stroke:none\">RTP = own reserve</text><line x1=\"16\" y1=\"108\" x2=\"124\" y2=\"108\" style=\"stroke:#E2E8F0;stroke-width:1\"/><text x=\"70\" y=\"123\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.5px;font-weight:700;fill:#1B365D;stroke:none\">SDR Basket (2022)</text><text x=\"70\" y=\"138\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.8px;font-weight:400;fill:#475569;stroke:none\">USD 43.38 · EUR 29.31</text><text x=\"70\" y=\"152\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.8px;font-weight:400;fill:#475569;stroke:none\">CNY 12.28 · JPY 7.59</text><text x=\"70\" y=\"166\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.8px;font-weight:400;fill:#475569;stroke:none\">GBP 7.44 (Sum 100%)</text><line x1=\"16\" y1=\"178\" x2=\"124\" y2=\"178\" style=\"stroke:#E2E8F0;stroke-width:1\"/><text x=\"70\" y=\"194\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.0px;font-weight:700;fill:#1f3a5f;stroke:none\">Vote: Quota-weighted</text><text x=\"70\" y=\"208\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.6px;font-weight:400;fill:#475569;stroke:none\">No CHF / CAD / INR</text><rect x=\"142\" y=\"12\" width=\"124\" height=\"208\" rx=\"5\" style=\"fill:#FFFFFF;stroke:#1f3a5f;stroke-width:1.3\"/><rect x=\"142\" y=\"12\" width=\"124\" height=\"26\" rx=\"5\" style=\"fill:#1f3a5f;stroke:none\"/><text x=\"204\" y=\"29\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">World Bank</text><text x=\"204\" y=\"53\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.7px;font-weight:700;fill:#1f3a5f;stroke:none\">Development (5 Arms)</text><text x=\"204\" y=\"71\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">IBRD: middle-income</text><text x=\"204\" y=\"87\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">IDA: poorest (soft)</text><text x=\"204\" y=\"103\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">IFC: private sector</text><text x=\"204\" y=\"119\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">MIGA: political risk</text><rect x=\"150\" y=\"131\" width=\"108\" height=\"36\" rx=\"3\" style=\"fill:#fff7ed;stroke:#9a3412;stroke-width:1\"/><text x=\"204\" y=\"146\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.0px;font-weight:700;fill:#9a3412;stroke:none\">ICSID: arbitration</text><text x=\"204\" y=\"160\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.6px;font-weight:400;fill:#9a3412;stroke:none\">(India NOT member)</text><line x1=\"150\" y1=\"178\" x2=\"258\" y2=\"178\" style=\"stroke:#E2E8F0;stroke-width:1\"/><text x=\"204\" y=\"194\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.0px;font-weight:700;fill:#1f3a5f;stroke:none\">Long-term projects</text><text x=\"204\" y=\"208\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.6px;font-weight:400;fill:#475569;stroke:none\">Roads, power, health</text><rect x=\"276\" y=\"12\" width=\"124\" height=\"208\" rx=\"5\" style=\"fill:#FFFFFF;stroke:#475569;stroke-width:1.3\"/><rect x=\"276\" y=\"12\" width=\"124\" height=\"26\" rx=\"5\" style=\"fill:#475569;stroke:none\"/><text x=\"338\" y=\"29\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">WTO</text><text x=\"338\" y=\"53\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.9px;font-weight:700;fill:#1B365D;stroke:none\">Trade Rules (1995)</text><text x=\"338\" y=\"70\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">MFN: all equal</text><text x=\"338\" y=\"86\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.2px;font-weight:400;fill:#475569;stroke:none\">NT: local = import</text><line x1=\"284\" y1=\"98\" x2=\"392\" y2=\"98\" style=\"stroke:#E2E8F0;stroke-width:1\"/><text x=\"338\" y=\"113\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.5px;font-weight:700;fill:#1B365D;stroke:none\">Farm Subsidy Boxes</text><text x=\"338\" y=\"129\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.1px;font-weight:400;fill:#1B365D;stroke:none\">Green: no cap</text><text x=\"338\" y=\"143\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.1px;font-weight:400;fill:#1f3a5f;stroke:none\">Blue: output limits</text><text x=\"338\" y=\"157\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:8.1px;font-weight:700;fill:#9a3412;stroke:none\">Amber: capped</text><text x=\"338\" y=\"171\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.3px;font-weight:400;fill:#475569;stroke:none\">De min: 10% dev / 5% adv</text><line x1=\"284\" y1=\"181\" x2=\"392\" y2=\"181\" style=\"stroke:#E2E8F0;stroke-width:1\"/><text x=\"338\" y=\"195\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.9px;font-weight:700;fill:#1f3a5f;stroke:none\">Vote: Consensus (1=1)</text><text x=\"338\" y=\"209\" text-anchor=\"middle\" style=\"font-family:sans-serif;font-size:7.5px;font-weight:400;fill:#475569;stroke:none\">Appellate stalled 2019</text></svg>",
+          "cap": "IMF covers short/medium-term BoP crises (quota-weighted); World Bank funds long-term development across five arms (India is not in ICSID); WTO governs trade rules by consensus with three farm subsidy boxes (Green, Blue, Amber)."
+        }
       ]
     }
   }

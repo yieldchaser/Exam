@@ -21,8 +21,12 @@
         "An offer for sale (OFS) document is a deemed prospectus if made within 6 months of allotment or before full payment reaches the company (Sec 25 and 28). Selling members reimburse the company's expenses.",
         "Changing the objects or contract terms stated in a prospectus requires a 2-part shield (Sec 27): (a) a special resolution (votes for ≥ 3× votes against), AND (b) an exit offer to dissenting shareholders by promoters or controlling shareholders.",
         "A red herring prospectus omits complete price or quantum details for book-building, yet carries the exact same liabilities as a final prospectus; every variation from the final prospectus must be highlighted (Sec 32).",
-        "Every public offer must be in demat form; Rules 9A and 9B also extend mandatory demat to unlisted public companies and non-small private companies (Sec 29).",
-        "Core Act vocabulary: Ordinary Resolution (OR) = votes for > votes against. Special Resolution (SR) = votes for ≥ 3× votes against (75% majority). Tribunal = NCLT. RoC = Registrar of Companies (filing office). Articles = the company's internal rulebook."
+        "Every public offer must be in demat form complying with the Depositories Act, 1996 (Sec 29); Rules 9A and 9B also extend mandatory demat to unlisted public companies and non-small private companies.",
+        "Core Act vocabulary: Ordinary Resolution (OR) = votes for > votes against. Special Resolution (SR) = votes for ≥ 3× votes against (75% majority). Tribunal = NCLT. RoC = Registrar of Companies (filing office). Articles = the company's internal rulebook.",
+        "Sec 24 Explanation: matters NOT assigned to SEBI (return of allotment, redemption of preference shares, alteration of memorandum, appointment of auditor) remain with CG, RoC or NCLT.",
+        "Sec 28 covers an offer for sale (OFS) of shares by existing members in consultation with the Board (deemed prospectus; selling members reimburse expenses). Sec 33 mandates an abridged prospectus with every application form.",
+        "Shelf prospectus update (Sec 31(2), Rule 10): file the Information Memorandum in Form PAS-2 within 1 month prior to each second or subsequent offer. Applicants who paid earlier may withdraw and receive a refund within 15 days.",
+        "Fresh share capital routes exclude tender offers: a public company raises fresh capital via IPO/FPO, rights issue, bonus issue, private placement or ESOPs — a tender offer acquires or buys back existing shares, not fresh shares."
       ],
       "numbers": [
         [
@@ -49,6 +53,16 @@
           "Offer made soon after allotment presumed an offer for sale",
           "Within 6 months of allotment",
           "25(2)"
+        ],
+        [
+          "Information memorandum (shelf)",
+          "Form PAS-2, within 1 month prior to subsequent offer",
+          "31(2), Rule 10"
+        ],
+        [
+          "Demat statute for Sec 29 offers",
+          "Depositories Act, 1996",
+          "29(1)"
         ]
       ],
       "penalties": [
@@ -218,6 +232,10 @@
         [
           "SEBI administers every company's share issues",
           "Only listed companies and those that intend to list (Sec 24)."
+        ],
+        [
+          "SEBI also handles return of allotment and preference redemption for listed firms",
+          "Sec 24 Explanation limits SEBI to issue, transfer and non-payment of dividend; the rest stay with CG, RoC or NCLT."
         ]
       ],
       "example": {
@@ -265,6 +283,13 @@
         "Red herring liability trap: examiners claim it carries \"lighter obligations\" or that variations \"need not be highlighted\" — both are false under Sec 32(3).",
         "Clock confusion: 90 days (issue after RoC delivery, Sec 26(8)) vs 6 months (deemed OFS presumption after allotment, Sec 25(2)) vs 3 days (RHP filing before opening, Sec 32(2)) vs 15 days (shelf withdrawal refund, Sec 31(2)).",
         "Penalty update trap: the 2020 amendment removed imprisonment from Sec 26(9) — today it is a fine of ₹50,000 to ₹3 lakh only. The ₹5–50 lakh range belongs to Sec 40 (listing breach)."
+      ],
+      "figs": [
+        {
+          "title": "Prospectus clocks & document types (Sec 23–33)",
+          "svg": "<svg viewBox=\"0 0 380 232\" role=\"img\" aria-label=\"Prospectus clocks: full prospectus issued within 90 days of RoC delivery, shelf prospectus valid 1 year from opening of first offer with PAS-2 one month prior, red herring filed at least 3 days before opening, deemed OFS within 6 months of allotment, and shelf withdrawal refund within 15 days.\"><rect x=\"10\" y=\"8\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1.2\"/><text x=\"97\" y=\"27\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1B365D;stroke:none\">Full Prospectus (26)</text><text x=\"97\" y=\"45\" text-anchor=\"middle\" style=\"font-size:11px;fill:#1e293b;stroke:none\">Issue ≤ 90 days</text><text x=\"97\" y=\"60\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">from RoC delivery</text><rect x=\"196\" y=\"8\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#9a3412;stroke-width:1.2\"/><text x=\"283\" y=\"27\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#9a3412;stroke:none\">Shelf Prospectus (31)</text><text x=\"283\" y=\"45\" text-anchor=\"middle\" style=\"font-size:11px;fill:#1e293b;stroke:none\">Valid ≤ 1 year</text><text x=\"283\" y=\"60\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">from 1st offer OPENING</text><rect x=\"10\" y=\"80\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#1f3a5f;stroke-width:1.2\"/><text x=\"97\" y=\"99\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1f3a5f;stroke:none\">Red Herring (Sec 32)</text><text x=\"97\" y=\"117\" text-anchor=\"middle\" style=\"font-size:11px;fill:#1e293b;stroke:none\">File ≥ 3 days before</text><text x=\"97\" y=\"132\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">subscription list opens</text><rect x=\"196\" y=\"80\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#475569;stroke-width:1.2\"/><text x=\"283\" y=\"99\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#475569;stroke:none\">Deemed OFS (Sec 25)</text><text x=\"283\" y=\"117\" text-anchor=\"middle\" style=\"font-size:11px;fill:#1e293b;stroke:none\">Within 6 months</text><text x=\"283\" y=\"132\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">of allotment</text><rect x=\"10\" y=\"152\" width=\"360\" height=\"72\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#E2E8F0;stroke-width:1.2\"/><text x=\"190\" y=\"172\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1B365D;stroke:none\">Subsequent Shelf Offer &amp; Exit</text><text x=\"190\" y=\"189\" text-anchor=\"middle\" style=\"font-size:10.5px;fill:#1e293b;stroke:none\">PAS-2: 1 mo prior · Refund ≤ 15 days</text><text x=\"190\" y=\"205\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">Objects change (Sec 27): SR +</text><text x=\"190\" y=\"218\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">exit offer to dissenting holders</text></svg>",
+          "cap": "Each clock starts at a different anchor date: RoC delivery (90d), opening of first offer (1 yr), list opening (3d prior), and allotment (6m). Abridged prospectus (Sec 33) must accompany every application form."
+        }
       ]
     },
     "ACT-02": {
@@ -285,7 +310,11 @@
         "Private placement is to identified persons only, with no right of renunciation, no public advertising and no cash subscription (Sec 42).",
         "Offering to more than the prescribed number makes it a deemed public offer.",
         "Investor remedies & anti-gaming rules: any person (or group) affected by a misleading prospectus may sue under Sec 34, 35 or 36 (Sec 37). Applying in a fictitious name attracts Sec 447 fraud penalties, and any disgorged gains go to the IEPF (Sec 38).",
-        "A company may issue depository receipts abroad after a special resolution (Sec 41)."
+        "A company may issue depository receipts abroad after a special resolution (Sec 41).",
+        "Application money dual standard: Companies Act Sec 39(2) sets at least 5% of nominal value (or as SEBI specifies); SEBI ICDR Regulations require at least 25% of the issue price (plus 90% minimum subscription).",
+        "Public-offer refund rule (Sec 39(3), Rule 11): if stated minimum is not received in 30 days, refund within 15 days from closure of issue; delay attracts 15% p.a. interest. Money goes directly back to the remitting bank account.",
+        "Listing & separate account (Sec 40): before a public offer, apply to one or more recognised stock exchanges for listing permission (Sec 40(1)), and keep all application money in a separate account in a scheduled bank (Sec 40(3)).",
+        "Private placement forms & resolution (Rule 14): serially numbered offer-cum-application letter in Form PAS-4, record in Form PAS-5, and return of allotment in Form PAS-3 (within 15 days). Prior SR is required for each offer (NCDs within Sec 180(1)(c) limit need only a Board resolution; above it, one annual SR suffices)."
       ],
       "numbers": [
         [
@@ -317,6 +346,21 @@
           "Return of allotment (PAS-3)",
           "15 days from allotment",
           "42(8)"
+        ],
+        [
+          "Application money (SEBI ICDR vs Act)",
+          "Act: ≥ 5% of nominal value; ICDR: ≥ 25% of issue price",
+          "39(2), ICDR"
+        ],
+        [
+          "Refund on missed minimum subscription",
+          "Within 15 days of closure, else 15% p.a. interest",
+          "39(3), Rule 11"
+        ],
+        [
+          "Private placement offer forms",
+          "Offer: PAS-4 · Record: PAS-5 · Return: PAS-3 (15d)",
+          "42, Rule 14"
         ]
       ],
       "penalties": [
@@ -496,6 +540,10 @@
         [
           "Sec 34 and Sec 35 carry the same liability",
           "Sec 34 is criminal (Sec 447). Sec 35 is civil: compensation to those who lost money."
+        ],
+        [
+          "Application money is 5% of issue price under both laws",
+          "Sec 39(2) says ≥5% of NOMINAL value; SEBI ICDR asks for ≥25% of the ISSUE price."
         ]
       ],
       "example": {
@@ -552,7 +600,8 @@
         "Interest start-date trap: refund grace ends on Day 75, but the 12% p.a. interest clock starts back on Day 60 (Sec 42(6)).",
         "90% subscription source trap: the 90% figure is in SEBI ICDR Regulations, NOT Sec 39 (Sec 39 only references the minimum amount STATED in the prospectus).",
         "Lower-of penalty traps: Sec 42(10) = min(amount raised, ₹2 Cr); Sec 39(5) = min(₹1,000/day, ₹1 lakh); PAS-3 late fee = ₹1,000/day capped at ₹25 lakh.",
-        "Sec 36 classification & renunciation: Sec 36 triggers fraud (Sec 447), NOT an administrative penalty. Private placement forbids cash subscription, public ads AND right of renunciation; funds stay locked until both allotment AND PAS-3 filing."
+        "Sec 36 classification & renunciation: Sec 36 triggers fraud (Sec 447), NOT an administrative penalty. Private placement forbids cash subscription, public ads AND right of renunciation; funds stay locked until both allotment AND PAS-3 filing.",
+        "Application-money dual rule: Act Sec 39(2) = ≥5% of nominal value; SEBI ICDR = ≥25% of issue price (and 90% minimum subscription). Missed minimum refund = 15 days from closure, else 15% p.a. (Rule 11)."
       ]
     },
     "ACT-03": {
@@ -571,12 +620,16 @@
         "Securities premium (Sec 52) has 5 permitted uses: (1) fully paid bonus shares, (2) preliminary expenses, (3) issue expenses/commission/discount, (4) premium on redemption of preference shares or debentures, and (5) buyback. Paying a cash dividend is NEVER allowed.",
         "Discounted shares are void except sweat equity, or debt conversion under a statutory resolution plan or RBI-guided restructuring (Sec 53).",
         "Irredeemable preference shares are banned. Redemption needs fully paid shares and must come from distributable profits or a fresh issue of shares (Sec 55).",
-        "Redemption out of profits needs a transfer of the nominal value to Capital Redemption Reserve."
+        "Redemption out of profits needs a transfer of the nominal value to Capital Redemption Reserve.",
+        "Equity shareholder voting (Sec 47(1)): every equity holder may vote on every resolution; on a poll, voting right is in proportion to their share in the PAID-UP equity share capital (not authorised, issued, subscribed or called-up capital).",
+        "Discounted shares exceptions (Sec 53): ONLY sweat equity (Sec 54) and debt conversion under a statutory resolution plan or RBI-guided restructuring (Sec 53(2A)). ESOPs are NOT a Sec 53 discount exception.",
+        "CRR usage (Sec 55(4)): once created upon redemption of preference shares out of profits, the Capital Redemption Reserve may be applied to issue fully paid bonus shares to members.",
+        "DVR conditions (Rule 4): 2019 amendment raised voting cap from 26% to 74% of total voting power (no default in filing FS/AR for 3 FYs or in dividend/deposit/debenture/term loan payments; Article authority + OR)."
       ],
       "numbers": [
         [
           "Voting power of differential-rights shares",
-          "Not more than 74% of total voting power",
+          "Not more than 74% of total voting power (raised from 26% in 2019)",
           "Rule 4"
         ],
         [
@@ -608,6 +661,11 @@
           "Preference share tenure",
           "20 years; up to 30 years for infrastructure, with 10% a year redeemed from the 21st year at holders' option",
           "55(2), Rule 10"
+        ],
+        [
+          "Voting on a poll (equity)",
+          "Proportionate to paid-up equity share capital",
+          "47(1)(b)"
         ]
       ],
       "penalties": [
@@ -777,6 +835,10 @@
         [
           "A discounted issue is allowed with a special resolution",
           "It is void (Sec 53), except for sweat equity and debt conversion under a statutory plan."
+        ],
+        [
+          "ESOPs can be issued at a discount under Sec 53",
+          "No — only sweat equity (Sec 54) and debt conversion under statutory plan / RBI restructuring (Sec 53(2A)) are allowed."
         ]
       ],
       "example": {
@@ -847,7 +909,11 @@
         "A rights offer includes the right to renounce unless the articles say otherwise.",
         "Bonus issue checklist (Sec 63): (1) authorised by Articles, (2) Board recommended & member approved, (3) NOT in lieu of dividend, (4) funded ONLY from free reserves, securities premium or CRR (never revaluation reserve), and (5) zero default on deposits, debt securities or statutory employee dues.",
         "Capital reduction needs a special resolution and Tribunal confirmation. Buyback under Sec 68 is outside Sec 66.",
-        "Capital alteration (Sec 61) needs Articles authority + OR (no NCLT) for raising authorised capital, sub-dividing, consolidating, or cancelling untaken shares. Note: cancelling untaken shares is NOT a capital reduction (Sec 66 does not apply). Exception: consolidation that changes voting percentages requires NCLT approval."
+        "Capital alteration (Sec 61) needs Articles authority + OR (no NCLT) for raising authorised capital, sub-dividing, consolidating, or cancelling untaken shares. Note: cancelling untaken shares is NOT a capital reduction (Sec 66 does not apply). Exception: consolidation that changes voting percentages requires NCLT approval.",
+        "Partly paid shares (Sec 56(3)): if the transferor alone applies to transfer partly paid shares, the company must give notice to the transferee, who has 2 weeks from receipt to object before registration.",
+        "Fraudulent duplicate share certificate (Sec 46(5)): company fine is 5 to 10 times the face value of the shares, or ₹10 crore, whichever is higher; every officer in default faces fraud liability under Sec 447.",
+        "Capital reduction bar (Sec 66(1) proviso): no reduction of share capital is permitted if the company is in arrears in repayment of any deposits or interest payable thereon. Altered capital is filed in Form SH-7 within 30 days (Sec 64(1)).",
+        "Rule 12A (2021) lowered the minimum rights offer window from 15 days to 7 days (max 30 days). Private companies may close earlier if 90% of members consent. ESOPs (Sec 62(1)(b)) need SR (OR for private companies)."
       ],
       "numbers": [
         [
@@ -914,6 +980,11 @@
           "Posing as a shareholder",
           "1 to 3 years' imprisonment and a fine of ₹1 lakh to ₹5 lakh",
           "57"
+        ],
+        [
+          "Transferee objection (partly paid)",
+          "2 weeks from receipt of notice",
+          "56(3)"
         ]
       ],
       "penalties": [
@@ -931,6 +1002,11 @@
           "Disobeying a Tribunal order on transfer",
           "1 to 3 years' imprisonment and fine of ₹1 lakh to ₹5 lakh",
           "58(6)"
+        ],
+        [
+          "Duplicate certificate with intent to defraud",
+          "Company: 5× to 10× face value, or ₹10 crore (higher); officer: Sec 447",
+          "46(5)"
         ]
       ],
       "mcqs": [
@@ -1149,7 +1225,15 @@
         "Two different anchor dates (Sec 56): 60-day lodging runs from EXECUTION of SH-4; 1-month certificate delivery runs from RECEIPT by the company.",
         "Private vs Public refusal appeal (Sec 58): Private = 30d (notice) / 60d (no notice); Public = 60d (refusal) / 90d (no intimation) — never swap them.",
         "Creditor silence reversal (Sec 66(2)): silence for 3 months is presumed NO objection (candidates often assume silence blocks the reduction).",
-        "Rights window update & Sec 66 exclusions: Rule 12A lowered the minimum rights offer window from 15 days to 7 days (max stays 30). Neither Sec 61 untaken-share cancellation nor Sec 68 buyback requires Sec 66 NCLT approval."
+        "Rights window update & Sec 66 exclusions: Rule 12A lowered the minimum rights offer window from 15 days to 7 days (max stays 30). Neither Sec 61 untaken-share cancellation nor Sec 68 buyback requires Sec 66 NCLT approval.",
+        "Partly paid & duplicate-cert traps: transferee gets 2 weeks to object when transferor alone lodges partly paid shares (Sec 56(3)). Fraudulent duplicate certificate fine starts at 5× face value (Sec 46(5)), up to max(10× FV, ₹10 Cr)."
+      ],
+      "figs": [
+        {
+          "title": "Transfer, certificate & refusal-appeal clocks (Sec 56 & 58)",
+          "svg": "<svg viewBox=\"0 0 380 238\" role=\"img\" aria-label=\"Transfer and appeal clocks: SH-4 deed lodged within 60 days of execution, partly paid transferee objection in 2 weeks of notice, certificates delivered in 1 month for transfer, 2 months for allotment, and 6 months for debentures. Refusal appeal: private company 30 days with notice or 60 days without; public company 60 days with refusal or 90 days without.\"><rect x=\"10\" y=\"8\" width=\"174\" height=\"68\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1.2\"/><text x=\"97\" y=\"25\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1B365D;stroke:none\">SH-4 Lodging (56(1))</text><text x=\"97\" y=\"42\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1e293b;stroke:none\">≤ 60 days</text><text x=\"97\" y=\"56\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">from EXECUTION date</text><text x=\"97\" y=\"70\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#9a3412;stroke:none\">Partly paid: 2 wks object</text><rect x=\"196\" y=\"8\" width=\"174\" height=\"68\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#9a3412;stroke-width:1.2\"/><text x=\"283\" y=\"25\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#9a3412;stroke:none\">Certificates (56(4))</text><text x=\"283\" y=\"42\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Transfer/Transm.: 1 mo</text><text x=\"283\" y=\"56\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Share allotment: 2 mo</text><text x=\"283\" y=\"70\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Debentures: 6 mo</text><rect x=\"10\" y=\"86\" width=\"174\" height=\"68\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#1f3a5f;stroke-width:1.2\"/><text x=\"97\" y=\"103\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1f3a5f;stroke:none\">Private Refusal (58(3))</text><text x=\"97\" y=\"120\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Notice: 30 days</text><text x=\"97\" y=\"135\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">No notice: 60d delivery</text><text x=\"97\" y=\"148\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">Notice due in 30 days</text><rect x=\"196\" y=\"86\" width=\"174\" height=\"68\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#475569;stroke-width:1.2\"/><text x=\"283\" y=\"103\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#475569;stroke:none\">Public Refusal (58(4))</text><text x=\"283\" y=\"120\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Refusal: 60 days</text><text x=\"283\" y=\"135\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">No notice: 90d delivery</text><text x=\"283\" y=\"148\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">Freely transferable</text><rect x=\"10\" y=\"164\" width=\"360\" height=\"66\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#E2E8F0;stroke-width:1.2\"/><text x=\"190\" y=\"182\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1B365D;stroke:none\">Rights · Alteration · Reduction</text><text x=\"190\" y=\"199\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">Rights: 7–30d (Rule 12A) · Alter (61): OR, SH-7 30d</text><text x=\"190\" y=\"216\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">Capital reduction (Sec 66): SR + NCLT</text></svg>",
+          "cap": "Notice the two anchor dates in Sec 56: 60d lodging runs from EXECUTION; 1-month certificate delivery runs from RECEIPT. Transmission needs no SH-4."
+        }
       ]
     },
     "ACT-05": {
@@ -1169,7 +1253,9 @@
         "A declaration of solvency signed by at least two directors, one being the managing director if any, must come first.",
         "Buyback bars (Sec 70): never buy back through a subsidiary or investment company, and never while in default on deposits, debentures, dividend or term loans. After curing a default, wait 3 full years before buying back.",
         "Debentures carry no voting rights. Convertible debentures need a special resolution (Sec 71).",
-        "DRR / DRI rules (Rule 18, amended 2019): listed companies, banks, AIFIs, NBFCs and HFCs need ZERO debenture redemption reserve (DRR). Other unlisted companies keep 10% DRR. The 15% annual deposit/investment (by 30 April for next FY maturities) also exempts listed/NBFC/HFC private placements."
+        "DRR / DRI rules (Rule 18, amended 2019): 0% DRR for listed companies, banks, AIFIs, RBI-registered NBFCs and NHB-registered HFCs. Other unlisted companies keep 10% DRR (down from 25%). The 15% annual deposit/investment (by 30 April for next FY maturities) exempts NBFC/HFC private placements.",
+        "Debenture trustee (Sec 71(5)): mandatory BEFORE issuing a prospectus or making an offer/invitation to more than 500 persons (to the public or to members) for subscribing to debentures.",
+        "Buyback forms (Rule 17): Letter of Offer in Form SH-8, Declaration of Solvency in Form SH-9 (signed by ≥2 directors incl. MD if any), Register in Form SH-10, and Return of Buyback in Form SH-11 within 30 days of completion."
       ],
       "numbers": [
         [
@@ -1492,7 +1578,9 @@
         "Transfer to reserves before dividend is voluntary. No fixed percentage applies.",
         "A company in default on deposits (Sec 73 or 74) cannot declare equity dividend.",
         "If a transfer of shares is pending registration, dividend goes to the Unpaid Dividend Account, and rights and bonus offers are kept in abeyance (Sec 126).",
-        "Claimants can recover both money and shares from the IEPF."
+        "Claimants can recover both money and shares from the IEPF.",
+        "IEPF established under Sec 125(1): four statutory uses under Sec 125(3) — (a) refunding unclaimed dividends, matured deposits/debentures & interest, (b) promoting investor education, awareness and protection, (c) distributing disgorged amounts to identifiable applicants, and (d) reimbursing legal expenses of members/depositors in class action suits. Claim back via Form IEPF-5.",
+        "Sec 127 proviso — 5 excuses where non-payment beyond 30 days is NOT an offence: (a) operation of law, (b) shareholder directions that cannot be complied with (communicated), (c) dispute regarding right to receive dividend, (d) lawful adjustment against sums due, and (e) any other reason not due to company default. Cash shortage is NOT an excuse."
       ],
       "numbers": [
         [
@@ -1539,6 +1627,16 @@
           "Dividend out of reserves: balance left",
           "Reserves at least 15% of paid-up capital",
           "Rule 3"
+        ],
+        [
+          "IEPF permitted uses",
+          "4 uses: refunds, education, disgorgement, class-action legal fees",
+          "125(3)(a)–(d)"
+        ],
+        [
+          "IEPF establishing section",
+          "Central Government constitutes IEPF",
+          "125(1)"
         ]
       ],
       "penalties": [
@@ -1713,6 +1811,10 @@
         [
           "Shares go to the IEPF after any one unclaimed dividend",
           "The dividend must be unclaimed for 7 CONSECUTIVE years."
+        ],
+        [
+          "IEPF only refunds dividends and runs education programmes",
+          "Sec 125(3)(d) also allows reimbursing legal expenses incurred in class action suits."
         ]
       ],
       "example": {
@@ -1787,7 +1889,10 @@
         "Removal before term needs a special resolution AND prior Central Government approval, plus a hearing (Sec 140(1)).",
         "Special notice is needed at an AGM to appoint someone other than the retiring auditor, unless the term limit has been completed.",
         "Only a chartered accountant, or a firm where most partners practising in India are CAs, qualifies. An LLP may be auditor; other bodies corporate may not (Sec 141).",
-        "Auditor's fee is fixed in general meeting. The Board may fix it for the first auditor (Sec 142)."
+        "Auditor's fee is fixed in general meeting. The Board may fix it for the first auditor (Sec 142).",
+        "First auditor tenure: holds office from appointment until the conclusion of the 1st AGM (Sec 139(6)/(7)). Common-partner bar (Sec 139(2)): any firm sharing a common partner with the outgoing firm on expiry date is also barred for 5 years.",
+        "Tribunal fraud removal (Sec 140(5)): NCLT may, suo motu or on application of CG/concerned person, direct the company to change an auditor acting fraudulently (final order within 15 days on CG application); auditor faces a 5-year audit ban plus Sec 447.",
+        "Auditor forms & independence: ADT-1 (appointment, 15d), ADT-2 (CG application for early removal, 30d of BR), ADT-3 (resignation, 30d). Rule 10 also bars any business relationship (other than ordinary arm’s-length commercial dealings) and relatives serving as director/KMP (Sec 141(3)(f))."
       ],
       "numbers": [
         [
@@ -1849,6 +1954,11 @@
           "Fraud conviction",
           "10-year bar",
           "141(3)(h)"
+        ],
+        [
+          "CG application for early removal (ADT-2)",
+          "Within 30 days of BR; GM SR within 60d of approval",
+          "140(1), Rule 7"
         ]
       ],
       "penalties": [
@@ -2066,6 +2176,13 @@
         "Cooling-off swap: auditor cooling-off = 5 years (Sec 139(2)); independent director cooling-off = 3 years (ACT-09).",
         "Rotation capital trigger: ₹10 Cr for unlisted PUBLIC companies vs ₹50 Cr for PRIVATE companies (borrowings/deposits ≥₹50 Cr applies to both).",
         "Early removal contrast: removing an auditor = SR + PRIOR CG approval (Sec 140(1)); removing a director = OR + special notice (Sec 169). ADT-1 = 15 days; ADT-3 (resignation) = 30 days."
+      ],
+      "figs": [
+        {
+          "title": "First auditor timelines & early removal ladder (Sec 139 & 140)",
+          "svg": "<svg viewBox=\"0 0 380 232\" role=\"img\" aria-label=\"First auditor timelines: Non-government company has Board 30 days then members 90 days at EGM; Government company has CAG 60 days, Board 30 days, then members 60 days. Early removal ladder: Board resolution, ADT-2 to Central Government in 30 days, prior CG approval, then GM special resolution in 60 days.\"><rect x=\"10\" y=\"8\" width=\"174\" height=\"86\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1.2\"/><text x=\"97\" y=\"26\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">Non-Govt 1st Auditor</text><text x=\"97\" y=\"44\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">1. Board: 30d of reg.</text><text x=\"97\" y=\"61\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">2. Members (EGM): 90d</text><text x=\"97\" y=\"80\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">Till 1st AGM (139(6))</text><rect x=\"196\" y=\"8\" width=\"174\" height=\"86\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#475569;stroke-width:1.2\"/><text x=\"283\" y=\"26\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#475569;stroke:none\">Govt Co 1st Auditor</text><text x=\"283\" y=\"43\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">1. CAG: 60d of reg.</text><text x=\"283\" y=\"58\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">2. Board: next 30d</text><text x=\"283\" y=\"73\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">3. Members (EGM): 60d</text><text x=\"283\" y=\"87\" text-anchor=\"middle\" style=\"font-size:9px;fill:#475569;stroke:none\">Later: CAG ≤180d (139(5))</text><rect x=\"10\" y=\"106\" width=\"360\" height=\"118\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#9a3412;stroke-width:1.2\"/><text x=\"190\" y=\"125\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#9a3412;stroke:none\">Early Removal Before Term (Sec 140(1))</text><rect x=\"20\" y=\"138\" width=\"76\" height=\"44\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1\"/><text x=\"58\" y=\"156\" text-anchor=\"middle\" style=\"font-size:9.5px;font-weight:700;fill:#1B365D;stroke:none\">1. Board</text><text x=\"58\" y=\"171\" text-anchor=\"middle\" style=\"font-size:9px;fill:#1e293b;stroke:none\">Resolution</text><path d=\"M96 160L108 160\" style=\"fill:none;stroke:#475569;stroke-width:1.3\"/><rect x=\"108\" y=\"138\" width=\"78\" height=\"44\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1\"/><text x=\"147\" y=\"156\" text-anchor=\"middle\" style=\"font-size:9.5px;font-weight:700;fill:#1B365D;stroke:none\">2. ADT-2</text><text x=\"147\" y=\"171\" text-anchor=\"middle\" style=\"font-size:9px;fill:#1e293b;stroke:none\">CG ≤ 30d</text><path d=\"M186 160L198 160\" style=\"fill:none;stroke:#475569;stroke-width:1.3\"/><rect x=\"198\" y=\"138\" width=\"78\" height=\"44\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#9a3412;stroke-width:1\"/><text x=\"237\" y=\"156\" text-anchor=\"middle\" style=\"font-size:9.5px;font-weight:700;fill:#9a3412;stroke:none\">3. Prior CG</text><text x=\"237\" y=\"171\" text-anchor=\"middle\" style=\"font-size:9px;fill:#1e293b;stroke:none\">Approval</text><path d=\"M276 160L288 160\" style=\"fill:none;stroke:#475569;stroke-width:1.3\"/><rect x=\"288\" y=\"138\" width=\"72\" height=\"44\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#1B365D;stroke-width:1\"/><text x=\"324\" y=\"156\" text-anchor=\"middle\" style=\"font-size:9.5px;font-weight:700;fill:#1B365D;stroke:none\">4. GM SR</text><text x=\"324\" y=\"171\" text-anchor=\"middle\" style=\"font-size:9px;fill:#1e293b;stroke:none\">≤60d, heard</text><text x=\"190\" y=\"199\" text-anchor=\"middle\" style=\"font-size:9.5px;font-weight:700;fill:#475569;stroke:none\">Fraud order (Sec 140(5)): NCLT removes</text><text x=\"190\" y=\"213\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">directly · 5-yr ban + Sec 447</text></svg>",
+          "cap": "Key filings: ADT-1 (15d appointment), ADT-2 (30d CG removal app), ADT-3 (30d resignation). Auditor cooling-off is 5 years (vs 3 years for IDs)."
+        }
       ]
     },
     "ACT-08": {
@@ -2089,9 +2206,10 @@
         "The auditor has a right of access to books and vouchers at all times, including those of subsidiaries and associates for consolidation (Sec 143(1)).",
         "Fraud of ₹1 crore or more goes to the Central Government. Smaller fraud goes to the Board or Audit Committee within 2 days and is disclosed in the Board's report.",
         "The fraud-reporting duty also covers cost auditors and secretarial auditors.",
-        "Eight services are named as prohibited in Sec 144; a ninth clause covers \"any other prescribed\". The ban extends to holding and subsidiary companies.",
-        "Adverse audit remarks must be read out at the general meeting (Sec 145). The auditor must attend unless exempted by the company (Sec 146).",
-        "The cost auditor is a cost accountant appointed by the Board. The statutory auditor cannot do the cost audit (Sec 148)."
+        "Sec 144 bans 8 named services (plus a 9th \"any other prescribed\") across company, holding and subsidiary: (1) accounting & bookkeeping, (2) internal audit, (3) design & implementation of any financial information system, (4) actuarial services, (5) investment advisory, (6) investment banking, (7) outsourced financial services, and (8) management services. Tax advisory and statutory certification are NOT prohibited.",
+        "Adverse audit remarks must be read out at the general meeting (Sec 145). The auditor must attend GM unless exempted, either in person or through an authorised representative qualified to be an auditor (Sec 146).",
+        "The cost auditor is a cost accountant appointed by the Board. The statutory auditor cannot do the cost audit (Sec 148).",
+        "Cost audit mechanics (Sec 148, Cost Audit Rules): cost audit is IN ADDITION to financial audit. Forms: CRA-2 (notify CG within 30d of BR or 180d of FY start, whichever earlier), CRA-3 (report to Board within 180d of FY end), CRA-4 (company files report with CG within 30d of receipt)."
       ],
       "numbers": [
         [
@@ -2374,7 +2492,9 @@
         "A woman director is needed in every listed company and in public companies with paid-up capital of ₹100 crore or more, or turnover of ₹300 crore or more.",
         "Independent director count (Sec 149(4), Rule 4): listed public companies need at least 1/3rd of the board (any fraction rounded UP). Unlisted public companies need at least 2 if ANY one trigger holds: PUSC ≥ ₹10 crore, turnover ≥ ₹100 crore, OR borrowings/debentures/deposits > ₹50 crore. Joint ventures, wholly owned subsidiaries and dormant companies are exempt (Rule 4(2)).",
         "ID pay & rotation (Sec 149(9)): NO stock options (ESOPs) allowed, and NO retirement by rotation. They may receive sitting fees and profit commission (Schedule V applies if profits are inadequate).",
-        "They are liable only for acts done with their knowledge through Board processes, with consent or connivance, or where they were not diligent (Sec 149(12))."
+        "They are liable only for acts done with their knowledge through Board processes, with consent or connivance, or where they were not diligent (Sec 149(12)).",
+        "Who CANNOT be an Independent Director (Sec 149(6)): managing director, whole-time director, nominee director, promoter (or promoter relative), anyone failing the pecuniary/shareholding caps, or anyone who (or whose relative) was a KMP/employee of the company, holding, subsidiary or associate in any of the 3 preceding FYs.",
+        "Small shareholders’ director (Sec 151, Rule 7): a listed company may have ONE director elected by small shareholders (holding shares of nominal value ≤ ₹20,000), on notice by 1,000 or 1/10th of them (whichever is lower). Term up to 3 years; no reappointment; private companies are exempt from ID & woman director rules."
       ],
       "numbers": [
         [
@@ -2431,6 +2551,11 @@
           "Separate meeting of independent directors",
           "At least 1 in a financial year",
           "Schedule IV"
+        ],
+        [
+          "Small shareholders’ directors allowed",
+          "1 director (listed companies only)",
+          "151"
         ]
       ],
       "penalties": [
@@ -2645,6 +2770,13 @@
         "Lower-of SSD notice: 1,000 OR 1/10th of small shareholders (≤₹20,000 face value), whichever is LOWER; max 3 yrs, NO reappointment.",
         "Financial vs calendar year: the 182-day resident director test uses the FINANCIAL year (Sec 149(3)), NOT calendar year.",
         "ESOPs, SR & cooling-off: IDs can NEVER get stock options; 2nd term requires SR; cooling-off is 3 years with ZERO association (vs 5 yrs for auditors)."
+      ],
+      "figs": [
+        {
+          "title": "Board thresholds: Woman Director vs ID vs Committees",
+          "svg": "<svg viewBox=\"0 0 380 226\" role=\"img\" aria-label=\"Comparison matrix of board thresholds. Woman Director (Rule 3): Listed, or Public with paid-up capital 100 crore or turnover 300 crore; NO borrowings trigger. Unlisted Public ID, Audit Committee and NRC (Rule 4 / Sec 177 / 178): paid-up capital 10 crore, turnover 100 crore, OR borrowings above 50 crore. Listed IDs: one-third rounded up.\"><rect x=\"10\" y=\"8\" width=\"114\" height=\"32\" rx=\"3\" style=\"fill:#1B365D;stroke:#1B365D\"/><text x=\"67\" y=\"28\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">Requirement</text><rect x=\"128\" y=\"8\" width=\"78\" height=\"32\" rx=\"3\" style=\"fill:#1B365D;stroke:#1B365D\"/><text x=\"167\" y=\"28\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">PUSC</text><rect x=\"210\" y=\"8\" width=\"78\" height=\"32\" rx=\"3\" style=\"fill:#1B365D;stroke:#1B365D\"/><text x=\"249\" y=\"28\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">Turnover</text><rect x=\"292\" y=\"8\" width=\"78\" height=\"32\" rx=\"3\" style=\"fill:#9a3412;stroke:#9a3412\"/><text x=\"331\" y=\"28\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#FFFFFF;stroke:none\">Borrowings</text><rect x=\"10\" y=\"44\" width=\"114\" height=\"44\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#E2E8F0\"/><text x=\"67\" y=\"63\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#1B365D;stroke:none\">Woman Dir. (R.3)</text><text x=\"67\" y=\"78\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">Listed + Public</text><rect x=\"128\" y=\"44\" width=\"78\" height=\"44\" rx=\"3\" style=\"fill:#FFFFFF;stroke:#E2E8F0\"/><text x=\"167\" y=\"70\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1e293b;stroke:none\">≥ ₹100 Cr</text><rect x=\"210\" y=\"44\" width=\"78\" height=\"44\" rx=\"3\" style=\"fill:#FFFFFF;stroke:#E2E8F0\"/><text x=\"249\" y=\"70\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1e293b;stroke:none\">≥ ₹300 Cr</text><rect x=\"292\" y=\"44\" width=\"78\" height=\"44\" rx=\"3\" style=\"fill:#FEF2F2;stroke:#9a3412;stroke-width:1\"/><text x=\"331\" y=\"70\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#9a3412;stroke:none\">NO trigger</text><rect x=\"10\" y=\"92\" width=\"114\" height=\"48\" rx=\"3\" style=\"fill:#F8F9FA;stroke:#E2E8F0\"/><text x=\"67\" y=\"110\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#1B365D;stroke:none\">Unlisted Pub ID</text><text x=\"67\" y=\"124\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">≥ 2 IDs (Rule 4)</text><text x=\"67\" y=\"135\" text-anchor=\"middle\" style=\"font-size:9px;fill:#475569;stroke:none\">Audit &amp; NRC too</text><rect x=\"128\" y=\"92\" width=\"78\" height=\"48\" rx=\"3\" style=\"fill:#FFFFFF;stroke:#E2E8F0\"/><text x=\"167\" y=\"120\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1e293b;stroke:none\">≥ ₹10 Cr</text><rect x=\"210\" y=\"92\" width=\"78\" height=\"48\" rx=\"3\" style=\"fill:#FFFFFF;stroke:#E2E8F0\"/><text x=\"249\" y=\"120\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1e293b;stroke:none\">≥ ₹100 Cr</text><rect x=\"292\" y=\"92\" width=\"78\" height=\"48\" rx=\"3\" style=\"fill:#FFFFFF;stroke:#1B365D;stroke-width:1\"/><text x=\"331\" y=\"120\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">&gt; ₹50 Cr</text><rect x=\"10\" y=\"148\" width=\"360\" height=\"70\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#E2E8F0;stroke-width:1.2\"/><text x=\"190\" y=\"167\" text-anchor=\"middle\" style=\"font-size:10.5px;font-weight:700;fill:#1B365D;stroke:none\">Listed Co: 1/3 IDs (round ↑) · Woman Dir.</text><text x=\"190\" y=\"185\" text-anchor=\"middle\" style=\"font-size:10px;fill:#1e293b;stroke:none\">All size triggers are OR tests</text><text x=\"190\" y=\"203\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">Rule 4 ID exempt: JV · WOS · Dormant</text></svg>",
+          "cap": "Classic trap: loans > ₹50 Cr trigger unlisted public IDs (plus Audit & NRC), NOT a woman director. Borrowings test uses strictly “greater than” (debentures + deposits + loans)."
+        }
       ]
     },
     "ACT-10": {
@@ -2663,7 +2795,8 @@
         "The longest in office retire first; ties are decided by lot unless agreed.",
         "If the vacancy is not filled, the meeting adjourns to the same day next week. If still not filled, the retiring director is deemed reappointed, with listed exceptions.",
         "One person can have only one DIN (Sec 155).",
-        "DIR-3 KYC moved to once every third financial year from 31 March 2026. Changes in mobile, email or address must be filed within 30 days."
+        "DIR-3 KYC Web (2025 amendment, effective 31 March 2026): single unified web form, filed once every 3 consecutive financial years by 30 June following the 3rd FY (late/reactivation fee ₹5,000). Mobile, email or address changes must still be updated within 30 days (does not reset the 3-yr cycle).",
+        "Rotation scope & deemed reappointment exceptions (Sec 152(6)–(7)): rotation applies to public companies only (private and wholly owned govt companies exempt). Deemed reappointment fails if: resolution was lost, director gave written unwillingness, director is disqualified, special/ordinary resolution is required, or Sec 162 applies."
       ],
       "numbers": [
         [
@@ -2700,6 +2833,11 @@
           "No deposit needed for",
           "Independent directors, or those recommended by the NRC or the Board",
           "160"
+        ],
+        [
+          "Key DIN & director forms",
+          "Consent: DIR-2 · DIN app: DIR-3 · RoC DIN notice: DIR-3C · Change: DIR-12",
+          "152, 153, 157, 170"
         ]
       ],
       "penalties": [
@@ -2939,12 +3077,15 @@
       ],
       "notes": [
         "Additional director (Sec 161(1)): appointed by the Board (if Articles permit); serves until the next AGM or its due date. Anyone who failed to get appointed in a general meeting is barred.",
-        "Alternate director (Sec 161(2)): needs Articles or member resolution; original director must be away from India ≥ 3 months. One alternate per director; cannot already sit on the same company's board (and for an ID, must qualify as independent).",
+        "Alternate director (Sec 161(2)): needs Articles or member resolution; original director must be away from India ≥ 3 months. One person may be alternate for only ONE director, cannot already sit on the same board, must qualify as ID if replacing an ID, and vacates when the original returns to India (or original’s term ends).",
         "A casual vacancy filled by the Board needs approval at the next general meeting; the term is the remainder of the old one.",
         "Two or more directors by a single resolution is void unless the meeting first agrees with no vote against (Sec 162).",
         "Defaults under Sec 164(2) vacate office in all companies OTHER than the defaulting one (Sec 167(1)(a) proviso).",
         "Missing ALL Board meetings for 12 months vacates office even with leave of absence.",
-        "Resignation takes effect when the company receives the notice or on the later date stated in it (Sec 168)."
+        "Resignation takes effect when the company receives the notice or on the later date stated in it (Sec 168).",
+        "Nominee director (Sec 161(3)): appointed by a financial institution under law or agreement, or by Central/State Government via shareholding. Sec 166 codifies directors’ duties (Articles, good faith, due care, no conflict/undue gain, no assignment of office — assignment is void).",
+        "Resignation & removal nuances: outgoing director may optionally file Form DIR-11 (company must file DIR-12 within 30 days). Sec 169 excludes Tribunal-appointed (Sec 242) and proportional-representation (Sec 163) directors from ordinary removal; a 2nd-term ID needs SR.",
+        "MD / WTD age limit (Sec 196(3)(a)): minimum 21 years and maximum 70 years. Appointing a person aged 70 or above requires a special resolution (or Central Government approval on an ordinary resolution where justified)."
       ],
       "numbers": [
         [
@@ -2996,6 +3137,16 @@
           "Return of change in directors (DIR-12)",
           "30 days",
           "170(2)"
+        ],
+        [
+          "Company payment default bar",
+          "Deposits/debentures/declared dividend unpaid ≥ 1 yr: 5-yr bar",
+          "164(2)(b)"
+        ],
+        [
+          "MD / WTD age limits",
+          "21 to 70 years (SR if ≥ 70)",
+          "196(3)(a)"
         ]
       ],
       "penalties": [
@@ -3253,7 +3404,9 @@
         "Any fraction in the quorum is rounded up to one. Vacant places are not counted in total strength.",
         "If interested directors are two-thirds or more of the Board, the quorum is the non-interested directors present, at least two.",
         "Circular resolutions pass by a majority of those entitled to vote. If one-third of the directors ask, the matter must go to a meeting (Sec 175).",
-        "Acts of a director stay valid even if a defect in appointment is found later, but not after the company notices it (Sec 176)."
+        "Acts of a director stay valid even if a defect in appointment is found later, but not after the company notices it (Sec 176).",
+        "Notice delivery & holiday adjournment: Board notice may be sent in writing by hand, post or electronic means such as email (Sec 173(3)). If the adjourned meeting day next week is a national holiday, it shifts to the next succeeding day that is not a national holiday (Sec 174(4)).",
+        "General meeting cross-check (Sec 101 & 103(2)): GM requires 21 clear days’ notice (vs 7 days for Board). If a GM lacks quorum after ½ hour (and Articles are silent), it adjourns to the same day next week, same time and place (next working day if national holiday). If still no quorum, members present form quorum. Board meetings follow the same next-week rule (Sec 174(4))."
       ],
       "numbers": [
         [
@@ -3300,6 +3453,11 @@
           "Leave to skip Board meetings",
           "None; missing all for 12 months vacates office",
           "167(1)(b)"
+        ],
+        [
+          "General meeting notice / adjournment",
+          "21 clear days notice; adjourn to same day next week after ½ hr",
+          "101, 103(2)"
         ]
       ],
       "penalties": [
@@ -3463,6 +3621,10 @@
         [
           "A small company also needs four meetings a year",
           "It needs one in each half of the calendar year, at least 90 days apart (Sec 173(5))."
+        ],
+        [
+          "7-day notice and ½-hour adjournment rules apply identically to GMs and Board meetings",
+          "Board notice = 7 days (Sec 173); GM notice = 21 clear days (Sec 101). Both adjourn to the same day next week (or next non-holiday day)."
         ]
       ],
       "example": {
@@ -3541,12 +3703,18 @@
         "CSR applicability (Sec 135) is tested on the IMMEDIATELY PRECEDING financial year alone (NW ≥₹500 Cr OR TO ≥₹1,000 Cr OR NP ≥₹5 Cr); the 3 preceding FYs are averaged only to compute the 2% spend.",
         "Board-meeting-only powers (Sec 179(3)): calls on shares, buyback, issuing securities, borrowing, investing, lending, approving financials, diversifying, mergers, takeovers. ONLY 3 can be delegated: borrowing, investing, and lending.",
         "Vigil (whistle-blower) mechanism (Sec 177(9), Rule 7): mandatory for listed cos, cos accepting public deposits, and cos with bank/PFI loans >₹50 Cr. Must protect users and allow direct access to the Audit Committee chair.",
-        "Non-cash deals to buy or sell assets with a director or connected person need prior approval in general meeting (Sec 192)."
+        "Non-cash deals to buy or sell assets with a director or connected person need prior approval in general meeting (Sec 192).",
+        "Registered valuer appointment (Sec 247(1)): whenever valuation is required under the Companies Act, the registered valuer is appointed by the Audit Committee, or in its absence by the Board of Directors (NOT CG or RoC).",
+        "NRC recommendation & fallback (Sec 178(2), Schedule IV): the Nomination & Remuneration Committee recommends appointments of directors and KMP; where no NRC is required, the Board performs that role.",
+        "CSR excess set-off & reporting (Sec 135(5) proviso, Rule 7(3)): excess CSR spending may be set off against the mandatory CSR obligation of the immediate 3 succeeding financial years (subject to Board resolution and excluding surplus from CSR activities). Annual CSR report is filed in Form CSR-2; RPTs go in Form AOC-2.",
+        "Sec 185(3) exemptions from the director-loan ban: (a) MD/WTD loans under conditions of service for all employees or SR-approved scheme, (b) ordinary lending business (≥ RBI/G-Sec yield), (c) loan/guarantee to a wholly owned subsidiary (WOS) for principal business, and (d) guarantee/security for a bank/PFI loan to a subsidiary for principal business.",
+        "Managerial remuneration cap (Sec 197, cross-link Quant Lab M7): total remuneration payable by a public company to directors and manager ≤ 11% of net profit (Sec 198; sitting fees excluded). Sub-caps: 5% single MD/WTD, 10% all MD/WTDs, 1% non-execs (3% if no MD/WTD); higher needs SR.",
+        "Sec 186(4) financial statement disclosures: full particulars of (1) loans given, (2) investments made, (3) guarantees given, (4) securities provided, and the purpose for which the recipient proposes to use them. Director’s remuneration is NOT disclosed under Sec 186(4) — it is governed by Sec 197."
       ],
       "numbers": [
         [
           "Stakeholders Relationship Committee",
-          "More than 1,000 security holders",
+          "More than 1,000 shareholders/debenture/deposit/security holders at any time in a FY",
           "178(5)"
         ],
         [
@@ -3611,8 +3779,28 @@
         ],
         [
           "Managing director term and age",
-          "Up to 5 years; age 21 to 70 (special resolution beyond 70)",
+          "Up to 5 yrs (reappoint ≤1 yr before expiry); age 21–70 (SR beyond 70)",
           "196"
+        ],
+        [
+          "Excess CSR set-off",
+          "Up to 3 succeeding financial years",
+          "135(5), Rule 7(3)"
+        ],
+        [
+          "Registered valuer appointment",
+          "Audit Committee, or Board if there is none",
+          "247(1)"
+        ],
+        [
+          "Managerial remuneration cap (public co)",
+          "11% of net profit (5% single MD; 10% all; 1%/3% NEDs)",
+          "197"
+        ],
+        [
+          "Sec 186(4) FS disclosures",
+          "Loans, investments, guarantees, securities + purpose (not remuneration)",
+          "186(4)"
         ]
       ],
       "penalties": [
@@ -3838,6 +4026,10 @@
         [
           "The Sec 186 limit is 60%, always",
           "It is the HIGHER of 60% of capital plus reserves or 100% of free reserves plus premium."
+        ],
+        [
+          "The Central Government appoints the registered valuer under Sec 247",
+          "Sec 247(1) assigns appointment to the Audit Committee, or the Board if no Audit Committee exists."
         ]
       ],
       "example": {
@@ -3890,7 +4082,14 @@
         "RPT 10% base switch: 10% of TURNOVER for goods/leasing/services vs 10% of NET WORTH for property. Exemption needs BOTH ordinary course AND arm's length.",
         "Chairperson & vigil traps: company chairperson can sit on NRC but NEVER chair it (even if non-executive). Vigil mechanism binds listed, deposit-accepting, OR bank/PFI loans >₹50 Cr (NOT ₹500 Cr NW alone!)."
       ],
-      "labMod": "m7"
+      "labMod": "m7",
+      "figs": [
+        {
+          "title": "Unspent CSR routing flow (Sec 135(5) & (6))",
+          "svg": "<svg viewBox=\"0 0 380 236\" role=\"img\" aria-label=\"Unspent CSR routing flow: On 31 March, check project type. Non-ongoing project unspent funds go to a Schedule VII fund within 6 months, by 30 September. Ongoing project unspent funds move to the Unspent CSR Account within 30 days, by 30 April, to be spent in 3 financial years; any balance after Year 3 moves to a Schedule VII fund within 30 days.\"><rect x=\"64\" y=\"8\" width=\"252\" height=\"40\" rx=\"4\" style=\"fill:#1B365D;stroke:#1B365D\"/><text x=\"190\" y=\"25\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#FFFFFF;stroke:none\">Unspent CSR at FY End (31 Mar)</text><text x=\"190\" y=\"40\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#E2E8F0;stroke:none\">2% of 3-FY avg NP · ≤₹50L: no comm.</text><path d=\"M128 48L97 68\" style=\"fill:none;stroke:#475569;stroke-width:1.4\"/><path d=\"M252 48L283 68\" style=\"fill:none;stroke:#9a3412;stroke-width:1.4\"/><rect x=\"10\" y=\"68\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#475569;stroke-width:1.2\"/><text x=\"97\" y=\"86\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#1B365D;stroke:none\">Non-Ongoing (135(5))</text><text x=\"97\" y=\"103\" text-anchor=\"middle\" style=\"font-size:10.5px;fill:#1e293b;stroke:none\">Within 6 months</text><text x=\"97\" y=\"119\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">→ Sch. VII fund (30 Sep)</text><rect x=\"196\" y=\"68\" width=\"174\" height=\"62\" rx=\"4\" style=\"fill:#F8F9FA;stroke:#9a3412;stroke-width:1.2\"/><text x=\"283\" y=\"86\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#9a3412;stroke:none\">Ongoing Project (135(6))</text><text x=\"283\" y=\"103\" text-anchor=\"middle\" style=\"font-size:10.5px;fill:#1e293b;stroke:none\">Within 30 days (30 Apr)</text><text x=\"283\" y=\"119\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">→ Unspent CSR Account</text><path d=\"M283 130L283 148\" style=\"fill:none;stroke:#9a3412;stroke-width:1.4\"/><rect x=\"196\" y=\"148\" width=\"174\" height=\"38\" rx=\"4\" style=\"fill:#FEF2F2;stroke:#9a3412;stroke-width:1\"/><text x=\"283\" y=\"164\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#9a3412;stroke:none\">Spend in 3 FYs; else ≤30d</text><text x=\"283\" y=\"178\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#1e293b;stroke:none\">→ Schedule VII fund</text><rect x=\"10\" y=\"148\" width=\"174\" height=\"38\" rx=\"4\" style=\"fill:#FFFFFF;stroke:#E2E8F0;stroke-width:1.2\"/><text x=\"97\" y=\"164\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#1B365D;stroke:none\">Excess CSR Spend</text><text x=\"97\" y=\"178\" text-anchor=\"middle\" style=\"font-size:9.5px;fill:#475569;stroke:none\">Next 3 FYs (Rule 7(3))</text><text x=\"190\" y=\"208\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#475569;stroke:none\">Sec 135(7): Co = min(2× unspent, ₹1 Cr)</text><text x=\"190\" y=\"224\" text-anchor=\"middle\" style=\"font-size:10px;fill:#475569;stroke:none\">Officer = min(1/10 unspent, ₹2 lakh)</text></svg>",
+          "cap": "Applicability uses the immediately preceding 1 FY (NW ₹500 / TO ₹1,000 / NP ₹5 Cr); the 2% spend averages 3 preceding FYs. Excess spend sets off for 3 succeeding FYs."
+        }
+      ]
     },
     "ACT-14": {
       "title": "Ch XXVII (Sec 407–434): NCLT, NCLAT, Appeals, Rectification (2 yrs) & Supreme Court Appeal (60+60d)",
@@ -3910,13 +4109,14 @@
         }
       ],
       "notes": [
-        "NCLT is constituted under Sec 408 and NCLAT under Sec 410. NCLAT also hears appeals from NFRA orders and under the Competition Act.",
+        "Central Government constitutes NCLT (by notification) under Sec 408 and NCLAT under Sec 410. NCLAT also hears appeals from NFRA orders and under the Competition Act.",
         "Bench mix (Sec 419): NCLT benches normally pair 1 Judicial Member + 1 Technical Member (the President may assign a single Judicial Member for specified cases). Principal Bench is at New Delhi.",
-        "If a bench is equally divided, the President refers the point to other members and the majority decides.",
+        "If a bench is equally divided, the President refers the point to other members and the majority decides (Sec 419(5)). A copy of every order must be sent to the parties (Sec 420(3)).",
         "No appeal lies from a consent order (Sec 421(2)).",
         "Both bodies follow natural justice, are not bound by the Code of Civil Procedure, yet have civil court powers for summons, documents and affidavits (Sec 424).",
         "Civil courts have no jurisdiction and cannot grant injunctions on Tribunal matters (Sec 430). The Limitation Act applies (Sec 433).",
-        "Member tenure and age are now governed by separate tribunal legislation that has been repeatedly litigated. Do not quote the original Sec 413 figures as current."
+        "Statutory age caps under original Sec 413 (still asked in exams): NCLAT Chairperson 5-yr term up to age 70 (other NCLAT members 67); NCLT President 67 (other NCLT members 65). Note: Tribunal Reforms legislation has separately modified tenure rules and faced litigation — distinguish Act Sec 413 from subsequent Tribunal Reforms rules.",
+        "Appointments & qualifications (Sec 409(2), 411(1), 412(1)): the NCLT President (must be a High Court Judge for at least 5 years) and the NCLAT Chairperson (Supreme Court Judge or Chief Justice of a High Court) are appointed AFTER consultation with the Chief Justice of India."
       ],
       "numbers": [
         [
@@ -3953,6 +4153,31 @@
           "Appeal by",
           "Any person aggrieved by an NCLT order, except one made by consent",
           "421(1), 421(2)"
+        ],
+        [
+          "NCLT President qualification",
+          "Judge of a High Court for at least 5 years",
+          "409(2)"
+        ],
+        [
+          "NCLAT Chairperson qualification",
+          "Supreme Court Judge or Chief Justice of a High Court",
+          "411(1)"
+        ],
+        [
+          "Consultation for President / Chairperson",
+          "Chief Justice of India",
+          "412(1)"
+        ],
+        [
+          "NCLAT max age (Sec 413(3))",
+          "Chairperson: 70 yrs · Other members: 67 yrs (NCLT Pres 67 / Mem 65)",
+          "413"
+        ],
+        [
+          "Constituting authority (NCLT / NCLAT)",
+          "Central Government, by notification",
+          "408, 410"
         ]
       ],
       "penalties": [
